@@ -21,6 +21,7 @@ const nextConfig: NextConfig = {
   },
   // Allow access to remote image placeholder.
   images: {
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: 'https',
@@ -188,7 +189,36 @@ const nextConfig: NextConfig = {
   webpack: (config, { dev, isServer, webpack }) => {
     // Fix pdfjs-dist canvas dependency issue
     config.resolve.alias.canvas = false;
-    
+
+    // @imgly/background-removal loads its own ONNX WASM/MJS binaries at runtime from
+    // staticimgly.com and overrides ort.env.wasm.wasmPaths. Prevent webpack from emitting
+    // unused 25.6 MiB / 23.1 MiB ort-wasm-*.wasm files that exceed Cloudflare Workers' 25 MiB asset cap.
+    config.module.rules.unshift({
+      test: /ort-wasm.*\.wasm$/,
+      type: 'asset/resource',
+      generator: {
+        emit: false,
+      },
+    });
+
+    // Exclude strictly client-side dynamically imported libraries from the server bundle
+    // to keep the Cloudflare Worker script lean and well under the Workers Free size limit.
+    if (isServer) {
+      config.resolve.alias = {
+        ...config.resolve.alias,
+        '@imgly/background-removal': false,
+        'onnxruntime-web': false,
+        'onnxruntime-web/webgpu': false,
+        '@vladmandic/face-api': false,
+        typescript: false,
+        '@typescript/ata': false,
+        'prettier/standalone': false,
+        'prettier/plugins/babel': false,
+        'prettier/plugins/estree': false,
+        'prettier/plugins/typescript': false,
+      };
+    }
+
     // Fix pptxgenjs node:fs imports on client
     if (!isServer) {
       config.resolve.fallback = {

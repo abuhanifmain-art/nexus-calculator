@@ -2,7 +2,7 @@
 
 import React, { useState, useRef, useEffect, useCallback } from "react";
 import { Upload, Trash2, Settings, Download, RefreshCw, Layers, Image as ImageIcon, Sparkles, Loader2, Maximize2 } from "lucide-react";
-import { removeBackground, Config } from "@imgly/background-removal";
+import type { Config } from "@imgly/background-removal";
 
 interface ImageFile {
   id: string;
@@ -225,6 +225,7 @@ export function BackgroundRemoverTool() {
         }
       };
 
+      const { removeBackground } = await import("@imgly/background-removal");
       const imageBlob = await removeBackground(item.originalUrl, config);
       setModelLoaded(true);
 
