@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect, useRef, use } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { useAuth } from '@/app/components/AuthProvider';
 import { db } from '@/lib/firebase';
 import { doc, getDoc, collection, query, orderBy, onSnapshot, addDoc, serverTimestamp, updateDoc } from 'firebase/firestore';
@@ -8,9 +8,13 @@ import { Link } from '@/i18n/routing';
 import { ArrowLeft, Send, User as UserIcon, MessageSquare } from 'lucide-react';
 import { ProtectedRoute } from '@/app/components/ProtectedRoute';
 
-export default function ChatViewPage({ params }: { params: Promise<{ chatId: string }> }) {
-  const unwrappedParams = use(params);
-  const chatId = unwrappedParams.chatId === '__shell__' && typeof window !== 'undefined' ? (window.location.pathname.split('/').filter(Boolean).pop() || '') : unwrappedParams.chatId;
+export default function ChatViewPage({ initialChatId }: { initialChatId: string }) {
+  const [chatId, setChatId] = useState(initialChatId);
+  useEffect(() => {
+    if (initialChatId === '__shell__' && typeof window !== 'undefined') {
+      setChatId(window.location.pathname.split('/').filter(Boolean).pop() || '');
+    }
+  }, [initialChatId]);
   const { appUser } = useAuth();
   
   const [chatData, setChatData] = useState<any>(null);

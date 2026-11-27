@@ -29,9 +29,13 @@ interface UserProfile {
   lastActive?: any;
 }
 
-export default function UserProfilePage({ params }: { params: Promise<{ userId: string }> }) {
-  const unwrappedParams = use(params);
-  const userId = unwrappedParams.userId === '__shell__' && typeof window !== 'undefined' ? (window.location.pathname.split('/').filter(Boolean).pop() || '') : unwrappedParams.userId;
+export default function UserProfilePage({ initialUserId }: { initialUserId: string }) {
+  const [userId, setUserId] = useState(initialUserId);
+  useEffect(() => {
+    if (initialUserId === '__shell__' && typeof window !== 'undefined') {
+      setUserId(window.location.pathname.split('/').filter(Boolean).pop() || '');
+    }
+  }, [initialUserId]);
   
   const { appUser } = useAuth();
   const isOwner = appUser?.uid === userId;
