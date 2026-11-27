@@ -37,9 +37,11 @@ const nextConfig: NextConfig = {
     ],
   },
   output: 'standalone',
+  productionBrowserSourceMaps: false,
   transpilePackages: ['motion'],
   experimental: {
     ...(process.platform === 'win32' || process.env.CI_ENV === 'local' ? { cpus: 1 } : {}),
+    webpackMemoryOptimizations: true,
     optimizePackageImports: ['lucide-react', 'date-fns', 'chart.js', 'katex'],
   },
   async headers() {
