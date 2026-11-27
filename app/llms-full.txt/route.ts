@@ -9,6 +9,8 @@ import { allGuides } from '@/lib/data/guides';
 // Pure build-time static route — served permanently from Vercel Edge CDN (zero runtime invocations).
 export const revalidate = false;
 
+export const dynamic = 'force-static';
+
 export async function GET() {
   const baseUrl = (process.env.APP_URL || 'https://www.nexuscalculator.net')
     .replace(/\/$/, '')

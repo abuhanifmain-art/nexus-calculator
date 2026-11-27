@@ -12,7 +12,7 @@ import { COMMUNITY_CATEGORIES } from '../../../lib/categories';
 // COMMUNITY INDEX PAGE — SERVER COMPONENT
 // ═══════════════════════════════════════════════════════
 
-export const revalidate = 86400; // ISR: revalidate every 24 hours to conserve Vercel limits
+export const revalidate = false; // ISR: revalidate every 24 hours to conserve Vercel limits
 
 // The Post interface is now exported from CommunityFeed.tsx
 

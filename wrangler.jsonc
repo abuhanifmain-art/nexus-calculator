@@ -1,19 +1,15 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "nexus-calculator",
-  "main": ".open-next/worker.js",
+  "main": "worker/index.ts",
   "compatibility_date": "2025-10-01",
-  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "compatibility_flags": ["nodejs_compat"],
   "assets": {
     "binding": "ASSETS",
-    "directory": ".open-next/assets"
+    "directory": "./out",
+    "html_handling": "drop-trailing-slash",
+    "not_found_handling": "none"
   },
-  "services": [
-    {
-      "binding": "WORKER_SELF_REFERENCE",
-      "service": "nexus-calculator"
-    }
-  ],
   "observability": {
     "enabled": true
   },

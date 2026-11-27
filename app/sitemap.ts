@@ -149,6 +149,8 @@ function buildEntries(
   }));
 }
 
+export const dynamic = 'force-static';
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baselineMod = new Date(OVERHAUL_BASELINE_MS);
 

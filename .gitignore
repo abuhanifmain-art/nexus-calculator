@@ -11,3 +11,5 @@ coverage/
 *.tsbuildinfo
 /dist-extension
 scratch/
+
+/out/

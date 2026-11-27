@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 import { fetchPostsRest } from '@/lib/firebase-rest';
 
 // Cache community sitemap for 24h at Vercel Edge CDN to prevent dynamic Firestore scans on every bot hit
-export const revalidate = 86400;
+export const dynamic = 'force-static';
 
 export async function GET() {
   const baseUrl = (process.env.APP_URL || 'https://www.nexuscalculator.net').replace(/\/$/, '');

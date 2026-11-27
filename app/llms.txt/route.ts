@@ -9,6 +9,8 @@ import { allGuides, featuredGuides } from '@/lib/data/guides';
 // Statically generated at build time — zero runtime serverless invocations.
 export const revalidate = false;
 
+export const dynamic = 'force-static';
+
 export async function GET() {
   const baseUrl = (process.env.APP_URL || 'https://www.nexuscalculator.net')
     .replace(/\/$/, '')

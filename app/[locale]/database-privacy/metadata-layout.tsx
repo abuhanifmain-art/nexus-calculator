@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
-import { headers } from "next/headers";
-
 const baseUrl = process.env.APP_URL || "https://www.nexuscalculator.net";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const headersList = await headers();
+  const headersList = { get: (_k: string) => "" };
   // Attempt to get current path from common headers or referer
   const pathname = headersList.get("x-pathname") || headersList.get("x-invoke-path") || headersList.get("referer") || "";
 

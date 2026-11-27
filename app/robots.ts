@@ -1,5 +1,7 @@
 import { MetadataRoute } from 'next';
 
+export const dynamic = 'force-static';
+
 export default function robots(): MetadataRoute.Robots {
   // IMPORTANT: Canonical domain is www. Using non-www causes redirect chains.
   // Googlebot, AdSense & AI Search (GEO) optimization: Public calculators, tools, guides,

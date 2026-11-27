@@ -7,7 +7,7 @@ import { Trophy, Star, Crown, MessageSquare, ArrowRight, ChevronRight, User as U
 import { BADGES } from '@/lib/badges';
 import { getCanonicalAndAlternates, optimizeSerpTitle } from '@/lib/utils/seoUtils';
 
-export const revalidate = 86400; // ISR: revalidate every 24 hours
+export const revalidate = false; // ISR: revalidate every 24 hours
 
 interface HallOfFameLocaleCopy {
   metaTitle: string;

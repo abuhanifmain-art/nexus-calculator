@@ -1,5 +1,5 @@
 import React, { cache } from "react";
-import { fetchPostBySlugRest, fetchUserRest, RestPost } from "../../../../lib/firebase-rest";
+import { fetchPostBySlugRest, fetchPostsRest, fetchUserRest, RestPost } from "../../../../lib/firebase-rest";
 import { Link } from "../../../../i18n/routing";
 import { ArrowLeft, User as UserIcon, Home, ChevronRight, Clock, Share2, MoreHorizontal } from "lucide-react";
 import { Metadata } from "next";
@@ -26,7 +26,23 @@ import { RelatedPosts } from "./RelatedPosts";
 import { CategoryPill } from "@/lib/categories";
 import { ViewCounter } from "./ViewCounter";
 
-export const revalidate = 86400; // Cache discussion pages at the edge for 24 hours
+export const revalidate = false;
+
+export async function generateStaticParams() {
+  try {
+    const posts = await fetchPostsRest(undefined, 300);
+    const locales = ['en', 'es', 'fr', 'de'];
+    const params: { locale: string; slug: string }[] = [];
+    for (const post of posts) {
+      if (!post.slug) continue;
+      for (const locale of locales) params.push({ locale, slug: post.slug });
+    }
+    if (params.length > 0) return params;
+  } catch (err) {
+    console.warn('[community generateStaticParams] fallback:', err);
+  }
+  return [{ locale: 'en', slug: '__placeholder__' }];
+} // Cache discussion pages at the edge for 24 hours
 
 interface UserProfile {
   displayName: string | null;

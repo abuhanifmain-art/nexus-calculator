@@ -4,7 +4,7 @@ import { featuredGuides } from '@/lib/data/guides';
 import { comparisons } from '@/lib/data/comparisons';
 
 // Cache RSS feed for 24h at Vercel Edge CDN to prevent dynamic Serverless CPU + Firestore queries on every poll
-export const revalidate = 86400;
+export const dynamic = 'force-static';
 
 export async function GET() {
   const baseUrl = (process.env.APP_URL || 'https://www.nexuscalculator.net')

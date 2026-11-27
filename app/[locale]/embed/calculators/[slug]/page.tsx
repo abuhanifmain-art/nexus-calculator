@@ -1,7 +1,7 @@
 import React from "react";
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getCalculatorBySlug } from "@/lib/data/calculators";
+import { calculators, getCalculatorBySlug } from "@/lib/data/calculators";
 import { CalculatorViewWrapper } from "@/app/components/CalculatorViewWrapper";
 import { EmbedFrameWrapper } from "@/app/components/EmbedFrameWrapper";
 import { NextIntlClientProvider } from 'next-intl';
@@ -12,6 +12,11 @@ import { getCanonicalUrl } from "@/lib/utils/seoUtils";
 // Render statically on first request and cache permanently at CDN edge (saves 716 build-time renders)
 export const dynamic = 'force-static';
 export const revalidate = false;
+
+export function generateStaticParams() {
+  const locales = ['en', 'es', 'fr', 'de'];
+  return locales.flatMap((locale) => calculators.map((c) => ({ locale, slug: c.slug })));
+}
 
 export const metadata: Metadata = {
   robots: {
