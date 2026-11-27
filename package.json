@@ -103,7 +103,6 @@
   },
   "devDependencies": {
     "@firebase/eslint-plugin-security-rules": "^0.0.2",
-    "@opennextjs/cloudflare": "^1.20.19",
     "@tailwindcss/postcss": "4.1.11",
     "@tailwindcss/typography": "^0.5.19",
     "@types/chroma-js": "^3.1.2",
