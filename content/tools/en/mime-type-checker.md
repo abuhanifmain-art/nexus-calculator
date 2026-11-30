@@ -1,6 +1,6 @@
 ---
-metaTitle: "MIME Type Checker, Magic Bytes & Content-Type Inspector"
-metaDescription: "Look up IANA MIME types, inspect HTTP Content-Type and nosniff headers, and validate local file uploads by hex magic bytes to catch spoofing."
+metaTitle: "MIME Type Checker — Magic Bytes & Header Tool"
+metaDescription: "Free MIME Type Checker & Content-Type Inspector. Look up IANA media types, audit HTTP nosniff headers, and validate file uploads locally by hex magic bytes."
 metaKeywords: "mime type checker, content-type lookup, detect mime type, file extension check, http headers lookup, magic bytes validator, mime sniffing test, nosniff header check, validate file upload, media type database, mime comparison, file format verification"
 title: "MIME Type Checker & Content-Type Inspector"
 shortDescription: "Look up IANA media types, verify file uploads locally using binary magic bytes, compare extension-to-header mappings, and audit remote HTTP Content-Type and X-Content-Type-Options security headers."

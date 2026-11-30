@@ -1,8 +1,8 @@
 ---
 title: "Calculadora de Tiempo"
-metaTitle: "Calculadora de Tiempo | Sumar, Restar y Diferencia Horaria"
+metaTitle: "Calculadora de Tiempo — Sumar y Restar Horas"
 description: "Calcula la duración exacta entre dos horas de reloj o suma y resta días, horas, minutos y segundos en sistema sexagesimal sin errores de acarreo."
-metaDescription: "Calculadora de tiempo gratis en línea. Calcula la diferencia entre dos horas, cruces de medianoche y sumas o restas exactas de días, horas y minutos."
+metaDescription: "Calculadora de tiempo gratis en línea. Suma y resta días, horas, minutos y segundos o calcula la diferencia exacta entre dos horas con cruce de medianoche."
 metaKeywords: "calculadora de tiempo, sumar horas y minutos, restar tiempo, diferencia entre dos horas, sistema sexagesimal, calcular tiempo transcurrido, tiempo en segundos"
 faqs:
   - question: "¿Por qué no se pueden sumar horas y minutos como si fueran números decimales?"

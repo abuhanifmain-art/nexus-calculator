@@ -1,8 +1,8 @@
 ---
 title: "UK Mortgage Calculator 2026"
 shortDescription: "Calculate UK monthly mortgage repayments, Stamp Duty (SDLT), LTV tiers, interest-only payments, and overpayment savings instantly. 100% free & private."
-metaTitle: "UK Mortgage Calculator 2026 — Repayments, Stamp Duty & LTV"
-metaDescription: "Calculate UK monthly mortgage repayments, Stamp Duty (SDLT), LTV tiers, interest-only payments, and overpayment savings instantly. 100% free & private."
+metaTitle: "UK Mortgage Calculator 2026 — Repayments & SDLT"
+metaDescription: "Free UK Mortgage Repayment Calculator (2026). Estimate monthly repayments, Stamp Duty (SDLT), LTV tiers, interest-only costs & overpayment savings instantly."
 metaKeywords: "uk mortgage calculator, mortgage repayment calculator uk, stamp duty calculator uk, interest only mortgage calculator uk, ltv calculator, mortgage overpayment calculator uk"
 ---
 

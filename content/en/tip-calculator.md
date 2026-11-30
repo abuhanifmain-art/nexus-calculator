@@ -1,8 +1,8 @@
 ---
 title: "Tip Calculator & Bill Splitter"
 description: "Calculate gratuity percentages, sales tax, discounts, and split restaurant bills among up to 100 people with global tipping guides."
-metaTitle: "Tip Calculator & Bill Splitter — Gratuity & Group Dining"
-metaDescription: "Calculate restaurant tip percentages, split bills with up to 100 people, apply pre- or post-tax gratuity, and check worldwide tipping customs instantly."
+metaTitle: "Tip Calculator & Bill Splitter — 15%, 18% & 20%"
+metaDescription: "Free Tip Calculator & Bill Splitter. Calculate 15%, 18%, or 20% tips in seconds, split group bills up to 100 ways, and learn how to calculate tip fast."
 metaKeywords: "tip calculator, bill splitter, split bill, restaurant tip, gratuity calculator, calculate tip, tip splitting, international tipping, dining calculator"
 features:
   - "Instant live calculations for tip amounts, totals, and split portions as you type"
@@ -132,6 +132,23 @@ faqs:
   - question: "How do I print the tip breakdown?"
     answer: "Click the 'Print PDF' button on the results dashboard. This will trigger your browser's print dialog, allowing you to print a clean paper receipt or save it as a PDF file."
 ---
+
+## How to Calculate a Tip Fast (15%, 18% & 20% Quick Reference)
+
+To calculate a tip in your head in under 5 seconds, start by moving the decimal point one place to the left to get **10%**:
+- **10% tip:** Move the decimal left 1 digit ($50.00 → **$5.00**).
+- **15% tip:** Take 10% and add half of it ($5.00 + $2.50 = **$7.50**).
+- **18% tip:** Multiply the subtotal by `0.18` ($50.00 × 0.18 = **$9.00**).
+- **20% tip:** Double the 10% amount ($5.00 × 2 = **$10.00**).
+
+| Bill Subtotal | 15% Tip (Total) | 18% Tip (Total) | 20% Tip (Total) | 25% Tip (Total) |
+| :--- | :--- | :--- | :--- | :--- |
+| **$20** | $3.00 ($23.00) | $3.60 ($23.60) | $4.00 ($24.00) | $5.00 ($25.00) |
+| **$35** | $5.25 ($40.25) | $6.30 ($41.30) | $7.00 ($42.00) | $8.75 ($43.75) |
+| **$50** | $7.50 ($57.50) | $9.00 ($59.00) | $10.00 ($60.00) | $12.50 ($62.50) |
+| **$75** | $11.25 ($86.25) | $13.50 ($88.50) | $15.00 ($90.00) | $18.75 ($93.75) |
+| **$100** | $15.00 ($115.00) | $18.00 ($118.00) | $20.00 ($120.00) | $25.00 ($125.00) |
+| **$150** | $22.50 ($172.50) | $27.00 ($177.00) | $30.00 ($180.00) | $37.50 ($187.50) |
 
 ## Tip Calculator Guide: Everything You Need to Know About Tipping and Bill Splitting
 

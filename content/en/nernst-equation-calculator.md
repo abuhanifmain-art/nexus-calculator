@@ -1,8 +1,8 @@
 ---
 title: "Nernst Equation Calculator | Cell & Electrode Potential Solver"
 description: "Free online Nernst Equation Calculator. Instantly calculate non-standard cell potential E, standard potential E°, reaction quotient Q, Gibbs free energy ΔG, and equilibrium constant K."
-metaTitle: "Nernst Equation Calculator | Cell & Electrode Potential Solver"
-metaDescription: "Free online Nernst Equation Calculator. Instantly calculate non-standard cell potential E, standard potential E°, reaction quotient Q, Gibbs free energy ΔG, and equilibrium constant K."
+metaTitle: "Nernst Equation Calculator — Cell Potential E"
+metaDescription: "Free Nernst Equation Calculator. Solve non-standard cell potential E, standard E°, reaction quotient Q, Gibbs free energy ΔG & equilibrium constant K fast."
 metaKeywords: "nernst equation calculator, cell potential calculator, electrode potential calculator, q calculator, gibbs free energy electrochemistry, concentration cell calculator"
 features:
   - "Interactive Cockpit featuring Simple and Advanced Mode toggle"

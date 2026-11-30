@@ -1,6 +1,6 @@
 ---
-metaTitle: "Free AI Image Upscaler | Enlarge Images to 4K Online"
-metaDescription: "Upscale and enhance low-resolution images up to 4x using advanced AI algorithms. 100% free, private, and processes directly in your browser."
+metaTitle: "Free AI Image Upscaler — Enlarge Photos to 4K"
+metaDescription: "Upscale and enhance low-resolution photos up to 4x free online. Private browser-based AI image upscaler sharpens details and removes blur with no upload."
 metaKeywords: "ai image upscaler, upscale image free, enlarge photo without losing quality, ai image enhancer, unblur image, increase image resolution"
 title: "AI Image Upscaler & Enhancer"
 shortDescription: "Breathe new life into low-resolution photos and AI-generated art. Enlarge your images up to 4x while simultaneously increasing sharpness and reducing noise."

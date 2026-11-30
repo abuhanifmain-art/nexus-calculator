@@ -1,8 +1,8 @@
 ---
 title: "Ka Calculator | Acid Dissociation Constant & ICE Table Solver"
 description: "Free online Ka Calculator. Instantly calculate acid dissociation constant Ka, pKa, hydrogen ion concentration [H+], pH, equilibrium concentrations, percent ionization, and ICE tables."
-metaTitle: "Ka Calculator | Acid Dissociation Constant & ICE Table Solver"
-metaDescription: "Free online Ka Calculator. Instantly calculate acid dissociation constant Ka, pKa, hydrogen ion concentration [H+], pH, equilibrium concentrations, percent ionization, and ICE tables."
+metaTitle: "Ka Calculator — Acid Dissociation & ICE Table"
+metaDescription: "Free Ka Calculator for weak acids. Compute acid dissociation constant Ka, pKa, pH, [H+], percent ionization, and step-by-step ICE tables with 5% rule check."
 metaKeywords: "ka calculator, acid dissociation constant calculator, calculate ka, ka to pka calculator, pka to ka calculator, weak acid equilibrium calculator, percent ionization calculator, ice table calculator"
 features:
   - "Interactive Cockpit featuring Simple and Advanced Mode toggle"

@@ -1,8 +1,8 @@
 ---
-metaTitle: "Scan to PDF Online: Camera Document Scanner in Browser"
-metaDescription: "Turn your phone camera or webcam into a private document scanner. Capture paper pages, enhance B&W text contrast, reorder scans, and save as PDF."
-metaKeywords: "scan to pdf, online document scanner, camera to pdf, mobile pdf scanner, paper to pdf, receipt scanner, webcam document scanner, black and white scan filter, browser pdf scanner"
-title: "Scan to PDF"
+metaTitle: "Online Document Scanner — Scan to PDF Free"
+metaDescription: "Free Online Document Scanner in your browser. Use your phone camera or webcam to scan paper pages, apply crisp B&W filters, reorder, and export PDF locally."
+metaKeywords: "online document scanner, scan to pdf, camera to pdf, mobile pdf scanner, paper to pdf, receipt scanner, webcam document scanner, black and white scan filter, browser pdf scanner"
+title: "Online Document Scanner — Scan to PDF"
 shortDescription: "Turn your smartphone rear camera or desktop webcam into a zero-upload document scanner with real-time luminance enhancement, B&W contrast filtering, page rotation, and multi-page PDF compilation."
 faqs:
   - question: "Why does the browser ask for camera permission, and is video streamed anywhere?"

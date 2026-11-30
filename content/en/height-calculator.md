@@ -1,8 +1,8 @@
 ---
 title: "Height Calculator & Converter"
 description: "Free online Height Calculator & Converter. Instantly convert cm to feet and inches, compare height percentiles, and predict child adult height."
-metaTitle: "Height Calculator — Convert cm to Feet & Inches + Growth"
-metaDescription: "Free online Height Calculator & Converter. Instantly convert cm to feet and inches, compare global height averages, and predict child growth percentiles."
+metaTitle: "Height Calculator — Convert cm to Feet & Inches"
+metaDescription: "Free online Height Calculator & Converter. Convert cm to feet and inches, compare height percentiles visually, and predict child adult height accurately."
 metaKeywords: "height calculator, feet to cm, cm to feet and inches, height converter, height comparison, child height predictor"
 faqs:
   - question: "How do I calculate my height in feet and inches from cm?"

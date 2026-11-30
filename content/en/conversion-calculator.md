@@ -1,8 +1,8 @@
 ---
 title: "Unit Converter & Conversion Calculator"
 description: "Free online Unit Converter & Conversion Calculator. Instantly convert length, weight, volume, temperature, area, and speed between Metric (SI) and Imperial units."
-metaTitle: "Unit Converter & Conversion Calculator — Metric & Imperial"
-metaDescription: "Free online Unit Converter & Conversion Calculator. Instantly convert length, weight, volume, temperature, area, and speed between Metric (SI) and Imperial."
+metaTitle: "Unit Converter — 150+ Length, Weight & Temp Units"
+metaDescription: "Free online Unit Converter & Conversion Calculator. Convert 150+ Metric & Imperial units for length, weight, area, volume, speed & temperature instantly."
 metaKeywords: "unit converter, unit conversion, conversion calculator, metric to imperial converter, measurement converter, length converter, weight converter, volume converter, temperature converter"
 faqs:
   - question: "How do I convert inches to centimeters?"

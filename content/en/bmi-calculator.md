@@ -1,8 +1,8 @@
 ---
 title: "BMI Calculator"
 description: "Calculate your Body Mass Index (BMI) instantly. Find your ideal weight range and WHO category using metric (kg/cm) or imperial (lbs/ft) units."
-metaTitle: "BMI Calculator — Body Mass Index & Healthy Weight Range"
-metaDescription: "Calculate your Body Mass Index (BMI) instantly for men and women. Check WHO weight categories, ideal weight range, and metric or imperial BMI charts."
+metaTitle: "BMI Calculator — Men, Women & Kids Weight Chart"
+metaDescription: "Calculate your Body Mass Index (BMI) instantly for men, women & kids. Check WHO categories, healthy weight range, and Metric or Imperial BMI charts free."
 metaKeywords: "bmi calculator, body mass index calculator, calculate bmi, bmi chart, bmi formula, ideal weight, normal bmi, overweight, obese, healthy weight range, how to calculate bmi, bmi for men and women"
 ---
 

@@ -1,6 +1,6 @@
 ---
-metaTitle: "Convert Image to SVG | Raster to Vector Converter Online"
-metaDescription: "Convert PNG, JPG, and WEBP to SVG online. Our free raster to vector converter uses K-Means color quantization to create scalable, clean SVG paths."
+metaTitle: "Convert Image to SVG Free — PNG & JPG Vector"
+metaDescription: "Convert PNG, JPG & WEBP images to scalable SVG vectors free online. Fast client-side raster-to-vector converter with K-Means quantization & path tuning."
 metaKeywords: "convert to svg, image to svg, convert jpg logo to vector svg, raster to vector converter online, create svg paths from png, vectorize image free, convert webp to svg"
 title: "Convert to SVG"
 shortDescription: "Convert PNG, JPG, JPEG, WEBP, and BMP images into scalable, clean SVG vector graphics locally in your browser. Optimize paths and simplify curves."
