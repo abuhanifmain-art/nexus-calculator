@@ -495,6 +495,13 @@ export default async function ToolPage({ params }: { params: Promise<{ locale: s
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 pt-8">
           <div className="lg:col-span-2 space-y-12">
+            {/* High-Viewability Horizontal Ad (Safely separated below interactive tool workspace) */}
+            <div className="w-full flex justify-center print:hidden">
+              <div className="w-full max-w-[728px]">
+                <AdSenseContainer slot="tools_content_middle" />
+              </div>
+            </div>
+
             {/* Companion Guide Callout */}
             {localizedGuide && guideSlug && (
               <aside aria-label="Technical Guide" className="p-6 md:p-8 bg-gradient-to-br from-emerald-50/40 via-white to-slate-50 dark:from-[#518231]/10 dark:via-slate-900 dark:to-slate-900/60 rounded-2xl border border-[#518231]/25 dark:border-[#518231]/35 shadow-sm relative overflow-hidden group">
@@ -582,13 +589,6 @@ export default async function ToolPage({ params }: { params: Promise<{ locale: s
                 {renderMarkdownMath(pageLongDesc)}
               </ReactMarkdown>
             </section>
-
-            {/* In-Article Horizontal Ad (Non-intrusive) */}
-            <div className="w-full flex justify-center py-4">
-              <div className="w-full max-w-[728px]">
-                <AdSenseContainer slot="tools_content_middle" style={{ minHeight: '90px' }} />
-              </div>
-            </div>
 
             {/* How To Use */}
             {pageHowToSteps.length > 0 && (

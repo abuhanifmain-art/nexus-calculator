@@ -731,7 +731,7 @@ export default async function GuideArticlePage({
           RIGHT COLUMN — Sticky Table of Contents & Sidebar Ad
           Hidden on < xl screens; visible xl+
       ══════════════════════════════════════════════════════════════ */}
-      <aside className="hidden xl:block w-56 shrink-0 space-y-8">
+      <aside className="hidden xl:block w-[300px] shrink-0 space-y-8">
         <GuidesTableOfContents headings={headings} />
         <div className="sticky top-24 pt-4 print:hidden">
           <AdSenseContainer slot="guide_sidebar" />

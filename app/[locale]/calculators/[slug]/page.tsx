@@ -1079,11 +1079,6 @@ export default async function CalculatorPage({ params }: { params: Promise<{ slu
             </aside>
           )}
 
-          {/* Ad Placement below calculator (Main Content) */}
-          <div className="my-10 w-full print:hidden">
-            <AdSenseContainer slot="calculator_content_bottom" style={{ minHeight: '90px' }} format="auto" />
-          </div>
-
           {seoContent && (
             <article className="mt-12 bg-white dark:bg-slate-900 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-800 p-6 md:p-10 prose prose-slate dark:prose-invert max-w-none lg:prose-lg prose-headings:font-bold prose-headings:tracking-tight prose-a:text-[#518231] prose-img:rounded-xl">
               <ReactMarkdown
@@ -1153,6 +1148,11 @@ export default async function CalculatorPage({ params }: { params: Promise<{ slu
           {calc.slug === 'probability-calculator' && (
             <ProbabilitySeoContent />
           )}
+
+          {/* Ad Placement below in-depth guide (Separated from top ad for clean UX & policy compliance) */}
+          <div className="my-10 w-full print:hidden">
+            <AdSenseContainer slot="calculator_content_bottom" format="auto" />
+          </div>
 
           {/* FAQ Section — Animated Accordion */}
           <div className="mt-12 bg-white dark:bg-slate-900 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-800 p-6 md:p-10">

@@ -26,10 +26,6 @@ const BackToTop = dynamic(
   () => import('./BackToTop').then((m) => m.BackToTop),
   { ssr: false, loading: () => null }
 );
-const CookieBanner = dynamic(
-  () => import('./CookieBanner').then((m) => m.CookieBanner),
-  { ssr: false, loading: () => null }
-);
 
 export function ClientShell() {
   useEffect(() => {
@@ -55,7 +51,6 @@ export function ClientShell() {
       <CommandPalette />
       <InstallPrompt />
       <BackToTop />
-      <CookieBanner />
     </>
   );
 }

@@ -165,48 +165,6 @@ export default async function RootLayout({
         <meta name="apple-mobile-web-app-status-bar-style" content="default" />
         <meta name="apple-mobile-web-app-title" content="Nexus" />
         <meta name="google-adsense-account" content={adClientId} />
-        {/* Google Consent Mode v2 Default Initialization (EEA / UK / CH GDPR Compliance) */}
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              (function() {
-                var saved = null;
-                try { saved = localStorage.getItem('nexus_cookie_consent'); } catch (e) {}
-                var adGranted = saved === 'accepted';
-                var analyticsGranted = saved === 'accepted';
-                var explicitChoice = saved === 'accepted' || saved === 'declined';
-                if (saved && saved.charAt(0) === '{') {
-                  try {
-                    var parsed = JSON.parse(saved);
-                    adGranted = !!parsed.advertising;
-                    analyticsGranted = !!parsed.analytics;
-                    explicitChoice = true;
-                  } catch (e) {}
-                }
-                gtag('consent', 'default', {
-                  'ad_storage': adGranted ? 'granted' : 'denied',
-                  'ad_user_data': adGranted ? 'granted' : 'denied',
-                  'ad_personalization': adGranted ? 'granted' : 'denied',
-                  'analytics_storage': analyticsGranted ? 'granted' : 'denied',
-                  'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH'],
-                  'wait_for_update': 500
-                });
-                gtag('consent', 'default', {
-                  'ad_storage': explicitChoice ? (adGranted ? 'granted' : 'denied') : 'granted',
-                  'ad_user_data': explicitChoice ? (adGranted ? 'granted' : 'denied') : 'granted',
-                  'ad_personalization': explicitChoice ? (adGranted ? 'granted' : 'denied') : 'granted',
-                  'analytics_storage': explicitChoice ? (analyticsGranted ? 'granted' : 'denied') : 'granted'
-                });
-                if (explicitChoice && !adGranted) {
-                  window.adsbygoogle = window.adsbygoogle || [];
-                  window.adsbygoogle.requestNonPersonalizedAds = 1;
-                }
-              })();
-            `,
-          }}
-        />
       </head>
       <body className="font-sans bg-slate-50 text-slate-900 min-h-screen flex flex-col dark:bg-[#090E17] dark:text-slate-100 relative overflow-x-hidden max-w-full">
         {/* Ambient Glassmorphism Background Layers
