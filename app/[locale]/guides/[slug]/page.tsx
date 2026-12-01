@@ -675,7 +675,7 @@ export default async function GuideArticlePage({
         )}
 
         {/* ── In-Content Ad Placement (After In-Depth Guide) ────────────── */}
-        <div className="my-10 w-full print:hidden flex justify-center">
+        <div className="my-10 block w-full print:hidden">
           <AdSenseContainer slot="guide_content_bottom" />
         </div>
 

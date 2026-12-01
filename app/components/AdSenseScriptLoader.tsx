@@ -86,10 +86,10 @@ export function AdSenseScriptLoader({ adClientId }: { adClientId: string }) {
         return;
       }
 
-      // Ensure substantial publisher text content exists in #global-content (>= 1200 chars / ~200+ words)
+      // Ensure substantial publisher text content exists in #global-content (>= 600 chars)
       const mainEl = document.getElementById('global-content');
       const visibleTextLength = (mainEl?.innerText || '').replace(/\s+/g, ' ').trim().length;
-      if (visibleTextLength < 1200) return;
+      if (visibleTextLength < 600) return;
 
       // Avoid duplicate script injection
       const existingScript = document.querySelector(
@@ -102,7 +102,7 @@ export function AdSenseScriptLoader({ adClientId }: { adClientId: string }) {
       script.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adClientId}`;
       script.crossOrigin = 'anonymous';
       document.head.appendChild(script);
-    }, 150);
+    }, 50);
 
     return () => window.clearTimeout(timer);
   }, [adClientId, pathname]);

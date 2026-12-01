@@ -496,10 +496,8 @@ export default async function ToolPage({ params }: { params: Promise<{ locale: s
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 pt-8">
           <div className="lg:col-span-2 space-y-12">
             {/* High-Viewability Horizontal Ad (Safely separated below interactive tool workspace) */}
-            <div className="w-full flex justify-center print:hidden">
-              <div className="w-full max-w-[728px]">
-                <AdSenseContainer slot="tools_content_middle" />
-              </div>
+            <div className="block w-full max-w-[728px] mx-auto print:hidden">
+              <AdSenseContainer slot="tools_content_middle" />
             </div>
 
             {/* Companion Guide Callout */}
