@@ -143,7 +143,7 @@ export function AdSenseContainer({
       className={`adsense-unit-wrapper my-6 block w-full text-center overflow-hidden ${className}`}
       aria-label="Advertisement"
     >
-      <span className="block mb-1.5 text-[10px] font-medium uppercase tracking-widest text-slate-400 dark:text-slate-500 select-none">
+      <span className="adsense-label mb-1.5 text-[10px] font-medium uppercase tracking-widest text-slate-400 dark:text-slate-500 select-none">
         Advertisement
       </span>
       <div className="block w-full" style={{ minHeight, ...(style || {}) }}>

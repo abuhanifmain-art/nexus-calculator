@@ -312,3 +312,14 @@ details[data-animated] > div {
   }
 }
 
+
+/* ── AdSense Unfilled Auto-Collapse & Label Visibility ───── */
+.adsense-unit-wrapper:has(ins.adsbygoogle[data-ad-status="unfilled"]) {
+  display: none !important;
+}
+.adsense-unit-wrapper .adsense-label {
+  display: none;
+}
+.adsense-unit-wrapper:has(ins.adsbygoogle[data-ad-status="filled"]) .adsense-label {
+  display: block;
+}
