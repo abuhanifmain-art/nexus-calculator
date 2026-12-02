@@ -166,7 +166,7 @@ export default async function RootLayout({
         <meta name="apple-mobile-web-app-title" content="Nexus" />
         <meta name="google-adsense-account" content={adClientId} />
       </head>
-      <body className="font-sans bg-slate-50 text-slate-900 min-h-screen flex flex-col dark:bg-[#090E17] dark:text-slate-100 relative overflow-x-hidden max-w-full">
+      <body className="font-sans bg-slate-50 text-slate-900 min-h-screen flex flex-col dark:bg-[#090E17] dark:text-slate-100 relative overflow-x-clip max-w-full">
         {/* Ambient Glassmorphism Background Layers
             will-change + contain:strict isolates them to their own GPU compositor
             layer, preventing full-page repaints on every animation frame. */}

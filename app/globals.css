@@ -14,8 +14,8 @@
 /* ── Smooth scroll ────────────────────────────────────────── */
 html {
   scroll-behavior: smooth;
-  /* Prevent horizontal overflow at root level */
-  overflow-x: hidden;
+  /* Use clip (not hidden) so horizontal overflow is prevented WITHOUT breaking position: sticky */
+  overflow-x: clip;
 }
 
 /* ── Respect user motion preferences (Accessibility + Performance) ── */
@@ -32,8 +32,8 @@ html {
 
 /* ── Global Mobile Fixes ─────────────────────────────────── */
 body {
-  /* Prevent horizontal scroll on all pages */
-  overflow-x: hidden;
+  /* Use clip (not hidden) so sticky sidebar ads and navbar stick reliably during scroll */
+  overflow-x: clip;
   /* Fluid base font size: scales between 14px (tiny phones) → 16px (normal) */
   font-size: clamp(14px, 4vw, 16px);
 }

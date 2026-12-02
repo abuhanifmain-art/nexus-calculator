@@ -1076,18 +1076,7 @@ export default async function CalculatorPage({ params }: { params: Promise<{ slu
                   <ArrowRight className="w-4 h-4 rtl:rotate-180" />
                 </Link>
               </div>
-              {/* Sticky Working-Area Sidebar Display Ad (Desktop only — stays visible while user works in calculator & scrolls) */}
-          <div className="hidden lg:block sticky top-28 self-start w-full pt-2">
-            <AdSenseContainer
-              slot="calculator_sidebar_sticky"
-              format="rectangle"
-              responsive={false}
-              style={{ width: '300px', height: '250px' }}
-              className="my-0"
-            />
-          </div>
-
-        </aside>
+            </aside>
           )}
 
           {seoContent && (
@@ -1202,18 +1191,7 @@ export default async function CalculatorPage({ params }: { params: Promise<{ slu
                   {isFinanceCalc ? guideText.ymylFinanceBody : guideText.ymylHealthBody}
                 </p>
               </div>
-              {/* Sticky Working-Area Sidebar Display Ad (Desktop only — stays visible while user works in calculator & scrolls) */}
-          <div className="hidden lg:block sticky top-28 self-start w-full pt-2">
-            <AdSenseContainer
-              slot="calculator_sidebar_sticky"
-              format="rectangle"
-              responsive={false}
-              style={{ width: '300px', height: '250px' }}
-              className="my-0"
-            />
-          </div>
-
-        </aside>
+            </aside>
           )}
 
           {/* Community Discussions & Real Q&A (Milestone 5.2) */}
