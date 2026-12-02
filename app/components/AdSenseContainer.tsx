@@ -41,7 +41,7 @@ const NAMED_SLOT_MAP: Record<string, ResolvedSlotConfig> = {
   calculator_sidebar_1: {
     numericSlot: process.env.NEXT_PUBLIC_ADSENSE_SLOT_CALC_SIDEBAR || '9674360679',
     minHeight: '250px',
-    defaultFormat: 'vertical',
+    defaultFormat: 'rectangle',
   },
   guide_content_bottom: {
     numericSlot: process.env.NEXT_PUBLIC_ADSENSE_SLOT_GUIDE_BOTTOM || '6034498562',
@@ -53,6 +53,11 @@ const NAMED_SLOT_MAP: Record<string, ResolvedSlotConfig> = {
     minHeight: '250px',
     defaultFormat: 'vertical',
   },
+  tools_content_top: {
+    numericSlot: process.env.NEXT_PUBLIC_ADSENSE_SLOT_TOOLS_TOP || '4202542142',
+    minHeight: '90px',
+    defaultFormat: 'horizontal',
+  },
   tools_content_middle: {
     numericSlot: process.env.NEXT_PUBLIC_ADSENSE_SLOT_TOOLS_MIDDLE || '4202542142',
     minHeight: '100px',
@@ -61,7 +66,7 @@ const NAMED_SLOT_MAP: Record<string, ResolvedSlotConfig> = {
   tools_sidebar: {
     numericSlot: process.env.NEXT_PUBLIC_ADSENSE_SLOT_TOOLS_SIDEBAR || '2677707481',
     minHeight: '250px',
-    defaultFormat: 'vertical',
+    defaultFormat: 'rectangle',
   },
 };
 
@@ -146,18 +151,21 @@ export function AdSenseContainer({
       <span className="adsense-label mb-1.5 text-[10px] font-medium uppercase tracking-widest text-slate-400 dark:text-slate-500 select-none">
         Advertisement
       </span>
-      <div className="block w-full" style={{ minHeight, ...(style || {}) }}>
+      <div className="block w-full" style={{ minHeight }}>
         <ins
           key={`${pathname}-${numericSlot}`}
           ref={adRef}
           className="adsbygoogle"
-          style={{ display: 'block', width: '100%', minHeight, ...(style || {}) }}
+          style={
+            responsive
+              ? { display: 'block', width: '100%', minHeight, ...(style || {}) }
+              : { display: 'inline-block', ...(style || {}) }
+          }
           data-ad-client={clientId}
           data-ad-slot={numericSlot}
-          data-ad-format={resolvedFormat}
+          {...(responsive ? { 'data-ad-format': resolvedFormat, 'data-full-width-responsive': 'true' } : {})}
           {...(layout ? { 'data-ad-layout': layout } : {})}
           {...(layoutKey ? { 'data-ad-layout-key': layoutKey } : {})}
-          data-full-width-responsive={responsive ? 'true' : 'false'}
         />
       </div>
     </aside>

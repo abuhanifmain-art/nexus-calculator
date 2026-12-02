@@ -468,6 +468,16 @@ export default async function ToolPage({ params }: { params: Promise<{ locale: s
           href={currentToolHref}
         />
 
+        {/* Above-the-Fold 728x90 Leaderboard Banner (Desktop/Tablet only — never pushes mobile tool below fold) */}
+        <div className="hidden md:block w-full max-w-[728px] mx-auto print:hidden">
+          <AdSenseContainer
+            slot="tools_content_top"
+            responsive={false}
+            style={{ width: '728px', height: '90px' }}
+            className="my-2"
+          />
+        </div>
+
         {/* Main Tool Interface */}
         <section className="bg-white dark:bg-slate-900 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-800 p-2 sm:p-6 lg:p-8">
           <NextIntlClientProvider
@@ -660,6 +670,17 @@ export default async function ToolPage({ params }: { params: Promise<{ locale: s
           </div>
 
           <div className="space-y-8">
+            {/* High-Viewability Right Sidebar 300x250 Ad (Desktop only) */}
+            <div className="hidden lg:block w-full">
+              <AdSenseContainer
+                slot="tools_sidebar"
+                format="rectangle"
+                responsive={false}
+                style={{ width: '300px', height: '250px' }}
+                className="my-0"
+              />
+            </div>
+
             {/* Features */}
             {pageFeatures.length > 0 && (
               <div className="bg-white dark:bg-slate-900 rounded-2xl p-6 shadow-sm border border-slate-200 dark:border-slate-800">
@@ -766,10 +787,6 @@ export default async function ToolPage({ params }: { params: Promise<{ locale: s
               </div>
             )}
 
-            {/* Ad Placement Sidebar */}
-            <div className="sticky top-24 pt-4">
-              <AdSenseContainer slot="tools_sidebar" />
-            </div>
           </div>
         </div>
 

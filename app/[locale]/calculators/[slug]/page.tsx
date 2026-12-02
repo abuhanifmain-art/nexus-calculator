@@ -1223,6 +1223,17 @@ export default async function CalculatorPage({ params }: { params: Promise<{ slu
             </form>
           </div>
 
+          {/* High-Viewability Above-the-Fold Sidebar Display Ad (Desktop only — Calculator.net standard) */}
+          <div className="hidden lg:block w-full">
+            <AdSenseContainer
+              slot="calculator_sidebar_1"
+              format="rectangle"
+              responsive={false}
+              style={{ width: '300px', height: '250px' }}
+              className="my-0"
+            />
+          </div>
+
           {/* Related Guide in Sidebar */}
           {localizedGuide && guideSlug && (
             <div className="bg-white dark:bg-slate-900 rounded-2xl p-6 shadow-sm border border-[#518231]/25 dark:border-[#518231]/35">
@@ -1312,11 +1323,6 @@ export default async function CalculatorPage({ params }: { params: Promise<{ slu
                 );
               })}
             </ul>
-          </div>
-
-          {/* Ad Placement Sidebar (Sticky) */}
-          <div className="sticky top-24 pt-4">
-            <AdSenseContainer slot="calculator_sidebar_1" />
           </div>
 
         </aside>
