@@ -43,6 +43,11 @@ const NAMED_SLOT_MAP: Record<string, ResolvedSlotConfig> = {
     minHeight: '250px',
     defaultFormat: 'rectangle',
   },
+  calculator_sidebar_sticky: {
+    numericSlot: process.env.NEXT_PUBLIC_ADSENSE_SLOT_CALC_SIDEBAR_STICKY || '9674360679',
+    minHeight: '250px',
+    defaultFormat: 'rectangle',
+  },
   guide_content_bottom: {
     numericSlot: process.env.NEXT_PUBLIC_ADSENSE_SLOT_GUIDE_BOTTOM || '6034498562',
     minHeight: '100px',
@@ -65,6 +70,11 @@ const NAMED_SLOT_MAP: Record<string, ResolvedSlotConfig> = {
   },
   tools_sidebar: {
     numericSlot: process.env.NEXT_PUBLIC_ADSENSE_SLOT_TOOLS_SIDEBAR || '2677707481',
+    minHeight: '250px',
+    defaultFormat: 'rectangle',
+  },
+  tools_sidebar_sticky: {
+    numericSlot: process.env.NEXT_PUBLIC_ADSENSE_SLOT_TOOLS_SIDEBAR_STICKY || '2677707481',
     minHeight: '250px',
     defaultFormat: 'rectangle',
   },
@@ -153,7 +163,7 @@ export function AdSenseContainer({
       </span>
       <div className="block w-full" style={{ minHeight }}>
         <ins
-          key={`${pathname}-${numericSlot}`}
+          key={`${pathname}-${slot || 'raw'}-${numericSlot}`}
           ref={adRef}
           className="adsbygoogle"
           style={

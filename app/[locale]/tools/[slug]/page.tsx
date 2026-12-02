@@ -787,6 +787,16 @@ export default async function ToolPage({ params }: { params: Promise<{ locale: s
               </div>
             )}
 
+            {/* Sticky Working-Area Sidebar Display Ad (Desktop only — stays visible while user scrolls tool docs) */}
+            <div className="hidden lg:block sticky top-28 w-full pt-2">
+              <AdSenseContainer
+                slot="tools_sidebar_sticky"
+                format="rectangle"
+                responsive={false}
+                style={{ width: '300px', height: '250px' }}
+                className="my-0"
+              />
+            </div>
           </div>
         </div>
 
