@@ -1,8 +1,8 @@
 ---
 title: "Debt Consolidation Calculator"
-metaTitle: "Debt Consolidation Calculator: Streamline Your Finances"
-description: "Your primary tool for exploring one of the most effective strategies to escape the crushing weight of multiple high-interest debts."
-metaDescription: "Your primary tool for exploring one of the most effective strategies to escape the crushing weight of multiple high-interest debts."
+metaTitle: "Debt Consolidation Calculator — Monthly Savings & APR"
+description: "Compare current credit cards and loans against one consolidation loan. Calculate your lower monthly payment, new payoff date, and total interest savings."
+metaDescription: "Compare current credit cards and loans against one consolidation loan. Calculate your lower monthly payment, new payoff date, and total interest savings."
 faqs:
   - question: "Does debt consolidation erase my debt?"
     answer: "No. Debt consolidation does not erase or forgive your debt; it simply moves it. You are taking out a new loan to pay off your old lenders. You still owe the exact same amount of principal, but hopefully at a much lower interest rate and with a single monthly payment."

@@ -1,8 +1,8 @@
 ---
 title: "Auto Loan Calculator"
-metaTitle: "Auto Loan Calculator | Estimate Your Monthly Car Payment"
-metaDescription: "Calculate your estimated monthly car payment, total interest, and total cost of an auto loan. Adjust vehicle price, down payment, and interest rates to find the best deal."
-metaKeywords: "auto loan calculator, car payment calculator, calculate car loan, auto finance calculator, monthly car payment, vehicle loan calculator, car financing"
+metaTitle: "Auto Loan & Car Payment Calculator — Monthly Payment & APR"
+metaDescription: "Calculate monthly car payments, total interest, and loan amortization instantly. Compare 36–72 month auto loan terms with down payment, trade-in, and APR."
+metaKeywords: "auto loan calculator, car payment calculator, calculate car payment, auto finance calculator, monthly car payment, vehicle loan calculator, car loan payment estimator"
 faqs:
   - question: "Does a longer loan term lower my car payment?"
     answer: "Yes, spreading a loan over 72 or 84 months will lower your monthly payment. However, it will drastically increase the total amount of interest you pay over the life of the loan. Furthermore, cars depreciate quickly, so long loan terms increase the risk of being 'underwater' (owing more than the car is worth)."
@@ -32,7 +32,18 @@ In an amortizing loan, your monthly payment remains exactly the same every month
 1. **Early in the loan:** The bank charges interest based on the total outstanding balance. Because the balance is highest at the beginning, a massive portion of your early monthly payments goes entirely toward interest. Very little goes toward paying off the actual car.
 2. **Late in the loan:** As the principal balance finally starts to shrink, the interest charges drop. By the end of the loan, almost your entire monthly payment is going toward the principal.
 
-Our calculator runs this complex amortization formula instantly, telling you the exact **Total Interest** you will pay if you carry the loan to the end of its term.
+Our calculator runs this complex amortization formula instantly, telling you the exact **Total Interest** you will pay if you carry the loan to the end of its term. Want a month-by-month principal vs. interest breakdown with extra-payment savings? Open our [Amortization Calculator](/en/calculators/amortization-calculator), or compare high-APR balances with our [Debt Consolidation Calculator](/en/calculators/debt-consolidation-calculator).
+
+## Monthly Car Payment Reference Table (6.5% APR)
+
+Use this benchmark table to compare how loan amount and term length affect both your **monthly car payment** and **total interest paid** (assuming a standard 6.5% APR after down payment and trade-in):
+
+| Amount Financed | 48 Months (Monthly / Total Interest) | 60 Months (Monthly / Total Interest) | 72 Months (Monthly / Total Interest) |
+| :--- | :--- | :--- | :--- |
+| **$20,000** | $474.30 / $2,766 | $391.32 / $3,479 | $336.20 / $4,206 |
+| **$30,000** | $711.45 / $4,150 | $586.98 / $5,219 | $504.30 / $6,309 |
+| **$40,000** | $948.60 / $5,533 | $782.65 / $6,959 | $672.40 / $8,413 |
+| **$50,000** | $1,185.75 / $6,916 | $978.31 / $8,698 | $840.50 / $10,516 |
 
 ## The Danger of the "Monthly Payment" Trap
 

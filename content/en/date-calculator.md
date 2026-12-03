@@ -1,8 +1,8 @@
 ---
 title: "Date Calculator"
-metaTitle: "Date Calculator: Master the Mathematics of Time"
-description: "The ultimate utility for navigating the complexities of the Gregorian calendar. Time is a relentless, linear progression, but human scheduling is incredibly."
-metaDescription: "The ultimate utility for navigating the complexities of the Gregorian calendar. Time is a relentless, linear progression, but human scheduling is incredibly."
+metaTitle: "Date Calculator — Days Between Dates, Add or Subtract Days"
+description: "Calculate exact days, weeks, months, and years between two dates, or add and subtract calendar days from any date. Accounts for leap years automatically."
+metaDescription: "Calculate exact days, weeks, months, and years between two dates, or add and subtract calendar days from any date. Accounts for leap years automatically."
 faqs:
   - question: "Does the calculator account for leap years?"
     answer: "Yes. The calculator uses advanced algorithms to correctly identify leap years (including the 100-year and 400-year exception rules) to ensure the total raw day count is perfectly accurate across decades."

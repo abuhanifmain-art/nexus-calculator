@@ -1,8 +1,8 @@
 ---
 title: "VAT Calculator"
-description: "Instantly add VAT to a net price or extract the VAT amount from a gross price. Master European and global tax mathematics for both consumers and businesses."
-metaTitle: "VAT Calculator | Add or Remove Value-Added Tax"
-metaDescription: "Free online VAT calculator. Quickly calculate Gross prices by adding VAT, or reverse-engineer Net prices by removing VAT. Perfect for EU/UK businesses and tourists."
+description: "Free UK & EU VAT calculator. Add VAT to net prices or use the reverse VAT formula to remove 20% (or custom) VAT from gross amounts with instant breakdown."
+metaTitle: "VAT & Reverse VAT Calculator — Add or Remove 20% VAT"
+metaDescription: "Free UK & EU VAT calculator. Add VAT to net prices or use the reverse VAT formula to remove 20% (or custom) VAT from gross amounts with instant breakdown."
 metaKeywords: "VAT calculator, value added tax, add VAT, remove VAT, calculate gross price, reverse VAT calculator, UK VAT rate, EU tax calculator, business tax math"
 faqs:
   - question: "What is the difference between VAT and US Sales Tax?"

@@ -1,8 +1,8 @@
 ---
 title: "Calculadora de Conversiones"
-metaTitle: "Calculadora de Conversiones | Sistema Métrico e Imperial"
-description: "Convierte con exactitud unidades de longitud, masa, volumen y temperatura entre el Sistema Internacional (SI) y el sistema anglosajón o estadounidense."
-metaDescription: "Convierte al instante longitud, peso, volumen y temperatura entre el sistema métrico SI y el imperial usando factores de equivalencia exactos."
+metaTitle: "Conversor de Unidades y Calculadora de Conversiones Gratis"
+description: "Convierte al instante longitud, peso, volumen, temperatura y área entre el sistema métrico SI y el imperial (cm a pulgadas, kg a lb, litros a galones)."
+metaDescription: "Convierte al instante longitud, peso, volumen, temperatura y área entre el sistema métrico SI y el imperial (cm a pulgadas, kg a lb, litros a galones)."
 metaKeywords: "calculadora de conversiones, conversor de unidades, sistema métrico si, sistema imperial, pulgadas a centímetros, kilogramos a libras, galones a litros, celsius a fahrenheit"
 faqs:
   - question: "¿Por qué una pulgada equivale exactamente a 2,54 centímetros sin decimales adicionales?"

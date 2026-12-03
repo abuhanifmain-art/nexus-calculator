@@ -1,8 +1,8 @@
 ---
 title: "Amortization Calculator"
-metaTitle: "Amortization Calculator: Master Your Loan Repayment Schedule"
-description: "A powerful financial tool designed to demystify your loan repayment process. Whether you are taking out a mortgage, an auto loan, a personal loan, or a."
-metaDescription: "A powerful financial tool designed to demystify your loan repayment process. Whether you are taking out a mortgage, an auto loan, a personal loan, or a."
+metaTitle: "Amortization Calculator — Monthly Schedule & Extra Payments"
+description: "Generate a monthly and yearly loan amortization schedule for mortgages, auto, or personal loans. See principal vs. interest and extra payment payoff savings."
+metaDescription: "Generate a monthly and yearly loan amortization schedule for mortgages, auto, or personal loans. See principal vs. interest and extra payment payoff savings."
 faqs:
   - question: "What does amortization mean?"
     answer: "Amortization is the process of paying off a debt over time in regular, equal installments. A portion of each payment goes toward the loan principal, and a portion goes toward interest. Early in the loan, most of the payment goes toward interest, while later payments apply more heavily to the principal."

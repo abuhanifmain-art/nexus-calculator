@@ -1,6 +1,8 @@
 ---
 title: "Liters to Gallons Converter: US & UK Formulas, Chart"
-description: "Convert liters to US and UK imperial gallons with exact SI divisors 3.785411784 and 4.54609. Includes fuel tank and aquarium examples, chart, and common traps."
+metaTitle: "Liters to Gallons Converter (L to US & UK Gal) + Chart"
+description: "Convert liters to US liquid gallons (÷ 3.78541) and UK imperial gallons (÷ 4.54609) instantly. Includes 1–1000 L quick table for fuel tanks & aquariums."
+metaDescription: "Convert liters to US liquid gallons (÷ 3.78541) and UK imperial gallons (÷ 4.54609) instantly. Includes 1–1000 L quick table for fuel tanks & aquariums."
 faqs:
   - question: "What is the exact formula to convert liters to US gallons?"
     answer: "Divide the volume in liters by 3.785411784 (US gal = L ÷ 3.785411784). One liter equals approximately 0.264172 US liquid gallons."
@@ -58,15 +60,25 @@ Use the table below to compare US liquid gallons and UK imperial gallons across 
 | Liters (`L`) | US Liquid Gallons (`US gal`) | UK Imperial Gallons (`UK gal`) | Practical Context |
 | --- | --- | --- | --- |
 | `1 L` | `0.2642 US gal` | `0.2200 UK gal` | Standard water or beverage bottle |
+| `3 L` | `0.7925 US gal` | `0.6599 UK gal` | Large pitcher / small engine coolant jug |
 | `4 L` | `1.0567 US gal` | `0.8799 UK gal` | Common metric motor oil or detergent jug |
 | `5 L` | `1.3209 US gal` | `1.0998 UK gal` | Small portable fuel can (jerrycan) |
+| `8 L` | `2.1134 US gal` | `1.7598 UK gal` | Household watering can / small storage container |
 | `10 L` | `2.6417 US gal` | `2.1997 UK gal` | Household mop bucket / nano aquarium |
+| `12 L` | `3.1701 US gal` | `2.6396 UK gal` | Small outboard boat tank / desktop aquarium |
+| `15 L` | `3.9626 US gal` | `3.2995 UK gal` | Portable camping water container |
 | `20 L` | `5.2834 US gal` | `4.3994 UK gal` | Full-size 20L jerrycan / 5-gal bucket equivalent |
+| `24 L` | `6.3401 US gal` | `5.2793 UK gal` | Standard marine portable fuel tank |
+| `36 L` | `9.5102 US gal` | `7.9189 UK gal` | Compact city car fuel tank / 10-gal aquarium |
 | `40 L` | `10.5669 US gal` | `8.7988 UK gal` | Subcompact car fuel tank |
 | `50 L` | `13.2086 US gal` | `10.9985 UK gal` | Typical mid-size sedan fuel tank |
 | `60 L` | `15.8503 US gal` | `13.1982 UK gal` | Crossover SUV fuel tank |
+| `75 L` | `19.8129 US gal` | `16.4977 UK gal` | Full-size SUV / 20-gallon aquarium |
 | `100 L` | `26.4172 US gal` | `21.9969 UK gal` | Large residential water heater / medium aquarium |
+| `150 L` | `39.6258 US gal` | `32.9954 UK gal` | Commercial sprayer tank / 40-gal breeder tank |
 | `200 L` | `52.8344 US gal` | `43.9938 UK gal` | Standard industrial drum / large reef tank |
+| `500 L` | `132.0860 US gal` | `109.9846 UK gal` | Rainwater harvesting tank / agricultural tote |
+| `1,000 L` | `264.1721 US gal` | `219.9692 UK gal` | Standard 1 m³ IBC industrial bulk container |
 
 ## Industry Use Cases, Regional Pitfalls, and Common Mistakes
 

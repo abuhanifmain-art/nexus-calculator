@@ -1,8 +1,8 @@
 ---
 title: "Grade Calculator"
-metaTitle: "Grade Calculator: Take Control of Your Final Average"
-description: "An essential academic utility designed to eliminate the anxiety of \"the unknown\" before finals week."
-metaDescription: "An essential academic utility designed to eliminate the anxiety of \"the unknown\" before finals week."
+metaTitle: "Weighted Grade Calculator — Final Exam & Course Average"
+description: "Calculate your weighted course grade and find the exact score needed on your final exam to reach your target letter grade. Supports points & percentages."
+metaDescription: "Calculate your weighted course grade and find the exact score needed on your final exam to reach your target letter grade. Supports points & percentages."
 faqs:
   - question: "How does a weighted grading system work?"
     answer: "In a weighted system, assignments are grouped into categories (e.g., Homework, Exams). Each category is assigned a percentage of your total grade. Therefore, a 100% on a homework assignment is mathematically worth much less than a 100% on a heavily weighted final exam."

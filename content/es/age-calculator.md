@@ -1,8 +1,8 @@
 ---
 title: "Calculadora de Edad"
-description: "Calcula tu edad exacta en años, meses, semanas, días e incluso segundos. Utiliza nuestra calculadora de edad cronológica precisa en línea de forma gratuita."
-metaTitle: "Calculadora de Edad | Calculadora Cronológica Precisa en Línea"
-metaDescription: "Calcula tu edad exacta con nuestra Calculadora de Edad en línea gratuita. Descubre tu edad en años, meses, semanas, días y horas al instante al ingresar tu fecha de nacimiento."
+description: "Calcula tu edad cronológica exacta desde tu fecha de nacimiento en años, meses, semanas, días y horas, más cuenta regresiva a tu próximo cumpleaños. Gratis."
+metaTitle: "Calculadora de Edad Exacta — Años, Meses, Días y Horas"
+metaDescription: "Calcula tu edad cronológica exacta desde tu fecha de nacimiento en años, meses, semanas, días y horas, más cuenta regresiva a tu próximo cumpleaños. Gratis."
 metaKeywords: "calculadora de edad, calcular edad por fecha de nacimiento, calculadora de edad exacta, calculadora de edad cronológica, diferencia de edad, cuantos años tengo, calculadora de fechas"
 ---
 
