@@ -175,12 +175,11 @@ export function EmbedCalculatorModal({
   const canonicalPageUrl =
     canonicalUrl ||
     `${baseUrl}/${locale}/${isTool ? "tools" : "calculators"}/${slug}`;
-  const embedUrl = isTool
-    ? `${canonicalPageUrl}${queryStr}`
-    : `${baseUrl}/${locale}/embed/calculators/${slug}${queryStr}`;
-  const previewUrl = isTool
-    ? `${canonicalPageUrl.replace(baseUrl, "")}${queryStr}`
+  const embedPath = isTool
+    ? `/${locale}/embed/tools/${slug}${queryStr}`
     : `/${locale}/embed/calculators/${slug}${queryStr}`;
+  const embedUrl = `${baseUrl}${embedPath}`;
+  const previewUrl = embedPath;
 
   const safeTitle = title.replace(/"/g, "&quot;");
   const embedSnippet = `<iframe src="${embedUrl}" width="100%" height="${height}" loading="lazy" frameborder="0" style="border:1px solid #e2e8f0;border-radius:12px;box-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1);" title="${safeTitle}"></iframe>

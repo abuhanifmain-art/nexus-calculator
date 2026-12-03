@@ -16,6 +16,7 @@ export interface EmbedWidgetCardItem {
   categoryKey: "finance" | "health" | "electrical" | "science";
   canonicalUrl: string;
   formula?: string;
+  isTool?: boolean;
 }
 
 interface EmbedGalleryClientProps {
@@ -124,7 +125,8 @@ export function EmbedGalleryClient({ locale, items }: EmbedGalleryClientProps) {
   }, [items, selectedCat, query]);
 
   const handleQuickCopy = async (item: EmbedWidgetCardItem) => {
-    const embedUrl = `https://www.nexuscalculator.net/${locale}/embed/calculators/${item.slug}`;
+    const embedSection = item.isTool ? "tools" : "calculators";
+    const embedUrl = `https://www.nexuscalculator.net/${locale}/embed/${embedSection}/${item.slug}`;
     const safeTitle = item.title.replace(/"/g, "&quot;");
     const snippet = `<iframe src="${embedUrl}" width="100%" height="650" loading="lazy" frameborder="0" style="border:1px solid #e2e8f0;border-radius:12px;box-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1);" title="${safeTitle}"></iframe>\n<p style="font-size:11px;color:#64748b;margin-top:6px;text-align:right;">${t.poweredBy} <a href="${item.canonicalUrl}" target="_blank" rel="noopener" style="color:#518231;font-weight:600;text-decoration:underline;">${item.title} — NexusCalculator</a></p>`;
     try {
@@ -257,6 +259,7 @@ export function EmbedGalleryClient({ locale, items }: EmbedGalleryClientProps) {
           title={activeModal.title}
           locale={locale}
           canonicalUrl={activeModal.canonicalUrl}
+          isTool={Boolean(activeModal.isTool)}
         />
       )}
     </div>

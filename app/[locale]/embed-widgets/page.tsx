@@ -4,8 +4,9 @@ import { setRequestLocale } from "next-intl/server";
 import { Code2, ShieldCheck, Zap, Layers } from "lucide-react";
 import { Link, routing } from "@/i18n/routing";
 import { getCalculatorBySlug } from "@/lib/data/calculators";
+import { getToolConfig } from "@/lib/data/tools";
 import { getFormulaForCalculator } from "@/lib/data/calculatorFormulas";
-import { getLocalizedCalcMeta } from "@/lib/utils/toolLocalization";
+import { getLocalizedCalcMeta, localizeFallbackToolTitle } from "@/lib/utils/toolLocalization";
 import { getCanonicalAndAlternates, getCanonicalUrl, optimizeSerpTitle } from "@/lib/utils/seoUtils";
 import { LocaleSiblingLinks } from "@/app/components/LocaleSiblingLinks";
 import { EmbedGalleryClient, type EmbedWidgetCardItem } from "./EmbedGalleryClient";
@@ -21,10 +22,14 @@ export function generateStaticParams() {
 const FEATURED_EMBED_WIDGETS: Array<{
   slug: string;
   categoryKey: EmbedWidgetCardItem["categoryKey"];
+  isTool?: boolean;
 }> = [
-  // Finance & Real Estate (9)
+  // Finance & Real Estate (12)
   { slug: "mortgage-calculator", categoryKey: "finance" },
+  { slug: "mortgage-calculator-uk", categoryKey: "finance", isTool: true },
   { slug: "auto-loan-calculator", categoryKey: "finance" },
+  { slug: "amortization-calculator", categoryKey: "finance" },
+  { slug: "debt-consolidation-calculator", categoryKey: "finance" },
   { slug: "compound-interest-calculator", categoryKey: "finance" },
   { slug: "loan-calculator", categoryKey: "finance" },
   { slug: "debt-to-income-ratio-calculator", categoryKey: "finance" },
@@ -32,7 +37,8 @@ const FEATURED_EMBED_WIDGETS: Array<{
   { slug: "401k-calculator", categoryKey: "finance" },
   { slug: "salary-calculator", categoryKey: "finance" },
   { slug: "margin-calculator", categoryKey: "finance" },
-  // Health & Fitness (6)
+  // Health & Fitness (7)
+  { slug: "height-calculator", categoryKey: "health" },
   { slug: "bmi-calculator", categoryKey: "health" },
   { slug: "calorie-calculator", categoryKey: "health" },
   { slug: "bmr-calculator", categoryKey: "health" },
@@ -45,7 +51,9 @@ const FEATURED_EMBED_WIDGETS: Array<{
   { slug: "solar-panel-calculator", categoryKey: "electrical" },
   { slug: "voltage-drop-calculator", categoryKey: "electrical" },
   { slug: "battery-runtime-calculator", categoryKey: "electrical" },
-  // Construction, Math & Tech (6)
+  // Construction, Math & Tech (8)
+  { slug: "csv-viewer", categoryKey: "science", isTool: true },
+  { slug: "json-formatter", categoryKey: "science", isTool: true },
   { slug: "concrete-calculator", categoryKey: "science" },
   { slug: "percentage-calculator", categoryKey: "science" },
   { slug: "gpa-calculator", categoryKey: "science" },
@@ -347,6 +355,20 @@ export default async function EmbedWidgetsPage({
   const alternates = getCanonicalAndAlternates("/embed-widgets", locale);
 
   const widgetItems: EmbedWidgetCardItem[] = FEATURED_EMBED_WIDGETS.map((entry) => {
+    if (entry.isTool) {
+      const tool = getToolConfig(entry.slug);
+      if (!tool) return null;
+      const toolTitle =
+        locale !== "en" ? localizeFallbackToolTitle(tool.title, locale) : tool.title;
+      return {
+        slug: tool.slug,
+        title: toolTitle,
+        description: tool.shortDescription,
+        categoryKey: entry.categoryKey,
+        canonicalUrl: getCanonicalUrl("/tools/[slug]", locale, tool.slug),
+        isTool: true,
+      };
+    }
     const calc = getCalculatorBySlug(entry.slug);
     if (!calc) return null;
     const meta = getLocalizedCalcMeta(calc.slug, locale, calc.title, calc.description);
