@@ -468,12 +468,12 @@ export default async function ToolPage({ params }: { params: Promise<{ locale: s
           href={currentToolHref}
         />
 
-        {/* Above-the-Fold 728x90 Leaderboard Banner (Desktop/Tablet only — never pushes mobile tool below fold) */}
+        {/* Above-the-Fold Horizontal Leaderboard Banner (Desktop/Tablet only — responsive horizontal for higher match rate) */}
         <div className="hidden md:block w-full max-w-[728px] mx-auto print:hidden">
           <AdSenseContainer
             slot="tools_content_top"
-            responsive={false}
-            style={{ width: '728px', height: '90px' }}
+            format="horizontal"
+            responsive={true}
             className="my-2"
           />
         </div>
@@ -670,13 +670,12 @@ export default async function ToolPage({ params }: { params: Promise<{ locale: s
           </div>
 
           <div className="space-y-8">
-            {/* High-Viewability Right Sidebar 300x250 Ad (Desktop only) */}
-            <div className="hidden lg:block w-full">
+            {/* High-Viewability Right Sidebar Ad (Desktop only — responsive rectangle unlocks 300x250 + 336x280 + native bids) */}
+            <div className="hidden lg:block w-full max-w-[336px] mx-auto">
               <AdSenseContainer
                 slot="tools_sidebar"
                 format="rectangle"
-                responsive={false}
-                style={{ width: '300px', height: '250px' }}
+                responsive={true}
                 className="my-0"
               />
             </div>

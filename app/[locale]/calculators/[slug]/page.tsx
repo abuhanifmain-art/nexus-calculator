@@ -978,6 +978,11 @@ export default async function CalculatorPage({ params }: { params: Promise<{ slu
             calcSlug={calc.slug}
           />
 
+          {/* High-Viewability Display Ad immediately below calculation results (Mobile & Desktop, cleanly separated from inputs) */}
+          <div className="my-8 w-full print:hidden">
+            <AdSenseContainer slot="calculator_content_top" format="auto" />
+          </div>
+
           {/* Next-Step Workflow Chaining Engine */}
           <NextStepWorkflowCard
             currentTitle={pageTitle}
@@ -1023,11 +1028,6 @@ export default async function CalculatorPage({ params }: { params: Promise<{ slu
               return items;
             })()}
           />
-
-          {/* Ad Placement below calculation results (Non-intrusive, high CTR) */}
-          <div className="my-8 w-full print:hidden">
-            <AdSenseContainer slot="calculator_content_top" />
-          </div>
 
           <CalculatorMath slug={calc.slug} category={calc.category} locale={resolvedParams.locale} />
           {(() => {
@@ -1223,13 +1223,12 @@ export default async function CalculatorPage({ params }: { params: Promise<{ slu
             </form>
           </div>
 
-          {/* High-Viewability Above-the-Fold Sidebar Display Ad (Desktop only — Calculator.net standard) */}
-          <div className="hidden lg:block w-full">
+          {/* High-Viewability Above-the-Fold Sidebar Display Ad (Desktop only — responsive rectangle unlocks 300x250 + 336x280 + native bids) */}
+          <div className="hidden lg:block w-full max-w-[336px] mx-auto">
             <AdSenseContainer
               slot="calculator_sidebar_1"
               format="rectangle"
-              responsive={false}
-              style={{ width: '300px', height: '250px' }}
+              responsive={true}
               className="my-0"
             />
           </div>
