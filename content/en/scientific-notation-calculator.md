@@ -1,7 +1,7 @@
 ---
 title: "Scientific Notation Calculator"
-metaTitle: "Scientific Notation Calculator | Convert & Compute"
-metaDescription: "Instantly convert decimal numbers to scientific notation. Add, subtract, multiply, and divide massive numbers in standard form with our free calculator."
+metaTitle: "Scientific Notation Calculator — Convert & E-Notation Math"
+metaDescription: "Convert decimals to scientific notation & E-notation instantly. Add, subtract, multiply, and divide standard form numbers with step-by-step exponents."
 metaKeywords: "scientific notation calculator, convert decimal to scientific notation, standard form calculator, multiply scientific notation, e notation, large number calculator"
 faqs:
   - question: "What is Scientific Notation?"

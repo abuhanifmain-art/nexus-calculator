@@ -1,8 +1,8 @@
 ---
 title: "Pregnancy Calculator"
-metaTitle: "Pregnancy Calculator"
-description: "The essential biological tracking tool designed to forecast the massive 40-week journey of human gestation."
-metaDescription: "The essential biological tracking tool designed to forecast the massive 40-week journey of human gestation."
+metaTitle: "Pregnancy & Due Date Calculator — Week-by-Week Timeline"
+description: "Calculate your exact pregnancy due date (EDD), current gestational week, conception date, and trimester milestones from LMP, ultrasound, or IVF transfer."
+metaDescription: "Calculate your exact pregnancy due date (EDD), current gestational week, conception date, and trimester milestones from LMP, ultrasound, or IVF transfer."
 faqs:
   - question: "How is a pregnancy due date calculated?"
     answer: "The medical standard uses Naegele's Rule. It calculates the due date by taking the first day of your last menstrual period (LMP), adding 7 days, and then subtracting 3 months (which equates to exactly 280 days or 40 weeks)."

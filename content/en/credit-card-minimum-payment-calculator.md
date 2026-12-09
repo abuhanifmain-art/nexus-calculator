@@ -1,8 +1,8 @@
 ---
 title: "Credit Card Minimum Payment Calculator"
-metaTitle: "Credit Card Minimum Payment Calculator: True Debt Cost"
-description: "Reveal how many years and thousands in interest credit card minimum payments cost, and calculate how much faster extra monthly payments clear your balance."
-metaDescription: "See how long credit card minimum payments take to clear your balance and how much interest adding extra monthly payments saves at 2026 APRs."
+metaTitle: "Credit Card Minimum Payment Calculator — Payoff & Interest"
+description: "Calculate how long credit card minimum payments take to pay off your balance, total interest cost, and how much extra monthly payments save at your APR."
+metaDescription: "Calculate how long credit card minimum payments take to pay off your balance, total interest cost, and how much extra monthly payments save at your APR."
 metaKeywords: "credit card minimum payment calculator, credit card payoff calculator, minimum payment trap, credit card interest calculator, extra payment savings, debt payoff timeline"
 faqs:
   - question: "How do credit card issuers calculate my minimum monthly payment?"
@@ -75,4 +75,4 @@ Notice the stark contrast between Row 1 and Row 4: paying a declining minimum tu
 - **The Grace-Period Loss Trap:** Once you carry even `$1` past your statement due date, most issuers revoke the interest-free grace period on *new* purchases. Every grocery run or utility bill charged to that card begins accruing `24.99%` daily interest immediately from the posting date. Move everyday spending to a debit card or a separate paid-in-full card while paying down a revolving balance.
 - **Credit Utilization and FICO Score Drag:** Amounts owed drive roughly `30%` of a standard FICO score. A `$7,500` balance on a `$10,000` credit limit equals `75%` utilization—a heavy score penalty that also locks you out of lower-APR refinancing options. Crossing below `30%` (`$3,000`) and then `10%` (`$1,000`) produces noticeable score recovery.
 - **Weighing 0% APR Balance Transfers Carefully:** Moving `$7,500` to an 18-month `0%` introductory APR card with a `3%` transfer fee costs `$225` upfront—vastly cheaper than `$3,200+` in interest. However, you must pay `$429.17/month` (`$7,725 / 18`) to clear the entire transfer before the revert APR kicks in, and avoid deferred-interest retail store cards that retroactively charge full interest if `$1` remains unpaid.
-- **Debt Avalanche Across Multiple Cards:** When juggling several cards, set autopay for the minimum on every account and direct 100% of your extra monthly cash toward the card with the highest APR first to minimize total lifetime interest.
+- **Debt Avalanche Across Multiple Cards:** When juggling several cards, set autopay for the minimum on every account and direct 100% of your extra monthly cash toward the card with the highest APR first to minimize total lifetime interest. Want to test rolling multiple 24%+ APR cards into one lower-rate fixed loan? Compare scenarios side by side in our [Debt Consolidation Calculator](/en/calculators/debt-consolidation-calculator) or model a fixed payoff table in our [Amortization Calculator](/en/calculators/amortization-calculator).

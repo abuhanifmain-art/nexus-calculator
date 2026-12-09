@@ -1,6 +1,8 @@
 ---
 title: "MPH to KM/H Converter: Exact Formula, Speed Tables & Road Standards"
-description: "Convert mph to km/h instantly using the exact NIST factor of 1.609344. Includes step-by-step road and wind speed examples, conversion tables, and pitfalls."
+metaTitle: "MPH to KM/H Converter — Exact Speed Formula & Road Table"
+description: "Convert miles per hour (mph) to km/h instantly using the exact 1.609344 factor. Includes highway speed chart, mental math shortcut, and wind speed guide."
+metaDescription: "Convert miles per hour (mph) to km/h instantly using the exact 1.609344 factor. Includes highway speed chart, mental math shortcut, and wind speed guide."
 faqs:
   - question: "What is the exact formula to convert mph to km/h?"
     answer: "Multiply miles per hour by exactly 1.609344 to get kilometers per hour: km/h = mph × 1.609344. Because the international mile is legally defined as 1,609.344 meters, this conversion factor has no rounding error."

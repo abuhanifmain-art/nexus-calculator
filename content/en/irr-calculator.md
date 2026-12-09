@@ -1,8 +1,8 @@
 ---
 title: "IRR Calculator"
-metaTitle: "IRR Calculator | Calculate Internal Rate of Return"
-metaDescription: "Free online IRR calculator to compute the Internal Rate of Return for business investments and cash flows."
-metaKeywords: "irr calculator, internal rate of return calculator, return on investment, financial calculator IRR"
+metaTitle: "IRR Calculator — Internal Rate of Return & NPV Cash Flows"
+metaDescription: "Calculate Internal Rate of Return (IRR), Net Present Value (NPV), and total ROI for multi-year business or real estate cash flows using Newton-Raphson math."
+metaKeywords: "irr calculator, internal rate of return calculator, irr calculator online, npv and irr calculator, real estate irr, return on investment"
 faqs:
   - question: "What is a 'Good' Internal Rate of Return?"
     answer: "There is no universal 'good' IRR because it entirely depends on your cost of capital and the risk profile of the investment. Generally, an investment is considered good if its IRR exceeds your company's hurdle rate or the Weighted Average Cost of Capital (WACC)."
@@ -79,7 +79,7 @@ Internal Rate of Return is the gold standard metric across several industries. Y
 * **Private Equity & Venture Capital:** Institutional investors heavily rely on IRR to evaluate the performance of fund managers and startup portfolios.
 * **Real Estate Syndications:** Commercial real estate deals often have complex cash flow waterfalls. IRR is the preferred method for measuring the return to limited partners (LPs).
 
-While incredibly useful, always remember to pair your IRR analysis with Net Present Value (NPV). A project with a 50% IRR that only returns $1,000 is objectively less valuable than a project with a 15% IRR that returns $1,000,000. Our calculator seamlessly displays both, giving you the complete financial picture.
+While incredibly useful, always remember to pair your IRR analysis with Net Present Value (NPV). A project with a 50% IRR that only returns $1,000 is objectively less valuable than a project with a 15% IRR that returns $1,000,000. Our calculator seamlessly displays both, giving you the complete financial picture. Underwriting a rental property or financed acquisition? Pair this with our [Cap Rate Calculator](/en/calculators/cap-rate-calculator), [Amortization Calculator](/en/calculators/amortization-calculator), or [UK Mortgage Calculator](/en/tools/mortgage-calculator-uk) to check unlevered yield and debt service side by side.
 
 ## Frequently Asked Questions (FAQ)
 

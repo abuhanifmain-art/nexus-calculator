@@ -1,6 +1,8 @@
 ---
 title: "Cap Rate Calculator"
-description: "Calculate real estate capitalization rate, Net Operating Income (NOI), and unlevered rental yield. Compare Class A, B, and C benchmarks plus GRM vs. cap rate."
+metaTitle: "Cap Rate Calculator — Real Estate NOI & Rental Yield"
+description: "Calculate real estate capitalization rate (Cap Rate), Net Operating Income (NOI), and GRM for rental properties. Includes Class A/B/C 2026 benchmarks."
+metaDescription: "Calculate real estate capitalization rate (Cap Rate), Net Operating Income (NOI), and GRM for rental properties. Includes Class A/B/C 2026 benchmarks."
 faqs:
   - question: "What is considered a good cap rate for rental real estate?"
     answer: "A good cap rate depends on asset class, market liquidity, and risk rather than a universal target. Core Class A urban multifamily properties often trade at 4.25% to 5.25%, stabilized suburban Class B assets trade around 5.50% to 6.75%, and higher-risk Class C workforce or value-add properties typically require 7.00% to 8.75%."
@@ -66,4 +68,4 @@ Institutional valuation spreads reflect tenant credit quality, building vintage,
 - **Avoid the Negative Leverage Trap:** When your mortgage interest rate exceeds the property's going-in cap rate (`Cap Rate < Loan Constant`), adding debt reduces your Cash-on-Cash return below the unlevered yield. Only accept negative leverage if verifiable below-market rents or expense cuts lift your stabilized yield above your debt cost within 12–24 months.
 - **Account for Going-In vs. Exit Cap Rate Expansion:** Conservative underwriting assumes your **exit cap rate** at Year 5 or Year 7 expands by **25 to 75 basis points** above your entry cap rate to reflect an aging physical asset and potential interest-rate normalization.
 - **Verify Triple-Net (NNN) vs. Gross Lease Structures:** Never compare a NNN industrial cap rate (where tenants reimburse property taxes, insurance, and common-area maintenance) directly against a modified-gross residential cap rate without adjusting for vacancy risk and landlord structural obligations.
-- **Investment Disclaimer:** Cap rate projections model static Year-1 income snapshots and exclude financing amortization, tax depreciation, closing fees, and capital call risks. Always consult a licensed commercial appraiser, CPA, or real estate counsel before committing capital.
+- **Investment Disclaimer:** Cap rate projections model static Year-1 income snapshots and exclude financing amortization, tax depreciation, closing fees, and capital call risks. To evaluate multi-year levered returns and monthly debt service alongside Year-1 cap rate, run the full cash-flow series in our [IRR Calculator](/en/calculators/irr-calculator), [Mortgage Calculator](/en/calculators/mortgage-calculator), or [Amortization Calculator](/en/calculators/amortization-calculator), and always consult a licensed commercial appraiser, CPA, or real estate counsel before committing capital.

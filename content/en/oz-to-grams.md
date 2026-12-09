@@ -1,6 +1,8 @@
 ---
 title: "Ounces to Grams Converter: Formula, Chart & Troy Guide"
-description: "Convert ounces to grams using the exact NIST factor 28.349523125 g/oz or 31.1035 g for troy ounces. Includes baking, nutrition, postage examples, and chart."
+metaTitle: "Ounces to Grams Converter (oz to g) + Troy Oz & Baking Chart"
+description: "Convert ounces to grams (× 28.3495 g/oz) or troy ounces (× 31.1035 g) instantly. Includes 1–32 oz kitchen scale chart, shipping weights & gold bullion guide."
+metaDescription: "Convert ounces to grams (× 28.3495 g/oz) or troy ounces (× 31.1035 g) instantly. Includes 1–32 oz kitchen scale chart, shipping weights & gold bullion guide."
 faqs:
   - question: "What is the exact formula to convert ounces to grams?"
     answer: "Multiply the mass in avoirdupois ounces by 28.349523125 to get grams (g = oz × 28.349523125). For everyday kitchen and shipping measurements, this is commonly rounded to 28.35 grams per ounce."

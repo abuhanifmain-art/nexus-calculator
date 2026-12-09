@@ -1,6 +1,8 @@
 ---
 title: "Cups to mL Converter: US vs. Metric Cups, Exact Formula & Baking Tables"
-description: "Convert US cups to mL using the exact 236.588 mL NIST standard, with 250 mL metric cup comparisons, worked baking examples, tables, and regional pitfalls."
+metaTitle: "Cups to mL Converter (US & Metric Cups) + Baking Chart"
+description: "Convert US customary cups (236.588 mL) and Metric cups (250 mL) to milliliters instantly. Includes 1/4 to 8 cup baking chart and FDA legal cup guide."
+metaDescription: "Convert US customary cups (236.588 mL) and Metric cups (250 mL) to milliliters instantly. Includes 1/4 to 8 cup baking chart and FDA legal cup guide."
 faqs:
   - question: "How many milliliters are in 1 US cup?"
     answer: "One US customary cup equals 236.5882365 milliliters, commonly rounded to 236.588 mL (or 236.6 mL in home kitchens). Multiply US cups by 236.588 to convert directly to mL."

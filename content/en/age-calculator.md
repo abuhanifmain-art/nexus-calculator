@@ -1,8 +1,8 @@
 ---
 title: "Age Calculator"
-description: "Calculate your exact age in years, months, weeks, days, and even seconds. Use our accurate chronological age calculator online for free."
-metaTitle: "Age Calculator — Exact Years, Months & Days"
-metaDescription: "Calculate your exact age in years, months, weeks, days, and hours from date of birth. Includes next birthday countdown, leap year math & age difference."
+description: "Calculate your exact chronological age from date of birth (DOB) in years, months, weeks, days & hours, plus next birthday countdown and leap year math."
+metaTitle: "Age Calculator by Date of Birth (DOB) — Exact Years & Days"
+metaDescription: "Calculate your exact chronological age from date of birth (DOB) in years, months, weeks, days & hours, plus next birthday countdown and leap year math."
 metaKeywords: "age calculator, calculate age from date of birth, exact age calculator, chronological age calculator, age difference calculator, birthday calculator, how old am i, date of birth calculator, age calculator online"
 ---
 
