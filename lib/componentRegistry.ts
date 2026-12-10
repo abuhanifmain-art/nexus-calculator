@@ -169,7 +169,6 @@ const registry: Record<string, ComponentType<CalcComponentProps>> = {
   'graphing-calculator': dynamic(() => import('@/app/components/GraphingCalculatorView').then(m => ({ default: m.default as ComponentType<CalcComponentProps> }))),
   'fraction-calculator': dynamic(() => import('@/app/components/FractionCalculatorView').then(m => ({ default: m.FractionCalculatorView as ComponentType<CalcComponentProps> }))),
   'percentage-calculator': dynamic(() => import('@/app/components/PercentageCalculatorView').then(m => ({ default: m.PercentageCalculatorView as ComponentType<CalcComponentProps> }))),
-  'random-number-generator': dynamic(() => import('@/app/components/RandomNumberGeneratorView').then(m => ({ default: m.RandomNumberGeneratorView as ComponentType<CalcComponentProps> }))),
   'triangle-calculator': dynamic(() => import('@/app/components/TriangleCalculatorView').then(m => ({ default: m.TriangleCalculatorView as ComponentType<CalcComponentProps> }))),
   'standard-deviation-calculator': dynamic(() => import('@/app/components/StandardDeviationCalculator/StandardDeviationCalculator').then(m => ({ default: m.default as ComponentType<CalcComponentProps> }))),
   'statistics-calculator': dynamic(() => import('@/app/components/StatisticsCalculatorView').then(m => ({ default: m.StatisticsCalculatorView as ComponentType<CalcComponentProps> }))),
@@ -216,7 +215,6 @@ const registry: Record<string, ComponentType<CalcComponentProps>> = {
   'age-calculator': dynamic(() => import('@/app/components/AgeCalculatorView').then(m => ({ default: m.AgeCalculatorView as ComponentType<CalcComponentProps> }))),
   'subnet-calculator': dynamic(() => import('@/app/components/SubnetCalculatorView').then(m => ({ default: m.SubnetCalculatorView as ComponentType<CalcComponentProps> }))),
   'ip-subnet-calculator': dynamic(() => import('@/app/components/IpSubnetCalculatorView').then(m => ({ default: m.IpSubnetCalculatorView as ComponentType<CalcComponentProps> }))),
-  'password-generator': dynamic(() => import('@/app/components/PasswordGeneratorView').then(m => ({ default: m.PasswordGeneratorView as ComponentType<CalcComponentProps> }))),
 
   // ─── Dedicated Single-Intent Unit Converters (20 pairs) ─────
   'cm-to-inches': UnitPairConverter,

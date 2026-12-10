@@ -103,4 +103,4 @@ Au-delà de la datation radiométrique (`¹⁴C` pour le bois et les ossements, 
 3. **Limites statistiques à très faible nombre d'atomes :** la loi exponentielle est une loi macroscopique déterministe. Lorsqu'il ne reste que quelques dizaines de noyaux instables, les fluctuations aléatoires de Poisson dominent la mesure.
 4. **Corrections de calibration au Carbone-14 :** en archéologie, le ratio brut issu de la formule exponentielle fournit un « âge radiocarbone conventionnel » qui doit ensuite être calibré (courbes IntCal) pour compenser les variations historiques du taux de `¹⁴C` atmosphérique et l'effet réservoir marin.
 
-Effectuez vos projections d'activité et de datation directement avec notre [calculatrice de demi-vie](/fr/calculatrices/calculatrice-de-demi-vie).
+Effectuez vos projections d'activité et de datation directement avec notre [calculatrice de demi-vie](/fr/calculatrices/calculateur-de-demi-vie).

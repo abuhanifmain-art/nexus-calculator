@@ -15,16 +15,16 @@ export const dynamicParams = false;
 
 const metaByLocale: Record<string, { title: string; description: string }> = {
   en: {
-    title: 'All Tools & Calculators Directory — 300+ Free Utilities',
-    description: 'The master directory of all free calculators, developer tools, PDF utilities, image editors, and guides on Nexus Calculator.',
+    title: 'All Tools & Calculators Directory — 379+ Free Utilities',
+    description: 'The master directory of all 379+ free calculators, developer tools, PDF utilities, image editors, and guides on Nexus Calculator.',
   },
   es: {
     title: 'Directorio Completo de Calculadoras y Herramientas Gratis',
-    description: 'Explora el directorio maestro con más de 300 calculadoras financieras, científicas, herramientas de desarrollo, PDF e imagen gratuitas.',
+    description: 'Explora el directorio maestro con más de 379 calculadoras financieras, científicas, herramientas de desarrollo, PDF e imagen gratuitas.',
   },
   fr: {
     title: 'Annuaire Complet des Calculatrices et Outils Gratuits',
-    description: 'Parcourez le répertoire complet de plus de 300 calculatrices gratuites, outils développeur, utilitaires PDF, éditeurs d’images et guides.',
+    description: 'Parcourez le répertoire complet de plus de 379 calculatrices gratuites, outils développeur, utilitaires PDF, éditeurs d’images et guides.',
   },
   de: {
     title: 'Alle Rechner & Online-Tools im Überblick — Gesamtverzeichnis',

@@ -35,6 +35,20 @@ interface AmortizationRow {
 }
 
 export function MortgageCalculatorUkTool() {
+  const [isDarkTheme, setIsDarkTheme] = useState(false);
+
+  useEffect(() => {
+    const checkDark = () =>
+      setIsDarkTheme(document.documentElement.classList.contains('dark'));
+    checkDark();
+    const observer = new MutationObserver(checkDark);
+    observer.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ['class'],
+    });
+    return () => observer.disconnect();
+  }, []);
+
   // Core Inputs
   const [propertyValue, setPropertyValue] = useState<number>(300000);
   const [deposit, setDeposit] = useState<number>(30000);
@@ -976,7 +990,7 @@ export function MortgageCalculatorUkTool() {
                     legend: {
                       position: 'right',
                       labels: {
-                        color: typeof window !== 'undefined' && window.document.documentElement.classList.contains('dark') ? '#cbd5e1' : '#334155',
+                        color: isDarkTheme ? '#cbd5e1' : '#334155',
                         font: { size: 10 }
                       }
                     }
@@ -1022,7 +1036,7 @@ export function MortgageCalculatorUkTool() {
                     legend: {
                       position: 'top',
                       labels: {
-                        color: typeof window !== 'undefined' && window.document.documentElement.classList.contains('dark') ? '#cbd5e1' : '#334155',
+                        color: isDarkTheme ? '#cbd5e1' : '#334155',
                         font: { size: 10 }
                       }
                     }

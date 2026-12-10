@@ -1,8 +1,8 @@
 ---
 title: "Annuity Payout Calculator"
-metaTitle: "Annuity Payout Calculator"
-description: "An indispensable financial tool designed specifically to help you navigate the complex world of retirement planning."
-metaDescription: "An indispensable financial tool designed specifically to help you navigate the complex world of retirement planning."
+metaTitle: "Annuity Payout Calculator — Monthly Retirement Income"
+description: "Calculate guaranteed monthly or annual retirement income from a fixed annuity principal, or find how long your nest egg lasts at a target withdrawal rate."
+metaDescription: "Calculate fixed monthly or annual annuity payouts from your starting principal, interest rate, and payout years—or find how long your retirement savings last."
 faqs:
   - question: "What happens to my annuity if I die early?"
     answer: "It depends entirely on the payout option you selected when signing the contract. If you chose a 'Life Only' option, the payments stop immediately upon your death and the insurance company keeps the remaining balance. If you chose 'Period Certain' or 'Life with Period Certain', your designated beneficiaries will continue to receive payments for the remainder of the guaranteed term."

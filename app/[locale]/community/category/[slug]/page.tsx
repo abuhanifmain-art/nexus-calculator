@@ -627,7 +627,7 @@ const CATEGORY_ENRICHMENT_EN: Record<
       'Localization enhancements for regional tax laws, currencies, and measurement units'
     ],
     featuredTools: [
-      { title: 'All Calculators Hub', href: '/calculators', desc: 'Check our existing library of 300+ calculators before submitting a new request.' },
+      { title: 'All Calculators Hub', href: '/calculators', desc: 'Check our existing library of 379+ tools and calculators before submitting a new request.' },
       { title: 'All Tools Hub', href: '/tools', desc: 'Explore current developer, PDF, and image tools.' },
       { title: 'Curated Collections', href: '/collections/best-mortgage-calculators', desc: 'See how related calculators are grouped into specialized toolkits.' },
       { title: 'Side-by-Side Comparisons', href: '/compare/apr-vs-apy', desc: 'Explore interactive financial and technical comparison guides.' },

@@ -21,7 +21,7 @@ faqs:
 
 La variación de la energía libre de Gibbs (`ΔG`) constituye el criterio termodinámico exacto para determinar si una reacción química es espontánea a temperatura y presión constantes. Su valor surge del balance entre el cambio de entalpía (`ΔH`) y el cambio de entropía (`ΔS`) multiplicado por la temperatura absoluta (`T`): `ΔG = ΔH − T × ΔS`. Si `ΔG < 0`, la reacción es espontánea (exergónica); si `ΔG > 0`, no es espontánea (endergónica) y requiere aporte externo de trabajo; y si `ΔG = 0`, el sistema está en equilibrio.
 
-Además de predecir la dirección natural del cambio, `ΔG` fija el límite máximo de trabajo útil no expansivo que puede obtenerse del proceso. Para evitar errores de conversión entre julios, kilojulios y escalas térmicas, utilice nuestra [Calculadora de Energía Libre de Gibbs](/es/calculadoras/calculadora-de-energia-libre-gibbs).
+Además de predecir la dirección natural del cambio, `ΔG` fija el límite máximo de trabajo útil no expansivo que puede obtenerse del proceso. Para evitar errores de conversión entre julios, kilojulios y escalas térmicas, utilice nuestra [Calculadora de Energía Libre de Gibbs](/es/calculadoras/calculadora-de-energia-libre-de-gibbs).
 
 ## Fundamento termodinámico y ecuaciones clave
 

@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { CalculatorDef } from "../../lib/types";
 import { LocalizedDatePicker } from "./LocalizedDatePicker";
 import { calculateAge } from "../../lib/formulas/time";
@@ -11,11 +11,18 @@ interface Props {
   calcDef: CalculatorDef;
 }
 
+const DEFAULT_SSR_TARGET_DATE = new Date(2026, 0, 1);
+
 export const AgeCalculatorView: React.FC<Props> = ({ calcDef }) => {
   const t = useTranslations("AgeCalculator");
   const [birthDate, setBirthDate] = useState<Date | undefined>(new Date(1990, 0, 1));
-  const [targetDate, setTargetDate] = useState<Date | undefined>(new Date());
+  const [targetDate, setTargetDate] = useState<Date | undefined>(DEFAULT_SSR_TARGET_DATE);
   const { locale } = useSettings();
+
+  // Sync target date to visitor's actual local today after hydration (prevents SSG date mismatch)
+  useEffect(() => {
+    setTargetDate(new Date());
+  }, []);
 
   const formatLocalDate = (d?: Date) => {
     if (!d || isNaN(d.getTime())) return '';

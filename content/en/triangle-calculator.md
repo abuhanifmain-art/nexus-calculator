@@ -1,8 +1,8 @@
 ---
 title: "Triangle Calculator"
-metaTitle: "Triangle Calculator"
-description: "The ultimate trigonometric engine for architects, engineers, carpenters, and mathematics students."
-metaDescription: "The ultimate trigonometric engine for architects, engineers, carpenters, and mathematics students."
+metaTitle: "Triangle Calculator — Solve Sides, Angles, Area & Perimeter"
+description: "Solve any triangle (SSS, SAS, ASA, AAS, or right triangle) using Law of Sines, Law of Cosines, and Heron's formula to find sides, angles, area, and height."
+metaDescription: "Solve any triangle (SSS, SAS, ASA, AAS, right) using Law of Sines, Law of Cosines, and Pythagorean theorem to get all sides, angles, area, and perimeter."
 faqs:
   - question: "How many values do I need to solve a triangle?"
     answer: "To calculate every missing side and angle of a triangle, you must know exactly three values, and at least one of those values must be a side length. If you only know three angles (AAA), the calculator cannot solve it because the triangle could be infinitely large or small."

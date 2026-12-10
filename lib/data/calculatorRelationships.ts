@@ -148,7 +148,7 @@ export const calculatorRelationships: Record<string, string[]> = {
   ],
   'retirement-calculator': [
     '401k-calculator', 'roth-ira-calculator', 'investment-calculator',
-    'annuity-calculator', 'social-security-calculator', 'pension-calculator', 'cd-calculator'
+    'annuity-calculator', 'social-security-calculator', 'early-retirement-fire-calculator', 'cd-calculator'
   ],
   '401k-calculator': [
     'retirement-calculator', 'roth-ira-calculator', 'investment-calculator',
@@ -168,7 +168,7 @@ export const calculatorRelationships: Record<string, string[]> = {
   ],
   'annuity-payout-calculator': [
     'annuity-calculator', 'retirement-calculator', 'present-value-calculator',
-    'social-security-calculator', 'pension-calculator'
+    'social-security-calculator', 'rmd-calculator'
   ],
   'mutual-fund-calculator': [
     'investment-calculator', 'compound-interest-calculator', 'average-return-calculator',
@@ -295,7 +295,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     'free-fall-calculator', 'work-calculator', 'power-calculator'
   ],
   'velocity-calculator': [
-    'acceleration-calculator', 'distance-calculator', 'time-calculator',
+    'acceleration-calculator', 'pace-calculator', 'time-calculator',
     'projectile-motion-calculator', 'force-calculator', 'momentum-calculator',
     'kinetic-energy-calculator', 'free-fall-calculator'
   ],
@@ -307,7 +307,7 @@ export const calculatorRelationships: Record<string, string[]> = {
   'force-calculator': [
     'acceleration-calculator', 'velocity-calculator', 'momentum-calculator',
     'kinetic-energy-calculator', 'potential-energy-calculator', 'work-calculator',
-    'power-calculator', 'pressure-calculator', 'projectile-motion-calculator'
+    'power-calculator', 'weight-calculator', 'projectile-motion-calculator'
   ],
   'momentum-calculator': [
     'velocity-calculator', 'acceleration-calculator', 'force-calculator',
@@ -665,20 +665,16 @@ export const calculatorRelationships: Record<string, string[]> = {
   ],
   'statistics-calculator': [
     'standard-deviation-calculator', 'p-value-calculator', 'graphing-calculator',
-    'scientific-calculator', 'random-number-generator', 'half-life-calculator',
+    'scientific-calculator', 'probability-calculator', 'half-life-calculator',
     'percent-error-calculator', 'z-score-calculator', 't-test-calculator'
   ],
   'standard-deviation-calculator': [
     'statistics-calculator', 'p-value-calculator', 'scientific-calculator',
-    'graphing-calculator', 'random-number-generator', 'percent-error-calculator', 'z-score-calculator', 't-test-calculator'
+    'graphing-calculator', 'variance-calculator', 'percent-error-calculator', 'z-score-calculator', 't-test-calculator'
   ],
   'p-value-calculator': [
     'statistics-calculator', 'standard-deviation-calculator', 'scientific-calculator',
-    'graphing-calculator', 'random-number-generator', 'z-score-calculator', 't-test-calculator'
-  ],
-  'random-number-generator': [
-    'statistics-calculator', 'p-value-calculator', 'standard-deviation-calculator',
-    'scientific-calculator', 'password-generator'
+    'graphing-calculator', 'confidence-interval-calculator', 'z-score-calculator', 't-test-calculator'
   ],
   'triangle-calculator': [
     'scientific-calculator', 'conversion-calculator', 'fraction-calculator',
@@ -694,8 +690,8 @@ export const calculatorRelationships: Record<string, string[]> = {
     'triangle-calculator', 'date-calculator', 'percent-error-calculator'
   ],
   'volume-calculator': [
-    'area-calculator', 'surface-area-calculator', 'cube-calculator',
-    'cylinder-calculator', 'geometry-calculator', 'conversion-calculator',
+    'density-calculator', 'liters-to-gallons', 'cups-to-ml',
+    'acres-to-square-feet', 'conversion-calculator',
     'triangle-calculator', 'concrete-calculator'
   ],
   'percent-error-calculator': [
@@ -703,8 +699,8 @@ export const calculatorRelationships: Record<string, string[]> = {
     'statistics-calculator', 'half-life-calculator', 'scientific-notation-calculator'
   ],
   'binary-calculator': [
-    'hexadecimal-calculator', 'scientific-calculator', 'percentage-calculator',
-    'subnet-calculator', 'ip-subnet-calculator', 'conversion-calculator', 'data-storage-converter'
+    'scientific-calculator', 'scientific-notation-calculator', 'percentage-calculator',
+    'subnet-calculator', 'ip-subnet-calculator', 'conversion-calculator', 'mb-to-gb'
   ],
   'z-score-calculator': [
     'standard-deviation-calculator', 'statistics-calculator', 'probability-calculator', 'p-value-calculator', 't-test-calculator', 'variance-calculator', 'confidence-interval-calculator'
@@ -770,12 +766,8 @@ export const calculatorRelationships: Record<string, string[]> = {
     'vat-calculator', 'percentage-calculator', 'tip-calculator', 'zakat-calculator'
   ],
   'subnet-calculator': [
-    'conversion-calculator', 'scientific-calculator', 'password-generator',
-    'random-number-generator', 'percentage-calculator', 'binary-calculator', 'ip-subnet-calculator'
-  ],
-  'password-generator': [
-    'random-number-generator', 'subnet-calculator', 'scientific-calculator',
-    'conversion-calculator', 'age-calculator'
+    'ip-subnet-calculator', 'binary-calculator', 'mb-to-gb',
+    'conversion-calculator', 'scientific-calculator', 'percentage-calculator'
   ],
   'ip-subnet-calculator': [
     'binary-calculator', 'subnet-calculator', 'conversion-calculator'
@@ -786,8 +778,8 @@ export const calculatorRelationships: Record<string, string[]> = {
     'interest-calculator', 'interest-rate-calculator'
   ],
   'snow-day-calculator': [
-    'wind-chill-calculator', 'heat-index-calculator', 'weather-calculator',
-    'rainfall-calculator', 'temperature-converter', 'snowfall-unit-converter'
+    'celsius-to-fahrenheit', 'fahrenheit-to-celsius', 'date-calculator',
+    'time-calculator', 'mph-to-kmh', 'conversion-calculator'
   ]
 };
 

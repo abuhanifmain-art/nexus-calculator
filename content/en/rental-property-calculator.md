@@ -1,8 +1,8 @@
 ---
 title: "Rental Property Calculator"
-metaTitle: "Rental Property Calculator"
-description: "The ultimate analytical engine for real estate investors. Investing in rental properties is one of the most proven paths to building generational wealth."
-metaDescription: "The ultimate analytical engine for real estate investors. Investing in rental properties is one of the most proven paths to building generational wealth."
+metaTitle: "Rental Property Calculator — Cash Flow, Cap Rate & ROI"
+description: "Analyze rental property cash flow, Net Operating Income (NOI), cap rate, Cash-on-Cash return, and 30-year equity growth with mortgage, vacancy, and CapEx."
+metaDescription: "Analyze rental property cash flow, NOI, cap rate, Cash-on-Cash return, and IRR with mortgage financing, vacancy rate, taxes, insurance, and CapEx reserves."
 faqs:
   - question: "What is a good Cash-on-Cash Return for a rental property?"
     answer: "Most professional investors target a Cash-on-Cash (CoC) return of 8% to 12%. This provides a strong return that generally outpaces historical stock market averages while providing a buffer for unexpected expenses."

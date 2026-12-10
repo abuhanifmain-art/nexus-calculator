@@ -101,6 +101,19 @@ export function BlurImageTool() {
   // Status & Errors
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [statusMsg, setStatusMsg] = useState<string | null>(null);
+  const [customPresets, setCustomPresets] = useState<Preset[]>([]);
+
+  useEffect(() => {
+    try {
+      const saved = localStorage.getItem("blur_tool_presets");
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        if (Array.isArray(parsed)) setCustomPresets(parsed);
+      }
+    } catch {
+      // Ignore corrupt localStorage preset JSON
+    }
+  }, []);
 
   // List of standard presets
   const presets: Preset[] = [
@@ -1044,19 +1057,17 @@ export function BlurImageTool() {
       description: `Custom Preset: ${blurType} style at ${blurIntensity}%`
     };
 
-    const saved = localStorage.getItem("blur_tool_presets");
-    const list = saved ? JSON.parse(saved) : [];
-    list.push(newPreset);
-    localStorage.setItem("blur_tool_presets", JSON.stringify(list));
-    setStatusMsg("Preset saved successfully!");
-    setTimeout(() => setStatusMsg(null), 2500);
-  };
-
-  // Get Custom Presets
-  const getCustomPresets = (): Preset[] => {
-    if (typeof window === 'undefined') return [];
-    const saved = localStorage.getItem("blur_tool_presets");
-    return saved ? JSON.parse(saved) : [];
+    try {
+      const saved = localStorage.getItem("blur_tool_presets");
+      const list: Preset[] = saved ? JSON.parse(saved) : [];
+      const next = [...list, newPreset];
+      localStorage.setItem("blur_tool_presets", JSON.stringify(next));
+      setCustomPresets(next);
+      setStatusMsg("Preset saved successfully!");
+      setTimeout(() => setStatusMsg(null), 2500);
+    } catch {
+      setErrorMsg("Could not save preset to local storage.");
+    }
   };
 
   // Apply active settings to ALL loaded images in batch list
@@ -1697,7 +1708,7 @@ export function BlurImageTool() {
                   </button>
                 ))}
                 
-                {getCustomPresets().map((preset, idx) => (
+                {customPresets.map((preset, idx) => (
                   <button
                     key={`custom-${idx}`}
                     onClick={() => applyPreset(preset)}

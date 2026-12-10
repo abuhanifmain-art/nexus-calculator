@@ -20,7 +20,7 @@ faqs:
 
 En mathématiques, la **probabilité** quantifie la vraisemblance qu'un événement aléatoire se réalise sur une échelle comprise entre `0` (impossibilité absolue) et `1` (certitude). Encadrée par les axiomes de Kolmogorov (`0 ≤ P(A) ≤ 1`, `P(Ω) = 1`, additivité sur les événements disjoints), elle modélise l'incertitude aussi bien par symétrie théorique (règle de Laplace) que par fréquence empirique ou inférence bayésienne.
 
-Lorsque vous combinez deux événements `A` et `B`, la justesse du résultat repose sur deux distinctions essentielles : savoir s'ils sont **indépendants ou dépendants**, et s'ils sont **compatibles ou mutuellement exclusifs**. Notre [Calculatrice de Probabilité](/fr/calculatrices/calculatrice-probabilite) évalue instantanément les intersections, unions, compléments et probabilités conditionnelles à partir de vos valeurs.
+Lorsque vous combinez deux événements `A` et `B`, la justesse du résultat repose sur deux distinctions essentielles : savoir s'ils sont **indépendants ou dépendants**, et s'ils sont **compatibles ou mutuellement exclusifs**. Notre [Calculatrice de Probabilité](/fr/calculatrices/calculatrice-de-probabilite) évalue instantanément les intersections, unions, compléments et probabilités conditionnelles à partir de vos valeurs.
 
 ## Axiomes et règles fondamentales du calcul des probabilités
 

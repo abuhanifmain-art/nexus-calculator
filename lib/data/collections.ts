@@ -293,7 +293,7 @@ export const collections: CollectionDef[] = [
       'compound-interest-calculator',
       'average-return-calculator',
       'inflation-calculator',
-      'capital-gains-calculator'
+      'roi-calculator'
     ],
     translations: {
       es: {

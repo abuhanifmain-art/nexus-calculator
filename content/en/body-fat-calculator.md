@@ -1,8 +1,8 @@
 ---
 title: "Body Fat Calculator"
-metaTitle: "Body Fat Calculator: Move Beyond the Scale"
-description: "The ultimate biometric tool for understanding your true physical composition. For decades, the health and fitness industry has been obsessed with the."
-metaDescription: "The ultimate biometric tool for understanding your true physical composition. For decades, the health and fitness industry has been obsessed with the."
+metaTitle: "Body Fat Calculator — U.S. Navy Formula for Men & Women"
+description: "Calculate your exact body fat percentage, fat mass, and lean body mass using the U.S. Navy tape measurement method. Includes healthy fitness ranges for men & women."
+metaDescription: "Calculate body fat percentage, fat mass, and lean mass using the U.S. Navy method. Includes metric/imperial inputs and healthy fitness ranges for men & women."
 faqs:
   - question: "What is a healthy body fat percentage?"
     answer: "Healthy body fat percentages vary by gender. For men, a healthy 'fitness' range is typically between 14% and 17%. For women, who naturally carry more essential fat, a healthy range is typically between 21% and 24%."

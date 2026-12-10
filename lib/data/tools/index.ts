@@ -232,7 +232,6 @@ export const allToolsConfig: Record<string, ToolConfig> = {
   [backgroundRemoverConfig.slug]: backgroundRemoverConfig,
   [pdfToExcelConfig.slug]: pdfToExcelConfig,
   [pdfToPowerPointConfig.slug]: pdfToPowerPointConfig,
-  [pdfToJpgConfig.slug]: pdfToJpgConfig,
   [pdfToHtmlConfig.slug]: pdfToHtmlConfig,
   [pdfToTextConfig.slug]: pdfToTextConfig,
   [pdfToPngConfig.slug]: pdfToPngConfig,

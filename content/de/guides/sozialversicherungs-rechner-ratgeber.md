@@ -20,7 +20,7 @@ faqs:
 
 Die Entscheidung, in welchem Lebensalter Sie Ihre US-amerikanische staatliche Rente (**Social Security**) erstmals beantragen, gehört zu den folgenreichsten Weichenstellungen der Ruhestandsplanung. Zwischen dem frühestmöglichen Einstieg mit `62` Jahren und dem spätesten sinnvollen Aufschub bis `70` Jahre liegt ein dauerhafter Unterschied von **`77,1 %`** bei der monatlichen Bruttozahlung — einschließlich künftiger jährlicher Inflationsanpassungen (**COLA**, Cost-of-Living Adjustments).
 
-Unser [Sozialversicherungsrechner](/de/rechner/sozialversicherungs-rechner) quantifiziert genau diesen Zielkonflikt aus früher Liquidität und maximaler lebenslanger Kaufkraftsicherung. Für eine fundierte Entscheidung müssen Sie die exakte Berechnungsformel der Social Security Administration (SSA), die monatlichen Abschlagssätze sowie den persönlichen **Break-Even-Punkt** (Gewinnschwelle) kennen.
+Unser [Sozialversicherungsrechner](/de/rechner/sozialversicherungsrechner) quantifiziert genau diesen Zielkonflikt aus früher Liquidität und maximaler lebenslanger Kaufkraftsicherung. Für eine fundierte Entscheidung müssen Sie die exakte Berechnungsformel der Social Security Administration (SSA), die monatlichen Abschlagssätze sowie den persönlichen **Break-Even-Punkt** (Gewinnschwelle) kennen.
 
 ## Wie die SSA Ihre Grundrente (PIA) und Abschläge berechnet
 

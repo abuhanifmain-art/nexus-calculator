@@ -1,8 +1,8 @@
 ---
 title: "Due Date Calculator"
-metaTitle: "Due Date Calculator"
-description: "A versatile chronological tool designed to track the most critical deadlines in your life."
-metaDescription: "A versatile chronological tool designed to track the most critical deadlines in your life."
+metaTitle: "Due Date Calculator — Pregnancy EDD, Invoice & Net Terms"
+description: "Calculate estimated pregnancy due dates (LMP, conception, IVF) or exact Net 15/30/60 invoice and project deadlines with automatic leap-year calendar math."
+metaDescription: "Calculate estimated pregnancy due dates (LMP, conception, or IVF) or Net 15/30/60 invoice and deadline dates instantly with automatic leap-year calendar math."
 faqs:
   - question: "How does a pregnancy due date calculator work?"
     answer: "It uses Naegele's Rule, taking the first day of a woman's Last Menstrual Period (LMP), adding 7 days, and subtracting 3 months to project an estimated delivery date exactly 280 days (40 weeks) in the future."

@@ -20,7 +20,7 @@ faqs:
 
 En statistique, la **variance** quantifie la dispersion des observations d'une série autour de leur moyenne arithmétique. En élevant chaque écart à la moyenne au carré, elle empêche les valeurs positives et négatives de se compenser mutuellement tout en pénalisant davantage les points très éloignés du centre.
 
-Une distinction essentielle oppose la **variance de population (`σ²`)**, employée lorsque l'ensemble complet des individus est connu, à la **variance d'échantillon (`s²`)**, qui applique la correction de Bessel (`n − 1`) pour corriger le biais d'estimation sur un sous-ensemble. Notre [Calculatrice de Variance](/fr/calculatrices/calculatrice-variance) fournit simultanément la somme des carrés, les deux variances, les écarts types et le détail des calculs.
+Une distinction essentielle oppose la **variance de population (`σ²`)**, employée lorsque l'ensemble complet des individus est connu, à la **variance d'échantillon (`s²`)**, qui applique la correction de Bessel (`n − 1`) pour corriger le biais d'estimation sur un sous-ensemble. Notre [Calculatrice de Variance](/fr/calculatrices/calculatrice-de-variance) fournit simultanément la somme des carrés, les deux variances, les écarts types et le détail des calculs.
 
 ## Formules de la variance : population vs correction de Bessel
 

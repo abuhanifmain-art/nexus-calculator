@@ -55,7 +55,7 @@ export async function GET() {
     `- [Financial Calculators](${baseUrl}/en/calculators/category/financial): Amortization, compound interest, APR/APY, tax brackets, retirement (401k, Roth IRA), and investment ROI.`,
     `- [Fitness & Health Calculators](${baseUrl}/en/calculators/category/health): Mifflin-St Jeor BMR/TDEE, WHO BMI, US Navy Body Fat, macro splits, and pregnancy/due-date estimators.`,
     `- [Math Calculators](${baseUrl}/en/calculators/category/math): Algebra, geometry, graphing, scientific notation, fractions, percentages, and binary math.`,
-    `- [Statistics & Probability Calculators](${baseUrl}/en/calculators/category/statistics): Z-scores, Student’s t-test, confidence intervals, p-values, variance, and standard deviation.`,
+    `- [Statistics & Probability Calculators](${baseUrl}/en/calculators/category/math): Z-scores, Student’s t-test, confidence intervals, p-values, variance, and standard deviation.`,
     `- [Physics & Electrical Calculators](${baseUrl}/en/calculators/category/physics): Kinematics, projectile motion, Ohm’s law, electrical power, voltage drop, solar panels, and battery runtime.`,
     `- [Chemistry Calculators](${baseUrl}/en/calculators/category/chemistry): Stoichiometry, molarity, molar mass, pH/pKa Henderson-Hasselbalch buffers, Nernst equation, Gibbs energy, and gas laws.`,
     `- [Construction & Everyday Calculators](${baseUrl}/en/calculators/category/other): Concrete volume, unit conversion, age, GPA, time/date, and IP/CIDR subnetting.`,

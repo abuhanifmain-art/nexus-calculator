@@ -24,6 +24,7 @@ html {
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
@@ -64,9 +65,22 @@ textarea {
   }
 }
 
-/* Base contrast override (unchanged) */
-input:not([type="checkbox"]):not([type="radio"]), select, textarea {
-  @apply text-slate-900 dark:text-slate-100 dark:bg-slate-950 dark:border-slate-700;
+/* Base contrast defaults inside @layer base so component utilities (e.g. dark views in light mode) always win */
+@layer base {
+  input:not([type="checkbox"]):not([type="radio"]),
+  select,
+  textarea {
+    @apply text-slate-900 dark:text-slate-100 dark:bg-slate-950 dark:border-slate-700;
+  }
+}
+
+/* Keep inputs readable inside legacy light-only bg-white calculator cards when user is in Dark Mode */
+.dark .calculator-view [class*="bg-white"]:not([class*="dark:bg-"]) input:not([type="checkbox"]):not([type="radio"]),
+.dark .calculator-view [class*="bg-white"]:not([class*="dark:bg-"]) select,
+.dark .calculator-view [class*="bg-white"]:not([class*="dark:bg-"]) textarea {
+  background-color: #ffffff;
+  color: #0f172a;
+  border-color: #cbd5e1;
 }
 
 /* ── Mobile Table Scroll Utility ─────────────────────────── */

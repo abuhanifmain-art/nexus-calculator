@@ -1,21 +1,26 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { CalculatorDef } from "@/lib/types";
 import { useTranslations } from "next-intl";
 import { LocalizedDatePicker } from "./LocalizedDatePicker";
-import { getLocale } from "next-intl/server";
 
 interface OvulationCalculatorViewProps {
   calcDef: CalculatorDef;
   locale?: string;
 }
 
+const DEFAULT_SSR_PERIOD_DATE = new Date(2026, 0, 1);
+
 export function OvulationCalculatorView({ calcDef, locale = 'en' }: OvulationCalculatorViewProps) {
   const t = useTranslations("AgeCalculator"); // reuse translations or hardcode english for now? I will hardcode standard text.
   
-  const [lastPeriod, setLastPeriod] = useState<Date | null>(new Date());
+  const [lastPeriod, setLastPeriod] = useState<Date | null>(DEFAULT_SSR_PERIOD_DATE);
   const [cycleLength, setCycleLength] = useState<number>(28);
+
+  useEffect(() => {
+    setLastPeriod(new Date());
+  }, []);
   const [resultDates, setResultDates] = useState<{
     ovulationDate: Date;
     fertileWindowStart: Date;

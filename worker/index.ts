@@ -366,6 +366,38 @@ function getCanonicalPath(pathname: string): string | null {
     return hofMap[loc] || '/en/community/hall-of-fame';
   }
 
+  // Normalize legacy/alias calculator categories (fitness -> health, statistics -> math, site-calculators -> embed-widgets)
+  const calcCategoryAliasMatch = pathname.match(
+    /^\/(?:(en|es|fr|de)\/)?(?:calculators|calculadoras|calculatrices|rechner)\/(?:category|categoria|categorie|kategorie)\/(fitness|statistics|site-calculators)$/
+  );
+  if (calcCategoryAliasMatch) {
+    const loc = calcCategoryAliasMatch[1] || 'en';
+    const rawCat = calcCategoryAliasMatch[2];
+    if (rawCat === 'site-calculators') {
+      const embedMap: Record<string, string> = {
+        en: '/en/embed-widgets',
+        es: '/es/incrustar-calculadoras',
+        fr: '/fr/integrer-calculatrices',
+        de: '/de/rechner-einbetten',
+      };
+      return embedMap[loc] || '/en/embed-widgets';
+    }
+    const canonicalCat = rawCat === 'fitness' ? 'health' : 'math';
+    if (loc === 'en') return `/en/calculators/category/${canonicalCat}`;
+    return `/${loc}/${LOCALE_CALC_CATEGORY_PREFIX[loc]}/${canonicalCat}`;
+  }
+
+  // Legacy notification slug typo -> canonical calculator slug
+  const cashbackTypoMatch = pathname.match(
+    /^\/(?:(en|es|fr|de)\/)?(?:calculators|calculadoras|calculatrices|rechner)\/cashback-low-interest-calculator$/
+  );
+  if (cashbackTypoMatch) {
+    const loc = cashbackTypoMatch[1] || 'en';
+    if (loc === 'en') return '/en/calculators/cash-back-vs-low-interest-calculator';
+    const localized = `/${loc}/${LOCALE_CALC_PREFIX[loc]}/cash-back-vs-low-interest-calculator`;
+    return CALC_REDIRECT_MAP[localized] || localized;
+  }
+
   const calcCategoryMismatch = pathname.match(/^\/(de|fr|es)\/(?:calculators|rechner|calculatrices|calculadoras)\/category\/(.+)$/);
   if (calcCategoryMismatch) {
     const [, locale, cat] = calcCategoryMismatch;

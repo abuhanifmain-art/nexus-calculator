@@ -21,7 +21,7 @@ faqs:
 
 Lorsqu'un insecte heurte un pare-brise à `10 km/h`, l'impact reste sans effet ; si une boule de pétanque frappe la même vitre à cette vitesse, le verre cède instantanément. Cette différence reflète l'écart de **quantité de mouvement**, grandeur vectorielle égale au produit de la masse par le vecteur vitesse (`p = m × v`), mesurée en kilogrammes-mètres par seconde (`kg·m/s`).
 
-La quantité de mouvement gouverne l'issue de toute collision ou propulsion par réaction. Pour calculer rapidement `p`, `m` ou `v` en unités SI, utilisez notre [Calculatrice de Quantité de Mouvement](/fr/calculatrices/calculateur-de-quantite-mouvement).
+La quantité de mouvement gouverne l'issue de toute collision ou propulsion par réaction. Pour calculer rapidement `p`, `m` ou `v` en unités SI, utilisez notre [Calculatrice de Quantité de Mouvement](/fr/calculatrices/calculateur-de-quantite-de-mouvement).
 
 ## Définition vectorielle, impulsion et loi de conservation
 

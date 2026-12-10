@@ -1,8 +1,8 @@
 ---
 title: "Scientific Calculator"
-metaTitle: "Scientific Calculator"
-description: "The most powerful mathematical engine in your digital toolkit. While standard four-function calculators are perfectly adequate for balancing a checkbook or."
-metaDescription: "The most powerful mathematical engine in your digital toolkit. While standard four-function calculators are perfectly adequate for balancing a checkbook or."
+metaTitle: "Online Scientific Calculator — Trig, Logs, Roots & PEMDAS"
+description: "Free online scientific calculator with trigonometry (sin, cos, tan in DEG/RAD), logarithms, exponents, factorials, fractions, and exact PEMDAS order of operations."
+metaDescription: "Free online scientific calculator with trigonometry (DEG/RAD), logarithms, exponents, roots, factorials, and strict PEMDAS order of operations."
 faqs:
   - question: "Why is my calculator giving me the wrong answer for sine or cosine?"
     answer: "Your calculator is almost certainly in the wrong angular mode. If you are calculating degrees for a geometry test, your calculator must be set to 'DEG' (Degrees). If it is set to 'RAD' (Radians), every trigonometry answer will be completely incorrect."

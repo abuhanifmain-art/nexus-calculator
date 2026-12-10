@@ -1,8 +1,8 @@
 ---
 title: "Simple Interest Calculator"
-metaTitle: "Simple Interest Calculator"
-description: "Your essential tool for understanding the most straightforward form of financial mathematics."
-metaDescription: "Your essential tool for understanding the most straightforward form of financial mathematics."
+metaTitle: "Simple Interest Calculator (I = Prt) — Principal & Rate"
+description: "Calculate simple interest (I = P × r × t), total balance, or solve for principal, annual rate, or time period in years and months with instant formulas."
+metaDescription: "Calculate simple interest (I = P × r × t) and total ending balance instantly, or solve for principal, interest rate, or loan term in years and months."
 faqs:
   - question: "What is the formula for simple interest?"
     answer: "The formula for simple interest is I = P r t. 'I' stands for total interest, 'P' is the principal amount, 'r' is the annual interest rate expressed as a decimal, and 't' is the time expressed in years."

@@ -1,8 +1,8 @@
 ---
 title: "Down Payment Calculator"
-metaTitle: "Down Payment Calculator"
-description: "Your essential starting point on the journey to homeownership. The down payment is the single largest upfront cost of buying a house."
-metaDescription: "Your essential starting point on the journey to homeownership. The down payment is the single largest upfront cost of buying a house."
+metaTitle: "Down Payment Calculator — Home Cash Needed & Closing Costs"
+description: "Calculate how much down payment and upfront cash you need to buy a home, compare 3%–20% PMI thresholds, closing costs, and estimated monthly mortgage payment."
+metaDescription: "Calculate the down payment and upfront cash needed to buy a home. Compare 3%–20% down options, closing costs, PMI thresholds, and monthly mortgage payments."
 faqs:
   - question: "Do I have to put 20% down to buy a house?"
     answer: "No. The 20% rule is a myth in today's housing market. While putting 20% down allows you to avoid Private Mortgage Insurance (PMI), many first-time homebuyers secure conventional loans with as little as 3% down, or FHA loans with 3.5% down."

@@ -78,8 +78,17 @@ export default function CommunityFeed({ initialPosts, initialSearchQuery = '' }:
     // In a real app, you'd trigger a fetch request to Firestore here.
   };
 
+  const [nowMs, setNowMs] = useState<number | null>(null);
+
+  useEffect(() => {
+    setNowMs(Date.now());
+  }, []);
+
   function timeAgo(timestamp: number) {
-    const seconds = Math.floor((Date.now() - timestamp) / 1000);
+    if (nowMs === null) {
+      return new Date(timestamp).toISOString().slice(0, 10);
+    }
+    const seconds = Math.max(0, Math.floor((nowMs - timestamp) / 1000));
     let interval = seconds / 31536000;
     if (interval > 1) return Math.floor(interval) + " " + t('yearsAgo');
     interval = seconds / 2592000;

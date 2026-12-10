@@ -21,15 +21,17 @@ import {
   newsletterCopy,
 } from "./homeCopy";
 
+import { AnimatedCounter } from "../components/AnimatedCounter";
+import { ScrollReveal } from "../components/ScrollReveal";
+
 // ── Below-fold components: code-split into separate chunks ────────────────────
-// These components either import Firebase (DynamicTrending, RecentDiscussions)
-// or use client-only APIs (localStorage, IntersectionObserver). Loading them
-// lazily removes their JS from the critical path, reducing unused JS and TBT.
+// These components import Firebase (DynamicTrending, RecentDiscussions) or read
+// client-only storage (FavoritesSection, ContinueWhereYouLeftOff). Loading them
+// lazily keeps them off the critical path while AnimatedCounter & ScrollReveal
+// stay statically rendered in HTML for zero-flicker SSR & Googlebot indexing.
 const FavoritesSection      = dynamic(() => import('../components/FavoritesSection').then(m => m.FavoritesSection), { loading: () => null });
 const ContinueWhereYouLeftOff = dynamic(() => import('../components/ContinueWhereYouLeftOff').then(m => m.ContinueWhereYouLeftOff), { loading: () => null });
 const RecentDiscussions     = dynamic(() => import('../components/RecentDiscussions').then(m => m.RecentDiscussions), { loading: () => null });
-const AnimatedCounter       = dynamic(() => import('../components/AnimatedCounter').then(m => m.AnimatedCounter), { loading: () => null });
-const ScrollReveal          = dynamic(() => import('../components/ScrollReveal').then(m => m.ScrollReveal), { loading: () => null });
 const DynamicTrending       = dynamic(() => import('../components/DynamicTrending').then(m => m.DynamicTrending), { loading: () => null });
 
 // SSG configuration — fully static, no revalidation needed.
@@ -479,7 +481,15 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                         </li>
                       ))}
                     </ul>
-                    <Link prefetch={false} href={"/calculators" as any} className="text-sm font-semibold text-[#518231] hover:text-[#436a28] flex items-center gap-1 mt-4">
+                    <Link
+                      prefetch={false}
+                      href={resolveIntlHref(
+                        category.id === 'developer' || category.id === 'privacy'
+                          ? '/tools'
+                          : `/calculators/category/${category.id}`
+                      )}
+                      className="text-sm font-semibold text-[#518231] hover:text-[#436a28] flex items-center gap-1 mt-4"
+                    >
                       {categoryData.viewAll} <ArrowRight size={14} />
                     </Link>
                   </div>

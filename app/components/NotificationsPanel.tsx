@@ -33,7 +33,7 @@ const SYSTEM_NOTIFICATIONS: AppNotification[] = [
     title: "New: Cashback & Low-Interest Card Comparator",
     body: "Find whether a cashback card or a low-interest card saves you more money on your spending habits.",
     timestamp: "2026-05-28T09:00:00Z",
-    href: "/calculators/cashback-low-interest-calculator",
+    href: "/calculators/cash-back-vs-low-interest-calculator",
   },
   {
     id: "notif-003",
@@ -47,15 +47,16 @@ const SYSTEM_NOTIFICATIONS: AppNotification[] = [
     id: "notif-004",
     type: "tip",
     title: "Pro Tip: Use Ctrl+K to Search",
-    body: "Press Ctrl K anywhere on the site to instantly search all 250+ tools and calculators.",
+    body: "Press Ctrl K anywhere on the site to instantly search all 379+ tools and calculators.",
     timestamp: "2026-05-22T07:00:00Z",
   },
   {
     id: "notif-005",
     type: "announcement",
-    title: "22 New Languages Added",
-    body: "Nexus Calculator now supports 22 languages including Arabic, Chinese, Japanese, Korean, and more.",
+    title: "Free Embeddable Calculator Widgets",
+    body: "Embed responsive financial, health, and developer widgets directly on your website or blog with 1 click.",
     timestamp: "2026-05-20T06:00:00Z",
+    href: "/embed-widgets",
   },
   {
     id: "notif-006",

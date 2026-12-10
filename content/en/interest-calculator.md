@@ -1,8 +1,8 @@
 ---
 title: "Interest Calculator"
-metaTitle: "Interest Calculator"
-description: "The foundational tool for demystifying the core engine of the global financial system."
-metaDescription: "The foundational tool for demystifying the core engine of the global financial system."
+metaTitle: "Interest Calculator — Compound & Simple Interest Growth"
+description: "Calculate ending balance, total interest earned, and annual compounding schedules with recurring deposits, tax rate, and inflation adjustments."
+metaDescription: "Calculate ending balance, total interest earned, and compounding schedules with monthly deposits, APR vs. APY, tax rate, and inflation adjustments."
 faqs:
   - question: "What is the difference between simple and compound interest?"
     answer: "Simple interest is calculated only on the original principal amount. Compound interest is calculated on the original principal PLUS any accumulated interest from previous periods. Compound interest grows much faster because you are earning 'interest on your interest.'"

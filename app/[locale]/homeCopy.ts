@@ -679,7 +679,7 @@ export const curatedCollectionsCopy: Record<string, {
     collections: [
       { name: "Frontend Developer Kit", slug: "developer-starter-pack", color: "text-blue-500", bg: "bg-blue-50 dark:bg-blue-500/10" },
       { name: "Financial Planner Pack", slug: "real-estate-investor-kit", color: "text-emerald-500", bg: "bg-emerald-50 dark:bg-emerald-500/10" },
-      { name: "Student Toolkit", slug: "debt-freedom-plan", color: "text-amber-500", bg: "bg-amber-50 dark:bg-amber-500/10" },
+      { name: "Student Toolkit", slug: "student-finance-pack", color: "text-amber-500", bg: "bg-amber-50 dark:bg-amber-500/10" },
       { name: "Fitness Essentials", slug: "fitness-transformation", color: "text-rose-500", bg: "bg-rose-50 dark:bg-rose-500/10" },
     ],
   },
@@ -690,7 +690,7 @@ export const curatedCollectionsCopy: Record<string, {
     collections: [
       { name: "Kit para Desarrolladores Frontend", slug: "developer-starter-pack", color: "text-blue-500", bg: "bg-blue-50 dark:bg-blue-500/10" },
       { name: "Paquete de Planificación Financiera", slug: "real-estate-investor-kit", color: "text-emerald-500", bg: "bg-emerald-50 dark:bg-emerald-500/10" },
-      { name: "Herramientas para Estudiantes", slug: "debt-freedom-plan", color: "text-amber-500", bg: "bg-amber-50 dark:bg-amber-500/10" },
+      { name: "Herramientas para Estudiantes", slug: "student-finance-pack", color: "text-amber-500", bg: "bg-amber-50 dark:bg-amber-500/10" },
       { name: "Esenciales de Fitness", slug: "fitness-transformation", color: "text-rose-500", bg: "bg-rose-50 dark:bg-rose-500/10" },
     ],
   },
@@ -701,7 +701,7 @@ export const curatedCollectionsCopy: Record<string, {
     collections: [
       { name: "Kit Développeur Frontend", slug: "developer-starter-pack", color: "text-blue-500", bg: "bg-blue-50 dark:bg-blue-500/10" },
       { name: "Pack Planification Financière", slug: "real-estate-investor-kit", color: "text-emerald-500", bg: "bg-emerald-50 dark:bg-emerald-500/10" },
-      { name: "Boîte à Outils Étudiant", slug: "debt-freedom-plan", color: "text-amber-500", bg: "bg-amber-50 dark:bg-amber-500/10" },
+      { name: "Boîte à Outils Étudiant", slug: "student-finance-pack", color: "text-amber-500", bg: "bg-amber-50 dark:bg-amber-500/10" },
       { name: "Essentiels Remise en Forme", slug: "fitness-transformation", color: "text-rose-500", bg: "bg-rose-50 dark:bg-rose-500/10" },
     ],
   },
@@ -712,7 +712,7 @@ export const curatedCollectionsCopy: Record<string, {
     collections: [
       { name: "Frontend-Entwickler-Kit", slug: "developer-starter-pack", color: "text-blue-500", bg: "bg-blue-50 dark:bg-blue-500/10" },
       { name: "Finanzplanungs-Paket", slug: "real-estate-investor-kit", color: "text-emerald-500", bg: "bg-emerald-50 dark:bg-emerald-500/10" },
-      { name: "Studenten-Toolkit", slug: "debt-freedom-plan", color: "text-amber-500", bg: "bg-amber-50 dark:bg-amber-500/10" },
+      { name: "Studenten-Toolkit", slug: "student-finance-pack", color: "text-amber-500", bg: "bg-amber-50 dark:bg-amber-500/10" },
       { name: "Fitness-Grundausstattung", slug: "fitness-transformation", color: "text-rose-500", bg: "bg-rose-50 dark:bg-rose-500/10" },
     ],
   },

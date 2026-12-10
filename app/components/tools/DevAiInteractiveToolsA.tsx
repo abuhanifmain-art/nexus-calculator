@@ -494,13 +494,20 @@ export function CronExpressionGeneratorTool() {
 }
 
 // ─── 4. Unix Timestamp Converter ─────────────────────────────────────────────
+const SSR_EPOCH_SEC = 1767225600; // 2026-01-01T00:00:00Z deterministic SSG baseline
+
 export function UnixTimestampConverterTool() {
-  const [nowSec, setNowSec] = useState<number>(() => Math.floor(Date.now() / 1000));
-  const [epochInput, setEpochInput] = useState<string>(() => String(Math.floor(Date.now() / 1000)));
-  const [isoInput, setIsoInput] = useState<string>(() => new Date().toISOString().slice(0, 19));
+  const [nowSec, setNowSec] = useState<number>(SSR_EPOCH_SEC);
+  const [epochInput, setEpochInput] = useState<string>(String(SSR_EPOCH_SEC));
+  const [isoInput, setIsoInput] = useState<string>("2026-01-01T00:00:00");
 
   useEffect(() => {
-    const id = setInterval(() => setNowSec(Math.floor(Date.now() / 1000)), 1000);
+    const syncNow = () => Math.floor(Date.now() / 1000);
+    const current = syncNow();
+    setNowSec(current);
+    setEpochInput(String(current));
+    setIsoInput(new Date(current * 1000).toISOString().slice(0, 19));
+    const id = setInterval(() => setNowSec(syncNow()), 1000);
     return () => clearInterval(id);
   }, []);
 

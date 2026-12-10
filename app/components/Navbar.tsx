@@ -563,7 +563,11 @@ export function Navbar() {
                               ))}
                               <li>
                                 <Link
-                                  href={resolveIntlHref(`/calculators/category/${category.id}`)}
+                                  href={resolveIntlHref(
+                                    category.id === 'site-calculators'
+                                      ? '/embed-widgets'
+                                      : `/calculators/category/${category.id === 'fitness' ? 'health' : category.id === 'statistics' ? 'math' : category.id}`
+                                  )}
                                   onClick={handleLinkClick}
                                   className="block px-2 py-1.5 text-sm font-semibold text-[#518231] hover:bg-green-50 dark:hover:bg-slate-800 rounded-lg transition-colors mt-1"
                                 >
@@ -842,7 +846,11 @@ export function Navbar() {
                             </Link>
                           ))}
                           <Link
-                            href={resolveIntlHref(`/calculators/category/${category.id}`)}
+                            href={resolveIntlHref(
+                              category.id === 'site-calculators'
+                                ? '/embed-widgets'
+                                : `/calculators/category/${category.id === 'fitness' ? 'health' : category.id === 'statistics' ? 'math' : category.id}`
+                            )}
                             className="block py-2 text-sm font-semibold text-[#518231]"
                             onClick={() => setIsMobileMenuOpen(false)}
                           >
