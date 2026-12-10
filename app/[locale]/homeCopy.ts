@@ -61,16 +61,16 @@ export const heroCopy: Record<string, {
   communityBtn: string;
 }> = {
   en: {
-    badge: "302+ Tools — Calculators, Dev Utilities & More",
+    badge: "379+ Tools — Calculators, Dev Utilities & More",
     titlePart1: "The Ultimate",
     titleGradient: "Calculators & Developer Tools",
     titlePart2: "Platform",
-    desc: "The ultimate ecosystem for professionals. Access two hundreds of precise calculators and powerful developer utilities, PDF Tools, Image Tools instantly in your browser.",
+    desc: "The ultimate ecosystem for professionals. Access hundreds of precise calculators, developer utilities, PDF tools, and image editors instantly in your browser.",
     exploreBtn: "Explore Tools",
     communityBtn: "Join Community",
   },
   es: {
-    badge: "Más de 302 Herramientas — Calculadoras y Utilidades Dev",
+    badge: "Más de 379 Herramientas — Calculadoras y Utilidades Dev",
     titlePart1: "La Plataforma Definitiva de",
     titleGradient: "Calculadoras y Herramientas",
     titlePart2: "para Profesionales",
@@ -79,7 +79,7 @@ export const heroCopy: Record<string, {
     communityBtn: "Unirse a la Comunidad",
   },
   fr: {
-    badge: "Plus de 302 Outils — Calculatrices & Utilitaires Développeur",
+    badge: "Plus de 379 Outils — Calculatrices & Utilitaires Développeur",
     titlePart1: "La Plateforme Ultime de",
     titleGradient: "Calculatrices et Outils",
     titlePart2: "pour Développeurs",
@@ -88,7 +88,7 @@ export const heroCopy: Record<string, {
     communityBtn: "Rejoindre la Communauté",
   },
   de: {
-    badge: "302+ Tools — Rechner, Entwickler-Tools & Mehr",
+    badge: "379+ Tools — Rechner, Entwickler-Tools & Mehr",
     titlePart1: "Die Ultimative Plattform für",
     titleGradient: "Rechner & Entwickler-Tools",
     titlePart2: "im Web",

@@ -613,13 +613,13 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8 divide-x divide-slate-200 dark:divide-slate-800">
                <div>
                  <div className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 dark:text-white mb-2">
-                   <AnimatedCounter end={250} suffix="+" />
+                   <AnimatedCounter end={379} suffix="+" />
                  </div>
                  <div className="text-slate-500 dark:text-slate-400 font-medium text-sm sm:text-base">{trustStats.toolsCount}</div>
                </div>
                <div>
                  <div className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 dark:text-white mb-2">
-                   <AnimatedCounter end={100} suffix="+" />
+                   <AnimatedCounter end={145} suffix="+" />
                  </div>
                  <div className="text-slate-500 dark:text-slate-400 font-medium text-sm sm:text-base">{trustStats.devToolsCount}</div>
                </div>
@@ -631,7 +631,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                </div>
                <div>
                  <div className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 dark:text-white mb-2">
-                   <AnimatedCounter end={99} suffix="%" />
+                   <AnimatedCounter end={99.9} decimals={1} suffix="%" />
                  </div>
                  <div className="text-slate-500 dark:text-slate-400 font-medium text-sm sm:text-base">{trustStats.uptime}</div>
                </div>
