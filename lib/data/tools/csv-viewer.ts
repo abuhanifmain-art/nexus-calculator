@@ -327,22 +327,16 @@ The ubiquity of CSV ensures that skills in viewing, editing, validating, and con
   `,
 
   features: [
-    "Instant CSV parsing with spreadsheet-style table rendering",
-    "Inline cell editing with full undo/redo support",
-    "Drag-and-drop file upload with paste support",
-    "Multi-column sorting (ascending/descending)",
-    "Advanced column filtering with search, exact match, and empty value filters",
-    "Global search with case-sensitive toggle and match navigation",
-    "Column resizing, reordering, hide/show, and automatic type detection",
-    "Data analytics panel with row count, column count, duplicates, and type statistics",
-    "CSV validation with malformed row detection and column mismatch warnings",
-    "Bidirectional CSV ↔ JSON conversion with pretty-printed output",
-    "Export to CSV, JSON, TSV, and TXT formats",
-    "Built-in sample datasets (Employee, Product, Financial, Analytics, Student)",
-    "Auto-save with debounced localStorage persistence and session restore",
-    "Word wrap toggle, dark/light theme support, and responsive layout",
-    "Keyboard-navigable table with full accessibility (ARIA labels, focus states)",
-    "100% client-side processing — your data never leaves your browser"
+    "Off-thread Web Worker RFC-4180 CSV/TSV/XLSX/JSON parser with encoding selector (UTF-8, Windows-1252, Latin-1, UTF-16) and manual delimiter & headerless overrides",
+    "60-FPS virtualized spreadsheet grid handling 100,000+ rows smoothly with column resizing, word wrap, and sticky headers",
+    "Full inline cell & header editing (Enter/Tab/Escape), Add/Delete rows & columns, and 25-step Undo/Redo history",
+    "Multi-column sorting (Shift+Click) with currency, percentage, and ISO date awareness + 3-state clear",
+    "Per-column advanced filter builder (contains, equals, numeric >, <, between, regex, empty/not-empty) + O(1) cell search",
+    "Deep statistical column profiler (Min, Mean, Median, Max, Sum, StdDev, P95, inline histograms, unique counts, clickable Top-5 bars)",
+    "Interactive SVG Chart Builder (Bar, Horizontal Bar, Line, Donut) with 1-click SVG & PNG download",
+    "1-Click Data Cleaning suite: deduplicate exact or by key column, remove empty rows, trim whitespace, and auto-fix headers",
+    "Bidirectional CSV ↔ JSON (typed/raw/NDJSON + nested dot-flattening) and filtered export to CSV, TSV, Excel (.xlsx), SQL INSERT, Markdown, and TXT",
+    "Smart Excel formula-injection export guard that neutralizes formulas (=, @) without corrupting valid negative numbers (-42.50)"
   ],
 
   useCases: [
