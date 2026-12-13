@@ -1,86 +1,52 @@
 ---
 title: "Calculateur de Taille"
-metaTitle: "Calculateur de Taille : Conversion cm/pieds et Croissance"
-description: "Convertissez instantanément votre taille entre centimètres, mètres, pieds et pouces, situez votre centile par région et estimez la stature adulte d'un enfant selon la formule de Tanner."
-metaDescription: "Convertissez instantanément cm en pieds et pouces, évaluez votre centile de taille par région et estimez la stature adulte d'un enfant par Tanner."
-metaKeywords: "calculateur de taille, conversion cm en pieds et pouces, taille cible parentale, formule de Tanner, centile de taille, taille moyenne homme femme, taille adulte enfant, calcul IMC"
+description: "Calculateur et convertisseur de taille gratuit : convertissez cm en pieds et pouces, estimez la taille adulte d’un enfant (Khamis-Roche & Tanner), comparez des silhouettes et vérifiez vos centiles."
+metaTitle: "Calculateur de Taille — cm en Pieds & Taille Enfant"
+metaDescription: "Calculateur de taille gratuit : convertissez cm en pieds et pouces, estimez la taille adulte d’un enfant (Khamis-Roche & Tanner) et vérifiez votre centile."
+metaKeywords: "calculateur de taille, convertir cm en pieds et pouces, taille adulte enfant, méthode khamis roche, formule tanner taille, centile taille france, comparateur de taille"
+features:
+  - "Convertisseur instantané entre centimètres (cm), mètres (m), millimètres (mm), pieds/pouces et fractions de pouce (1/4\", 1/8\", 1/16\")"
+  - "Estimateur pédiatrique de taille adulte : méthode Khamis-Roche (4–17,5 ans), formule parentale de Tanner et règle 2× bambin"
+  - "Comparateur visuel proportionnel jusqu’à 4 silhouettes avec mise à l’échelle automatique"
+  - "Centile de taille adulte dans 12 pays avec courbe de Gauss interactive et score Z"
+  - "Calcul intégré de l’IMC, plage de poids santé OMS et indice pondéral"
+useCases:
+  - "Convertir rapidement sa taille en pieds et pouces pour un passeport, un dossier médical ou un guide de tailles"
+  - "Estimer la taille adulte future d’un enfant ou adolescent avec Khamis-Roche ou la cible parentale"
+  - "Comparer visuellement plusieurs tailles côte à côte"
+  - "Situer sa taille par rapport aux moyennes françaises, américaines, allemandes, néerlandaises ou mondiales"
+howToSteps:
+  - "Choisissez Métrique (cm/kg) ou Impérial (ft/in) puis sélectionnez l’un des 5 onglets."
+  - "Dans Convertisseur, saisissez cm, mètres ou pieds/pouces pour voir les résultats décimaux et fractionnaires."
+  - "Dans Taille Enfant, sélectionnez Khamis-Roche (4–17,5 ans) ou Tanner Parental et entrez les mesures."
+  - "Explorez Comparateur Visuel, Centile & Stats ou IMC, puis copiez, partagez ou imprimez le bilan."
 faqs:
-  - question: "Comment convertir précisément une taille en centimètres en pieds et pouces ?"
-    answer: "Divisez d'abord votre taille en centimètres par 2,54 pour obtenir le nombre total de pouces, puisque 1 pouce vaut exactement 2,54 cm selon l'accord international de 1959. Divisez ensuite ce total par 12 pour isoler le nombre entier de pieds ; le reste correspond aux pouces. Par exemple, 175 cm donnent 68,90 pouces, soit 5 pieds et 8,9 pouces."
-  - question: "Quelle est la marge d'erreur de la formule de Tanner pour prédire la taille adulte d'un enfant ?"
-    answer: "La taille cible parentale obtenue par la formule de Tanner offre une estimation génétique assortie d'une dispersion habituelle de ±8,5 cm (couvrant environ 95 % des enfants en bonne santé). La génétique explique 60 % à 80 % de la stature finale, tandis que la nutrition, la qualité du sommeil, l'âge de la puberté et l'état de santé général façonnent le reste."
-  - question: "Pourquoi notre taille varie-t-elle entre le matin et le soir, puis diminue-t-elle avec l'âge ?"
-    answer: "Au fil de la journée, la gravité comprime les disques intervertébraux remplis d'eau, ce qui réduit la stature de 1 à 2 cm entre le réveil et le coucher. À partir de 40 ans environ, la déshydratation progressive de ces disques, le tassement postural et la baisse de densité minérale osseuse entraînent une perte moyenne d'environ 1 cm par décennie."
-  - question: "Comment interpréter un centile de taille par rapport à une moyenne régionale ?"
-    answer: "Un centile indique le pourcentage d'adultes du même sexe et de la même région que vous dépassez en taille. Se situer au 75e centile signifie être plus grand que 75 % de la population de référence et plus petit que 25 %. Comme les moyennes varient fortement d'un pays à l'autre, un adulte de 180 cm se classe au 90e centile mondial mais au 30e centile aux Pays-Bas."
-  - question: "Pourquoi une erreur de 2 cm sur la taille modifie-t-elle sensiblement l'IMC ?"
-    answer: "Dans la formule de Quetelet, la taille exprimée en mètres est élevée au carré au dénominateur (IMC = masse / taille²). Pour une personne de 75 kg, passer de 1,75 m à 1,73 m fait grimper l'indice de masse corporelle de 24,5 à 25,1 kg/m², franchissant artificiellement le seuil de surpoids uniquement à cause d'une mesure imprécise."
+  - question: "Comment convertir des cm en pieds et pouces exactement ?"
+    answer: "Divisez les centimètres par 2,54 pour obtenir le total de pouces, puis divisez par 12 pour obtenir les pieds entiers et le reste en pouces. Exemple : 175 cm ÷ 2,54 = 68,90 pouces = 5 pieds 8,9 pouces (5' 9\")."
+  - question: "Qu’est-ce que la méthode Khamis-Roche pour prédire la taille d’un enfant ?"
+    answer: "Publiée dans Pediatrics (1994/1995), la méthode Khamis-Roche estime la taille adulte entre 4 et 17,5 ans sans radiographie osseuse à partir du sexe, de l’âge, de la taille, du poids et de la moyenne parentale (marge médiane ±5,3 cm garçons, ±4,3 cm filles)."
+  - question: "Comment fonctionne la formule parentale de Tanner avant 4 ans ?"
+    answer: "On fait la moyenne des tailles du père et de la mère, puis on ajoute 6,5 cm pour un garçon ou on retire 6,5 cm pour une fille : (Père + Mère ± 13 cm) / 2, avec une fourchette cible de ±8,5 cm."
+  - question: "Combien font 5 pieds 9 pouces ou 6 pieds en centimètres ?"
+    answer: "5 pieds 9 pouces valent 69 × 2,54 = 175,26 cm. 6 pieds correspondent à 182,88 cm et 160 cm à 5 pieds 3 pouces."
+  - question: "Quelle est la taille moyenne en France et dans le monde ?"
+    answer: "En France, les hommes mesurent en moyenne 178,6 cm et les femmes 164,5 cm. La moyenne mondiale est de 171 cm (hommes) et 159 cm (femmes), tandis que les Pays-Bas culminent à 183,8 cm et 170,4 cm."
+  - question: "Que signifie un centile de taille ?"
+    answer: "Le centile indique le pourcentage d’adultes de même sexe dans le pays choisi qui sont plus petits que vous (au 75e centile, vous dépassez 75 % des adultes)."
+  - question: "Quelle est la part de la génétique dans la taille adulte ?"
+    answer: "La génétique explique 70 % à 80 % de la taille adulte, tandis que 20 % à 30 % dépendent de la nutrition infantile, du sommeil profond et de la santé générale."
+  - question: "Pourquoi perd-on quelques centimètres avec l’âge ?"
+    answer: "À partir de 40 ans, le tassement progressif des disques intervertébraux et la diminution de densité osseuse réduisent la taille d’environ 1 cm par décennie."
 ---
 
-La mesure précise de la stature intervient dans de nombreux usages : dossiers médicaux, suivi pédiatrique dans le carnet de santé, choix de vêtements ou de cadres de vélo et formalités internationales. Si la France, la Belgique, la Suisse et le Système international (SI) expriment la taille en **centimètres** et en **mètres**, les pays anglo-saxons ainsi que l'usage courant au Canada recourent encore aux **pieds** et aux **pouces**.
+## Calculateur de Taille, Convertisseur cm ↔ Pieds & Estimation de Croissance
 
-Notre **calculateur de taille** réunit cinq modules : un convertisseur bidirectionnel exact (centimètres, mètres, millimètres, pieds et pouces décimaux ou fractionnaires), un prédicteur de taille adulte par la **formule de Tanner**, un comparateur visuel entre deux personnes, un calculateur de **centile régional** selon la loi normale et un module d'**IMC**.
+Convertissez exactement entre **centimètres, mètres et pieds/pouces**, estimez la taille adulte future d’un enfant selon **Khamis-Roche (1995)** ou **Tanner**, comparez jusqu’à 4 silhouettes à l’échelle et situez votre centile dans 12 pays.
 
-## Équations de conversion, de croissance et de centile
+### Formules Clés
+- **Pieds & Pouces vers cm :** $\text{cm} = (\text{Pieds} \times 12 + \text{Pouces}) \times 2{,}54$
+- **Taille Cible Parentale (Tanner) :** $(\text{Père} + \text{Mère} \pm 13\text{ cm}) / 2$ ($\pm 8{,}5\text{ cm}$)
+- **Centile Adulte :** Loi normale $z = (x - \mu) / \sigma$ évaluée via $\Phi(z)$.
 
-Depuis l'accord international de 1959, la correspondance métrique-impériale est exacte : **1 pouce vaut 2,54 cm** et **1 pied vaut 12 pouces (30,48 cm)**.
-
-### Conversion métrique-impériale
-
-Pour convertir une taille en centimètres ($H_{\text{cm}}$) vers des pieds entiers et pouces restants, puis effectuer l'inverse :
-
-$$P_{\text{tot}} = \frac{H_{\text{cm}}}{2{,}54}, \qquad \text{Pieds} = \left\lfloor \frac{P_{\text{tot}}}{12} \right\rfloor, \qquad \text{Pouces} = P_{\text{tot}} - 12 \times \text{Pieds}$$
-
-$$H_{\text{cm}} = (12 \times \text{Pieds} + \text{Pouces}) \times 2{,}54$$
-
-* **$H_{\text{cm}}$** désigne la stature en centimètres (et $H_{\text{m}} = H_{\text{cm}} / 100$ en mètres).
-* **$P_{\text{tot}}$** représente la taille totale en pouces décimaux, et $\lfloor \cdot \rfloor$ la partie entière inférieure.
-
-### Taille cible parentale (Tanner) et centile gaussien
-
-En pédiatrie, la **formule de Tanner** estime la taille adulte cible d'un enfant à partir des statures du père ($H_{\text{père}}$) et de la mère ($H_{\text{mère}}$), en intégrant l'écart moyen de dimorphisme sexuel de **13 cm** :
-
-$$H_{\text{garçon}} = \frac{H_{\text{père}} + H_{\text{mère}} + 13}{2}, \qquad H_{\text{fille}} = \frac{H_{\text{père}} + H_{\text{mère}} - 13}{2}$$
-
-La fourchette génétique attendue s'étend sur **±8,5 cm** autour de cette valeur centrale. Pour situer une stature adulte dans une cohorte régionale de moyenne $\mu$ et d'écart-type $\sigma$, l'outil détermine le score $z$ puis le centile cumulatif via la fonction d'erreur de Gauss :
-
-$$z = \frac{H_{\text{cm}} - \mu}{\sigma}, \qquad \text{Centile} = 50 \times \left[1 + \operatorname{erf}\!\left(\frac{z}{\sqrt{2}}\right)\right]$$
-
-Le module d'IMC relie simultanément masse et stature selon la formule de Quetelet ($\text{IMC} = m / H_{\text{m}}^{2}$, avec $m$ en kilogrammes).
-
-## Exemples chiffrés pas à pas
-
-### Cas 1 : Conversion complète et centile d'un homme de 180 cm
-
-1. **Pouces totaux** : 180 divisé par 2,54 donne **70,866 pouces**.
-2. **Pieds et pouces** : la partie entière de 70,866 / 12 vaut **5 pieds** (60 pouces), laissant **10,87 pouces**, affiché **5 pieds 10,9 pouces** (ou 5 pi 10 7/8 po au huitième de pouce).
-3. **Centile régional** : dans la cohorte masculine mondiale (moyenne 171,0 cm, écart-type 7,0 cm), le score $z = (180{,}0 - 171{,}0) / 7{,}0 = +1{,}2857$ situe cet adulte au **90,1e centile**. En Allemagne (moyenne 180,0 cm), cette taille correspond exactement au **50,0e centile** ($z = 0$), tandis qu'aux Pays-Bas (moyenne 183,8 cm, écart-type 7,1 cm), elle correspond au **29,6e centile** ($z = -0{,}535$).
-
-### Cas 2 : Taille cible parentale et comparateur visuel
-
-Soit un père mesurant **182 cm** et une mère mesurant **164 cm** (somme parentale de **346 cm**, différence directe de **18 cm** soit un écart relatif de **11,0 %** dans le comparateur visuel) :
-
-* **Garçon** : (346 + 13) / 2 = **179,5 cm**, plage génétique probable de **171,0 cm à 188,0 cm**.
-* **Fille** : (346 − 13) / 2 = **166,5 cm**, plage probable de **158,0 cm à 175,0 cm**.
-
-Une alimentation riche en protéines, calcium et vitamine D, couplée à un sommeil profond régulier et une activité physique adaptée, favorise pleinement le potentiel de croissance dans cette fourchette.
-
-## Tableau de référence des moyennes régionales et conversions
-
-Ce tableau rassemble les moyennes adultes intégrées au calculateur et le repère usuel observé en France, avec leur conversion exacte :
-
-| Population de référence | Hommes (cm / impérial) | Femmes (cm / impérial) | Écart-type H / F |
-| :--- | :--- | :--- | :--- |
-| **Moyenne mondiale** | 171,0 cm (5 pi 7,3 po) | 159,0 cm (5 pi 2,6 po) | 7,0 / 6,5 cm |
-| **France (repère adulte)** | 178,0 cm (5 pi 10,1 po) | 165,0 cm (5 pi 5,0 po) | ~7,0 / 6,5 cm |
-| **États-Unis** | 175,3 cm (5 pi 9,0 po) | 161,8 cm (5 pi 3,7 po) | 7,4 / 6,9 cm |
-| **Allemagne** | 180,0 cm (5 pi 10,9 po) | 166,0 cm (5 pi 5,4 po) | 7,1 / 6,5 cm |
-| **Pays-Bas** | 183,8 cm (6 pi 0,4 po) | 170,4 cm (5 pi 7,1 po) | 7,1 / 6,5 cm |
-| **Japon** | 170,8 cm (5 pi 7,2 po) | 158,0 cm (5 pi 2,2 po) | 6,1 / 5,8 cm |
-
-## Erreurs courantes de mesure et limites à connaître
-
-* **Confondre pieds décimaux et pieds-pouces** : Écrire « 5,9 pieds » pour « 5 pieds 9 pouces » reste l'erreur la plus fréquente. Comme un pied compte 12 pouces, **5 pi 9 po** valent **5,75 pieds** (**175,26 cm**), alors que **5,9 pieds** représentent **179,83 cm** — soit **4,57 cm** d'écart.
-* **Négliger le protocole de mesure** : Mesurez pieds nus, talons, fesses et omoplates contre un mur plat, regard horizontal sur le plan de Francfort et à heure fixe, idéalement le matin avant la compression discale diurne de 1 à 2 cm.
-* **Surestimer la portée clinique de Tanner** : La taille cible parentale ignore l'âge osseux, une puberté précoce ou tardive et les troubles endocriniens. Elle complète sans remplacer le suivi pédiatrique sur les courbes officielles (AFPA-INSERM en France, OMS au Canada).
-* **Ignorer l'effet de l'âge sur les centiles** : La stature maximale est atteinte vers 20 ans puis diminue d'environ 1 cm par décennie après 40 ans ; comparer un senior à une cohorte jeune fausse le centile affiché.
+### Calculateurs Associés
+- [Calculateur d’IMC](/fr/calculatrices/calculatrice-imc) · [Calculateur d’Âge](/fr/calculatrices/calculatrice-age) · [Calculateur de Calories](/fr/calculatrices/calculateur-de-calories)

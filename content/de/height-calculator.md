@@ -1,99 +1,52 @@
 ---
 title: "Größenrechner"
-metaTitle: "Größenrechner: cm in Fuß & Zoll und Kindergröße berechnen"
-description: "Rechnen Sie Körpergrößen präzise zwischen Zentimetern, Metern sowie Fuß und Zoll um, prüfen Sie Perzentile im DACH-Raum und schätzen Sie die spätere Erwachsenengröße von Kindern."
-metaDescription: "Körpergröße exakt von cm in Fuß und Zoll umrechnen, mit DACH-Perzentilen vergleichen und die zu erwartende Kindergröße nach Tanner berechnen."
-metaKeywords: "größenrechner, cm in fuß und zoll, körpergröße umrechnen, kindergröße berechnen, tanner formel, größenperzentil deutschland österreich schweiz, fuß in cm"
+description: "Kostenloser Größenrechner: cm in Fuß & Zoll umrechnen, Kindergröße nach Khamis-Roche & Tanner vorhersagen, Silhouetten vergleichen & Perzentile für 12 Länder prüfen."
+metaTitle: "Größenrechner — cm in Fuß & Zoll & Kindergröße"
+metaDescription: "Kostenloser Größenrechner: cm in Fuß & Zoll umrechnen, Kindergröße nach Khamis-Roche & Tanner prognostizieren, Silhouetten vergleichen & Perzentile prüfen."
+metaKeywords: "größenrechner, körpergröße umrechnen, cm in fuß und zoll, kindergröße berechnen, khamis roche rechner, tanner zielgröße, körpergröße perzentil deutschland, größenvergleich"
+features:
+  - "Sofort-Umrechner zwischen Zentimetern (cm), Metern (m), Millimetern (mm), Fuß/Zoll und gekürzten Zoll-Brüchen (1/4\", 1/8\", 1/16\")"
+  - "Klinische Kindergrößen-Prognose mit Khamis-Roche (4–17,5 Jahre), Tanner-Elterngrößenformel und 2×-Kleinkind-Regel"
+  - "Maßstabsgetreuer Silhouetten-Vergleich für 2 bis 4 Personen mit automatischer Skalierung"
+  - "Erwachsenen-Perzentilrechner für 12 Länder (inkl. Deutschland, USA, Niederlande) mit Gauß-Glockenkurve und Z-Score"
+  - "Integrierter BMI-, WHO-Normalgewichts- und Ponderal-Index-Rechner für metrische und imperiale Einheiten"
+useCases:
+  - "Exakte Umrechnung von Körpergröße zwischen cm und Fuß/Zoll für Ausweise, Visa, Sport oder internationale Größen"
+  - "Vorhersage der voraussichtlichen Endgröße von Kindern und Jugendlichen nach Khamis-Roche oder Tanner"
+  - "Visueller Größenvergleich zwischen Partnern, Freunden oder Länderdurchschnitten"
+  - "Einordnung der eigenen Körpergröße anhand deutscher, europäischer oder weltweiter Perzentile"
+howToSteps:
+  - "Wählen Sie oben Metrisch (cm/kg) oder Imperial (ft/in) und öffnen Sie einen der 5 Modi."
+  - "Geben Sie im Umrechner cm, Meter oder Fuß/Zoll ein, um Dezimal- und Bruchwerte sofort zu sehen."
+  - "Wählen Sie unter Kindergröße Khamis-Roche (4–17,5 J.) oder Tanner-Zielgröße und tragen Sie die Körpermaße ein."
+  - "Nutzen Sie Größenvergleich, Perzentil & Statistik oder BMI und kopieren, teilen oder drucken Sie den Bericht."
 faqs:
-  - question: "Welche Formel verwendet der Größenrechner für die Umrechnung von cm in Fuß und Zoll?"
-    answer: "Grundlage ist die international verbindliche Definition aus dem Jahr 1959: 1 Zoll entspricht exakt 2,54 cm und 1 Fuß entspricht genau 12 Zoll beziehungsweise 30,48 cm. Um Zentimeter umzurechnen, teilen Sie den Wert zunächst durch 2,54 für die Gesamtzoll und dividieren das Ergebnis anschließend ganzzahlig durch 12 für den Fuß-Anteil; der Rest ergibt die verbleibenden Zoll."
-  - question: "Warum entsprechen 5,5 Fuß nicht 5 Fuß und 5 Zoll?"
-    answer: "Weil das angloamerikanische System zwölfteilig (duodezimal) und nicht zehnteilig aufgebaut ist. Ein halber Fuß (0,5 Fuß) entspricht daher genau 6 Zoll, nicht 5 Zoll. Somit sind 5,5 Fuß gleichbedeutend mit 5 Fuß 6 Zoll beziehungsweise 167,64 cm, während 5 Fuß 5 Zoll lediglich 165,10 cm entsprechen."
-  - question: "Wie hoch ist die durchschnittliche Körpergröße in Deutschland, Österreich und der Schweiz?"
-    answer: "Im DACH-Raum zählen Erwachsene im weltweiten Vergleich zu den überdurchschnittlich großen Bevölkerungen. Junge bis mittelalte Männer erreichen im Schnitt etwa 179 bis 180 cm (Deutschland rund 180,0 cm, Österreich etwa 178,5 cm, Schweiz rund 179,0 cm), Frauen durchschnittlich etwa 165 bis 166 cm. Über alle Altersgruppen hinweg liegen die Gesamtdurchschnitte aufgrund des altersbedingten Größenverlusts leicht darunter."
-  - question: "Warum ist die Körpergröße morgens höher als am Abend?"
-    answer: "Über den Tag drückt die Schwerkraft Flüssigkeit aus den elastischen Bandscheiben der Wirbelsäule heraus. Dadurch schrumpft ein erwachsener Mensch im Tagesverlauf meist um 1,5 bis 2,0 cm. Während des liegenden Schlafs saugen sich die Bandscheiben wieder voll. Für vergleichbare Messungen sollten Sie stets zur selben Tageszeit messen."
-  - question: "Wie genau ist die Kindergrößen-Vorhersage nach der mittleren Elterngröße?"
-    answer: "Die Zielgrößenformel nach Tanner liefert eine genetische Orientierung mit einer typischen Schwankungsbreite von plus/minus 8,5 cm (entsprechend etwa zwei Standardabweichungen). Rund 60 bis 80 % der Endgröße sind genetisch bedingt; den Rest beeinflussen Ernährung, Schlaf, Pubertätszeitpunkt und Gesundheit. Für medizinische Wachstumsprognosen nutzt die Kinderheilkunde zusätzlich Röntgenaufnahmen der linken Hand zur Knochenalterbestimmung."
+  - question: "Wie rechne ich cm exakt in Fuß und Zoll um?"
+    answer: "Teilen Sie Zentimeter durch 2,54 für die Gesamtzollzahl, teilen Sie durch 12 für volle Fuß und behalten Sie den Rest als Zoll. Beispiel: 175 cm ÷ 2,54 = 68,90 Zoll = 5 Fuß 8,9 Zoll (ca. 5' 9\")."
+  - question: "Wie genau ist die Khamis-Roche-Methode zur Kindergrößen-Vorhersage?"
+    answer: "Die in Pediatrics (1994/1995) veröffentlichte Khamis-Roche-Methode prognostiziert die Endgröße für 4- bis 17,5-Jährige ohne Handwurzel-Röntgen aus Geschlecht, Alter, Größe, Gewicht und Elterngröße mit einem medianen Fehler von ±5,3 cm (Jungen) bzw. ±4,3 cm (Mädchen)."
+  - question: "Wie funktioniert die Tanner-Formel für Kinder unter 4 Jahren?"
+    answer: "Man mittelt Vater- und Muttergröße und addiert 6,5 cm bei Jungen bzw. subtrahiert 6,5 cm bei Mädchen: (Vater + Mutter ± 13 cm) / 2. Der genetische 95-%-Zielbereich beträgt ±8,5 cm."
+  - question: "Wie viel cm sind 5 Fuß 9 Zoll oder 6 Fuß?"
+    answer: "5 Fuß 9 Zoll entsprechen 69 × 2,54 = 175,26 cm. 6 Fuß entsprechen genau 182,88 cm und 160 cm entsprechen 5 Fuß 3,0 Zoll."
+  - question: "Wie groß sind Erwachsene im Durchschnitt in Deutschland und weltweit?"
+    answer: "In Deutschland liegt der Durchschnitt bei ca. 180,0 cm (Männer) und 166,0 cm (Frauen). Weltweit liegt er bei 171 cm bzw. 159 cm, in den Niederlanden bei 183,8 cm bzw. 170,4 cm."
+  - question: "Was sagt das Größen-Perzentil aus?"
+    answer: "Das Perzentil zeigt, wie viel Prozent der gleichgeschlechtlichen Erwachsenen in einem Land kleiner sind als Sie (beim 75. Perzentil sind Sie größer als 75 %)."
+  - question: "Wie stark bestimmen Gene gegenüber Ernährung die Körpergröße?"
+    answer: "Etwa 70 % bis 80 % der Endgröße sind genetisch bedingt; die übrigen 20 % bis 30 % hängen von Ernährung, ausreichend Schlaf und Gesundheit im Kindesalter ab."
+  - question: "Warum schrumpfen Erwachsene mit zunehmendem Alter?"
+    answer: "Ab etwa 40 Jahren führen Flüssigkeitsverlust in den Bandscheiben und Veränderungen der Knochendichte zu einem Größenrückgang von rund 1 cm pro Jahrzehnt."
 ---
 
-## Körpergröße exakt umrechnen, einordnen und prognostizieren
+## Körpergrößen-Rechner: cm ↔ Fuß & Zoll, Kindergrößen-Prognose & Perzentile
 
-Im gesamten deutschsprachigen Raum (Deutschland, Österreich und Schweiz) bildet das metrische Einheitensystem (SI) mit Metern (`m`), Zentimetern (`cm`) und Millimetern (`mm`) den verbindlichen Maßstab für Personalausweise, Reisepässe, medizinische Vorsorgeuntersuchungen und Konfektionsgrößen. Sobald jedoch internationale Formulare, US-Reiseanträge, Sportausrüstung, Fahrräder oder Größenangaben aus Großbritannien und Nordamerika ins Spiel kommen, begegnen Ihnen Fuß (`ft`) und Zoll (`in`).
+Rechnen Sie Körpergrößen exakt zwischen **Zentimetern, Metern und Fuß/Zoll** um, bestimmen Sie die voraussichtliche Endgröße von Kindern mit **Khamis-Roche (1995)** oder der **Tanner-Zielgröße**, vergleichen Sie bis zu 4 Silhouetten maßstabsgetreu und ermitteln Sie Ihr Perzentil für 12 Länder.
 
-Unser **Größenrechner** deckt fünf zentrale Anwendungen in einem Werkzeug ab: die exakte Umrechnung zwischen metrischen und angloamerikanischen Längeneinheiten inklusive Zoll-Bruchdarstellung, die genetische Kindergrößen-Prognose nach Tanner, den direkten Größenvergleich zweier Personen, die statistische Perzentil-Einordnung anhand regionaler Normalverteilungen sowie eine integrierte Einordnung für den Body-Mass-Index (BMI).
+### Wichtige Formeln
+- **Fuß & Zoll in cm:** $\text{cm} = (\text{Fuß} \times 12 + \text{Zoll}) \times 2{,}54$
+- **Tanner-Zielgröße:** $(\text{Vater} + \text{Mutter} \pm 13\text{ cm}) / 2$ ($\pm 8{,}5\text{ cm}$)
+- **Erwachsenen-Perzentil:** Normalverteilung $z = (x - \mu) / \sigma$ ausgewertet über $\Phi(z)$.
 
-## Mathematische Formeln für Umrechnung, Kindergröße und Perzentile
-
-Alle Umrechnungen im Rechner stützen sich auf die seit 1959 weltweit einheitlich festgelegte metrische Definition des internationalen Zolls (`1 Zoll = 2,54 cm` exakt) und des Fußes (`1 Fuß = 12 Zoll = 30,48 cm` exakt):
-
-```text
-Zentimeter in Fuß & Zoll:
-  Zoll_gesamt = h_cm / 2,54
-  Fuß         = abrunden(Zoll_gesamt / 12)
-  Restzoll    = Zoll_gesamt - (Fuß * 12)
-
-Fuß & Zoll in Zentimeter:
-  h_cm = (Fuß * 12 + Zoll) * 2,54
-  h_m  = h_cm / 100
-```
-
-Für die Vorhersage der späteren Erwachsenengröße eines Kindes nutzt der Rechner die etablierte **Tanner-Formel der mittleren Elterngröße** (genetische Zielgröße). Dabei gleicht der Korrekturwert von `13 cm` den biologischen mittleren Größenunterschied zwischen Männern und Frauen aus:
-
-```text
-Junge:   h_Ziel = (h_Vater + h_Mutter + 13 cm) / 2
-Mädchen: h_Ziel = (h_Vater + h_Mutter - 13 cm) / 2
-Genetischer Zielkorridor: h_Ziel ± 8,5 cm
-```
-
-Zur statistischen Einordnung einer Körpergröße `h` innerhalb einer Vergleichsbevölkerung berechnet der Perzentil-Modus zunächst den standardisierten **z-Wert** aus dem geschlechtsspezifischen Mittelwert `μ` und der Standardabweichung `σ` (beide in Zentimetern):
-
-```text
-z = (h - μ) / σ
-Perzentil = Φ(z) * 100 %
-```
-
-Dabei bezeichnet `Φ(z)` die Verteilungsfunktion der Standardnormalverteilung. Ein Ergebnis im 75. Perzentil bedeutet beispielsweise, dass die eingegebene Körpergröße größer ist als die von 75 Prozent der Vergleichsgruppe gleichen Geschlechts.
-
-## Schritt-für-Schritt-Rechenbeispiele
-
-### Beispiel 1: Umrechnung von 178,5 cm in Fuß und Zoll
-
-Angenommen, Sie möchten eine Körpergröße von **178,5 cm** (`1,785 m`) für ein internationales Sportprofil in Fuß und Zoll umrechnen:
-
-1. **Gesamtzoll ermitteln:** `178,5 cm / 2,54 = 70,2756 Zoll`.
-2. **Ganze Fuß bestimmen:** `70,2756 / 12 = 5,8563`, der ganzzahlige Anteil beträgt somit **5 Fuß** (entsprechend `60 Zoll`).
-3. **Verbleibende Zoll berechnen:** `70,2756 − 60 = 10,2756 Zoll`, gerundet auf zwei Nachkommastellen **10,28 Zoll**.
-4. **Ergebnis:** `178,5 cm` entsprechen **5 Fuß 10,28 Zoll** (Kurzschreibweise `5′ 10,3″` oder handwerksnah `5′ 10 1/4″`).
-
-Im deutschen Männer-Referenzdatensatz (`μ = 180,0 cm`, `σ = 7,1 cm`) ergibt `178,5 cm` einen z-Wert von `(178,5 − 180,0) / 7,1 = −0,21`, was rund dem **42. Perzentil** (`41,6 %`) entspricht und damit sehr nahe am Bevölkerungsdurchschnitt liegt.
-
-### Beispiel 2: Genetische Zielgröße eines Kindes
-
-Ein Vater misst **182,0 cm**, die Mutter **167,0 cm**.
-
-- **Für einen Sohn:** `(182,0 + 167,0 + 13,0) / 2 = 362,0 / 2 = 181,0 cm`. Der statistisch erwartete genetische Zielkorridor liegt zwischen **172,5 cm** und **189,5 cm**.
-- **Für eine Tochter:** `(182,0 + 167,0 − 13,0) / 2 = 336,0 / 2 = 168,0 cm`. Der erwartete Korridor reicht von **159,5 cm** bis **176,5 cm**; `168,0 cm` entsprächen in Deutschland etwa dem **62. Perzentil** junger Frauen.
-
-## Referenztabelle: Metrische Umrechnung und regionale Durchschnittsgrößen
-
-Die folgende Übersicht zeigt häufige Körpergrößen zwischen `155 cm` und `195 cm` mit exakten metrischen und angloamerikanischen Entsprechungen:
-
-| Zentimeter | Meter | Gesamtzoll | Fuß & Zoll (dezimal) | Gerundet |
-| :--- | :--- | :--- | :--- | :--- |
-| 155,0 cm | 1,55 m | 61,0 Zoll | 5 Fuß 1,0 Zoll | 5′ 1″ |
-| 165,0 cm | 1,65 m | 65,0 Zoll | 5 Fuß 5,0 Zoll | 5′ 5″ |
-| 170,0 cm | 1,70 m | 66,9 Zoll | 5 Fuß 6,9 Zoll | 5′ 7″ |
-| 175,0 cm | 1,75 m | 68,9 Zoll | 5 Fuß 8,9 Zoll | 5′ 9″ |
-| 180,0 cm | 1,80 m | 70,9 Zoll | 5 Fuß 10,9 Zoll | 5′ 11″ |
-| 185,0 cm | 1,85 m | 72,8 Zoll | 6 Fuß 0,8 Zoll | 6′ 1″ |
-| 195,0 cm | 1,95 m | 76,8 Zoll | 6 Fuß 4,8 Zoll | 6′ 5″ |
-
-Zum geografischen Vergleich liegen erwachsene Männer im Schnitt in den Niederlanden bei rund `183,8 cm`, in Deutschland bei `180,0 cm`, in der Schweiz bei etwa `179,0 cm`, in Österreich bei rund `178,5 cm`, in den USA bei `175,3 cm` und im weltweiten Mittel bei `171,0 cm`. Bei Frauen betragen die entsprechenden Richtwerte etwa `170,4 cm` (Niederlande), `166,0 cm` (Deutschland), `165,0 bis 166,0 cm` (Österreich und Schweiz), `161,8 cm` (USA) und `159,0 cm` (Weltmittel). Diese regionalen Unterschiede verdeutlichen, warum derselbe Messwert je nach Land in ganz unterschiedlichen Perzentilbereichen liegt und stets im passenden Bevölkerungskontext eingeordnet werden sollte.
-
-## Praxistipps für präzise Messungen und häufige Stolperfallen
-
-- **Korrekte Messhaltung nach Frankfurter Horizontale:** Messen Sie barfuß auf hartem, ebenem Boden. Fersen, Gesäß, Schulterblätter und Hinterkopf berühren leicht die Wand, während der Blick waagerecht nach vorn gerichtet ist. Ein rechtwinkliges Buch oder ein Anschlagwinkel verhindert ein Abkippen des Messstabs.
-- **Tageszeit konsequent einhalten:** Durch die Belastung der Wirbelsäule nimmt die Körpergröße zwischen Aufstehen und Schlafengehen um rund `1,5 bis 2,0 cm` ab. Vergleichen Sie Verlaufswerte bei Kindern und Jugendlichen daher immer zur gleichen Tageszeit, idealerweise am Vormittag.
-- **Dezimalfuß nicht mit Fuß und Zoll verwechseln:** Eine der häufigsten Umrechnungsfallen entsteht bei Angaben wie `5,8 Fuß`. Das entspricht nicht `5 Fuß 8 Zoll` (`172,72 cm`), sondern `5 Fuß` plus `0,8 mal 12 Zoll`, also `5 Fuß 9,6 Zoll` (`176,78 cm`) – eine Abweichung von gut vier Zentimetern.
-- **Altersbedingter Größenverlust und pädiatrische Grenzen:** Ab etwa dem 40. Lebensjahr schrumpfen Menschen im Schnitt um rund einen Zentimeter pro Jahrzehnt durch Wasserverlust der Bandscheiben, Haltungsänderungen und abnehmende Knochendichte. Bei Kindern ersetzt die Tanner-Formel keine kinderärztliche Beurteilung: Starke Abweichungen von der individuellen Wachstumskurve im gelben U-Untersuchungsheft (Deutschland), im Eltern-Kind-Pass (Österreich) oder im Gesundheitsheft (Schweiz) sollten stets medizinisch abgeklärt werden.
+### Verwandte Rechner
+- [BMI-Rechner](/de/rechner/bmi-rechner) · [Altersrechner](/de/rechner/alter-rechner) · [Kalorienrechner](/de/rechner/kalorienrechner)

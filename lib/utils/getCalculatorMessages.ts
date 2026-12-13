@@ -78,6 +78,7 @@ export const SLUG_TO_NAMESPACE: Record<string, string[]> = {
   'concrete-calculator': ['ConcreteCalculator'],
   'conversion-calculator': ['ConversionCalculator'],
   'bmi-calculator': ['BmiCalculator'],
+  'height-calculator': ['HeightCalculator'],
   'calorie-calculator': ['CalorieCalculator'],
   'body-fat-calculator': ['BodyFatCalculator'],
   'bmr-calculator': ['BMRCalculator'],

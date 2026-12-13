@@ -729,14 +729,18 @@ const baseCalculators: CalculatorDef[] = [
     },
     title: "Height Calculator",
     category: "Health",
-    description: "Convert height between feet/inches and cm/m. Compare heights with visual human silhouettes, predict child heights, and analyze average height percentiles.",
+    description: "Convert height between cm, meters, and feet/inches, predict child adult stature with Khamis-Roche & Mid-Parental formulas, compare silhouettes, and check regional height percentiles.",
     meta: {
-      title: "Height Calculator: Convert Feet & CM, Compare visually (Free)",
-      description: "Use our free online Height Calculator to instantly convert feet, inches, and cm. Visually compare heights, find your percentile, and predict child growth accurately.",
-      keywords: "height calculator, feet to cm, height comparison, child height predictor, average human height, height percentile calculator, height converter",
-      lastUpdated: "2026-05-25"
+      title: "Height Calculator — cm to Feet & Child Height Predictor",
+      description: "Free Height Calculator & Converter: convert cm to feet and inches, predict child adult height with Khamis-Roche & Mid-Parental formulas, and check percentiles.",
+      keywords: "height calculator, height calculator cm to feet, feet to cm, child height predictor, khamis roche height calculator, mid parental height, height percentile calculator, height comparison",
+      lastUpdated: "2026-12-13"
     },
-    fields: [],
+    fields: [
+      { id: "heightCm", label: "Height (cm)", type: "number", defaultValue: 175, min: 40, max: 260, unit: "cm" },
+      { id: "fatherCm", label: "Father's Height (cm)", type: "number", defaultValue: 178, min: 120, max: 235, unit: "cm" },
+      { id: "motherCm", label: "Mother's Height (cm)", type: "number", defaultValue: 164, min: 120, max: 220, unit: "cm" }
+    ],
     logicModule: "math"
   },
   {

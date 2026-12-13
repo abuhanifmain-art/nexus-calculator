@@ -1398,9 +1398,104 @@ export const healthMatrices: CalculatorMatrixDef[] = [
   },
   {
     "slugs": [
-      "ideal-weight-calculator",
-      "healthy-weight-calculator",
       "height-calculator"
+    ],
+    "title": "Height Conversion Chart (cm to Feet & Inches) & US Adult Percentiles",
+    "description": "Exact metric-to-imperial height benchmarks with total inches and US CDC adult male/female percentiles (click any row to load into the calculator).",
+    "headers": [
+      "Height (cm / m)",
+      "Feet & Inches",
+      "Total Inches",
+      "US Male %ile",
+      "US Female %ile"
+    ],
+    "translations": {
+      "es": {
+        "title": "Tabla de Conversión de Altura (cm a Pies y Pulgadas) y Percentiles",
+        "description": "Equivalencias exactas entre sistema métrico e imperial con pulgadas totales y percentiles adultos (clic para cargar).",
+        "headers": [
+          "Estatura (cm / m)",
+          "Pies y Pulgadas",
+          "Pulgadas Tot.",
+          "Percentil H (EE.UU.)",
+          "Percentil M (EE.UU.)"
+        ]
+      },
+      "fr": {
+        "title": "Table de Conversion de Taille (cm en Pieds & Pouces) et Centiles",
+        "description": "Équivalences exactes métrique/impérial avec pouces totaux et centiles adultes (cliquez une ligne pour charger).",
+        "headers": [
+          "Taille (cm / m)",
+          "Pieds & Pouces",
+          "Pouces Tot.",
+          "Centile H (US)",
+          "Centile F (US)"
+        ]
+      },
+      "de": {
+        "title": "Größentabelle (cm in Fuß & Zoll) & Erwachsenen-Perzentile",
+        "description": "Exakte Umrechnung zwischen cm, Metern und Fuß/Zoll inklusive Erwachsenen-Perzentilen (Zeile anklicken zum Laden).",
+        "headers": [
+          "Größe (cm / m)",
+          "Fuß & Zoll",
+          "Zoll Gesamt",
+          "Perzentil M (US)",
+          "Perzentil F (US)"
+        ]
+      }
+    },
+    "rows": [
+      {
+        "label": "152.4 cm (1.52 m)",
+        "values": ["5' 0.0\"", "60.0 in", "0.1%", "8.7%"],
+        "params": { "cm": "152.4" }
+      },
+      {
+        "label": "160.0 cm (1.60 m)",
+        "values": ["5' 3.0\"", "63.0 in", "1.9%", "39.7%"],
+        "params": { "cm": "160" }
+      },
+      {
+        "label": "165.1 cm (1.65 m)",
+        "values": ["5' 5.0\"", "65.0 in", "8.4%", "68.4%"],
+        "params": { "cm": "165.1" }
+      },
+      {
+        "label": "170.0 cm (1.70 m)",
+        "values": ["5' 6.9\"", "66.9 in", "23.7%", "88.3%"],
+        "params": { "cm": "170" }
+      },
+      {
+        "label": "175.3 cm (1.75 m)",
+        "values": ["5' 9.0\"", "69.0 in", "50.0%", "97.5%"],
+        "params": { "cm": "175.3" }
+      },
+      {
+        "label": "180.0 cm (1.80 m)",
+        "values": ["5' 10.9\"", "70.9 in", "73.7%", "99.6%"],
+        "params": { "cm": "180" }
+      },
+      {
+        "label": "182.9 cm (1.83 m)",
+        "values": ["6' 0.0\"", "72.0 in", "84.8%", "99.9%"],
+        "params": { "cm": "182.9" }
+      },
+      {
+        "label": "188.0 cm (1.88 m)",
+        "values": ["6' 2.0\"", "74.0 in", "95.7%", "99.99%"],
+        "params": { "cm": "188" }
+      },
+      {
+        "label": "193.0 cm (1.93 m)",
+        "values": ["6' 4.0\"", "76.0 in", "99.2%", "99.99%"],
+        "params": { "cm": "193" }
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "ideal-weight-calculator",
+      "healthy-weight-calculator"
     ],
     "title": "Ideal Body Weight (Devine Formula) & WHO Healthy Range by Height",
     "description": "Clinical ideal weight reference for adult men and women paired with the full WHO healthy BMI (18.5–24.9) range.",

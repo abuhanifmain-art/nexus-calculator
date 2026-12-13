@@ -154,7 +154,7 @@ export const healthMathStatsFormulas: CalculatorFormulaDef[] = [
 
   // 4. Ideal & Healthy Weight
   {
-    slugs: ['ideal-weight-calculator', 'healthy-weight-calculator', 'height-calculator'],
+    slugs: ['ideal-weight-calculator', 'healthy-weight-calculator'],
     name: 'Devine Ideal Body Weight & WHO Healthy Range Formula',
     formula: 'Men: IBW = 50 + 2.3 × (H_in - 60) kg  |  Women: IBW = 45.5 + 2.3 × (H_in - 60) kg',
     latex: '\\text{IBW}_{\\text{M}} = 50 + 2.3(H_{\\text{in}} - 60), \\quad \\text{IBW}_{\\text{F}} = 45.5 + 2.3(H_{\\text{in}} - 60)',
@@ -191,6 +191,57 @@ export const healthMathStatsFormulas: CalculatorFormulaDef[] = [
           { symbol: 'H_in', name: 'Körpergröße in Zoll', description: 'Größe in cm geteilt durch 2,54' },
         ],
         stepByStep: '1. 60 Zoll (152,4 cm) von der Größe abziehen. 2. Mit 2,3 kg multiplizieren. 3. 50 kg (Männer) bzw. 45,5 kg (Frauen) addieren und mit WHO-BMI 18,5–24,9 abgleichen.',
+      },
+    },
+  },
+
+  // 4b. Height Conversion, Khamis-Roche & Mid-Parental Height Prediction
+  {
+    slugs: ['height-calculator'],
+    name: 'Height Conversion (cm ↔ ft/in), Khamis-Roche & Mid-Parental Formula',
+    formula: 'cm = (ft × 12 + in) × 2.54  |  Mid-Parental = (Father + Mother ± 13 cm) / 2  |  Khamis-Roche = B₀ + b₁H + b₂W + b₃MPH',
+    latex: 'H_{\\text{cm}} = (12\\,\\text{ft} + \\text{in}) \\times 2.54, \\quad \\hat{H}_{\\text{MP}} = \\frac{H_F + H_M \\pm 13}{2}, \\quad \\hat{H}_{\\text{KR}} = B_0 + b_1 H + b_2 W + b_3 \\text{MPH}',
+    variables: [
+      { symbol: 'H_cm', name: 'Height in Centimeters', description: 'Exact standing stature in cm (1 inch = 2.54 cm exact)' },
+      { symbol: 'H_F, H_M', name: 'Biological Parents’ Heights', description: 'Father’s and mother’s heights in cm (+13 cm for boys, −13 cm for girls)' },
+      { symbol: 'B₀, b₁..b₃', name: 'Khamis-Roche Coefficients', description: 'Age- and sex-specific 1995 Pediatrics regression weights (ages 4.0–17.5)' },
+      { symbol: 'z', name: 'Regional Height Z-Score', description: 'Standardized deviation (H − μ) / σ mapped to normal percentile Φ(z)' },
+    ],
+    stepByStep: '1. Convert between metric and imperial via 1 in = 2.54 cm (divide cm by 2.54, then divide by 12 for feet and remainder inches). 2. For child adult height (ages 4–17.5), apply Khamis-Roche weights to current height, weight, and mid-parental height; for infants under 4, use Tanner Mid-Parental (±8.5 cm). 3. Compute regional adult percentile via Z = (H − μ) / σ.',
+    faq: {
+      question: 'What is the exact formula to convert cm to feet/inches and predict child height?',
+      answer: 'Divide cm by 2.54 for total inches, then divide by 12 for whole feet and remainder inches. For child adult stature, use Tanner Mid-Parental (Father + Mother ± 13 cm) / 2 or Khamis-Roche regression (ages 4–17.5) combining child height, weight, and parental average.',
+    },
+    translations: {
+      es: {
+        name: 'Fórmula de Conversión de Altura (cm ↔ ft/in), Khamis-Roche y Tanner',
+        variables: [
+          { symbol: 'H_cm', name: 'Estatura en Centímetros', description: 'Altura exacta en cm (1 pulgada = 2,54 cm exactos)' },
+          { symbol: 'H_F, H_M', name: 'Estatura de los Padres', description: 'Altura del padre y la madre en cm (+13 cm niños, −13 cm niñas)' },
+          { symbol: 'B₀, b₁..b₃', name: 'Coeficientes Khamis-Roche', description: 'Pesos de regresión Pediatrics 1995 por sexo y edad (4–17,5 años)' },
+          { symbol: 'z', name: 'Puntuación Z Regional', description: 'Desviación (H − μ) / σ convertida a percentil normal Φ(z)' },
+        ],
+        stepByStep: '1. Divida cm entre 2,54 para pulgadas totales y entre 12 para pies y pulgadas. 2. Para niños de 4–17,5 años use Khamis-Roche; para menores de 4 años use Tanner Parental (±8,5 cm). 3. Calcule el percentil mediante Z = (H − μ) / σ.',
+      },
+      fr: {
+        name: 'Formule de Conversion de Taille (cm ↔ ft/in), Khamis-Roche & Tanner',
+        variables: [
+          { symbol: 'H_cm', name: 'Taille en Centimètres', description: 'Taille exacte en cm (1 pouce = 2,54 cm exact)' },
+          { symbol: 'H_F, H_M', name: 'Tailles des Parents', description: 'Tailles du père et de la mère en cm (+13 cm garçons, −13 cm filles)' },
+          { symbol: 'B₀, b₁..b₃', name: 'Coefficients Khamis-Roche', description: 'Poids de régression Pediatrics 1995 selon âge et sexe (4–17,5 ans)' },
+          { symbol: 'z', name: 'Score Z Régional', description: 'Écart centré réduit (H − μ) / σ converti en centile Φ(z)' },
+        ],
+        stepByStep: '1. Divisez cm par 2,54 pour les pouces totaux puis par 12 pour pieds et pouces. 2. Entre 4 et 17,5 ans appliquez Khamis-Roche ; avant 4 ans utilisez Tanner (±8,5 cm). 3. Calculez le centile adulte via Z = (H − μ) / σ.',
+      },
+      de: {
+        name: 'Größenumrechnung (cm ↔ ft/in), Khamis-Roche- & Tanner-Formel',
+        variables: [
+          { symbol: 'H_cm', name: 'Körpergröße in cm', description: 'Exakte Größe in Zentimetern (1 Zoll = exakt 2,54 cm)' },
+          { symbol: 'H_F, H_M', name: 'Elterngrößen', description: 'Größe von Vater und Mutter in cm (+13 cm Jungen, −13 cm Mädchen)' },
+          { symbol: 'B₀, b₁..b₃', name: 'Khamis-Roche-Koeffizienten', description: 'Alters- & geschlechtsspezifische Regressionswerte (4–17,5 Jahre)' },
+          { symbol: 'z', name: 'Regionaler Z-Score', description: 'Standardabweichung (H − μ) / σ für das Perzentil Φ(z)' },
+        ],
+        stepByStep: '1. cm durch 2,54 für Gesamtzoll und durch 12 für Fuß und Restzoll teilen. 2. Für 4–17,5 Jahre Khamis-Roche anwenden; darunter Tanner-Zielgröße (±8,5 cm). 3. Perzentil über Z = (H − μ) / σ bestimmen.',
       },
     },
   },
