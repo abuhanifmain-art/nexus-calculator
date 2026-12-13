@@ -111,15 +111,14 @@ Manual copy-pasting is slow and frustrating. The generator features an advanced 
   `,
 
   features: [
-    "Interactive Visual Grid Editor with row and column addition, deletion, and reordering.",
-    "Visual Merge & Split mechanics: Easily manage complex colspan and rowspan values with a click.",
-    "Comprehensive Styling Controls: Fine-tune borders, padding, text alignments, hover states, and shadow effects.",
-    "Framework Support: Generates pure semantic HTML, React JSX, Tailwind CSS, Bootstrap, and Markdown table syntax.",
-    "Data Integration: Seamlessly import files or clipboard data formatted in CSV, TSV, JSON, and Excel grids.",
-    "Live Responsive Preview: Toggle between Desktop, Tablet, and Mobile views in a resizable container frame.",
-    "Predefined Templates: Standard layouts for pricing cards, product tables, schedules, dashboard reporting, and comparisons.",
-    "History & Drafts: Automatic client-side drafts with a project history manager to save and reload work.",
-    "Accessibility Audits: Built-in validation warning indicators for missing headers, captions, or invalid spans."
+    "Interactive Spreadsheet-Grade Visual Editor with 50-step Undo/Redo, Transpose, direct Excel/Sheets Ctrl+V paste, and editable <tfoot> with 1-click Auto-Sum.",
+    "Mathematically Safe 2D Merge & Split Engine: Merge right, merge down, or Shift+Click any rectangular range with automatic colspan/rowspan normalization.",
+    "Complete Styling Studio: Configure borders, cell density, font size & weight, shadows, per-column alignment & width, sticky headers, sticky first column, and custom hex palettes.",
+    "8 Escaped Production Compilers: Semantic HTML + Scoped CSS (or Email/CMS Inline), Tailwind CSS, compiling React TSX/JSX (with optional Search+Sort state), Bootstrap 5, ARIA Div Grid, GFM Markdown, RFC-4180 CSV, and JSON.",
+    "Universal Data Importer: Drag-and-drop or paste RFC-4180 CSV, Excel/Google Sheets TSV, sparse JSON, Markdown pipe tables, or existing HTML <table> markup.",
+    "True Rendered <iframe srcDoc> Live Preview: Test Standard, Fixed-Height Scroll, Stacked Mobile, and Mobile Card @media layouts at Desktop, Tablet (768px), and Mobile (375px).",
+    "8 Industry Presets with realistic data, merged timetable spans, and financial summary footers, plus automatic localStorage recovery and named drafts.",
+    "Real WCAG 2.1 Accessibility & Contrast Linter: Computes exact sRGB contrast ratios (AA >= 4.5:1) alongside missing caption, empty header, and duplicate column checks."
   ],
 
   useCases: [
