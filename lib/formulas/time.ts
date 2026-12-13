@@ -1,4 +1,4 @@
-import { differenceInYears, differenceInMonths, differenceInDays, differenceInWeeks, addYears, addMonths } from 'date-fns';
+import { calculateDetailedAge, dateToCivil, type LeapDayRule } from '@/lib/utils/ageEngine';
 
 export interface AgeResult {
   years: number;
@@ -10,52 +10,26 @@ export interface AgeResult {
   nextBirthdayDays: number;
 }
 
-export const calculateAge = (birthDate: Date, targetDate: Date = new Date()): AgeResult => {
-  // Ensure we don't have negative age mathematically unless intended,
-  // but if target date is before birth date, we'll return zeroes for simplicity in this calculator.
-  if (targetDate < birthDate) {
+/**
+ * Backward-compatible exact chronological age wrapper backed by the UTC-safe Gregorian engine.
+ * Fixes wall-clock off-by-one nextBirthdayDays and Feb 29 leap-year mutation bugs.
+ */
+export const calculateAge = (
+  birthDate: Date,
+  targetDate: Date = new Date(),
+  leapRule: LeapDayRule = 'mar-1'
+): AgeResult => {
+  const res = calculateDetailedAge(dateToCivil(birthDate), dateToCivil(targetDate), leapRule);
+  if (!res.isValid) {
     return { years: 0, months: 0, days: 0, totalMonths: 0, totalWeeks: 0, totalDays: 0, nextBirthdayDays: 0 };
   }
-
-  let years = differenceInYears(targetDate, birthDate);
-  let dateAfterYears = addYears(birthDate, years);
-  if (dateAfterYears > targetDate) {
-    years--;
-    dateAfterYears = addYears(birthDate, years);
-  }
-  
-  let months = differenceInMonths(targetDate, dateAfterYears);
-  let dateAfterMonths = addMonths(dateAfterYears, months);
-  if (dateAfterMonths > targetDate) {
-    months--;
-    dateAfterMonths = addMonths(dateAfterYears, months);
-  }
-  if (months >= 12) {
-    years += Math.floor(months / 12);
-    months = months % 12;
-  }
-
-  const days = differenceInDays(targetDate, dateAfterMonths);
-
-  const totalMonths = differenceInMonths(targetDate, birthDate);
-  const totalWeeks = differenceInWeeks(targetDate, birthDate);
-  const totalDays = differenceInDays(targetDate, birthDate);
-
-  // Calculate next birthday
-  let nextBday = new Date(birthDate);
-  nextBday.setFullYear(targetDate.getFullYear());
-  if (nextBday < targetDate) {
-    nextBday.setFullYear(targetDate.getFullYear() + 1);
-  }
-  const nextBirthdayDays = differenceInDays(nextBday, targetDate);
-
   return {
-    years,
-    months,
-    days,
-    totalMonths,
-    totalWeeks,
-    totalDays,
-    nextBirthdayDays
+    years: res.years,
+    months: res.months,
+    days: res.days,
+    totalMonths: res.totalMonths,
+    totalWeeks: res.totalWeeks,
+    totalDays: res.totalDays,
+    nextBirthdayDays: res.nextBirthdayDays,
   };
 };

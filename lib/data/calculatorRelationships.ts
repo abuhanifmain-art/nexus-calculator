@@ -147,7 +147,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     'present-value-calculator', 'average-return-calculator'
   ],
   'retirement-calculator': [
-    '401k-calculator', 'roth-ira-calculator', 'investment-calculator',
+    '401k-calculator', 'roth-ira-calculator', 'investment-calculator', 'age-calculator',
     'annuity-calculator', 'social-security-calculator', 'early-retirement-fire-calculator', 'cd-calculator'
   ],
   '401k-calculator': [
@@ -159,7 +159,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     'income-tax-calculator', 'rmd-calculator'
   ],
   'rmd-calculator': [
-    '401k-calculator', 'roth-ira-calculator', 'retirement-calculator',
+    '401k-calculator', 'roth-ira-calculator', 'retirement-calculator', 'age-calculator',
     'annuity-calculator', 'investment-calculator'
   ],
   'annuity-calculator': [
@@ -222,7 +222,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     'investment-calculator', 'depreciation-calculator'
   ],
   'social-security-calculator': [
-    'retirement-calculator', 'salary-calculator', 'annuity-payout-calculator',
+    'retirement-calculator', 'age-calculator', 'salary-calculator', 'annuity-payout-calculator',
     'income-tax-calculator', 'budget-calculator'
   ],
   'commission-calculator': [
@@ -584,22 +584,22 @@ export const calculatorRelationships: Record<string, string[]> = {
 
   // ─── Health & Fitness ────────────────────────────
   'bmi-calculator': [
-    'body-fat-calculator', 'calorie-calculator', 'ideal-weight-calculator',
+    'body-fat-calculator', 'calorie-calculator', 'ideal-weight-calculator', 'age-calculator',
     'healthy-weight-calculator', 'bmr-calculator', 'pace-calculator', 'height-calculator',
     'macro-calculator', 'carbohydrate-calculator'
   ],
   'calorie-calculator': [
-    'bmr-calculator', 'body-fat-calculator', 'bmi-calculator',
+    'bmr-calculator', 'body-fat-calculator', 'bmi-calculator', 'age-calculator',
     'healthy-weight-calculator', 'ideal-weight-calculator', 'pace-calculator',
     'height-calculator', 'macro-calculator', 'carbohydrate-calculator'
   ],
   'body-fat-calculator': [
-    'bmi-calculator', 'bmr-calculator', 'ideal-weight-calculator',
+    'bmi-calculator', 'bmr-calculator', 'ideal-weight-calculator', 'age-calculator',
     'healthy-weight-calculator', 'calorie-calculator', 'pace-calculator',
     'height-calculator', 'macro-calculator'
   ],
   'bmr-calculator': [
-    'calorie-calculator', 'body-fat-calculator', 'bmi-calculator',
+    'calorie-calculator', 'body-fat-calculator', 'bmi-calculator', 'age-calculator',
     'ideal-weight-calculator', 'pace-calculator', 'macro-calculator', 'carbohydrate-calculator'
   ],
   'ideal-weight-calculator': [
@@ -634,7 +634,7 @@ export const calculatorRelationships: Record<string, string[]> = {
   ],
   'pregnancy-calculator': [
     'due-date-calculator', 'ovulation-calculator', 'pregnancy-conception-calculator',
-    'bmi-calculator', 'calorie-calculator'
+    'age-calculator', 'bmi-calculator', 'calorie-calculator'
   ],
   'pregnancy-conception-calculator': [
     'pregnancy-calculator', 'due-date-calculator', 'ovulation-calculator',

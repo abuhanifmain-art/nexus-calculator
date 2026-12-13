@@ -1252,14 +1252,19 @@ const baseCalculators: CalculatorDef[] = [
     },
     title: "Age Calculator",
     category: "Other",
-    description: "Calculate exact age in years, months, weeks, and days globally utilizing strict localization formatting.",
+    description: "Calculate exact chronological age from date of birth (DOB) in years, months, weeks, days & live seconds, plus birthday countdown, child months, milestones & age difference.",
     meta: {
-      title: "Age Calculator | Precise Online Chronological Age Calculator",
-      description: "Calculate your exact age accurately with our free online Age Calculator. Find out your age in years, months, weeks, days, and hours instantly based on your date of birth.",
-      keywords: "age calculator, calculate age from date of birth, exact age calculator, chronological age calculator, age difference calculator, birthday calculator, how old am i, date of birth calculator, age calculator online",
-      lastUpdated: "2025-01-01"
+      title: "Age Calculator by Date of Birth (DOB) — Exact Age",
+      description: "Free Age Calculator by Date of Birth (DOB): find exact age in years, months, weeks, days & live seconds, birthday countdown, child months & age difference.",
+      keywords: "age calculator, age calculator by date of birth, age calculator dob, exact chronological age, age calculator of child, age difference calculator, birthday countdown, how old am i, months to years calculator",
+      lastUpdated: "2026-12-13"
     },
-    fields: [], // Handled by custom view
+    fields: [
+      { id: "birthYear", label: "Birth Year", type: "number", defaultValue: 1990, min: 1900, max: 2100 },
+      { id: "birthMonth", label: "Birth Month", type: "number", defaultValue: 1, min: 1, max: 12 },
+      { id: "birthDay", label: "Birth Day", type: "number", defaultValue: 1, min: 1, max: 31 },
+      { id: "targetYear", label: "Target Year", type: "number", defaultValue: 2026, min: 1900, max: 2200 }
+    ],
     logicModule: "time",
     seoContent: `
 ## Why Date Formatting Breaks the Internet

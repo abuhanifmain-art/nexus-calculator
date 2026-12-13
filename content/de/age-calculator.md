@@ -1,54 +1,54 @@
 ---
-title: "Alter Rechner"
-description: "Berechnen Sie Ihr genaues Alter in Jahren, Monaten, Wochen, Tagen und Sekunden. Verwenden Sie unseren genauen chronologischen Altersrechner online kostenlos."
-metaTitle: "Alter Rechner | Genauer Online-Rechner für das chronologische Alter"
-metaDescription: "Berechnen Sie Ihr genaues Alter mit unserem kostenlosen Online-Altersrechner. Ermitteln Sie sofort Ihr Alter in Jahren, Monaten, Wochen, Tagen und Stunden anhand Ihres Geburtsdatums."
-metaKeywords: "alter rechner, alter berechnen, genaues alter, chronologisches alter, altersunterschied, wie alt bin ich, geburtsdatum berechnen"
+title: "Altersrechner"
+description: "Berechne dein genaues Alter nach Geburtsdatum in Jahren, Monaten, Wochen, Tagen & Live-Sekunden — inkl. Geburtstags-Countdown, Kinderalter, Meilensteinen und Altersunterschied."
+metaTitle: "Altersrechner nach Geburtsdatum — Genaues Alter"
+metaDescription: "Kostenloser Altersrechner nach Geburtsdatum: genaues Alter in Jahren, Monaten, Wochen, Tagen & Live-Sekunden, Geburtstags-Countdown und Altersunterschied."
+metaKeywords: "altersrechner, alter rechner, alter berechnen geburtsdatum, genaues alter berechnen, wie alt bin ich, altersunterschied berechnen, kinderalter monate in jahre, geburtstag countdown"
+features:
+  - "Genaues chronologisches Alter nach Geburtsdatum in Jahren, Monaten, Wochen, Tagen, Stunden, Minuten und live laufenden Sekunden"
+  - "Geburtstags-Fortschrittsring mit exakten verbleibenden Tagen, Wochentag, Dezimalalter und versicherungsmathematischem Alter"
+  - "UTC-exakte Gregorianische Kalenderrechnung mit Schaltjahr-Regel (1900 vs. 2000) und wählbarer 29.-Februar-Regelung (1. März vs. 28. Februar)"
+  - "Monate-/Wochen-zu-Jahre-Umrechner (ideal für Baby- und Kinderalter wie 18 oder 206 Monate) sowie Zieldatum-Finder"
+  - "Altersunterschied-Rechner für zwei Geburtsdaten inkl. exaktem Datum, an dem die ältere Person doppelt so alt ist (2×)"
+  - "Lebens-Meilensteine (1.000 Tage, 10.000 Tage, 1 Milliarde Sekunden, 500 Monate), Sternzeichen, Chinesisches Tierkreiszeichen & Generation"
+useCases:
+  - "Stichtagsgenaue Altersprüfung für Einschulung, Führerschein, Renteneintritt, Ausweise und Versicherungen"
+  - "Präzise Altersberechnung für Babys und Kinder in Monaten und Wochen für U-Untersuchungen"
+  - "Exakter Altersunterschied zwischen Partnern, Geschwistern oder historischen Persönlichkeiten"
+  - "Umrechnung von Lebensmonaten/-wochen in Jahre und Bestimmung von 10.000-Tage-Meilensteinen"
+howToSteps:
+  - "Geben Sie Ihr Geburtsdatum ein oder wählen Sie ein Schnellbeispiel."
+  - "Belassen Sie das Zieldatum auf Heute für die Live-Berechnung oder wählen Sie ein beliebiges Datum in der Vergangenheit oder Zukunft."
+  - "Lesen Sie Ihr exaktes Alter in Jahren, Monaten und Tagen sowie Gesamtmonate, Wochen, Tage, Stunden, Minuten und Live-Sekunden ab."
+  - "Wechseln Sie zu Altersunterschied für zwei Personen oder zu Monate & Zieldatum für Umrechnungen und Meilensteine."
+  - "Kopieren Sie die Übersicht, teilen Sie den Link oder drucken Sie den Bericht als PDF."
+faqs:
+  - question: "Wie berechne ich mein genaues Alter anhand meines Geburtsdatums?"
+    answer: "Das Geburtsdatum wird mit Gregorianischer Kalenderarithmetik vom Zieldatum abgezogen: volle Lebensjahre ab dem Geburtstag, volle Kalendermonate und exakte Resttage. Dank UTC-Normalisierung entstehen weder durch Sommerzeit noch durch 28- bis 31-Tage-Monate Abweichungen."
+  - question: "Wie alt sind 206 Monate oder wie rechne ich Kindermonate in Jahre um?"
+    answer: "Teilen Sie die Monate durch 12: 206 Monate ÷ 12 = 17 Jahre und 2 Monate (ca. 6.270 Tage). Im Tab Monate & Zieldatum lassen sich beliebige Monate, Wochen oder Tage sofort umrechnen."
+  - question: "Wie berücksichtigt der Rechner Schaltjahre und den 29. Februar?"
+    answer: "Ein Schaltjahr liegt vor, wenn die Jahreszahl durch 4 teilbar ist, außer bei vollen Jahrhunderten ohne Teilbarkeit durch 400 (2000 und 2024 sind Schaltjahre, 1900 und 2100 nicht). Der Rechner zählt alle erlebten Schalttage und bietet für Normaljahre die Wahl zwischen 1. März (DE/US/UK) und 28. Februar."
+  - question: "Was bedeutet das versicherungsmathematische Alter (nächster Geburtstag)?"
+    answer: "Während das chronologische Alter erst am Geburtstag steigt, runden viele Lebensversicherungen das Alter auf, sobald mehr als 6 Monate seit dem letzten Geburtstag vergangen sind."
+  - question: "Kann ich mein Alter für ein beliebiges Zukunfts- oder Vergangenheitsdatum berechnen?"
+    answer: "Ja. Stellen Sie einfach das Zieldatum auf einen gewünschten Stichtag (z. B. Renteneintritt oder Einschulung), um Ihr exaktes Alter an diesem Tag zu sehen."
+  - question: "Wie berechne ich den genauen Altersunterschied zwischen zwei Personen?"
+    answer: "Wählen Sie den Tab Altersunterschied und geben Sie beide Geburtsdaten ein. Sie erhalten die exakte Differenz in Jahren, Monaten, Tagen und Wochen sowie das Datum des 2×-Meilensteins."
+  - question: "Wann bin ich genau 10.000 Tage oder 1 Milliarde Sekunden alt?"
+    answer: "10.000 Tage entsprechen etwa 27 Jahren und 4,5 Monaten; 1 Milliarde Sekunden sind 11.574 Tage (ca. 31 Jahre und 8,2 Monate). Die Lebens-Meilensteine oben zeigen Ihre exakten Daten."
+  - question: "Was ist der Unterschied zwischen chronologischem und traditionellem ostasiatischem Alter?"
+    answer: "Im internationalen System startet man bei Geburt mit 0 Jahren und wird am Geburtstag älter. Im traditionellen ostasiatischen System gilt man bei Geburt als 1 Jahr alt und altert am Neujahrstag."
 ---
 
-## Umfassender Leitfaden zur Berechnung Ihres genauen chronologischen Alters
+## Genaues Chronologisches Alter berechnen: Schaltjahre, Stichtage & Meilensteine
 
-Willkommen zur ultimativen Ressource für die Berechnung und das Verständnis Ihres genauen chronologischen Alters. Haben Sie sich jemals gefragt, wie viele Tage Sie genau gelebt haben oder wie viele Monate seit einem bedeutsamen Ereignis vergangen sind? „Wie alt bin ich?“ ist eine einfache Frage, aber wenn Sie die Antwort bis auf den Monat, die Woche, den Tag und sogar die Stunde genau wissen wollen, wird die manuelle Berechnung aufgrund von Schaltjahren, der unterschiedlichen Anzahl von Tagen in den Monaten und der Zeitzonen zu einem großen mathematischen Problem.
+Eine stichtagsgenaue Altersberechnung nach **Geburtsdatum** erfordert die korrekte Behandlung unterschiedlich langer Kalendermonate (`28`, `29`, `30`, `31` Tage) sowie der Gregorianischen Schaltjahresregel. Unsere Engine rechnet strikt auf UTC-normalisierten Kalenderdaten und zeigt sowohl **Jahre, Monate und Tage** als auch **Wochen, Tage, Stunden, Minuten und Live-Sekunden**.
 
-Genau aus diesem Grund haben wir unseren professionellen **Altersrechner** entwickelt. Er nimmt Ihnen die gesamte komplizierte mathematische Arbeit hinter dem Kalender ab. In diesem umfassenden Leitfaden erklären wir, wie dieser Rechner funktioniert, welche Unterschiede zwischen dem chronologischen und dem biologischen Alter bestehen und informieren Sie über Datumsformate.
+### Typische Einsatzbereiche
+- **Baby- & Kinderalter:** Exakte Angabe in Monaten und Wochen (`18 Monate`, `24 Monate`) für Vorsorge und Einschulung.
+- **Rechtliche Stichtage & Versicherungen:** Tagesgenaue Prüfung für Fristen, Renteneintritt und Versicherungsalter.
+- **Altersunterschied & Meilensteine:** Vergleich zweier Geburtsdaten sowie exakte Termine für **10.000 Lebenstage** oder **1 Milliarde Sekunden**.
 
-### Was ist ein Altersrechner und wie funktioniert er?
-
-Im Grunde ist ein Online-Altersrechner ein algorithmisches Werkzeug, das dazu dient, die genaue Zeitdauer zwischen zwei bestimmten Daten zu berechnen. Standardmäßig misst er die Zeit zwischen Ihrem Geburtsdatum (DOB) und dem aktuellen Datum (heute). Unser flexibler Rechner ermöglicht es Ihnen jedoch auch, die Differenz zwischen *beliebigen* zwei Daten in der Geschichte oder der Zukunft zu berechnen.
-
-#### Die komplexe Mathematik der Kalender
-Das Berechnen des Alters ist nicht so einfach wie das Subtrahieren Ihres Geburtsjahres vom aktuellen Jahr. Unser modernes Kalendersystem (der Gregorianische Kalender) ist chaotisch:
-* Die Monate wechseln unregelmäßig zwischen 30 und 31 Tagen.
-* Der Februar hat 28 Tage, außer in einem Schaltjahr, dann hat er 29.
-* Ein Schaltjahr tritt alle 4 Jahre auf, jedoch *nicht* in Jahren, die durch 100 teilbar sind, *es sei denn*, sie sind auch durch 400 teilbar (deshalb war das Jahr 2000 ein Schaltjahr, 1900 jedoch nicht!).
-
-Unser Rechner verwendet die native API `Intl.DateTimeFormat` und strenge ISO-UTC-Zeitstempel, um diese Unregelmäßigkeiten zu umgehen. Er zählt die genauen Millisekunden zwischen Ihrem gewählten Start- und Enddatum und übersetzt diese Zahl in lesbare Formate:
-* Jahre, Monate und Tage
-* Monate insgesamt
-* Wochen insgesamt
-* Tage insgesamt (sowie Stunden, Minuten und Sekunden)
-
-Dies gewährleistet 100%ige Genauigkeit, unabhängig davon, ob Schaltjahre berücksichtigt werden müssen oder nicht.
-
-### Chronologisches Alter vs. Biologisches Alter
-
-Wenn Sie unseren **Rechner für das genaue Alter** verwenden, ermitteln Sie Ihr **chronologisches Alter**. Das ist die exakte Dauer Ihrer Existenz. Es bestimmt Ihre Rechte – wie Autofahren, Wählen oder den Renteneintritt.
-
-In der Medizin oder Anti-Aging-Forschung wird stattdessen auf das **biologische Alter** geachtet. Jemand im Alter von 40 Jahren mit ungesunden Lebensgewohnheiten weist oftmals Zellen auf, die eher denen eines 55-Jährigen entsprechen. 
-
-Die Analyse des eigenen chronologischen Alters stellt hier die wertvollste Basis dar, die man mit dem [BMI-Rechner](/de/rechner/bmi-rechner) oder den Grundumsatz (BMR) zur Optimierung heranziehen kann.
-
-### Lokalisierung des Kalenders (TT/MM/JJJJ)
-
-Für ein deutsches Nutzerpublikum ist das Dateiformat von hohem Stellenwert. Tragen Sie im Rechner Daten aus Versehen amerikanisch formatiert ein (Monat vor Tag, MM/TT/JJJJ), so ist die Berechnung vollkommen ungenau. Unser intelligenter Server verhindert solche Konflikte und rendert im deutschsprachigen Raum ausschließlich korrekte Formate wie TT.MM.JJJJ. Und das unter der vollkommen strengen Wahrung des zugrundeliegenden UTC-Datenstroms. 
-
-### Häufig gestellte Fragen (FAQ)
-
-**F: Kann dieser Rechner mir sagen, wie alt ich in einem bestimmten zukünftigen Jahr sein werde?**
-A: Ja! Während die Standardeinstellung Ihr Alter ab dem Geburtsdatum bis heute bemisst, können Sie das "Enddatum" jederzeit in die Zukunft verlegen. 
-
-**F: Rechnet der Altersrechner die Schaltjahre mit ein?**
-A: Ja. Dank einer direkten Berechnung der zwischen den Daten liegenden Millisekunden kann der Schaltjahrestag, so er vorkommt, fehlerfrei abgebildet werden.
-
-### Fazit
-Daten präzise zu ermitteln muss keine Kopfschmerzen verursachen. Nutzen Sie dieses Tool täglich für alle familiären oder beruflichen Fragestellungen. Falls Sie Ihr eigenes Wohlbefinden anhand messbarer Metriken begutachten wollen, empfehlen wir Ihnen als begleitende Maßnahme unseren [BMI-Rechner](/de/rechner/bmi-rechner) (Body Maß Index) oder die klassische Kalkulation des täglichen [Kalorienbedarfs](/de/rechner/kalorienrechner).
+### Verwandte Rechner
+- [Datumsrechner](/de/rechner/datumsrechner) · [Zeitrechner](/de/rechner/zeitrechner) · [BMI-Rechner](/de/rechner/bmi-rechner) · [Kalorienrechner](/de/rechner/kalorienrechner)

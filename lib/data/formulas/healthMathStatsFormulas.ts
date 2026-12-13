@@ -1136,4 +1136,55 @@ export const healthMathStatsFormulas: CalculatorFormulaDef[] = [
       },
     },
   },
+
+  // Chronological Age & Gregorian Leap-Year Formula
+  {
+    slugs: ['age-calculator'],
+    name: 'Gregorian Chronological Age & Leap-Year Formula',
+    formula: 'Age = (Y₂ − Y₁, M₂ − M₁, D₂ − D₁)  |  Total Days = (UTC(T) − UTC(B)) / 86,400,000',
+    latex: '\\text{Days} = \\frac{\\text{UTC}(T) - \\text{UTC}(B)}{86{,}400{,}000}, \\quad \\text{Leap}(Y) \\iff (Y \\bmod 4 = 0 \\land Y \\bmod 100 \\neq 0) \\lor (Y \\bmod 400 = 0)',
+    variables: [
+      { symbol: 'B', name: 'Date of Birth (DOB)', description: 'Civil birth date normalized to UTC midnight (Y₁, M₁, D₁)' },
+      { symbol: 'T', name: 'Target Date', description: 'Reference or current civil date normalized to UTC midnight (Y₂, M₂, D₂)' },
+      { symbol: 'Y, M, D', name: 'Chronological Age', description: 'Exact completed calendar years, remaining months, and days via borrow arithmetic' },
+      { symbol: 'Leap(Y)', name: 'Gregorian Leap-Year Rule', description: '366-day year predicate ensuring exact Feb 29 counting across centuries' },
+    ],
+    stepByStep: '1. Normalize both birth date and target date to UTC midnight to prevent DST drift. 2. Count exact completed calendar months from DOB to find completed years and months. 3. Subtract the final monthly anchor date in UTC days for remaining days, and count all Feb 29 occurrences in the interval.',
+    faq: {
+      question: 'How is exact chronological age calculated mathematically?',
+      answer: 'Exact age combines calendar-month borrow arithmetic (yielding completed years, months, and remaining days) with UTC day-number subtraction (yielding exact total days, weeks, hours, and leap days lived without 365.25 approximation drift).',
+    },
+    translations: {
+      es: {
+        name: 'Fórmula de Edad Cronológica Gregoriana y Años Bisiestos',
+        variables: [
+          { symbol: 'B', name: 'Fecha de Nacimiento', description: 'Fecha civil de nacimiento normalizada a medianoche UTC (Y₁, M₁, D₁)' },
+          { symbol: 'T', name: 'Fecha Objetivo', description: 'Fecha actual o de referencia normalizada a medianoche UTC (Y₂, M₂, D₂)' },
+          { symbol: 'Y, M, D', name: 'Edad Cronológica', description: 'Años completos, meses restantes y días exactos del calendario gregoriano' },
+          { symbol: 'Leap(Y)', name: 'Regla Bisiesta', description: 'Años de 366 días (divisibles por 4, salvo seculares no divisibles por 400)' },
+        ],
+        stepByStep: '1. Normalice ambas fechas a medianoche UTC. 2. Cuente los meses calendarios completos para obtener años y meses. 3. Reste la fecha ancla en días UTC y contabilice cada 29 de febrero vivido.',
+      },
+      fr: {
+        name: 'Formule d’Âge Chronologique Grégorien & Années Bissextiles',
+        variables: [
+          { symbol: 'B', name: 'Date de Naissance', description: 'Date civile normalisée à minuit UTC (Y₁, M₁, D₁)' },
+          { symbol: 'T', name: 'Date Cible', description: 'Date actuelle ou cible normalisée à minuit UTC (Y₂, M₂, D₂)' },
+          { symbol: 'Y, M, D', name: 'Âge Chronologique', description: 'Années révolues, mois complets et jours calendaires restants' },
+          { symbol: 'Leap(Y)', name: 'Règle Bissextile', description: 'Année de 366 jours assurant le décompte exact du 29 février' },
+        ],
+        stepByStep: '1. Normalisez les deux dates à minuit UTC. 2. Comptez les mois calendaires complets pour obtenir années et mois. 3. Calculez les jours restants en UTC et le nombre exact de 29 février.',
+      },
+      de: {
+        name: 'Gregorianische Alters- & Schaltjahresformel',
+        variables: [
+          { symbol: 'B', name: 'Geburtsdatum', description: 'Auf UTC-Mitternacht normiertes Geburtsdatum (Y₁, M₁, D₁)' },
+          { symbol: 'T', name: 'Zieldatum', description: 'Auf UTC-Mitternacht normiertes Stichtags- oder Tagesdatum (Y₂, M₂, D₂)' },
+          { symbol: 'Y, M, D', name: 'Chronologisches Alter', description: 'Vollendete Lebensjahre, Kalendermonate und exakte Resttage' },
+          { symbol: 'Leap(Y)', name: 'Schaltjahresregel', description: '366-Tage-Regel für exakte Zählung aller 29.-Februar-Tage' },
+        ],
+        stepByStep: '1. Beide Daten auf UTC-Mitternacht normieren. 2. Vollendete Kalendermonate ab Geburtsdatum für Jahre und Monate zählen. 3. Resttage per UTC-Differenz sowie erlebte Schalttage bestimmen.',
+      },
+    },
+  },
 ];

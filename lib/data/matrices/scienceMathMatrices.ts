@@ -8464,5 +8464,126 @@ export const scienceMathMatrices: CalculatorMatrixDef[] = [
         "params": { "mode": "constant", "target": "velocity", "d": "343", "du": "m", "t": "1", "tu": "s", "vu": "km/h" }
       }
     ]
+  },
+  {
+    "slugs": [
+      "age-calculator"
+    ],
+    "title": "Birth Year to 2026 Age & Child Months-to-Years Reference Table",
+    "description": "Quick chronological age benchmarks for common birth years in 2026 plus child months-to-years conversions (click any row to load into the calculator).",
+    "headers": [
+      "Birth Year / Duration",
+      "Age in 2026",
+      "Approx. Total Months",
+      "Generation / Stage",
+      "10,000-Day Milestone"
+    ],
+    "translations": {
+      "es": {
+        "title": "Tabla de Año de Nacimiento a Edad (2026) y Meses a Años",
+        "description": "Referencia rápida de edad cronológica en 2026 por año de nacimiento y conversiones de meses infantiles (clic en una fila para cargar).",
+        "headers": [
+          "Año / Duración",
+          "Edad en 2026",
+          "Meses Aprox.",
+          "Generación / Etapa",
+          "Hito 10.000 Días"
+        ]
+      },
+      "fr": {
+        "title": "Table Année de Naissance vers Âge (2026) & Mois en Années",
+        "description": "Repères rapides d’âge chronologique en 2026 par année de naissance et conversions de mois en années (cliquez une ligne pour charger).",
+        "headers": [
+          "Année / Durée",
+          "Âge en 2026",
+          "Mois Approx.",
+          "Génération / Étape",
+          "Cap 10 000 Jours"
+        ]
+      },
+      "de": {
+        "title": "Geburtsjahr-zu-Alter-Tabelle (2026) & Monate in Jahre",
+        "description": "Schnellübersicht zum chronologischen Alter 2026 nach Geburtsjahr sowie Kinder-Monate in Jahre (Zeile anklicken zum Laden).",
+        "headers": [
+          "Geburtsjahr / Dauer",
+          "Alter 2026",
+          "Monate ca.",
+          "Generation / Phase",
+          "10.000-Tage-Termin"
+        ]
+      }
+    },
+    "rows": [
+      {
+        "label": "Born 1970 (Jan 1)",
+        "values": [
+          "56 Years",
+          "~672–683 mo",
+          "Generation X",
+          "May 19, 1997"
+        ],
+        "params": { "dob": "1970-01-01" }
+      },
+      {
+        "label": "Born 1980 (Jan 1)",
+        "values": [
+          "46 Years",
+          "~552–563 mo",
+          "Generation X",
+          "May 19, 2007"
+        ],
+        "params": { "dob": "1980-01-01" }
+      },
+      {
+        "label": "Born 1990 (Jan 1)",
+        "values": [
+          "36 Years",
+          "~432–443 mo",
+          "Millennial",
+          "May 19, 2017"
+        ],
+        "params": { "dob": "1990-01-01" }
+      },
+      {
+        "label": "Born 2000 (Feb 29 · Leap Day)",
+        "values": [
+          "26 Years",
+          "~312–321 mo",
+          "Generation Z",
+          "Jul 17, 2027"
+        ],
+        "params": { "dob": "2000-02-29" }
+      },
+      {
+        "label": "Born 2010 (Jan 1)",
+        "values": [
+          "16 Years",
+          "~192–203 mo",
+          "Generation Z",
+          "May 19, 2037"
+        ],
+        "params": { "dob": "2010-01-01" }
+      },
+      {
+        "label": "Child: 18 Months Old",
+        "values": [
+          "1 Yr, 6 Mos",
+          "18 mo (~78 wks)",
+          "Toddler",
+          "~"
+        ],
+        "params": { "mode": "convert", "months": "18" }
+      },
+      {
+        "label": "206 Months Old",
+        "values": [
+          "17 Yrs, 2 Mos",
+          "206 mo (~896 wks)",
+          "Teen / High School",
+          "~"
+        ],
+        "params": { "mode": "convert", "months": "206" }
+      }
+    ]
   }
 ];
