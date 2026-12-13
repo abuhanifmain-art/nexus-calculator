@@ -624,15 +624,20 @@ const baseCalculators: CalculatorDef[] = [
     },
     title: "Calorie Calculator",
     category: "Health",
-    description: "Calculate your daily calorie needs based on age, weight, height, and activity level. Discover calories required for weight loss or maintenance.",
+    description: "Calculate daily calories for weight loss, maintenance, or muscle gain using Mifflin-St Jeor, Harris-Benedict, or Katch-McArdle—with macros, 7-day Zig-Zag cycling, and goal date.",
     meta: {
-      title: "Calorie Calculator | TDEE & BMR Target Finder",
-      description: "Free online calorie calculator to find your Total Daily Energy Expenditure (TDEE). Calculate exactly how many calories you need to lose, maintain, or gain weight.",
-      keywords: "calorie calculator, TDEE calculator, BMR calculator, daily calories, weight loss calculator, maintenance calories, macro calculator",
-      lastUpdated: "2025-03-01"
+      title: "Calorie Calculator — Daily Weight Loss, TDEE & BMR Plan",
+      description: "Free Calorie Calculator for weight loss, maintenance & muscle gain. Get exact Mifflin-St Jeor BMR, TDEE, daily protein/macros, Zig-Zag plan & target date.",
+      keywords: "calorie calculator, weight loss calorie calculator, daily calorie intake, TDEE calculator, BMR calculator, maintenance calories, macro calculator, zig zag calorie cycling",
+      lastUpdated: "2026-12-13"
     },
-    fields: [],
-    logicModule: "math"
+    fields: [
+      { id: "age", label: "Age (Years)", type: "number", defaultValue: 30, min: 15, max: 100, unit: "years" },
+      { id: "weight_kg", label: "Weight (kg)", type: "number", defaultValue: 75, min: 25, max: 350, unit: "kg" },
+      { id: "height_cm", label: "Height (cm)", type: "number", defaultValue: 175, min: 100, max: 250, unit: "cm" },
+      { id: "activity", label: "Activity Multiplier", type: "number", defaultValue: 1.55, min: 1.2, max: 1.9, step: 0.05 }
+    ],
+    logicModule: "health"
   },
   {
     slug: "body-fat-calculator",

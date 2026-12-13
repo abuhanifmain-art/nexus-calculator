@@ -1,88 +1,56 @@
 ---
 title: "Calorie Calculator"
-metaTitle: "Calorie Calculator | Find Your Maintenance & Weight Loss Calories"
-metaDescription: "Calculate your Total Daily Energy Expenditure (TDEE) and Basal Metabolic Rate (BMR) to find exactly how many calories you need to lose, gain, or maintain weight."
-metaKeywords: "calorie calculator, maintenance calories calculator, TDEE calculator, how many calories to lose weight, BMR calculator, daily calorie intake, weight loss calories"
+metaTitle: "Calorie Calculator — Daily Weight Loss, TDEE & BMR Plan"
+description: "Calculate daily calories for weight loss, maintenance, or muscle gain using Mifflin-St Jeor, Harris-Benedict, or Katch-McArdle—with macros, 7-day Zig-Zag cycling, and goal date."
+metaDescription: "Free Calorie Calculator for weight loss, maintenance & muscle gain. Get exact Mifflin-St Jeor BMR, TDEE, daily protein/macros, Zig-Zag plan & target date."
+metaKeywords: "calorie calculator, weight loss calorie calculator, maintenance calories calculator, TDEE calculator, how many calories to lose weight, BMR calculator, daily calorie intake, zig zag calories"
 faqs:
-  - question: "What is BMR (Basal Metabolic Rate)?"
-    answer: "Your Basal Metabolic Rate (BMR) is the number of calories your body burns at rest just to keep you alive (breathing, circulating blood, cellular repair). For most people, BMR accounts for 60% to 70% of total daily calorie expenditure."
-  - question: "What is TDEE (Total Daily Energy Expenditure)?"
-    answer: "TDEE is your BMR multiplied by your physical activity level. It represents the total number of calories you burn in a 24-hour period, including exercise, walking, and digesting food. This is your 'maintenance calorie' target."
-  - question: "How many calories are in a pound of body fat?"
-    answer: "A single pound of human body fat stores approximately 3,500 calories of energy. Therefore, to lose one pound of fat per week, you need to create a caloric deficit of roughly 500 calories per day (500 x 7 = 3,500)."
-  - question: "Which formula does this calculator use?"
-    answer: "Our engine uses the Mifflin-St Jeor Equation, which is widely considered by clinical dietitians and sports nutritionists to be the most accurate resting metabolic formula for modern adults."
-  - question: "Should I eat back the calories I burn from exercise?"
-    answer: "Generally, no. When you select an 'Activity Level' in the calculator, your exercise calories are already factored into the final TDEE result. If you track an hour of lifting weights on a smartwatch and add those calories back to your daily budget, you are double-counting your exercise."
+  - question: "How many calories should I eat a day to lose weight?"
+    answer: "Subtract 250 to 500 calories from your daily maintenance TDEE for steady, sustainable fat loss of 0.5 to 1 lb (0.23 to 0.45 kg) per week. Clinical guidelines advise staying at or above 1,200 kcal/day for women and 1,500 kcal/day for men unless supervised by a doctor."
+  - question: "What is the difference between BMR and TDEE?"
+    answer: "Basal Metabolic Rate (BMR) is the energy your body burns at complete rest to sustain vital organs (typically 60%–70% of daily burn). Total Daily Energy Expenditure (TDEE) multiplies BMR by your physical activity level (1.2 to 1.9) to estimate total daily maintenance calories."
+  - question: "Which calorie formula is most accurate: Mifflin-St Jeor, Harris-Benedict, or Katch-McArdle?"
+    answer: "Mifflin-St Jeor (1990) is endorsed by clinical dietitians as the most accurate formula for most adults. If you know your body fat percentage accurately (e.g., via DEXA or calipers), Katch-McArdle estimates BMR from Lean Body Mass and is especially useful for athletic or very lean individuals."
+  - question: "What is Zig-Zag calorie cycling and does it help with weight loss?"
+    answer: "Zig-Zag calorie cycling alternates higher-calorie days (such as weekends or heavy training days) with slightly lower-calorie days while keeping the exact same 7-day total calorie deficit. It improves diet adherence, allows social flexibility, and helps reduce diet fatigue without slowing weekly progress."
+  - question: "Should I eat back calories burned on my smartwatch?"
+    answer: "Usually no. Selecting an activity level like Lightly or Moderately Active already builds your weekly workouts into your TDEE. Eating back smartwatch exercise estimates often double-counts workouts and erases your intended calorie deficit."
+  - question: "How should I split my daily calories into protein, carbs, and fat?"
+    answer: "A Balanced split (30% protein / 40% carbs / 30% fat) works well for maintenance, while a High-Protein split (35% protein / 40% carbs / 25% fat) helps preserve lean muscle mass and fullness during a fat-loss deficit. Switch to the Macro Targets tab to see exact grams per day."
 ---
 
-## What is the Calorie Calculator?
+## How This Calorie Calculator Works
 
-The fitness industry is filled with fad diets, conflicting nutritional advice, and "secret" fat-loss supplements. But beneath all the marketing noise, weight management is ultimately governed by the laws of thermodynamics: **Calories In vs. Calories Out.**
+Weight management is governed by energy balance—**Calories In vs. Calories Out**—calibrated to your individual metabolism rather than a generic 2,000-calorie label. Our **Calorie Calculator Studio** combines three clinical metabolic equations with practical nutrition planning:
 
-Our **Free Online Calorie Calculator** cuts through the confusion. By inputting your age, gender, height, weight, and general activity level, this highly accurate tool calculates your **Total Daily Energy Expenditure (TDEE)**. 
+1. **BMR & Maintenance TDEE:** Computes your resting **Basal Metabolic Rate (BMR)** and **Total Daily Energy Expenditure (TDEE)** in `kcal` or `kJ` using **Mifflin-St Jeor** (clinical gold standard), **Revised Harris-Benedict**, or **Katch-McArdle** (lean body mass via Body Fat %).
+2. **6-Tier Goal Ladder + Clinical Safety Floors:** Instantly compares *Maintain*, *Mild Loss (−250 kcal / −0.5 lb/wk)*, *Weight Loss (−500 kcal / −1 lb/wk)*, *Fast Loss (−1,000 kcal / −2 lb/wk)*, *Lean Gain (+250 kcal)*, and *Weight Gain (+500 kcal)*—with automatic safety floor alerts at `1,200 kcal/day` (women) and `1,500 kcal/day` (men).
+3. **Personalized Daily Macro Targets:** Converts your selected calorie goal into exact grams of **Protein (4 kcal/g)**, **Carbs (4 kcal/g)**, and **Fat (9 kcal/g)** across *Balanced*, *High-Protein*, *Low-Carb*, and *Keto* splits.
+4. **7-Day Zig-Zag Calorie Cycling:** Generates two 7-day schedules (*Weekend High Days* and *Gradual Wave*) that maintain the **exact same 7-day calorie total** while giving you flexible higher-calorie days.
+5. **Target Weight Timeline:** Enter an optional Goal Weight to project your estimated weeks to goal and target calendar date based on `3,500 kcal/lb` (`7,700 kcal/kg`).
 
-Once you know your TDEE, you have the mathematical blueprint for your body. The calculator instantly generates three distinct daily calorie targets tailored to your specific goal:
-1. **Maintain Weight:** The exact number of calories to eat to stay exactly the same size.
-2. **Lose Weight:** A healthy caloric deficit designed to burn fat without crashing your metabolism.
-3. **Gain Weight:** A caloric surplus designed to fuel muscle growth for bodybuilders and athletes (bulking).
+## Comparing the Three Clinical Metabolic Formulas
 
-## The Science of Metabolism (How It Works)
+* **Mifflin-St Jeor (1990 — Default):**
+  * Men: $\text{BMR} = 10W + 6.25H - 5A + 5$
+  * Women: $\text{BMR} = 10W + 6.25H - 5A - 161$
+* **Revised Harris-Benedict (1984):**
+  * Men: $\text{BMR} = 13.397W + 4.799H - 5.677A + 88.362$
+  * Women: $\text{BMR} = 9.247W + 3.098H - 4.330A + 447.593$
+* **Katch-McArdle (Lean Mass Basis):**
+  * $\text{BMR} = 370 + 21.6 \times \text{Lean Body Mass (kg)}$, where $\text{LBM} = W \times (1 - \text{Body Fat \%} / 100)$.
 
-Our calculator does not guess your caloric needs based on a generic 2,000-calorie baseline. It uses a clinical mathematical model known as the **Mifflin-St Jeor Equation**. 
+### Choosing the Right Activity Level Multiplier
 
-Introduced in 1990, the Mifflin-St Jeor formula is endorsed by the Academy of Nutrition and Dietetics as the most accurate metabolic rate formula for the general population, significantly outperforming older models like the Harris-Benedict equation.
+| Activity Level | PAL Multiplier | Typical Weekly Profile |
+| :--- | :---: | :--- |
+| **Sedentary** | `×1.20` | Desk job, `< 4,000` steps/day, little to no structured exercise |
+| **Lightly Active** | `×1.375` | Light exercise, walking, or sports `1–3` days/week |
+| **Moderately Active** | `×1.55` | Moderate workouts or cardio `3–5` days/week |
+| **Very Active** | `×1.725` | Intense training or physical work `6–7` days/week |
+| **Extra Active** | `×1.90` | Heavy physical labor or `2×`/day athletic training |
 
-The calculation happens in two distinct phases:
+## Safe Deficit Rules & Smartwatch Double-Counting
 
-### Phase 1: Calculating BMR
-First, the engine calculates your **Basal Metabolic Rate (BMR)**. This is the absolute minimum number of calories your body requires to function if you were to lay completely still in bed for 24 hours. Your heart beating, your lungs expanding, and your brain processing information all require massive amounts of energy. For the average adult, BMR makes up a surprising 70% of all calories burned in a day.
-
-*Because muscle requires more energy to maintain than fat, and men generally carry more muscle mass and have larger organs than women of the same weight, the formula factors in gender, age, height, and weight to create a customized BMR profile.*
-
-### Phase 2: Applying the Activity Multiplier
-Your BMR only tells part of the story. Unless you are bedridden, you are moving throughout the day. The calculator takes your BMR and multiplies it by an **Activity Factor** to find your final Total Daily Energy Expenditure (TDEE):
-
-* **Sedentary (1.2):** Desk job, little to no formal exercise.
-* **Lightly Active (1.375):** Light exercise or sports 1-3 days a week.
-* **Moderately Active (1.55):** Moderate exercise or sports 3-5 days a week.
-* **Very Active (1.725):** Hard exercise or sports 6-7 days a week.
-
-## How to Set a Goal
-
-Once the calculator displays your Maintenance Calories (TDEE), you must decide on your fitness goal.
-
-### 1. Goal: Fat Loss (The Caloric Deficit)
-To lose weight, you must consume fewer calories than your body burns. When the body runs out of food energy, it is forced to break down stored body fat to make up the difference.
-* **The Rule of 3,500:** One pound of body fat contains roughly 3,500 calories of stored energy. 
-* **The Math:** To lose one pound per week, you need a deficit of 3,500 calories per week. Divided by 7 days, this equates to a daily deficit of **500 calories**.
-* **The Result:** The calculator automatically subtracts 500 calories from your TDEE to give you a safe, sustainable weight-loss target. *Note: Women should generally not consume fewer than 1,200 calories per day, and men not fewer than 1,500 calories per day without medical supervision.*
-
-### 2. Goal: Muscle Growth (The Caloric Surplus)
-To build new muscle tissue, the body requires raw materials (protein) and excess energy (a caloric surplus). If you are lifting weights but eating at maintenance calories, your body will refuse to build new muscle because it views muscle as an "expensive" tissue that requires too much energy to maintain.
-* **The Result:** The calculator automatically adds 500 calories to your TDEE to fuel hypertrophy (muscle growth) and recovery.
-
-## A Warning About Smartwatches and Exercise
-
-A common mistake people make when tracking calories is "eating back" what they burned during a workout.
-
-If you tell the calculator that you are "Moderately Active," it has **already factored your workouts into your daily calorie budget.** 
-
-If you use a fitness tracker (like an Apple Watch or Fitbit) that says you burned 400 calories on the treadmill, do not add 400 extra calories to your daily food budget! If you do, you are double-counting your exercise and wiping out the caloric deficit the calculator created for you. Stick strictly to the daily number provided by the calculator, regardless of your daily smartwatch readings.
-
-## Frequently Asked Questions (FAQ)
-
-**1. What is BMR (Basal Metabolic Rate)?**
-Your Basal Metabolic Rate (BMR) is the number of calories your body burns at rest just to keep you alive (breathing, circulating blood, cellular repair). For most people, BMR accounts for 60% to 70% of total daily calorie expenditure.
-
-**2. What is TDEE (Total Daily Energy Expenditure)?**
-TDEE is your BMR multiplied by your physical activity level. It represents the total number of calories you burn in a 24-hour period, including exercise, walking, and digesting food. This is your "maintenance calorie" target.
-
-**3. How many calories are in a pound of body fat?**
-A single pound of human body fat stores approximately 3,500 calories of energy. Therefore, to lose one pound of fat per week, you need to create a caloric deficit of roughly 500 calories per day (500 x 7 = 3,500).
-
-**4. Which formula does this calculator use?**
-Our engine uses the Mifflin-St Jeor Equation, which is widely considered by clinical dietitians and sports nutritionists to be the most accurate resting metabolic formula for modern adults.
-
-**5. Should I eat back the calories I burn from exercise?**
-Generally, no. When you select an "Activity Level" in the calculator, your exercise calories are already factored into the final TDEE result. If you track an hour of lifting weights on a smartwatch and add those calories back to your daily budget, you are double-counting your exercise.
+* **Respect Clinical Floors:** Cutting calories too aggressively increases fatigue, muscle loss, and rebound hunger. Our calculator flags deficits below `1,200 kcal/day` (women) or `1,500 kcal/day` (men) so you can choose a sustainable `−250` to `−500 kcal/day` pace or combine a modest deficit with higher daily walking steps.
+* **Avoid Eating Back Smartwatch Calories:** Fitness trackers frequently overestimate workout calorie burn by `20%–40%`. Because your selected activity multiplier already accounts for regular exercise, stick to your daily TDEE-based target and adjust by `100–150 kcal` after 2–3 weeks of scale trend data if needed.

@@ -1,7 +1,7 @@
 ---
 title: "Calculadora de Calorías"
-metaTitle: "Calculadora de Calorías | Encuentra tu TDEE y Calorías de Mantenimiento"
-metaDescription: "Calcula tu Gasto Energético Diario Total (TDEE) y Tasa Metabólica Basal (BMR) para descubrir exactamente cuántas calorías necesitas para perder, ganar o mantener peso."
+metaTitle: "Calculadora de Calorías — Bajar Peso, TDEE, BMR y Macros"
+metaDescription: "Calcula tus calorías diarias para bajar de peso, mantener o ganar músculo con Mifflin-St Jeor, macros en gramos, ciclo Zig-Zag y fecha objetivo."
 metaKeywords: "calculadora de calorias, calcular calorias, calorias de mantenimiento, calculadora tdee, bajar de peso, deficit calorico, calorias diarias, calculadora de bmr"
 faqs:
   - question: "¿Qué es el BMR (Tasa Metabólica Basal)?"

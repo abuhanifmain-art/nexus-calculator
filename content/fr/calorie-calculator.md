@@ -1,8 +1,8 @@
 ---
 title: "Calculateur de Calories"
-metaTitle: "Calculateur de Calories : Besoins par Jour et Métabolisme"
-description: "Calculez votre métabolisme de base selon l'équation de Mifflin-St Jeor et votre dépense énergétique journalière totale afin d'ajuster vos apports en calories selon votre objectif."
-metaDescription: "Estimez vos besoins caloriques quotidiens avec la formule Mifflin-St Jeor : métabolisme de base, maintien, perte de poids et prise de masse."
+metaTitle: "Calculateur de Calories — Perte de Poids, TDEE & Macros"
+description: "Calculez vos besoins caloriques quotidiens (Mifflin-St Jeor, Harris-Benedict, Katch-McArdle) avec macros en grammes, cycle Zig-Zag 7 jours et projection de poids."
+metaDescription: "Calculateur de calories gratuit : perte de poids, maintien ou prise de masse. BMR, TDEE, protéines/macros par jour, plan Zig-Zag et date objectif."
 metaKeywords: "calculateur de calories, besoins caloriques journaliers, formule Mifflin-St Jeor, métabolisme de base, dépense énergétique journalière, déficit calorique, perte de poids, prise de masse"
 faqs:
   - question: "Pourquoi ce calculateur utilise-t-il l'équation de Mifflin-St Jeor plutôt que Harris-Benedict ?"

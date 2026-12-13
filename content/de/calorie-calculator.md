@@ -1,7 +1,7 @@
 ---
 title: "Kalorienrechner"
-metaTitle: "Kalorienrechner | Finden Sie Ihren täglichen Kalorienbedarf (TDEE)"
-metaDescription: "Berechnen Sie Ihren Gesamtenergieumsatz (TDEE) und Grundumsatz (BMR), um genau herauszufinden, wie viele Kalorien Sie zum Abnehmen oder Muskelaufbau benötigen."
+metaTitle: "Kalorienrechner — Abnehmen, Grundumsatz, TDEE & Makros"
+metaDescription: "Kostenloser Kalorienrechner für Abnehmen, Erhalt & Muskelaufbau: Grundumsatz (BMR), TDEE, Makros in Gramm, 7-Tage-Zig-Zag-Plan & Zieldatum."
 metaKeywords: "kalorienrechner, kalorienbedarf berechnen, kalorienverbrauch, tdee rechner, grundumsatz, bmr rechner, abnehmen, kalorien pro tag"
 faqs:
   - question: "Was ist der Grundumsatz (BMR)?"
