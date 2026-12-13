@@ -7,6 +7,7 @@ import { POST as checkHeadersPost } from './api/check-headers/route';
 import { POST as dnsLookupPost } from './api/tools/dns-lookup/route';
 import { POST as ipLookupPost } from './api/tools/ip-lookup/route';
 import { POST as mimeTypeCheckerPost } from './api/tools/mime-type-checker/route';
+import { POST as responsiveAuditPost } from './api/tools/responsive-audit/route';
 import { POST as redirectCheckerPost } from './api/tools/redirect-checker/route';
 import { POST as websiteScreenshotPost } from './api/tools/website-screenshot/route';
 import { POST as aiImageGeneratorPost } from './api/tools/ai-image-generator/route';
@@ -484,6 +485,7 @@ async function handleApi(request: Request, env: Env, pathname: string): Promise<
     if (pathname === '/api/tools/dns-lookup' && request.method === 'POST') return withCors(await dnsLookupPost(nextReq));
     if (pathname === '/api/tools/ip-lookup' && request.method === 'POST') return withCors(await ipLookupPost(nextReq));
     if (pathname === '/api/tools/mime-type-checker' && request.method === 'POST') return withCors(await mimeTypeCheckerPost(nextReq, env));
+    if (pathname === '/api/tools/responsive-audit' && request.method === 'POST') return withCors(await responsiveAuditPost(nextReq, env));
     if (pathname === '/api/tools/redirect-checker' && request.method === 'POST') return withCors(await redirectCheckerPost(nextReq));
     if (pathname === '/api/tools/website-screenshot' && request.method === 'POST') return withCors(await websiteScreenshotPost(nextReq));
     if (pathname === '/api/tools/ai-image-generator' && request.method === 'POST') return withCors(await aiImageGeneratorPost(nextReq));

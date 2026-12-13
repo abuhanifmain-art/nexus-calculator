@@ -202,23 +202,23 @@ Our simulator renders pages inside an HTML \`<iframe>\` styled to match specific
 `,
 
   features: [
-    "Supports live interactive iframe previews of any secure website URL",
-    "Provides quick presets for mobile, tablet, laptop, and desktop dimensions",
-    "Enables rotation (portrait/landscape) and custom width/height inputs",
-    "Includes zoom scaling (50% - 150%) to fit large monitors on small screens",
-    "Draws horizontal and vertical pixel rulers directly around device previews",
-    "Simulates accessibility modes including high-contrast, greyscale, and text zoom",
-    "Allows side-by-side multi-device comparison with synchronized scrolling support",
-    "Features a built-in mobile usability and SEO SEO-friendly auditor checker"
+    "Supports live URL previews, an isolated <iframe srcDoc> Interactive Demo, and a Live HTML/CSS Responsive Sandbox",
+    "Includes 18 modern presets (WCAG 320px Reflow, iPhone 16, Galaxy S25, Pixel 9, Foldables, iPad Air/Pro, 1080p/2K/4K)",
+    "Offers 3 workspace modes: Single Device with live drag-to-resize handles, Side-by-Side Comparison, and 4-Up Multi-Device Wall",
+    "Provides math-safe zoom scaling (20% - 150%) with ResizeObserver Auto-Fit so 2K/4K screens never clip off-canvas",
+    "Draws crisp screen-space tick-mark pixel rulers and customizable 4/12-column grid overlays",
+    "Simulates real color-blindness (Protanopia, Deuteranopia, Tritanopia, Achromatopsia), high contrast, and text scaling",
+    "Detects X-Frame-Options and CSP frame-ancestors at the edge with a 1-click Sized Popout Window bypass",
+    "Runs a real Mobile-Readiness & Accessibility Auditor inspecting HTTPS, <meta name=\"viewport\">, WCAG 1.4.4 zoom lock, and SEO metadata"
   ],
 
   useCases: [
-    "Frontend developers auditing layout flow when resizing across CSS breakpoints",
-    "UI/UX designers checking how mockups translate to real browser viewports",
-    "SaaS founders verifying checkout page usability on mobile device screens",
-    "Brogger / content editors checking text legibility and wrapping on smartphones",
-    "SEO specialists inspecting mobile-first index readiness and viewport declarations",
-    "Testing local server endpoints (localhost) dynamically during web development"
+    "Frontend developers auditing Tailwind CSS, Bootstrap 5, and Material 3 breakpoints across real viewport widths",
+    "UI/UX designers verifying how HTML/CSS components reflow down to WCAG 320px without deploying to a server",
+    "SaaS founders checking checkout and landing page usability across phones, tablets, and desktop monitors side-by-side",
+    "Bloggers and content editors verifying text legibility, typography hierarchy, and wrapping on smartphones",
+    "SEO specialists inspecting real <meta name=\"viewport\"> tags, canonical links, HTTPS, and mobile-first index readiness",
+    "Testing local development servers (localhost:3000, localhost:5173) dynamically during active coding"
   ],
 
   howToSteps: [
