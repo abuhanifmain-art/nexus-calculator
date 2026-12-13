@@ -623,8 +623,142 @@ export const scienceMathMatrices: CalculatorMatrixDef[] = [
   },
   {
     "slugs": [
-      "electrical-power-calculator",
       "power-supply-calculator"
+    ],
+    "title": "2026 PC GPU & CPU Power Supply (PSU) Sizing Reference Table",
+    "description": "Recommended ATX 3.1 PSU wattage, peak transient excursion, +12V rail demand, and connector standard for popular 2026 gaming and workstation builds (click any row to load).",
+    "headers": [
+      "PC Build Pairing",
+      "GPU TGP / Peak Spike",
+      "Est. System Load",
+      "Recommended PSU",
+      "Connector & Standard"
+    ],
+    "translations": {
+      "es": {
+        "title": "Tabla de Referencia de Fuentes de Poder (PSU) PC 2026",
+        "description": "Potencia recomendada ATX 3.1, picos transitorios y conector para configuraciones PC 2026 populares (haz clic en cualquier fila para cargar).",
+        "headers": [
+          "Configuración PC",
+          "TGP GPU / Pico",
+          "Carga Sistema",
+          "PSU Recomendada",
+          "Conector y Estándar"
+        ]
+      },
+      "fr": {
+        "title": "Table de Dimensionnement d’Alimentation PC (PSU) 2026",
+        "description": "Puissance ATX 3.1 recommandée, pics transitoires et connecteur pour les configurations PC 2026 populaires (cliquez une ligne pour charger).",
+        "headers": [
+          "Configuration PC",
+          "TGP GPU / Pic",
+          "Charge Système",
+          "PSU Recommandée",
+          "Connecteur & Norme"
+        ]
+      },
+      "de": {
+        "title": "2026 PC-Netzteil (PSU) Dimensionierungstabelle",
+        "description": "Empfohlene ATX-3.1-Wattzahl, Lastspitzen und Kabelstandard für beliebte 2026 PC-Konfigurationen (Zeile anklicken zum Laden).",
+        "headers": [
+          "PC-Konfiguration",
+          "GPU TGP / Spitze",
+          "Systemlast",
+          "Empfohlenes PSU",
+          "Anschluss & Norm"
+        ]
+      }
+    },
+    "rows": [
+      {
+        "label": "RTX 5090 + Ryzen 9 9950X",
+        "values": [
+          "575 W / ~903 W",
+          "~940 W",
+          "1,200 W – 1,500 W",
+          "12V-2x6 · ATX 3.1"
+        ],
+        "params": {
+          "mode": "pc",
+          "gpu": "rtx-5090",
+          "cpu": "ryzen-9-9950x"
+        }
+      },
+      {
+        "label": "RTX 5080 + Ryzen 7 9800X3D",
+        "values": [
+          "360 W / ~666 W",
+          "~650 W",
+          "850 W – 1,000 W",
+          "12V-2x6 · ATX 3.1"
+        ],
+        "params": {
+          "mode": "pc",
+          "gpu": "rtx-5080",
+          "cpu": "ryzen-7-9800x3d"
+        }
+      },
+      {
+        "label": "RX 9070 XT + Ryzen 7 9800X3D",
+        "values": [
+          "304 W / ~608 W",
+          "~585 W",
+          "750 W – 850 W",
+          "2× 8-Pin · ATX 3.1"
+        ],
+        "params": {
+          "mode": "pc",
+          "gpu": "rx-9070-xt",
+          "cpu": "ryzen-7-9800x3d"
+        }
+      },
+      {
+        "label": "RTX 5070 Ti + Core Ultra 7 265K",
+        "values": [
+          "300 W / ~540 W",
+          "~670 W",
+          "850 W",
+          "12V-2x6 · ATX 3.1"
+        ],
+        "params": {
+          "mode": "pc",
+          "gpu": "rtx-5070-ti",
+          "cpu": "core-ultra-7-265k"
+        }
+      },
+      {
+        "label": "RTX 5070 + Core i5-14600K",
+        "values": [
+          "250 W / ~438 W",
+          "~530 W",
+          "750 W",
+          "12V-2x6 · ATX 3.1"
+        ],
+        "params": {
+          "mode": "pc",
+          "gpu": "rtx-5070",
+          "cpu": "i5-14600k"
+        }
+      },
+      {
+        "label": "RTX 4060 + Ryzen 5 9600X",
+        "values": [
+          "115 W / ~167 W",
+          "~295 W",
+          "450 W – 550 W",
+          "1× 8-Pin · ATX 3.0"
+        ],
+        "params": {
+          "mode": "pc",
+          "gpu": "rtx-4060",
+          "cpu": "ryzen-5-9600x"
+        }
+      }
+    ]
+  },
+  {
+    "slugs": [
+      "electrical-power-calculator"
     ],
     "title": "Watts to Amps Current Draw Table (12V DC, 24V DC, 120V AC & 230V AC)",
     "description": "Required circuit amperage (PF = 1.0) across standard DC battery rails and AC residential mains voltages for safe breaker and PSU sizing.",

@@ -550,7 +550,7 @@ export const physicsChemFormulas: CalculatorFormulaDef[] = [
 
   // 12. Electrical Power
   {
-    slugs: ['electrical-power-calculator', 'power-supply-calculator'],
+    slugs: ['electrical-power-calculator'],
     name: 'Electrical Power Formula (Joule’s Law)',
     formula: 'P = V × I = I² × R = V² / R',
     latex: 'P = V I = I^2 R = \\frac{V^2}{R}',
@@ -595,6 +595,57 @@ export const physicsChemFormulas: CalculatorFormulaDef[] = [
           { symbol: 'R', name: 'Widerstand', description: 'Lastwiderstand in Ohm (Ω)' },
         ],
         stepByStep: '1. Spannung V mit Stromstärke I multiplizieren. 2. Alternativ I² × R oder V² / R berechnen. Bei Netzteilen 20–25 % Reserve einplanen.',
+      },
+    },
+  },
+
+  // 12b. Power Supply (PSU) Sizing, ATX 3.1 Headroom & 80 PLUS Efficiency
+  {
+    slugs: ['power-supply-calculator'],
+    name: 'Power Supply (PSU) Sizing & 80 PLUS Efficiency Formula',
+    formula: 'P_PSU = P_DC × (1 + Headroom)  |  P_AC = P_DC / η  |  I_12V = P_12V / 12',
+    latex: 'P_{\\text{PSU}} = P_{\\text{DC}} (1 + m), \\quad P_{\\text{AC}} = \\frac{P_{\\text{DC}}}{\\eta}, \\quad I_{12\\text{V}} = \\frac{P_{12\\text{V}}}{12}',
+    variables: [
+      { symbol: 'P_DC', name: 'Total Continuous DC Load', description: 'Combined CPU peak boost (PPT/PL2), GPU TGP, motherboard, RAM, drives, and cooling in Watts' },
+      { symbol: 'm', name: 'Safety Headroom Margin', description: 'Recommended 0.25–0.35 (25%–35%) reserve to absorb transient spikes and keep PSU in 40%–70% sweet spot' },
+      { symbol: 'η', name: '80 PLUS Conversion Efficiency', description: 'Load-dependent AC-to-DC efficiency (0.80 White to 0.94 Titanium at 50% load)' },
+      { symbol: 'I_12V', name: '+12V Rail Current', description: 'Amperage required on the primary +12V bus powering modern CPUs and GPUs' },
+    ],
+    stepByStep: '1. Sum real component peak DC loads (CPU PPT/PL2 + GPU TGP + system overhead). 2. Multiply by 1.25–1.35 headroom and verify ATX 3.1 transient excursion capacity. 3. Divide DC load by 80 PLUS efficiency η to find wall AC power and waste heat (P_AC − P_DC).',
+    faq: {
+      question: 'What is the formula for calculating PC power supply wattage and wall draw?',
+      answer: 'Recommended PSU wattage is P_DC × (1 + safety margin), typically 1.25 to 1.35, snapped to the next retail ATX tier. Actual wall AC draw is P_DC / η, where η is the PSU’s 80 PLUS efficiency at your load percentage.',
+    },
+    translations: {
+      es: {
+        name: 'Fórmula de Dimensionado de Fuente (PSU) y Eficiencia 80 PLUS',
+        variables: [
+          { symbol: 'P_DC', name: 'Carga Continua CC Total', description: 'Suma del pico CPU (PPT/PL2), TGP GPU, placa, RAM, SSD y refrigeración (W)' },
+          { symbol: 'm', name: 'Margen de Seguridad', description: 'Reserva recomendada de 0,25–0,35 (25%–35%) para picos transitorios y zona óptima' },
+          { symbol: 'η', name: 'Eficiencia 80 PLUS', description: 'Rendimiento de conversión CA a CC según nivel de carga (0,80 a 0,94)' },
+          { symbol: 'I_12V', name: 'Corriente del Riel +12V', description: 'Amperios necesarios en el riel principal +12V para CPU y GPU' },
+        ],
+        stepByStep: '1. Sume la carga pico real CC (CPU + GPU + sistema). 2. Multiplique por 1,25–1,35 y verifique picos ATX 3.1. 3. Divida la carga CC entre η para obtener la potencia de pared CA y el calor disipado.',
+      },
+      fr: {
+        name: 'Formule de Dimensionnement PSU & Rendement 80 PLUS',
+        variables: [
+          { symbol: 'P_DC', name: 'Charge Continue CC Totale', description: 'Somme du pic CPU (PPT/PL2), TGP GPU, carte mère, RAM, SSD et refroidissement (W)' },
+          { symbol: 'm', name: 'Marge de Sécurité', description: 'Réserve recommandée de 0,25–0,35 (25 %–35 %) pour pics transitoires et zone optimale' },
+          { symbol: 'η', name: 'Rendement 80 PLUS', description: 'Efficacité de conversion CA/CC selon la charge (0,80 à 0,94)' },
+          { symbol: 'I_12V', name: 'Courant du Rail +12V', description: 'Ampérage requis sur le rail +12V principal (CPU et GPU)' },
+        ],
+        stepByStep: '1. Additionnez les pics CC réels (CPU + GPU + périphériques). 2. Multipliez par 1,25–1,35 et vérifiez la norme ATX 3.1. 3. Divisez la charge CC par η pour connaître la puissance secteur CA et la chaleur dissipée.',
+      },
+      de: {
+        name: 'Netzteil-Dimensionierungs- & 80-PLUS-Effizienzformel',
+        variables: [
+          { symbol: 'P_DC', name: 'Gesamte DC-Dauerlast', description: 'Summe aus CPU-Boost (PPT/PL2), GPU-TGP, Mainboard, RAM, SSDs & Kühlung (W)' },
+          { symbol: 'm', name: 'Sicherheitsreserve', description: 'Empfohlene Reserve 0,25–0,35 (25 %–35 %) für Lastspitzen & optimalen Lastbereich' },
+          { symbol: 'η', name: '80-PLUS-Wirkungsgrad', description: 'Lastabhängige AC/DC-Effizienz (0,80 White bis 0,94 Titanium bei 50 % Last)' },
+          { symbol: 'I_12V', name: '+12V-Schienenstrom', description: 'Benötigte Ampere auf der primären +12V-Schiene für CPU und GPU' },
+        ],
+        stepByStep: '1. Reale DC-Spitzenlasten summieren (CPU + GPU + System). 2. Mit 1,25–1,35 multiplizieren und ATX-3.1-Spitzen prüfen. 3. DC-Last durch η teilen für AC-Steckdosenleistung und Abwärme.',
       },
     },
   },

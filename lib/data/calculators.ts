@@ -3629,14 +3629,19 @@ Lenders use specific criteria to determine the maximum loan they will offer you.
     },
     title: "Power Supply Calculator",
     category: "Physics",
-    description: "Calculate power supply wattage, current ratings, safety headroom margins, efficiency losses, multi-load systems, AC power factor VA vs W, PC/Server PSUs, LED strips, and UPS backup runtime.",
+    description: "Calculate PC PSU wattage for RTX 5090/5080, RX 9070 XT & Ryzen 9000 with ATX 3.1 transient spikes, 80 PLUS efficiency curves, DC/AC multi-loads, LED strips, motor inrush, and UPS VA runtime.",
     meta: {
-      title: "Power Supply Calculator | PSU Wattage & Multi-Load Solver",
-      description: "Free online Power Supply Calculator. Instantly calculate required PSU wattage, current ratings, safety margin headroom, multi-device load breakdown, AC power factor (VA vs W), efficiency heat loss, and PC/Server PSU sizing.",
-      keywords: "power supply calculator, psu calculator, psu wattage calculator, power supply sizing calculator, dc power supply calculator, power adapter calculator, ups sizing calculator",
-      lastUpdated: "2026-07-22"
+      title: "Power Supply Calculator — PC PSU Wattage & ATX 3.1 Sizer",
+      description: "Free PC Power Supply (PSU) Calculator for RTX 5090/5080, RX 9070 XT & Ryzen 9000. Size ATX 3.1 wattage, 80 PLUS efficiency, DC/LED loads, and UPS VA runtime.",
+      keywords: "power supply calculator, psu calculator, pc power supply calculator, pc wattage calculator, psu wattage calculator, atx 3.1 psu calculator, rtx 5090 psu, rtx 5080 psu, ups va calculator, dc power supply sizing",
+      lastUpdated: "2026-12-13"
     },
-    fields: [],
+    fields: [
+      { id: "gpu", label: "GPU Board Power (TGP)", type: "number", defaultValue: 360, min: 0, unit: "W" },
+      { id: "cpu", label: "CPU Peak Boost Power (PPT/PL2)", type: "number", defaultValue: 162, min: 0, unit: "W" },
+      { id: "overhead", label: "Motherboard, RAM, NVMe & Cooling", type: "number", defaultValue: 125, min: 0, unit: "W" },
+      { id: "margin", label: "Safety Margin Headroom", type: "number", defaultValue: 25, min: 0, max: 100, unit: "%" }
+    ],
     logicModule: "physics"
   },
   {
