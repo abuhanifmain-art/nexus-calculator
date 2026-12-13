@@ -1,129 +1,88 @@
 ---
-metaTitle: "Convert Image to SVG Free — PNG & JPG Vector"
-metaDescription: "Convert PNG, JPG & WEBP images to scalable SVG vectors free online. Fast client-side raster-to-vector converter with K-Means quantization & path tuning."
-metaKeywords: "convert to svg, image to svg, convert jpg logo to vector svg, raster to vector converter online, create svg paths from png, vectorize image free, convert webp to svg"
-title: "Convert to SVG"
-shortDescription: "Convert PNG, JPG, JPEG, WEBP, and BMP images into scalable, clean SVG vector graphics locally in your browser. Optimize paths and simplify curves."
+metaTitle: "Image to SVG Converter — Free PNG & JPG Vectorizer"
+metaDescription: "Convert PNG, JPG, WebP, BMP & HEIC to clean SVG vectors free online. Client-side K-Means++ path tracing, BFS background removal, despeckling & minification."
+metaKeywords: "convert to svg, image to svg converter, svg converter, turn image into svg, png to svg, jpg to svg, png to vector, webp to svg, raster to vector converter, vectorize image free"
+title: "Image to SVG Converter"
+shortDescription: "Convert PNG, JPG, WEBP, BMP, GIF, and HEIC images into real, infinitely scalable SVG vector paths locally in your browser — with BFS background removal, despeckling, and minification."
+features:
+  - "True client-side raster-to-vector path tracing for PNG, JPG, JPEG, WEBP, BMP, GIF, and HEIC with zero server uploads"
+  - "6 specialized presets: Logo Vector, App Icon, Illustration, Line Art / CNC, Monochrome (custom ink tint), and Full Color"
+  - "4-corner border-seeded BFS background flood-fill that removes outer backdrops while preserving interior white text and transparent PNG logos"
+  - "Fine-grained geometry controls: RDP Curve Simplification, Cubic Bézier Smoothing, Sharp Corner Preservation, Despeckle Noise Filter, and Anti-Seam Layer Bleed"
+  - "Sandboxed visual preview with Side-by-Side sync zoom, pixel-aligned CSS clip-path Split Swipe, and Checkerboard/Light/Dark backdrops"
+  - "Monaco SVG XML code editor, extracted hex palette swatches, valid React TypeScript component export, Minified SVG download, and batch ZIP export"
+useCases:
+  - "Recovering clean vector master files from pixelated PNG or JPG company logos for web, Retina screens, and print"
+  - "Generating single-pass Line Art or Monochrome SVG cut paths for Cricut, Silhouette vinyl cutters, CNC routers, and laser engravers"
+  - "Converting UI icons into minified inline SVGs or React TSX components to reduce HTTP requests and bundle weight"
+  - "Vectorizing confidential client logos, diagrams, or NDA prototypes 100% privately inside the local browser"
+howToSteps:
+  - "Drop PNG, JPG, WEBP, BMP, GIF, or HEIC images into the drop zone, paste via Ctrl+V, or click a 1-click Sample Graphic."
+  - "Pick a Preset Mode (Logo Vector, App Icon, Illustration, Line Art / CNC, Monochrome, or Full Color)."
+  - "Tune Max Palette Colors, Simplify (RDP), Bézier Smoothing, Sharp Corner Preservation, and Despeckle Noise Filter, then click Re-Vectorize."
+  - "Inspect results with Side-by-Side zoom or pixel-aligned Split Swipe on Checkerboard, Light, or Dark backdrops."
+  - "Download Standard or Minified .svg files, export a batch ZIP, or copy sanitized XML and valid React TSX code."
+faqs:
+  - question: "How does this Image to SVG converter create real vector paths from PNG or JPG?"
+    answer: "Rather than embedding a raster bitmap inside an `<svg>` tag, our local engine runs border-seeded BFS background removal, K-Means++ color quantization, connected-component despeckling, contour tracing, collinear vertex collapse, Ramer-Douglas-Peucker simplification, and corner-preserving cubic Bézier curve fitting to output true scalable `<path>` XML."
+  - question: "Are my uploaded images sent to a remote server?"
+    answer: "No. All color quantization, contour tracing, minification, and ZIP creation run 100% client-side in your browser via HTML5 Canvas and JavaScript. Your logos and private artwork never leave your device."
+  - question: "How does Remove Background protect white letters or eyes inside a logo?"
+    answer: "We use a 4-corner edge-seeded Breadth-First Search (BFS) flood-fill. On transparent PNGs, interior white pixels are preserved completely; on opaque JPGs, only background pixels connected to the outer border are removed, keeping enclosed white shapes intact."
+  - question: "Can I use these SVGs for Cricut, Silhouette vinyl cutting, or laser engraving?"
+    answer: "Yes. Choose the Line Art / CNC or Monochrome preset, tune the Ink Luminance Cutoff slider, and enable Despeckle (4–8 px) to clear stray dots. The resulting clean vector contours import directly into Cricut Design Space, Silhouette Studio, LightBurn, Inkscape, and Illustrator."
+  - question: "How do I keep crisp 90-degree corners while smoothing rounded arcs?"
+    answer: "Increase the Sharp Corner Preservation slider alongside Bézier Smoothing. Vertices sharper than the corner angle threshold stay straight L-line joints, while smooth curves are fitted with tangent-aligned cubic Bézier C commands."
+  - question: "Why can a traced photo SVG be larger than the original JPG, and how do I shrink it?"
+    answer: "SVGs store geometric coordinates as XML text, so continuous-tone photos generate thousands of paths. To minimize SVG file size, lower Max Palette Colors (4–10), increase Simplify and Despeckle, and click the Minified download button to strip whitespace and redundant decimals."
+  - question: "Can I inspect, edit, and export the SVG as a React component?"
+    answer: "Yes. Open SVG Code Editor to modify raw XML in Monaco Editor (scripts are automatically stripped for safety), or open Stats & Dev Export to copy a valid TypeScript React component (`.tsx`) or responsive HTML `<picture>` tag."
+  - question: "Can I batch convert multiple images at once?"
+    answer: "Yes. Drop or select multiple PNG, JPG, WEBP, BMP, GIF, or HEIC files to build a processing queue, click Re-Vectorize Entire Queue after adjusting settings, and click Export All as ZIP."
 ---
 
-## Ultimate Guide to Image Vectorization: Converting Raster Images to SVG
+## Guide to Raster-to-Vector Conversion: Turning PNG, JPG & WebP into Clean SVG
 
-In the modern digital landscape, graphic assets must adapt fluidly to a wide variety of resolutions, viewport sizes, and print layouts. Traditional raster graphics, while excellent for capturing complex photographic details, fail to scale dynamically, leading to pixelation and visual degradation. This comprehensive guide explores the science, mathematics, and practical workflows behind converting raster images into Scalable Vector Graphics (SVG). 
+Modern interfaces and print workflows demand graphics that render identically sharp on a `16×16` favicon, a high-DPI Retina display, and a wide-format banner. Raster bitmaps (`.png`, `.jpg`, `.webp`, `.bmp`, `.gif`) store fixed grids of pixels that blur when scaled. **Scalable Vector Graphics (SVG)** store mathematical paths (`M`, `L`, `C`, `Z`), scaling cleanly to any dimension.
 
-Whether you are trying to clean up a pixelated company logo or prepare flat illustrations for high-resolution printing, understanding how a **raster to vector converter online** operates will dramatically improve your design output. If you only need to optimize existing vectors without tracing new ones, try our dedicated [SVG Optimizer](/en/tools/svg-optimizer).
-
----
-
-### 1. Understanding the Divide: Raster vs. Vector Graphics
-
-To appreciate the necessity of vector conversion, we must examine how digital images are represented:
-
-#### 1.1 Raster Graphics (Bitmaps)
-Formats like `.png`, `.jpg`, `.webp`, `.bmp`, and `.gif` represent images as fixed grids of individual pixels, each assigned a specific color value. The file size of a raster image is directly tied to its resolution (dimensions in pixels). If you need to convert between these formats before vectorizing, you can use our [comprehensive image converter](/en/tools/image-converter).
-
-Key characteristics of raster graphics include:
-*   **Resolution Dependence**: Scaling up a bitmap image requires the rendering engine to interpolate or stretch existing pixels, causing blurriness, jagged edges (aliasing), and visual noise.
-*   **Color Complexity**: Ideal for photographs, where subtle gradients and lighting variations are captured on a pixel-by-pixel basis.
-*   **Fixed Geometry**: The layout is locked into a coordinate grid, making it difficult to isolate individual shapes or elements.
-
-#### 1.2 Vector Graphics (SVG, EPS, PDF)
-Formats like `.svg`, `.eps`, `.pdf`, and `.dxf` represent images as a collection of geometric primitives (points, lines, curves, polygons, and circles) defined by mathematical equations. 
-
-Key characteristics of vector graphics include:
-*   **Infinite Scalability**: Since shapes are described mathematically, they can be scaled up or down infinitely without any loss in clarity, sharp borders, or detail. An SVG rendering at `16x16` pixels uses the exact same geometry definition when rendered on a `10,000x10,000` pixel screen.
-*   **Lightweight File Size**: For logos, icons, line art, and flat illustrations, vector files are significantly smaller than their raster counterparts because they store coordinates instead of pixel grids.
-*   **Resolution Independence**: Vector assets render at the native DPI of the display or printing device, ensuring crisp lines on standard screens, high-density Retina displays, and large-format print setups.
+If you already have an SVG file and only need to shrink its XML footprint, try our dedicated [SVG Optimizer](/en/tools/svg-optimizer), or use [SVG to PNG](/en/tools/svg-to-png) when you need fixed-resolution raster exports.
 
 ---
 
-### 2. The Mathematics of Tracing: How Vectorization Works
-
-Converting a raster grid of pixels into a set of vector paths is a multi-step mathematical process that occurs locally in your browser when you use our tool.
+### How Our 5-Stage Client-Side Tracing Pipeline Works
 
 ```mermaid
 graph TD
-    A[Raster Image Input] --> B[Color Quantization & Palette Selection]
-    B --> C[Layer Thresholding & Grid Mapping]
-    C --> D[Contour Boundary Path Tracing]
-    D --> E[Ramer-Douglas-Peucker Polyline Simplification]
-    E --> F[Bézier Curve Fitting]
-    F --> G[SVG XML Document Output]
+    A[Raster Input: PNG / JPG / WebP / HEIC] --> B[4-Corner BFS Background Flood-Fill]
+    B --> C[K-Means++ Palette Quantization]
+    C --> D[Connected-Component Despeckling]
+    D --> E[Contour Tracing & Collinear Merge]
+    E --> F[RDP Simplification & Corner-Preserving Bézier Fit]
+    F --> G[Area-Sorted Anti-Seam SVG + Minifier]
 ```
 
-#### Step 1: Color Quantization (K-Means Clustering)
-Bitmaps can contain millions of unique colors. To trace vector paths, we must compress these colors into a manageable palette. The algorithm samples pixels from the image and clusters them using the **K-Means algorithm**:
-1.  Select initial color centroids randomly or based on color popularity.
-2.  Assign each pixel color to its nearest centroid using squared Euclidean distance.
-3.  Re-calculate the centroids by taking the mean color values of all pixels assigned to each cluster.
-4.  Repeat the process until the centroids stabilize (usually 3 to 5 iterations).
-
-This results in a clean, quantized image where every pixel belongs to one of the indexing layers.
-
-#### Step 2: Boundary Contour Tracing
-For each color layer, the engine traces the contours (outer borders and internal holes) of the colored regions:
-*   It checks adjacent pixels in four directions to build directed edge segments.
-*   Segments are linked sequentially to form closed loops of coordinate polylines.
-*   The algorithm distinguishes between outer boundaries and inner cutout holes to apply appropriate vector filling rules (such as `fill-rule="evenodd"`).
-
-#### Step 3: Polyline Simplification (Ramer-Douglas-Peucker Algorithm)
-The raw traced boundaries contain thousands of tiny step-like nodes matching the pixel grid, creating a jagged outline. To smooth these paths, we apply the **Ramer-Douglas-Peucker (RDP) algorithm**:
-1.  Identify the line segment between the start and end points of a path.
-2.  Find the point on the path that is furthest from this line segment.
-3.  If the perpendicular distance to this point is greater than a specified tolerance, split the path at this point and recursively simplify the two sub-sections.
-4.  If the furthest point is closer than the tolerance, discard all intermediate points, keeping only the endpoints of the segment.
-
-Increasing the simplification tolerance significantly reduces the node count, which is crucial for clean vector outputs and small file sizes.
-
-#### Step 4: Bézier Curve Fitting
-To convert the simplified polygonal paths into smooth, organic shapes, the engine fits **Bézier curves** to the coordinate points. A cubic Bézier curve is defined by four points: a start point, an end point, and two control points. Our tracing engine calculates tangent vectors at each node point based on neighbor coordinates, scaling control handles (tangent weights) relative to segment lengths to generate smooth, natural curves without introducing sharp corners.
+1. **Border-Seeded BFS Background Removal:** Checks all four corners. If the source is already a transparent PNG, interior white pixels stay untouched; if it has a solid backdrop, flood-fill removes only border-connected background pixels without punching holes inside closed shapes.
+2. **K-Means++ Color Quantization:** Samples foreground pixels and selects up to `48` distinct brand colors using farthest-point weighting so small high-contrast accents are preserved.
+3. **Connected-Component Despeckling:** Merges tiny isolated `1–32 px` compression artifacts into adjacent layers before tracing, dramatically cutting path bloat on JPG sources.
+4. **Collinear Merging & Ramer-Douglas-Peucker (RDP):** Collapses pixel-grid staircases into straight spans before applying closed-loop RDP simplification.
+5. **Corner-Preserving Bézier Fitting & Area-Sorted Stacking:** Keeps sharp corners crisp using the **Sharp Corner Preservation** threshold while fitting smooth cubic Bézier curves along organic arcs. Sorting layers from largest to smallest with optional `0.4px` same-color stroke bleed eliminates sub-pixel white seams between adjacent colors.
 
 ---
 
-### 3. Step-by-Step Guide: How to Vectorize Images Like a Pro
+### Raster vs. Vector Quick Comparison
 
-Follow these expert steps to **create SVG paths from PNG** and convert your raster files into production-grade vector graphics.
-
-#### 3.1 Choose the Right Source Image
-Vectorization works best with high-contrast, flat graphics. If you upload a complex photograph, the SVG will contain thousands of tiny shapes that inflate the file size. For photographic assets, it is better to [convert your file to a JPG](/en/tools/convert-to-jpg) rather than vectorize it. Ensure your starting PNG or WEBP has a high resolution (at least `800px` wide) so the edge tracing algorithms have enough pixel data to generate smooth curves.
-
-#### 3.2 Select the Vectorization Preset
-Our tracing engine offers specialized presets for different visual requirements:
-*   **Logo Mode**: Perfect for **converting JPG logos to vector SVG**. It prioritizes sharp corners, straight lines, and flat colors.
-*   **Icon Mode**: Focuses on maximum shape simplification and path smoothing to generate incredibly lightweight files.
-*   **Illustration**: Best for multi-colored graphic illustrations requiring a higher color count.
-*   **Line Art Mode**: Instead of tracing solid shapes, this mode traces the edges of drawings as stroked lines, generating a wireframe outline.
-*   **Monochrome / B&W**: Forces the output into a single-color silhouette, stripping out all gradient data.
-
-#### 3.3 Configure the Color Palette
-Set the **Color Count** slider based on your design. Flat icons usually look best with 2 to 8 colors. Increasing the color count to 16 or 32 adds depth but dramatically increases path complexity. Using K-Means clustering, the engine will automatically select the most dominant colors in your image. 
-
-#### 3.4 Fine-Tune Simplification and Smoothing
-This is where the magic happens:
-*   **Simplify (RDP Tolerance)**: Increase this value to remove unnecessary nodes. If a straight line has 50 nodes along it, high simplification will reduce it to just 2 nodes. Be careful not to set it too high, or you will lose fine structural details like text serifs.
-*   **Smoothing (Bézier Tension)**: Increase this value to convert jagged, stair-step pixel lines into smooth, sweeping curves. A value of `0` creates sharp polygonal segments, while higher values create organic, rounded shapes.
+| Property | Raster (PNG, JPG, WebP) | Vector (SVG) |
+| :--- | :--- | :--- |
+| **Underlying Structure** | Fixed grid of RGB(A) pixels | Mathematical XML `<path>` coordinates |
+| **Scaling Behavior** | Pixelates / blurs when enlarged | Infinitely crisp at every screen & print DPI |
+| **Ideal Graphics** | Photographs & complex lighting | Logos, app icons, typography, CNC / vinyl cut art |
+| **File Size Drivers** | Pixel dimensions (`W × H`) | Number of paths, colors, and curve nodes |
+| **Code & CSS Styling** | Not directly editable in HTML | Native DOM styling, Tailwind classes & React TSX |
 
 ---
 
-### 4. Advanced Use Cases for Image Vectorization
+### Practical Tips for Crisp Vector Output
 
-Vectorizing raster images unlocks new possibilities across design, manufacturing, and web development.
-
-#### 4.1 Responsive Web Development
-Instead of serving multiple sizes of a PNG logo (`logo-sm.png`, `logo-md.png`, `logo-lg.png`) to support different screen sizes and retina displays, developers can serve a single SVG file. Because SVGs are text-based XML, they can be minified, compressed with GZIP, and embedded directly into HTML using `<svg>` tags. This eliminates HTTP requests and allows developers to style the logo dynamically using CSS (e.g., changing colors on hover or for dark mode).
-
-#### 4.2 Print Production and Large-Format Displays
-A 500-pixel wide JPG logo might look fine on a phone screen, but if you attempt to print it on a large billboard, exhibition banner, or t-shirt, it will look blurry and pixelated. By converting that JPG into a vector SVG, print shops can scale the graphic to any physical dimension with razor-sharp clarity.
-
-#### 4.3 Laser Engraving and Vinyl Cutting (CNC)
-Manufacturing machines—such as Cricut vinyl cutters, CNC routers, and laser engravers—cannot read pixels. They require geometric coordinate paths (vectors) to guide their cutting heads or lasers. By using our **Line Art** or **Black & White** preset, you can extract clean, connected stroke paths from a flat drawing, generating an SVG file that cutting software can directly import and process.
-
-#### 4.4 Recovering Lost Master Files
-It is a common scenario in graphic design: a client provides a low-resolution, pixelated PNG logo because they lost the original Adobe Illustrator master file. By running the pixelated PNG through our engine with high smoothing and simplification settings, designers can automatically recreate the missing vector master file, saving hours of manual pen-tool tracing.
-
----
-
-### 5. Client-Side Processing for Total Privacy
-
-Unlike traditional online converters that force you to upload your sensitive corporate assets to a remote server, our **raster to vector converter online** operates 100% locally in your web browser. 
-
-Using HTML5 Canvas, Web Workers, and advanced JavaScript clustering algorithms, the image processing and vector mathematical calculations happen directly on your CPU. This architecture ensures that your files are never transmitted across the internet, guaranteeing absolute security and data privacy while delivering lightning-fast results without any queue wait times.
+* **Start with Clean Contrast:** Logos and flat illustrations (`4–12` colors) produce the smallest, cleanest SVGs. For noisy JPGs, raise **Despeckle** to `6–10 px` and **Simplify** to Level `2–3`.
+* **Verify Transparency Across Backdrops:** Use the **Checker / Light / Dark** backdrop toggle and pixel-aligned **Split Swipe** slider to confirm no stray fringes remain around light or dark logos.
+* **Need More Image Workflows?** Convert raster formats in our [Image Converter](/en/tools/image-converter), enlarge low-res bitmaps before tracing with [AI Image Upscaler](/en/tools/ai-image-upscaler), or try our focused [PNG to SVG](/en/tools/png-to-svg) workspace.

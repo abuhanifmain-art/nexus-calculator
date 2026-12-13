@@ -44,7 +44,9 @@ export const pngToSvgToolConfig: ToolConfig = {
     "Download your vectorized SVG, copy its source code, or batch-export the entire queue as a ZIP package."
   ],
   relatedTools: [
+    { name: "Convert to SVG", slug: "convert-to-svg" },
     { name: "SVG to PNG", slug: "svg-to-png" },
+    { name: "SVG Optimizer", slug: "svg-optimizer" },
     { name: "Favicon Generator", slug: "favicon-generator" },
     { name: "Image Converter", slug: "image-converter" },
     { name: "Compress Image", slug: "compress-image" },

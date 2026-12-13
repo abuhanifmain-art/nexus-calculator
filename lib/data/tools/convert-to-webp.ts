@@ -44,6 +44,7 @@ export const convertToWebpToolConfig: ToolConfig = {
     "Download individual WebP files, copy responsive HTML markup, or export the entire batch queue as a ZIP package."
   ],
   relatedTools: [
+    { name: "Convert to SVG", slug: "convert-to-svg" },
     { name: "Image Converter", slug: "image-converter" },
     { name: "Compress Image", slug: "compress-image" },
     { name: "Resize Image", slug: "resize-image" },

@@ -1,126 +1,66 @@
 ---
-metaTitle: "Convertidor a SVG Online | Rasterizar PNG y JPG a Vector"
-metaDescription: "Convierta imágenes rasterizadas (JPG, PNG, WebP) en vectores SVG escalables. Utiliza algoritmos K-Means y curvas de Bézier localmente sin subir archivos."
-metaKeywords: "convertir a svg, png a svg, jpg a svg, vectorizar imagen, pasar a vector, creador svg, raster a vector, vectorizar logo online"
-title: "Convertidor a SVG (Vectorización Automática)"
-shortDescription: "Transforme píxeles borrosos en matemáticas precisas. Convierta PNGs o JPGs en gráficos vectoriales (SVG) escalables al infinito, procesados de forma 100% privada en su navegador."
-faqs:
-  - question: "¿Qué diferencia hay entre una imagen Raster (JPG/PNG) y un Vector (SVG)?"
-    answer: "Las imágenes Raster (como JPG, PNG o WebP) son como mosaicos formados por miles de pequeños cuadrados de color llamados 'píxeles'. Si usted hace zoom, la imagen se pixela y se vuelve borrosa (Depende de la resolución). Por el contrario, un Vector (SVG) no tiene píxeles; está construido mediante fórmulas matemáticas y coordenadas geométricas. Si hace un zoom de un millón por ciento en un SVG, los bordes seguirán siendo afilados y perfectos."
-  - question: "¿Cómo funciona exactamente la conversión de Imagen a SVG?"
-    answer: "El proceso se llama 'Trazado' (Tracing) o Vectorización. Nuestro motor analiza su imagen y agrupa colores similares mediante un algoritmo de Inteligencia Artificial llamado 'Clustering K-Means'. Luego, dibuja polígonos alrededor de estas manchas de color. Finalmente, aplica una fórmula llamada Ramer-Douglas-Peucker para simplificar las líneas, y traza suaves 'Curvas de Bézier' para que los bordes sean orgánicos y escalables."
-  - question: "¿Mis imágenes se suben a sus servidores para ser vectorizadas?"
-    answer: "No. La privacidad y la seguridad de sus logotipos son nuestra prioridad absoluta. Todo este complejo proceso matemático (K-Means, Trazado, Bézier) ocurre 'Client-Side'. El código de la aplicación se descarga en la memoria RAM de su navegador y es su procesador local (CPU) el que hace todo el trabajo. Sus imágenes nunca tocan internet."
-  - question: "¿Para qué sirve el botón de 'Simplificar' (Simplify)?"
-    answer: "El ajuste 'Simplificar' reduce drásticamente el peso (bytes) de su archivo SVG. Controla el algoritmo Ramer-Douglas-Peucker (RDP). Al aumentar la simplificación, el sistema elimina 'nodos' (puntos de anclaje) innecesarios en la curva. Un valor alto hace que el archivo sea más ligero y limpio, pero puede hacer que los bordes pierdan pequeños detalles precisos."
-  - question: "¿Qué hace el ajuste de 'Suavizado' (Smoothing)?"
-    answer: "Mientras que la simplificación quita puntos, el 'Suavizado' ajusta la tensión de las curvas de Bézier entre los puntos que quedan. Si lo ajusta a cero (0), obtendrá formas poligonales con esquinas rectas y afiladas. Si lo aumenta, las esquinas se redondearán matemáticamente, ideal para iconos orgánicos o tipografías redondeadas."
-  - question: "¿Puedo vectorizar fotografías en color real?"
-    answer: "Sí. Seleccionando el perfil 'A Todo Color' (Full Color), puede indicarle al algoritmo que encuentre desde 2 hasta 64 colores diferentes. El convertidor apilará docenas de capas vectoriales para imitar la fotografía. No obstante, tenga en cuenta que el archivo SVG resultante podría llegar a ser más pesado que el JPG original si contiene demasiados colores."
-  - question: "¿Puedo usar el SVG resultante para cortes láser (CNC) o vinilos?"
-    answer: "Absolutamente. Las máquinas de corte por láser (Cricut, Silhouette) y bordadoras leen coordenadas matemáticas, no píxeles. Usando el modo 'Line Art' (Arte Lineal) o 'Blanco y Negro' con nuestra herramienta, generará trayectorias limpias que estas máquinas seguirán a la perfección para cortar sus materiales."
-  - question: "¿Por qué a veces mi nuevo archivo SVG pesa más que el antiguo JPG?"
-    answer: "Los archivos vectoriales son texto matemático. Si intenta vectorizar una fotografía compleja con sombras, degradados o millones de colores, el sistema se ve obligado a crear cientos de miles de rutas de coordenadas superpuestas. Todo este texto pesa muchísimo. Los SVGs son ideales y ultra-ligeros cuando se usan para ilustraciones planas, logotipos e iconos de pocos colores."
-  - question: "¿Puedo editar el código del SVG directamente en la página?"
-    answer: "Sí, hemos integrado un editor de código avanzado (Basado en Monaco, como VS Code) en la pestaña 'Code View'. Puede modificar en vivo las etiquetas XML, inyectar clases CSS a los vectores o alterar colores hexadecimales, viendo los cambios en tiempo real en la previsualización."
-  - question: "¿La herramienta borra automáticamente el fondo blanco?"
-    answer: "Sí, el convertidor detecta automáticamente el color de fondo predominante en las esquinas de su JPG o PNG, y tiene una opción (Remove Background) que, al ser activada, recorta e ignora todo el fondo para proporcionarle un vector 100% transparente."
+metaTitle: "Convertir Imagen a SVG — Vectorizar PNG y JPG Gratis"
+metaDescription: "Convierte imágenes PNG, JPG, WebP y HEIC a vectores SVG limpios gratis en tu navegador. Trazado K-Means++, borrado de fondo BFS, curvas Bézier y minificación."
+metaKeywords: "convertir a svg, convertir imagen a svg, vectorizar imagen gratis, png a svg, jpg a svg, pasar a vector online, trazado vectorial svg, minificar svg"
+title: "Convertidor de Imagen a SVG (Vectorización Local)"
+shortDescription: "Convierte imágenes PNG, JPG, WebP, BMP, GIF y HEIC en gráficos vectoriales SVG reales y escalables al infinito directamente en tu navegador, sin subir archivos."
 features:
-  - "Trazado Vectorial en Navegador: Analice y vectorice formatos rasterizados (PNG, JPG, BMP) directamente desde su máquina local, sin APIs de terceros ni latencia de red."
-  - "Presets de Vectorización Dedicados: 6 perfiles pre-calculados incluyendo Logotipos, Iconografía, Arte Lineal (Line Art) e Ilustraciones Monocromáticas."
-  - "Simplificación de Trazos RDP: Utilice controles deslizantes paramétricos para purgar nodos de anclaje (Anchor Points) y reducir masivamente la huella del archivo XML resultante."
-  - "Tensión de Curvas de Bézier: Manipule matemáticamente los polígonos irregulares forzándolos a transformarse en curvas orgánicas, suaves y de nivel industrial."
-  - "IDE Integrado Monaco (Visor XML): Vea y manipule el código bruto generado (Tags `<path>`, coordenadas viewBox) con resaltado de sintaxis antes de la descarga."
-  - "Clusterización de Color K-Means: Extraiga y sintetice automáticamente la paleta de colores de una imagen compleja limitándola a $N$ clústeres para diseños planos (Flat Design)."
-  - "Motor de Exportación Frontend: Obtenga no solo archivos .svg, sino también componentes React (JSX) pre-formateados, listos para integrarse en librerías Tailwind CSS."
+  - "Vectorización real en el navegador (PNG, JPG, WebP, BMP, GIF y HEIC) con generación de rutas matemáticas `<path>` y cero subidas al servidor"
+  - "6 perfiles dedicados: Logo Vector, Icono de App, Ilustración, Arte Lineal / CNC, Monocromo (tinte personalizado) y Todo Color"
+  - "Eliminación de fondo BFS desde los 4 bordes que borra el fondo exterior sin destruir textos o zonas blancas interiores de tus logotipos"
+  - "Controles avanzados: Simplificación RDP, Suavizado Bézier, Preservación de Esquinas Afiladas, Filtro Despeckle (anti-ruido JPG) y sangrado anti-grietas"
+  - "Vista previa segura en sandbox con Zoom lado a lado, comparación Split Swipe alineada por CSS clip-path y fondos Cuadrícula / Claro / Oscuro"
+  - "Editor XML Monaco integrado, paleta hexadecimal copiable, exportación React TSX válida, descarga de SVG Minificado y lote ZIP"
 useCases:
-  - "Recuperación de Logotipos de Baja Resolución: Extraer logotipos pixelados o capturas de pantalla de clientes y trazarlos de nuevo en vectores escalables listos para impresión (Print/CMYK)."
-  - "Fabricación Digital (CNC / Láser): Tomar bocetos dibujados a mano, escanearlos como JPG, y convertirlos en esquemas vectoriales de 'Blanco y Negro' para máquinas de corte de vinilo."
-  - "Optimización de Rendimiento Web (Performance): Reducir el peso de decenas de iconos PNG estáticos convirtiéndolos en etiquetas `<svg>` en línea (Inline SVGs) eliminando peticiones HTTP."
-  - "Generación de Paletas de Diseño: Utilizar el algoritmo 'Full Color' restringido a 5 colores para vectorizar una fotografía extrayendo una paleta artística plana y contemporánea."
-  - "Refactorización Gráfica Confidencial: Modificar planos arquitectónicos (BMP) a formatos escalables sin incurrir en violaciones de datos al no depender de la nube pública."
+  - "Recuperar logotipos pixelados en PNG o JPG como archivos vectoriales maestros listos para impresión o pantallas Retina"
+  - "Generar contornos limpios en modo Arte Lineal / CNC para cortadoras Cricut, Silhouette, plotters de vinilo y grabado láser"
+  - "Transformar iconos rasterizados en SVGs minificados o componentes React TSX reduciendo peticiones HTTP"
+  - "Vectorizar diseños confidenciales, planos o marcas bajo NDA de forma 100 % privada en memoria local"
 howToSteps:
-  - "Paso 1: Arrastre su imagen rasterizada (PNG, JPG, WebP) a la zona de conversión, o péguela (Ctrl+V) directamente desde su portapapeles."
-  - "Paso 2: Seleccione el Preset que mejor describa su imagen (Ej. 'Logo' para logotipos planos, 'Line Art' para bocetos trazados)."
-  - "Paso 3: Si su imagen tiene fondo, active la casilla 'Remove Background' para que el algoritmo lo abstraiga."
-  - "Paso 4: Ajuste los clústeres de Color (De 2 a 64 colores). Menos colores equivalen a archivos más ligeros y diseños más modernos."
-  - "Paso 5: Afine el resultado moviendo el control 'Simplify' (Simplificar) para borrar nodos y 'Smoothing' (Suavizado) para endulzar las esquinas."
-  - "Paso 6: Descargue el archivo .svg, o diríjase a la pestaña 'Code View' para copiar el código XML puro y pegarlo directamente en su código HTML."
+  - "Arrastra imágenes PNG, JPG, WebP, BMP, GIF o HEIC (o pega con Ctrl+V, o prueba uno de los 3 gráficos de muestra en 1 clic)."
+  - "Elige un Preset (Logo Vector, Icono, Ilustración, Arte Lineal / CNC, Monocromo o Todo Color)."
+  - "Ajusta Colores, Simplificación RDP, Suavizado Bézier, Preservación de Esquinas y Despeckle, y pulsa Re-Vectorizar."
+  - "Compara el resultado con el deslizador Split Swipe o el zoom sincronizado sobre fondo Claro, Oscuro o Cuadrícula."
+  - "Descarga el archivo `.svg` estándar o `.min.svg` minificado, exporta el lote en ZIP o copia el componente React TSX."
+faqs:
+  - question: "¿Cómo convierte esta herramienta un PNG o JPG en un vector SVG real?"
+    answer: "En lugar de incrustar una imagen rasterizada dentro de un contenedor SVG, nuestro motor local ejecuta borrado de fondo BFS por bordes, cuantización K-Means++, filtrado de ruido Despeckle, trazado de contornos, simplificación Ramer-Douglas-Peucker y ajuste de curvas cúbicas de Bézier con preservación de esquinas para crear etiquetas `<path>` matemáticas reales."
+  - question: "¿Mis imágenes se suben a algún servidor externo?"
+    answer: "No. Todo el procesamiento (cuantización K-Means++, trazado, minificación y empaquetado ZIP) se ejecuta al 100 % de forma local en tu navegador mediante HTML5 Canvas y JavaScript. Tus archivos nunca salen de tu dispositivo."
+  - question: "¿Por qué 'Remove Background' no borra las letras blancas interiores de mi logotipo?"
+    answer: "Porque utiliza un relleno por inundación BFS sembrado exclusivamente desde los 4 bordes exteriores. En PNG transparentes respeta intactos todos los píxeles blancos internos, y en JPG opacos solo elimina el fondo conectado al perímetro exterior."
+  - question: "¿Puedo usar los SVG resultantes para Cricut, Silhouette o corte láser CNC?"
+    answer: "Sí. Selecciona el perfil Arte Lineal / CNC o Monocromo, ajusta el umbral de luminancia (Ink Luminance Cutoff) y aplica Despeckle (4–8 px) para limpiar puntos sueltos. Las rutas resultantes se importan limpiamente en Cricut Design Space, Silhouette Studio, LightBurn, Inkscape e Illustrator."
+  - question: "¿Cómo mantengo esquinas rectas en logotipos mientras suavizo curvas?"
+    answer: "Combina los controles de Preservación de Esquinas (Sharp Corner Preservation) y Suavizado Bézier. Los vértices agudos permanecen como uniones rectas `L` nítidas mientras las zonas curvas se ajustan con curvas cúbicas `C`."
+  - question: "¿Por qué un SVG de fotografía puede pesar más que el JPG original y cómo reducirlo?"
+    answer: "Un SVG almacena coordenadas como texto XML, por lo que una foto con degradados genera miles de rutas. Para reducir el peso, baja la paleta a 4–10 colores, aumenta Simplificación y Despeckle, y descarga la versión Minificada (`.min.svg`)."
+  - question: "¿Puedo editar el código XML del SVG o exportarlo como componente React?"
+    answer: "Sí. La pestaña SVG Code Editor integra Monaco Editor con saneamiento automático de scripts, y la pestaña Stats & Dev Export genera componentes React TypeScript (`.tsx`) válidos y etiquetas `<picture>` listas para copiar."
+  - question: "¿Puedo vectorizar varias imágenes por lotes?"
+    answer: "Sí. Arrastra múltiples archivos PNG, JPG, WebP, BMP, GIF o HEIC a la cola, re-vectoriza todo el lote con tus ajustes preferidos y descárgalos juntos en un archivo `.zip`."
 ---
 
-## Guía Integral de Vectorización: De Píxeles Rasterizados a Ecuaciones Matemáticas SVG
+## Guía Técnica de Vectorización: De PNG, JPG y WebP a Vectores SVG Reales
 
-En el ecosistema moderno de desarrollo web e interfaces de usuario, la flexibilidad visual lo es todo. Un activo gráfico debe poder mostrarse con la misma nitidez en un teléfono móvil de 5 pulgadas y en una pantalla Retina de 8K. 
+Las imágenes rasterizadas (`.png`, `.jpg`, `.webp`, `.bmp`, `.gif`) almacenan cuadrículas fijas de píxeles que pierden nitidez al ampliarse. El formato **SVG (Scalable Vector Graphics)** describe cada forma mediante coordenadas y curvas matemáticas (`M`, `L`, `C`, `Z`), logrando nitidez infinita tanto en un icono móvil de `16 px` como en un rótulo impreso.
 
-Las imágenes tradicionales (Rasterizadas) fallan catastróficamente en este objetivo. Al estar hechas de píxeles fijos, intentar ampliarlas produce un efecto de difuminado o pixelado (Aliasing) inaceptable para estándares profesionales.
+### Pipeline de Vectorización Local en 5 Etapas
 
-La solución reside en la conversión a formatos **Vectoriales (SVG - Scalable Vector Graphics)**. Un SVG no guarda píxeles; guarda lenguaje matemático. Si amplía un vector, el navegador recalcula las fórmulas en fracciones de segundo y traza líneas afiladas y precisas, ya sea a 10px o a 100.000px de resolución.
+1. **Eliminación de fondo BFS desde los bordes:** detecta automáticamente transparencia nativa en PNG y solo elimina el fondo conectado al perímetro exterior en JPG, manteniendo intactas las áreas blancas internas de logotipos e iconos.
+2. **Cuantización de color K-Means++:** agrupa los colores en 2 a 48 capas evitando perder colores de acento de marca.
+3. **Filtro Despeckle (anti-ruido):** absorbe artefactos aislados de 1–32 píxeles típicos de la compresión JPG antes de trazar contornos.
+4. **Fusión colineal y simplificación Ramer-Douglas-Peucker (RDP):** elimina miles de nodos en escalera redundantes.
+5. **Curvas cúbicas de Bézier con preservación de esquinas y minificación:** redondea curvas orgánicas sin deformar ángulos rectos, ordena capas por área con sangrado anti-grietas y ofrece salida minificada `.min.svg`.
 
-Esta guía técnica explora los cimientos de la vectorización gráfica, la física de la compresión por Clústeres (K-Means), la simplificación de polígonos y las Curvas de Bézier, todo empaquetado en nuestra aplicación de motor 100% *Client-Side*.
+### Comparativa Rápida: Raster vs. Vector (SVG)
 
----
+| Propiedad | Raster (PNG, JPG, WebP) | Vector (SVG) |
+| :--- | :--- | :--- |
+| **Estructura** | Matriz fija de píxeles RGB(A) | Rutas XML `<path>` matemáticas |
+| **Escalabilidad** | Se pixela al ampliar | Infinitamente nítido en cualquier DPI |
+| **Uso óptimo** | Fotografías y degradados complejos | Logotipos, iconos, arte lineal y corte CNC |
+| **Edición Web** | Requiere editor gráfico | Editable en XML, CSS y componentes React |
 
-### 1. El Abismo Gráfico: Raster vs Vector
-
-Para entender por qué se necesita una conversión tan agresiva y matemáticamente pesada, debemos comparar ambas filosofías informáticas:
-
-#### Gráficos Rasterizados (Bitmap/Mosaico)
-Son formatos como el JPG, PNG, WEBP o GIF. 
-*   **Física:** Son cuadrículas bidimensionales (matrices) fijas. Cada celda de la cuadrícula es un 'Píxel' coloreado.
-*   **El Problema del Escalado:** Si usted tiene una cuadrícula de $100 \times 100$ píxeles e intenta mostrarla en una pantalla de $400 \times 400$, el procesador tiene que "inventarse" píxeles nuevos para rellenar los espacios, estirando los colores. El resultado es borroso e inútil para la impresión.
-*   **Peso:** A mayor resolución, el archivo crece de manera masiva.
-
-#### Gráficos Vectoriales (Geométricos)
-Son formatos como el SVG, EPS o PDF.
-*   **Física:** No existen los píxeles. Un vector documenta ecuaciones geométricas. Por ejemplo: *"Pinta un círculo perfecto de color rojo con radio X desde la coordenada A"*.
-*   **El Milagro del Escalado:** El concepto de "Resolución" desaparece. No importa cuán grande o pequeño sea el lienzo final, el procesador vuelve a leer la ecuación y dibuja el borde perfecto, nítido y limpio.
-*   **Peso:** Su peso depende de cuán complejo sea el dibujo, no de su tamaño de impresión. Un logotipo vectorial de un cartel de autopista pesa lo mismo que el de un sello de correos: Unos pocos Kilobytes.
-
----
-
-### 2. La Arquitectura del Trazado: Matemáticas en 4 Etapas
-
-Vectorizar (Tracing) una imagen significa pedirle a una computadora que mire millones de píxeles caóticos e intente adivinar dónde están las figuras, las líneas y los contornos. Nuestro motor aplica una cascada de Inteligencia Artificial y cálculos geométricos:
-
-#### Etapa 1: Cuantificación de Color (Clustering K-Means)
-Una foto normal puede tener un millón de variaciones de colores. No podemos trazar un millón de formas vectoriales o colapsaríamos el procesador.
-Usamos un algoritmo de aprendizaje automático no supervisado llamado **K-Means**.
-1.  El usuario decide cuántos colores quiere (Valor $K$, por ejemplo 8 colores).
-2.  El algoritmo siembra 8 puntos de color aleatorios (Centroides) en el espacio 3D de color (RGB).
-3.  Calcula la distancia de los millones de píxeles reales hacia esos 8 puntos, atrayendo a los más cercanos.
-4.  Ajusta las matemáticas en varios bucles hasta encontrar los 8 colores exactos que mejor representan la foto general.
-El resultado es un mapa de píxeles aplanado con exactamente 8 capas, similar al arte pop o los carteles serigrafiados.
-
-#### Etapa 2: Detección y Rastreo de Contornos
-Ahora el motor se pasea por este nuevo mapa aplanado de píxeles. Va capa por capa y busca los "Bordes" de cada mancha de color.
-El sistema camina por los bordes construyendo segmentos interconectados. Distingue automáticamente entre contornos exteriores (La forma exterior) y agujeros interiores (Por ejemplo, el agujero del centro de una letra "O").
-
-#### Etapa 3: Simplificación de Nodos (Ramer-Douglas-Peucker)
-Los contornos encontrados en el paso anterior son extremadamente detallados y temblorosos, ya que copian las esquinas de los píxeles (Efecto escalera).
-Aquí activamos el algoritmo **Ramer-Douglas-Peucker (RDP)**, el cual usted controla con el Slider **"Simplify"**.
-*   El RDP dibuja una línea recta entre el punto A y el punto C de una curva.
-*   Mide cuán lejos está el punto intermedio B. Si B está lo suficientemente cerca de la línea recta, el algoritmo borra el punto B sin contemplaciones.
-Subir la "Simplificación" masacra miles de puntos inútiles, limpiando el ruido digital y generando archivos XML diminutos y ligeros.
-
-#### Etapa 4: Fusión de Curvas de Bézier
-Hasta el paso 3, tenemos polígonos hechos de puras líneas rectas afiladas.
-Para redondearlas orgánicamente, usamos **Curvas de Bézier**. El motor inyecta "Manejadores" (Control Points) en los nodos y tensiona las líneas rectas para convertirlas en curvas matemáticas suaves ($P_0$ a $P_3$). El control **"Smoothing"** permite dictar qué tan agresiva será la flexión matemática de las esquinas.
-
----
-
-### 3. Editor de Código Integrado (La ventaja SVG)
-
-A diferencia de un JPG (cuyo código interno es incomprensible y encriptado en binario), el SVG es texto puro, escrito en lenguaje XML (Similar a HTML).
-Nuestra herramienta incluye un visor y editor **Monaco IDE** en vivo.
-Cualquier diseñador o desarrollador Front-End puede examinar los resultados. Podrá visualizar la etiqueta `<svg>`, la caja delimitadora `viewBox`, y leer cada comando espacial de las etiquetas `<path d="M... C... Z">` (Mover, Curvar, Cerrar ruta).
-Puede copiar este código y pegarlo directamente dentro del `return()` de su framework favorito (React, Vue, Svelte) y estilizarlo libremente utilizando Tailwind CSS (ej. `fill-current text-blue-500`).
-
----
-
-### 4. Seguridad Absoluta en un Motor Client-Side
-
-El trazado vectorial en la nube es un peligro para la propiedad intelectual (Mandar planos CAD, logotipos de clientes antes de lanzamiento o esquemas corporativos a servidores no verificados).
-
-Nuestro motor rompe la norma al descargar la biblioteca de vectorización matemática directamente al caché local de su navegador. Todo el sudor de compilar centroides K-Means y simplificar Polígonos con Curvas de Bézier se ejecuta en los núcleos físicos de su computadora (Uso intensivo de Web Workers para evitar bloqueos del navegador). 
-
-El procesamiento de imágenes es masivo, asincrónico y **estrictamente fuera de línea (Offline)**. Sus activos confidenciales nunca son empaquetados en solicitudes POST ni enviados por internet, garantizando total seguridad NDAs (Acuerdos de confidencialidad).
+### Herramientas Relacionadas
+Si ya dispones de un archivo SVG y solo deseas comprimirlo, utiliza nuestro [Optimizador de SVG](/es/herramientas/svg-optimizer), o amplía imágenes de baja resolución antes de trazar con el [Escalador de Imágenes IA](/es/herramientas/ai-image-upscaler).

@@ -44,6 +44,7 @@ export const convertToJpgToolConfig: ToolConfig = {
     "Download individual JPG/JPEG files, copy responsive HTML markup, or export the entire batch queue as a ZIP package."
   ],
   relatedTools: [
+    { name: "Convert to SVG", slug: "convert-to-svg" },
     { name: "Convert to PNG", slug: "convert-to-png" },
     { name: "Convert to WebP", slug: "convert-to-webp" },
     { name: "HEIC to JPG", slug: "heic-to-jpg" },

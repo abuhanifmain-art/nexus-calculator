@@ -79,6 +79,7 @@ export const imageConverterToolConfig: ToolConfig = {
     { "question": "How do I download the converted files?", "answer": "You can click the 'Download' icon next to any individual file in the queue, or click the massive 'Download ZIP' button in the sidebar to get them all at once." }
   ],
   relatedTools: [
+    { name: 'Convert to SVG', slug: 'convert-to-svg' },
     { name: 'Compress Image', slug: 'compress-image' },
     { name: 'Resize Image', slug: 'resize-image' },
     { name: 'Crop Image', slug: 'crop-image' },

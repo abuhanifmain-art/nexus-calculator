@@ -44,6 +44,7 @@ export const convertToPngToolConfig: ToolConfig = {
     "Download individual PNG files, preview them inside mobile and web mocks, or export the entire queue as a ZIP package."
   ],
   relatedTools: [
+    { name: "Convert to SVG", slug: "convert-to-svg" },
     { name: "Convert to WebP", slug: "convert-to-webp" },
     { name: "SVG to PNG", slug: "svg-to-png" },
     { name: "PNG to SVG", slug: "png-to-svg" },

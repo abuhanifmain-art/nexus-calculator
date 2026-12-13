@@ -48,6 +48,8 @@ export const svgToPngToolConfig: ToolConfig = {
     "Download your rasterized PNG instantly, or click 'Download All (ZIP)' to retrieve the entire queue."
   ],
   relatedTools: [
+    { name: "Convert to SVG", slug: "convert-to-svg" },
+    { name: "SVG Optimizer", slug: "svg-optimizer" },
     { name: "Image Converter", slug: "image-converter" },
     { name: "Compress Image", slug: "compress-image" },
     { name: "Resize Image", slug: "resize-image" },

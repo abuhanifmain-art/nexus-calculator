@@ -48,6 +48,7 @@ export const faviconGeneratorToolConfig: ToolConfig = {
     "Click 'Download Complete Package (ZIP)' to retrieve all generated icons and the manifest, or download files individually."
   ],
   relatedTools: [
+    { name: "Convert to SVG", slug: "convert-to-svg" },
     { name: "SVG to PNG", slug: "svg-to-png" },
     { name: "Convert to PNG", slug: "convert-to-png" },
     { name: "Image Converter", slug: "image-converter" },

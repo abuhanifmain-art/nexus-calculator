@@ -27,6 +27,7 @@ export const aiImageUpscalerConfig: ToolConfig = {
   ],
   examples: [],
   relatedTools: [
+    { name: "Convert to SVG", slug: "convert-to-svg" },
     { name: "Background Remover", slug: "background-remover" },
     { name: "Image Converter", slug: "image-converter" },
     { name: "Compress Image", slug: "compress-image" },
