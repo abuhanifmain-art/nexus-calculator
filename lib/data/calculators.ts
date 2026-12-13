@@ -1677,34 +1677,69 @@ A loan term is the duration of the loan, given that required minimum payments ar
     },
     title: "BMI Calculator",
     category: "Health & Fitness",
-    description: "Calculate your Body Mass Index (BMI) effortlessly, powered by seamless global unit conversions.",
+    description: "Calculate your Body Mass Index (BMI) for adults (WHO Global & Asian-Pacific) and children/teens (CDC 2000 percentiles, ages 2–19) in kg/cm or lbs/ft-in.",
     meta: {
-      title: "BMI Calculator | Metric & Imperial Conversions",
-      description: "Fast, accurate Body Mass Index (BMI) calculator. Seamlessly flip between Imperial and Metric units instantly based on your required region.",
-      keywords: "bmi calculator, body mass index, health metrics, ideal weight calculator",
-      lastUpdated: "2025-03-01"
+      title: "BMI Calculator — Adults, Kids, Men & Women (kg / lbs)",
+      description: "Free BMI Calculator for men, women & kids (ages 2–19). Instant Metric (kg/cm) & Imperial (lbs/ft) WHO categories, CDC percentiles, healthy weight & WHtR.",
+      keywords: "bmi calculator, body mass index calculator, bmi calculator kg with age, bmi calculator for women, bmi calculator for men, kids bmi percentile, healthy weight range, waist to height ratio",
+      lastUpdated: "2026-12-13"
     },
-    fields: [], // Handled by custom view
+    fields: [
+      {
+        id: "weightKg",
+        label: "Weight (kg)",
+        type: "number",
+        defaultValue: 70,
+        min: 10,
+        max: 400,
+        step: 0.1,
+        unit: "kg",
+        helpText: "Body weight in kilograms (switchable to pounds inside the calculator)"
+      },
+      {
+        id: "heightCm",
+        label: "Height (cm)",
+        type: "number",
+        defaultValue: 175,
+        min: 40,
+        max: 280,
+        step: 0.5,
+        unit: "cm",
+        helpText: "Standing height in centimeters (switchable to feet and inches)"
+      },
+      {
+        id: "age",
+        label: "Age (Years)",
+        type: "number",
+        defaultValue: 28,
+        min: 2,
+        max: 120,
+        step: 1,
+        unit: "yrs",
+        helpText: "Ages 2–19 automatically activate official CDC 2000 BMI-for-Age percentiles"
+      },
+      {
+        id: "gender",
+        label: "Biological Sex",
+        type: "select",
+        defaultValue: "male",
+        options: [
+          { label: "Male", value: "male" },
+          { label: "Female", value: "female" }
+        ],
+        helpText: "Used for CDC pediatric growth percentiles and Deurenberg body fat estimation"
+      }
+    ],
     logicModule: "health",
     seoContent: `
 ## Understanding Body Mass Index (BMI)
 
-Body Mass Index (BMI) is a simple, globally recognized mathematical formula used by doctors to broadly categorize human weight against height. It provides a standardized method to determine if an individual falls into a healthy weight range or is at cardiovascular risk due to being Underweight or Obese.
+Body Mass Index (BMI) is the standardized clinical screening ratio of body weight to height squared, maintained by the World Health Organization (WHO) for adults and paired with age- and sex-specific CDC 2000 growth percentiles for children and teens aged 2 to 19.
 
 ### The BMI Formula
-The fundamental formula for BMI was developed in the 19th Century by Adolphe Quetelet. It natively runs entirely on **Metric** geometry:
-
-\`\`\`
-BMI = Weight (kg) / Height (m)²
-\`\`\`
-
-Because this formula is strict, international health organizations like the WHO rely on it exclusively. If you use Imperial units (lbs/inches), the math requires a conversion multiplier of **703**:
-
-\`\`\`
-BMI = [Weight (lbs) / Height (inches)²] × 703
-\`\`\`
-
-*Note on Global Architecture: Nexus Calculator natively wraps its backend processing engine in Metric execution arrays. When you flip the Global Unit Toggle to "Imperial", we intercept the rendering component, seamlessly translating inches to centimeters in the background instantly!*
+- **Metric:** \`BMI = Weight (kg) / Height (m)²\`
+- **Imperial:** \`BMI = 703 × Weight (lbs) / Height (inches)²\`
+- **Oxford / New BMI (Height-Adjusted):** \`New BMI = 1.3 × Weight (kg) / Height (m)^2.5\`
     `,
   },
   // DUPLICATE REMOVED: student-loan-calculator was defined twice in this array.
