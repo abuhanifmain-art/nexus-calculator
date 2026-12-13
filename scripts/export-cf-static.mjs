@@ -188,6 +188,10 @@ const headersContent = `/*
 /icons/*
   Cache-Control: public, max-age=31536000, immutable
 
+/wasm/*
+  Content-Type: application/wasm
+  Cache-Control: public, max-age=31536000, immutable
+
 /images/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 

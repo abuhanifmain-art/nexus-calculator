@@ -6,11 +6,11 @@ export const aiImageUpscalerConfig: ToolConfig = {
   shortDescription: 'Instantly upscale, enhance, and restore your images up to 4x using advanced, privacy-first, on-device algorithms. Achieve HD resolution without losing quality.',
   category: 'Image Tools',
   features: [
-    "AI-Powered Upscaling: Uses advanced ESRGAN models to enlarge images by 2x or 4x without losing clarity.",
-    "Noise Reduction & Sharpening: Automatically removes compression artifacts and sharpens blurred edges.",
-    "100% On-Device Processing: Your photos never leave your browser, ensuring complete privacy.",
-    "Real-Time Before/After Preview: Interactive slider to instantly compare the original and upscaled image.",
-    "Multiple Model Selection: Choose between Anime/Art models and Photorealistic models for optimal results."
+    "True Client-Side Neural AI (Real-ESRGAN): Runs Real-ESRGAN General v3 (4.6 MB) for photos and Real-ESRGAN Anime 6B (8.6 MB) for illustrations/logos via ONNX Runtime WebGPU & WASM SIMD.",
+    "Instant Turbo Rust-WASM DSP Engine: Custom WebAssembly separable Lanczos-3 resampler, YCbCr bilateral denoiser, and halo-guarded luminance unsharp mask for up to 64 MP photos with 0 MB model download.",
+    "Seamless Tiled Inference & Alpha Preservation: Cosine-feathered tile blending prevents seam artifacts and VRAM crashes while keeping transparent PNG backgrounds razor-sharp.",
+    "Pro Comparison Studio: Pixel-aligned Before/After slider, 100%–400% zoom & pan, Hold-for-Original preview, Drag & Drop, Ctrl+V paste, and 1-click sample test images.",
+    "Batch Queue & Multi-Format Export: Upscale up to 10 images locally at 2x, 3x, or 4x and export as lossless PNG, compact WebP, white-composited JPG, or batch ZIP."
   ],
   useCases: [
     "Enhancing low-resolution photos for high-quality printing or canvas framing.",
@@ -19,11 +19,11 @@ export const aiImageUpscalerConfig: ToolConfig = {
     "Preparing web-quality images for professional marketing materials and presentations."
   ],
   howToSteps: [
-    "Upload the low-resolution image you want to enhance.",
-    "Select the upscale factor (2x or 4x) and choose the appropriate AI model (Photo or Anime).",
-    "Click 'Upscale Image' and let the local AI model process the pixels.",
-    "Use the interactive slider to compare the before and after results.",
-    "Download the newly enhanced, high-resolution image securely to your device."
+    "Drop up to 10 images, paste a screenshot with Ctrl+V, or click a built-in low-res sample image.",
+    "Select an engine: Real-ESRGAN General v3 (photos), Real-ESRGAN Anime 6B (art/logos), or Turbo Rust-WASM DSP (instant/large photos).",
+    "Choose your target scale factor (2x, 3x, or 4x) and optional sharpness/denoise fine-tuning.",
+    "Click 'Upscale Image' and inspect the pixel-aligned Before/After slider at up to 400% zoom.",
+    "Download as PNG, WebP, or JPG — or export an entire batch as a single ZIP archive."
   ],
   examples: [],
   relatedTools: [
@@ -199,12 +199,12 @@ Embrace the power of algorithmic enhancement. Stop accepting blurry, low-resolut
       answer: "High Detail mode alters the underlying algorithmic matrix to prioritize the preservation of micro-contrast and fine textures. It is specifically designed for complex subjects like sweeping landscapes, architecture, and highly textured materials, ensuring fine details aren't lost to noise reduction."
     },
     {
-      question: "Does this tool use deep learning or neural networks?",
-      answer: "The current version utilizes highly advanced, localized mathematical scaling and sharpening algorithms (often referred to as 'expert systems') to simulate AI enhancement without requiring massive model downloads. We are actively developing future iterations that will seamlessly run true ONNX neural networks via WebGPU."
+      question: "Does this tool use real deep learning neural networks?",
+      answer: "Yes. Our Dual-Engine Studio runs genuine Real-ESRGAN neural super-resolution models (Real-ESRGAN General v3 for photographs and Real-ESRGAN Anime 6B for illustrations and logos) directly inside your browser using ONNX Runtime WebGPU and WebAssembly SIMD, cached locally after the first download. You can also switch to our instant Turbo Rust-WASM DSP engine (Lanczos-3 + YCbCr bilateral denoise) for 0 MB download or huge 4K–8K photos."
     },
     {
       question: "Can I upscale multiple images at once?",
-      answer: "Currently, the tool operates on a single-image basis to provide a highly focused, interactive studio experience where you can adjust settings and view the live comparison slider. A dedicated batch-processing queue is planned for a future update."
+      answer: "Yes! You can drop up to 10 images into the studio batch queue, run sequential local upscaling across all of them with live tile-by-tile progress, inspect each Before/After comparison at up to 400% zoom, and download every upscaled result together in a single ZIP archive."
     },
     {
       question: "What happens if I try to upscale a transparent PNG?",

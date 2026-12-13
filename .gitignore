@@ -13,3 +13,5 @@ coverage/
 scratch/
 
 /out/
+rust/**/target/
+
