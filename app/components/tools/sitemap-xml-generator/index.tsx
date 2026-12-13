@@ -1,1048 +1,1101 @@
 "use client";
 
-import React, { useState, useEffect, useMemo, useCallback } from "react";
-import { 
-  Copy, Download, Trash2, Plus, Minus, Info, RefreshCw, AlertTriangle, 
-  CheckCircle, Settings, Globe, Sparkles, Layers, FileText, Check, 
-  HelpCircle, Eye, Code, Search, ArrowRight, ExternalLink, Archive
+import React, { useState, useEffect, useMemo, useRef, useCallback } from "react";
+import {
+  Copy,
+  Download,
+  Trash2,
+  Plus,
+  RefreshCw,
+  AlertTriangle,
+  CheckCircle2,
+  AlertCircle,
+  Info,
+  Settings,
+  Globe,
+  Sparkles,
+  Layers,
+  Check,
+  Code,
+  Search,
+  Archive,
+  Upload,
+  X,
+  Loader2,
+  ArrowRight,
+  Languages,
+  Wand2,
+  FileArchive,
 } from "lucide-react";
 import JSZip from "jszip";
 import { addToHistory as addToGlobalHistory } from "../../../../lib/hooks/useToolHistory";
+import {
+  ChangeFreq,
+  EntryType,
+  HreflangAlternate,
+  ImageMeta,
+  IndexEntry,
+  MAX_URLS_PER_SITEMAP,
+  PriorityVal,
+  SITEMAP_PRESETS,
+  SitemapExportTab,
+  SitemapInspectPayload,
+  SitemapMode,
+  SitemapUrlEntry,
+  XmlFormatMode,
+  buildAbsoluteSitemapUrl,
+  buildPartitionedSitemapBundle,
+  deduplicateUrls,
+  generateNextJsSitemapTs,
+  generateRobotsIntegrationSnippet,
+  generateSitemapCsv,
+  generateSitemapIndexXml,
+  generateUrlsetXml,
+  nextSitemapId,
+  normalizeTrailingSlashes,
+  parseBulkInput,
+  stripMatchingHost,
+  stripQueryParamsFromUrls,
+  todayIsoDate,
+  validateSitemap,
+} from "../../../../lib/utils/sitemapEngine";
 
-// --- Interfaces & Types ---
-interface ImageMeta {
-  loc: string;
-  title?: string;
-  caption?: string;
+const STORAGE_KEY = "sitemap_generator_state_v2";
+
+function createDefaultUrls(): SitemapUrlEntry[] {
+  const today = todayIsoDate();
+  return [
+    { id: "u-1", loc: "/", lastmod: today, changefreq: "daily", priority: "1.0", type: "standard" },
+    { id: "u-2", loc: "/pricing", lastmod: today, changefreq: "weekly", priority: "0.9", type: "standard" },
+    { id: "u-3", loc: "/blog", lastmod: today, changefreq: "daily", priority: "0.8", type: "standard" },
+    { id: "u-4", loc: "/about", lastmod: today, changefreq: "monthly", priority: "0.6", type: "standard" },
+  ];
 }
 
-interface VideoMeta {
-  thumbnail_loc: string;
-  title: string;
-  description: string;
-  content_loc?: string;
-  player_loc?: string;
+function createDefaultIndexUrls(): IndexEntry[] {
+  const today = todayIsoDate();
+  return [
+    { id: "idx-1", loc: "/sitemap-pages.xml", lastmod: today },
+    { id: "idx-2", loc: "/sitemap-blog.xml", lastmod: today },
+    { id: "idx-3", loc: "/sitemap-products.xml", lastmod: today },
+  ];
 }
 
-interface NewsMeta {
-  publicationName: string;
-  publicationLanguage: string;
-  publicationDate: string;
-  title: string;
+async function gzipStringToBlob(text: string): Promise<Blob | null> {
+  if (typeof CompressionStream === "undefined") return null;
+  const stream = new Blob([text], { type: "application/xml" })
+    .stream()
+    .pipeThrough(new CompressionStream("gzip"));
+  const compressed = await new Response(stream).arrayBuffer();
+  return new Blob([compressed], { type: "application/gzip" });
 }
-
-interface SitemapUrlEntry {
-  id: string;
-  loc: string; // URL path or full URL
-  lastmod: string; // YYYY-MM-DD
-  changefreq: "always" | "hourly" | "daily" | "weekly" | "monthly" | "yearly" | "never" | "none";
-  priority: "1.0" | "0.9" | "0.8" | "0.7" | "0.6" | "0.5" | "0.4" | "0.3" | "0.2" | "0.1" | "0.0" | "none";
-  type: "standard" | "image" | "video" | "news";
-  images?: ImageMeta[];
-  video?: VideoMeta;
-  news?: NewsMeta;
-}
-
-interface IndexEntry {
-  id: string;
-  loc: string;
-  lastmod?: string;
-}
-
-// --- Presets ---
-const PRESETS = {
-  nextjsApp: {
-    name: "Next.js App Router",
-    desc: "Standard canonical route configuration for Next.js 15 apps.",
-    urls: [
-      { loc: "/", priority: "1.0", changefreq: "daily", type: "standard" },
-      { loc: "/about", priority: "0.7", changefreq: "monthly", type: "standard" },
-      { loc: "/services", priority: "0.8", changefreq: "weekly", type: "standard" },
-      { loc: "/blog", priority: "0.8", changefreq: "daily", type: "standard" },
-      { loc: "/contact", priority: "0.5", changefreq: "monthly", type: "standard" },
-      { loc: "/privacy", priority: "0.3", changefreq: "yearly", type: "standard" }
-    ]
-  },
-  ecommerce: {
-    name: "E-Commerce Catalog",
-    desc: "Optimized prioritization setup for dynamic stores & product feeds.",
-    urls: [
-      { loc: "/", priority: "1.0", changefreq: "daily", type: "standard" },
-      { loc: "/products", priority: "0.9", changefreq: "daily", type: "standard" },
-      { loc: "/categories", priority: "0.8", changefreq: "weekly", type: "standard" },
-      { loc: "/deals", priority: "0.8", changefreq: "daily", type: "standard" },
-      { loc: "/blog", priority: "0.7", changefreq: "weekly", type: "standard" },
-      { loc: "/about", priority: "0.5", changefreq: "monthly", type: "standard" },
-      { loc: "/contact", priority: "0.3", changefreq: "monthly", type: "standard" }
-    ]
-  },
-  blog: {
-    name: "Blog / Magazine Hub",
-    desc: "Optimized for publication cycles with high-frequency crawls.",
-    urls: [
-      { loc: "/", priority: "1.0", changefreq: "daily", type: "standard" },
-      { loc: "/categories", priority: "0.8", changefreq: "weekly", type: "standard" },
-      { loc: "/newsletter", priority: "0.6", changefreq: "monthly", type: "standard" },
-      { loc: "/posts/hello-world", priority: "0.7", changefreq: "monthly", type: "standard" },
-      { loc: "/posts/seo-guide", priority: "0.8", changefreq: "weekly", type: "standard" },
-      { loc: "/about", priority: "0.5", changefreq: "monthly", type: "standard" }
-    ]
-  },
-  saas: {
-    name: "SaaS Landing & Docs",
-    desc: "Focuses indexing weight on features, pricing and technical docs.",
-    urls: [
-      { loc: "/", priority: "1.0", changefreq: "daily", type: "standard" },
-      { loc: "/features", priority: "0.9", changefreq: "weekly", type: "standard" },
-      { loc: "/pricing", priority: "0.9", changefreq: "weekly", type: "standard" },
-      { loc: "/docs/getting-started", priority: "0.8", changefreq: "daily", type: "standard" },
-      { loc: "/blog", priority: "0.7", changefreq: "weekly", type: "standard" },
-      { loc: "/login", priority: "0.1", changefreq: "never", type: "standard" }
-    ]
-  }
-};
-
-const DEFAULT_STATE = {
-  hostUrl: "https://example.com",
-  mode: "standard" as "standard" | "index",
-  urls: [
-    { id: "1", loc: "/", lastmod: new Date().toISOString().split("T")[0], changefreq: "daily" as const, priority: "1.0" as const, type: "standard" as const },
-    { id: "2", loc: "/about", lastmod: new Date().toISOString().split("T")[0], changefreq: "monthly" as const, priority: "0.7" as const, type: "standard" as const },
-    { id: "3", loc: "/blog", lastmod: new Date().toISOString().split("T")[0], changefreq: "weekly" as const, priority: "0.8" as const, type: "standard" as const }
-  ] as SitemapUrlEntry[],
-  indexUrls: [
-    { id: "idx-1", loc: "/sitemap-posts.xml", lastmod: new Date().toISOString().split("T")[0] },
-    { id: "idx-2", loc: "/sitemap-products.xml", lastmod: new Date().toISOString().split("T")[0] }
-  ] as IndexEntry[],
-  format: "beautify" as "beautify" | "minify"
-};
-
-// Unique ID generator helper
-const generateId = (prefix: string = "entry"): string => {
-  return `${prefix}-${Date.now()}-${Math.random().toString(36).substr(2, 9)}`;
-};
 
 export function SitemapXmlGeneratorTool() {
-  const [hostUrl, setHostUrl] = useState<string>(DEFAULT_STATE.hostUrl);
-  const [mode, setMode] = useState<"standard" | "index">(DEFAULT_STATE.mode);
-  const [urls, setUrls] = useState<SitemapUrlEntry[]>(DEFAULT_STATE.urls);
-  const [indexUrls, setIndexUrls] = useState<IndexEntry[]>(DEFAULT_STATE.indexUrls);
-  const [format, setFormat] = useState<"beautify" | "minify">(DEFAULT_STATE.format);
+  const [hostUrl, setHostUrl] = useState<string>("https://example.com");
+  const [mode, setMode] = useState<SitemapMode>("standard");
+  const [urls, setUrls] = useState<SitemapUrlEntry[]>(() => createDefaultUrls());
+  const [indexUrls, setIndexUrls] = useState<IndexEntry[]>(() => createDefaultIndexUrls());
+  const [format, setFormat] = useState<XmlFormatMode>("beautify");
+  const [exportTab, setExportTab] = useState<SitemapExportTab>("xml");
 
-  // Pagination states
-  const [currentPage, setCurrentPage] = useState<number>(1);
-  const [itemsPerPage] = useState<number>(5);
-  const [searchTerm, setSearchTerm] = useState<string>("");
+  // Search & Pagination
+  const [searchTerm, setSearchTerm] = useState("");
+  const [currentPage, setCurrentPage] = useState(1);
+  const itemsPerPage = 10;
 
-  // Single url entry modal/form states
-  const [showAddModal, setShowAddModal] = useState<boolean>(false);
+  // Live Edge Sitemap / robots.txt Inspector
+  const [inspectUrl, setInspectUrl] = useState("");
+  const [inspectLoading, setInspectLoading] = useState(false);
+  const [inspectError, setInspectError] = useState<string | null>(null);
+  const [inspectResult, setInspectResult] = useState<SitemapInspectPayload | null>(null);
+  const inspectAbortRef = useRef<AbortController | null>(null);
+
+  // Bulk Import State
+  const [showBulkImport, setShowBulkImport] = useState(false);
+  const [bulkText, setBulkText] = useState("");
+  const [bulkDedupe, setBulkDedupe] = useState(true);
+  const [bulkStripQueries, setBulkStripQueries] = useState(false);
+  const [isDraggingFile, setIsDraggingFile] = useState(false);
+  const fileInputRef = useRef<HTMLInputElement | null>(null);
+
+  // Index Entry Form (supports Add AND Edit!)
+  const [editingIndexId, setEditingIndexId] = useState<string | null>(null);
+  const [idxLoc, setIdxLoc] = useState("");
+  const [idxLastmod, setIdxLastmod] = useState(() => todayIsoDate());
+
+  // Add / Edit URL Entry Modal
+  const [showAddModal, setShowAddModal] = useState(false);
   const [editingEntryId, setEditingEntryId] = useState<string | null>(null);
-  
-  // Single Entry Form fields
-  const [formLoc, setFormLoc] = useState<string>("");
-  const [formLastmod, setFormLastmod] = useState<string>(new Date().toISOString().split("T")[0]);
-  const [formChangefreq, setFormChangefreq] = useState<SitemapUrlEntry["changefreq"]>("weekly");
-  const [formPriority, setFormPriority] = useState<SitemapUrlEntry["priority"]>("0.7");
-  const [formType, setFormType] = useState<SitemapUrlEntry["type"]>("standard");
+  const [formLoc, setFormLoc] = useState("");
+  const [formLastmod, setFormLastmod] = useState(() => todayIsoDate());
+  const [formChangefreq, setFormChangefreq] = useState<ChangeFreq>("weekly");
+  const [formPriority, setFormPriority] = useState<PriorityVal>("0.7");
+  const [formType, setFormType] = useState<EntryType>("standard");
 
-  // Single Entry Extension fields (Images)
+  // Modal Extension States (Always cleanly reset on open/edit!)
   const [formImages, setFormImages] = useState<ImageMeta[]>([]);
-  const [imgLoc, setImgLoc] = useState<string>("");
-  const [imgTitle, setImgTitle] = useState<string>("");
-  const [imgCaption, setImgCaption] = useState<string>("");
+  const [imgLoc, setImgLoc] = useState("");
+  const [imgTitle, setImgTitle] = useState("");
+  const [imgCaption, setImgCaption] = useState("");
 
-  // Single Entry Extension fields (Video)
-  const [videoThumb, setVideoThumb] = useState<string>("");
-  const [videoTitle, setVideoTitle] = useState<string>("");
-  const [videoDesc, setVideoDesc] = useState<string>("");
-  const [videoContentUrl, setVideoContentUrl] = useState<string>("");
-  const [videoPlayerUrl, setVideoPlayerUrl] = useState<string>("");
+  const [videoThumb, setVideoThumb] = useState("");
+  const [videoTitle, setVideoTitle] = useState("");
+  const [videoDesc, setVideoDesc] = useState("");
+  const [videoContentUrl, setVideoContentUrl] = useState("");
+  const [videoPlayerUrl, setVideoPlayerUrl] = useState("");
+  const [videoDuration, setVideoDuration] = useState("");
+  const [videoPubDate, setVideoPubDate] = useState("");
 
-  // Single Entry Extension fields (News)
-  const [newsName, setNewsName] = useState<string>("");
-  const [newsLang, setNewsLang] = useState<string>("en");
-  const [newsDate, setNewsDate] = useState<string>(new Date().toISOString().split("T")[0]);
-  const [newsTitle, setNewsTitle] = useState<string>("");
+  const [newsName, setNewsName] = useState("");
+  const [newsLang, setNewsLang] = useState("en");
+  const [newsDate, setNewsDate] = useState(() => todayIsoDate());
+  const [newsTitle, setNewsTitle] = useState("");
 
-  // Index Entry form fields
-  const [idxLoc, setIdxLoc] = useState<string>("");
-  const [idxLastmod, setIdxLastmod] = useState<string>(new Date().toISOString().split("T")[0]);
+  const [formAlternates, setFormAlternates] = useState<HreflangAlternate[]>([]);
+  const [altLang, setAltLang] = useState("");
+  const [altHref, setAltHref] = useState("");
 
-  // Bulk Paste Area
-  const [bulkText, setBulkText] = useState<string>("");
-  const [showBulkImport, setShowBulkImport] = useState<boolean>(false);
+  // Confirmations & Toasts (no window.confirm(), no bouncing box!)
+  const [confirmReset, setConfirmReset] = useState(false);
+  const [confirmClear, setConfirmClear] = useState(false);
+  const [copied, setCopied] = useState(false);
+  const [toast, setToast] = useState<{ type: "success" | "warn" | "info"; text: string } | null>(null);
+  const toastTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  // Success states
-  const [successMsg, setSuccessMsg] = useState<string | null>(null);
+  const showToast = useCallback((type: "success" | "warn" | "info", text: string) => {
+    setToast({ type, text });
+    if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
+    toastTimerRef.current = setTimeout(() => setToast(null), 3500);
+  }, []);
 
-  // Sync to global history on mount
+  // Mount: register global history & safely hydrate from localStorage
   useEffect(() => {
-    addToGlobalHistory({ slug: "sitemap-xml-generator", title: "Sitemap.xml Generator", type: "tool" });
-  }, []);
-
-  // Sync / Load from localStorage on mount
-  useEffect(() => {
-    const savedHost = localStorage.getItem("sitemap_generator_host");
-    const savedMode = localStorage.getItem("sitemap_generator_mode");
-    const savedUrls = localStorage.getItem("sitemap_generator_urls");
-    const savedIndexUrls = localStorage.getItem("sitemap_generator_index_urls");
-    const savedFormat = localStorage.getItem("sitemap_generator_format");
-
-    if (savedHost) setHostUrl(savedHost);
-    if (savedMode && (savedMode === "standard" || savedMode === "index")) setMode(savedMode as any);
-    if (savedUrls) {
-      try { setUrls(JSON.parse(savedUrls)); } catch (e) {}
-    }
-    if (savedIndexUrls) {
-      try { setIndexUrls(JSON.parse(savedIndexUrls)); } catch (e) {}
-    }
-    if (savedFormat && (savedFormat === "beautify" || savedFormat === "minify")) setFormat(savedFormat as any);
-  }, []);
-
-  // Save changes helper
-  const persist = (key: string, value: any) => {
-    localStorage.setItem(key, typeof value === "string" ? value : JSON.stringify(value));
-  };
-
-  const handleHostChange = (val: string) => {
-    setHostUrl(val);
-    persist("sitemap_generator_host", val);
-  };
-
-  const handleModeChange = (val: "standard" | "index") => {
-    setMode(val);
-    persist("sitemap_generator_mode", val);
-  };
-
-  const handleFormatChange = (val: "beautify" | "minify") => {
-    setFormat(val);
-    persist("sitemap_generator_format", val);
-  };
-
-  // Helper: Assemble full URL safely
-  const buildFullUrl = useCallback((path: string, host: string): string => {
-    const cleanHost = host.trim().replace(/\/+$/, "");
-    let cleanPath = path.trim();
-    if (!cleanPath) return cleanHost;
-    
-    // Check if it's already a full absolute URL
-    if (/^https?:\/\//i.test(cleanPath)) {
-      return cleanPath;
-    }
-    
-    if (!cleanPath.startsWith("/")) {
-      cleanPath = "/" + cleanPath;
-    }
-    return cleanHost + cleanPath;
-  }, []);
-
-  // Presets applicator
-  const applyPreset = (presetKey: keyof typeof PRESETS) => {
-    const preset = PRESETS[presetKey];
-    const newEntries: SitemapUrlEntry[] = preset.urls.map(url => ({
-      id: generateId(),
-      loc: url.loc,
-      lastmod: new Date().toISOString().split("T")[0],
-      changefreq: url.changefreq as any,
-      priority: url.priority as any,
-      type: url.type as any
-    }));
-    setUrls(newEntries);
-    persist("sitemap_generator_urls", newEntries);
-    setSuccessMsg(`Preset "${preset.name}" applied successfully!`);
-    setCurrentPage(1);
-    setTimeout(() => setSuccessMsg(null), 3000);
-  };
-
-  // Reset to default
-  const handleReset = () => {
-    if (window.confirm("Are you sure you want to reset configuration to defaults?")) {
-      setHostUrl(DEFAULT_STATE.hostUrl);
-      setMode(DEFAULT_STATE.mode);
-      setUrls(DEFAULT_STATE.urls);
-      setIndexUrls(DEFAULT_STATE.indexUrls);
-      setFormat(DEFAULT_STATE.format);
-      
-      localStorage.removeItem("sitemap_generator_host");
-      localStorage.removeItem("sitemap_generator_mode");
-      localStorage.removeItem("sitemap_generator_urls");
-      localStorage.removeItem("sitemap_generator_index_urls");
-      localStorage.removeItem("sitemap_generator_format");
-      
-      setSuccessMsg("Configuration reset to default.");
-      setCurrentPage(1);
-      setTimeout(() => setSuccessMsg(null), 3000);
-    }
-  };
-
-  // Clear all entries
-  const handleClearAll = () => {
-    if (window.confirm("Delete all sitemap URL entries?")) {
-      setUrls([]);
-      persist("sitemap_generator_urls", []);
-      setSuccessMsg("Cleared all sitemap entries.");
-      setCurrentPage(1);
-      setTimeout(() => setSuccessMsg(null), 3000);
-    }
-  };
-
-  // Bulk Import logic
-  const handleBulkImport = () => {
-    if (!bulkText.trim()) return;
-    const lines = bulkText.split("\n");
-    const newEntries: SitemapUrlEntry[] = [];
-    const today = new Date().toISOString().split("T")[0];
-
-    lines.forEach(line => {
-      let val = line.trim();
-      if (!val) return;
-
-      // Extract path or clean domain
-      if (val.startsWith(hostUrl)) {
-        val = val.replace(hostUrl, "");
-      }
-      if (!val.startsWith("/") && !/^https?:\/\//i.test(val)) {
-        val = "/" + val;
-      }
-
-      newEntries.push({
-        id: generateId(),
-        loc: val,
-        lastmod: today,
-        changefreq: "weekly",
-        priority: "0.7",
-        type: "standard"
-      });
+    addToGlobalHistory({
+      slug: "sitemap-xml-generator",
+      title: "Sitemap.xml Generator & Index Builder",
+      type: "tool",
     });
 
-    const updated = [...urls, ...newEntries];
-    setUrls(updated);
-    persist("sitemap_generator_urls", updated);
-    setBulkText("");
-    setShowBulkImport(false);
-    setSuccessMsg(`Bulk imported ${newEntries.length} URLs!`);
-    setCurrentPage(1);
-    setTimeout(() => setSuccessMsg(null), 3000);
-  };
-
-  // Add/Edit Single Entry submit
-  const handleSaveEntry = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!formLoc.trim()) return;
-
-    let path = formLoc.trim();
-    if (path.startsWith(hostUrl)) {
-      path = path.replace(hostUrl, "");
-    }
-    if (!path.startsWith("/") && !/^https?:\/\//i.test(path)) {
-      path = "/" + path;
+    try {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        if (typeof parsed?.hostUrl === "string" && parsed.hostUrl.trim()) setHostUrl(parsed.hostUrl);
+        if (parsed?.mode === "standard" || parsed?.mode === "index") setMode(parsed.mode);
+        if (parsed?.format === "beautify" || parsed?.format === "minify") setFormat(parsed.format);
+        if (Array.isArray(parsed?.urls)) setUrls(parsed.urls);
+        if (Array.isArray(parsed?.indexUrls)) setIndexUrls(parsed.indexUrls);
+      }
+    } catch {
+      // ignore corrupt storage
     }
 
-    const payload: SitemapUrlEntry = {
-      id: editingEntryId || generateId(),
-      loc: path,
-      lastmod: formLastmod || new Date().toISOString().split("T")[0],
-      changefreq: formChangefreq,
-      priority: formPriority,
-      type: formType
+    return () => {
+      if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
+      if (inspectAbortRef.current) inspectAbortRef.current.abort();
     };
+  }, []);
 
-    // Attach extension details
-    if (formType === "image" && formImages.length > 0) {
-      payload.images = formImages;
+  // Quota-safe localStorage autosave (skips giant >5000 URL sets so 50k ZIP imports NEVER crash!)
+  useEffect(() => {
+    if (urls.length > 5000 || indexUrls.length > 5000) return;
+    try {
+      const payload = JSON.stringify({ hostUrl, mode, format, urls, indexUrls });
+      if (payload.length < 1_500_000) {
+        localStorage.setItem(STORAGE_KEY, payload);
+      }
+    } catch {
+      // gracefully ignore QuotaExceededError / private browsing
     }
-    if (formType === "video" && videoThumb && videoTitle) {
-      payload.video = {
-        thumbnail_loc: videoThumb,
-        title: videoTitle,
-        description: videoDesc,
-        content_loc: videoContentUrl || undefined,
-        player_loc: videoPlayerUrl || undefined
-      };
-    }
-    if (formType === "news" && newsName && newsTitle) {
-      payload.news = {
-        publicationName: newsName,
-        publicationLanguage: newsLang || "en",
-        publicationDate: newsDate || new Date().toISOString(),
-        title: newsTitle
-      };
-    }
+  }, [hostUrl, mode, format, urls, indexUrls]);
 
-    let updated: SitemapUrlEntry[];
-    if (editingEntryId) {
-      updated = urls.map(u => u.id === editingEntryId ? payload : u);
-      setSuccessMsg("Sitemap URL entry updated!");
-    } else {
-      updated = [...urls, payload];
-      setSuccessMsg("New URL entry added!");
-    }
+  // Unified XML + Multi-Format Output
+  const generatedXml = useMemo(() => {
+    return mode === "index"
+      ? generateSitemapIndexXml(indexUrls, hostUrl, format)
+      : generateUrlsetXml(urls, hostUrl, format);
+  }, [mode, indexUrls, urls, hostUrl, format]);
 
-    setUrls(updated);
-    persist("sitemap_generator_urls", updated);
-    
-    // Reset Form & Close Modal
-    setShowAddModal(false);
+  const displayedOutput = useMemo(() => {
+    if (exportTab === "xml") return generatedXml;
+    if (exportTab === "nextjs") return generateNextJsSitemapTs(urls, hostUrl);
+    if (exportTab === "robots") return generateRobotsIntegrationSnippet(hostUrl, mode);
+    return generateSitemapCsv(urls, hostUrl);
+  }, [exportTab, generatedXml, urls, hostUrl, mode]);
+
+  const auditReport = useMemo(
+    () => validateSitemap({ mode, hostUrl, urls, indexUrls, xmlString: generatedXml }),
+    [mode, hostUrl, urls, indexUrls, generatedXml]
+  );
+
+  // Filtered & Safely Clamped Pagination
+  const filteredUrls = useMemo(() => {
+    const q = searchTerm.trim().toLowerCase();
+    if (!q) return urls;
+    return urls.filter((u) => u.loc.toLowerCase().includes(q) || u.type.toLowerCase().includes(q));
+  }, [urls, searchTerm]);
+
+  const totalPages = Math.max(1, Math.ceil(filteredUrls.length / itemsPerPage));
+  const clampedPage = Math.min(currentPage, totalPages);
+  const paginatedUrls = useMemo(() => {
+    const start = (clampedPage - 1) * itemsPerPage;
+    return filteredUrls.slice(start, start + itemsPerPage);
+  }, [filteredUrls, clampedPage]);
+
+  // Reset modal form helper (prevents stale leakage!)
+  const resetModalForm = useCallback(() => {
     setEditingEntryId(null);
     setFormLoc("");
-    setFormLastmod(new Date().toISOString().split("T")[0]);
+    setFormLastmod(todayIsoDate());
     setFormChangefreq("weekly");
     setFormPriority("0.7");
     setFormType("standard");
     setFormImages([]);
+    setImgLoc("");
+    setImgTitle("");
+    setImgCaption("");
     setVideoThumb("");
     setVideoTitle("");
     setVideoDesc("");
     setVideoContentUrl("");
     setVideoPlayerUrl("");
+    setVideoDuration("");
+    setVideoPubDate("");
     setNewsName("");
     setNewsLang("en");
-    setNewsDate(new Date().toISOString().split("T")[0]);
+    setNewsDate(todayIsoDate());
     setNewsTitle("");
-    
-    setTimeout(() => setSuccessMsg(null), 3000);
+    setFormAlternates([]);
+    setAltLang("");
+    setAltHref("");
+  }, []);
+
+  const openAddModal = () => {
+    resetModalForm();
+    setShowAddModal(true);
   };
 
-  // Edit action trigger
-  const handleEditClick = (entry: SitemapUrlEntry) => {
+  const openEditModal = (entry: SitemapUrlEntry) => {
+    resetModalForm(); // CRITICAL: clears all extension fields from any previously opened entry!
     setEditingEntryId(entry.id);
     setFormLoc(entry.loc);
     setFormLastmod(entry.lastmod);
     setFormChangefreq(entry.changefreq);
     setFormPriority(entry.priority);
     setFormType(entry.type);
-
-    if (entry.images) setFormImages(entry.images);
+    if (entry.images) setFormImages(entry.images.map((i) => ({ ...i })));
+    if (entry.alternates) setFormAlternates(entry.alternates.map((a) => ({ ...a })));
     if (entry.video) {
       setVideoThumb(entry.video.thumbnail_loc || "");
       setVideoTitle(entry.video.title || "");
       setVideoDesc(entry.video.description || "");
       setVideoContentUrl(entry.video.content_loc || "");
       setVideoPlayerUrl(entry.video.player_loc || "");
+      setVideoDuration(entry.video.duration || "");
+      setVideoPubDate(entry.video.publication_date || "");
     }
     if (entry.news) {
       setNewsName(entry.news.publicationName || "");
       setNewsLang(entry.news.publicationLanguage || "en");
-      setNewsDate(entry.news.publicationDate || new Date().toISOString().split("T")[0]);
+      setNewsDate(entry.news.publicationDate || todayIsoDate());
       setNewsTitle(entry.news.title || "");
     }
     setShowAddModal(true);
   };
 
-  // Delete single entry
-  const handleDeleteEntry = (id: string) => {
-    const updated = urls.filter(u => u.id !== id);
-    setUrls(updated);
-    persist("sitemap_generator_urls", updated);
-    
-    // Fix current page if empty after deletion
-    const totalFiltered = updated.filter(u => u.loc.toLowerCase().includes(searchTerm.toLowerCase())).length;
-    const maxPage = Math.max(1, Math.ceil(totalFiltered / itemsPerPage));
-    if (currentPage > maxPage) {
-      setCurrentPage(maxPage);
+  const handleSaveEntry = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!formLoc.trim()) return;
+
+    const cleanLoc = stripMatchingHost(formLoc, hostUrl);
+    const payload: SitemapUrlEntry = {
+      id: editingEntryId || nextSitemapId("url"),
+      loc: cleanLoc,
+      lastmod: formLastmod.trim(),
+      changefreq: formChangefreq,
+      priority: formPriority,
+      type: formType,
+    };
+
+    if (formAlternates.length > 0) {
+      payload.alternates = formAlternates;
+    }
+
+    if (formType === "image") {
+      // Also capture pending image input if user typed it and clicked Save directly
+      const imgs = [...formImages];
+      if (imgLoc.trim()) {
+        imgs.push({ loc: imgLoc.trim(), title: imgTitle.trim() || undefined, caption: imgCaption.trim() || undefined });
+      }
+      if (imgs.length > 0) payload.images = imgs;
+    } else if (formType === "video") {
+      payload.video = {
+        thumbnail_loc: videoThumb.trim(),
+        title: videoTitle.trim(),
+        description: videoDesc.trim(),
+        content_loc: videoContentUrl.trim() || undefined,
+        player_loc: videoPlayerUrl.trim() || undefined,
+        duration: videoDuration.trim() || undefined,
+        publication_date: videoPubDate.trim() || undefined,
+      };
+    } else if (formType === "news") {
+      payload.news = {
+        publicationName: newsName.trim(),
+        publicationLanguage: newsLang.trim() || "en",
+        publicationDate: newsDate.trim() || todayIsoDate(),
+        title: newsTitle.trim(),
+      };
+    }
+
+    if (editingEntryId) {
+      setUrls((prev) => prev.map((u) => (u.id === editingEntryId ? payload : u)));
+      showToast("success", `Updated ${cleanLoc}.`);
+    } else {
+      setUrls((prev) => [...prev, payload]);
+      showToast("success", `Added ${cleanLoc}.`);
+    }
+
+    setShowAddModal(false);
+    resetModalForm();
+  };
+
+  // Live Edge Sitemap & robots.txt Inspector
+  const runLiveInspect = useCallback(async (targetUrl: string) => {
+    const clean = targetUrl.trim();
+    if (!clean) return;
+    setInspectUrl(clean);
+    if (inspectAbortRef.current) inspectAbortRef.current.abort();
+    const controller = new AbortController();
+    inspectAbortRef.current = controller;
+    setInspectLoading(true);
+    setInspectError(null);
+
+    try {
+      const res = await fetch("/api/tools/sitemap-inspect", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ url: clean }),
+        signal: controller.signal,
+      });
+      const data = await res.json();
+      if (!res.ok || !data?.success) {
+        setInspectResult(null);
+        setInspectError(data?.error || `Inspection failed (HTTP ${res.status}).`);
+      } else {
+        setInspectResult(data as SitemapInspectPayload);
+        setInspectError(null);
+      }
+    } catch (err: unknown) {
+      if (err instanceof Error && err.name === "AbortError") return;
+      setInspectResult(null);
+      setInspectError("Could not reach the Live Sitemap Inspector API.");
+    } finally {
+      if (inspectAbortRef.current === controller) setInspectLoading(false);
+    }
+  }, []);
+
+  const handleLoadInspected = () => {
+    if (!inspectResult) return;
+    setHostUrl(inspectResult.parsedHost);
+    if (inspectResult.detectedKind === "sitemapindex") {
+      setMode("index");
+      setIndexUrls(inspectResult.parsedIndexUrls);
+      showToast("success", `Loaded ${inspectResult.parsedIndexUrls.length} child sitemaps into Index Editor.`);
+    } else {
+      setMode("standard");
+      setUrls(inspectResult.parsedUrls);
+      setCurrentPage(1);
+      showToast("success", `Loaded ${inspectResult.parsedUrls.length} URLs into Sitemap Editor.`);
     }
   };
 
-  // Index Mode: Add Entry
-  const handleAddIndexEntry = (e: React.FormEvent) => {
+  // Universal Bulk / XML / File Importer
+  const processBulkText = (text: string) => {
+    const parsed = parseBulkInput(text, hostUrl, {
+      deduplicate: bulkDedupe,
+      stripQueries: bulkStripQueries,
+    });
+    if (parsed.detectedHost) setHostUrl(parsed.detectedHost);
+    if (parsed.mode === "index" && parsed.indexUrls.length > 0) {
+      setMode("index");
+      setIndexUrls((prev) => [...prev, ...parsed.indexUrls]);
+      showToast("success", `Imported ${parsed.indexUrls.length} child sitemaps (${parsed.detectedFormat}).`);
+    } else if (parsed.urls.length > 0) {
+      setMode("standard");
+      setUrls((prev) => {
+        const combined = [...prev, ...parsed.urls];
+        return bulkDedupe ? deduplicateUrls(combined, parsed.detectedHost || hostUrl) : combined;
+      });
+      setCurrentPage(1);
+      showToast("success", `Imported ${parsed.urls.length} URLs (${parsed.detectedFormat}).`);
+    } else {
+      showToast("warn", "No valid URLs or XML <loc> tags found in import input.");
+      return;
+    }
+    setBulkText("");
+    setShowBulkImport(false);
+  };
+
+  const handleImportFile = async (file: File) => {
+    if (file.size > 15 * 1024 * 1024) {
+      showToast("warn", "File exceeds 15 MB browser import cap.");
+      return;
+    }
+    const text = await file.text();
+    setBulkText(text);
+    showToast("info", `Loaded "${file.name}" (${(file.size / 1024).toFixed(1)} KB) — click Import to apply.`);
+  };
+
+  // Index Entry Add / Update
+  const handleSaveIndexEntry = (e: React.FormEvent) => {
     e.preventDefault();
     if (!idxLoc.trim()) return;
-
-    let path = idxLoc.trim();
-    if (path.startsWith(hostUrl)) {
-      path = path.replace(hostUrl, "");
+    const clean = stripMatchingHost(idxLoc, hostUrl);
+    if (editingIndexId) {
+      setIndexUrls((prev) =>
+        prev.map((item) => (item.id === editingIndexId ? { ...item, loc: clean, lastmod: idxLastmod || undefined } : item))
+      );
+      setEditingIndexId(null);
+      showToast("success", `Updated child sitemap ${clean}.`);
+    } else {
+      setIndexUrls((prev) => [...prev, { id: nextSitemapId("idx"), loc: clean, lastmod: idxLastmod || undefined }]);
+      showToast("success", `Added child sitemap ${clean}.`);
     }
-    if (!path.startsWith("/") && !/^https?:\/\//i.test(path)) {
-      path = "/" + path;
-    }
-
-    const newIdx: IndexEntry = {
-      id: generateId("idx"),
-      loc: path,
-      lastmod: idxLastmod || undefined
-    };
-
-    const updated = [...indexUrls, newIdx];
-    setIndexUrls(updated);
-    persist("sitemap_generator_index_urls", updated);
     setIdxLoc("");
-    setIdxLastmod(new Date().toISOString().split("T")[0]);
-    setSuccessMsg("Sitemap Index link added!");
-    setTimeout(() => setSuccessMsg(null), 3000);
+    setIdxLastmod(todayIsoDate());
   };
 
-  // Index Mode: Delete Entry
-  const handleDeleteIndexEntry = (id: string) => {
-    const updated = indexUrls.filter(u => u.id !== id);
-    setIndexUrls(updated);
-    persist("sitemap_generator_index_urls", updated);
-  };
-
-  // Images List management inside Single Entry form
-  const handleAddImageToForm = () => {
-    if (!imgLoc.trim()) return;
-    setFormImages([...formImages, {
-      loc: imgLoc.trim(),
-      title: imgTitle.trim() || undefined,
-      caption: imgCaption.trim() || undefined
-    }]);
-    setImgLoc("");
-    setImgTitle("");
-    setImgCaption("");
-  };
-
-  const handleRemoveImageFromForm = (idx: number) => {
-    setFormImages(formImages.filter((_, i) => i !== idx));
-  };
-
-  // Filtering + Pagination computations
-  const filteredUrls = useMemo(() => {
-    return urls.filter(u => {
-      const locMatch = u.loc.toLowerCase().includes(searchTerm.toLowerCase());
-      const typeMatch = u.type.toLowerCase().includes(searchTerm.toLowerCase());
-      return locMatch || typeMatch;
-    });
-  }, [urls, searchTerm]);
-
-  const paginatedUrls = useMemo(() => {
-    const startIndex = (currentPage - 1) * itemsPerPage;
-    return filteredUrls.slice(startIndex, startIndex + itemsPerPage);
-  }, [filteredUrls, currentPage, itemsPerPage]);
-
-  const totalPages = useMemo(() => {
-    return Math.max(1, Math.ceil(filteredUrls.length / itemsPerPage));
-  }, [filteredUrls, itemsPerPage]);
-
-  // Sync pagination page when search changes
-  useEffect(() => {
-    setCurrentPage(1);
-  }, [searchTerm]);
-
-  // --- XML Generator Engine ---
-  const generatedXml = useMemo(() => {
-    const isBeautify = format === "beautify";
-    const indent = isBeautify ? "  " : "";
-    const newline = isBeautify ? "\n" : "";
-
-    if (mode === "index") {
-      let xml = `<?xml version="1.0" encoding="UTF-8"?>${newline}`;
-      xml += `<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${newline}`;
-      
-      indexUrls.forEach(entry => {
-        const fullLoc = buildFullUrl(entry.loc, hostUrl);
-        xml += `${indent}<sitemap>${newline}`;
-        xml += `${indent}${indent}<loc>${fullLoc}</loc>${newline}`;
-        if (entry.lastmod) {
-          xml += `${indent}${indent}<lastmod>${entry.lastmod}</lastmod>${newline}`;
-        }
-        xml += `${indent}</sitemap>${newline}`;
-      });
-      
-      xml += `</sitemapindex>`;
-      return xml;
-    } else {
-      // Determine namespaces needed
-      const hasImages = urls.some(u => u.type === "image" && u.images && u.images.length > 0);
-      const hasVideos = urls.some(u => u.type === "video" && u.video);
-      const hasNews = urls.some(u => u.type === "news" && u.news);
-
-      let xml = `<?xml version="1.0" encoding="UTF-8"?>${newline}`;
-      xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"`;
-      if (hasImages) xml += `\n        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"`;
-      if (hasVideos) xml += `\n        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"`;
-      if (hasNews) xml += `\n        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"`;
-      xml += `>${newline}`;
-
-      urls.forEach(entry => {
-        const fullLoc = buildFullUrl(entry.loc, hostUrl);
-        xml += `${indent}<url>${newline}`;
-        xml += `${indent}${indent}<loc>${fullLoc}</loc>${newline}`;
-        
-        if (entry.lastmod) {
-          xml += `${indent}${indent}<lastmod>${entry.lastmod}</lastmod>${newline}`;
-        }
-        if (entry.changefreq && entry.changefreq !== "none") {
-          xml += `${indent}${indent}<changefreq>${entry.changefreq}</changefreq>${newline}`;
-        }
-        if (entry.priority && entry.priority !== "none") {
-          xml += `${indent}${indent}<priority>${entry.priority}</priority>${newline}`;
-        }
-
-        // Add extensions
-        if (entry.type === "image" && entry.images) {
-          entry.images.forEach(img => {
-            const fullImgLoc = buildFullUrl(img.loc, hostUrl);
-            xml += `${indent}${indent}<image:image>${newline}`;
-            xml += `${indent}${indent}${indent}<image:loc>${fullImgLoc}</image:loc>${newline}`;
-            if (img.title) {
-              xml += `${indent}${indent}${indent}<image:title>${img.title.replace(/"/g, "&quot;")}</image:title>${newline}`;
-            }
-            if (img.caption) {
-              xml += `${indent}${indent}${indent}<image:caption>${img.caption.replace(/"/g, "&quot;")}</image:caption>${newline}`;
-            }
-            xml += `${indent}${indent}</image:image>${newline}`;
-          });
-        }
-
-        if (entry.type === "video" && entry.video) {
-          const v = entry.video;
-          const fullThumb = buildFullUrl(v.thumbnail_loc, hostUrl);
-          xml += `${indent}${indent}<video:video>${newline}`;
-          xml += `${indent}${indent}${indent}<video:thumbnail_loc>${fullThumb}</video:thumbnail_loc>${newline}`;
-          xml += `${indent}${indent}${indent}<video:title>${v.title.replace(/"/g, "&quot;")}</video:title>${newline}`;
-          xml += `${indent}${indent}${indent}<video:description>${v.description.replace(/"/g, "&quot;")}</video:description>${newline}`;
-          if (v.content_loc) {
-            xml += `${indent}${indent}${indent}<video:content_loc>${buildFullUrl(v.content_loc, hostUrl)}</video:content_loc>${newline}`;
-          }
-          if (v.player_loc) {
-            xml += `${indent}${indent}${indent}<video:player_loc>${v.player_loc}</video:player_loc>${newline}`;
-          }
-          xml += `${indent}${indent}</video:video>${newline}`;
-        }
-
-        if (entry.type === "news" && entry.news) {
-          const n = entry.news;
-          xml += `${indent}${indent}<news:news>${newline}`;
-          xml += `${indent}${indent}${indent}<news:publication>${newline}`;
-          xml += `${indent}${indent}${indent}${indent}<news:name>${n.publicationName.replace(/"/g, "&quot;")}</news:name>${newline}`;
-          xml += `${indent}${indent}${indent}${indent}<news:language>${n.publicationLanguage}</news:language>${newline}`;
-          xml += `${indent}${indent}${indent}</news:publication>${newline}`;
-          xml += `${indent}${indent}${indent}<news:publication_date>${n.publicationDate}</news:publication_date>${newline}`;
-          xml += `${indent}${indent}${indent}<news:title>${n.title.replace(/"/g, "&quot;")}</news:title>${newline}`;
-          xml += `${indent}${indent}</news:news>${newline}`;
-        }
-
-        xml += `${indent}</url>${newline}`;
-      });
-
-      xml += `</urlset>`;
-      return xml;
+  // Copy & Downloads (.xml, .xml.gz, 45k-Partitioned .zip, .ts, .txt, .csv)
+  const handleCopy = async () => {
+    try {
+      await navigator.clipboard.writeText(displayedOutput);
+      setCopied(true);
+      showToast("success", `Copied ${exportTab.toUpperCase()} output.`);
+      setTimeout(() => setCopied(false), 1800);
+    } catch {
+      showToast("warn", "Clipboard access blocked — select text manually to copy.");
     }
-  }, [mode, hostUrl, urls, indexUrls, format, buildFullUrl]);
-
-  // Real-time Size estimation & Validation audit
-  const statsAndValidation = useMemo(() => {
-    const blobSize = new Blob([generatedXml], { type: "text/xml" }).size;
-    const warnings: string[] = [];
-    const successes: string[] = [];
-
-    // Protocol check
-    if (!/^https:\/\//i.test(hostUrl)) {
-      warnings.push("Host URL is not using HTTPS. Search engines strongly prioritize secure HTTPS sitemaps.");
-    } else {
-      successes.push("Base Host URL is secure (HTTPS).");
-    }
-
-    if (mode === "standard") {
-      const urlCount = urls.length;
-      if (urlCount === 0) {
-        warnings.push("Your URL list is empty. Add links manually, import them in bulk, or click a Preset.");
-      } else {
-        successes.push(`Contains ${urlCount.toLocaleString()} URL entries.`);
-      }
-
-      // Google limits: 50,000 URLs
-      if (urlCount > 50000) {
-        warnings.push("URL count exceeds 50,000 links (Sitemaps protocol limit). Search engines will reject this sitemap. Please split using Sitemap Index mode.");
-      }
-
-      // Google size limits: 50MB
-      if (blobSize > 52428800) {
-        warnings.push("Estimated file size exceeds 50MB limit. Split your URLs into a sitemap index structure.");
-      } else if (blobSize > 0) {
-        successes.push(`File size is optimal: ${(blobSize / 1024).toFixed(2)} KB.`);
-      }
-
-      // Check if homepage is included
-      const hasHomepage = urls.some(u => u.loc === "/" || u.loc === "" || u.loc === hostUrl);
-      if (!hasHomepage && urlCount > 0) {
-        warnings.push("Homepage '/' or canonical root not detected. It is highly recommended to list the root index page first.");
-      } else if (urlCount > 0) {
-        successes.push("Homepage canonical link is declared.");
-      }
-
-      // Casing / duplicate / query checks
-      const locSet = new Set<string>();
-      let hasDuplicates = false;
-      let hasQueryParams = false;
-
-      urls.forEach(u => {
-        const full = buildFullUrl(u.loc, hostUrl).toLowerCase();
-        if (locSet.has(full)) hasDuplicates = true;
-        locSet.add(full);
-
-        if (u.loc.includes("?")) hasQueryParams = true;
-      });
-
-      if (hasDuplicates) {
-        warnings.push("Duplicate URL paths detected. Remove duplicates to optimize crawl budget.");
-      }
-      if (hasQueryParams) {
-        warnings.push("URLs with query parameters detected. Sitemaps should only list canonical URLs without search parameters.");
-      }
-
-      // Verify extension fields
-      urls.forEach(u => {
-        if (u.type === "image" && (!u.images || u.images.length === 0)) {
-          warnings.push(`Image sitemap node for "${u.loc}" is missing image listings.`);
-        }
-        if (u.type === "video" && (!u.video || !u.video.thumbnail_loc || !u.video.title)) {
-          warnings.push(`Video node for "${u.loc}" has incomplete required fields (Title, Thumbnail).`);
-        }
-        if (u.type === "news" && (!u.news || !u.news.publicationName || !u.news.title)) {
-          warnings.push(`News node for "${u.loc}" is missing news publisher names or titles.`);
-        }
-      });
-
-    } else {
-      const idxCount = indexUrls.length;
-      if (idxCount === 0) {
-        warnings.push("No sitemaps declared inside your index file. Add child sitemap paths.");
-      } else {
-        successes.push(`Sitemap Index references ${idxCount} child sitemaps.`);
-      }
-    }
-
-    return {
-      size: blobSize,
-      warnings,
-      successes
-    };
-  }, [generatedXml, hostUrl, urls, indexUrls, mode, buildFullUrl]);
-
-  // Copy to clipboard
-  const handleCopy = () => {
-    navigator.clipboard.writeText(generatedXml);
-    setSuccessMsg("Copied XML sitemap code!");
-    setTimeout(() => setSuccessMsg(null), 3000);
   };
 
-  // Download sitemap file
-  const handleDownload = () => {
-    const blob = new Blob([generatedXml], { type: "text/xml" });
+  const triggerBlobDownload = (blob: Blob, filename: string) => {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = mode === "index" ? "sitemap-index.xml" : "sitemap.xml";
+    a.download = filename;
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
     URL.revokeObjectURL(url);
-    setSuccessMsg("Sitemap downloaded successfully!");
-    setTimeout(() => setSuccessMsg(null), 3000);
   };
 
-  // Download partitioned ZIP
+  const handleDownloadPrimary = () => {
+    if (exportTab === "xml") {
+      triggerBlobDownload(
+        new Blob([generatedXml], { type: "application/xml;charset=utf-8" }),
+        mode === "index" ? "sitemap-index.xml" : "sitemap.xml"
+      );
+      showToast("success", `Downloaded ${mode === "index" ? "sitemap-index.xml" : "sitemap.xml"}.`);
+    } else if (exportTab === "nextjs") {
+      triggerBlobDownload(new Blob([displayedOutput], { type: "text/plain;charset=utf-8" }), "sitemap.ts");
+      showToast("success", "Downloaded Next.js App Router sitemap.ts.");
+    } else if (exportTab === "robots") {
+      triggerBlobDownload(new Blob([displayedOutput], { type: "text/plain;charset=utf-8" }), "robots.txt");
+      showToast("success", "Downloaded robots.txt snippet.");
+    } else {
+      triggerBlobDownload(new Blob([displayedOutput], { type: "text/csv;charset=utf-8" }), "sitemap-urls.csv");
+      showToast("success", "Downloaded sitemap-urls.csv.");
+    }
+  };
+
+  const handleDownloadGzip = async () => {
+    const gzBlob = await gzipStringToBlob(generatedXml);
+    if (!gzBlob) {
+      showToast("warn", "Your browser does not support native CompressionStream gzip; download .xml or .zip instead.");
+      return;
+    }
+    const name = mode === "index" ? "sitemap-index.xml.gz" : "sitemap.xml.gz";
+    triggerBlobDownload(gzBlob, name);
+    showToast("success", `Downloaded Gzip-compressed ${name} (${(gzBlob.size / 1024).toFixed(1)} KB).`);
+  };
+
   const handleDownloadZip = async () => {
     const zip = new JSZip();
-
-    if (mode === "standard" && urls.length > 0) {
-      // Chunk URLs into groups of 45,000 to remain safely under the 50,000 threshold
-      const CHUNK_LIMIT = 45000;
-      const chunks: SitemapUrlEntry[][] = [];
-      for (let i = 0; i < urls.length; i += CHUNK_LIMIT) {
-        chunks.push(urls.slice(i, i + CHUNK_LIMIT));
+    if (mode === "standard") {
+      // Unified partitioner preserves 100% of Image, Video, News, and Hreflang extensions!
+      const files = buildPartitionedSitemapBundle(urls, hostUrl, format);
+      for (const f of files) {
+        zip.file(f.filename, f.content);
       }
-
-      if (chunks.length <= 1) {
-        // Just put sitemap.xml in ZIP
-        zip.file("sitemap.xml", generatedXml);
-      } else {
-        // Create child sitemaps
-        const childSitemaps: string[] = [];
-        chunks.forEach((chunk, index) => {
-          const sitemapName = `sitemap-part-${index + 1}.xml`;
-          childSitemaps.push(sitemapName);
-
-          const hasImages = chunk.some(u => u.type === "image" && u.images && u.images.length > 0);
-          const hasVideos = chunk.some(u => u.type === "video" && u.video);
-          const hasNews = chunk.some(u => u.type === "news" && u.news);
-
-          let childXml = `<?xml version="1.0" encoding="UTF-8"?>\n`;
-          childXml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"`;
-          if (hasImages) childXml += `\n        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"`;
-          if (hasVideos) childXml += `\n        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"`;
-          if (hasNews) childXml += `\n        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"`;
-          childXml += `>\n`;
-
-          chunk.forEach(entry => {
-            const fullLoc = buildFullUrl(entry.loc, hostUrl);
-            childXml += `  <url>\n    <loc>${fullLoc}</loc>\n`;
-            if (entry.lastmod) childXml += `    <lastmod>${entry.lastmod}</lastmod>\n`;
-            if (entry.changefreq && entry.changefreq !== "none") childXml += `    <changefreq>${entry.changefreq}</changefreq>\n`;
-            if (entry.priority && entry.priority !== "none") childXml += `    <priority>${entry.priority}</priority>\n`;
-            childXml += `  </url>\n`;
-          });
-          childXml += `</urlset>`;
-          zip.file(sitemapName, childXml);
-        });
-
-        // Create main index sitemap
-        let indexXml = `<?xml version="1.0" encoding="UTF-8"?>\n`;
-        indexXml += `<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`;
-        childSitemaps.forEach(name => {
-          indexXml += `  <sitemap>\n    <loc>${buildFullUrl(name, hostUrl)}</loc>\n    <lastmod>${new Date().toISOString().split("T")[0]}</lastmod>\n  </sitemap>\n`;
-        });
-        indexXml += `</sitemapindex>`;
-        zip.file("sitemap-index.xml", indexXml);
-      }
+      zip.file("robots-sitemap-directive.txt", generateRobotsIntegrationSnippet(hostUrl, files.length > 1 ? "index" : "standard"));
     } else {
-      // Index Mode or empty Standard Mode
-      zip.file(mode === "index" ? "sitemap-index.xml" : "sitemap.xml", generatedXml);
+      zip.file("sitemap-index.xml", generatedXml);
+      zip.file("robots-sitemap-directive.txt", generateRobotsIntegrationSnippet(hostUrl, "index"));
     }
 
     try {
       const content = await zip.generateAsync({ type: "blob" });
-      const url = URL.createObjectURL(content);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = "sitemap-package.zip";
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      URL.revokeObjectURL(url);
-      setSuccessMsg("Sitemap ZIP package downloaded successfully!");
-      setTimeout(() => setSuccessMsg(null), 3000);
-    } catch (e) {
-      console.error("ZIP Generation Failed", e);
+      triggerBlobDownload(content, "sitemap-package.zip");
+      showToast("success", "Downloaded complete sitemap-package.zip!");
+    } catch {
+      showToast("warn", "ZIP generation failed.");
     }
   };
 
+  const handleReset = () => {
+    if (!confirmReset) {
+      setConfirmReset(true);
+      setTimeout(() => setConfirmReset(false), 3500);
+      return;
+    }
+    setHostUrl("https://example.com");
+    setMode("standard");
+    setUrls(createDefaultUrls());
+    setIndexUrls(createDefaultIndexUrls());
+    setFormat("beautify");
+    setCurrentPage(1);
+    setConfirmReset(false);
+    try {
+      localStorage.removeItem(STORAGE_KEY);
+    } catch {
+      // ignore
+    }
+    showToast("info", "Reset sitemap workspace to clean defaults.");
+  };
+
+  const handleClearEntries = () => {
+    if (!confirmClear) {
+      setConfirmClear(true);
+      setTimeout(() => setConfirmClear(false), 3500);
+      return;
+    }
+    if (mode === "index") setIndexUrls([]);
+    else setUrls([]);
+    setCurrentPage(1);
+    setConfirmClear(false);
+    showToast("info", "Cleared all entries.");
+  };
+
   return (
-    <div className="space-y-8 select-none">
-      
-      {/* Toast Alert Success Messages */}
-      {successMsg && (
-        <div className="fixed bottom-5 right-5 z-50 flex items-center gap-3 bg-emerald-600 text-white px-6 py-4 rounded-xl shadow-2xl border border-emerald-500 animate-bounce">
-          <CheckCircle size={20} className="shrink-0" />
-          <span className="font-semibold text-sm">{successMsg}</span>
+    <div className="space-y-6 text-slate-800 dark:text-slate-200">
+      {/* LIVE EDGE SITEMAP.XML & ROBOTS.TXT VALIDATOR BAR */}
+      <div className="bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-5 space-y-3 shadow-sm">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-2">
+            <Search size={16} className="text-emerald-600" />
+            <h3 className="text-sm font-bold text-slate-900 dark:text-white">
+              Live Sitemap.xml &amp; robots.txt Validator (Cloudflare Edge)
+            </h3>
+          </div>
+          <span className="text-[11px] text-slate-500">
+            Fetches live XML, verifies HTTP 200 &amp; Content-Type, detects unescaped <code>&amp;</code>, and loads into editor
+          </span>
+        </div>
+
+        <form
+          onSubmit={(e) => {
+            e.preventDefault();
+            runLiveInspect(inspectUrl);
+          }}
+          className="flex flex-col sm:flex-row gap-2"
+        >
+          <div className="flex-1 relative">
+            <Globe size={15} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400" />
+            <input
+              type="text"
+              value={inspectUrl}
+              onChange={(e) => {
+                setInspectUrl(e.target.value);
+                if (inspectError) setInspectError(null);
+              }}
+              placeholder="Enter live sitemap.xml or robots.txt (e.g. https://www.nexuscalculator.net/sitemap.xml)"
+              aria-label="Live sitemap.xml or robots.txt URL"
+              className="w-full pl-9 pr-4 py-2.5 text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950 font-mono outline-none focus:border-emerald-600"
+            />
+          </div>
+          <button
+            type="submit"
+            disabled={inspectLoading || !inspectUrl.trim()}
+            className="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 disabled:opacity-50 text-white text-xs font-bold flex items-center justify-center gap-1.5 shadow-sm cursor-pointer whitespace-nowrap"
+          >
+            {inspectLoading ? <Loader2 size={14} className="animate-spin" /> : <Search size={14} />}
+            {inspectLoading ? "Inspecting…" : "Validate Live Sitemap"}
+          </button>
+        </form>
+
+        {inspectError && (
+          <div className="p-3 rounded-xl bg-red-50 dark:bg-red-950/30 border border-red-200 dark:border-red-900 text-xs text-red-700 dark:text-red-300 flex items-center gap-2">
+            <AlertCircle size={14} className="shrink-0" /> {inspectError}
+          </div>
+        )}
+
+        {inspectResult && (
+          <div className="p-3.5 rounded-xl bg-white dark:bg-slate-950 border border-emerald-200 dark:border-emerald-900/60 space-y-2.5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex flex-wrap items-center gap-2 text-xs">
+                <span
+                  className={`px-2 py-0.5 rounded-full font-bold ${
+                    inspectResult.httpStatus === 200 && inspectResult.audit.errorCount === 0
+                      ? "bg-emerald-500/15 text-emerald-700 dark:text-emerald-400"
+                      : "bg-amber-500/15 text-amber-700 dark:text-amber-400"
+                  }`}
+                >
+                  HTTP {inspectResult.httpStatus} · {inspectResult.detectedKind.toUpperCase()}
+                </span>
+                <span className="font-mono text-[11px] text-slate-500">
+                  {(inspectResult.bytesInspected / 1024).toFixed(1)} KB{inspectResult.truncated ? " (truncated @512KB)" : ""} ·{" "}
+                  {inspectResult.responseTimeMs}ms
+                </span>
+                {inspectResult.contentType && (
+                  <code className="text-[10px] px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                    {inspectResult.contentType.split(";")[0]}
+                  </code>
+                )}
+              </div>
+
+              <div className="flex items-center gap-2">
+                {(inspectResult.detectedKind === "urlset" || inspectResult.detectedKind === "sitemapindex") && (
+                  <button
+                    type="button"
+                    onClick={handleLoadInspected}
+                    className="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold flex items-center gap-1 cursor-pointer"
+                  >
+                    Load {inspectResult.detectedKind === "sitemapindex" ? inspectResult.parsedIndexUrls.length : inspectResult.parsedUrls.length} Into Editor{" "}
+                    <ArrowRight size={12} />
+                  </button>
+                )}
+                <button
+                  type="button"
+                  onClick={() => setInspectResult(null)}
+                  className="p-1 text-slate-400 hover:text-slate-700 dark:hover:text-white cursor-pointer"
+                >
+                  <X size={15} />
+                </button>
+              </div>
+            </div>
+
+            {inspectResult.detectedKind === "robots" && inspectResult.discoveredRobotsSitemaps.length > 0 && (
+              <div className="space-y-1.5">
+                <div className="text-[11px] font-bold text-slate-500">
+                  Discovered {inspectResult.discoveredRobotsSitemaps.length} Sitemap directive(s) in robots.txt:
+                </div>
+                <div className="flex flex-wrap gap-1.5">
+                  {inspectResult.discoveredRobotsSitemaps.map((smUrl) => (
+                    <button
+                      key={smUrl}
+                      type="button"
+                      onClick={() => runLiveInspect(smUrl)}
+                      className="px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-900 text-emerald-700 dark:text-emerald-300 text-xs font-mono hover:bg-emerald-100 cursor-pointer"
+                    >
+                      Inspect {smUrl}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {inspectResult.audit.issues.filter((i) => i.severity === "error" || i.severity === "warn").length > 0 && (
+              <div className="flex flex-wrap gap-1.5 text-[11px]">
+                {inspectResult.audit.issues
+                  .filter((i) => i.severity === "error" || i.severity === "warn")
+                  .slice(0, 4)
+                  .map((iss) => (
+                    <span
+                      key={iss.id}
+                      className={`px-2 py-0.5 rounded-md font-semibold ${
+                        iss.severity === "error"
+                          ? "bg-red-500/15 text-red-700 dark:text-red-300"
+                          : "bg-amber-500/15 text-amber-700 dark:text-amber-300"
+                      }`}
+                    >
+                      {iss.message}
+                    </span>
+                  ))}
+              </div>
+            )}
+          </div>
+        )}
+      </div>
+
+      {/* INLINE TOAST BANNER */}
+      {toast && (
+        <div
+          className={`px-4 py-2.5 rounded-xl border text-xs font-semibold flex items-center justify-between gap-2 ${
+            toast.type === "warn"
+              ? "bg-amber-50 dark:bg-amber-950/30 border-amber-200 dark:border-amber-900 text-amber-800 dark:text-amber-300"
+              : toast.type === "success"
+                ? "bg-emerald-50 dark:bg-emerald-950/30 border-emerald-200 dark:border-emerald-900 text-emerald-800 dark:text-emerald-300"
+                : "bg-sky-50 dark:bg-sky-950/30 border-sky-200 dark:border-sky-900 text-sky-800 dark:text-sky-300"
+          }`}
+        >
+          <span className="flex items-center gap-2">
+            {toast.type === "warn" ? (
+              <AlertTriangle size={14} />
+            ) : toast.type === "success" ? (
+              <CheckCircle2 size={14} />
+            ) : (
+              <Info size={14} />
+            )}
+            {toast.text}
+          </span>
+          <button type="button" onClick={() => setToast(null)} className="opacity-70 hover:opacity-100 cursor-pointer">
+            <X size={14} />
+          </button>
         </div>
       )}
 
-      {/* Hero Layout Config Block */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-center bg-slate-50 dark:bg-slate-800/40 p-6 rounded-2xl border border-slate-100 dark:border-slate-800 shadow-inner">
-        <div className="space-y-1">
-          <label className="text-xs font-bold text-slate-400 uppercase tracking-widest flex items-center gap-2">
-            <Globe size={12} className="text-[#518231]" /> Target Domain URL
+      {/* TOP HOST & MODE CONFIG BAR */}
+      <div className="grid grid-cols-1 md:grid-cols-12 gap-4 items-end bg-white dark:bg-slate-900 p-4 sm:p-5 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm">
+        <div className="md:col-span-5 space-y-1">
+          <label className="text-[11px] font-bold text-slate-500 uppercase tracking-wider flex items-center gap-1.5">
+            <Globe size={12} className="text-emerald-600" /> Canonical Host Origin
           </label>
           <input
             type="text"
-            className="w-full text-sm py-2 px-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-800 dark:text-white focus:outline-none focus:ring-2 focus:ring-[#518231] transition-all font-mono"
-            placeholder="https://www.nexuscalculator.net"
             value={hostUrl}
-            onChange={(e) => handleHostChange(e.target.value)}
+            onChange={(e) => setHostUrl(e.target.value)}
+            placeholder="https://www.yourdomain.com"
+            className="w-full text-sm py-2 px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 font-mono outline-none focus:border-emerald-600"
           />
         </div>
 
-        <div className="space-y-1">
-          <label className="text-xs font-bold text-slate-400 uppercase tracking-widest flex items-center gap-2">
-            <Layers size={12} className="text-[#518231]" /> Generation Mode
+        <div className="md:col-span-5 space-y-1">
+          <label className="text-[11px] font-bold text-slate-500 uppercase tracking-wider flex items-center gap-1.5">
+            <Layers size={12} className="text-emerald-600" /> Sitemap Schema Mode
           </label>
-          <div className="grid grid-cols-2 gap-2 bg-slate-200/50 dark:bg-slate-900/50 p-1 rounded-lg">
+          <div className="grid grid-cols-2 gap-1 bg-slate-100 dark:bg-slate-950 p-1 rounded-xl border border-slate-200 dark:border-slate-800">
             <button
-              onClick={() => handleModeChange("standard")}
-              className={`py-1.5 px-3 text-xs font-semibold rounded-md transition-all ${
+              type="button"
+              onClick={() => setMode("standard")}
+              className={`py-1.5 px-3 text-xs font-bold rounded-lg transition-all cursor-pointer ${
                 mode === "standard"
-                  ? "bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-sm"
-                  : "text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white"
+                  ? "bg-white dark:bg-slate-800 text-emerald-700 dark:text-emerald-400 shadow-xs"
+                  : "text-slate-500"
               }`}
             >
-              Standard Sitemap
+              URL Sitemap (&lt;urlset&gt;)
             </button>
             <button
-              onClick={() => handleModeChange("index")}
-              className={`py-1.5 px-3 text-xs font-semibold rounded-md transition-all ${
+              type="button"
+              onClick={() => setMode("index")}
+              className={`py-1.5 px-3 text-xs font-bold rounded-lg transition-all cursor-pointer ${
                 mode === "index"
-                  ? "bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-sm"
-                  : "text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white"
+                  ? "bg-white dark:bg-slate-800 text-emerald-700 dark:text-emerald-400 shadow-xs"
+                  : "text-slate-500"
               }`}
             >
-              Sitemap Index
+              Sitemap Index (&lt;sitemapindex&gt;)
             </button>
           </div>
         </div>
 
-        <div className="flex gap-2 justify-end pt-5">
+        <div className="md:col-span-2 flex justify-end">
           <button
+            type="button"
             onClick={handleReset}
-            className="px-4 py-2 text-xs font-semibold text-slate-600 dark:text-slate-300 bg-slate-200 hover:bg-slate-300 dark:bg-slate-800 dark:hover:bg-slate-700 rounded-lg transition-all flex items-center gap-1.5"
+            className={`w-full md:w-auto px-3.5 py-2 text-xs font-bold rounded-xl border flex items-center justify-center gap-1.5 cursor-pointer transition-colors ${
+              confirmReset
+                ? "bg-red-600 border-red-600 text-white"
+                : "bg-slate-100 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-red-400"
+            }`}
           >
-            <RefreshCw size={12} /> Reset Config
+            <RefreshCw size={12} /> {confirmReset ? "Confirm?" : "Reset"}
           </button>
         </div>
       </div>
 
-      {/* Main Form Fields vs Live Preview Code Block */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
-        
-        {/* Left Side: URL Configuration Manager */}
-        <div className="lg:col-span-7 space-y-6">
-          
+      {/* MAIN TWO-COLUMN STUDIO */}
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        {/* LEFT COLUMN (7): PRESETS, HYGIENE & ENTRY DIRECTORY */}
+        <div className="lg:col-span-7 space-y-5">
           {mode === "standard" ? (
             <>
-              {/* Presets segment */}
-              <div className="bg-white dark:bg-slate-900 p-5 rounded-2xl border border-slate-200 dark:border-slate-800 space-y-4 shadow-sm">
-                <h3 className="text-sm font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                  <Sparkles size={16} className="text-amber-500 animate-pulse" /> Quick-Start Preset Templates
+              {/* 4 Rich Presets */}
+              <div className="bg-white dark:bg-slate-900 p-4 sm:p-5 rounded-2xl border border-slate-200 dark:border-slate-800 space-y-3 shadow-sm">
+                <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
+                  <Sparkles size={14} className="text-amber-500" /> Quick-Start Schema Presets
                 </h3>
-                <div className="grid grid-cols-2 gap-3">
-                  {Object.entries(PRESETS).map(([key, data]) => (
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  {SITEMAP_PRESETS.map((preset) => (
                     <button
-                      key={key}
-                      onClick={() => applyPreset(key as any)}
-                      className="p-3 text-left border border-slate-100 hover:border-[#518231]/30 hover:bg-[#518231]/5 dark:border-slate-800 dark:hover:border-[#518231]/40 rounded-xl transition-all group"
+                      key={preset.id}
+                      type="button"
+                      onClick={() => {
+                        setUrls(preset.urls());
+                        setCurrentPage(1);
+                        showToast("success", `Applied "${preset.name}" preset.`);
+                      }}
+                      className="p-3 text-left border border-slate-200 dark:border-slate-800 hover:border-emerald-500 hover:bg-emerald-50/40 dark:hover:bg-emerald-950/20 rounded-xl transition-all cursor-pointer"
                     >
-                      <div className="text-xs font-bold text-slate-800 dark:text-slate-200 group-hover:text-[#518231] transition-colors">{data.name}</div>
-                      <div className="text-[10px] text-slate-400 dark:text-slate-500 mt-1 leading-normal">{data.desc}</div>
+                      <div className="text-xs font-bold text-slate-900 dark:text-white">{preset.name}</div>
+                      <div className="text-[11px] text-slate-500 mt-0.5">{preset.desc}</div>
                     </button>
                   ))}
                 </div>
               </div>
 
-              {/* URL Entries controls panel */}
+              {/* URL Directory Card */}
               <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
-                <div className="p-5 border-b border-slate-100 dark:border-slate-800 flex flex-wrap gap-4 items-center justify-between">
-                  <div className="space-y-1">
-                    <h3 className="text-sm font-bold text-slate-900 dark:text-white">URL Directory Entries</h3>
-                    <p className="text-xs text-slate-400 dark:text-slate-500">Configure absolute paths and priority parameters</p>
+                <div className="p-4 sm:p-5 border-b border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
+                  <div>
+                    <h3 className="text-sm font-bold text-slate-900 dark:text-white">
+                      Canonical URL Inventory ({urls.length.toLocaleString()})
+                    </h3>
+                    <p className="text-[11px] text-slate-500">
+                      Supports Standard, Image, Video, News, and Hreflang (xhtml:link) entries
+                    </p>
                   </div>
-                  
-                  <div className="flex gap-2">
+                  <div className="flex flex-wrap gap-2">
                     <button
-                      onClick={() => setShowBulkImport(!showBulkImport)}
-                      className="px-3 py-1.5 text-xs font-semibold border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg transition-all flex items-center gap-1"
+                      type="button"
+                      onClick={() => setShowBulkImport((s) => !s)}
+                      className="px-3 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-bold hover:border-emerald-500 flex items-center gap-1.5 cursor-pointer"
                     >
-                      <Layers size={12} /> Bulk Paste
+                      <Upload size={13} /> Import XML / CSV / List
                     </button>
                     <button
-                      onClick={() => {
-                        setEditingEntryId(null);
-                        setFormLoc("");
-                        setFormLastmod(new Date().toISOString().split("T")[0]);
-                        setFormChangefreq("weekly");
-                        setFormPriority("0.7");
-                        setFormType("standard");
-                        setFormImages([]);
-                        setVideoThumb("");
-                        setVideoTitle("");
-                        setVideoDesc("");
-                        setVideoContentUrl("");
-                        setVideoPlayerUrl("");
-                        setNewsName("");
-                        setNewsLang("en");
-                        setNewsDate(new Date().toISOString().split("T")[0]);
-                        setNewsTitle("");
-                        setShowAddModal(true);
-                      }}
-                      className="px-3 py-1.5 text-xs font-semibold bg-[#518231] hover:bg-[#436e28] text-white rounded-lg shadow-sm transition-all flex items-center gap-1"
+                      type="button"
+                      onClick={openAddModal}
+                      className="px-3.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold flex items-center gap-1 shadow-sm cursor-pointer"
                     >
-                      <Plus size={12} /> Add Path
+                      <Plus size={13} /> Add URL
                     </button>
                   </div>
                 </div>
 
-                {/* Bulk Import text area expansion */}
+                {/* Universal Bulk / XML / File Drop Importer */}
                 {showBulkImport && (
-                  <div className="p-5 bg-slate-50 dark:bg-slate-950 border-b border-slate-100 dark:border-slate-800 space-y-3">
-                    <label className="text-xs font-bold text-slate-400 uppercase tracking-wider block">
-                      Bulk URL Import (One link per line)
-                    </label>
+                  <div className="p-4 bg-slate-50 dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800 space-y-3">
+                    <div
+                      onDragOver={(e) => {
+                        e.preventDefault();
+                        setIsDraggingFile(true);
+                      }}
+                      onDragLeave={() => setIsDraggingFile(false)}
+                      onDrop={(e) => {
+                        e.preventDefault();
+                        setIsDraggingFile(false);
+                        const f = e.dataTransfer.files?.[0];
+                        if (f) handleImportFile(f);
+                      }}
+                      className={`p-3 rounded-xl border-2 border-dashed text-center text-xs transition-colors ${
+                        isDraggingFile
+                          ? "border-emerald-500 bg-emerald-50 dark:bg-emerald-950/30"
+                          : "border-slate-300 dark:border-slate-700"
+                      }`}
+                    >
+                      <input
+                        ref={fileInputRef}
+                        type="file"
+                        accept=".xml,.txt,.csv"
+                        className="hidden"
+                        onChange={(e) => {
+                          const f = e.target.files?.[0];
+                          if (f) handleImportFile(f);
+                          e.target.value = "";
+                        }}
+                      />
+                      Drop an existing <code>sitemap.xml</code>, <code>.csv</code>, or <code>.txt</code> URL list here, or{" "}
+                      <button
+                        type="button"
+                        onClick={() => fileInputRef.current?.click()}
+                        className="font-bold text-emerald-600 hover:underline cursor-pointer"
+                      >
+                        Browse File
+                      </button>
+                    </div>
+
                     <textarea
                       rows={5}
                       value={bulkText}
                       onChange={(e) => setBulkText(e.target.value)}
-                      placeholder="e.g.&#10;/pricing&#10;/services/web-dev&#10;https://example.com/blog/article"
-                      className="w-full text-xs p-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-800 dark:text-white font-mono focus:outline-none focus:ring-2 focus:ring-[#518231] transition-all"
+                      placeholder={"Paste an existing sitemap.xml, CSV rows, or one URL/path per line:\n/pricing\n/blog/seo-guide\nhttps://example.com/contact"}
+                      className="w-full p-3 text-xs font-mono rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 outline-none focus:border-emerald-600"
                     />
-                    <div className="flex gap-2 justify-end">
-                      <button
-                        onClick={() => setShowBulkImport(false)}
-                        className="px-3 py-1.5 text-xs font-semibold text-slate-500 dark:text-slate-400 hover:bg-slate-150 dark:hover:bg-slate-800 rounded-lg transition-all"
-                      >
-                        Cancel
-                      </button>
-                      <button
-                        onClick={handleBulkImport}
-                        className="px-3 py-1.5 text-xs font-semibold bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg shadow-sm transition-all"
-                      >
-                        Process Imports
-                      </button>
+
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <div className="flex flex-wrap gap-3 text-xs font-semibold">
+                        <label className="flex items-center gap-1.5 cursor-pointer">
+                          <input
+                            type="checkbox"
+                            checked={bulkDedupe}
+                            onChange={(e) => setBulkDedupe(e.target.checked)}
+                            className="accent-emerald-600"
+                          />
+                          Auto-deduplicate
+                        </label>
+                        <label className="flex items-center gap-1.5 cursor-pointer">
+                          <input
+                            type="checkbox"
+                            checked={bulkStripQueries}
+                            onChange={(e) => setBulkStripQueries(e.target.checked)}
+                            className="accent-emerald-600"
+                          />
+                          Strip ?query params
+                        </label>
+                      </div>
+                      <div className="flex gap-2">
+                        <button
+                          type="button"
+                          onClick={() => setShowBulkImport(false)}
+                          className="px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 text-xs font-semibold cursor-pointer"
+                        >
+                          Cancel
+                        </button>
+                        <button
+                          type="button"
+                          disabled={!bulkText.trim()}
+                          onClick={() => processBulkText(bulkText)}
+                          className="px-3.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 disabled:opacity-40 text-white text-xs font-bold cursor-pointer"
+                        >
+                          Import Into Grid
+                        </button>
+                      </div>
                     </div>
                   </div>
                 )}
 
-                {/* Search entries block */}
-                <div className="px-5 py-3 bg-slate-50/50 dark:bg-slate-950/20 border-b border-slate-100 dark:border-slate-800 flex items-center gap-2">
+                {/* 1-Click Crawl Hygiene Actions Bar */}
+                <div className="px-4 py-2.5 bg-slate-50/70 dark:bg-slate-950/50 border-b border-slate-200 dark:border-slate-800 flex flex-wrap items-center gap-1.5 text-[11px]">
+                  <span className="font-bold text-slate-400 flex items-center gap-1 mr-1">
+                    <Wand2 size={12} /> Hygiene:
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      const before = urls.length;
+                      const deduped = deduplicateUrls(urls, hostUrl);
+                      setUrls(deduped);
+                      showToast("success", `Removed ${before - deduped.length} duplicate URL(s).`);
+                    }}
+                    className="px-2 py-1 rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:border-emerald-500 font-semibold cursor-pointer"
+                  >
+                    Deduplicate
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setUrls((prev) => stripQueryParamsFromUrls(prev));
+                      showToast("success", "Stripped ?query parameters from all URLs.");
+                    }}
+                    className="px-2 py-1 rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:border-emerald-500 font-semibold cursor-pointer"
+                  >
+                    Strip ?Params
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      const today = todayIsoDate();
+                      setUrls((prev) => prev.map((u) => ({ ...u, lastmod: today })));
+                      showToast("success", `Set all <lastmod> dates to ${today}.`);
+                    }}
+                    className="px-2 py-1 rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:border-emerald-500 font-semibold cursor-pointer"
+                  >
+                    All LastMod Today
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setUrls((prev) => normalizeTrailingSlashes(prev, false));
+                      showToast("info", "Removed trailing slashes from non-root paths.");
+                    }}
+                    className="px-2 py-1 rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:border-emerald-500 font-semibold cursor-pointer"
+                  >
+                    Strip /
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setUrls((prev) => normalizeTrailingSlashes(prev, true));
+                      showToast("info", "Appended trailing slashes to directory paths.");
+                    }}
+                    className="px-2 py-1 rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:border-emerald-500 font-semibold cursor-pointer"
+                  >
+                    Add /
+                  </button>
+                </div>
+
+                {/* Search Input */}
+                <div className="px-4 py-2 border-b border-slate-100 dark:border-slate-800 flex items-center gap-2">
                   <Search size={14} className="text-slate-400" />
                   <input
                     type="text"
-                    placeholder="Search entries by path or type..."
                     value={searchTerm}
-                    onChange={(e) => setSearchTerm(e.target.value)}
-                    className="w-full text-xs bg-transparent border-none outline-none text-slate-700 dark:text-slate-300 placeholder-slate-400 focus:ring-0 py-1"
+                    onChange={(e) => {
+                      setSearchTerm(e.target.value);
+                      setCurrentPage(1);
+                    }}
+                    placeholder="Filter URLs by path or type (image, video, news)..."
+                    className="w-full text-xs bg-transparent outline-none py-1"
                   />
                   {searchTerm && (
-                    <button
-                      onClick={() => setSearchTerm("")}
-                      className="text-xs text-slate-400 hover:text-slate-600"
-                    >
+                    <button type="button" onClick={() => setSearchTerm("")} className="text-xs text-slate-400 hover:text-slate-700 cursor-pointer">
                       Clear
                     </button>
                   )}
                 </div>
 
-                {/* Main Table view of sitemap lists */}
+                {/* URL Entries Table */}
                 <div className="overflow-x-auto">
-                  <table className="w-full text-left border-collapse">
+                  <table className="w-full text-left border-collapse text-xs">
                     <thead>
-                      <tr className="bg-slate-50 dark:bg-slate-900/50 border-b border-slate-100 dark:border-slate-800 text-[10px] font-bold text-slate-400 uppercase tracking-wider">
-                        <th className="py-3 px-4">Canonical Path</th>
-                        <th className="py-3 px-2">Priority</th>
-                        <th className="py-3 px-2">Freq</th>
-                        <th className="py-3 px-2">Type</th>
-                        <th className="py-3 px-4 text-right">Actions</th>
+                      <tr className="bg-slate-50 dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800 text-[10px] font-bold uppercase text-slate-400">
+                        <th className="py-2.5 px-4">Canonical Path</th>
+                        <th className="py-2.5 px-2">LastMod</th>
+                        <th className="py-2.5 px-2">Prio / Freq</th>
+                        <th className="py-2.5 px-2">Extensions</th>
+                        <th className="py-2.5 px-4 text-right">Actions</th>
                       </tr>
                     </thead>
-                    <tbody className="divide-y divide-slate-100 dark:divide-slate-800 text-xs text-slate-700 dark:text-slate-300">
+                    <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
                       {paginatedUrls.length > 0 ? (
-                        paginatedUrls.map(entry => (
-                          <tr key={entry.id} className="hover:bg-slate-50/60 dark:hover:bg-slate-800/30 transition-colors">
-                            <td className="py-3.5 px-4 font-mono font-medium truncate max-w-[200px]" title={entry.loc}>
+                        paginatedUrls.map((entry) => (
+                          <tr key={entry.id} className="hover:bg-slate-50/70 dark:hover:bg-slate-800/30">
+                            <td className="py-2.5 px-4 font-mono font-medium truncate max-w-[210px]" title={buildAbsoluteSitemapUrl(entry.loc, hostUrl)}>
                               {entry.loc}
                             </td>
-                            <td className="py-3.5 px-2">
-                              <span className="bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 px-1.5 py-0.5 rounded font-mono font-semibold text-[10px]">
-                                {entry.priority === "none" ? "n/a" : entry.priority}
-                              </span>
+                            <td className="py-2.5 px-2 font-mono text-[11px] text-slate-500">
+                              {entry.lastmod || "—"}
                             </td>
-                            <td className="py-3.5 px-2">
-                              <span className="text-[10px] font-semibold uppercase text-slate-500">
-                                {entry.changefreq === "none" ? "n/a" : entry.changefreq}
-                              </span>
+                            <td className="py-2.5 px-2 font-mono text-[11px] text-slate-500">
+                              {entry.priority === "none" ? "—" : entry.priority} · {entry.changefreq === "none" ? "—" : entry.changefreq}
                             </td>
-                            <td className="py-3.5 px-2">
-                              <span className={`px-2 py-0.5 text-[9px] font-bold uppercase rounded ${
-                                entry.type === "standard" ? "bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300" :
-                                entry.type === "image" ? "bg-sky-100 text-sky-800 dark:bg-sky-950/60 dark:text-sky-300" :
-                                entry.type === "video" ? "bg-purple-100 text-purple-800 dark:bg-purple-950/60 dark:text-purple-300" :
-                                "bg-emerald-100 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300"
-                              }`}>
-                                {entry.type}
-                              </span>
+                            <td className="py-2.5 px-2">
+                              <div className="flex flex-wrap gap-1">
+                                <span
+                                  className={`px-1.5 py-0.5 rounded text-[9px] font-bold uppercase ${
+                                    entry.type === "standard"
+                                      ? "bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300"
+                                      : entry.type === "image"
+                                        ? "bg-sky-500/15 text-sky-700 dark:text-sky-300"
+                                        : entry.type === "video"
+                                          ? "bg-purple-500/15 text-purple-700 dark:text-purple-300"
+                                          : "bg-emerald-500/15 text-emerald-700 dark:text-emerald-300"
+                                  }`}
+                                >
+                                  {entry.type}
+                                </span>
+                                {entry.alternates && entry.alternates.length > 0 && (
+                                  <span className="px-1.5 py-0.5 rounded text-[9px] font-bold bg-amber-500/15 text-amber-700 dark:text-amber-300">
+                                    i18n ({entry.alternates.length})
+                                  </span>
+                                )}
+                              </div>
                             </td>
-                            <td className="py-3.5 px-4 text-right">
-                              <div className="flex justify-end gap-1.5">
+                            <td className="py-2.5 px-4 text-right">
+                              <div className="flex justify-end gap-1">
                                 <button
-                                  onClick={() => handleEditClick(entry)}
-                                  className="p-1 text-slate-400 hover:text-[#518231] dark:hover:text-emerald-400 rounded-md hover:bg-slate-100 dark:hover:bg-slate-800 transition-all"
-                                  title="Edit entry details"
+                                  type="button"
+                                  onClick={() => openEditModal(entry)}
+                                  title="Edit entry & extensions"
+                                  className="p-1.5 rounded-lg text-slate-400 hover:text-emerald-600 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer"
                                 >
                                   <Settings size={14} />
                                 </button>
                                 <button
-                                  onClick={() => handleDeleteEntry(entry.id)}
-                                  className="p-1 text-slate-400 hover:text-red-500 rounded-md hover:bg-slate-100 dark:hover:bg-slate-800 transition-all"
-                                  title="Remove entry"
+                                  type="button"
+                                  onClick={() => setUrls((prev) => prev.filter((u) => u.id !== entry.id))}
+                                  title="Delete entry"
+                                  className="p-1.5 rounded-lg text-slate-400 hover:text-red-500 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer"
                                 >
                                   <Trash2 size={14} />
                                 </button>
@@ -1052,8 +1105,8 @@ export function SitemapXmlGeneratorTool() {
                         ))
                       ) : (
                         <tr>
-                          <td colSpan={5} className="py-8 text-center text-slate-400 dark:text-slate-500">
-                            No sitemap URL entries found. Add paths or search something else.
+                          <td colSpan={5} className="py-8 text-center text-slate-400">
+                            No URLs found. Add a URL, apply a preset, or import an existing sitemap.
                           </td>
                         </tr>
                       )}
@@ -1061,115 +1114,153 @@ export function SitemapXmlGeneratorTool() {
                   </table>
                 </div>
 
-                {/* Pagination footer */}
-                {totalPages > 1 && (
-                  <div className="p-4 bg-slate-50 dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs text-slate-500">
-                    <div>
-                      Showing page <span className="font-semibold text-slate-800 dark:text-slate-200">{currentPage}</span> of <span className="font-semibold text-slate-800 dark:text-slate-200">{totalPages}</span> ({filteredUrls.length} total entries)
-                    </div>
-                    <div className="flex gap-1.5">
-                      <button
-                        onClick={() => setCurrentPage(prev => Math.max(1, prev - 1))}
-                        disabled={currentPage === 1}
-                        className="px-2.5 py-1.5 bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 rounded-md text-slate-600 dark:text-slate-300 disabled:opacity-40 disabled:hover:bg-white dark:disabled:hover:bg-slate-800 transition-all"
-                      >
-                        Prev
-                      </button>
-                      <button
-                        onClick={() => setCurrentPage(prev => Math.min(totalPages, prev + 1))}
-                        disabled={currentPage === totalPages}
-                        className="px-2.5 py-1.5 bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 rounded-md text-slate-600 dark:text-slate-300 disabled:opacity-40 disabled:hover:bg-white dark:disabled:hover:bg-slate-800 transition-all"
-                      >
-                        Next
-                      </button>
-                    </div>
+                {/* Pagination + Clear Footer */}
+                <div className="px-4 py-3 bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2 text-xs">
+                  <div className="flex items-center gap-2 text-slate-500">
+                    {totalPages > 1 ? (
+                      <>
+                        <span>
+                          Page <strong>{clampedPage}</strong>/{totalPages} ({filteredUrls.length.toLocaleString()} shown)
+                        </span>
+                        <button
+                          type="button"
+                          disabled={clampedPage <= 1}
+                          onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
+                          className="px-2 py-1 rounded border border-slate-200 dark:border-slate-700 disabled:opacity-40 cursor-pointer"
+                        >
+                          Prev
+                        </button>
+                        <button
+                          type="button"
+                          disabled={clampedPage >= totalPages}
+                          onClick={() => setCurrentPage((p) => Math.min(totalPages, p + 1))}
+                          className="px-2 py-1 rounded border border-slate-200 dark:border-slate-700 disabled:opacity-40 cursor-pointer"
+                        >
+                          Next
+                        </button>
+                      </>
+                    ) : (
+                      <span>{filteredUrls.length} URL entry{filteredUrls.length !== 1 ? "s" : ""}</span>
+                    )}
                   </div>
-                )}
-                
-                <div className="p-4 bg-slate-100/50 dark:bg-slate-950/30 border-t border-slate-100 dark:border-slate-800 flex justify-end">
+
                   <button
-                    onClick={handleClearAll}
+                    type="button"
                     disabled={urls.length === 0}
-                    className="px-3 py-1.5 text-xs font-semibold border border-red-200 text-red-600 hover:bg-red-50 dark:border-red-950/50 dark:text-red-400 dark:hover:bg-red-950/20 disabled:opacity-40 disabled:hover:bg-transparent rounded-lg transition-all flex items-center gap-1"
+                    onClick={handleClearEntries}
+                    className={`px-3 py-1.5 rounded-lg border text-xs font-bold flex items-center gap-1 disabled:opacity-40 cursor-pointer ${
+                      confirmClear
+                        ? "bg-red-600 border-red-600 text-white"
+                        : "border-red-200 dark:border-red-900 text-red-600 dark:text-red-400 hover:bg-red-50 dark:hover:bg-red-950/30"
+                    }`}
                   >
-                    <Trash2 size={12} /> Clear Entries
+                    <Trash2 size={12} /> {confirmClear ? "Confirm Clear All?" : "Clear All"}
                   </button>
                 </div>
               </div>
             </>
           ) : (
-            // Sitemap Index Mode
-            <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm p-6 space-y-6">
-              <div className="space-y-1">
-                <h3 className="text-sm font-bold text-slate-900 dark:text-white">Index Child Sitemaps</h3>
-                <p className="text-xs text-slate-400 dark:text-slate-500">Add the URLs pointing directly to your segmented child XML sitemaps.</p>
+            /* SITEMAP INDEX EDITOR (Now supports Edit + Add + Delete!) */
+            <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm p-5 space-y-5">
+              <div>
+                <h3 className="text-sm font-bold text-slate-900 dark:text-white">
+                  Child Sitemaps in Index ({indexUrls.length})
+                </h3>
+                <p className="text-xs text-slate-500 mt-0.5">
+                  Reference up to 50,000 child XML sitemaps (supports both <code>.xml</code> and <code>.xml.gz</code>).
+                </p>
               </div>
 
-              {/* Add Index Entry inline form */}
-              <form onSubmit={handleAddIndexEntry} className="grid grid-cols-1 md:grid-cols-3 gap-3 items-end">
-                <div className="space-y-1">
-                  <label className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">Sitemap Filename/Path</label>
+              <form onSubmit={handleSaveIndexEntry} className="grid grid-cols-1 sm:grid-cols-12 gap-2.5 items-end">
+                <div className="sm:col-span-6 space-y-1">
+                  <label className="text-[10px] font-bold text-slate-500 uppercase">Child Sitemap Path or URL</label>
                   <input
                     type="text"
                     required
                     value={idxLoc}
                     onChange={(e) => setIdxLoc(e.target.value)}
-                    placeholder="e.g. /sitemap-products.xml"
-                    className="w-full text-xs py-2 px-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-800 dark:text-white font-mono focus:outline-none focus:ring-2 focus:ring-[#518231] transition-all"
+                    placeholder="/sitemap-products.xml"
+                    className="w-full text-xs py-2 px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 font-mono outline-none focus:border-emerald-600"
                   />
                 </div>
-                <div className="space-y-1">
-                  <label className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">Last Modified Date</label>
+                <div className="sm:col-span-3 space-y-1">
+                  <label className="text-[10px] font-bold text-slate-500 uppercase">Last Modified</label>
                   <input
                     type="date"
                     value={idxLastmod}
                     onChange={(e) => setIdxLastmod(e.target.value)}
-                    className="w-full text-xs py-2 px-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-800 dark:text-white focus:outline-none focus:ring-2 focus:ring-[#518231] transition-all"
+                    className="w-full text-xs py-2 px-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 outline-none focus:border-emerald-600"
                   />
                 </div>
-                <button
-                  type="submit"
-                  className="w-full py-2 bg-[#518231] hover:bg-[#436e28] text-white text-xs font-semibold rounded-lg shadow-sm transition-all flex items-center justify-center gap-1"
-                >
-                  <Plus size={12} /> Add Sitemap Link
-                </button>
+                <div className="sm:col-span-3 flex gap-1.5">
+                  <button
+                    type="submit"
+                    className="flex-1 py-2 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold flex items-center justify-center gap-1 cursor-pointer"
+                  >
+                    <Plus size={13} /> {editingIndexId ? "Update" : "Add"}
+                  </button>
+                  {editingIndexId && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setEditingIndexId(null);
+                        setIdxLoc("");
+                      }}
+                      className="p-2 rounded-xl border border-slate-200 dark:border-slate-700 cursor-pointer"
+                    >
+                      <X size={14} />
+                    </button>
+                  )}
+                </div>
               </form>
 
-              {/* Index lists table */}
-              <div className="border border-slate-100 dark:border-slate-800 rounded-xl overflow-hidden">
+              <div className="border border-slate-200 dark:border-slate-800 rounded-xl overflow-x-auto">
                 <table className="w-full text-left border-collapse text-xs">
                   <thead>
-                    <tr className="bg-slate-50 dark:bg-slate-900/50 border-b border-slate-100 dark:border-slate-800 text-[10px] font-bold text-slate-400 uppercase tracking-wider">
-                      <th className="py-2.5 px-4">Segment URL</th>
-                      <th className="py-2.5 px-4">Last Modified</th>
-                      <th className="py-2.5 px-4 text-right">Delete</th>
+                    <tr className="bg-slate-50 dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800 text-[10px] font-bold text-slate-400 uppercase">
+                      <th className="py-2.5 px-4">Child Sitemap URL</th>
+                      <th className="py-2.5 px-3">LastMod</th>
+                      <th className="py-2.5 px-4 text-right">Actions</th>
                     </tr>
                   </thead>
-                  <tbody className="divide-y divide-slate-100 dark:divide-slate-800 text-slate-700 dark:text-slate-300 font-mono">
+                  <tbody className="divide-y divide-slate-100 dark:divide-slate-800 font-mono">
                     {indexUrls.length > 0 ? (
-                      indexUrls.map(item => (
-                        <tr key={item.id} className="hover:bg-slate-50/50 dark:hover:bg-slate-800/20 transition-colors">
-                          <td className="py-3 px-4 truncate max-w-[200px] font-medium" title={item.loc}>
-                            {buildFullUrl(item.loc, hostUrl)}
+                      indexUrls.map((item) => (
+                        <tr key={item.id} className="hover:bg-slate-50/60 dark:hover:bg-slate-800/20">
+                          <td className="py-2.5 px-4 truncate max-w-[260px]" title={buildAbsoluteSitemapUrl(item.loc, hostUrl)}>
+                            {buildAbsoluteSitemapUrl(item.loc, hostUrl)}
                           </td>
-                          <td className="py-3 px-4 text-slate-500">
-                            {item.lastmod || "n/a"}
-                          </td>
-                          <td className="py-3 px-4 text-right">
-                            <button
-                              type="button"
-                              onClick={() => handleDeleteIndexEntry(item.id)}
-                              className="p-1 text-slate-400 hover:text-red-500 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-md transition-all"
-                            >
-                              <Trash2 size={13} />
-                            </button>
+                          <td className="py-2.5 px-3 text-slate-500">{item.lastmod || "—"}</td>
+                          <td className="py-2.5 px-4 text-right">
+                            <div className="flex justify-end gap-1">
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  setEditingIndexId(item.id);
+                                  setIdxLoc(item.loc);
+                                  setIdxLastmod(item.lastmod || todayIsoDate());
+                                }}
+                                title="Edit child sitemap"
+                                className="p-1 text-slate-400 hover:text-emerald-600 cursor-pointer"
+                              >
+                                <Settings size={13} />
+                              </button>
+                              <button
+                                type="button"
+                                onClick={() => setIndexUrls((prev) => prev.filter((x) => x.id !== item.id))}
+                                title="Delete child sitemap"
+                                className="p-1 text-slate-400 hover:text-red-500 cursor-pointer"
+                              >
+                                <Trash2 size={13} />
+                              </button>
+                            </div>
                           </td>
                         </tr>
                       ))
                     ) : (
                       <tr>
-                        <td colSpan={3} className="py-8 text-center text-slate-400 dark:text-slate-500 font-sans">
-                          Sitemap Index is empty. Add child sitemaps above.
+                        <td colSpan={3} className="py-6 text-center text-slate-400 font-sans">
+                          No child sitemaps yet. Add one above.
                         </td>
                       </tr>
                     )}
@@ -1178,440 +1269,549 @@ export function SitemapXmlGeneratorTool() {
               </div>
             </div>
           )}
-
         </div>
 
-        {/* Right Side: Real-time XML Previewer & Code Auditing */}
-        <div className="lg:col-span-5 space-y-6">
-          
-          {/* Real-time Code Editor box */}
-          <div className="bg-slate-900 rounded-2xl overflow-hidden border border-slate-800 shadow-xl flex flex-col h-[520px]">
-            <div className="px-5 py-4 bg-slate-800/80 border-b border-slate-800 flex flex-wrap gap-4 items-center justify-between shrink-0">
-              <div className="flex items-center gap-2">
-                <Code className="text-[#518231]" size={16} />
-                <span className="text-xs font-bold text-slate-200">XML Document Output</span>
+        {/* RIGHT COLUMN (5, STICKY): 4-TAB CODE OUTPUT & REAL PROTOCOL VALIDATOR */}
+        <div className="lg:col-span-5 lg:sticky lg:top-6 space-y-5">
+          {/* Code Preview & Multi-Format Export Box */}
+          <div className="bg-slate-950 rounded-2xl overflow-hidden border border-slate-800 shadow-xl flex flex-col">
+            <div className="px-4 py-3 bg-slate-900 border-b border-slate-800 flex flex-wrap items-center justify-between gap-2">
+              <div className="flex items-center gap-1">
+                {(
+                  [
+                    ["xml", "XML"],
+                    ["nextjs", "Next.js TS"],
+                    ["robots", "robots.txt"],
+                    ["csv", "CSV"],
+                  ] as const
+                ).map(([tId, lbl]) => (
+                  <button
+                    key={tId}
+                    type="button"
+                    onClick={() => setExportTab(tId)}
+                    className={`px-2.5 py-1 rounded-lg text-[11px] font-bold transition-colors cursor-pointer ${
+                      exportTab === tId
+                        ? "bg-emerald-600 text-white"
+                        : "text-slate-400 hover:text-white hover:bg-slate-800"
+                    }`}
+                  >
+                    {lbl}
+                  </button>
+                ))}
               </div>
 
-              {/* Formatting Selector */}
-              <div className="flex gap-1.5 bg-slate-950/60 p-0.5 rounded-lg border border-slate-800">
-                <button
-                  onClick={() => handleFormatChange("beautify")}
-                  className={`px-2.5 py-1 rounded text-[10px] font-bold uppercase transition-all ${
-                    format === "beautify" ? "bg-slate-800 text-[#518231]" : "text-slate-400 hover:text-slate-200"
-                  }`}
-                >
-                  Beautified
-                </button>
-                <button
-                  onClick={() => handleFormatChange("minify")}
-                  className={`px-2.5 py-1 rounded text-[10px] font-bold uppercase transition-all ${
-                    format === "minify" ? "bg-slate-800 text-[#518231]" : "text-slate-400 hover:text-slate-200"
-                  }`}
-                >
-                  Minified
-                </button>
-              </div>
-            </div>
-
-            {/* XML code container */}
-            <div className="p-4 bg-slate-950 font-mono text-xs text-green-400 overflow-auto flex-1 custom-scrollbar leading-relaxed">
-              <pre className="whitespace-pre"><code>{generatedXml}</code></pre>
-            </div>
-
-            {/* Preview action buttons */}
-            <div className="px-5 py-4 bg-slate-900 border-t border-slate-800 flex gap-2 shrink-0 justify-end">
-              <button
-                onClick={handleCopy}
-                className="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-white text-xs font-bold rounded-lg border border-slate-700 transition-all flex items-center gap-1.5"
-              >
-                <Copy size={13} /> Copy XML
-              </button>
-              
-              <button
-                onClick={handleDownload}
-                className="px-4 py-2 bg-[#518231] hover:bg-[#436e28] text-white text-xs font-bold rounded-lg shadow-md transition-all flex items-center gap-1.5"
-              >
-                <Download size={13} /> Download File
-              </button>
-
-              {mode === "standard" && (
-                <button
-                  onClick={handleDownloadZip}
-                  className="px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold rounded-lg shadow-md transition-all flex items-center gap-1.5"
-                  title="Generate multi-part zip if URLs exceed 45k"
-                >
-                  <Archive size={13} /> Download ZIP
-                </button>
+              {exportTab === "xml" && (
+                <div className="flex gap-1 bg-slate-950 p-0.5 rounded-lg border border-slate-800">
+                  <button
+                    type="button"
+                    onClick={() => setFormat("beautify")}
+                    className={`px-2 py-0.5 rounded text-[10px] font-bold uppercase cursor-pointer ${
+                      format === "beautify" ? "bg-slate-800 text-emerald-400" : "text-slate-400"
+                    }`}
+                  >
+                    Beautify
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setFormat("minify")}
+                    className={`px-2 py-0.5 rounded text-[10px] font-bold uppercase cursor-pointer ${
+                      format === "minify" ? "bg-slate-800 text-emerald-400" : "text-slate-400"
+                    }`}
+                  >
+                    Minify
+                  </button>
+                </div>
               )}
             </div>
+
+            <div className="p-4 bg-slate-950 font-mono text-[11px] text-emerald-300 overflow-auto h-[360px] leading-relaxed select-text">
+              <pre className="whitespace-pre">
+                <code>{displayedOutput}</code>
+              </pre>
+            </div>
+
+            {/* Export Action Bar (.xml, .xml.gz, 45k .zip, Copy) */}
+            <div className="px-4 py-3 bg-slate-900 border-t border-slate-800 flex flex-wrap items-center justify-between gap-2">
+              <span className="text-[11px] font-mono text-slate-400 flex items-center gap-1">
+                <Code size={12} className="text-emerald-400" />
+                {(auditReport.byteSize / 1024).toFixed(2)} KB
+              </span>
+
+              <div className="flex flex-wrap gap-1.5">
+                <button
+                  type="button"
+                  onClick={handleCopy}
+                  className="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white text-xs font-bold flex items-center gap-1 cursor-pointer"
+                >
+                  {copied ? <Check size={12} className="text-emerald-400" /> : <Copy size={12} />}
+                  {copied ? "Copied!" : "Copy"}
+                </button>
+                <button
+                  type="button"
+                  onClick={handleDownloadPrimary}
+                  className="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold flex items-center gap-1 cursor-pointer"
+                >
+                  <Download size={12} /> {exportTab === "xml" ? ".xml" : exportTab === "nextjs" ? ".ts" : exportTab === "robots" ? ".txt" : ".csv"}
+                </button>
+                {exportTab === "xml" && (
+                  <>
+                    <button
+                      type="button"
+                      onClick={handleDownloadGzip}
+                      title="Download Gzip-compressed .xml.gz (native browser CompressionStream)"
+                      className="px-2.5 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-500 text-white text-xs font-bold flex items-center gap-1 cursor-pointer"
+                    >
+                      <FileArchive size={12} /> .xml.gz
+                    </button>
+                    <button
+                      type="button"
+                      onClick={handleDownloadZip}
+                      title="Download complete ZIP (auto-splits >45,000 URLs into child sitemaps + sitemap-index.xml)"
+                      className="px-2.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold flex items-center gap-1 cursor-pointer"
+                    >
+                      <Archive size={12} /> ZIP
+                    </button>
+                  </>
+                )}
+              </div>
+            </div>
           </div>
 
-          {/* Validation Auditor board */}
-          <div className="bg-white dark:bg-slate-900 p-6 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
-            <h3 className="text-sm font-bold text-slate-900 dark:text-white flex items-center gap-2">
-              <AlertTriangle size={16} className="text-amber-500" /> Validation & Compatibility Audit
-            </h3>
-            
-            <div className="space-y-3 max-h-[220px] overflow-y-auto pr-2 custom-scrollbar">
-              {/* Warnings listing */}
-              {statsAndValidation.warnings.map((warn, i) => (
-                <div key={i} className="flex gap-2 p-3 bg-amber-50 dark:bg-amber-950/20 rounded-xl border border-amber-100 dark:border-amber-900/30 text-xs text-amber-800 dark:text-amber-300">
-                  <AlertTriangle size={14} className="shrink-0 mt-0.5" />
-                  <div>{warn}</div>
-                </div>
-              ))}
+          {/* Sitemaps 0.9 Protocol & SEO Validator Dashboard */}
+          <div className="bg-white dark:bg-slate-900 p-5 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm space-y-3.5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h3 className="text-sm font-bold text-slate-900 dark:text-white flex items-center gap-1.5">
+                {auditReport.errorCount > 0 ? (
+                  <AlertCircle size={16} className="text-red-500" />
+                ) : auditReport.warningCount > 0 ? (
+                  <AlertTriangle size={16} className="text-amber-500" />
+                ) : (
+                  <CheckCircle2 size={16} className="text-emerald-500" />
+                )}
+                Sitemaps 0.9 Protocol Audit
+              </h3>
+              <div className="flex gap-1.5 text-[10px] font-bold">
+                {auditReport.errorCount > 0 && (
+                  <span className="px-2 py-0.5 rounded-full bg-red-500/15 text-red-600 dark:text-red-400">
+                    {auditReport.errorCount} Error{auditReport.errorCount > 1 ? "s" : ""}
+                  </span>
+                )}
+                {auditReport.warningCount > 0 && (
+                  <span className="px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-700 dark:text-amber-400">
+                    {auditReport.warningCount} Warn
+                  </span>
+                )}
+                {auditReport.errorCount === 0 && auditReport.warningCount === 0 && (
+                  <span className="px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-400">
+                    Valid XML
+                  </span>
+                )}
+              </div>
+            </div>
 
-              {/* Success metrics listing */}
-              {statsAndValidation.successes.map((succ, i) => (
-                <div key={i} className="flex gap-2 p-3 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border border-emerald-100 dark:border-emerald-900/30 text-xs text-emerald-800 dark:text-emerald-300">
-                  <CheckCircle size={14} className="shrink-0 mt-0.5" />
-                  <div>{succ}</div>
+            {/* Active XML Namespaces */}
+            <div className="flex flex-wrap gap-1.5">
+              {auditReport.namespacesUsed.map((ns) => (
+                <span
+                  key={ns}
+                  className="text-[10px] font-mono font-bold px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300"
+                >
+                  xmlns:{ns}
+                </span>
+              ))}
+            </div>
+
+            <div className="space-y-2 max-h-[260px] overflow-y-auto pr-1">
+              {auditReport.issues.map((item) => (
+                <div
+                  key={item.id}
+                  className={`p-2.5 rounded-xl border text-xs flex items-start gap-2 ${
+                    item.severity === "error"
+                      ? "bg-red-50/70 dark:bg-red-950/20 border-red-200 dark:border-red-900/50 text-red-800 dark:text-red-300"
+                      : item.severity === "warn"
+                        ? "bg-amber-50/70 dark:bg-amber-950/20 border-amber-200 dark:border-amber-900/50 text-amber-800 dark:text-amber-300"
+                        : "bg-emerald-50/60 dark:bg-emerald-950/20 border-emerald-200 dark:border-emerald-900/50 text-emerald-800 dark:text-emerald-300"
+                  }`}
+                >
+                  {item.severity === "error" ? (
+                    <AlertCircle size={14} className="shrink-0 mt-0.5" />
+                  ) : item.severity === "warn" ? (
+                    <AlertTriangle size={14} className="shrink-0 mt-0.5" />
+                  ) : (
+                    <CheckCircle2 size={14} className="shrink-0 mt-0.5" />
+                  )}
+                  <span className="flex-1">{item.message}</span>
+                  {item.badge && (
+                    <span className="text-[10px] font-mono px-1.5 py-0.5 rounded bg-black/5 dark:bg-white/10 shrink-0">
+                      {item.badge}
+                    </span>
+                  )}
                 </div>
               ))}
             </div>
 
-            {/* Byte sizes info */}
-            <div className="pt-2 border-t border-slate-100 dark:border-slate-800 grid grid-cols-2 gap-4 text-xs">
-              <div>
-                <span className="text-slate-400 block">Total URL Entries</span>
-                <span className="font-bold text-slate-800 dark:text-slate-200 font-mono">
-                  {mode === "standard" ? urls.length.toLocaleString() : indexUrls.length.toLocaleString()}
-                </span>
+            {/* Quota Utilization Bar */}
+            <div className="pt-2 border-t border-slate-100 dark:border-slate-800 space-y-1 text-[11px]">
+              <div className="flex justify-between text-slate-500 font-mono">
+                <span>URL Limit: {auditReport.urlCount.toLocaleString()} / {MAX_URLS_PER_SITEMAP.toLocaleString()}</span>
+                <span>Size: {(auditReport.byteSize / 1024).toFixed(2)} KB / 50 MB</span>
               </div>
-              <div>
-                <span className="text-slate-400 block">XML File Size</span>
-                <span className="font-bold text-slate-800 dark:text-slate-200 font-mono">
-                  {(statsAndValidation.size / 1024).toFixed(2)} KB
-                </span>
+              <div className="w-full h-1.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+                <div
+                  className={`h-full rounded-full ${
+                    auditReport.urlCount > MAX_URLS_PER_SITEMAP ? "bg-red-500" : "bg-emerald-500"
+                  }`}
+                  style={{ width: `${Math.min(100, Math.max(2, (auditReport.urlCount / MAX_URLS_PER_SITEMAP) * 100))}%` }}
+                />
               </div>
             </div>
           </div>
-
         </div>
-
       </div>
 
-      {/* --- ADD / EDIT SINGLE URL ENTRY SLIDE-OVER/MODAL --- */}
+      {/* ADD / EDIT URL ENTRY MODAL (Cleanly reset per entry + Hreflang + Full Video/News/Image!) */}
       {showAddModal && (
-        <div className="fixed inset-0 z-50 bg-slate-950/65 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-white dark:bg-slate-900 w-full max-w-xl rounded-2xl shadow-2xl border border-slate-200 dark:border-slate-800 overflow-hidden animate-in fade-in zoom-in-95 duration-150">
-            <div className="px-6 py-4 bg-slate-50 dark:bg-slate-900/60 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
+        <div className="fixed inset-0 z-50 bg-slate-950/70 flex items-center justify-center p-4 overflow-y-auto">
+          <div className="bg-white dark:bg-slate-900 w-full max-w-2xl rounded-2xl shadow-2xl border border-slate-200 dark:border-slate-800 overflow-hidden my-auto">
+            <div className="px-5 py-3.5 bg-slate-50 dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
               <h4 className="text-sm font-bold text-slate-900 dark:text-white">
-                {editingEntryId ? "Modify Sitemap URL Entry" : "Add Canonical URL Path"}
+                {editingEntryId ? "Edit Sitemap URL Entry" : "Add Canonical URL Entry"}
               </h4>
               <button
+                type="button"
                 onClick={() => setShowAddModal(false)}
-                className="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 text-xs font-bold"
+                className="text-slate-400 hover:text-slate-700 dark:hover:text-white cursor-pointer"
               >
-                Close
+                <X size={18} />
               </button>
             </div>
 
-            <form onSubmit={handleSaveEntry} className="p-6 space-y-4">
-              
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div className="space-y-1">
-                  <label className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">URL Path / Route</label>
+            <form onSubmit={handleSaveEntry} className="p-5 space-y-4 max-h-[82vh] overflow-y-auto">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <label className="text-[11px] font-bold text-slate-500 uppercase block mb-1">URL Path or Full URL *</label>
                   <input
                     type="text"
                     required
                     value={formLoc}
                     onChange={(e) => setFormLoc(e.target.value)}
-                    placeholder="e.g. /blog/seo-guide"
-                    className="w-full text-xs py-2 px-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-800 dark:text-white font-mono focus:outline-none focus:ring-2 focus:ring-[#518231] transition-all"
+                    placeholder="/blog/technical-seo-guide"
+                    className="w-full text-xs py-2 px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 font-mono outline-none focus:border-emerald-600"
                   />
                 </div>
-                <div className="space-y-1">
-                  <label className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">Last Modified Date</label>
+                <div>
+                  <label className="text-[11px] font-bold text-slate-500 uppercase block mb-1">Last Modified (W3C Date)</label>
                   <input
-                    type="date"
+                    type="text"
                     value={formLastmod}
                     onChange={(e) => setFormLastmod(e.target.value)}
-                    className="w-full text-xs py-2 px-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-800 dark:text-white focus:outline-none focus:ring-2 focus:ring-[#518231] transition-all"
+                    placeholder="2026-12-13 or 2026-12-13T12:00:00Z"
+                    className="w-full text-xs py-2 px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 font-mono outline-none focus:border-emerald-600"
                   />
                 </div>
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                <div className="space-y-1">
-                  <label className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">Change Freq</label>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <div>
+                  <label className="text-[11px] font-bold text-slate-500 uppercase block mb-1">ChangeFreq (Optional)</label>
                   <select
                     value={formChangefreq}
-                    onChange={(e) => setFormChangefreq(e.target.value as any)}
-                    className="w-full text-xs py-2 px-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-800 dark:text-white focus:outline-none focus:ring-2 focus:ring-[#518231] transition-all"
+                    onChange={(e) => setFormChangefreq(e.target.value as ChangeFreq)}
+                    className="w-full text-xs py-2 px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950"
                   >
-                    <option value="none">No Tag</option>
-                    <option value="always">Always</option>
-                    <option value="hourly">Hourly</option>
-                    <option value="daily">Daily</option>
-                    <option value="weekly">Weekly</option>
-                    <option value="monthly">Monthly</option>
-                    <option value="yearly">Yearly</option>
-                    <option value="never">Never</option>
+                    <option value="none">Omit Tag</option>
+                    <option value="always">always</option>
+                    <option value="hourly">hourly</option>
+                    <option value="daily">daily</option>
+                    <option value="weekly">weekly</option>
+                    <option value="monthly">monthly</option>
+                    <option value="yearly">yearly</option>
+                    <option value="never">never</option>
                   </select>
                 </div>
-
-                <div className="space-y-1">
-                  <label className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">Priority</label>
+                <div>
+                  <label className="text-[11px] font-bold text-slate-500 uppercase block mb-1">Priority (Optional)</label>
                   <select
                     value={formPriority}
-                    onChange={(e) => setFormPriority(e.target.value as any)}
-                    className="w-full text-xs py-2 px-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-800 dark:text-white focus:outline-none focus:ring-2 focus:ring-[#518231] transition-all"
+                    onChange={(e) => setFormPriority(e.target.value as PriorityVal)}
+                    className="w-full text-xs py-2 px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950"
                   >
-                    <option value="none">No Tag</option>
-                    <option value="1.0">1.0 (Highest)</option>
-                    <option value="0.9">0.9</option>
-                    <option value="0.8">0.8</option>
-                    <option value="0.7">0.7</option>
-                    <option value="0.6">0.6</option>
-                    <option value="0.5">0.5</option>
-                    <option value="0.4">0.4</option>
-                    <option value="0.3">0.3</option>
-                    <option value="0.2">0.2</option>
-                    <option value="0.1">0.1</option>
-                    <option value="0.0">0.0 (Lowest)</option>
+                    <option value="none">Omit Tag</option>
+                    {(["1.0", "0.9", "0.8", "0.7", "0.6", "0.5", "0.4", "0.3", "0.2", "0.1", "0.0"] as const).map((p) => (
+                      <option key={p} value={p}>{p}</option>
+                    ))}
                   </select>
                 </div>
-
-                <div className="space-y-1">
-                  <label className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">Sitemap Type</label>
+                <div>
+                  <label className="text-[11px] font-bold text-slate-500 uppercase block mb-1">Extension Schema</label>
                   <select
                     value={formType}
-                    onChange={(e) => setFormType(e.target.value as any)}
-                    className="w-full text-xs py-2 px-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-800 dark:text-white focus:outline-none focus:ring-2 focus:ring-[#518231] transition-all"
+                    onChange={(e) => setFormType(e.target.value as EntryType)}
+                    className="w-full text-xs py-2 px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950"
                   >
-                    <option value="standard">Standard</option>
-                    <option value="image">Google Image Extension</option>
-                    <option value="video">Google Video Extension</option>
-                    <option value="news">Google News Extension</option>
+                    <option value="standard">Standard URL</option>
+                    <option value="image">Google Image (1.1)</option>
+                    <option value="video">Google Video (1.1)</option>
+                    <option value="news">Google News (0.9)</option>
                   </select>
                 </div>
               </div>
 
-              {/* --- NESTED FORM FIELDS FOR TYPE EXTENSIONS --- */}
-              
-              {/* IMAGE EXTENSION FIELDS */}
+              {/* IMAGE EXTENSION */}
               {formType === "image" && (
-                <div className="p-4 bg-slate-50 dark:bg-slate-950 rounded-xl border border-slate-100 dark:border-slate-800 space-y-4">
-                  <div className="text-xs font-bold text-sky-600 flex items-center gap-1.5">
-                    <Layers size={14} /> Embedded Images List
+                <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 space-y-3">
+                  <div className="flex items-center justify-between">
+                    <span className="text-xs font-bold text-sky-600">Google Image 1.1 Attachments</span>
+                    <span className="text-[10px] text-slate-400">Only &lt;image:loc&gt; is required by Google</span>
                   </div>
-
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-2 items-end">
-                    <div className="md:col-span-2 space-y-1">
-                      <label className="text-[9px] font-bold text-slate-400 block">Image Source URL</label>
-                      <input
-                        type="text"
-                        placeholder="/images/hero.png"
-                        value={imgLoc}
-                        onChange={(e) => setImgLoc(e.target.value)}
-                        className="w-full text-[11px] py-1.5 px-2.5 rounded border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-800 dark:text-white font-mono focus:outline-none"
-                      />
-                    </div>
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                    <input
+                      type="text"
+                      value={imgLoc}
+                      onChange={(e) => setImgLoc(e.target.value)}
+                      placeholder="/images/product.webp *"
+                      className="sm:col-span-2 text-xs font-mono px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900"
+                    />
                     <button
                       type="button"
-                      onClick={handleAddImageToForm}
-                      className="w-full py-1.5 bg-sky-600 hover:bg-sky-700 text-white text-[11px] font-bold rounded"
+                      onClick={() => {
+                        if (!imgLoc.trim()) return;
+                        setFormImages((prev) => [
+                          ...prev,
+                          { loc: imgLoc.trim(), title: imgTitle.trim() || undefined, caption: imgCaption.trim() || undefined },
+                        ]);
+                        setImgLoc("");
+                        setImgTitle("");
+                        setImgCaption("");
+                      }}
+                      className="py-1.5 px-3 rounded-lg bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold cursor-pointer"
                     >
                       Attach Image
                     </button>
                   </div>
-
                   <div className="grid grid-cols-2 gap-2">
-                    <div className="space-y-1">
-                      <label className="text-[9px] font-bold text-slate-400 block">Image Title (Optional)</label>
-                      <input
-                        type="text"
-                        placeholder="Hero banner"
-                        value={imgTitle}
-                        onChange={(e) => setImgTitle(e.target.value)}
-                        className="w-full text-[11px] py-1 px-2 rounded border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-800 dark:text-white focus:outline-none"
-                      />
-                    </div>
-                    <div className="space-y-1">
-                      <label className="text-[9px] font-bold text-slate-400 block">Image Caption (Optional)</label>
-                      <input
-                        type="text"
-                        placeholder="Nexus Calculator Dashboard screen"
-                        value={imgCaption}
-                        onChange={(e) => setImgCaption(e.target.value)}
-                        className="w-full text-[11px] py-1 px-2 rounded border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-800 dark:text-white focus:outline-none"
-                      />
-                    </div>
+                    <input
+                      type="text"
+                      value={imgTitle}
+                      onChange={(e) => setImgTitle(e.target.value)}
+                      placeholder="Optional legacy title"
+                      className="text-xs px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900"
+                    />
+                    <input
+                      type="text"
+                      value={imgCaption}
+                      onChange={(e) => setImgCaption(e.target.value)}
+                      placeholder="Optional legacy caption"
+                      className="text-xs px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900"
+                    />
                   </div>
-
-                  {/* Attached images layout */}
                   {formImages.length > 0 && (
-                    <div className="space-y-1 pt-2">
-                      <div className="text-[10px] font-bold text-slate-400 uppercase">Attached Images ({formImages.length})</div>
-                      <div className="max-h-[110px] overflow-y-auto space-y-1 pr-1 custom-scrollbar">
-                        {formImages.map((img, i) => (
-                          <div key={i} className="flex items-center justify-between p-2 bg-white dark:bg-slate-900 border border-slate-200/50 dark:border-slate-800/80 rounded text-[10px] font-mono">
-                            <span className="truncate max-w-[280px]" title={img.loc}>{img.loc}</span>
-                            <button
-                              type="button"
-                              onClick={() => handleRemoveImageFromForm(i)}
-                              className="text-red-500 hover:text-red-700"
-                            >
-                              Remove
-                            </button>
-                          </div>
-                        ))}
-                      </div>
+                    <div className="space-y-1">
+                      {formImages.map((img, i) => (
+                        <div key={i} className="flex items-center justify-between p-2 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-[11px] font-mono">
+                          <span className="truncate pr-2">{img.loc}</span>
+                          <button
+                            type="button"
+                            onClick={() => setFormImages((prev) => prev.filter((_, idx) => idx !== i))}
+                            className="text-red-500 hover:underline font-sans font-bold cursor-pointer"
+                          >
+                            Remove
+                          </button>
+                        </div>
+                      ))}
                     </div>
                   )}
                 </div>
               )}
 
-              {/* VIDEO EXTENSION FIELDS */}
+              {/* VIDEO EXTENSION (Enforces Google Video 1.1: content_loc OR player_loc!) */}
               {formType === "video" && (
-                <div className="p-4 bg-slate-50 dark:bg-slate-950 rounded-xl border border-slate-100 dark:border-slate-800 space-y-3 text-xs">
-                  <div className="text-xs font-bold text-purple-600 flex items-center gap-1.5">
-                    <Layers size={14} /> Video Schema Parameters
+                <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 space-y-3">
+                  <div className="text-xs font-bold text-purple-600">
+                    Google Video 1.1 (Requires Thumbnail, Title, Description, AND Content OR Player URL)
                   </div>
-
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                    <div className="space-y-1">
-                      <label className="text-[9px] font-bold text-slate-400 block">Thumbnail URL *</label>
-                      <input
-                        type="text"
-                        required
-                        placeholder="/videos/poster-1.png"
-                        value={videoThumb}
-                        onChange={(e) => setVideoThumb(e.target.value)}
-                        className="w-full text-[11px] py-1.5 px-2.5 rounded border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-800 dark:text-white font-mono focus:outline-none"
-                      />
-                    </div>
-                    <div className="space-y-1">
-                      <label className="text-[9px] font-bold text-slate-400 block">Video Title *</label>
-                      <input
-                        type="text"
-                        required
-                        placeholder="How to use the calculator"
-                        value={videoTitle}
-                        onChange={(e) => setVideoTitle(e.target.value)}
-                        className="w-full text-[11px] py-1.5 px-2.5 rounded border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-800 dark:text-white focus:outline-none"
-                      />
-                    </div>
-                  </div>
-
-                  <div className="space-y-1">
-                    <label className="text-[9px] font-bold text-slate-400 block">Video Description *</label>
-                    <textarea
-                      rows={2}
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <input
+                      type="text"
                       required
-                      placeholder="Step by step tutorial showing how to use the scientific formulas"
-                      value={videoDesc}
-                      onChange={(e) => setVideoDesc(e.target.value)}
-                      className="w-full text-[11px] p-2 rounded border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-800 dark:text-white focus:outline-none"
+                      value={videoThumb}
+                      onChange={(e) => setVideoThumb(e.target.value)}
+                      placeholder="Thumbnail URL * (e.g. /media/thumb.jpg)"
+                      className="text-xs font-mono px-2.5 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900"
+                    />
+                    <input
+                      type="text"
+                      required
+                      value={videoTitle}
+                      onChange={(e) => setVideoTitle(e.target.value)}
+                      placeholder="Video Title *"
+                      className="text-xs px-2.5 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900"
                     />
                   </div>
-
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                    <div className="space-y-1">
-                      <label className="text-[9px] font-bold text-slate-400 block">Content Media URL (Optional)</label>
-                      <input
-                        type="text"
-                        placeholder="e.g. /media/video.mp4"
-                        value={videoContentUrl}
-                        onChange={(e) => setVideoContentUrl(e.target.value)}
-                        className="w-full text-[11px] py-1.5 px-2.5 rounded border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-800 dark:text-white font-mono focus:outline-none"
-                      />
-                    </div>
-                    <div className="space-y-1">
-                      <label className="text-[9px] font-bold text-slate-400 block">Player IFrame URL (Optional)</label>
-                      <input
-                        type="text"
-                        placeholder="e.g. https://youtube.com/embed/..."
-                        value={videoPlayerUrl}
-                        onChange={(e) => setVideoPlayerUrl(e.target.value)}
-                        className="w-full text-[11px] py-1.5 px-2.5 rounded border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-800 dark:text-white font-mono focus:outline-none"
-                      />
-                    </div>
+                  <textarea
+                    rows={2}
+                    required
+                    value={videoDesc}
+                    onChange={(e) => setVideoDesc(e.target.value)}
+                    placeholder="Video Description * (max 2,048 chars)"
+                    className="w-full text-xs p-2.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900"
+                  />
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <input
+                      type="text"
+                      value={videoContentUrl}
+                      onChange={(e) => setVideoContentUrl(e.target.value)}
+                      placeholder="Content URL (.mp4) — required if no Player URL"
+                      className="text-xs font-mono px-2.5 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900"
+                    />
+                    <input
+                      type="text"
+                      value={videoPlayerUrl}
+                      onChange={(e) => setVideoPlayerUrl(e.target.value)}
+                      placeholder="Player Embed URL — required if no Content URL"
+                      className="text-xs font-mono px-2.5 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900"
+                    />
+                  </div>
+                  <div className="grid grid-cols-2 gap-2.5">
+                    <input
+                      type="number"
+                      min={1}
+                      value={videoDuration}
+                      onChange={(e) => setVideoDuration(e.target.value)}
+                      placeholder="Duration in seconds (optional)"
+                      className="text-xs font-mono px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900"
+                    />
+                    <input
+                      type="date"
+                      value={videoPubDate}
+                      onChange={(e) => setVideoPubDate(e.target.value)}
+                      className="text-xs font-mono px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900"
+                    />
                   </div>
                 </div>
               )}
 
-              {/* NEWS EXTENSION FIELDS */}
+              {/* NEWS EXTENSION */}
               {formType === "news" && (
-                <div className="p-4 bg-slate-50 dark:bg-slate-950 rounded-xl border border-slate-100 dark:border-slate-800 space-y-3 text-xs">
-                  <div className="text-xs font-bold text-emerald-600 flex items-center gap-1.5">
-                    <Layers size={14} /> Google News Meta Parameters
+                <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 space-y-3">
+                  <div className="text-xs font-bold text-emerald-600">
+                    Google News 0.9 (Articles must be published within the last 48 hours)
                   </div>
-
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
-                    <div className="space-y-1 md:col-span-2">
-                      <label className="text-[9px] font-bold text-slate-400 block">Publication Name *</label>
-                      <input
-                        type="text"
-                        required
-                        placeholder="Nexus Calculator Daily"
-                        value={newsName}
-                        onChange={(e) => setNewsName(e.target.value)}
-                        className="w-full text-[11px] py-1.5 px-2.5 rounded border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-800 dark:text-white focus:outline-none"
-                      />
-                    </div>
-                    <div className="space-y-1">
-                      <label className="text-[9px] font-bold text-slate-400 block">Language Code (ISO) *</label>
-                      <input
-                        type="text"
-                        required
-                        placeholder="en"
-                        value={newsLang}
-                        onChange={(e) => setNewsLang(e.target.value)}
-                        className="w-full text-[11px] py-1.5 px-2.5 rounded border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-800 dark:text-white font-mono focus:outline-none"
-                      />
-                    </div>
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                    <input
+                      type="text"
+                      required
+                      value={newsName}
+                      onChange={(e) => setNewsName(e.target.value)}
+                      placeholder="Publication Name *"
+                      className="sm:col-span-2 text-xs px-2.5 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900"
+                    />
+                    <input
+                      type="text"
+                      required
+                      value={newsLang}
+                      onChange={(e) => setNewsLang(e.target.value)}
+                      placeholder="ISO Lang (en)"
+                      className="text-xs font-mono px-2.5 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900"
+                    />
                   </div>
-
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-3 items-end">
-                    <div className="space-y-1 md:col-span-2">
-                      <label className="text-[9px] font-bold text-slate-400 block">Article Title *</label>
-                      <input
-                        type="text"
-                        required
-                        placeholder="Nexus Calculator Launches new Sitemap Tool"
-                        value={newsTitle}
-                        onChange={(e) => setNewsTitle(e.target.value)}
-                        className="w-full text-[11px] py-1.5 px-2.5 rounded border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-800 dark:text-white focus:outline-none"
-                      />
-                    </div>
-                    <div className="space-y-1">
-                      <label className="text-[9px] font-bold text-slate-400 block">Publication Date *</label>
-                      <input
-                        type="date"
-                        required
-                        value={newsDate}
-                        onChange={(e) => setNewsDate(e.target.value)}
-                        className="w-full text-[11px] py-1.5 px-2.5 rounded border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-800 dark:text-white focus:outline-none"
-                      />
-                    </div>
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                    <input
+                      type="text"
+                      required
+                      value={newsTitle}
+                      onChange={(e) => setNewsTitle(e.target.value)}
+                      placeholder="News Article Headline *"
+                      className="sm:col-span-2 text-xs px-2.5 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900"
+                    />
+                    <input
+                      type="text"
+                      required
+                      value={newsDate}
+                      onChange={(e) => setNewsDate(e.target.value)}
+                      placeholder="YYYY-MM-DD or ISO-8601"
+                      className="text-xs font-mono px-2.5 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900"
+                    />
                   </div>
                 </div>
               )}
 
-              {/* Action buttons footer */}
-              <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex justify-end gap-2">
+              {/* INTERNATIONAL SEO: HREFLANG xhtml:link ALTERNATES */}
+              <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 space-y-2.5">
+                <div className="flex items-center justify-between">
+                  <span className="text-xs font-bold text-amber-600 dark:text-amber-400 flex items-center gap-1.5">
+                    <Languages size={14} /> Hreflang Alternates (xhtml:link — Optional)
+                  </span>
+                  <span className="text-[10px] text-slate-400">Auto-adds xmlns:xhtml</span>
+                </div>
+                <div className="grid grid-cols-1 sm:grid-cols-12 gap-2">
+                  <input
+                    type="text"
+                    value={altLang}
+                    onChange={(e) => setAltLang(e.target.value)}
+                    placeholder="en / es / x-default"
+                    className="sm:col-span-3 text-xs font-mono px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900"
+                  />
+                  <input
+                    type="text"
+                    value={altHref}
+                    onChange={(e) => setAltHref(e.target.value)}
+                    placeholder="/es/guia-seo or https://..."
+                    className="sm:col-span-6 text-xs font-mono px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900"
+                  />
+                  <button
+                    type="button"
+                    onClick={() => {
+                      if (!altLang.trim() || !altHref.trim()) return;
+                      setFormAlternates((prev) => [...prev, { hreflang: altLang.trim(), href: altHref.trim() }]);
+                      setAltLang("");
+                      setAltHref("");
+                    }}
+                    className="sm:col-span-3 py-1.5 px-2.5 rounded-lg bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold cursor-pointer"
+                  >
+                    Add Lang
+                  </button>
+                </div>
+                {formAlternates.length > 0 && (
+                  <div className="flex flex-wrap gap-1.5">
+                    {formAlternates.map((alt, i) => (
+                      <span
+                        key={i}
+                        className="inline-flex items-center gap-1.5 px-2 py-1 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-[11px] font-mono"
+                      >
+                        <strong>{alt.hreflang}</strong> &rarr; {alt.href}
+                        <button
+                          type="button"
+                          onClick={() => setFormAlternates((prev) => prev.filter((_, idx) => idx !== i))}
+                          className="text-red-500 cursor-pointer"
+                        >
+                          <X size={11} />
+                        </button>
+                      </span>
+                    ))}
+                  </div>
+                )}
+              </div>
+
+              <div className="pt-2 border-t border-slate-100 dark:border-slate-800 flex justify-end gap-2">
                 <button
                   type="button"
                   onClick={() => setShowAddModal(false)}
-                  className="px-4 py-2 border border-slate-200 dark:border-slate-700 text-slate-500 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg text-xs font-semibold transition-all"
+                  className="px-4 py-2 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-semibold cursor-pointer"
                 >
                   Cancel
                 </button>
                 <button
                   type="submit"
-                  className="px-4 py-2 bg-[#518231] hover:bg-[#436e28] text-white rounded-lg text-xs font-semibold shadow-sm transition-all"
+                  className="px-5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold cursor-pointer"
                 >
-                  {editingEntryId ? "Apply Changes" : "Create Entry"}
+                  {editingEntryId ? "Save Changes" : "Add URL"}
                 </button>
               </div>
-
             </form>
           </div>
         </div>
       )}
-
     </div>
   );
 }

@@ -9,6 +9,7 @@ import { POST as ipLookupPost } from './api/tools/ip-lookup/route';
 import { POST as mimeTypeCheckerPost } from './api/tools/mime-type-checker/route';
 import { POST as responsiveAuditPost } from './api/tools/responsive-audit/route';
 import { POST as twitterCardInspectPost } from './api/tools/twitter-card-inspect/route';
+import { POST as sitemapInspectPost } from './api/tools/sitemap-inspect/route';
 import { POST as redirectCheckerPost } from './api/tools/redirect-checker/route';
 import { POST as websiteScreenshotPost } from './api/tools/website-screenshot/route';
 import { POST as aiImageGeneratorPost } from './api/tools/ai-image-generator/route';
@@ -488,6 +489,7 @@ async function handleApi(request: Request, env: Env, pathname: string): Promise<
     if (pathname === '/api/tools/mime-type-checker' && request.method === 'POST') return withCors(await mimeTypeCheckerPost(nextReq, env));
     if (pathname === '/api/tools/responsive-audit' && request.method === 'POST') return withCors(await responsiveAuditPost(nextReq, env));
     if (pathname === '/api/tools/twitter-card-inspect' && request.method === 'POST') return withCors(await twitterCardInspectPost(nextReq, env));
+    if (pathname === '/api/tools/sitemap-inspect' && request.method === 'POST') return withCors(await sitemapInspectPost(nextReq, env));
     if (pathname === '/api/tools/redirect-checker' && request.method === 'POST') return withCors(await redirectCheckerPost(nextReq));
     if (pathname === '/api/tools/website-screenshot' && request.method === 'POST') return withCors(await websiteScreenshotPost(nextReq));
     if (pathname === '/api/tools/ai-image-generator' && request.method === 'POST') return withCors(await aiImageGeneratorPost(nextReq));

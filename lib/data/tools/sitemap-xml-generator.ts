@@ -221,14 +221,13 @@ If your website serves multiple languages, you can map translations directly in 
 `,
 
   features: [
-    "Supports Standard, Image, Video, and News XML schema standards",
-    "Generates sitemap index structures for partitioning large website catalogs",
-    "Pre-populated presets for Next.js App Router, Pages Router, Blogs, E-Commerce, and SaaS",
-    "Real-time validation engine flagging duplicate paths, syntax errors, and missing homepages",
-    "Interactive code editor with formatted, beautified, or minified output options",
-    "Estimates dynamic XML file size and monitors maximum URL limits (50,000 URLs / 50MB)",
-    "Export files directly via download, copy to clipboard, or packaged ZIP formats",
-    "Robots.txt integration guide with search engine compatibility audit dashboards"
+    "Live Cloudflare Edge Sitemap.xml & robots.txt Validator: crawl any live sitemap, check HTTP 200 & Content-Type, catch unescaped XML ampersands, and load URLs into the editor",
+    "Supports Sitemaps 0.9 <urlset>, <sitemapindex>, Google Image 1.1, Google Video 1.1, Google News 0.9, and International SEO Hreflang (xhtml:link) extensions",
+    "Strict XML 1.0 entity escaping (&, <, >, \", ') across all URLs and extension text in Beautified and Minified output",
+    "4 production code exports: XML (.xml / .xml.gz Gzip / 45k-URL partitioned .zip), Next.js App Router app/sitemap.ts, robots.txt integration snippet, and CSV inventory",
+    "Universal importer parsing pasted or uploaded sitemap.xml files, CSV spreadsheets, and newline URL lists with 1-click Deduplicate, Strip ?Params, and Trailing-Slash hygiene tools",
+    "Real-time Sitemaps 0.9 protocol auditor verifying HTTPS, 50,000 URL & 50 MB UTF-8 byte caps, 2,048-char URL limits, W3C <lastmod> dates, Video media tags, and the 48-hour Google News window",
+    "4 ready-to-customize presets covering Next.js App Router, E-Commerce + Images, Multilingual Hreflang, and Video & News Media"
   ],
 
   useCases: [
