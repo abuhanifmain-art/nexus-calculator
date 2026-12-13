@@ -1,8 +1,8 @@
 ---
 title: "Calculadora de Propinas"
-metaTitle: "Calculadora de Propinas: Dividir Cuenta e Impuestos"
-description: "Calcule el porcentaje exacto de propina antes o después de impuestos, aplique descuentos y divida la cuenta de restaurante entre varios comensales al instante."
-metaDescription: "Calcule propinas en restaurantes, separe el subtotal sin impuestos, aplique descuentos y divida la cuenta entre amigos con las costumbres de cada país."
+metaTitle: "Calculadora de Propinas — Impuestos y División por Persona"
+description: "Calcule propinas antes o después de impuestos, divida cuentas iguales o por consumo individual, aplique descuentos y redondee al instante."
+metaDescription: "Calcule propinas antes o después de impuestos (10%, 15%, 20%), divida cuentas iguales o por consumo individual y exporte el resumen al instante."
 metaKeywords: "calculadora de propinas, dividir cuenta restaurante, calcular propina antes o despues de impuestos, porcentaje de propina por pais, propina en espana mexico estados unidos"
 faqs:
   - question: "¿La propina debe calcularse sobre el subtotal antes de impuestos o sobre el total final con IVA?"

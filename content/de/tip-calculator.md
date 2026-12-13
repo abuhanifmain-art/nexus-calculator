@@ -1,8 +1,8 @@
 ---
 title: "Trinkgeldrechner"
-metaTitle: "Trinkgeldrechner: Trinkgeld & Rechnung fair aufteilen"
-description: "Berechnen Sie das passende Trinkgeld inklusive Rabatten, Servicegebühren und Steuern und teilen Sie Gruppenrechnungen sofort fair pro Person auf."
-metaDescription: "Trinkgeldrechner für Restaurant, Lieferdienst und Urlaub: Trinkgeld in Prozent, Rechnung auf Gruppen aufteilen und Länderregeln weltweit vergleichen."
+metaTitle: "Trinkgeldrechner — Netto, Servicegebühr & Fair Teilen"
+description: "Berechnen Sie Netto- oder Brutto-Trinkgeld, teilen Sie Rechnungen gleichmäßig oder fair nach Verzehr auf und runden Sie sauber auf."
+metaDescription: "Kostenloser Trinkgeldrechner & Rechnungsteiler: 10%, 15%, 20% Trinkgeld, faire Aufteilung nach Einzelbestellung, Rabatte & Länderregeln."
 metaKeywords: "Trinkgeldrechner, Trinkgeld berechnen, Rechnung aufteilen, Trinkgeld Deutschland, Trinkgeld USA Steuer, Servicegebühr Restaurant, Gruppenrechnung teilen, Trinkgeld Knigge"
 faqs:
   - question: "Wie viel Prozent Trinkgeld sind in Deutschland, Österreich und der Schweiz üblich?"

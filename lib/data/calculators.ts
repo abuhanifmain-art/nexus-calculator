@@ -3070,46 +3070,51 @@ Lenders use specific criteria to determine the maximum loan they will offer you.
     },
     title: "Tip Calculator",
     category: "Financial",
-    description: "Calculate standard tips, service charges, discounts, sales taxes, and split restaurant bills instantly across multiple currencies and international customs.",
+    description: "Calculate pre-tax or post-tax tips (15%, 18%, 20%), split bills evenly or unevenly by item, apply coupons & service charges, and round cleanly.",
     meta: {
-      title: "Tip Calculator – Calculate Tips & Split Bills Instantly",
-      description: "Calculate tip percentages, split bills with up to 100 people, apply tax, discounts, service charges, and review worldwide tipping customs with our free online calculator.",
-      keywords: "tip calculator, bill splitter, split bill, restaurant tip, gratuity calculator, calculate tip, tip splitting, international tipping, dining calculator",
-      lastUpdated: "2026-07-19"
+      title: "Tip Calculator & Bill Splitter — Pre-Tax, Uneven & Split",
+      description: "Free Tip Calculator & Fair Bill Splitter: calculate pre-tax or post-tax tips (15%, 18%, 20%), split uneven group checks by item, add discounts & round up.",
+      keywords: "tip calculator, bill splitter, uneven bill splitter, pre tax tip calculator, restaurant tip calculator, split check by item, gratuity calculator",
+      lastUpdated: "2026-12-13"
     },
     translations: {
       es: {
         title: "Calculadora de Propinas",
-        description: "Calcule propinas estándar, cargos por servicio, descuentos, impuestos y divida cuentas de restaurante al instante.",
+        description: "Calcule propinas antes o después de impuestos, divida cuentas iguales o por consumo individual, aplique descuentos y redondee al instante.",
         meta: {
-          title: "Calculadora de Propinas – Calcule Propinas y Divida la Cuenta al Instante",
-          description: "Calcule porcentajes de propina, divida la cuenta entre amigos, aplique impuestos o descuentos y consulte las costumbres internacionales de propinas con nuestra calculadora gratuita.",
-          keywords: "calculadora de propinas, dividir cuenta restaurante, calcular propina, porcentaje propina, calculadora restaurante",
-          lastUpdated: "2026-07-19"
+          title: "Calculadora de Propinas — Impuestos y División por Persona",
+          description: "Calcule propinas antes o después de impuestos (10%, 15%, 20%), divida cuentas iguales o por consumo individual y exporte el resumen al instante.",
+          keywords: "calculadora de propinas, dividir cuenta restaurante, propina antes de impuestos, dividir cuenta por persona, porcentaje propina",
+          lastUpdated: "2026-12-13"
         }
       },
       fr: {
         title: "Calculateur de Pourboire",
-        description: "Calculez les pourboires, frais de service, remises, taxes et partagez l'addition de restaurant instantanément.",
+        description: "Calculez le pourboire hors taxes ou TTC, partagez l'addition à parts égales ou par consommation individuelle, avec arrondi exact.",
         meta: {
-          title: "Calculateur de Pourboire – Calculez le Pourboire et Partagez l'Addition",
-          description: "Calculez facilement le pourcentage de pourboire, divisez l'addition entre plusieurs personnes et appliquez les taxes ou réductions avec notre calculateur gratuit.",
-          keywords: "calculateur de pourboire, partager addition restaurant, calculer pourboire, pourcentage pourboire",
-          lastUpdated: "2026-07-19"
+          title: "Calculateur de Pourboire — Hors Taxes & Partage Équitable",
+          description: "Calculez un pourboire avant ou après taxes (10%, 15%, 18%, 20%), partagez l'addition par convive selon sa commande et copiez le récapitulatif.",
+          keywords: "calculateur de pourboire, partager addition restaurant, pourboire hors taxes, partage équitable addition",
+          lastUpdated: "2026-12-13"
         }
       },
       de: {
         title: "Trinkgeldrechner",
-        description: "Berechnen Sie Trinkgeld, Servicegebühren, Rabatte und Steuern und teilen Sie Restaurantrechnungen sofort auf.",
+        description: "Berechnen Sie Netto- oder Brutto-Trinkgeld, teilen Sie Rechnungen gleichmäßig oder fair nach Verzehr auf und runden Sie sauber auf.",
         meta: {
-          title: "Trinkgeldrechner – Trinkgeld Berechnen & Rechnung Teilen",
-          description: "Berechnen Sie Trinkgeld-Prozentsätze, teilen Sie Rechnungen auf bis zu 100 Personen auf und berücksichtigen Sie Steuern und Rabatte mit unserem kostenlosen Trinkgeldrechner.",
-          keywords: "trinkgeldrechner, trinkgeld berechnen, rechnung teilen rechner, restaurant trinkgeld",
-          lastUpdated: "2026-07-19"
+          title: "Trinkgeldrechner — Netto, Servicegebühr & Fair Teilen",
+          description: "Kostenloser Trinkgeldrechner & Rechnungsteiler: 10%, 15%, 20% Trinkgeld, faire Aufteilung nach Einzelbestellung, Rabatte & Länderregeln.",
+          keywords: "trinkgeldrechner, trinkgeld berechnen, rechnung fair teilen, restaurant trinkgeld, gruppenrechnung aufteilen",
+          lastUpdated: "2026-12-13"
         }
       }
     },
-    fields: [],
+    fields: [
+      { id: "bill_amount", label: "Bill Amount", type: "currency", defaultValue: 100, min: 0, unit: "$" },
+      { id: "tip_percent", label: "Tip Percentage", type: "percent", defaultValue: 18, min: 0, max: 100, step: 0.5, unit: "%" },
+      { id: "split_count", label: "Split Between (People)", type: "number", defaultValue: 2, min: 1, max: 100, unit: "people" },
+      { id: "tax_rate", label: "Sales Tax (%)", type: "percent", defaultValue: 0, min: 0, max: 50, step: 0.1, unit: "%" }
+    ],
     logicModule: "financial"
   },
   {

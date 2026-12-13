@@ -1,8 +1,8 @@
 ---
 title: "Calculateur de Pourboire"
-metaTitle: "Calculateur de Pourboire : Addition, Taxes et Partage"
-description: "Calculez instantanément le montant du pourboire, divisez l'addition de restaurant entre convives et évitez de payer un pourboire sur la TPS/TVQ ou la TVA."
-metaDescription: "Calculez le pourboire idéal au restaurant, appliquez le taux sur le montant hors taxes et partagez l'addition entre amis en France, au Canada ou aux USA."
+metaTitle: "Calculateur de Pourboire — Hors Taxes & Partage Équitable"
+description: "Calculez le pourboire hors taxes ou TTC, partagez l'addition à parts égales ou par consommation individuelle, avec arrondi exact."
+metaDescription: "Calculez un pourboire avant ou après taxes (10%, 15%, 18%, 20%), partagez l'addition par convive selon sa commande et copiez le récapitulatif."
 metaKeywords: "calculateur de pourboire, calcul pourboire restaurant, partager addition entre amis, pourboire avant ou après taxes Québec, service compris 15 pourcent France, pourboire États-Unis"
 faqs:
   - question: "Le pourboire doit-il être calculé sur le montant avant taxes ou après taxes au Québec et au Canada ?"
