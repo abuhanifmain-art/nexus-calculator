@@ -483,7 +483,7 @@ async function handleApi(request: Request, env: Env, pathname: string): Promise<
     if (pathname === '/api/check-headers' && request.method === 'POST') return withCors(await checkHeadersPost(nextReq));
     if (pathname === '/api/tools/dns-lookup' && request.method === 'POST') return withCors(await dnsLookupPost(nextReq));
     if (pathname === '/api/tools/ip-lookup' && request.method === 'POST') return withCors(await ipLookupPost(nextReq));
-    if (pathname === '/api/tools/mime-type-checker' && request.method === 'POST') return withCors(await mimeTypeCheckerPost(nextReq));
+    if (pathname === '/api/tools/mime-type-checker' && request.method === 'POST') return withCors(await mimeTypeCheckerPost(nextReq, env));
     if (pathname === '/api/tools/redirect-checker' && request.method === 'POST') return withCors(await redirectCheckerPost(nextReq));
     if (pathname === '/api/tools/website-screenshot' && request.method === 'POST') return withCors(await websiteScreenshotPost(nextReq));
     if (pathname === '/api/tools/ai-image-generator' && request.method === 'POST') return withCors(await aiImageGeneratorPost(nextReq));

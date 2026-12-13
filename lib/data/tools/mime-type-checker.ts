@@ -133,15 +133,14 @@ In Windows IIS servers, add mime mappings inside the \`staticContent\` system no
 `,
 
   features: [
-    "Instant file extension MIME lookup with browser handling behavior guides",
-    "Secure server-side URL inspector to inspect Content-Type, charset, and server headers",
-    "SSRF-protected request pipeline preventing internal IP leakage",
-    "Client-side file upload validator inspecting raw magic bytes signatures",
-    "File extension spoofing detector identifying execution mismatches",
-    "Searchable and filterable MIME database explorer spanning 60+ common file types",
-    "MIME comparative analysis workspace (Expected vs. Actual MIME)",
-    "Comprehensive security audits flagging missing 'X-Content-Type-Options' and dangerous MIME types",
-    "Export reports via JSON file downloads or formatted TXT diagnostics"
+    "Instant extension, MIME, legacy alias, and RFC lookup across 120+ modern file types with 1-click Nginx, Apache, Cloudflare, and Node.js config snippets",
+    "3-Way Remote URL Inspector comparing URL extension, HTTP Content-Type header, and actual remote magic bytes (0–4 KB range sniff) with hop-by-hop SSRF-protected redirect tracing",
+    "Multi-file client-side Magic-Byte Validator (up to 25 files locally, zero upload) reading 64 KB headers + ZIP Central Directory",
+    "Deep container introspection separating DOCX/XLSX/PPTX/APK/JAR/EPUB inside ZIP, DOC/XLS/PPT/MSI inside OLE2, HEIC/AVIF/MOV/M4A/MP4 inside ftyp, and WebP/WAV/AVI inside RIFF",
+    "Active threat & spoofing detector catching spoofed executables, embedded SVG <script> XSS, and image polyglots",
+    "Extension vs. Content-Type Compare Workspace supporting charset parameters and flagging deprecated RFC aliases",
+    "Searchable 120+ MIME Reference Explorer with interactive <input accept> and JS allowlist builder",
+    "Export single or batch diagnostic audits to JSON, CSV, or TXT reports"
   ],
 
   useCases: [

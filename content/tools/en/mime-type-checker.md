@@ -1,27 +1,27 @@
 ---
 metaTitle: "MIME Type Checker — Magic Bytes & Header Tool"
-metaDescription: "Free MIME Type Checker & Content-Type Inspector. Look up IANA media types, audit HTTP nosniff headers, and validate file uploads locally by hex magic bytes."
+metaDescription: "Free MIME Type Checker & Content-Type Inspector. Look up 120+ IANA types, generate Nginx/Apache/Cloudflare snippets, audit remote URL magic bytes, and batch-validate files locally."
 metaKeywords: "mime type checker, content-type lookup, detect mime type, file extension check, http headers lookup, magic bytes validator, mime sniffing test, nosniff header check, validate file upload, media type database, mime comparison, file format verification"
 title: "MIME Type Checker & Content-Type Inspector"
-shortDescription: "Look up IANA media types, verify file uploads locally using binary magic bytes, compare extension-to-header mappings, and audit remote HTTP Content-Type and X-Content-Type-Options security headers."
+shortDescription: "Look up 120+ IANA media types with server config snippets, batch-verify files locally via deep container magic bytes, compare extension-to-header aliases, and run 3-way remote URL byte-vs-header audits."
 faqs:
-  - question: "Are files uploaded to your server when I run the Magic Bytes Upload Validator?"
-    answer: "No. The file validator runs strictly inside your browser using File.slice(0, 16) and FileReader.readAsArrayBuffer() to read only the first 16 bytes of the selected file locally, so your full file payload is never transmitted over the network."
-  - question: "Why does checking magic bytes catch spoofed uploads that filename validation misses?"
-    answer: "Renaming a Windows executable from payload.exe to avatar.png fools extension checks and often tricks the browser's reported File.type. Inspecting the leading binary signature reveals the MZ executable header (4D 5A) instead of the PNG signature (89 50 4E 47 0D 0A 1A 0A)."
+  - question: "Are files uploaded to your server when I run the Magic-Byte Validator?"
+    answer: "No. File validation runs 100% locally inside your browser using File.slice() to inspect up to the first 64 KB (plus the trailing 16 KB Central Directory for large ZIP containers), so your files are never transmitted over the network."
+  - question: "Why does deep container inspection catch spoofed files that basic magic-byte tools miss?"
+    answer: "Simple tools only check the first 4 bytes, so DOCX, XLSX, PPTX, ZIP, JAR, and Android APK files all collide on 50 4B 03 04 (PK..). Our engine parses ZIP Local File Headers and Central Directory entries, OLE2 CFBF directory streams, RIFF FourCC codes, and ISO BMFF ftyp major brands to distinguish every format and catch spoofed executables like an APK renamed to .docx or an MSI renamed to .doc."
   - question: "What does the X-Content-Type-Options: nosniff header actually prevent?"
     answer: "Without nosniff, browsers may ignore an ambiguous Content-Type such as text/plain and sniff the response body under WHATWG rules, promoting an uploaded file into text/html or text/javascript and enabling stored cross-site scripting (XSS)."
   - question: "Why should JavaScript files use text/javascript instead of application/javascript?"
     answer: "RFC 9239 formally obsoleted application/javascript and standardized text/javascript as the canonical media type for JavaScript and ES modules (.js and .mjs), matching long-standing HTML specification behavior."
-  - question: "How does the Remote URL Header Inspector work without failing on browser CORS limits?"
-    answer: "To inspect public URLs across origins, the URL Inspector sends a lightweight server-side HEAD request (falling back to GET if HEAD is rejected) while enforcing DNS-level SSRF checks that block private RFC 1918, loopback, and link-local IP ranges."
+  - question: "How does the 3-Way URL Inspector verify remote files safely without CORS failures?"
+    answer: "The URL Inspector runs on a Cloudflare Worker edge endpoint that traces up to 5 redirect hops while enforcing DNS-over-HTTPS SSRF blocking on every hop, then reads only the first 4 KB (Range: bytes=0-4095) to compare the URL extension, server Content-Type header, and actual remote file magic bytes side-by-side."
 features:
-  - "Instant extension-to-MIME and MIME-to-extension lookup with official media types, legacy aliases, browser rendering behavior, and risk profiles"
-  - "Client-side binary Magic Bytes Upload Validator reading the first 16 bytes in hex and ASCII to detect extension spoofing and corrupted headers"
-  - "Offset-aware container signature matching for RIFF formats (WebP, WAV, AVI) at bytes 8-11 and ISO Base Media MP4 ftyp boxes at bytes 4-7"
-  - "Remote URL Content-Type auditor inspecting HTTP status, charset, Content-Disposition, Content-Encoding, Cache-Control, and X-Content-Type-Options"
-  - "Interactive Extension vs. Content-Type comparator diagnosing browser breakage under strict nosniff enforcement"
-  - "Searchable, category-filtered media type database with one-click JSON and plain-text diagnostic report exports"
+  - "Lookup 120+ IANA media types by extension, MIME string, legacy alias, or RFC with 1-click Nginx, Apache .htaccess, Cloudflare _headers, and Node/Next.js config snippets"
+  - "Multi-file client-side Magic-Byte Validator (up to 25 files locally, zero upload) with 32-byte highlighted Hex/ASCII viewer and CSV/JSON batch export"
+  - "Deep container signature parsing for ZIP (DOCX/XLSX/PPTX/EPUB/APK/JAR), OLE2 (DOC/XLS/PPT/MSI), ISO BMFF ftyp (MP4/MOV/M4A/HEIC/AVIF), RIFF (WebP/WAV/AVI), and EBML (WebM/MKV)"
+  - "3-Way Remote URL Inspector auditing HTTP status, redirect chains, Content-Type vs. actual remote magic bytes, charset, Content-Disposition, and X-Content-Type-Options"
+  - "Extension vs. Content-Type comparator supporting charset parameters and flagging legacy/deprecated RFC aliases under strict nosniff"
+  - "Searchable 120+ MIME Reference Explorer with risk filtering and an interactive <input accept> & JS allowlist builder"
 useCases:
   - "Auditing production CDN assets and S3 buckets to confirm missing X-Content-Type-Options: nosniff headers or wrong Content-Type responses"
   - "Verifying suspicious user-submitted files locally by checking raw hex magic bytes before opening them or tuning backend upload allowlists"
@@ -61,7 +61,7 @@ Every media type belongs to a top-level discrete registry (`text`, `image`, `aud
 
 Validating uploads exclusively by filename extension or the browser's `File.type` property is insecure because both values come from untrusted client metadata. True format verification inspects the binary signature (**magic bytes**) embedded in the file header.
 
-When you drop a file into the **Upload Validator** tab, the browser never transmits the file across the network. Instead, `File.slice(0, 16)` extracts only the leading 16 bytes into a local `ArrayBuffer`, renders the hexadecimal and printable ASCII view, and checks both offset-0 signatures and container-specific interior offsets (bytes `8–11` for RIFF sub-formats and bytes `4–7` for ISO Base Media `ftyp` atoms).
+When you drop one or multiple files into the **Magic-Byte Validator** tab, the browser never transmits any bytes across the network. Instead, `File.slice(0, 65536)` extracts up to the leading 64 KB into a local `ArrayBuffer` (plus the trailing 16 KB Central Directory for large ZIP containers), renders a 32-byte highlighted hexadecimal and ASCII view, and inspects offset-0 signatures, interior container boxes (RIFF FourCC at bytes `8–11`, ISO BMFF `ftyp` major/compatible brands at bytes `4–11`, ZIP local/central headers, OLE2 CFBF directory streams, TAR `ustar` at offset `257`, and ISO `CD001` at offset `32769`), and active threat markers such as `<script>` inside SVGs or embedded PHP polyglots.
 
 | Extension | Official MIME Type | Hex Magic Bytes | Offset | Security & Parsing Profile |
 | :--- | :--- | :--- | :---: | :--- |
@@ -100,4 +100,4 @@ If you host on Apache, generate properly scoped `AddType` and `Header always set
 
 ## Execution Boundaries and URL Inspection Safeguards
 
-This inspector separates local analysis from live network auditing cleanly. Extension lookups, magic-byte file verification, extension-vs-MIME comparisons, and full database browsing execute exclusively inside your browser with zero file uploads. When you audit an external link on the **URL Inspector** tab, a lightweight backend endpoint issues a `HEAD` request (automatically falling back to `GET` if the remote server blocks `HEAD`) so browser CORS policies do not conceal response headers. Before connecting, the endpoint resolves target DNS records and blocks RFC 1918 private networks, loopback addresses (`127.0.0.0/8`, `::1`), and link-local ranges (`169.254.0.0/16`, `fe80::/10`) to prevent SSRF exposure, while exporting any lookup, file signature check, or live header audit to JSON or plain text for engineering tickets.
+This inspector separates local analysis from live network auditing cleanly. Extension lookups, server config snippet generation, multi-file magic-byte verification, extension-vs-MIME comparisons, and `<input accept>` allowlist building execute exclusively inside your browser with zero file uploads. When you audit a public link on the **URL 3-Way Inspector** tab, a lightweight Cloudflare Worker endpoint traces up to 5 redirect hops while enforcing DNS-over-HTTPS SSRF checks on every hop (blocking RFC 1918 private networks, loopback `127.0.0.0/8` / `::1`, and link-local `169.254.0.0/16` / `fe80::/10`), then reads only the first 4 KB (`Range: bytes=0-4095`) to verify the URL extension, HTTP `Content-Type` header, and actual remote magic bytes side-by-side.
