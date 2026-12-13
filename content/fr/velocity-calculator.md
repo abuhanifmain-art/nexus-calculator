@@ -1,8 +1,8 @@
 ---
-title: "Calculateur de Vélocité | Simulateur de Vitesse, Distance et Temps"
-description: "Calculateur de Vélocité gratuit en ligne. Résolvez instantanément les équations v = d/t, convertissez les unités, simulez le mouvement sur des chronologies interactives et comparez les vitesses de libération."
-metaTitle: "Calculateur de Vélocité | Simulateur de Vitesse, Distance et Temps"
-metaDescription: "Calculateur de Vélocité gratuit en ligne. Résolvez instantanément les équations v = d/t, convertissez les unités, simulez le mouvement sur des chronologies interactives et comparez les vitesses de libération."
+title: "Calculateur de Vitesse"
+description: "Résolvez la vitesse constante (v = d/t), l'accélération uniforme (v = v₀ + at) et la vitesse moyenne multi-étapes avec graphes x(t), v(t), Mach et énergie cinétique."
+metaTitle: "Calculateur de Vitesse — v = d/t, Accélération & Graphes"
+metaDescription: "Calculateur de vitesse gratuit : résolvez v = d/t, cinématique (v = v₀ + at), vitesse moyenne, Mach et énergie cinétique avec courbes interactives et CSV."
 metaKeywords: "calculateur de vélocité, calculateur de vitesse, calculateur distance temps, vitesse moyenne, calculateur de physique, solveur de cinématique, calculateur de vitesse de libération, convertisseur de vitesse"
 features:
   - "Cockpit de calcul interactif permettant aux utilisateurs de basculer instantanément entre le calcul de la vitesse, de la distance ou du temps"

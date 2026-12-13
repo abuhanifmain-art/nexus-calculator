@@ -1,8 +1,8 @@
 ---
-title: "Geschwindigkeitsrechner | Simulator für Geschwindigkeit, Strecke & Zeit"
-description: "Kostenloser Online-Geschwindigkeitsrechner. Lösen Sie sofort v = s/t Gleichungen, rechnen Sie Einheiten um, simulieren Sie Bewegungen auf interaktiven Zeitachsen und vergleichen Sie Fluchtgeschwindigkeiten."
-metaTitle: "Geschwindigkeitsrechner | Simulator für Geschwindigkeit, Strecke & Zeit"
-metaDescription: "Kostenloser Online-Geschwindigkeitsrechner. Lösen Sie sofort v = s/t Gleichungen, rechnen Sie Einheiten um, simulieren Sie Bewegungen auf interaktiven Zeitachsen und vergleichen Sie Fluchtgeschwindigkeiten."
+title: "Geschwindigkeitsrechner"
+description: "Berechnen Sie konstante Geschwindigkeit (v = s/t), Beschleunigung (v = v₀ + at) und Etappen-Durchschnitt inkl. x(t)/v(t)-Graphen, Mach und kinetischer Energie."
+metaTitle: "Geschwindigkeitsrechner — v = s/t, Beschleunigung & Mach"
+metaDescription: "Kostenloser Geschwindigkeitsrechner: v = s/t, Kinematik (v = v₀ + at), Durchschnittsgeschwindigkeit, Mach-Umrechnung & kinetische Energie mit Graphen."
 metaKeywords: "geschwindigkeitsrechner, tempo rechner, strecke zeit rechner, durchschnittsgeschwindigkeit, physik rechner, kinematik löser, fluchtgeschwindigkeit rechner, geschwindigkeit umrechner"
 features:
   - "Interaktives Berechnungs-Cockpit, das es den Nutzern ermöglicht, sofort zwischen der Berechnung von Geschwindigkeit, Strecke oder Zeit zu wechseln"

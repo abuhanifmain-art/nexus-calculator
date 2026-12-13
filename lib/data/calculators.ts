@@ -3204,14 +3204,19 @@ Lenders use specific criteria to determine the maximum loan they will offer you.
     },
     title: "Velocity Calculator",
     category: "Physics",
-    description: "Calculate velocity, distance, or time of a moving object. Convert between metric and imperial units, compare real-world speeds, and simulate motion paths.",
+    description: "Solve constant velocity (v = d/t), constant acceleration kinematics (v = v₀ + at, v² = v₀² + 2ad), and multi-leg average velocity with live x(t) & v(t) graphs and Mach/SI conversions.",
     meta: {
-      title: "Velocity Calculator | Speed, Distance & Time Simulator",
-      description: "Free online Velocity Calculator. Instantly solve v = d/t equations, convert units, simulate motion on interactive timelines, and compare escape speeds.",
-      keywords: "velocity calculator, speed calculator, distance time calculator, average velocity, physics calculator, kinematics solver, escape velocity calculator, speed converter",
-      lastUpdated: "2026-07-19"
+      title: "Velocity Calculator — v = d/t, Acceleration & Kinematics",
+      description: "Free Velocity Calculator: solve v = d/t, constant acceleration (v = v₀ + at), multi-leg average velocity & Mach conversions with live motion graphs & CSV.",
+      keywords: "velocity calculator, speed calculator, v = u + at calculator, kinematics calculator, average velocity calculator, distance time velocity, mach converter, kinetic energy",
+      lastUpdated: "2026-12-13"
     },
-    fields: [],
+    fields: [
+      { id: "d", label: "Displacement (Δd)", type: "number", defaultValue: 100, unit: "m" },
+      { id: "t", label: "Time Duration (Δt)", type: "number", defaultValue: 9.58, min: 0.001, unit: "s" },
+      { id: "v", label: "Velocity (v)", type: "number", defaultValue: 10.44, unit: "m/s" },
+      { id: "a", label: "Acceleration (a)", type: "number", defaultValue: 0, unit: "m/s²" }
+    ],
     logicModule: "physics"
   },
   {

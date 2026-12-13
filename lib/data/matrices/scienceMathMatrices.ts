@@ -2666,7 +2666,6 @@ export const scienceMathMatrices: CalculatorMatrixDef[] = [
   {
     "slugs": [
       "free-fall-calculator",
-      "velocity-calculator",
       "acceleration-calculator"
     ],
     "title": "Free Fall Drop Time & Impact Velocity Reference (g = 9.81 m/s²)",
@@ -8230,5 +8229,106 @@ export const scienceMathMatrices: CalculatorMatrixDef[] = [
         }
       ]
     }
+  },
+  {
+    "slugs": [
+      "velocity-calculator"
+    ],
+    "title": "Real-World Velocity & Speed Unit Conversion Benchmarks",
+    "description": "Exact SI (m/s), metric (km/h), imperial (mph), and Mach speed equivalents across everyday motion, sports, aviation, and orbital mechanics.",
+    "headers": [
+      "Motion Benchmark",
+      "SI Speed (m/s)",
+      "Metric (km/h)",
+      "Imperial (mph)",
+      "Mach Equivalent"
+    ],
+    "translations": {
+      "es": {
+        "title": "Referencias Reales de Velocidad y Conversión de Unidades",
+        "description": "Equivalencias exactas en m/s, km/h, mph y número Mach desde caminar hasta la velocidad orbital.",
+        "headers": [
+          "Referencia de Movimiento",
+          "SI (m/s)",
+          "Métrico (km/h)",
+          "Imperial (mph)",
+          "Mach"
+        ]
+      },
+      "fr": {
+        "title": "Références Réelles de Vitesse et Conversions d’Unités",
+        "description": "Équivalences exactes en m/s, km/h, mph et nombre de Mach de la marche à la vitesse orbitale.",
+        "headers": [
+          "Référence de Mouvement",
+          "SI (m/s)",
+          "Métrique (km/h)",
+          "Impérial (mph)",
+          "Mach"
+        ]
+      },
+      "de": {
+        "title": "Reale Geschwindigkeits-Referenzen & Einheitenumrechnung",
+        "description": "Exakte Umrechnungen in m/s, km/h, mph und Mach vom Gehen bis zur Orbitalgeschwindigkeit.",
+        "headers": [
+          "Referenz-Bewegung",
+          "SI (m/s)",
+          "Metrisch (km/h)",
+          "Imperial (mph)",
+          "Mach"
+        ]
+      }
+    },
+    "rows": [
+      {
+        "label": "Usain Bolt 100m Sprint (9.58 s)",
+        "values": [
+          "10.44 m/s",
+          "37.58 km/h",
+          "23.35 mph",
+          "0.030 Mach"
+        ],
+        "params": { "mode": "constant", "target": "velocity", "d": "100", "du": "m", "t": "9.58", "tu": "s", "vu": "km/h" }
+      },
+      {
+        "label": "Highway Cruise (100 km / 1 h)",
+        "values": [
+          "27.78 m/s",
+          "100.00 km/h",
+          "62.14 mph",
+          "0.081 Mach"
+        ],
+        "params": { "mode": "constant", "target": "velocity", "d": "100", "du": "km", "t": "1", "tu": "h", "vu": "mph" }
+      },
+      {
+        "label": "High-Speed Bullet Train",
+        "values": [
+          "83.33 m/s",
+          "300.00 km/h",
+          "186.41 mph",
+          "0.243 Mach"
+        ],
+        "params": { "mode": "constant", "target": "velocity", "d": "300", "du": "km", "t": "1", "tu": "h", "vu": "m/s" }
+      },
+      {
+        "label": "Commercial Airliner Cruise",
+        "values": [
+          "250.00 m/s",
+          "900.00 km/h",
+          "559.23 mph",
+          "0.729 Mach"
+        ],
+        "params": { "mode": "constant", "target": "velocity", "d": "900", "du": "km", "t": "1", "tu": "h", "vu": "Mach" }
+      },
+      {
+        "label": "Speed of Sound (Dry Air 20°C)",
+        "values": [
+          "343.00 m/s",
+          "1,234.80 km/h",
+          "767.27 mph",
+          "1.000 Mach"
+        ],
+        "params": { "mode": "constant", "target": "velocity", "d": "343", "du": "m", "t": "1", "tu": "s", "vu": "km/h" }
+      }
+    ]
   }
 ];

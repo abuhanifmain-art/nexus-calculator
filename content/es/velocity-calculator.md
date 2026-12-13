@@ -1,8 +1,8 @@
 ---
-title: "Calculadora de Velocidad | Simulador de Velocidad, Distancia y Tiempo"
-description: "Calculadora de Velocidad en línea gratuita. Resuelva al instante ecuaciones de v = d/t, convierta unidades, simule el movimiento en líneas de tiempo interactivas y compare velocidades de escape."
-metaTitle: "Calculadora de Velocidad | Simulador de Velocidad, Distancia y Tiempo"
-metaDescription: "Calculadora de Velocidad en línea gratuita. Resuelva al instante ecuaciones de v = d/t, convierta unidades, simule el movimiento en líneas de tiempo interactivas y compare velocidades de escape."
+title: "Calculadora de Velocidad"
+description: "Resuelva velocidad constante (v = d/t), aceleración uniforme (v = v₀ + at) y velocidad media por tramos con gráficos x(t), v(t), energía cinética y Mach."
+metaTitle: "Calculadora de Velocidad — v = d/t, Aceleración y Gráficos"
+metaDescription: "Calculadora de velocidad gratuita: resuelva v = d/t, cinemática (v = v₀ + at), velocidad media, Mach y energía cinética con gráficos interactivos y CSV."
 metaKeywords: "calculadora de velocidad, calculadora de rapidez, calculadora de distancia y tiempo, velocidad media, calculadora de física, solucionador de cinemática, calculadora de velocidad de escape, convertidor de velocidad"
 features:
   - "Cabina de cálculo interactiva que permite a los usuarios cambiar entre calcular la velocidad, la distancia o el tiempo al instante"
