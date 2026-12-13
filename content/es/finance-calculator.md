@@ -1,8 +1,8 @@
 ---
 title: "Calculadora Financiera"
-metaTitle: "Calculadora Financiera | Valor del Dinero en el Tiempo"
-description: "Calcule el valor futuro, el valor presente, la cuota periódica, la tasa de interés y el número de períodos según el valor del dinero en el tiempo."
-metaDescription: "Calculadora financiera gratuita en línea. Resuelva ecuaciones de valor presente, valor futuro, pagos periódicos, TAE y capitalización de inversiones."
+metaTitle: "Calculadora Financiera — TVM (FV, PV, PMT, I/Y, N)"
+description: "Calcule el valor futuro (FV), valor presente (PV), cuota periódica (PMT), tasa de interés (I/Y) y número de períodos (N) con tablas de amortización y exportación CSV."
+metaDescription: "Calculadora financiera TVM gratuita: resuelva Valor Futuro (FV), Valor Presente (PV), Pago (PMT), Tasa (I/Y) y Períodos (N) con gráficos y tabla CSV."
 metaKeywords: "calculadora financiera, valor del dinero en el tiempo, valor futuro, valor presente, cuota periodica, interes compuesto, tae, planificacion financiera"
 faqs:
   - question: "¿Por qué la calculadora utiliza signos positivos y negativos para el capital y los pagos?"

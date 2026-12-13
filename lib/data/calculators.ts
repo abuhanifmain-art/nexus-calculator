@@ -375,14 +375,20 @@ const baseCalculators: CalculatorDef[] = [
     },
     title: "Finance Calculator",
     category: "Financial",
-    description: "Perform comprehensive Time Value of Money (TVM) and financial projections.",
+    description: "Solve Time Value of Money (TVM) equations for Future Value (FV), Present Value (PV), Periodic Payment (PMT), Interest Rate (I/Y), and Periods (N) with full schedules.",
     meta: {
-      title: "Finance Calculator | Time Value of Money & TVM Projection",
-      description: "Calculate present value, future value, interest, and periodic payments with our powerful TVM Finance Calculator.",
-      keywords: "finance calculator, time value of money, TVM calculator, future value, present value, financial planning",
-      lastUpdated: "2025-03-01"
+      title: "Finance Calculator — TVM Solver (FV, PV, PMT, I/Y, N)",
+      description: "Free TVM Finance Calculator to solve Future Value (FV), Present Value (PV), Payment (PMT), Interest Rate (I/Y) & Periods (N) with schedules & CSV.",
+      keywords: "finance calculator, financial calculator, tvm calculator, time value of money, future value calculator, present value calculator, pmt calculator, interest rate solver",
+      lastUpdated: "2026-12-13"
     },
-    fields: [], // Handled by custom view
+    fields: [
+      { id: "n", label: "Number of Periods (N)", type: "number", defaultValue: 240, min: 1, max: 1200, unit: "periods" },
+      { id: "iy", label: "Annual Interest Rate (I/Y)", type: "percent", defaultValue: 7.2, min: -50, max: 100, step: 0.1, unit: "%" },
+      { id: "pv", label: "Present Value (PV)", type: "currency", defaultValue: -25000, unit: "$" },
+      { id: "pmt", label: "Periodic Payment (PMT)", type: "currency", defaultValue: -1000, unit: "$" },
+      { id: "fv", label: "Future Value (FV)", type: "currency", defaultValue: 0, unit: "$" }
+    ],
     logicModule: "financial"
   },
   {

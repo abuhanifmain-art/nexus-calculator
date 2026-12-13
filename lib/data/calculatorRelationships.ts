@@ -20,7 +20,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     'amortization-calculator', 'house-affordability-calculator', 'down-payment-calculator',
     'fha-loan-calculator', 'va-mortgage-calculator', 'mortgage-amortization-calculator', 'loan-calculator',
     'interest-rate-calculator', 'rent-calculator', 'rent-vs-buy-calculator', 'commission-calculator',
-    'mortgage-payoff-calculator'
+    'mortgage-payoff-calculator', 'finance-calculator'
   ],
   'canadian-mortgage-calculator': [
     'mortgage-calculator', 'amortization-calculator', 'house-affordability-calculator',
@@ -82,11 +82,11 @@ export const calculatorRelationships: Record<string, string[]> = {
   'loan-calculator': [
     'mortgage-calculator', 'auto-loan-calculator', 'personal-loan-calculator',
     'student-loan-calculator', 'payment-calculator', 'interest-calculator', 'commission-calculator',
-    'cd-calculator', 'tip-calculator', 'zakat-calculator'
+    'cd-calculator', 'tip-calculator', 'zakat-calculator', 'finance-calculator'
   ],
   'auto-loan-calculator': [
     'loan-calculator', 'payment-calculator', 'interest-calculator',
-    'lease-calculator', 'depreciation-calculator'
+    'lease-calculator', 'depreciation-calculator', 'finance-calculator'
   ],
   'personal-loan-calculator': [
     'loan-calculator', 'debt-consolidation-calculator', 'interest-rate-calculator',
@@ -116,7 +116,7 @@ export const calculatorRelationships: Record<string, string[]> = {
   ],
   'compound-interest-calculator': [
     'simple-interest-calculator', 'interest-calculator', 'investment-calculator',
-    'savings-calculator', 'future-value-calculator', 'cd-calculator', 'zakat-calculator'
+    'savings-calculator', 'future-value-calculator', 'cd-calculator', 'zakat-calculator', 'finance-calculator'
   ],
   'simple-interest-calculator': [
     'compound-interest-calculator', 'interest-calculator', 'loan-calculator',
@@ -140,7 +140,7 @@ export const calculatorRelationships: Record<string, string[]> = {
   'investment-calculator': [
     'compound-interest-calculator', 'irr-calculator', 'retirement-calculator',
     'mutual-fund-calculator', 'average-return-calculator', 'future-value-calculator', 'rent-vs-buy-calculator',
-    'commission-calculator', 'cd-calculator', 'zakat-calculator'
+    'commission-calculator', 'cd-calculator', 'zakat-calculator', 'finance-calculator'
   ],
   'irr-calculator': [
     'investment-calculator', 'real-estate-calculator', 'finance-calculator',
@@ -164,7 +164,7 @@ export const calculatorRelationships: Record<string, string[]> = {
   ],
   'annuity-calculator': [
     'annuity-payout-calculator', 'retirement-calculator', 'present-value-calculator',
-    'future-value-calculator', 'investment-calculator'
+    'future-value-calculator', 'investment-calculator', 'finance-calculator'
   ],
   'annuity-payout-calculator': [
     'annuity-calculator', 'retirement-calculator', 'present-value-calculator',
@@ -184,15 +184,16 @@ export const calculatorRelationships: Record<string, string[]> = {
   ],
   'future-value-calculator': [
     'present-value-calculator', 'compound-interest-calculator', 'investment-calculator',
-    'annuity-calculator', 'savings-calculator'
+    'annuity-calculator', 'savings-calculator', 'finance-calculator'
   ],
   'present-value-calculator': [
     'future-value-calculator', 'irr-calculator', 'bond-calculator',
-    'annuity-calculator', 'compound-interest-calculator'
+    'annuity-calculator', 'compound-interest-calculator', 'finance-calculator'
   ],
   'finance-calculator': [
-    'loan-calculator', 'investment-calculator', 'compound-interest-calculator',
-    'present-value-calculator', 'irr-calculator'
+    'future-value-calculator', 'present-value-calculator', 'payment-calculator',
+    'auto-loan-calculator', 'loan-calculator', 'compound-interest-calculator',
+    'annuity-calculator', 'irr-calculator'
   ],
 
   // ─── Financial: Tax & Income ─────────────────────
@@ -255,7 +256,7 @@ export const calculatorRelationships: Record<string, string[]> = {
   ],
   'payment-calculator': [
     'loan-calculator', 'mortgage-calculator', 'amortization-calculator',
-    'auto-loan-calculator', 'interest-calculator'
+    'auto-loan-calculator', 'interest-calculator', 'finance-calculator'
   ],
   'inflation-calculator': [
     'compound-interest-calculator', 'investment-calculator', 'salary-calculator',

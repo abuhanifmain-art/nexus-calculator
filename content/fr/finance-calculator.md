@@ -1,8 +1,8 @@
 ---
 title: "Calculatrice Financière"
-metaTitle: "Calculatrice Financière | Valeur Temporelle de l'Argent"
-description: "Projetez la valeur future de votre capital et de vos versements périodiques grâce aux équations complètes de la valeur temporelle de l'argent et des intérêts composés."
-metaDescription: "Calculez la valeur future, les intérêts composés et la croissance d'un capital avec versements réguliers selon le taux et la fréquence de capitalisation."
+metaTitle: "Calculatrice Financière — TVM (FV, PV, PMT, I/Y, N)"
+description: "Résolvez les 5 variables de la valeur temporelle de l'argent : Valeur Future (FV), Valeur Actuelle (PV), Mensualité (PMT), Taux (I/Y) et Périodes (N) avec tableaux et export CSV."
+metaDescription: "Calculatrice financière TVM gratuite : calculez Valeur Future (FV), Valeur Actuelle (PV), Paiement (PMT), Taux (I/Y) et Périodes (N) avec graphiques et CSV."
 metaKeywords: "calculatrice financière, valeur temporelle de l'argent, valeur future, valeur actuelle, intérêts composés, capitalisation mensuelle, annuité, taux annuel effectif, épargne long terme"
 faqs:
   - question: "Comment la fréquence de capitalisation modifie-t-elle le taux annuel effectif ?"

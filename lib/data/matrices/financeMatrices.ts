@@ -3903,7 +3903,6 @@ export const financeMatrices: CalculatorMatrixDef[] = [
       "investment-calculator",
       "future-value-calculator",
       "average-return-calculator",
-      "finance-calculator",
       "s-and-p-500-calculator",
       "dividend-reinvestment-calculator",
       "mutual-fund-calculator"
@@ -9673,6 +9672,305 @@ export const financeMatrices: CalculatorMatrixDef[] = [
             "salvage_value": "25000",
             "useful_life": "5"
           }
+        }
+      ]
+    }
+  },
+  {
+    "slugs": [
+      "finance-calculator"
+    ],
+    "title": "Time Value of Money (TVM) Multi-Mode Reference Benchmarks",
+    "description": "Verified BA II Plus / Excel TVM benchmarks solving all five variables (FV, PMT, I/Y, N, PV) under monthly compounding (P/Y = C/Y = 12, END mode).",
+    "headers": [
+      "Financial Scenario",
+      "Target Variable",
+      "Key Inputs",
+      "Solved Result",
+      "Total Interest"
+    ],
+    "translations": {
+      "es": {
+        "title": "Referencias Verificadas del Valor del Dinero en el Tiempo (TVM)",
+        "description": "Ejemplos verificados resolviendo las cinco variables TVM (FV, PMT, I/Y, N, PV) con capitalización mensual (P/Y = C/Y = 12, vencida).",
+        "headers": [
+          "Escenario Financiero",
+          "Variable",
+          "Datos Clave",
+          "Resultado Exacto",
+          "Interés Total"
+        ]
+      },
+      "fr": {
+        "title": "Références Vérifiées de la Valeur Temporelle de l’Argent (TVM)",
+        "description": "Cas vérifiés résolvant les cinq variables TVM (FV, PMT, I/Y, N, PV) en capitalisation mensuelle (P/Y = C/Y = 12, terme échu).",
+        "headers": [
+          "Scénario Financier",
+          "Variable",
+          "Paramètres Clés",
+          "Résultat Exact",
+          "Intérêts Totaux"
+        ]
+      },
+      "de": {
+        "title": "Geprüfte Zeitwert-Referenzbeispiele (TVM: FV, PMT, I/Y, N, PV)",
+        "description": "Verifizierte Rechenbeispiele für alle fünf TVM-Größen bei monatlicher Verzinsung (P/Y = C/Y = 12, nachschüssig).",
+        "headers": [
+          "Finanzszenario",
+          "Gesuchte Größe",
+          "Eingabewerte",
+          "Exaktes Ergebnis",
+          "Gesamtzinsen"
+        ]
+      }
+    },
+    "rows": [
+      {
+        "label": "Retirement Growth (20 Yrs)",
+        "values": [
+          "FV (Future Value)",
+          "PV -$25k, PMT -$1,000/mo, 7.2% APR, N=240",
+          "$638,826.69",
+          "$373,826.69"
+        ],
+        "params": { "n": "240", "iy": "7.2", "pv": "-25000", "pmt": "-1000", "fv": "0" }
+      },
+      {
+        "label": "30-Year Fixed Mortgage",
+        "values": [
+          "PMT (Payment)",
+          "PV $400k, FV $0, 6.5% APR, N=360",
+          "-$2,528.27 / mo",
+          "$510,177.95"
+        ],
+        "params": { "n": "360", "iy": "6.5", "pv": "400000", "pmt": "-2528.27", "fv": "0" }
+      },
+      {
+        "label": "60-Month Auto Finance",
+        "values": [
+          "PMT (Payment)",
+          "PV $35k, FV $0, 5.9% APR, N=60",
+          "-$675.02 / mo",
+          "$5,501.31"
+        ],
+        "params": { "n": "60", "iy": "5.9", "pv": "35000", "pmt": "-675.02", "fv": "0" }
+      },
+      {
+        "label": "Required Portfolio Yield",
+        "values": [
+          "I/Y (Annual Rate)",
+          "PV -$50k, PMT -$500/mo, FV $500k, N=180",
+          "11.2353% APR",
+          "$360,000.00"
+        ],
+        "params": { "n": "180", "iy": "11.2353", "pv": "-50000", "pmt": "-500", "fv": "500000" }
+      },
+      {
+        "label": "Timeline to $1,000,000",
+        "values": [
+          "N (Periods)",
+          "PV -$50k, PMT -$1,500/mo, 8.0% APR, FV $1M",
+          "224.83 mo (18.74 yrs)",
+          "$612,747.67"
+        ],
+        "params": { "n": "224.83", "iy": "8", "pv": "-50000", "pmt": "-1500", "fv": "1000000" }
+      },
+      {
+        "label": "Discounted Cash Flow",
+        "values": [
+          "PV (Present Value)",
+          "FV $100k, PMT $500/mo, 8.0% APR, N=120",
+          "-$86,263.09",
+          "$73,736.91"
+        ],
+        "params": { "n": "120", "iy": "8", "pv": "-86263.09", "pmt": "500", "fv": "100000" }
+      }
+    ],
+    "rowsByLocale": {
+      "es": [
+        {
+          "label": "Ahorro Jubilación (20 Años)",
+          "values": [
+            "FV (Valor Futuro)",
+            "PV -25.000 €, PMT -1.000 €/mes, 7,2 %, N=240",
+            "638.826,69 €",
+            "373.826,69 €"
+          ],
+          "params": { "n": "240", "iy": "7.2", "pv": "-25000", "pmt": "-1000", "fv": "0" }
+        },
+        {
+          "label": "Hipoteca Fija 30 Años",
+          "values": [
+            "PMT (Cuota)",
+            "PV 400.000 €, FV 0 €, 6,5 %, N=360",
+            "-2.528,27 € / mes",
+            "510.177,95 €"
+          ],
+          "params": { "n": "360", "iy": "6.5", "pv": "400000", "pmt": "-2528.27", "fv": "0" }
+        },
+        {
+          "label": "Financiación Auto 60 Meses",
+          "values": [
+            "PMT (Cuota)",
+            "PV 35.000 €, FV 0 €, 5,9 %, N=60",
+            "-675,02 € / mes",
+            "5.501,31 €"
+          ],
+          "params": { "n": "60", "iy": "5.9", "pv": "35000", "pmt": "-675.02", "fv": "0" }
+        },
+        {
+          "label": "Rendimiento Necesario",
+          "values": [
+            "I/Y (Tasa Anual)",
+            "PV -50.000 €, PMT -500 €/mes, FV 500k €, N=180",
+            "11,2353 % TIN",
+            "360.000,00 €"
+          ],
+          "params": { "n": "180", "iy": "11.2353", "pv": "-50000", "pmt": "-500", "fv": "500000" }
+        },
+        {
+          "label": "Horizonte para 1.000.000 €",
+          "values": [
+            "N (Períodos)",
+            "PV -50.000 €, PMT -1.500 €/mes, 8,0 %, FV 1M €",
+            "224,83 meses (18,74 años)",
+            "612.747,67 €"
+          ],
+          "params": { "n": "224.83", "iy": "8", "pv": "-50000", "pmt": "-1500", "fv": "1000000" }
+        },
+        {
+          "label": "Flujo Descontado",
+          "values": [
+            "PV (Valor Presente)",
+            "FV 100k €, PMT 500 €/mes, 8,0 %, N=120",
+            "-86.263,09 €",
+            "73.736,91 €"
+          ],
+          "params": { "n": "120", "iy": "8", "pv": "-86263.09", "pmt": "500", "fv": "100000" }
+        }
+      ],
+      "fr": [
+        {
+          "label": "Épargne Retraite (20 Ans)",
+          "values": [
+            "FV (Valeur Future)",
+            "PV -25 000 €, PMT -1 000 €/mois, 7,2 %, N=240",
+            "638 826,69 €",
+            "373 826,69 €"
+          ],
+          "params": { "n": "240", "iy": "7.2", "pv": "-25000", "pmt": "-1000", "fv": "0" }
+        },
+        {
+          "label": "Prêt Immobilier 30 Ans",
+          "values": [
+            "PMT (Mensualité)",
+            "PV 400 000 €, FV 0 €, 6,5 %, N=360",
+            "-2 528,27 € / mois",
+            "510 177,95 €"
+          ],
+          "params": { "n": "360", "iy": "6.5", "pv": "400000", "pmt": "-2528.27", "fv": "0" }
+        },
+        {
+          "label": "Crédit Auto 60 Mois",
+          "values": [
+            "PMT (Mensualité)",
+            "PV 35 000 €, FV 0 €, 5,9 %, N=60",
+            "-675,02 € / mois",
+            "5 501,31 €"
+          ],
+          "params": { "n": "60", "iy": "5.9", "pv": "35000", "pmt": "-675.02", "fv": "0" }
+        },
+        {
+          "label": "Rendement Requis",
+          "values": [
+            "I/Y (Taux Annuel)",
+            "PV -50k €, PMT -500 €/mois, FV 500k €, N=180",
+            "11,2353 % / an",
+            "360 000,00 €"
+          ],
+          "params": { "n": "180", "iy": "11.2353", "pv": "-50000", "pmt": "-500", "fv": "500000" }
+        },
+        {
+          "label": "Objectif 1 000 000 €",
+          "values": [
+            "N (Périodes)",
+            "PV -50k €, PMT -1 500 €/mois, 8,0 %, FV 1M €",
+            "224,83 mois (18,74 ans)",
+            "612 747,67 €"
+          ],
+          "params": { "n": "224.83", "iy": "8", "pv": "-50000", "pmt": "-1500", "fv": "1000000" }
+        },
+        {
+          "label": "Actualisation de Flux",
+          "values": [
+            "PV (Valeur Actuelle)",
+            "FV 100k €, PMT 500 €/mois, 8,0 %, N=120",
+            "-86 263,09 €",
+            "73 736,91 €"
+          ],
+          "params": { "n": "120", "iy": "8", "pv": "-86263.09", "pmt": "500", "fv": "100000" }
+        }
+      ],
+      "de": [
+        {
+          "label": "Altersvorsorge (20 Jahre)",
+          "values": [
+            "FV (Endwert)",
+            "PV -25.000 €, PMT -1.000 €/Mt., 7,2 %, N=240",
+            "638.826,69 €",
+            "373.826,69 €"
+          ],
+          "params": { "n": "240", "iy": "7.2", "pv": "-25000", "pmt": "-1000", "fv": "0" }
+        },
+        {
+          "label": "30-Jahre-Baufinanzierung",
+          "values": [
+            "PMT (Rate)",
+            "PV 400.000 €, FV 0 €, 6,5 %, N=360",
+            "-2.528,27 € / Mt.",
+            "510.177,95 €"
+          ],
+          "params": { "n": "360", "iy": "6.5", "pv": "400000", "pmt": "-2528.27", "fv": "0" }
+        },
+        {
+          "label": "60-Monate-Autofinanzierung",
+          "values": [
+            "PMT (Rate)",
+            "PV 35.000 €, FV 0 €, 5,9 %, N=60",
+            "-675,02 € / Mt.",
+            "5.501,31 €"
+          ],
+          "params": { "n": "60", "iy": "5.9", "pv": "35000", "pmt": "-675.02", "fv": "0" }
+        },
+        {
+          "label": "Benötigte Rendite",
+          "values": [
+            "I/Y (Jahreszins)",
+            "PV -50k €, PMT -500 €/Mt., FV 500k €, N=180",
+            "11,2353 % p. a.",
+            "360.000,00 €"
+          ],
+          "params": { "n": "180", "iy": "11.2353", "pv": "-50000", "pmt": "-500", "fv": "500000" }
+        },
+        {
+          "label": "Laufzeit bis 1.000.000 €",
+          "values": [
+            "N (Perioden)",
+            "PV -50k €, PMT -1.500 €/Mt., 8,0 %, FV 1M €",
+            "224,83 Mt. (18,74 J.)",
+            "612.747,67 €"
+          ],
+          "params": { "n": "224.83", "iy": "8", "pv": "-50000", "pmt": "-1500", "fv": "1000000" }
+        },
+        {
+          "label": "Barwert-Abzinsung",
+          "values": [
+            "PV (Barwert)",
+            "FV 100k €, PMT 500 €/Mt., 8,0 %, N=120",
+            "-86.263,09 €",
+            "73.736,91 €"
+          ],
+          "params": { "n": "120", "iy": "8", "pv": "-86263.09", "pmt": "500", "fv": "100000" }
         }
       ]
     }

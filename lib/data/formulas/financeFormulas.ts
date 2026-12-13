@@ -6,6 +6,65 @@
 import type { CalculatorFormulaDef } from './types';
 
 export const financeFormulas: CalculatorFormulaDef[] = [
+  // 0. Unified 5-Variable Time Value of Money (TVM) Equation — Dedicated for Finance Calculator
+  {
+    slugs: ['finance-calculator'],
+    name: 'Unified Time Value of Money (TVM) Equation',
+    formula: 'PV(1 + r)^N + PMT(1 + r·t)[((1 + r)^N − 1) / r] + FV = 0',
+    latex: 'PV(1 + r)^N + \\text{PMT}(1 + r \\cdot t)\\frac{(1 + r)^N - 1}{r} + FV = 0',
+    variables: [
+      { symbol: 'FV', name: 'Future Value', description: 'Ending balance or lump-sum payoff after N compounding periods' },
+      { symbol: 'PV', name: 'Present Value', description: 'Starting lump sum, loan principal, or discounted current value' },
+      { symbol: 'PMT', name: 'Periodic Payment', description: 'Recurring fixed deposit or loan installment made each period (P/Y)' },
+      { symbol: 'r', name: 'Periodic Interest Rate', description: 'Effective rate per payment period derived from nominal I/Y, P/Y, and C/Y' },
+      { symbol: 'N', name: 'Number of Periods', description: 'Total number of payment periods across the full horizon (Years × P/Y)' },
+      { symbol: 't', name: 'Annuity Timing Flag', description: '0 for Ordinary Annuity (END of period) or 1 for Annuity Due (BGN of period)' },
+    ],
+    stepByStep: '1. Convert annual I/Y into effective periodic rate r using P/Y and C/Y. 2. Set annuity timing t = 0 (END) or t = 1 (BGN) and apply cash-flow signs (outflows negative, inflows positive). 3. Solve algebraically for FV, PV, PMT, or N, or iterate via safeguarded Newton-Raphson for I/Y.',
+    faq: {
+      question: 'What is the unified Time Value of Money (TVM) formula used by a Finance Calculator?',
+      answer: 'The unified TVM identity is PV(1 + r)^N + PMT(1 + r·t)[((1 + r)^N − 1) / r] + FV = 0, where PV is Present Value, FV is Future Value, PMT is periodic payment, r is the periodic interest rate, N is total periods, and t is 0 (end-of-period) or 1 (beginning-of-period). Given any four variables, the calculator solves uniquely for the fifth.',
+    },
+    translations: {
+      es: {
+        name: 'Ecuación Unificada del Valor del Dinero en el Tiempo (TVM)',
+        variables: [
+          { symbol: 'FV', name: 'Valor Futuro', description: 'Saldo final o importe acumulado tras N períodos' },
+          { symbol: 'PV', name: 'Valor Presente', description: 'Capital inicial, importe financiado o valor actual descontado' },
+          { symbol: 'PMT', name: 'Pago Periódico', description: 'Cuota o aportación fija realizada en cada período (P/Y)' },
+          { symbol: 'r', name: 'Tasa Periódica Efectiva', description: 'Tipo por período calculado a partir de I/Y nominal, P/Y y C/Y' },
+          { symbol: 'N', name: 'Número de Períodos', description: 'Total de períodos de pago en el horizonte (Años × P/Y)' },
+          { symbol: 't', name: 'Momento del Pago', description: '0 para renta vencida (END) o 1 para renta anticipada (BGN)' },
+        ],
+        stepByStep: '1. Convierta I/Y anual en la tasa periódica efectiva r según P/Y y C/Y. 2. Defina t = 0 (final) o t = 1 (inicio) y use signo negativo para salidas y positivo para entradas. 3. Despeje FV, PV, PMT o N algebraicamente, o calcule I/Y mediante Newton-Raphson.',
+      },
+      fr: {
+        name: 'Équation Unifiée de la Valeur Temporelle de l’Argent (TVM)',
+        variables: [
+          { symbol: 'FV', name: 'Valeur Future', description: 'Capital final accumulé ou solde restant après N périodes' },
+          { symbol: 'PV', name: 'Valeur Actuelle', description: 'Capital initial, montant emprunté ou valeur actualisée' },
+          { symbol: 'PMT', name: 'Versement Périodique', description: 'Mensualité ou épargne fixe versée à chaque période (P/Y)' },
+          { symbol: 'r', name: 'Taux Périodique Effectif', description: 'Taux par période de paiement calculé depuis I/Y, P/Y et C/Y' },
+          { symbol: 'N', name: 'Nombre de Périodes', description: 'Nombre total d’échéances sur toute la durée (Années × P/Y)' },
+          { symbol: 't', name: 'Échéance du Paiement', description: '0 pour fin de période (END) ou 1 pour début de période (BGN)' },
+        ],
+        stepByStep: '1. Convertissez le taux nominal I/Y en taux périodique effectif r selon P/Y et C/Y. 2. Choisissez t = 0 (terme échu) ou t = 1 (terme à échoir) avec la convention de signe. 3. Résolvez FV, PV, PMT ou N algébriquement, ou I/Y par Newton-Raphson.',
+      },
+      de: {
+        name: 'Einheitliche Zeitwertformel des Geldes (TVM-Gleichung)',
+        variables: [
+          { symbol: 'FV', name: 'Endwert (Zukunftswert)', description: 'Endkapital oder Restschuld nach N Perioden' },
+          { symbol: 'PV', name: 'Barwert', description: 'Anfangskapital, Darlehenssumme oder abgezinster Gegenwartswert' },
+          { symbol: 'PMT', name: 'Periodische Zahlung', description: 'Regelmäßige Sparrate oder Kreditrate je Zahlungsperiode (P/Y)' },
+          { symbol: 'r', name: 'Periodenzinssatz', description: 'Effektiver Zinssatz je Zahlungsperiode aus I/Y, P/Y und C/Y' },
+          { symbol: 'N', name: 'Anzahl der Perioden', description: 'Gesamtzahl aller Zahlungsperioden über die Laufzeit (Jahre × P/Y)' },
+          { symbol: 't', name: 'Zahlungszeitpunkt', description: '0 für nachschüssig (END) oder 1 für vorschüssig (BGN)' },
+        ],
+        stepByStep: '1. Rechnen Sie den Nominalzins I/Y über P/Y und C/Y in den Periodenzins r um. 2. Wählen Sie t = 0 (nachschüssig) oder t = 1 (vorschüssig) samt Vorzeichenkonvention. 3. Lösen Sie algebraisch nach FV, PV, PMT oder N bzw. numerisch nach I/Y auf.',
+      },
+    },
+  },
+
   // 1. Standard Amortization
   {
     slugs: [
@@ -69,7 +128,7 @@ export const financeFormulas: CalculatorFormulaDef[] = [
   {
     slugs: [
       'compound-interest-calculator', 'investment-calculator', 'savings-calculator',
-      'future-value-calculator', 'cd-calculator', 'average-return-calculator', 'finance-calculator',
+      'future-value-calculator', 'cd-calculator', 'average-return-calculator',
       's-and-p-500-calculator', 'dividend-reinvestment-calculator', 'high-yield-savings-calculator',
       'certificate-of-deposit-calculator', 'mutual-fund-calculator',
     ],
