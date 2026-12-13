@@ -8585,5 +8585,156 @@ export const scienceMathMatrices: CalculatorMatrixDef[] = [
         "params": { "mode": "convert", "months": "206" }
       }
     ]
+  },
+  {
+    "slugs": [
+      "conversion-calculator"
+    ],
+    "title": "Essential Metric ↔ Imperial & Engineering Unit Conversion Matrix (NIST Exact)",
+    "description": "Click any row to load that exact unit pair directly into the interactive converter above with NIST/SI factors.",
+    "headers": [
+      "Conversion Pair",
+      "Sample Input",
+      "Converted Output",
+      "Exact Factor / Formula",
+      "Key Benchmark"
+    ],
+    "translations": {
+      "es": {
+        "title": "Matriz de Conversión de Unidades SI ↔ Imperial e Ingeniería (Exacta NIST)",
+        "description": "Haz clic en cualquier fila para cargar ese par de unidades directamente en el conversor interactivo superior.",
+        "headers": [
+          "Par de Conversión",
+          "Valor Ejemplo",
+          "Resultado Exacto",
+          "Factor o Fórmula",
+          "Referencia Clave"
+        ]
+      },
+      "fr": {
+        "title": "Matrice de Conversion d’Unités SI ↔ Impérial & Ingénierie (Exacte NIST)",
+        "description": "Cliquez sur une ligne pour charger directement la paire d’unités correspondante dans le convertisseur ci-dessus.",
+        "headers": [
+          "Paire d’Unités",
+          "Entrée Exemple",
+          "Résultat Exact",
+          "Facteur / Formule",
+          "Repère Clé"
+        ]
+      },
+      "de": {
+        "title": "SI ↔ Imperial & Technik Einheitenumrechnungs-Matrix (NIST-Exakt)",
+        "description": "Klicken Sie auf eine Zeile, um genau dieses Einheitenpaar direkt im Umrechner oben zu laden.",
+        "headers": [
+          "Einheitenpaar",
+          "Beispielwert",
+          "Umrechnungsergebnis",
+          "Faktor / Formel",
+          "Wichtiger Richtwert"
+        ]
+      }
+    },
+    "rows": [
+      {
+        "label": "Length: cm → inches",
+        "values": [
+          "68.5 cm",
+          "26.9685 in",
+          "÷ 2.54 (exact)",
+          "1 in = 2.54 cm"
+        ],
+        "params": { "cat": "length", "from": "cm", "to": "in", "val": "68.5" }
+      },
+      {
+        "label": "Weight: kg → pounds",
+        "values": [
+          "70 kg",
+          "154.3236 lb",
+          "÷ 0.45359237",
+          "1 kg = 2.20462 lb"
+        ],
+        "params": { "cat": "weight", "from": "kg", "to": "lb", "val": "70" }
+      },
+      {
+        "label": "Temperature: °C → °F",
+        "values": [
+          "25 °C",
+          "77 °F",
+          "(°C × 9/5) + 32",
+          "-40 °C = -40 °F"
+        ],
+        "params": { "cat": "temperature", "from": "c", "to": "f", "val": "25" }
+      },
+      {
+        "label": "Volume (US): US gal → L",
+        "values": [
+          "1 US gal",
+          "3.7854 L",
+          "× 3.785411784",
+          "128 US fl oz"
+        ],
+        "params": { "cat": "volume", "from": "gal", "to": "l", "val": "1" }
+      },
+      {
+        "label": "Volume (UK): UK gal → L",
+        "values": [
+          "1 UK gal",
+          "4.5461 L",
+          "× 4.54609",
+          "+20.1% vs US gal"
+        ],
+        "params": { "cat": "volume", "from": "gal_uk", "to": "l", "val": "1" }
+      },
+      {
+        "label": "Area: ft² → m²",
+        "values": [
+          "1,000 ft²",
+          "92.903 m²",
+          "× 0.09290304",
+          "1 m² = 10.7639 ft²"
+        ],
+        "params": { "cat": "area", "from": "ft2", "to": "m2", "val": "1000" }
+      },
+      {
+        "label": "Speed: mph → km/h",
+        "values": [
+          "60 mph",
+          "96.5606 km/h",
+          "× 1.609344 (exact)",
+          "26.8224 m/s"
+        ],
+        "params": { "cat": "speed", "from": "mph", "to": "km_h", "val": "60" }
+      },
+      {
+        "label": "Pressure: PSI → bar",
+        "values": [
+          "35 psi",
+          "2.4132 bar",
+          "× 0.06894757",
+          "1 atm = 14.696 psi"
+        ],
+        "params": { "cat": "pressure", "from": "psi", "to": "bar", "val": "35" }
+      },
+      {
+        "label": "Data: GiB → GB",
+        "values": [
+          "1 GiB",
+          "1.0737 GB",
+          "× 1.073741824",
+          "512 GB = 476.84 GiB"
+        ],
+        "params": { "cat": "data", "from": "GiB", "to": "GB", "val": "1" }
+      },
+      {
+        "label": "Fuel: US MPG → L/100km",
+        "values": [
+          "30 MPG (US)",
+          "7.8405 L/100km",
+          "235.214583 ÷ MPG",
+          "12.754 km/L"
+        ],
+        "params": { "cat": "fuel", "from": "mpg_us", "to": "l_100km", "val": "30" }
+      }
+    ]
   }
 ];

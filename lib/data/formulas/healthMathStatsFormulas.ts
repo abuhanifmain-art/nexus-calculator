@@ -1238,4 +1238,55 @@ export const healthMathStatsFormulas: CalculatorFormulaDef[] = [
       },
     },
   },
+
+  // Universal Unit Conversion (SI Pivot, Affine Temperature & Reciprocal Fuel Economy)
+  {
+    slugs: ['conversion-calculator'],
+    name: 'Universal SI Unit Conversion, Temperature Affine & Reciprocal Fuel Formulas',
+    formula: 'V_to = V_from × (f_from / f_to)  |  °F = (°C × 9/5) + 32  |  L/100km = 235.214583 / MPG_US',
+    latex: 'V_{\\text{to}} = V_{\\text{from}} \\cdot \\frac{f_{\\text{from}}}{f_{\\text{to}}}, \\quad T_{^\\circ\\text{F}} = \\frac{9}{5}T_{^\\circ\\text{C}} + 32, \\quad \\text{L/100km} = \\frac{235.214583}{\\text{MPG}_{\\text{US}}}',
+    variables: [
+      { symbol: 'V_from, V_to', name: 'Source & Target Value', description: 'Measured magnitude in source and destination units' },
+      { symbol: 'f_from, f_to', name: 'SI Pivot Factors', description: 'Exact NIST/SI value of 1 unit in the category base (e.g., 1 in = 0.0254 m, 1 lb = 0.45359237 kg)' },
+      { symbol: 'T_°C, T_°F', name: 'Affine Temperature Scales', description: 'Shifted-zero thermal scales (0 °C = 32 °F = 273.15 K; intersection at -40 °C = -40 °F)' },
+      { symbol: 'MPG, L/100km', name: 'Reciprocal Fuel Economy', description: 'Inverse distance-per-fuel vs. fuel-per-100 km relationship' },
+    ],
+    stepByStep: '1. For proportional categories (length, weight, volume, area, speed, time, data, pressure, energy, power, angle), convert source input to the SI base unit by multiplying by f_from, then divide by f_to. 2. For temperature, apply affine shift-and-scale via Celsius/Kelvin. 3. For fuel economy, divide 235.214583 (US) or 282.480936 (UK) by MPG to obtain L/100km.',
+    faq: {
+      question: 'Why does converting through an SI base pivot prevent rounding drift?',
+      answer: 'Converting source → SI base → target using exact IEEE-754 double-precision constants (such as 1 in = 0.0254 m and 1 lb = 0.45359237 kg) guarantees symmetry across all 153 units without cumulative rounding errors.',
+    },
+    translations: {
+      es: {
+        name: 'Fórmulas Universales de Conversión SI, Temperatura Afín y Consumo Recíproco',
+        variables: [
+          { symbol: 'V_from, V_to', name: 'Valor Origen y Destino', description: 'Magnitud medida en la unidad inicial y en la unidad objetivo' },
+          { symbol: 'f_from, f_to', name: 'Factores Pivote SI', description: 'Equivalencia exacta NIST/SI de 1 unidad en la base (1 in = 0,0254 m; 1 lb = 0,45359237 kg)' },
+          { symbol: 'T_°C, T_°F', name: 'Escalas Térmicas Afines', description: 'Escalas con cero desplazado (0 °C = 32 °F = 273,15 K; cruce en -40 °C = -40 °F)' },
+          { symbol: 'MPG, L/100km', name: 'Consumo Recíproco', description: 'Relación inversa entre millas por galón y litros cada 100 km' },
+        ],
+        stepByStep: '1. En categorías proporcionales, multiplique el valor por el factor pivote SI f_from y divida entre f_to. 2. En temperatura, aplique transformación afín mediante Celsius/Kelvin. 3. En consumo, divida 235,214583 (EE. UU.) o 282,480936 (UK) entre MPG.',
+      },
+      fr: {
+        name: 'Formules Universelles de Conversion SI, Température Affine & Carburant Réciproque',
+        variables: [
+          { symbol: 'V_from, V_to', name: 'Valeurs Source et Cible', description: 'Grandeur exprimée dans l’unité de départ et d’arrivée' },
+          { symbol: 'f_from, f_to', name: 'Facteurs Pivot SI', description: 'Équivalent exact NIST/SI de 1 unité dans la base (1 in = 0,0254 m ; 1 lb = 0,45359237 kg)' },
+          { symbol: 'T_°C, T_°F', name: 'Échelles Thermiques Affines', description: 'Zéros décalés (0 °C = 32 °F = 273,15 K ; croisement à -40 °C = -40 °F)' },
+          { symbol: 'MPG, L/100km', name: 'Consommation Réciproque', description: 'Relation inverse entre distance par gallon et litres aux 100 km' },
+        ],
+        stepByStep: '1. Pour les grandeurs proportionnelles, multipliez par le pivot SI f_from puis divisez par f_to. 2. Pour la température, appliquez la transformation affine via Celsius/Kelvin. 3. Pour le carburant, divisez 235,214583 (US) ou 282,480936 (UK) par MPG.',
+      },
+      de: {
+        name: 'Universelle SI-Umrechnungs-, Affine Temperatur- & Reziproke Verbrauchsformeln',
+        variables: [
+          { symbol: 'V_from, V_to', name: 'Ausgangs- & Zielwert', description: 'Messgröße in der Ausgangs- und Zieleinheit' },
+          { symbol: 'f_from, f_to', name: 'SI-Basisfaktoren', description: 'Exakter NIST/SI-Wert einer Einheit in der Basis (1 in = 0,0254 m; 1 lb = 0,45359237 kg)' },
+          { symbol: 'T_°C, T_°F', name: 'Affine Temperaturskalen', description: 'Verschobene Nullpunkte (0 °C = 32 °F = 273,15 K; Schnittpunkt -40 °C = -40 °F)' },
+          { symbol: 'MPG, L/100km', name: 'Reziproker Verbrauch', description: 'Kehrwertbeziehung zwischen Meilen pro Gallone und Litern je 100 km' },
+        ],
+        stepByStep: '1. Bei proportionalen Größen mit dem SI-Basisfaktor f_from multiplizieren und durch f_to teilen. 2. Bei Temperaturen affine Transformation über Celsius/Kelvin anwenden. 3. Bei Verbrauch 235,214583 (US) bzw. 282,480936 (UK) durch MPG teilen.',
+      },
+    },
+  },
 ];

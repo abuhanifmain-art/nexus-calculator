@@ -1034,16 +1034,49 @@ const baseCalculators: CalculatorDef[] = [
       fr: "convertisseur-d-unites",
       de: "einheitenumrechner"
     },
-    title: "Conversion Calculator",
+    title: "Unit Converter & Conversion Calculator",
     category: "Other",
-    description: "Quickly convert between metric and imperial units. Use our free conversion calculator for length, weight, temperature, volume, and more.",
+    description: "Convert 153 Metric (SI) and Imperial units across 13 categories: length, weight, temperature, volume, area, speed, time, data, pressure, energy, power, fuel, and angle.",
     meta: {
-       title: "Conversion Calculator | Fast & Accurate Unit Converter",
-       description: "Free online conversion calculator. Instantly convert metric to imperial and vice versa. Supports length, weight, temperature, and volume conversions.",
-       keywords: "conversion calculator, unit converter, metric conversion, imperial conversion, length converter, weight converter, temperature conversion",
-      lastUpdated: "2025-03-01"
+      title: "Unit Converter & Conversion Calculator — 150+ SI Units",
+      description: "Free online Unit Converter & Conversion Calculator. Convert 150+ Metric (SI) & Imperial units across 13 categories with live formulas and zero drift.",
+      keywords: "conversion calculator, unit converter, metric to imperial converter, length converter, weight converter, temperature converter, volume converter, area converter, speed converter, pressure converter, data storage converter",
+      lastUpdated: "2026-12-13"
     },
-    fields: [],
+    fields: [
+      {
+        id: "lengthCm",
+        label: "Length (cm → in)",
+        type: "number",
+        defaultValue: 100,
+        unit: "cm",
+        helpText: "Centimeters to convert into inches, feet, and meters"
+      },
+      {
+        id: "weightKg",
+        label: "Weight / Mass (kg → lbs)",
+        type: "number",
+        defaultValue: 70,
+        unit: "kg",
+        helpText: "Kilograms to convert into pounds and ounces"
+      },
+      {
+        id: "tempC",
+        label: "Temperature (°C → °F)",
+        type: "number",
+        defaultValue: 25,
+        unit: "°C",
+        helpText: "Celsius temperature to convert into Fahrenheit and Kelvin"
+      },
+      {
+        id: "volumeL",
+        label: "Volume (L → US gal)",
+        type: "number",
+        defaultValue: 10,
+        unit: "L",
+        helpText: "Liters to convert into US and UK Imperial gallons"
+      }
+    ],
     logicModule: "math"
   },
   {

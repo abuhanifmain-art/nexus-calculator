@@ -1,97 +1,100 @@
 ---
 title: "Unit Converter & Conversion Calculator"
-description: "Free online Unit Converter & Conversion Calculator. Instantly convert length, weight, volume, temperature, area, and speed between Metric (SI) and Imperial units."
-metaTitle: "Unit Converter — 150+ Length, Weight & Temp Units"
-metaDescription: "Free online Unit Converter & Conversion Calculator. Convert 150+ Metric & Imperial units for length, weight, area, volume, speed & temperature instantly."
-metaKeywords: "unit converter, unit conversion, conversion calculator, metric to imperial converter, measurement converter, length converter, weight converter, volume converter, temperature converter"
+description: "Free online Unit Converter & Conversion Calculator. Instantly convert 153 Metric (SI) and Imperial units across 13 categories with live formulas and zero rounding drift."
+metaTitle: "Unit Converter & Conversion Calculator — 150+ SI Units"
+metaDescription: "Free online Unit Converter & Conversion Calculator. Convert 150+ Metric (SI) & Imperial units across 13 categories with live formulas and zero drift."
+metaKeywords: "conversion calculator, unit converter, unit conversion, metric to imperial converter, measurement converter, length converter, weight converter, volume converter, temperature converter, area converter, speed converter, pressure converter, data storage converter"
+features:
+  - "153 NIST- and SI-calibrated units spanning 13 categories: Length, Weight & Mass, Temperature, Volume (US & UK Imperial), Area, Speed, Time, Data Storage (SI vs. IEC binary), Pressure, Energy, Power, Fuel Economy, and Angle"
+  - "Instant cross-category unit search bar and 10 one-click popular conversion chips (cm→in, kg→lb, °C→°F, L→gal, ft²→m², mph→km/h, PSI→bar, GB→GiB, MPG→L/100km)"
+  - "Drift-free bidirectional calculator with atomic category switching, zero-drift unit swap, live conversion formula readout, and customizable decimal precision (Auto, 2, 4, or 6 decimals)"
+  - "Live All-Units Comparison Grid showing your input simultaneously across every unit in the active category with one-click copy, shareable URL links, and PDF print export"
+  - "Thermodynamic absolute-zero guard (-273.15 °C / 0 K) for Celsius, Fahrenheit, Kelvin, and Rankine, plus exact reciprocal math for MPG ↔ L/100km fuel economy"
+useCases:
+  - "Converting international dimensions (cm to inches, feet to meters, sq ft to m²) for construction, engineering drawings, real estate, and online shopping"
+  - "Translating weights and cooking or liquid capacities (kg to lbs, grams to ounces, US gallons vs. UK Imperial gallons, cups to mL)"
+  - "Solving physics, HVAC, automotive, and IT sizing tasks across PSI/bar/atm pressure, kcal/kJ/BTU/kWh energy, hp/kW power, and decimal GB vs. binary GiB storage"
+  - "Comparing vehicle fuel economy between US MPG, UK Imperial MPG, km/L, and European L/100km"
+howToSteps:
+  - "Pick any of the 13 measurement categories (or type a unit name like psi, GiB, gallon, or knot into the quick search bar)."
+  - "Choose your From and To units, or click one of the 10 Popular Conversion chips to jump straight to common pairs."
+  - "Type a number into either the From or To field — both sides update bidirectionally in real time alongside the exact NIST conversion formula."
+  - "Inspect the All-Units Comparison Grid below to view every equivalent unit at once, click any card to copy, or press Share to copy a pre-filled link."
 faqs:
-  - question: "How do I convert inches to centimeters?"
-    answer: "To convert inches to centimeters, multiply the length in inches by the exact international factor of 2.54. For example, 10 inches × 2.54 = 25.4 centimeters. To convert centimeters back to inches, divide by 2.54 (or multiply by 0.393701)."
-  - question: "How do you convert Celsius to Fahrenheit?"
-    answer: "To convert Celsius (°C) to Fahrenheit (°F), multiply the Celsius temperature by 1.8 (9/5) and add 32: °F = (°C × 1.8) + 32. For example, 20°C × 1.8 + 32 = 68°F. To convert Fahrenheit to Celsius, subtract 32 and divide by 1.8."
+  - question: "How do I convert inches to centimeters (and cm to inches)?"
+    answer: "Under the 1959 International Yard and Pound Agreement, 1 inch equals exactly 2.54 centimeters. Multiply inches by 2.54 to get cm (for example, 12 in × 2.54 = 30.48 cm), or divide centimeters by 2.54 to get inches (for example, 68.5 cm ÷ 2.54 = 26.9685 in)."
+  - question: "How do you convert Celsius to Fahrenheit and Kelvin?"
+    answer: "Multiply Celsius (°C) by 9/5 (1.8) and add 32 to get Fahrenheit: °F = (°C × 1.8) + 32 (so 25 °C = 77 °F). To convert Fahrenheit to Celsius, subtract 32 and multiply by 5/9. For Kelvin (SI absolute scale), add 273.15 to Celsius (0 °C = 273.15 K). Celsius and Fahrenheit intersect at exactly -40 °C = -40 °F."
   - question: "How many pounds are in a kilogram?"
-    answer: "One kilogram (kg) is equal to approximately 2.20462262 pounds (lbs) under the international avoirdupois standard (where 1 lb = 0.45359237 kg exactly). Multiply kilograms by 2.20462 to get pounds."
-  - question: "How many liters are in a US gallon vs a UK Imperial gallon?"
-    answer: "One US liquid gallon equals exactly 3.785411784 liters (L), whereas one UK Imperial gallon equals 4.54609 liters. Always check whether a fuel or liquid volume specification uses US Customary or British Imperial gallons."
-  - question: "What is the difference between the Metric (SI) and Imperial unit systems?"
-    answer: "The International System of Units (SI / Metric) is a decimal, base-10 measurement standard built on meters, kilograms, liters, and Celsius. The US Customary and British Imperial systems use non-decimal ratios (12 inches per foot, 16 ounces per pound, 5,280 feet per mile)."
+    answer: "One avoirdupois pound is legally defined as exactly 0.45359237 kilograms, so 1 kilogram equals approximately 2.20462262 pounds. Multiply kilograms by 2.204623 to get pounds (for example, 70 kg = 154.32 lbs) or multiply pounds by 0.45359237 to get kilograms."
+  - question: "How many liters are in a US gallon vs. a UK Imperial gallon?"
+    answer: "One US liquid gallon equals exactly 3.785411784 liters (128 US fl oz), whereas one UK Imperial gallon equals exactly 4.54609 liters (160 UK fl oz) — about 20.1% larger. Always verify whether a fuel tank, paint tin, or recipe specifies US Customary or UK Imperial volume."
+  - question: "How do I convert square feet to square meters?"
+    answer: "Because area is two-dimensional, linear conversion factors must be squared: since 1 foot = 0.3048 meters, 1 square foot = 0.3048² = 0.09290304 square meters (and 1 m² = 10.76391 sq ft). For example, a 1,000 sq ft apartment equals 92.90 m²."
+  - question: "How do I convert mph to km/h and knots?"
+    answer: "Multiply miles per hour (mph) by exactly 1.609344 to get kilometers per hour (km/h) — for example, 60 mph = 96.56 km/h. To convert knots (nautical miles per hour) to km/h, multiply by 1.852 (so 100 knots = 185.2 km/h ≈ 115.08 mph)."
+  - question: "What is the difference between GB (Gigabyte) and GiB (Gibibyte)?"
+    answer: "A decimal Gigabyte (GB, SI standard used by drive manufacturers) equals 1,000³ = 1,000,000,000 bytes, while a binary Gibibyte (GiB, IEC standard used by operating systems and RAM) equals 1,024³ = 1,073,741,824 bytes. That 7.37% gap explains why a 512 GB SSD shows up as roughly 476.84 GiB in Windows."
+  - question: "How does fuel economy convert between MPG and L/100km?"
+    answer: "MPG (distance per fuel volume) and L/100km (fuel volume per 100 km) are reciprocals, not linear ratios: L/100km = 235.214583 ÷ MPG (US), or 282.480936 ÷ MPG (UK Imperial). For example, 30 US MPG equals 7.84 L/100km, and 50 US MPG equals 4.70 L/100km."
 ---
 
-## All-in-One Online Unit Converter & Conversion Calculator
+## All-in-One Online Unit Converter & Conversion Calculator (153 Units, 13 Categories)
 
-Whether you are engineering a mechanical component, scaling a recipe from Europe, checking international luggage weight limits, or solving physics and chemistry equations, switching between measurement systems requires exact conversion factors.
+Whether you are reading an international blueprint, checking luggage weight limits, scaling a European recipe, sizing a tire or compressor in PSI vs. bar, calculating SSD storage in GB vs. GiB, or solving physics and chemistry problems, switching between measurement systems demands exact, NIST-verified constants.
 
-Our **Unit Converter & Conversion Calculator** provides instant, high-precision unit conversions across **Length, Weight & Mass, Volume, Temperature, Area, Speed, Pressure, and Digital Storage**—bridging the **Metric System (SI)** and the **US Customary / Imperial System** with zero rounding drift.
+Our **Unit Converter & Conversion Calculator** combines **153 calibrated units** across **13 categories** — **Length, Weight & Mass, Temperature, Volume (US & UK), Area, Speed, Time, Data Storage, Pressure, Energy, Power, Fuel Economy, and Angle** — bridging the **Metric System (SI)** and **US Customary / British Imperial Systems** with zero rounding drift and live formula transparency.
 
 ---
 
-### Quick Unit Conversion Reference Table (Metric ↔ Imperial)
+### Quick Unit Conversion Reference Table (Metric ↔ Imperial & Engineering)
 
-Use the NIST-calibrated reference table below for the most frequent everyday and technical unit conversions:
+Use this NIST-calibrated reference chart for the highest-frequency daily, scientific, and engineering conversions:
 
 | Category | From Unit | To Unit | Exact / Standard Factor | Worked Example |
 | :--- | :--- | :--- | :--- | :--- |
-| **Length** | Inches (`in`) | Centimeters (`cm`) | `× 2.54` (exact) | `12 in = 30.48 cm` |
+| **Length** | Inches (`in`) | Centimeters (`cm`) | `× 2.54` (exact) | `12 in = 30.48 cm` (`68.5 cm = 26.97 in`) |
 | **Length** | Feet (`ft`) | Meters (`m`) | `× 0.3048` (exact) | `10 ft = 3.048 m` |
 | **Length** | Miles (`mi`) | Kilometers (`km`) | `× 1.609344` (exact) | `5 mi = 8.0467 km` |
-| **Weight / Mass** | Kilograms (`kg`) | Pounds (`lbs`) | `× 2.204623` | `75 kg = 165.35 lbs` |
-| **Weight / Mass** | Ounces (`oz`) | Grams (`g`) | `× 28.34952` | `8 oz = 226.80 g` |
-| **Volume** | US Gallons (`gal`) | Liters (`L`) | `× 3.785412` | `15 gal = 56.78 L` |
-| **Volume** | Fluid Ounces (`fl oz`) | Milliliters (`mL`) | `× 29.57353` | `16 fl oz = 473.18 mL` |
-| **Temperature** | Celsius (`°C`) | Fahrenheit (`°F`) | `(°C × 1.8) + 32` | `25 °C = 77 °F` |
-| **Area** | Square Feet (`sq ft`) | Square Meters (`m²`) | `× 0.092903` | `1,000 sq ft = 92.90 m²` |
-| **Speed** | Miles per Hour (`mph`) | Kilometers per Hour (`km/h`) | `× 1.609344` | `60 mph = 96.56 km/h` |
+| **Weight / Mass** | Kilograms (`kg`) | Pounds (`lbs`) | `÷ 0.45359237` (`× 2.204623`) | `70 kg = 154.32 lbs` |
+| **Weight / Mass** | Ounces (`oz`) | Grams (`g`) | `× 28.349523` | `8 oz = 226.80 g` |
+| **Volume (US)** | US Gallons (`US gal`) | Liters (`L`) | `× 3.785411784` (exact) | `15 US gal = 56.78 L` |
+| **Volume (UK)** | UK Imperial Gallons (`UK gal`) | Liters (`L`) | `× 4.54609` (exact) | `10 UK gal = 45.46 L` |
+| **Temperature** | Celsius (`°C`) | Fahrenheit (`°F`) | `(°C × 9/5) + 32` | `25 °C = 77 °F` (`-40 °C = -40 °F`) |
+| **Area** | Square Feet (`ft²`) | Square Meters (`m²`) | `× 0.09290304` (exact) | `1,000 ft² = 92.90 m²` |
+| **Speed** | Miles per Hour (`mph`) | Kilometers per Hour (`km/h`) | `× 1.609344` (exact) | `60 mph = 96.56 km/h` |
+| **Pressure** | PSI (`psi`) | Bar (`bar`) | `× 0.06894757` | `35 psi = 2.413 bar` |
+| **Data Storage** | Gibibytes (`GiB`) | Gigabytes (`GB`) | `× 1.073741824` | `512 GB = 476.84 GiB` |
+| **Fuel Economy** | US MPG (`mpg_us`) | Liters / 100 km (`L/100km`) | `235.214583 ÷ MPG` | `30 MPG = 7.84 L/100km` |
 
 ---
 
-### The Two Major Global Measurement Systems
+### The Three Mathematical Families of Unit Conversion
 
-#### 1. The International System of Units (SI / Metric System)
-Adopted as the official measurement standard by over 95% of the world's population and all international scientific bodies, the **Metric System (SI)** is engineered around powers of `10`. Moving between magnitudes only requires shifting the decimal point:
-* **Kilo (`k`)** = `1,000` base units (`1 km = 1,000 m`, `1 kg = 1,000 g`)
-* **Centi (`c`)** = `0.01` base units (`100 cm = 1 m`)
-* **Milli (`m`)** = `0.001` base units (`1,000 mm = 1 m`, `1,000 mL = 1 L`)
-* **Micro (`μ`)** = `0.000001` base units (`1,000,000 μm = 1 m`)
+#### 1. Proportional Scaling via SI Base Units (11 Categories)
+Length, mass, volume, area, speed, time, data, pressure, energy, power, and angle all share a true zero (`0 m = 0 ft`, `0 kg = 0 lb`). Every unit converts via an exact SI base factor $f$:
 
-#### 2. The US Customary & British Imperial Systems
-Primarily used in the United States, and for select applications in the United Kingdom and Canada (such as road speed limits, body height in feet/inches, and real estate square footage), Imperial and Customary units use historical fractional ratios:
-* **Length:** `12 inches = 1 foot`, `3 feet = 1 yard`, `1,760 yards (5,280 feet) = 1 statute mile`.
-* **Mass / Weight:** `16 avoirdupois ounces = 1 pound`, `2,000 pounds = 1 US short ton` (`2,240 pounds = 1 UK long ton`).
-* **Liquid Volume (US):** `8 fluid ounces = 1 cup`, `2 cups = 1 pint`, `2 pints = 1 quart`, `4 quarts (128 fl oz) = 1 US gallon`.
+$$V_{\text{to}} = V_{\text{from}} \times \frac{f_{\text{from}}}{f_{\text{to}}}$$
 
----
+Because the 1959 International Yard and Pound Agreement fixed `1 in = 0.0254 m`, `1 ft = 0.3048 m`, `1 mi = 1,609.344 m`, and `1 lb = 0.45359237 kg` legally in terms of SI standards, chaining through the SI pivot produces exact conversions in both directions.
 
-### Core Unit Conversion Formulas Explained
-
-#### 1. Length & Distance Conversions
-Since the 1959 International Yard and Pound Agreement, the imperial inch is legally defined as **exactly `25.4 millimeters`** (`2.54 centimeters`). Every other linear conversion derives from this exact constant:
-* **Inches to Centimeters:** $\text{cm} = \text{in} \times 2.54$
-* **Feet to Meters:** $\text{m} = \text{ft} \times 0.3048$
-* **Meters to Feet:** $\text{ft} = \text{m} \times 3.2808399$
-* **Miles to Kilometers:** $\text{km} = \text{mi} \times 1.609344$
-
-#### 2. Weight & Mass Conversions
-Under international standards, one avoirdupois pound is defined as **exactly `0.45359237 kilograms`**:
-* **Kilograms to Pounds:** $\text{lbs} = \text{kg} \div 0.45359237 \approx \text{kg} \times 2.20462262$
-* **Pounds to Kilograms:** $\text{kg} = \text{lbs} \times 0.45359237$
-* **Grams to Ounces:** $\text{oz} = \text{g} \times 0.03527396$
-
-#### 3. Volume & Cooking Conversions
-Liquid volume requires special attention because a **US Fluid Ounce (`29.5735 mL`)** differs slightly from a **UK Imperial Fluid Ounce (`28.4131 mL`)**:
-* **US Gallons to Liters:** $\text{L} = \text{gal}_{\text{US}} \times 3.785411784$
-* **Liters to US Gallons:** $\text{gal}_{\text{US}} = \text{L} \times 0.26417205$
-* **US Cups to Milliliters:** $\text{mL} = \text{cups}_{\text{US}} \times 236.5882$
-
-#### 4. Temperature Scales (Celsius, Fahrenheit & Kelvin)
-Unlike length or mass, temperature scales do not share a common zero point (`0°C = 32°F = 273.15 K`), so conversions require both scaling and an additive offset:
+#### 2. Affine Transformations (Temperature: °C, °F, K, °R)
+Temperature scales use shifted zero points (`0 °C = 32 °F = 273.15 K = 491.67 °R`) and different degree step sizes:
 * **Celsius to Fahrenheit:** $T_{(^\circ\text{F})} = \left(T_{(^\circ\text{C})} \times \frac{9}{5}\right) + 32$
 * **Fahrenheit to Celsius:** $T_{(^\circ\text{C})} = \left(T_{(^\circ\text{F})} - 32\right) \times \frac{5}{9}$
 * **Celsius to Kelvin:** $T_{(\text{K})} = T_{(^\circ\text{C})} + 273.15$
+* **Kelvin to Rankine:** $T_{(^\circ\text{R})} = T_{(\text{K})} \times \frac{9}{5}$
+
+#### 3. Reciprocal Transformations (Fuel Economy: MPG ↔ L/100km)
+Distance-per-volume units (`MPG`, `km/L`) and volume-per-distance (`L/100km`) are inversely related:
+
+$$\text{L/100km} = \frac{100}{\text{km/L}} = \frac{235.214583}{\text{MPG}_{\text{US}}} = \frac{282.480936}{\text{MPG}_{\text{UK}}}$$
 
 ---
 
 ### How to Avoid Common Unit Conversion Errors in Engineering & Daily Use
 
-1. **Never Round Intermediate Conversion Factors:** When converting chained units (such as cubic feet per minute to liters per second), preserve at least 6 significant digits during calculation and round only the final displayed value.
-2. **Distinguish Square and Cubic Units:** Linear factors must be squared for area and cubed for volume. While `1 meter = 3.28084 feet`, `1 square meter = 10.7639 square feet` ($3.28084^2$) and `1 cubic meter = 35.3147 cubic feet` ($3.28084^3$).
-3. **Verify Mass vs. Force:** Kilograms (`kg`) measure mass, whereas pounds-force (`lbf`) and Newtons (`N`) measure force under gravity ($1\text{ kgf} \approx 9.80665\text{ N}$).
+1. **Never Round Intermediate Factors:** Preserve at least 6–8 significant digits during chained conversions and round only the displayed output. Our calculator keeps full IEEE-754 double precision internally and preserves your exact typed input when you press Swap.
+2. **Square Factors for Area and Cube Them for Volume:** While `1 m = 3.28084 ft`, `1 m² = 10.76391 ft²` ($3.28084^2$) and `1 m³ = 35.31467 ft³` ($3.28084^3$).
+3. **Separate US Customary vs. UK Imperial Liquids:** A UK Imperial pint (`568.26 mL`, 20 UK fl oz) is 20.1% larger than a US liquid pint (`473.18 mL`, 16 US fl oz). Both systems are included side-by-side in our Volume category.
+4. **Check Decimal (SI) vs. Binary (IEC) Data Prefixes:** Networking speeds (`Mbps`, `Gbps`) and drive labels (`GB`, `TB`) use base-10 powers (`1,000`), whereas RAM and OS file managers report base-2 binary units (`MiB`, `GiB`, `TiB`, powers of `1,024`).
