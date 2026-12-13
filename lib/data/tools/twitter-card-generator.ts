@@ -244,14 +244,14 @@ Using our Twitter Card Generator, you can build, preview, and export production-
   `,
 
   features: [
-    "Interactive builder supporting all four Twitter Card types: Summary, Summary Large Image, App, and Player",
-    "Pixel-accurate live preview rendering that mirrors exactly how cards appear in the X timeline",
-    "Automatic OG fallback detection showing which fields will inherit from Open Graph tags when twitter-specific tags are omitted",
-    "Image dimension analyzer with aspect ratio validation, file size checks, and safe zone crop preview",
-    "One-click Copy HTML and Download HTML export for seamless deployment into any website or CMS",
-    "Built-in character counters for title (70 max) and description (200 max) with real-time truncation warnings",
-    "App Card builder with separate iOS and Android configuration panels for app ID, name, and deep link URL",
-    "100% client-side execution with no server uploads, guaranteeing complete privacy and data security"
+    "Live Cloudflare Edge URL Card Validator: crawl any live URL to inspect real twitter:* & og:* tags, fallback precedence, and load them into the editor",
+    "Split-screen live builder supporting all four official X Card types (Summary, Summary Large Image, App Card with deep links & country, and Player Card with stream tags)",
+    "Authentic X Modern (2025/2026) and Open Graph Cross-Platform previews with Light, X Dim, and X Lights-Out dark themes plus Desktop & Mobile toggles",
+    "Real drag-and-drop Image Dimension Analyzer validating natural pixels, 1.91:1 / 1:1 aspect ratios, <5 MB file size, SVG rejection, and interactive Safe-Zone crop overlays",
+    "Built-in 1-click Canvas PNG Social Banner Creator generating crisp 1200×628 or 800×800 PNG cards locally in your browser",
+    "5 escaped production exporters: HTML <head> (.html), Next.js App Router Metadata (.ts), Nuxt useSeoMeta (.ts), React Helmet (.tsx), and JSON config",
+    "Accurate 100-point Twitterbot Quality Validator enforcing HTTPS, alt-text <=420 chars, handle regex, and clean App Card scoring alongside an Open Graph Fallback Map",
+    "100% private client-side editing, image analysis, and local session bookmarks (zero image uploads)"
   ],
 
   useCases: [
