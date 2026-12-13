@@ -203,7 +203,8 @@ export const calculatorRelationships: Record<string, string[]> = {
   ],
   'salary-calculator': [
     'income-tax-calculator', 'budget-calculator', 'social-security-calculator',
-    'retirement-calculator', 'debt-to-income-ratio-calculator', 'commission-calculator'
+    'retirement-calculator', 'debt-to-income-ratio-calculator', 'commission-calculator',
+    'hours-calculator', 'time-calculator'
   ],
   'sales-tax-calculator': [
     'income-tax-calculator', 'vat-calculator', 'percent-off-calculator',
@@ -301,7 +302,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     'kinetic-energy-calculator', 'free-fall-calculator'
   ],
   'acceleration-calculator': [
-    'velocity-calculator', 'projectile-motion-calculator', 'force-calculator',
+    'velocity-calculator', 'time-calculator', 'projectile-motion-calculator', 'force-calculator',
     'momentum-calculator', 'kinetic-energy-calculator', 'potential-energy-calculator',
     'free-fall-calculator', 'work-calculator', 'power-calculator'
   ],
@@ -326,17 +327,17 @@ export const calculatorRelationships: Record<string, string[]> = {
     'power-calculator', 'projectile-motion-calculator', 'free-fall-calculator'
   ],
   'free-fall-calculator': [
-    'projectile-motion-calculator', 'velocity-calculator', 'acceleration-calculator',
+    'projectile-motion-calculator', 'velocity-calculator', 'acceleration-calculator', 'time-calculator',
     'force-calculator', 'momentum-calculator', 'kinetic-energy-calculator',
     'potential-energy-calculator', 'work-calculator', 'power-calculator'
   ],
   'work-calculator': [
-    'force-calculator', 'power-calculator', 'kinetic-energy-calculator',
+    'force-calculator', 'power-calculator', 'time-calculator', 'kinetic-energy-calculator',
     'potential-energy-calculator', 'momentum-calculator', 'velocity-calculator',
     'acceleration-calculator', 'free-fall-calculator', 'projectile-motion-calculator'
   ],
   'power-calculator': [
-    'work-calculator', 'force-calculator', 'velocity-calculator',
+    'work-calculator', 'force-calculator', 'time-calculator', 'velocity-calculator',
     'acceleration-calculator', 'momentum-calculator', 'kinetic-energy-calculator',
     'potential-energy-calculator', 'free-fall-calculator', 'projectile-motion-calculator'
   ],
@@ -413,7 +414,7 @@ export const calculatorRelationships: Record<string, string[]> = {
   'battery-runtime-calculator': [
     'power-supply-calculator', 'power-factor-calculator', 'electrical-power-calculator',
     'electrical-energy-calculator', 'ohms-law-calculator', 'voltage-calculator',
-    'current-calculator', 'resistance-calculator', 'voltage-drop-calculator', 'wire-resistance-calculator', 'electricity-cost-calculator'
+    'current-calculator', 'resistance-calculator', 'voltage-drop-calculator', 'wire-resistance-calculator', 'electricity-cost-calculator', 'time-calculator'
   ],
   'ups-calculator': [
     'battery-runtime-calculator', 'power-supply-calculator', 'power-factor-calculator',
@@ -612,7 +613,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     'body-fat-calculator', 'bmr-calculator', 'macro-calculator'
   ],
   'pace-calculator': [
-    'calorie-calculator', 'bmi-calculator', 'bmr-calculator',
+    'time-calculator', 'calorie-calculator', 'bmi-calculator', 'bmr-calculator',
     'body-fat-calculator', 'ideal-weight-calculator', 'macro-calculator'
   ],
   'height-calculator': [
@@ -760,7 +761,7 @@ export const calculatorRelationships: Record<string, string[]> = {
   'conversion-calculator': [
     'scientific-calculator', 'fraction-calculator', 'percentage-calculator',
     'currency-calculator', 'concrete-calculator', 'binary-calculator', 'volume-calculator',
-    'height-calculator', 'ip-subnet-calculator'
+    'height-calculator', 'ip-subnet-calculator', 'time-calculator'
   ],
   'currency-calculator': [
     'conversion-calculator', 'inflation-calculator', 'sales-tax-calculator',

@@ -8736,5 +8736,156 @@ export const scienceMathMatrices: CalculatorMatrixDef[] = [
         "params": { "cat": "fuel", "from": "mpg_us", "to": "l_100km", "val": "30" }
       }
     ]
+  },
+  {
+    "slugs": [
+      "time-calculator"
+    ],
+    "title": "Common Time Addition, Overnight Shift & Decimal Hours Reference Matrix",
+    "description": "Click any row to load that exact base-60 time calculation directly into the interactive Time Calculator above.",
+    "headers": [
+      "Time Calculation",
+      "Inputs",
+      "HH:MM:SS Result",
+      "Decimal Hours",
+      "Minutes / IM"
+    ],
+    "translations": {
+      "es": {
+        "title": "Matriz de Referencia: Sumar/Restar Horas, Turnos Nocturnos y Horas Decimales",
+        "description": "Haz clic en cualquier fila para cargar ese cálculo horario directamente en la Calculadora de Tiempo superior.",
+        "headers": [
+          "Cálculo Temporal",
+          "Datos de Entrada",
+          "Resultado HH:MM:SS",
+          "Horas Decimales",
+          "Minutos / IM"
+        ]
+      },
+      "fr": {
+        "title": "Matrice de Référence : Somme d’Heures, Poste de Nuit & Heures Décimales",
+        "description": "Cliquez sur une ligne pour charger directement ce calcul horaire dans le Calculateur de Temps ci-dessus.",
+        "headers": [
+          "Calcul Horaire",
+          "Entrées",
+          "Résultat HH:MM:SS",
+          "Heures Décimales",
+          "Minutes / IM"
+        ]
+      },
+      "de": {
+        "title": "Zeitrechner-Referenzmatrix: Zeitaddition, Nachtschicht & Dezimalstunden",
+        "description": "Klicken Sie auf eine Zeile, um diese Zeitberechnung direkt oben im Zeitrechner zu öffnen.",
+        "headers": [
+          "Zeitberechnung",
+          "Eingabe",
+          "Ergebnis HH:MM:SS",
+          "Dezimalstunden",
+          "Minuten / IM"
+        ]
+      }
+    },
+    "rows": [
+      {
+        "label": "Standard Workday (-30m lunch)",
+        "values": [
+          "09:00 → 17:30 (-30m)",
+          "08:00:00",
+          "8.00 h",
+          "480 min / 800 IM"
+        ],
+        "params": { "mode": "diff", "start": "09:00", "end": "17:30", "break": "30" }
+      },
+      {
+        "label": "Overnight Shift (Cross-Midnight)",
+        "values": [
+          "22:40 → 06:15 (0m)",
+          "07:35:00",
+          "7.58 h",
+          "455 min / 758 IM"
+        ],
+        "params": { "mode": "diff", "start": "22:40", "end": "06:15", "break": "0" }
+      },
+      {
+        "label": "Night Shift (-45m break)",
+        "values": [
+          "21:45 → 06:15 (-45m)",
+          "07:45:00",
+          "7.75 h",
+          "465 min / 775 IM"
+        ],
+        "params": { "mode": "diff", "start": "21:45", "end": "06:15", "break": "45" }
+      },
+      {
+        "label": "Add Hours & Minutes (Base-60 Carry)",
+        "values": [
+          "1h 45m + 1h 35m",
+          "03:20:00",
+          "3.33 h",
+          "200 min / 333 IM"
+        ],
+        "params": { "mode": "ledger", "op": "add", "h1": "1", "m1": "45", "h2": "1", "m2": "35" }
+      },
+      {
+        "label": "Subtract Hours & Minutes (Borrow)",
+        "values": [
+          "8h 15m − 2h 45m",
+          "05:30:00",
+          "5.50 h",
+          "330 min / 550 IM"
+        ],
+        "params": { "mode": "ledger", "op": "subtract", "h1": "8", "m1": "15", "h2": "2", "m2": "45" }
+      },
+      {
+        "label": "Add Multi-Day Production Blocks",
+        "values": [
+          "1d 14h 48m + 11h 36m",
+          "50:24:00 (2d 2h 24m)",
+          "50.40 h",
+          "3,024 min"
+        ],
+        "params": { "mode": "ledger", "op": "add", "d1": "1", "h1": "14", "m1": "48", "h2": "11", "m2": "36" }
+      },
+      {
+        "label": "Clock + Duration (Overnight Rollover)",
+        "values": [
+          "22:00 + 8h 30m",
+          "06:30 (+1 Day)",
+          "6:30 AM",
+          "+510 min"
+        ],
+        "params": { "mode": "clock", "start": "22:00", "op": "add", "h1": "8", "m1": "30" }
+      },
+      {
+        "label": "Clock − Duration (Backwards)",
+        "values": [
+          "08:15 − 10h 30m",
+          "21:45 (-1 Day)",
+          "9:45 PM",
+          "-630 min"
+        ],
+        "params": { "mode": "clock", "start": "08:15", "op": "subtract", "h1": "10", "m1": "30" }
+      },
+      {
+        "label": "Marathon Pace Split (Divide)",
+        "values": [
+          "3h 30m ÷ 26.2 mi",
+          "00:08:00.92 / mi",
+          "0.134 h",
+          "8.02 min / mi"
+        ],
+        "params": { "mode": "convert", "scaleOp": "divide", "h1": "3", "m1": "30", "factor": "26.2" }
+      },
+      {
+        "label": "Decimal Hours to Clock Time",
+        "values": [
+          "7.75 decimal hours",
+          "07:45:00",
+          "7.75 h",
+          "465 min / 775 IM"
+        ],
+        "params": { "mode": "convert", "dec": "7.75", "decUnit": "hours" }
+      }
+    ]
   }
 ];

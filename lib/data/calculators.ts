@@ -853,14 +853,55 @@ const baseCalculators: CalculatorDef[] = [
     },
     title: "Time Calculator",
     category: "Math",
-    description: "Calculate the exact difference between two clock times, or add and subtract days, hours, minutes, and seconds with our free Time Calculator.",
+    description: "Calculate exact elapsed time between two clocks (with overnight and break deduction), add/subtract up to 20 durations, project clock times, and convert decimal hours.",
     meta: {
-      title: "Time Calculator | Add, Subtract & Find Time Difference",
-      description: "Free online time calculator. Easily calculate the duration between two times, or add and subtract hours, minutes, and seconds from a total duration.",
-      keywords: "time calculator, calculate time, time difference, add time, subtract time, hours between times, time math",
-      lastUpdated: "2025-01-01"
+      title: "Time Calculator — Add, Subtract & Hours Between Times",
+      description: "Free Time Calculator: find hours between two times (with midnight & breaks), add or subtract multiple durations, project clock times & convert decimal hours.",
+      keywords: "time calculator, add and subtract time, time difference calculator, hours between two times, add hours and minutes, decimal hours converter, base 60 time math",
+      lastUpdated: "2026-12-14"
     },
-    fields: [],
+    fields: [
+      {
+        id: "hours1",
+        label: "Duration 1 (Hours)",
+        type: "number",
+        defaultValue: 1,
+        min: 0,
+        step: 1,
+        unit: "h",
+        helpText: "First duration hours for sexagesimal addition or subtraction"
+      },
+      {
+        id: "minutes1",
+        label: "Duration 1 (Minutes)",
+        type: "number",
+        defaultValue: 45,
+        min: 0,
+        step: 1,
+        unit: "min",
+        helpText: "First duration minutes (base-60 automatic carry)"
+      },
+      {
+        id: "hours2",
+        label: "Duration 2 (Hours)",
+        type: "number",
+        defaultValue: 1,
+        min: 0,
+        step: 1,
+        unit: "h",
+        helpText: "Second duration hours to add or subtract"
+      },
+      {
+        id: "minutes2",
+        label: "Duration 2 (Minutes)",
+        type: "number",
+        defaultValue: 35,
+        min: 0,
+        step: 1,
+        unit: "min",
+        helpText: "Second duration minutes to add or subtract"
+      }
+    ],
     logicModule: "math"
   },
   {

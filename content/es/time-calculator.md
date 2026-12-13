@@ -1,96 +1,85 @@
 ---
 title: "Calculadora de Tiempo"
-metaTitle: "Calculadora de Tiempo — Sumar y Restar Horas"
-description: "Calcula la duración exacta entre dos horas de reloj o suma y resta días, horas, minutos y segundos en sistema sexagesimal sin errores de acarreo."
-metaDescription: "Calculadora de tiempo gratis en línea. Suma y resta días, horas, minutos y segundos o calcula la diferencia exacta entre dos horas con cruce de medianoche."
-metaKeywords: "calculadora de tiempo, sumar horas y minutos, restar tiempo, diferencia entre dos horas, sistema sexagesimal, calcular tiempo transcurrido, tiempo en segundos"
+metaTitle: "Calculadora de Tiempo — Sumar y Restar Horas y Minutos"
+description: "Suma y resta hasta 20 duraciones en días, horas, minutos y segundos, calcula el tiempo entre dos relojes (con medianoche y pausa), proyecta horas futuras y convierte a horas decimales."
+metaDescription: "Suma y resta horas, minutos y segundos gratis, calcula el tiempo entre dos relojes (con medianoche y pausa), multiplica duraciones y obtén horas decimales."
+metaKeywords: "calculadora de tiempo, sumar horas y minutos, restar horas y minutos, sumar y restar horas, diferencia entre dos horas, calcular tiempo transcurrido, horas decimales, sistema sexagesimal"
+features:
+  - "Diferencia entre dos relojes con segundos, detección automática de cruce de medianoche (+1 día), descuento opcional de pausa laboral y salida en horas decimales, minutos totales y minutos industriales"
+  - "Libro multi-fila para sumar o restar de 2 a 20 duraciones en días, horas, minutos y segundos con acarreo exacto base 60 y detección de saldo negativo"
+  - "Proyector Reloj ± Duración: suma o resta cualquier intervalo a una hora inicial para obtener el reloj exacto en formato 24 h, 12 h AM/PM y desplazamiento de días"
+  - "Multiplicación / división de duraciones (ej. ritmo de maratón 3 h 30 min ÷ 26,2) y conversor instantáneo entre HH:MM:SS, horas decimales, minutos, segundos y minutos industriales"
+useCases:
+  - "Sumar y restar horas y minutos de turnos laborales, horas extras, videoclips, clases o trayectos sin errores de acarreo"
+  - "Calcular la duración exacta de turnos nocturnos que cruzan la medianoche (ej. 22:40 a 06:15) descontando pausas de almuerzo"
+  - "Saber exactamente a qué hora terminará un turno, vuelo o temporizador sumando días, horas y minutos a un reloj inicial"
+  - "Convertir horas y minutos a horas decimales exactas para nóminas, facturación por hora y hojas de cálculo"
+howToSteps:
+  - "Elige uno de los 4 modos: Diferencia de Tiempo, Sumar/Restar Tiempo, Reloj ± Duración o Multiplicar / Decimal (o toca un escenario rápido)."
+  - "En Diferencia de Tiempo, introduce hora de inicio, hora de fin y opcionalmente minutos de pausa: el cálculo es inmediato con ajuste automático de medianoche."
+  - "En Sumar/Restar Tiempo, añade hasta 20 filas con botones individuales de Sumar (+) o Restar (−) para acumular duraciones."
+  - "Usa Reloj ± Duración para proyectar una hora final o Multiplicar / Decimal para dividir duraciones y convertir horas decimales."
 faqs:
   - question: "¿Por qué no se pueden sumar horas y minutos como si fueran números decimales?"
-    answer: "Porque el tiempo se rige por un sistema mixto sexagesimal (base 60 para segundos y minutos) y base 24 para horas, no por el sistema decimal base 10. Sumar 1 h 45 min más 1 h 35 min produce 3 h 20 min al acarrear 60 minutos como una hora adicional, nunca 2,80."
+    answer: "Porque el tiempo se rige por un sistema sexagesimal (base 60 para segundos y minutos) y base 24 para horas, no base 10. Sumar 1 h 45 min más 1 h 35 min produce exactamente 3 h 20 min al acarrear 60 minutos como una hora adicional, nunca 2,80."
   - question: "¿Cómo resuelve la calculadora un intervalo que cruza la medianoche?"
-    answer: "En el modo de diferencia entre dos horas, si la hora de finalización es anterior a la de inicio (por ejemplo, de 22:40 a 06:15), el algoritmo detecta automáticamente el cambio de día y suma 1.440 minutos equivalentes a 24 horas, devolviendo 7 horas y 35 minutos exactos."
-  - question: "¿Qué sucede si al restar dos duraciones la segunda es mayor que la primera?"
-    answer: "La calculadora convierte ambos lapsos a segundos totales, calcula la resta exacta e indica que el resultado es negativo. A continuación descompone la magnitud absoluta en días, horas, minutos y segundos para mostrar con claridad el déficit o adelanto temporal."
+    answer: "En el modo Diferencia de Tiempo, si la hora de fin es anterior a la de inicio (por ejemplo, de 22:40 a 06:15), el motor detecta automáticamente el cambio de día y suma 24 horas (86.400 segundos), devolviendo 7 horas y 35 minutos exactos (7,58 horas decimales)."
+  - question: "¿Cómo convertir horas y minutos a horas decimales para nómina o facturación?"
+    answer: "Divide los minutos entre 60 (y los segundos entre 3.600) y súmalo a las horas enteras: Horas decimales = h + (m / 60) + (s / 3.600). Por ejemplo, 7 h 45 min equivale exactamente a 7,75 horas decimales, jamás a 7,45."
+  - question: "¿Puedo sumar o restar más de dos bloques de horas y minutos a la vez?"
+    answer: "Sí. En el modo Sumar/Restar Tiempo puedes pulsar 'Añadir Fila de Tiempo' para combinar hasta 20 duraciones independientes —cada una con su propio selector de Sumar (+) o Restar (−)— y ver el total acumulado en días, horas, minutos, segundos y horas decimales."
+  - question: "¿Cómo sumar o restar horas a una hora exacta del reloj?"
+    answer: "Abre la pestaña Reloj ± Duración, introduce la hora de partida (por ejemplo 22:00), selecciona Sumar (+) o Restar (−) e indica los días, horas, minutos y segundos. Verás al instante la hora resultante en formato 24 h y 12 h AM/PM junto con el cambio de día (+1 Día)."
+  - question: "¿Qué ocurre si al restar duraciones el resultado es negativo?"
+    answer: "El motor opera en segundos totales con signo exacto, indica claramente que la diferencia es negativa (déficit o adelanto) y muestra tanto el desglose en d/h/m/s como el formato acumulado -HH:MM:SS y horas decimales con signo."
+  - question: "¿Cómo dividir un tiempo total para calcular ritmos o repartir tareas?"
+    answer: "En la pestaña Multiplicar / Decimal, escribe la duración (por ejemplo 3 h 30 min), elige Dividir (÷) e introduce el divisor (ej. 26,2 millas o 42,195 km) para obtener el ritmo sexagesimal exacto por unidad."
   - question: "¿Cómo calcular la duración real de un vuelo entre ciudades con distinto huso horario?"
-    answer: "Antes de usar el modo de diferencia entre horas, convierta tanto la salida como la llegada a una referencia horaria común como el Tiempo Universal Coordinado (UTC). Restar directamente horas locales de dos husos distintos produce una duración aparente distorsionada por la diferencia horaria."
-  - question: "¿Cuándo conviene usar la Calculadora de Tiempo y cuándo la Calculadora de Horas?"
-    answer: "Utilice la Calculadora de Tiempo para medir lapsos entre dos relojes o sumar y restar duraciones puras en días, horas, minutos y segundos (logística, edición audiovisual, deporte o transporte). Si necesita descontar pausas laborales, convertir a horas decimales y estimar nómina, use la Calculadora de Horas."
+    answer: "Convierte primero las horas locales de salida y llegada a una referencia común como UTC antes de restar. Restar directamente horas locales de dos husos distintos distorsiona la duración real según el desfase horario."
 ---
 
-La aritmética temporal choca constantemente con la intuición decimal: mientras las finanzas y el Sistema Internacional operan en base 10, los relojes utilizan un **sistema sexagesimal** (60 segundos por minuto y 60 minutos por hora) combinado con ciclos de 24 horas diarias. Sumar bloques de duración o restar horas que cruzan la medianoche a mano suele provocar errores de acarreo y préstamo.
+La aritmética temporal choca constantemente con la intuición decimal: mientras las finanzas y el Sistema Internacional operan en base 10, los relojes utilizan un **sistema sexagesimal** (60 segundos por minuto y 60 minutos por hora) combinado con ciclos de 24 horas diarias.
 
-Nuestra **Calculadora de Tiempo** resuelve ambas tareas mediante dos modos dedicados: **Diferencia de Tiempo**, que determina horas, minutos y minutos totales entre dos marcas de reloj (gestionando automáticamente el cruce de medianoche), y **Sumar o Restar Duración**, que opera con dos intervalos en días, horas, minutos y segundos.
+Nuestra **Calculadora de Tiempo** reúne **cuatro motores exactos en vivo**: **Diferencia entre Relojes** (con segundos, cruce de medianoche y descuento de pausa), **Libro Multi-Fila para Sumar y Restar Horas y Minutos** (hasta 20 duraciones), **Proyector Reloj ± Duración** (24 h y AM/PM) y **Multiplicar / Dividir Duraciones + Conversor Decimal e Industrial**.
 
 ## Ecuaciones del Cálculo Temporal Sexagesimal
 
-Para evitar acarreos manuales propensos a fallos, el método exacto proyecta todas las magnitudes a una unidad atómica única —minutos en diferencias de reloj o segundos totales en aritmética de duraciones— y descompone el resultado por división entera y módulo.
+Para evitar acarreos manuales propensos a fallos, toda operación proyecta cada componente a **segundos exactos** y recompone el resultado mediante división entera y módulo:
 
-### 1. Diferencia Entre Dos Horas de Reloj
+### 1. Diferencia Entre Dos Horas de Reloj (con Medianoche y Pausa)
 
-Dadas una hora inicial $(h_1, m_1)$ y una final $(h_2, m_2)$ en formato de 24 horas, ambas se expresan en minutos desde las `00:00`:
+$$S_{\text{bruto}} = \begin{cases} S_2 - S_1 & \text{si } S_2 \ge S_1 \\ (S_2 + 86\,400) - S_1 & \text{si } S_2 < S_1 \end{cases}, \qquad S_{\text{neto}} = \max(0,\; S_{\text{bruto}} - 60\,B)$$
 
-$$M_1 = 60h_1 + m_1, \qquad M_2 = 60h_2 + m_2$$
+### 2. Suma y Resta Multi-Fila de Duraciones y Conversión Decimal
 
-$$\Delta M = \begin{cases} M_2 - M_1 & \text{si } M_2 \ge M_1 \\ (M_2 + 1\,440) - M_1 & \text{si } M_2 < M_1 \end{cases}, \qquad H = \left\lfloor \frac{\Delta M}{60} \right\rfloor, \qquad m = \Delta M \bmod 60$$
-
-### 2. Suma y Resta de Duraciones en Segundos Totales
-
-Cada duración $(d_i, h_i, m_i, s_i)$ se convierte a segundos totales $S_i$:
-
-$$S_i = 86\,400\,d_i + 3\,600\,h_i + 60\,m_i + s_i, \qquad S_{\text{total}} = S_1 \pm S_2$$
-
-Tomando $A = |S_{\text{total}}|$ (y conservando el signo negativo si $S_{\text{total}} < 0$), la descomposición exacta es:
-
-$$d = \left\lfloor \frac{A}{86\,400} \right\rfloor, \quad h = \left\lfloor \frac{A \bmod 86\,400}{3\,600} \right\rfloor, \quad m = \left\lfloor \frac{A \bmod 3\,600}{60} \right\rfloor, \quad s = A \bmod 60$$
-
-Definición de variables:
-
-* **$h_1, m_1$ y $h_2, m_2$**: Horas (0–23) y minutos (0–59) de inicio y cierre en formato de 24 horas.
-* **$1\,440$ y $86\,400$**: Minutos y segundos contenidos en un día estándar de 24 horas.
-* **$d_i, h_i, m_i, s_i$**: Componentes enteras de días, horas, minutos y segundos de cada duración.
-* **$\Delta M$ y $S_{\text{total}}$**: Duración unificada en minutos totales o segundos totales.
-* **$\lfloor \cdot \rfloor$ y $\bmod$**: Cociente entero (función suelo) y resto de la división euclidiana.
+$$S_{\text{total}} = \sum_{i=1}^{n} (\pm 1)_i \cdot \left(86\,400\,d_i + 3\,600\,h_i + 60\,m_i + s_i\right), \qquad H_{\text{dec}} = \frac{S_{\text{total}}}{3\,600}$$
 
 ## Ejemplos Resueltos Paso a Paso
 
-### Ejemplo 1: Suma de Dos Tramos de Producción Audiovisual
+### Ejemplo 1: Sumar Horas y Minutos con Acarreo (`1 h 45 min + 1 h 35 min`)
 
-Sumemos un primer bloque de **$1\text{ d}, 14\text{ h}, 48\text{ min}, 50\text{ s}$** y un segundo tramo de **$11\text{ h}, 36\text{ min}, 35\text{ s}$**:
+1. **Segundos totales:** $S_1 = 3\,600 + 2\,700 = 6\,300\text{ s}$ y $S_2 = 3\,600 + 2\,100 = 5\,700\text{ s}$.
+2. **Suma exacta:** $S_{\text{total}} = 12\,000\text{ s}$.
+3. **Descomposición:** $\lfloor 12\,000 / 3\,600 \rfloor = \mathbf{3\text{ horas}}$ y resto $1\,200\text{ s} = \mathbf{20\text{ minutos}}$ (`03:20:00` = **`3,33 horas decimales`**).
 
-1. **Conversión a segundos totales:**
-   $$S_1 = 86\,400 + 50\,400 + 2\,880 + 50 = 139\,730\text{ s}, \qquad S_2 = 39\,600 + 2\,160 + 35 = 41\,795\text{ s}$$
-2. **Suma unificada:** $S_{\text{total}} = 139\,730 + 41\,795 = 181\,525\text{ s}$.
-3. **Descomposición modular:**
-   * **Días:** $\lfloor 181\,525 / 86\,400 \rfloor = \mathbf{2\text{ días}}$ (resto: $8\,725\text{ s}$).
-   * **Horas:** $\lfloor 8\,725 / 3\,600 \rfloor = \mathbf{2\text{ horas}}$ (resto: $1\,525\text{ s}$).
-   * **Minutos y segundos:** $\lfloor 1\,525 / 60 \rfloor = \mathbf{25\text{ minutos}}$ y resto $\mathbf{25\text{ segundos}}$.
+### Ejemplo 2: Turno Nocturno con Cruce de Medianoche y Pausa (`22:40` a `06:15`, pausa `35 min`)
 
-Total exacto: **$2\text{ días}, 2\text{ horas}, 25\text{ minutos y } 25\text{ segundos}$**.
+1. **Cruce de medianoche:** $(375 + 1\,440) - 1\,360 = 455\text{ min}$ brutos (`7 h 35 min`).
+2. **Descuento de pausa:** $455 - 35 = \mathbf{420\text{ min netos}} = \mathbf{7\text{ h } 00\text{ min}}$ (`7,00 horas decimales`).
 
-### Ejemplo 2: Intervalo Nocturno Cruzando la Medianoche
+## Tabla de Equivalencias: Minutos a Horas Decimales y Minutos Industriales
 
-Un mantenimiento técnico comienza a las `22:40` y concluye a las `06:15` del día siguiente:
+| Tiempo (`h:mm`) | Minutos | Segundos | Horas Decimales | Minutos Industriales (`IM`) |
+| :--- | :--- | :--- | :--- | :--- |
+| **0:06** | `6 min` | `360 s` | **`0,1000 h`** | `10,0 IM` |
+| **0:15** | `15 min` | `900 s` | **`0,2500 h`** | `25,0 IM` |
+| **0:30** | `30 min` | `1.800 s` | **`0,5000 h`** | `50,0 IM` |
+| **0:45** | `45 min` | `2.700 s` | **`0,7500 h`** | `75,0 IM` |
+| **7:45** | `465 min` | `27.900 s` | **`7,7500 h`** | `775,0 IM` |
+| **24:00** | `1.440 min` | `86.400 s` | **`24,0000 h`** | `2.400,0 IM` |
 
-1. **Minutos desde `00:00`:** $M_1 = 22 \times 60 + 40 = 1\,360\text{ min}$ y $M_2 = 6 \times 60 + 15 = 375\text{ min}$.
-2. **Ajuste por cruce de medianoche ($M_2 < M_1$):** $\Delta M = (375 + 1\,440) - 1\,360 = \mathbf{455\text{ minutos totales}}$.
-3. **Resultado horario:** $H = \lfloor 455 / 60 \rfloor = \mathbf{7\text{ horas}}$ y $m = 455 \bmod 60 = \mathbf{35\text{ minutos}}$ (`07:35`).
+## Trampas Habituales y Herramientas Complementarias
 
-## Tabla de Equivalencias de Unidades Temporales
-
-| Unidad | Segundos | Minutos | Horas | Días | Uso Frecuente |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **1 minuto** | 60 | 1 | 0,0167 | 0,000694 | Ritmos deportivos y pausas breves |
-| **15 minutos** | 900 | 15 | 0,25 | 0,0104 | Bloques de facturación y citas |
-| **1 hora** | 3.600 | 60 | 1 | 0,0417 | Turnos, clases y tarifas horarias |
-| **1 día solar** | 86.400 | 1.440 | 24 | 1 | Logística, guardias y transporte |
-| **1 semana** | 604.800 | 10.080 | 168 | 7 | Jornadas semanales y planificación |
-| **1 mes (30 d)** | 2.592.000 | 43.200 | 720 | 30 | Contratos y métricas comerciales |
-
-*Referencia: un año civil común suma $365$ días ($8\,760\text{ h}$) y uno bisiesto $366$ días ($8\,784\text{ h}$).*
-
-## Trampas Habituales y Cómo Evitarlas
-
-* **Tratar `HH:MM` como decimal:** `2 h 45 min` equivale a $2,75\text{ h}$, jamás a $2,45\text{ h}$. Usar directamente el formato reloj en fórmulas de presupuestos o velocidad media distorsiona la fracción horaria hasta un $40\,\%$.
-* **Ignorar husos horarios y horario de verano:** En vuelos internacionales (por ejemplo, Madrid–Bogotá o Ciudad de México–Buenos Aires), normalice salida y llegada a UTC antes de restar. En las madrugadas de cambio de hora oficial, el día civil tiene $23$ o $25$ horas reales en lugar de $24$.
-* **Confundir `12:00 a. m.` con `12:00 p. m.`:** Invertir medianoche (`00:00`) y mediodía (`12:00`) es una causa frecuente de fallos en cronogramas; utilice siempre el reloj de 24 horas (`00:00`–`23:59`).
-* **Lapsos mayores de 24 horas en modo reloj:** La diferencia entre dos horas asume un ciclo continuo inferior a un día. Si un proceso dura desde las `08:00` del lunes hasta las `10:00` del martes ($26\text{ h}$), añada los días completos en el modo de duraciones.
+* **Nunca trates `HH:MM` como decimal:** `7 h 45 min` equivale a `7,75 h`, nunca a `7,45 h`.
+* **Evita el reinicio de 24 h en hojas de cálculo:** Excel con formato `hh:mm` muestra `02:15` en lugar de `26:15`; nuestra calculadora conserva siempre las horas acumuladas reales.
+* **Calculadoras relacionadas:** gestiona turnos semanales en la [Calculadora de Horas](/es/calculadoras/calculadora-de-horas), calcula días entre fechas en la [Calculadora de Fechas](/es/calculadoras/calculadora-de-fechas) o revisa ritmos en la [Calculadora de Ritmo](/es/calculadoras/calculadora-de-ritmo).

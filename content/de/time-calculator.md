@@ -1,79 +1,64 @@
 ---
 title: "Zeitrechner"
-metaTitle: "Zeitrechner: Stunden, Minuten & Zeitspannen berechnen"
-description: "Berechnen Sie exakte Zeitdifferenzen zwischen zwei Uhrzeiten (auch über Mitternacht) oder addieren und subtrahieren Sie Tage, Stunden, Minuten und Sekunden."
-metaDescription: "Addieren, subtrahieren und vergleichen Sie Stunden, Minuten und Sekunden inklusive Mitternachtssprung und Umrechnung in Dezimalstunden für Arbeitszeiten."
-metaKeywords: "zeitrechner, stundenrechner, zeitdifferenz berechnen, zeiten addieren, dezimalstunden umrechnen, arbeitszeit berechnen, uhrzeit rechner, minuten in stunden"
+metaTitle: "Zeitrechner — Stunden, Minuten & Zeitspannen addieren"
+description: "Berechnen Sie Zeitdifferenzen zwischen zwei Uhrzeiten (inkl. Mitternacht & Pause), addieren oder subtrahieren Sie bis zu 20 Zeitspannen, rechnen Sie Uhrzeit ± Dauer und wandeln Sie in Dezimalstunden um."
+metaDescription: "Kostenloser Zeitrechner: Zeitdifferenz mit Mitternacht & Pause, mehrere Zeitspannen addieren/subtrahieren, Uhrzeit ± Dauer & Dezimalstunden / Industrieminuten."
+metaKeywords: "zeitrechner, stunden und minuten addieren, zeitdifferenz berechnen, zeiten subtrahieren, dezimalstunden umrechnen, industrieminuten, arbeitszeit berechnen, uhrzeit rechner"
+features:
+  - "Uhrzeit-Differenz sekundengenau mit automatischem Mitternachtssprung (+1 Tag), optionalem Pausenabzug sowie direkter Ausgabe in Dezimalstunden, Gesamtminuten, Sekunden und Industrieminuten"
+  - "Mehrzeiliger Zeit-Rechner zum Addieren und Subtrahieren von 2 bis 20 Zeitspannen (Tage, Stunden, Minuten, Sekunden) ohne Basis-60-Übertragsfehler"
+  - "Uhrzeit ± Dauer-Rechner: addiert oder subtrahiert beliebige Zeitspannen von einer Startzeit mit Ausgabe im 24-h-Format (ISO 8601), 12-h-AM/PM-Format und Tagesversatz"
+  - "Multiplikation / Division von Zeitspannen (z. B. Marathon-Pace 3 h 30 min ÷ 42,195) und direkter Umrechner zwischen HH:MM:SS, Dezimalstunden und Industrieminuten"
+useCases:
+  - "Nachtschichten über Mitternacht (z. B. 22:40 bis 06:15 Uhr) inklusive gesetzlicher Pausenabzüge (§ 4 ArbZG) in Netto-Dezimalstunden berechnen"
+  - "Mehrere Projektblöcke, Videoclips oder Wochenarbeitszeiten sekundengenau addieren und subtrahieren"
+  - "Genauen Feierabend, Ankunftszeit oder Ablaufzeitpunkt ab einer Start-Uhrzeit ermitteln (z. B. 22:00 + 8 h 30 min = 06:30 Folgetag)"
+  - "Echtzeitminuten fehlerfrei in Dezimalstunden und Industrieminuten (100 IM/h) für Lohnbuchhaltung und Stundenzettel umrechnen"
+howToSteps:
+  - "Wählen Sie einen der 4 Modi: Zeitdifferenz, Zeiten Addieren/Subtrahieren, Uhrzeit ± Dauer oder Mal / Dezimal (oder ein Schnellbeispiel)."
+  - "Tragen Sie unter Zeitdifferenz Startzeit, Endzeit und optional Pausenminuten ein — Nettozeit, Mitternachtssprung und Dezimalstunden erscheinen live."
+  - "Fügen Sie unter Zeiten Addieren/Subtrahieren bis zu 20 Zeilen mit individuellem + oder − hinzu."
+  - "Nutzen Sie Uhrzeit ± Dauer für Ziel-Uhrzeiten oder Mal / Dezimal zum Skalieren von Zeitspannen und Umrechnen von Dezimalstunden."
 faqs:
-  - question: "Warum führt das Addieren von Stunden und Minuten im Kopf so häufig zu Rechenfehlern?"
-    answer: "Unser Alltag rechnet im Dezimalsystem zur Basis 10, Uhren folgen dagegen dem Sexagesimalsystem zur Basis 60 (60 Sekunden je Minute, 60 Minuten je Stunde) und dem 24-Stunden-Tag. Dadurch entstehen beim Addieren oder Subtrahieren ungewöhnliche Überträge bei 60 statt bei 100 – etwa ergeben 45 Minuten plus 35 Minuten nicht 0,80 Stunden, sondern 1 Stunde und 20 Minuten."
-  - question: "Wie rechne ich Stunden und Minuten korrekt in Dezimalstunden für die Lohnabrechnung um?"
-    answer: "Teilen Sie die Minuten durch 60 und addieren Sie das Ergebnis zu den vollen Stunden (Dezimalstunden = Stunden + Minuten / 60). So entsprechen 7 Stunden und 45 Minuten exakt 7,75 Dezimalstunden – nicht 7,45 Stunden. Bei einem Stundenlohn von 32 € führt die Verwechslung von 7:45 mit 7,45 zu einem Abrechnungsfehler von 9,60 € pro Schicht."
+  - question: "Warum führt das Addieren von Stunden und Minuten im Kopf oft zu Rechenfehlern?"
+    answer: "Uhren nutzen das Sexagesimalsystem (Basis 60: 60 Sekunden = 1 Minute, 60 Minuten = 1 Stunde) statt Basis 10. So ergeben 1 h 45 min plus 1 h 35 min exakt 3 h 20 min (Übertrag bei 60 Minuten), niemals 2,80."
+  - question: "Wie rechne ich Stunden und Minuten korrekt in Dezimalstunden und Industrieminuten um?"
+    answer: "Teilen Sie Minuten durch 60 (und Sekunden durch 3.600) und addieren Sie die vollen Stunden: Dezimalstunden = h + m/60 + s/3.600. 7 h 45 min entsprechen exakt 7,75 Dezimalstunden bzw. 775 Industrieminuten (1 h = 100 IM) — niemals 7,45."
   - question: "Wie berechnet der Zeitrechner Nachtschichten über Mitternacht hinaus?"
-    answer: "Liegt die Endzeit zahlenmäßig vor der Startzeit (zum Beispiel Beginn um 21:45 Uhr, Ende um 06:15 Uhr), erkennt der Rechner automatisch den Tageswechsel über Mitternacht. Er addiert 24 Stunden zur Endzeit beziehungsweise summiert die verbleibende Zeit bis 24:00 Uhr und die Zeit nach 00:00 Uhr zu exakt 8 Stunden und 30 Minuten."
-  - question: "Welche gesetzlichen Ruhepausen müssen im DACH-Raum von der Arbeitszeit abgezogen werden?"
-    answer: "In Deutschland schreibt § 4 ArbZG bei mehr als 6 bis 9 Stunden mindestens 30 Minuten und ab über 9 Stunden mindestens 45 Minuten Pause vor. In Österreich gelten nach § 11 AZG ebenfalls 30 Minuten ab 6 Stunden. Die Schweiz staffelt nach Art. 15 ArG in 15 Minuten (> 5,5 h), 30 Minuten (> 7 h) und 60 Minuten (> 9 h). Pausen zählen regulär nicht als bezahlte Arbeitszeit."
-  - question: "Was muss ich bei der Zeitumstellung (MEZ/MESZ) oder internationalen Flügen beachten?"
-    answer: "Reine Uhrzeit-Differenzen setzen konstante 24-Stunden-Tage voraus. In der Nacht der Sommerzeit-Umstellung Ende März entfällt jedoch die Stunde von 02:00 auf 03:00 Uhr (eine Schicht von 22:00 bis 06:00 Uhr dauert real nur 7 Stunden), Ende Oktober dauert sie 9 Stunden. Bei Flügen über Zeitzonen sollten Start- und Landezeit vor dem Subtrahieren stets in UTC umgerechnet werden."
+    answer: "Liegt die Endzeit vor der Startzeit (z. B. 22:40 bis 06:15 Uhr), erkennt der Rechner den Tageswechsel automatisch, addiert 24 Stunden (86.400 Sekunden) und liefert exakt 7 h 35 min (7,58 Dezimalstunden)."
+  - question: "Kann ich mehr als zwei Zeitspannen gleichzeitig addieren oder subtrahieren?"
+    answer: "Ja. Im Modus Zeiten Addieren/Subtrahieren lassen sich über 'Zeitspanne hinzufügen' bis zu 20 Zeilen mit eigenem + oder − kombinieren — inklusive Gesamtsumme in Tagen, Stunden, Minuten, Sekunden und Dezimalstunden."
+  - question: "Wie addiere oder subtrahiere ich Stunden zu einer konkreten Uhrzeit?"
+    answer: "Im Tab Uhrzeit ± Dauer geben Sie die Startuhrzeit ein (z. B. 22:00), wählen + oder − und tragen Tage, Stunden, Minuten und Sekunden ein. Sie erhalten sofort die neue Uhrzeit im 24-h- und 12-h-Format samt Tagesversatz (+1 Tag)."
+  - question: "Wie teile ich eine Gesamtzeit für Tempo- oder Split-Berechnungen?"
+    answer: "Öffnen Sie den Tab Mal / Dezimal, geben Sie die Zeitspanne ein (z. B. 3 h 30 min), wählen Sie Teilen (÷) und tragen Sie den Divisor ein (z. B. 42,195 km oder 26,2 Meilen), um die exakte Basis-60-Splitzeit zu erhalten."
+  - question: "Welche gesetzlichen Ruhepausen gelten bei der Arbeitszeit im DACH-Raum?"
+    answer: "In Deutschland schreibt § 4 ArbZG ab über 6 Stunden 30 Minuten und ab über 9 Stunden 45 Minuten Pause vor; in Österreich gelten nach § 11 AZG 30 Minuten ab 6 Stunden; in der Schweiz nach Art. 15 ArG 15 Min (>5,5 h), 30 Min (>7 h) bzw. 60 Min (>9 h)."
+  - question: "Was ist bei Zeitumstellung (MEZ/MESZ) und internationalen Flügen zu beachten?"
+    answer: "Uhrzeitdifferenzen setzen 24-Stunden-Tage voraus. In den Nächten der Sommer-/Winterzeitumstellung dauert eine Nachtschicht real 1 Stunde kürzer bzw. länger; bei Flügen über Zeitzonen sollten Start- und Landezeit vorab in UTC umgerechnet werden."
 ---
 
-Kaum eine Alltagsrechnung sorgt in Lohnbuchhaltung, Schichtplanung, Logistik und Medienproduktion so zuverlässig für vermeidbare Fehler wie das Rechnen mit Uhrzeiten und Zeitspannen. Während Währungen, Gewichte und Längen strikt dem **Dezimalsystem (Basis 10)** folgen, beruht unsere Zeitmessung auf dem babylonischen **Sexagesimalsystem (Basis 60)** und dem 24-Stunden-Tag. Der **Zeitrechner** übernimmt diese Basis-60-Umrechnungen sekundengenau – sowohl für das Addieren und Subtrahieren beliebig langer Zeitdauern als auch für Zeitdifferenzen zwischen zwei Uhrzeiten inklusive Mitternachtssprung und Umrechnung in **Dezimalstunden**.
+Während Währungen und SI-Maße im Dezimalsystem (Basis 10) arbeiten, folgt die Zeitmessung dem **Sexagesimalsystem (Basis 60)** und dem 24-Stunden-Tag. Unser **Zeitrechner** vereint **vier Live-Rechenmodi**: **Uhrzeit-Differenz** (inkl. Mitternachtssprung & Pausenabzug), **Mehrzeilen-Zeitaddition/Subtraktion** (bis 20 Zeilen), **Uhrzeit ± Dauer** sowie **Zeit-Skalierung & Dezimalstunden-/Industrieminuten-Umrechner**.
 
-## Die Mathematik des Sexagesimalsystems: Modulo-Arithmetik und Dezimalstunden
+## Formeln der Sexagesimal-Arithmetik & Dezimalstunden
 
-Um Übertragsfehler beim manuellen Addieren oder „Borgen“ beim Subtrahieren vollständig auszuschließen, führt jede verlässliche Zeitberechnung alle Komponenten zunächst auf die kleinste gemeinsame Einheit – **Sekunden** – zurück, rechnet dort exakt ganzzahlig weiter und zerlegt das Ergebnis anschließend per Ganzzahldivision (`⌊...⌋`) und Restwertbildung (**Modulo**, `mod`):
+$$S_{\text{brutto}} = \begin{cases} S_2 - S_1 & \text{falls } S_2 \ge S_1 \\ (S_2 + 86\,400) - S_1 & \text{falls } S_2 < S_1 \end{cases}, \qquad S_{\text{netto}} = \max(0,\; S_{\text{brutto}} - 60\,B)$$
 
-```text
-Gesamtsekunden:       S_ges = d × 86.400 + h × 3.600 + m × 60 + s
-Tage:                 d = ⌊S_ges / 86.400⌋
-Stunden (Rest):       h = ⌊(S_ges mod 86.400) / 3.600⌋
-Minuten (Rest):       m = ⌊(S_ges mod 3.600) / 60⌋
-Sekunden (Rest):      s = S_ges mod 60
-Differenz über 24 h:  Δt = (24 h − t_Start) + t_Ende   (falls t_Ende < t_Start)
-Dezimalstunden:       h_dez = h + m / 60 + s / 3.600
-```
+$$S_{\text{ges}} = \sum_{i=1}^{n} (\pm 1)_i \cdot \left(86\,400\,d_i + 3\,600\,h_i + 60\,m_i + s_i\right), \qquad h_{\text{dez}} = \frac{S_{\text{ges}}}{3\,600}, \qquad \text{IM} = h_{\text{dez}} \times 100$$
 
-Dabei stehen **d** für Tage, **h** für Stunden, **m** für Minuten und **s** für Sekunden (die SI-Basiseinheit der Zeit). Im DACH-Raum gilt nach **ISO 8601** und **DIN 5008** die eindeutige **24-Stunden-Schreibweise** (`00:00` bis `23:59`). Begegnen Ihnen in internationalen Flugplänen oder Projekttools angloamerikanische 12-Stunden-Angaben (**AM/PM**), überführen Sie diese vorab ins 24-Stunden-Format: `12:00 AM` entspricht Mitternacht (`00:00 Uhr`), `12:00 PM` der Mittagsstunde (`12:00 Uhr`), und für alle Nachmittagszeiten von `1:00 PM` bis `11:59 PM` werden 12 Stunden addiert.
+## Umrechnungstabelle: Echtzeitminuten in Dezimalstunden & Industrieminuten
 
-## Durchgerechnete Praxisbeispiele: Nachtschicht und Zeitsummen
-
-### Beispiel 1: Nachtschicht über Mitternacht mit Pausenabzug und Lohnrechnung
-Ein Techniker tritt seine Nachtschicht um **21:45 Uhr** an und stempelt am Folgetag um **06:15 Uhr** aus. Vereinbart sind **45 Minuten** unbezahlte Pause sowie ein Bruttostundenlohn von **32,00 €**.
-
-1. **Zeit bis Mitternacht bestimmen:** `24:00 − 21:45 = 2 h 15 min`.
-2. **Zeit nach Mitternacht addieren:** `2 h 15 min + 6 h 15 min = 8 h 30 min` Bruttoanwesenheit.
-3. **Ruhepause abziehen:** Bei `8 h 30 min − 0 h 45 min` reichen die 30 Minuten nicht aus; daher wird 1 volle Stunde als 60 Minuten in die Minutenspalte übertragen (`7 h 90 min − 45 min`). Das ergibt exakt **7 h 45 min** Nettoarbeitszeit.
-4. **In Dezimalstunden und Euro umrechnen:** `7 + 45 / 60 = 7,75 h`. Multipliziert mit **32,00 €/h** beträgt der Schichtlohn exakt **248,00 €**. Wer die Uhrzeit `7:45` irrtümlich als Dezimalzahl `7,45` in die Abrechnung übernimmt, berechnet nur **238,40 €** – ein Verlust von **9,60 €** in einer einzigen Schicht.
-
-### Beispiel 2: Sekundengenaue Addition von drei Projektblöcken
-Für die Gesamtlaufzeit eines Podcasts oder dreier Einsatztage sollen **7 h 45 min 20 s**, **8 h 35 min 50 s** und **6 h 50 min 15 s** addiert werden:
-
-1. **Sekunden addieren:** `20 + 50 + 15 = 85 s` → **1 min Übertrag**, **25 s Rest**.
-2. **Minuten addieren (inkl. Übertrag):** `45 + 35 + 50 + 1 = 131 min` → **2 h Übertrag**, **11 min Rest**.
-3. **Stunden addieren (inkl. Übertrag):** `7 + 8 + 6 + 2 = 23 h`.
-4. **Gesamtergebnis:** Exakt **23 h 11 min 25 s** (entspricht **83.485 Sekunden** oder gerundet **23,19 Dezimalstunden**).
-
-## Umrechnungstabelle: Echtzeitminuten in Dezimalstunden und Industrieminuten
-
-In vielen Zeiterfassungssystemen, Handwerksbetrieben und Steuerkanzleien im DACH-Raum werden Zeiten in **Dezimalstunden** oder **Industrieminuten** (`1 Stunde = 100 Industrieminuten`) erfasst. Diese Referenztabelle erleichtert die schnelle Plausibilitätsprüfung:
-
-| Echtzeitminuten | Bruch einer Stunde | Dezimalstunden (exakt / 4 NK) | Gerundet (2 NK) | Industrieminuten (IM) |
+| Echtzeit (`h:mm`) | Minuten | Dezimalstunden (exakt) | Industrieminuten (`IM`) | Typische Anwendung |
 | :--- | :--- | :--- | :--- | :--- |
-| **5 Minuten** | 1 / 12 | 0,0833 h | 0,08 h | 8,33 IM |
-| **6 Minuten** | 1 / 10 | 0,1000 h | 0,10 h | 10,00 IM |
-| **10 Minuten** | 1 / 6 | 0,1667 h | 0,17 h | 16,67 IM |
-| **15 Minuten** | 1 / 4 | 0,2500 h | 0,25 h | 25,00 IM |
-| **20 Minuten** | 1 / 3 | 0,3333 h | 0,33 h | 33,33 IM |
-| **30 Minuten** | 1 / 2 | 0,5000 h | 0,50 h | 50,00 IM |
-| **40 Minuten** | 2 / 3 | 0,6667 h | 0,67 h | 66,67 IM |
-| **45 Minuten** | 3 / 4 | 0,7500 h | 0,75 h | 75,00 IM |
-| **50 Minuten** | 5 / 6 | 0,8333 h | 0,83 h | 83,33 IM |
+| **0:06** | `6 min` | **`0,1000 h`** | `10,0 IM` | 6-Minuten-Takt (Kanzleien, Beratung) |
+| **0:15** | `15 min` | **`0,2500 h`** | `25,0 IM` | Viertelstunde (Standard-Abrechnung) |
+| **0:30** | `30 min` | **`0,5000 h`** | `50,0 IM` | Gesetzliche Mindestpause (>6 h ArbZG) |
+| **0:45** | `45 min` | **`0,7500 h`** | `75,0 IM` | Dreiviertelstunde (>9 h ArbZG) |
+| **7:45** | `465 min` | **`7,7500 h`** | `775,0 IM` | Typische Netto-Schicht |
+| **24:00** | `1.440 min` | **`24,0000 h`** | `2.400,0 IM` | Voller Kalendertag |
 
-Besonders praktisch für Berater, Werkstätten und Rechtsanwälte ist der **6-Minuten-Takt** (`0,10 h`), weil er sich ohne periodische Rundungsverluste exakt in Zehntelstunden darstellen lässt. Bei periodischen Werten wie 10, 20 oder 40 Minuten summieren sich dagegen bei monatsweiser Abrechnung kleine Rundungsdifferenzen, weshalb Sie erst die gesamte **Monatssumme** in Echtzeit aufaddieren und erst ganz am Ende runden sollten.
+## Praxistipps & Weiterführende Rechner
 
-## Typische Stolperfallen bei Arbeitszeit, Zeitzonen und Planung
-
-- **Doppelpunkt niemals mit Dezimalkomma verwechseln:** `8:30` bedeutet achteinhalb Stunden (`8,50 h`), während `8,30 h` nur 8 Stunden und 18 Minuten entspricht. Prüfen Sie bei Zeiterfassungsexporten in Excel oder Lohnprogrammen immer sofort, ob die Spalte im Uhrzeitformat (`[hh]:mm`) oder als Dezimalzahl gespeichert ist.
-- **24-Stunden-Grenze in Tabellenkalkulationen beachten:** Excel und ähnliche Programme blenden bei Standard-Uhrzeitformaten (`hh:mm`) Summen oberhalb von 24 Stunden stillschweigend aus – aus `26 Stunden 15 Minuten` wird dann fälschlich `02:15`. Ein dedizierter Zeitrechner oder das benutzerdefinierte Format `[hh]:mm` verhindert diesen folgenschweren Abrechnungsfehler.
-- **Zeitumstellung und internationale Zeitzonen gesondert prüfen:** Bei Flügen zwischen verschiedenen Zeitzonen (z. B. Frankfurt MEZ `UTC+1` nach New York EST `UTC−5`) täuscht die einfache Differenz der Ortszeiten über die reale Flugdauer hinweg. Rechnen Sie Abflug- und Ankunftszeit stets auf **UTC** um, bevor Sie die Differenz bilden.
-- **Verbindliche Pausenkorridore einhalten:** Im DACH-Arbeitsrecht dürfen gesetzliche Mindestpausen nicht ans Schichtende gelegt und nicht durchgängig durchgearbeitet werden. Ziehen Sie verpflichtende Ruhepausen unmittelbar bei der Dienstplangestaltung ab, um Verstöße gegen Höchstarbeitszeiten und Ruhezeiten (in der Regel 11 Stunden zwischen zwei Schichten) zuverlässig zu vermeiden.
+- **Doppelpunkt niemals mit Komma verwechseln:** `8:30` sind `8,50 h` (nicht `8,30 h`).
+- **24-Stunden-Überlauf in Excel vermeiden:** Standard-`hh:mm`-Formate kappen ab 24 Stunden; nutzen Sie dort `[hh]:mm` oder unseren Mehrzeilen-Zeitrechner.
+- **Passende Werkzeuge:** Für vollständige Wochen-Stundenzettel nutzen Sie unseren [Stundenrechner](/de/rechner/stundenrechner), für Kalendertage den [Datumsrechner](/de/rechner/datumsrechner) oder für Einheiten den [Einheitenumrechner](/de/rechner/einheitenumrechner).

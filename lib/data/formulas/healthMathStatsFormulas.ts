@@ -1289,4 +1289,55 @@ export const healthMathStatsFormulas: CalculatorFormulaDef[] = [
       },
     },
   },
+
+  // Sexagesimal Base-60 Time Arithmetic, Cross-Midnight & Decimal Hours Formula
+  {
+    slugs: ['time-calculator'],
+    name: 'Sexagesimal Base-60 Time Arithmetic, Cross-Midnight & Decimal Hours Formula',
+    formula: 'S = 86,400·d + 3,600·h + 60·m + s  |  ΔS_net = max(0, S_end − S_start [+ 86,400] − 60·B)  |  H_dec = S / 3,600',
+    latex: 'S_{\\text{total}} = \\sum_{i=1}^{n} (\\pm 1)_i (86{,}400\\,d_i + 3{,}600\\,h_i + 60\\,m_i + s_i), \\quad H_{\\text{dec}} = \\frac{S_{\\text{total}}}{3{,}600}, \\quad \\text{IM} = 100 \\cdot H_{\\text{dec}}',
+    variables: [
+      { symbol: 'd, h, m, s', name: 'Duration Components', description: 'Days (86,400 s), hours (3,600 s), minutes (60 s), and seconds in base-60 sexagesimal form' },
+      { symbol: 'S_total', name: 'Unified Total Seconds', description: 'Signed SI second total preventing carry/borrow errors across multi-row time math' },
+      { symbol: 'B', name: 'Break Deduction', description: 'Optional unpaid break in minutes subtracted from elapsed shift duration' },
+      { symbol: 'H_dec, IM', name: 'Decimal Hours & Industrial Mins', description: 'Payroll decimal hours (h + m/60) and centihour Industrial Minutes (1 h = 100 IM)' },
+    ],
+    stepByStep: '1. Convert every clock time or duration into exact total seconds. 2. Add 86,400 s if an end clock crosses midnight, deduct break seconds, or sum/subtract all ledger rows. 3. Decompose |S| via floor division & modulo (86,400 / 3,600 / 60) and divide by 3,600 for decimal hours.',
+    faq: {
+      question: 'Why does converting durations to total seconds prevent base-60 errors?',
+      answer: 'Base-60 carry and borrow operations break decimal intuition (1h 45m + 1h 35m = 3h 20m, not 2.80). Converting to SI seconds lets all addition, subtraction, multiplication, and division execute cleanly in linear arithmetic before re-normalizing into d/h/m/s.',
+    },
+    translations: {
+      es: {
+        name: 'Fórmula de Aritmética Temporal Sexagesimal (Base 60), Medianoche y Horas Decimales',
+        variables: [
+          { symbol: 'd, h, m, s', name: 'Componentes de Duración', description: 'Días (86.400 s), horas (3.600 s), minutos (60 s) y segundos en sistema sexagesimal' },
+          { symbol: 'S_total', name: 'Segundos Totales Unificados', description: 'Suma o resta exacta en segundos SI que elimina errores de acarreo base 60' },
+          { symbol: 'B', name: 'Descuento de Pausa', description: 'Minutos opcionales de descanso descontados de la jornada bruta' },
+          { symbol: 'H_dec, IM', name: 'Horas Decimales y Min. Industriales', description: 'Horas decimales para nómina (h + m/60) y minutos industriales (1 h = 100 IM)' },
+        ],
+        stepByStep: '1. Convierta cada reloj o duración a segundos totales exactos. 2. Sume 86.400 s si cruza medianoche, reste pausas o acumule todas las filas. 3. Descomponga por división entera y módulo (86.400 / 3.600 / 60) y divida por 3.600 para horas decimales.',
+      },
+      fr: {
+        name: 'Formule d’Arithmétique Temporelle Base 60, Minuit & Heures Décimales',
+        variables: [
+          { symbol: 'd, h, m, s', name: 'Composantes de Durée', description: 'Jours (86 400 s), heures (3 600 s), minutes (60 s) et secondes en base sexagésimale' },
+          { symbol: 'S_total', name: 'Secondes Totales Unifiées', description: 'Total signé en secondes SI évitant toute erreur de retenue base 60' },
+          { symbol: 'B', name: 'Déduction de Pause', description: 'Minutes de pause non rémunérées déduites du temps de présence' },
+          { symbol: 'H_dec, IM', name: 'Heures Décimales & Centièmes', description: 'Heures décimales de paie (h + m/60) et minutes industrielles (1 h = 100 IM)' },
+        ],
+        stepByStep: '1. Convertissez chaque horaire ou durée en secondes totales. 2. Ajoutez 86 400 s en cas de passage à minuit, déduisez la pause ou cumulez les lignes. 3. Décomposez par division euclidienne et divisez par 3 600 pour les heures décimales.',
+      },
+      de: {
+        name: 'Sexagesimale Basis-60-Zeitrechnungs-, Mitternachts- & Dezimalstunden-Formel',
+        variables: [
+          { symbol: 'd, h, m, s', name: 'Zeitkomponenten', description: 'Tage (86.400 s), Stunden (3.600 s), Minuten (60 s) und Sekunden im Basis-60-System' },
+          { symbol: 'S_total', name: 'Gesamtsekunden (SI)', description: 'Vorzeichenbehaftete Sekundensumme ohne Übertrags- oder Borgefehler' },
+          { symbol: 'B', name: 'Pausenabzug', description: 'Optionale unbezahlte Pausenminuten (z. B. nach § 4 ArbZG)' },
+          { symbol: 'H_dec, IM', name: 'Dezimalstunden & Industrieminuten', description: 'Dezimalstunden für Lohnabrechnung (h + m/60) und Industrieminuten (1 h = 100 IM)' },
+        ],
+        stepByStep: '1. Alle Uhrzeiten oder Zeitspannen in exakte Gesamtsekunden umwandeln. 2. Bei Mitternachtssprung 86.400 s addieren, Pausen abziehen bzw. Zeilen summieren. 3. Per Ganzzahldivision/Modulo zerlegen und durch 3.600 für Dezimalstunden teilen.',
+      },
+    },
+  },
 ];

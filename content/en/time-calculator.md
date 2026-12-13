@@ -1,86 +1,77 @@
 ---
 title: "Time Calculator"
-metaTitle: "Time Calculator: Master the Base-60 Mathematics"
-description: "The ultimate chronological utility designed to solve the structural frustrations of base-60 arithmetic."
-metaDescription: "The ultimate chronological utility designed to solve the structural frustrations of base-60 arithmetic."
+metaTitle: "Time Calculator — Add, Subtract & Hours Between Times"
+description: "Calculate exact elapsed time between two clocks (with cross-midnight and break deduction), add/subtract up to 20 durations, project future/past clock times, and convert decimal hours."
+metaDescription: "Free Time Calculator: find hours between two times (with midnight & breaks), add or subtract multiple durations, project clock times & convert decimal hours."
+metaKeywords: "time calculator, add and subtract time, time difference calculator, hours between two times, add hours and minutes, clock plus duration, decimal hours converter, industrial minutes"
+features:
+  - "Time Between Two Clocks: exact HH:MM:SS elapsed duration with automatic cross-midnight (+1 day) rollover, optional unpaid break deduction, Decimal Hours, Total Minutes, Total Seconds, and Industrial Minutes"
+  - "Multi-Row Add & Subtract Ledger: sum or subtract 2 to 20 durations in Days, Hours, Minutes, and Seconds with base-60 carry normalization and negative-deficit tracking"
+  - "Clock ± Duration Schedule Projector: add or subtract any duration from a start time and get exact 24-hour (ISO 8601), 12-hour AM/PM, and multi-day offset (+1 Day / -2 Days)"
+  - "Multiply/Divide Duration & Decimal Time Converter: scale durations for athletic splits (e.g., 3h 30m ÷ 26.2) or convert instantly between HH:MM:SS, Decimal Hours, Minutes, Seconds, and Industrial Minutes"
+  - "Live reactive updates on first paint with quick scenario presets, one-click Copy Summary, Shareable Link, and PDF Print export"
+useCases:
+  - "Calculating shift length, night shifts crossing midnight (e.g., 22:40 to 06:15), and net billable decimal hours after lunch breaks"
+  - "Adding multiple video clips, podcast tracks, study blocks, or weekly work shifts without base-60 carrying errors"
+  - "Projecting when a shift, flight, cooking timer, or server maintenance window will finish (e.g., 22:00 + 8h 30m = 06:30 next day)"
+  - "Dividing target race times into per-mile/per-km splits or converting payroll minutes into exact decimal hours"
+howToSteps:
+  - "Select one of the 4 modes: Time Difference, Add/Subtract Time, Clock ± Duration, or Multiply / Decimal (or click a Quick Scenario chip)."
+  - "In Time Difference, enter Start Time, End Time (seconds supported), and optional unpaid break minutes — results update live with overnight detection and decimal hours."
+  - "In Add/Subtract Time, enter 2 to 20 duration rows with individual + or − toggles to calculate a running base-60 total."
+  - "Use Clock ± Duration to project a finish clock (24h & 12h AM/PM), or Multiply / Decimal to divide durations and convert decimal hours to HH:MM:SS."
 faqs:
-  - question: "Why is adding time so difficult manually?"
-    answer: "Time uses a base-60 mathematical system (60 seconds = 1 minute, 60 minutes = 1 hour). When you add time manually, you cannot simply carry over at the 10-mark like you do in standard math; you must perform 'modulo 60' math, which is highly prone to human error."
-  - question: "How do you calculate hours worked from a start and end time?"
-    answer: "You must convert the End Time to a 24-hour military format (e.g., 5:00 PM becomes 17:00). Then, you subtract the Start Time from the End Time. If the minutes column goes negative, you must 'borrow' 60 minutes from the hours column before subtracting."
-  - question: "What is the decimal equivalent of 30 minutes for payroll?"
-    answer: "Because 30 minutes is exactly half of a 60-minute hour, the correct decimal conversion for payroll software is 0.50. Therefore, 8 hours and 30 minutes must be submitted as 8.50 hours."
-  - question: "Can the calculator handle AM and PM roll-overs?"
-    answer: "Yes. If you input a start time of 10:00 PM and add a duration of 5 hours, the calculator automatically understands that the time rolls past midnight, shifting the AM/PM marker and outputting 3:00 AM."
-  - question: "How can I use this to calculate athletic pace?"
-    answer: "You can use the calculator to divide a total time duration (like 3 hours and 30 minutes) by a standard integer (like 26 miles). The calculator will instantly perform the base-60 division and output the exact per-mile pace required to hit that goal."
+  - question: "How do I add or subtract hours and minutes without base-60 errors?"
+    answer: "Convert each duration into total seconds (days × 86,400 + hours × 3,600 + minutes × 60 + seconds), add or subtract the totals, then decompose back via integer division and modulo 60. For example, 1h 45m + 1h 35m = 3h 20m (not 2.80), because 80 minutes carries 1 full hour with 20 minutes left over."
+  - question: "How does the calculator handle shifts or intervals that cross midnight?"
+    answer: "In Time Difference mode, whenever the End Time is earlier on the clock than the Start Time (such as 22:40 to 06:15), the engine detects the overnight crossing and adds 24 hours (86,400 seconds) automatically, yielding exactly 7 hours 35 minutes (7.58 decimal hours)."
+  - question: "How do I convert hours and minutes to decimal hours for payroll?"
+    answer: "Divide minutes by 60 (and seconds by 3,600) and add to whole hours: Decimal Hours = h + (m / 60) + (s / 3,600). For example, 7 hours 45 minutes equals 7 + (45 / 60) = 7.75 decimal hours — never 7.45."
+  - question: "How do I add or subtract hours from a specific clock time?"
+    answer: "Switch to Clock ± Duration mode, enter your starting clock time (e.g., 10:00 PM / 22:00), pick Add (+) or Subtract (−), and enter any Days, Hours, Minutes, and Seconds. The calculator shows the exact 24-hour and 12-hour AM/PM finish time plus the exact day offset (+1 Day, -1 Day, etc.)."
+  - question: "Can I add more than two time durations at once?"
+    answer: "Yes. In Add/Subtract Time mode, click 'Add Duration Row' to combine up to 20 separate duration entries — each with its own Add (+) or Subtract (−) toggle — ideal for totaling video timelines, podcast segments, or multi-day timesheets."
+  - question: "How can I divide a total time to calculate athletic pace or split times?"
+    answer: "Open the Multiply / Decimal tab, enter your total target time (such as 3 hours 30 minutes), choose Divide (÷), and enter the distance (e.g., 26.2 miles). The engine computes the exact base-60 split: 00:08:00.92 per mile."
+  - question: "What are Industrial Minutes (IM) and how do they compare to regular minutes?"
+    answer: "Industrial Minutes divide 1 hour into 100 equal parts instead of 60 (so 15 clock minutes = 25 IM, 30 clock minutes = 50 IM, and 45 clock minutes = 75 IM). They are widely used in manufacturing, European payroll systems, and time-motion studies because they map directly to decimal hours."
+  - question: "How should I calculate flight duration across different time zones?"
+    answer: "Airline tickets display local departure and arrival times. Convert both clocks to a single reference such as UTC before subtracting — for example, a flight leaving New York (UTC-5) at 08:00 (13:00 UTC) and arriving in Los Angeles (UTC-8) at 11:30 (19:30 UTC) lasts 6 hours 30 minutes, not 3 hours 30 minutes."
 ---
 
-Welcome to the **Time Calculator**, the ultimate chronological utility designed to solve the structural frustrations of base-60 arithmetic. Time is the most fundamental metric of human existence, yet the mathematics we use to track it are incredibly complex. We operate in a world heavily reliant on base-10 decimals (money, metrics, percentages), but our clocks are locked into an ancient sexagesimal system of 60 seconds, 60 minutes, and 24 hours. Attempting to manually add, subtract, or multiply time is a recipe for catastrophic scheduling errors.
+## Precision Base-60 Time Calculator (4 Modes in One Workspace)
 
-In this comprehensive, 1,500+ word guide, we will break down the mechanics of chronological calculation. We will explain why adding time requires complex "modulo" mathematics, how our calculator seamlessly processes duration math versus specific time-of-day math, and provide actionable examples for payroll processing, flight scheduling, and athletic pacing. Stop trying to carry the remainder—let the algorithms manage your schedule.
+Unlike currency or metric measurements that operate in base 10, clocks combine **base-60 (sexagesimal)** seconds and minutes with a **24-hour** day cycle. Our **Time Calculator** eliminates carry, borrow, midnight-rollover, and payroll-decimal errors across four live tools: **Clock Difference (with breaks)**, **Multi-Row Duration Add/Subtract**, **Clock ± Duration Projection**, and **Multiply/Divide + Decimal Hours Conversion**.
 
-## The Problem with Base-60 Math
+---
 
-If you have $4.50 and you add $3.60, you simply add the columns. 5+6 is 11, you carry the 1, and you get $8.10. 
+### Exact Sexagesimal Time Formulas
 
-If you try to apply standard base-10 math to a clock, the entire system collapses. 
-If a movie is 4 hours and 50 minutes long, and you watch a sequel that is 3 hours and 60 minutes long, you cannot simply add 50+60. 
-*   4:50 + 3:60 does not equal 7:110. 
-*   You must recognize that 110 minutes actually contains 1 full hour (60 minutes) and leaves a remainder of 50 minutes. 
-*   You must carry the hour, resulting in a true total of 8 hours and 50 minutes.
+1. **Elapsed Time Between Two Clocks (with Cross-Midnight & Break):**
+   $$S_{\text{gross}} = \begin{cases} S_2 - S_1 & \text{if } S_2 \ge S_1 \\ (S_2 + 86\,400) - S_1 & \text{if } S_2 < S_1 \end{cases}, \qquad S_{\text{net}} = \max(0,\; S_{\text{gross}} - 60\,B)$$
+2. **Multi-Row Duration Addition & Subtraction (Exact Total Seconds):**
+   $$S_{\text{total}} = \sum_{i=1}^{n} (\pm 1)_i \cdot (86\,400\,d_i + 3\,600\,h_i + 60\,m_i + s_i)$$
+3. **Payroll Decimal Hours & Industrial Minutes:**
+   $$H_{\text{dec}} = h + \frac{m}{60} + \frac{s}{3\,600}, \qquad \text{IM} = H_{\text{dec}} \times 100$$
 
-This "carrying over" process is tedious when adding two numbers, but it becomes a mathematical nightmare when you are trying to add a massive timesheet with 15 different shift durations. Our Time Calculator handles the base-60 modulo math instantly.
+---
 
-## How to Use the Time Calculator
+### Quick Payroll Reference: Clock Minutes to Decimal Hours & Industrial Minutes
 
-Our free online Time Calculator offers multiple distinct modes of operation, allowing you to solve the specific chronological problem at hand without doing mental conversions.
+| Clock Time (`h:mm`) | Total Minutes | Exact Decimal Hours | Industrial Minutes (`IM`) | Common Use Case |
+| :--- | :--- | :--- | :--- | :--- |
+| **0:06** | `6 min` | **`0.1000 h`** | `10.0 IM` | Legal / consulting 6-minute billing increment |
+| **0:15** | `15 min` | **`0.2500 h`** | `25.0 IM` | Quarter-hour payroll & appointment block |
+| **0:20** | `20 min` | `0.3333 h` | `33.3 IM` | Third of an hour |
+| **0:30** | `30 min` | **`0.5000 h`** | `50.0 IM` | Standard unpaid meal break |
+| **0:45** | `45 min` | **`0.7500 h`** | `75.0 IM` | Three-quarter hour |
+| **7:30** | `450 min` | **`7.5000 h`** | `750.0 IM` | 8-hour shift minus 30-min lunch |
+| **8:15** | `495 min` | **`8.2500 h`** | `825.0 IM` | Billable workday (never enter `8.15`!) |
 
-### Mode 1: Adding and Subtracting Durations (The Stopwatch Mode)
-This mode is designed to aggregate blocks of raw time. It does not care what time of day it is; it only cares about length.
-*   **Input:** Add `4h 45m 30s` to `2h 30m 45s`.
-*   **The Math:** The calculator aggregates the seconds (75s $\rightarrow$ 1m 15s), carries the minute to the minutes column (76m $\rightarrow$ 1h 16m), and carries the hour.
-*   **Output:** Exactly `7h 16m 15s`.
-*   *Use Case:* You are an editor combining 5 different video clips and need to know the exact total runtime of the final export down to the second.
+---
 
-### Mode 2: Time of Day Math (The Schedule Projector)
-This mode allows you to input a specific clock time and project forward or backward to determine a future or past deadline. 
-*   **Input:** Start Time of `8:45 AM` + a duration of `14 hours and 35 minutes`.
-*   **The Math:** The calculator adds the duration and seamlessly shifts the AM/PM markers, rolling over midnight if necessary.
-*   **Output:** `11:20 PM`.
-*   *Use Case:* You are a nurse starting a 14.5-hour shift at 8:45 AM, and you need to know exactly what time you will finally get to clock out and go home. 
+### Avoiding Common Time Arithmetic Mistakes
 
-### Mode 3: Duration Between Two Clocks (The Timesheet Mode)
-This mode is heavily utilized by human resources and payroll departments. You input a start time and an end time, and it calculates the exact gap.
-*   **Input:** Started at `9:15 AM`, Finished at `5:42 PM`.
-*   **Output:** A total duration of `8 hours and 27 minutes`. 
-*   *Use Case:* Calculating exact daily billable hours for a freelance invoice or corporate timecard without relying on rough estimates.
-
-## The Decimals vs. Minutes Payroll Trap
-
-As touched upon in our Hours Calculator guide, the most dangerous aspect of time calculation in the professional world is the conversion between base-60 minutes and base-10 decimals required for payroll software.
-
-If our Time Calculator outputs a total duration of **8 hours and 15 minutes**, you cannot enter "8.15" into a payroll system. 
-
-The Time Calculator prevents this massive error. Because 15 minutes is exactly one-quarter of an hour, the correct decimal conversion is **8.25 hours**. If you bill at $100 an hour, entering 8.15 costs you $10 of income that you rightfully earned. Always rely on algorithmic tools when transitioning chronological data into financial data.
-
-## Applications in Travel and Logistics
-
-The Time Calculator is an indispensable asset for logistics coordinators and frequent travelers navigating the complexities of flight schedules and time zones.
-
-Airlines publish flight schedules based on local time. If you fly from New York to Los Angeles, the ticket might say you depart at 8:00 AM and arrive at 11:30 AM.
-If you simply subtract the numbers, it looks like a 3.5-hour flight. 
-But New York is 3 hours ahead of Los Angeles. 
-By converting both times to a standardized format (like UTC) and using the Time Calculator, you can determine that the true duration of the flight is actually 6.5 hours of physical time spent in the air. 
-
-## Pacing for Endurance Athletics
-
-In the world of marathon running or triathlons, the Time Calculator is the foundational tool for building race strategies. 
-
-If a runner wants to complete a marathon (26.2 miles) in exactly 3 hours and 30 minutes, they must know exactly what their splits should be at every mile marker. They can use the calculator to divide `3h 30m 00s` by 26.2. The calculator handles the massive remainder math instantly, outputting a required exact pace of **8 minutes and 1 second per mile**. The runner can then program this exact time into their GPS watch to ensure flawless execution on race day.
-
-## Conclusion: Take Control of the Clock
-
-Time is the one resource that cannot be replenished, scaled, or paused. When you miscalculate time, you create cascading logistical failures that impact your sleep, your income, and your professional reputation. 
-
-By utilizing the **Time Calculator**, you remove the inherent friction of base-60 mathematics from your daily life. Whether you are adding up a sprawling weekly timesheet, projecting the landing time of an international flight, or simply figuring out exactly when the turkey needs to go in the oven, our algorithms provide the flawless accuracy your schedule demands. Stop carrying the remainders in your head and let the data manage the clock.
+* **Never Type `HH:MM` as a Decimal in Payroll:** Entering `8.15` instead of `8.25` for `8 hours 15 minutes` underbills by `6 minutes` per shift (`0.10 h`).
+* **Watch the 24-Hour Spreadsheet Wrap:** Standard spreadsheet formats (`hh:mm`) wrap back to `02:15` once a sum passes `24:00`. Our Duration Ledger displays both full `d / h / m / s` and accumulated `HH:MM:SS` (e.g., `26:15:00`) without wrapping.
+* **Related Scheduling Tools:** Need a multi-day payroll timesheet? Open our [Hours Calculator](/en/calculators/hours-calculator), count calendar days with the [Date Calculator](/en/calculators/date-calculator), or compute running splits with the [Pace Calculator](/en/calculators/pace-calculator).
