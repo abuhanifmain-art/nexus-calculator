@@ -85,6 +85,7 @@ const registry: Record<string, ComponentType<CalcComponentProps>> = {
   'house-affordability-calculator': dynamic(() => import('@/app/components/HouseAffordabilityCalculatorView').then(m => ({ default: m.HouseAffordabilityCalculatorView as ComponentType<CalcComponentProps> }))),
   'estate-tax-calculator': dynamic(() => import('@/app/components/EstateTaxCalculatorView').then(m => ({ default: m.EstateTaxCalculatorView as ComponentType<CalcComponentProps> }))),
   'credit-cards-payoff': dynamic(() => import('@/app/components/CreditCardsPayoffView').then(m => ({ default: m.CreditCardsPayoffView as ComponentType<CalcComponentProps> }))),
+  'credit-card-minimum-payment-calculator': dynamic(() => import('@/app/components/CreditCardMinimumPaymentView').then(m => ({ default: m.CreditCardMinimumPaymentView as ComponentType<CalcComponentProps> }))),
   'rent-calculator': dynamic(() => import('@/app/components/RentCalculatorView').then(m => ({ default: m.RentCalculatorView as ComponentType<CalcComponentProps> }))),
   'rent-vs-buy-calculator': dynamic(() => import('@/app/components/RentVsBuyCalculatorView').then(m => ({ default: m.RentVsBuyCalculatorView as ComponentType<CalcComponentProps> }))),
   'commission-calculator': dynamic(() => import('@/app/components/CommissionCalculatorView').then(m => ({ default: m.CommissionCalculatorView as ComponentType<CalcComponentProps> }))),

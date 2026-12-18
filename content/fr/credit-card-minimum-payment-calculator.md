@@ -1,9 +1,9 @@
 ---
 title: "Calculatrice de Paiement Minimum par Carte de Crédit"
-metaTitle: "Calculatrice Paiement Minimum Carte de Crédit et Intérêts"
-description: "Calculez la durée réelle et le coût total en intérêts du paiement minimum de votre carte de crédit ou crédit renouvelable, et simulez un désendettement accéléré."
-metaDescription: "Découvrez combien d'années et d'intérêts coûte le paiement minimum d'une carte de crédit (TAEG 19-22 %) et combien économiser avec une mensualité fixe."
-metaKeywords: "calculatrice paiement minimum carte de crédit, coût crédit renouvelable, intérêts carte de crédit, rembourser solde carte bancaire, tableau amortissement carte"
+metaTitle: "Paiement Minimum Carte de Crédit (2026) — Simulateur"
+description: "Simulez la durée réelle et les intérêts cumulés du paiement minimum de votre carte de crédit, comparez l'objectif 3 ans, une mensualité fixe ou un transfert 0 %."
+metaDescription: "Simulez le paiement minimum d'une carte de crédit (2026) : durée réelle, intérêts cumulés, objectif 3 ans, transfert de solde 0 % et export Excel CSV."
+metaKeywords: "calculatrice paiement minimum carte de crédit, coût crédit renouvelable, intérêts carte de crédit, rembourser solde carte bancaire, transfert de solde 0"
 faqs:
   - question: "Pourquoi le paiement minimum d'une carte de crédit met-il parfois plus de 15 ou 20 ans à rembourser une dette modeste ?"
     answer: "Le paiement minimum n'est pas une mensualité fixe, mais un faible pourcentage (souvent 2 % à 3 %) recalculé chaque mois sur le solde décroissant. Avec un taux d'intérêt annuel de 19,99 % (soit 1,67 % d'intérêt par mois), un paiement minimum de 2,5 % n'affecte que 0,83 % au remboursement du capital. À mesure que le solde baisse, la mensualité exigée diminue elle aussi, étirant la queue d'amortissement sur deux décennies."
@@ -15,6 +15,12 @@ faqs:
     answer: "En France, la loi Lagarde interdit les crédits renouvelables perpétuels : chaque échéance doit obligatoirement comprendre un amortissement minimal du capital permettant de solder la dette en un maximum de 36 mois (pour un crédit inférieur ou égal à 3 000 €) ou de 60 mois (au-delà de 3 000 €). En Belgique, la loi impose en outre une remise à zéro (zéroisation) périodique complète du solde."
   - question: "Comment sont calculés les intérêts sur les avances de fonds ou retraits d'espèces par carte de crédit ?"
     answer: "Contrairement aux achats courants, les avances d'espèces aux distributeurs et les virements depuis une carte de crédit ne bénéficient d'aucun délai de grâce, même si vous payez votre relevé en totalité à la fin du mois. Les intérêts courent dès la seconde du retrait, souvent à un taux annuel majoré (22 % à 24,99 %) assorti de frais fixes par opération."
+  - question: "Comment fonctionne la cible de remboursement sur 3 ans (36 mois) ?"
+    answer: "Notre tableau d'avertissement calcule instantanément la mensualité fixe requise pour ramener votre solde à 0 €/$ en exactement 36 mois, ainsi que l'économie totale d'intérêts par rapport au paiement minimum décroissant."
+  - question: "Un transfert de solde à 0 % est-il réellement rentable malgré les frais de 2 % à 3 % ?"
+    answer: "Oui, à condition de solder la totalité avant la fin de la période promotionnelle (12 à 18 mois). Des frais uniques de 2 % à 3 % représentent une fraction minime des intérêts annuels de 20 % à 25 % facturés sur un solde renouvelable."
+  - question: "Quel impact a le taux d'utilisation de ma carte sur ma cote de crédit ?"
+    answer: "Dépasser 30 % de votre limite de crédit pèse fortement sur votre dossier de crédit. En renseignant votre plafond dans la calculatrice, vous visualisez le nombre exact de mois nécessaires pour redescendre sous 30 % puis sous 10 %."
 ---
 
 Se contenter d'acquitter le **paiement minimum** inscrit sur le relevé mensuel d'une carte de crédit ou d'un crédit renouvelable est l'un des pièges financiers les plus coûteux pour un ménage. Conçu par les établissements émetteurs pour maintenir le compte en règle sans défaut de paiement, ce versement minimal est calibré de telle sorte qu'il couvre à peine les intérêts mensuels facturés (dont le TAEG oscille entre **19 % et 22,99 %**) et n'amortit qu'une fraction infime du capital emprunté.
@@ -82,3 +88,7 @@ Le coût total en intérêts chute à **1 521 $** (contre 7 826 $). Maintenir un
 - **Verrouiller un virement automatique fixe** : Ne laissez jamais la banque prélever uniquement le montant minimum variable. Programmez un virement permanent fixe au moins égal à votre premier paiement minimum majoré de 50 $ ou 100 $ : chaque mois, la part d'intérêt baisse et l'amortissement du capital accélère.
 - **Isoler la carte endettée de vos achats quotidiens** : Tant qu'un solde débiteur subsiste sur une carte, la période de grâce de 21 jours est suspendue. Utilisez une carte de débit immédiat pour vos dépenses courantes afin d'éviter que votre épicerie ne subisse 20 % d'intérêt dès le jour de l'achat.
 - **Arbitrer vers un prêt personnel ou un transfert de solde** : Remplacer un solde de carte à 19,99 % par un prêt personnel amortissable à 7 % ou 8 % (ou un transfert de solde promotionnel de 0 % à 2 % sur 12 mois) divise par trois la charge d'intérêts et fixe une échéance finale ferme.
+
+## Calculatrices de Désendettement et Crédit Complémentaires
+
+Optimisez votre sortie de dette avec notre [Calculatrice de Remboursement de Cartes de Crédit](/fr/calculatrices/remboursement-cartes-de-credit), [Calculateur de Remboursement de Dette](/fr/calculatrices/calculateur-remboursement-dette), [Calculateur de Consolidation de Dettes](/fr/calculatrices/calculateur-de-consolidation-de-dettes), [Calculateur de Prêt Personnel](/fr/calculatrices/calculateur-pret-personnel), [Calculateur de TAEG](/fr/calculatrices/calculateur-taeg), [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement) et [Calculateur de Budget Mensuel](/fr/calculatrices/calculateur-budget).

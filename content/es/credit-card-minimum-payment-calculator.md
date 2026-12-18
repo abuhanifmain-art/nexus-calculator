@@ -1,9 +1,9 @@
 ---
 title: "Calculadora de Pago Mínimo de Tarjeta de Crédito"
-metaTitle: "Calculadora de Pago Mínimo de Tarjeta de Crédito y TAE"
-description: "Calcula cuántos años tardarás en liquidar tu tarjeta de crédito y cuántos intereses pagarás si solo abonas la cuota mínima mensual frente a un pago fijo."
-metaDescription: "Descubre el coste real de pagar solo el mínimo de tu tarjeta de crédito. Compara intereses totales, años de deuda y cuánto ahorras con una cuota fija."
-metaKeywords: "calculadora de pago mínimo de tarjeta de crédito, intereses tarjeta revolving, amortización tarjeta de crédito, salir de deudas tarjeta, TAE tarjeta"
+metaTitle: "Pago Mínimo Tarjeta de Crédito (2026) — Calculadora"
+description: "Calcula cuántos años tardarás en liquidar tu tarjeta de crédito pagando el mínimo, compara una cuota fija, la meta a 3 años y transferencias de saldo al 0 %."
+metaDescription: "Calculadora gratuita 2026 de pago mínimo de tarjeta de crédito: simula interés revolving, cuota fija, meta a 3 años, transferencia 0 % y cuadro anual."
+metaKeywords: "calculadora de pago mínimo de tarjeta de crédito, intereses tarjeta revolving, amortización tarjeta de crédito, salir de deudas tarjeta, transferencia de saldo"
 faqs:
   - question: "¿Cómo calculan exactamente los bancos el pago mínimo mensual de una tarjeta de crédito?"
     answer: "Las entidades financieras utilizan dos métodos principales en sus contratos: 1) Un porcentaje plano del saldo pendiente al cierre de facturación (habitualmente entre el 2 % y el 3 % del capital dispuesto), o 2) El 1 % del capital principal más el 100 % de los intereses devengados en el mes y posibles comisiones. En ambos casos se aplica un importe mínimo absoluto o suelo (por ejemplo, 20 € o $25-$35 USD) cuando el porcentaje arroja una cifra menor."
@@ -15,6 +15,12 @@ faqs:
     answer: "Sí. Las tarjetas de crédito solo ofrecen el período de gracia libre de intereses (de 25 a 45 días) cuando liquidas el 100 % del saldo del estado de cuenta anterior (pago a fin de mes). En cuanto dejas saldo pendiente pagando el mínimo, todas las compras nuevas que realices con esa tarjeta empiezan a generar intereses diarios desde el mismo día de la compra."
   - question: "¿Cuál es el truco más sencillo para salir rápido de la deuda sin cambiar de banco?"
     answer: "Sustituye el porcentaje variable del pago mínimo por una cuota fija en euros o dólares que al menos duplique el pago mínimo del primer mes, y no la reduzcas en los meses siguientes. Mantener constante la cuota inicial evita la desaceleración del pago mínimo y suele recortar el plazo total de 18 años a menos de 3 años."
+  - question: "¿Cómo funciona la regla de liquidación en 3 años (36 meses)?"
+    answer: "Nuestro cuadro comparativo calcula automáticamente la cuota fija mensual exacta necesaria para dejar el saldo en 0 en exactamente 36 meses sin nuevas compras, mostrando cuánto dinero ahorras frente al pago mínimo decreciente."
+  - question: "¿Conviene hacer una transferencia de saldo al 0 % con comisión del 3 %?"
+    answer: "Sí, siempre que liquides el total dentro del periodo promocional (12 a 18 meses). Pagar una comisión única del 3 % (por ejemplo 150 € sobre 5.000 €) resulta infinitamente más barato que acumular 5.000 € a 14.000 € en intereses revolving."
+  - question: "¿Afecta pagar solo el mínimo a mi historial o puntuación crediticia?"
+    answer: "Aunque evita retrasos de pago, mantener una utilización superior al 30 % o 50 % de tu límite penaliza el perfil crediticio. Reducir la utilización por debajo del 30 % y luego del 10 % mediante una cuota fija acelera la mejora del score."
 ---
 
 La trampa matemática del **pago mínimo en las tarjetas de crédito** (conocidas en España como **tarjetas *revolving*** y en Estados Unidos y Latinoamérica como *revolving credit cards*) está diseñada para maximizar los ingresos por intereses de la entidad emisora. Al exigirte desembolsar únicamente entre el **2 % y el 3 % de tu deuda cada mes**, la cuota parece asumible a corto plazo, pero la mayor parte del recibo mensual se consume en intereses y apenas amortiza una fracción mínima del capital pendiente.
@@ -88,3 +94,7 @@ Impacto de cinco estrategias para liquidar **5.000 € / $** al **22,00 % TIN** 
 - **Cambia en tu banca online de «Porcentaje» a «Importe Fijo»**: Configura hoy mismo una cantidad fija mensual en euros o dólares que supere al menos el doble de los intereses mensuales que aparecen en tu extracto bancario.
 - **No utilices la tarjeta mientras amortizas saldo**: Si realizas compras nuevas en una tarjeta con saldo aplazado, pierdes el período de gracia y pagas intereses diarios desde el primer día sobre cada compra cotidiana.
 - **Refinancia mediante transferencia de saldo (*Balance Transfer*) o préstamo personal**: Si tu tarjeta supera el 20 % TAE, trasladar la deuda a una promoción al 0 % APR (con comisión inicial del 3 %) o a un préstamo personal bancario al 7 %–9 % TAE reduce más del 70 % de la factura de intereses.
+
+## Calculadoras de Deudas y Tarjetas Relacionadas
+
+Planifica tu estrategia completa para salir de deudas con nuestra [Calculadora de Pago de Tarjetas de Crédito](/es/calculadoras/pago-tarjetas-de-credito), [Calculadora de Pago de Deudas](/es/calculadoras/calculadora-pago-deudas), [Calculadora de Consolidación de Deuda](/es/calculadoras/calculadora-de-consolidacion-de-deuda), [Calculadora de Préstamos Personales](/es/calculadoras/calculadora-prestamos-personales), [Calculadora TAE](/es/calculadoras/calculadora-tae), [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion) y [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto).

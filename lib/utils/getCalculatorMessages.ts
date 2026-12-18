@@ -49,6 +49,7 @@ export const SLUG_TO_NAMESPACE: Record<string, string[]> = {
   'va-mortgage-calculator': ['VAMortgageCalculator'],
   'estate-tax-calculator': ['EstateTaxCalculator'],
   'credit-cards-payoff': ['CreditCardsPayoff'],
+  'credit-card-minimum-payment-calculator': ['CreditCardMinPayment'],
   'rent-calculator': ['RentCalculator'],
   'rent-vs-buy-calculator': ['RentVsBuyCalculator'],
   'commission-calculator': ['CommissionCalculator'],

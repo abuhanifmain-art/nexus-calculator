@@ -1,9 +1,9 @@
 ---
 title: "Kreditkarten-Mindestzahlungsrechner"
-metaTitle: "Kreditkarten-Mindestzahlungsrechner: Zinsfalle berechnen"
-description: "Berechnen Sie Laufzeit und Zinskosten bei Kreditkarten-Mindestraten – und entdecken Sie, wie feste Raten oder eine Umschuldung tausende Euro sparen."
-metaDescription: "Berechnen Sie Laufzeit und Zinskosten bei Kreditkarten-Teilzahlung. Sehen Sie, wie feste Raten, Sondertilgung oder Umschuldung tausende Euro sparen."
-metaKeywords: "Kreditkarten Mindestzahlungsrechner, Kreditkarte Teilzahlung Rechner, Revolving Kreditkarte Zinsen, Mindestrate Kreditkarte Falle, Kreditkarte umschulden Ratenkredit, effektiver Jahreszins Teilzahlung"
+metaTitle: "Kreditkarten-Mindestzahlungsrechner (2026) — Zinsen"
+description: "Berechnen Sie Laufzeit und Zinsfalle bei Kreditkarten-Mindestraten – und vergleichen Sie Festrate, 3-Jahres-Ziel, Ratenkredit-Umschuldung & Tilgungsplan."
+metaDescription: "Kostenloser Kreditkarten-Mindestzahlungsrechner 2026: Berechnen Sie Teilzahlungs-Zinsfalle, Festrate, 3-Jahres-Ziel, Umschuldung & Tilgungsplan."
+metaKeywords: "Kreditkarten Mindestzahlungsrechner, Kreditkarte Teilzahlung Rechner, Revolving Kreditkarte Zinsen, Mindestrate Kreditkarte Falle, Kreditkarte umschulden Ratenkredit"
 faqs:
   - question: "Wie berechnen Kreditkartenanbieter im DACH-Raum die monatliche Mindestrate?"
     answer: "Die meisten Revolving-Kreditkarten in Deutschland, Österreich und der Schweiz setzen die Mindestzahlung auf 2 % bis 5 % des aktuellen Rechnungssaldos fest, kombiniert mit einem festen Sockelbetrag von meist 30 € bis 50 € (oder seltener 1 % Tilgung plus aufgelaufene Monatszinsen). Weil sich die prozentuale Mindestrate jeden Monat an der leicht sinkenden Restschuld orientiert, schrumpft die Monatsrate fortlaufend und streckt die Rückzahlung über viele Jahre."
@@ -15,6 +15,12 @@ faqs:
     answer: "Fast immer, sobald Sie einen Kreditkartensaldo nicht innerhalb von ein bis drei Monaten komplett ausgleichen können. Ein bonitätsabhängiger Ratenkredit mit beispielsweise 6,50 % Sollzins (6,70 % effektiv) über 36 Monate kostet auf 5.000 € nur 153,25 € monatlich und insgesamt 516,82 € Zinsen – gegenüber 5.352,65 € bei einer 3-%-Mindestrate sparen Sie 4.835,83 € und sind elf Jahre früher schuldenfrei."
   - question: "Welche gesetzlichen Zinsobergrenzen gelten 2026 in Deutschland, Österreich und der Schweiz?"
     answer: "In der Schweiz deckelt die Verordnung zum Konsumkreditgesetz (VKKG) den effektiven Höchstzinssatz seit dem 1. Januar 2026 verbindlich auf 12 % p. a. für Kreditkarten mit Teilzahlungsoption und Überziehungen (10 % für Barkredite). Deutschland und Österreich kennen keinen starren gesetzlichen Höchstzins; hier greift lediglich die gerichtliche Wuchergrenze, weshalb gängige Revolving-Kreditkarten häufig 17 % bis 24 % effektiven Jahreszins verlangen."
+  - question: "Was passiert, wenn meine feste Rate niedriger ist als die monatlichen Zinsen?"
+    answer: "Dann entsteht negative Tilgung: Die Restschuld sinkt überhaupt nicht, sondern wächst unendlich weiter. Unser Rechner erkennt diese Schwelle im 1. Monat sofort und nennt den exakten Mindestbetrag oberhalb der Zinslast."
+  - question: "Wie stark drückt eine hohe Kreditkarten-Auslastung meinen Bonitätsscore?"
+    answer: "Dauerhaft oberhalb von 50 % bis 80 % ausgeschöpfte Kartenlimits signalisieren Auskunfteien wie SCHUFA, KSV1870 und ZEK erhöhten Liquiditätsbedarf. Der Rechner zeigt, in wie vielen Monaten Sie unter 30 % bzw. 10 % Auslastung fallen."
+  - question: "Warum verliere ich bei Teilzahlung das zinsfreie Zahlungsziel für neue Einkäufe?"
+    answer: "Das zinsfreie Zahlungsziel (30–50 Tage) gilt bei fast allen Revolving-Karten nur bei 100 % Vollzahlung. Bleibt auch nur ein Euro offen, werden alle neuen Umsätze ab Buchungstag taggenau verzinst."
 ---
 
 Viele gebührenfreie Kreditkarten im DACH-Raum – sogenannte **Revolving-Kreditkarten** – sind ab Werk auf **Teilzahlung** voreingestellt. Statt die Monatsrechnung komplett vom Girokonto einzuziehen, bucht die Bank nur eine Mindestrate von `2,5 %` bis `3 %` ab. Was kurzfristig bequem wirkt, gehört zu den teuersten Kreditformen für Verbraucher: Während die Schweiz Teilzahlungszinsen seit 2026 per Konsumkreditgesetz auf `12 %` effektiv deckelt, verlangen Anbieter in Deutschland und Österreich regulär **`17 %` bis `24 %` Effektivzins p. a.**
@@ -80,3 +86,7 @@ Dauerhaft ausgereizte Kreditrahmen und verspätete Mindestraten drücken den Bon
 
 ### 4. Lawinenmethode bei mehreren offenen Karten
 Sichern Sie bei mehreren Karten überall per Dauerauftrag die Mindestrate und leiten Sie **jeden freien Euro ausschließlich auf die Karte mit dem höchsten Effektivzins**. Jede Sondertilgung auf einer `21,70-%`-Karte wirkt wie eine **garantierte, steuerfreie Geldanlage mit `21,70 %` Jahresrendite** – unschlagbar gegenüber jedem ETF-Sparplan oder Tagesgeldkonto.
+
+## Verwandte Schulden- & Finanzrechner
+
+Planen Sie Ihre Entschuldung gezielt weiter mit unserem [Kreditkarten-Abbezahlen-Rechner](/de/rechner/kreditkarten-abbezahlen), [Schulden-Tilgungs-Rechner](/de/rechner/schulden-tilgungs-rechner), [Schuldenkonsolidierungsrechner](/de/rechner/schuldenkonsolidierungsrechner), [Privatkredit-Rechner](/de/rechner/privatkredit-rechner), [Effektivzins-Rechner](/de/rechner/effektivzins-rechner), [Tilgungsrechner](/de/rechner/tilgungsrechner) und [Budgetrechner](/de/rechner/budgetrechner).
