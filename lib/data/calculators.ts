@@ -2580,33 +2580,34 @@ The secret ingredient of mutual fund investing is compound interest—earning in
     },
     title: "VAT Calculator",
     category: "Financial",
-    description: "Calculate Value Added Tax (VAT) to add to or remove from a price.",
+    description: "Add VAT to net prices, reverse-calculate VAT from gross totals, compute net from VAT amounts, or build mixed-rate invoices across 35 countries.",
     meta: {
-      title: "VAT Calculator | Value Added Tax",
-      description: "Free VAT Calculator. Easily add VAT to a net amount or extract VAT from a gross amount.",
-      keywords: "vat calculator, value added tax, calculate vat, add vat, remove vat, gross net calculation",
-      lastUpdated: "2025-03-01"
+      title: "VAT & Reverse VAT Calculator (2026) — Add or Remove",
+      description: "Free UK, EU & Global VAT Calculator (2026). Add or remove 20% VAT, calculate net from VAT, build mixed-rate invoices & check 35 country VAT rates.",
+      keywords: "vat calculator, reverse vat calculator, vat removal calculator, add vat, remove vat, uk vat, eu vat 2026, gross net calculation",
+      lastUpdated: "2026-12-18"
     },
-    fields: [],
+    fields: [
+      { id: "amount", label: "Amount (Net, Gross, or VAT)", type: "currency", defaultValue: 100, min: 0, max: 1000000000 },
+      { id: "vatRate", label: "VAT / GST Rate (%)", type: "percent", defaultValue: 20, min: 0, max: 100 },
+      { id: "quantity", label: "Quantity", type: "number", defaultValue: 1, min: 1, max: 1000000 },
+      { id: "discountPct", label: "Pre-VAT Trade Discount (%)", type: "percent", defaultValue: 0, min: 0, max: 100 }
+    ],
     logicModule: "financial",
     seoContent: `
 ## What is VAT (Value Added Tax)?
 
-Value Added Tax (VAT) is a consumption tax placed on a product whenever value is added at each stage of the supply chain, from production to the point of sale. The amount of VAT that the user pays is on the cost of the product, less any of the costs of materials used in the product that have already been taxed.
+Value Added Tax (VAT) is a multi-stage consumption tax applied at every step of production and distribution across 170+ countries including the UK, EU, Switzerland, Australia, and Latin America.
 
 ### Adding VAT (Net to Gross)
 
-When you know the base price of a product or service before tax (the net amount) and need to calculate the final price to charge a customer, you add VAT. 
-**Formula:** Gross Amount = Net Amount + (Net Amount × (VAT Rate / 100))
+To add VAT to a net pre-tax price, multiply by the tax multiplier:
+**Formula:** Gross Amount = Net Amount × (1 + VAT Rate / 100)
 
 ### Removing VAT (Gross to Net)
 
-When you have the final price of a product or service that already includes tax (the gross amount) and need to find out how much of that price is tax versus the base price, you remove or extract VAT.
-**Formula:** Net Amount = Gross Amount / (1 + (VAT Rate / 100))
-
-### Using the VAT Calculator
-
-This calculator allows you to quickly perform both calculations. Simply enter your amount, provide the applicable VAT rate for your country or region, and select whether you want to Add VAT (start with net amount) or Remove VAT (start with gross amount). The calculator will display the VAT amount and the corresponding net/gross figures instantly.
+To extract VAT from a tax-inclusive gross total, divide by the multiplier rather than subtracting the percentage directly:
+**Formula:** Net Amount = Gross Amount / (1 + VAT Rate / 100), then VAT = Gross − Net.
     `
   },
   {

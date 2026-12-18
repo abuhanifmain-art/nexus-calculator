@@ -1,96 +1,54 @@
 ---
 title: "Calculatrice de TVA"
-description: "Ajoutez instantanément la TVA à un prix hors taxes (HT) ou extrayez le montant de la TVA d'un prix toutes taxes comprises (TTC)."
-metaTitle: "Calculatrice de TVA | Passer du prix HT au TTC"
-metaDescription: "Calculatrice de TVA en ligne gratuite. Calculez rapidement les prix TTC en ajoutant la TVA, ou retrouvez les prix HT. Parfait pour les entreprises et consommateurs."
-metaKeywords: "calculatrice tva, calcul tva, prix ht, prix ttc, ajouter tva, inverser tva, taux tva france"
+description: "Calculez gratuitement la TVA (20 %, 10 %, 5,5 %, 8,1 %) : conversion HT vers TTC, calcul inversé TTC vers HT, extraction depuis la TVA et facture multi-taux."
+metaTitle: "Calculatrice TVA 2026 — Calcul HT vers TTC & Inverse"
+metaDescription: "Calculez la TVA (20 %, 10 %, 5,5 %, 8,1 %) : conversion HT ↔ TTC, extraction TVA inversée et facture multi-taux pour France, Belgique, Suisse & UE."
+metaKeywords: "calculatrice tva, calcul tva ht ttc, passer ttc en ht, taux tva france 2026, calcul tva suisse 8.1, tva belgique 21, facture multi taux tva"
+faqs:
+  - question: "Comment passer du prix HT au prix TTC avec une TVA à 20 % ?"
+    answer: "Multipliez le prix Hors Taxes (HT) par 1,20. Par exemple, 500 € HT × 1,20 = 600 € TTC, soit 100 € de TVA. Pour un taux réduit de 10 % ou 5,5 %, multipliez respectivement par 1,10 ou 1,055."
+  - question: "Comment calculer un prix HT à partir d'un prix TTC (TVA inversée) ?"
+    answer: "Divisez le montant TTC par (1 + taux / 100) — ne soustrayez jamais directement le pourcentage du TTC. À 20 %, 600 € TTC ÷ 1,20 = 500 € HT et 100 € de TVA (exactement 1/6, soit 16,67 % du TTC). Soustraire 20 % donnerait 480 €, soit 20 € d'erreur."
+  - question: "Comment retrouver le HT et le TTC à partir du seul montant de TVA ?"
+    answer: "Divisez le montant de TVA par le taux décimal (taux / 100) pour obtenir le HT, puis additionnez la TVA pour le TTC. Par exemple, avec 40 € de TVA à 20 %, HT = 40 ÷ 0,20 = 200 € et TTC = 240 €. Sélectionnez le mode 'Depuis la TVA' ci-dessus."
+  - question: "Quels sont les 4 taux de TVA applicables en France en 2026 ?"
+    answer: "La France applique quatre taux en métropole : le taux normal de 20 % (majorité des biens et services), le taux intermédiaire de 10 % (restauration, transports, travaux de rénovation), le taux réduit de 5,5 % (alimentation, livres, abonnements énergie) et le taux particulier de 2,1 % (médicaments remboursés, presse)."
+  - question: "Quels sont les taux de TVA 2025/2026 en Belgique, Suisse, Luxembourg et UE ?"
+    answer: "Les taux normaux en vigueur sont de 21 % en Belgique (12 % / 6 %), 8,1 % en Suisse (3,8 % / 2,6 %), 17 % au Luxembourg, 19 % en Allemagne, 20 % au Royaume-Uni, 21 % en Espagne et aux Pays-Bas, 22 % en Italie, 25,5 % en Finlande, 24 % en Estonie et 23 % en Slovaquie."
+  - question: "Une remise commerciale s'applique-t-elle avant ou après la TVA ?"
+    answer: "En comptabilité française et européenne, les remises et rabais commerciaux s'appliquent toujours sur la base Hors Taxes (HT) avant le calcul de la TVA."
+  - question: "Comment ventiler une facture comportant plusieurs taux de TVA (CA3) ?"
+    answer: "Pour une déclaration de TVA (CA3), chaque ligne de facture doit porter son propre taux (20 %, 10 %, 5,5 %, 0 %) et le pied de facture doit récapituler les sous-totaux HT, TVA et TTC par taux. L'onglet 'Facture Multi-Taux TVA' effectue cette ventilation automatiquement avec export CSV."
+  - question: "Comment fonctionne la détaxe TVA pour les voyageurs non-résidents de l'UE ?"
+    answer: "Les visiteurs résidant hors Union européenne peuvent obtenir un remboursement partiel de la TVA sur leurs achats physiques en France et dans l'UE via un bordereau de détaxe validé aux bornes douanières (PABLO en France) avant le départ. Les services consommés sur place ne sont pas éligibles, et la Grande-Bretagne a supprimé la détaxe aéroportuaire depuis 2021."
 ---
 
-## Le Guide Complet de la Taxe sur la Valeur Ajoutée (TVA)
+## Guide Complet du Calcul de TVA (HT ↔ TTC) et Ventilation Multi-Taux 2026
 
-La Taxe sur la Valeur Ajoutée (TVA) est un impôt indirect sur la consommation, utilisé par plus de 170 pays dans le monde, y compris l'ensemble de l'Union européenne.
-Contrairement à la taxe de vente américaine (Sales Tax) qui s'ajoute en caisse, la TVA est profondément intégrée dans toute la chaîne d'approvisionnement et est presque toujours incluse directement dans le prix affiché pour le consommateur final (le prix Toutes Taxes Comprises ou TTC).
+La **Taxe sur la Valeur Ajoutée (TVA)** est au cœur de la facturation en France, en Belgique, en Suisse, au Luxembourg et dans toute l'Union européenne. Notre **Calculatrice de TVA** couvre **3 modes de calcul** (`HT → TTC`, `TTC → HT` et `Depuis la TVA`), **35 grilles nationales 2025/2026**, les remises commerciales avant taxe et un **générateur de facture multi-taux** avec export CSV comptable.
 
-Parce que la TVA est intégrée dans le prix final, les mathématiques requises pour extraire la taxe ou calculer le prix de base Hors Taxes (HT) peuvent être trompeuses. Soustraire simplement le pourcentage de la taxe du prix total entraînera une erreur mathématique qui peut gravement endommager la comptabilité d'une entreprise.
+### Les 3 Équations Essentielles de la TVA
 
-Notre **Calculatrice de TVA** est un outil de précision. En entrant un prix et le taux de TVA (ex: 20% en France pour le taux normal), cet outil peut instantanément ajouter la taxe pour générer un prix TTC, ou effectuer la mathématique inverse pour retirer la taxe et révéler le prix HT.
+| Objectif | Formule Exacte | Exemple (TVA 20 % France) |
+| :--- | :--- | :--- |
+| **HT → TTC (Ajouter la TVA)** | $\text{TTC} = \text{HT} \times \left(1 + \frac{t}{100}\right)$ | $500\,€ \times 1,20 = 600\,€$ (`100 €` TVA) |
+| **TTC → HT (Extraire la TVA)** | $\text{HT} = \frac{\text{TTC}}{1 + t/100}$ | $600\,€ \div 1,20 = 500\,€$ (`100 €` TVA) |
+| **Retrouver le HT depuis la TVA** | $\text{HT} = \frac{\text{TVA}}{t/100}$ | $100\,€ \div 0,20 = 500\,€$ HT (`600 €` TTC) |
 
-## Comment Utiliser la Calculatrice de TVA
+### Taux de TVA 2025/2026 (Francophonie & Europe)
 
-### Mode 1 : Ajouter la TVA (HT vers TTC)
-Utilisez ce mode si vous êtes un entrepreneur qui fixe le prix d'un nouveau produit.
-1. **Prix Net (HT) :** Entrez le prix de base de l'article avant les taxes.
-2. **Taux de TVA :** Entrez le taux normal (ex: 20%) ou réduit (ex: 5,5% ou 10% en France).
-3. **Le Résultat :** La calculatrice multipliera le prix net par le taux pour générer le **Montant de la TVA** et le **Prix Brut (TTC)**.
+| Pays | Taux Normal | Taux Réduits | Devise |
+| :--- | :---: | :--- | :---: |
+| **France** | **20 %** | 10 %, 5,5 %, 2,1 % | EUR (€) |
+| **Belgique** | **21 %** | 12 %, 6 %, 0 % | EUR (€) |
+| **Suisse** | **8,1 %** | 3,8 %, 2,6 % | CHF |
+| **Luxembourg** | **17 %** | 14 %, 8 %, 3 % | EUR (€) |
+| **Allemagne** | **19 %** | 7 %, 0 % | EUR (€) |
+| **Espagne / Pays-Bas** | **21 %** | 10 % / 4 % (ES) · 9 % (NL) | EUR (€) |
+| **Italie** | **22 %** | 10 %, 5 %, 4 % | EUR (€) |
+| **Royaume-Uni** | **20 %** | 5 %, 0 % | GBP (£) |
+| **Finlande / Estonie** | **25,5 % / 24 %** | 14 % / 10 % (FI) · 9 % (EE) | EUR (€) |
 
-### Mode 2 : Retirer la TVA (TTC vers HT)
-Utilisez ce mode si vous êtes un consommateur avec un reçu ou pour votre comptabilité.
-1. **Prix Brut (TTC) :** Entrez le prix final payé.
-2. **Taux de TVA :** Entrez le taux en pourcentage qui a été appliqué.
-3. **Le Résultat :** La calculatrice effectuera le calcul inverse pour révéler le **Prix Net (HT)** et le **Montant de la TVA**.
+### Calculatrices Complémentaires de Gestion et Facturation
 
-## Qu'est-ce qu'exactement la TVA ?
-
-La TVA est une taxe "multi-stades". L'État perçoit une fraction de la taxe à chaque étape de la chaîne d'approvisionnement, taxant la "valeur ajoutée" à cette étape.
-Les entreprises (comme un menuisier achetant du bois) paient la TVA sur leurs achats, mais elles peuvent "déduire" et récupérer cette TVA. Le fardeau financier final repose entièrement sur le consommateur (le client final du meuble), qui lui, ne peut rien récupérer.
-
-## Mathématiques : Ajouter la TVA (Calcul du TTC)
-
-**Formule : Prix TTC = Prix HT × Multiplicateur**
-* Le multiplicateur est 1 + (Taux / 100).
-* Une TVA à 20 % devient un multiplicateur de **1,20**.
-
-**Exemple :** Un prix HT de 500 € et une TVA à 20 %.
-* Prix TTC = 500 × 1,20 = **600 €**
-
-## Mathématiques : Retirer la TVA (Le Piège)
-
-C'est ici que beaucoup font une erreur catastrophique. Si un article coûte 600 € TTC, l'intuition vous dit de soustraire 20 % de 600 € pour trouver le prix HT.
-**C'est faux !**
-* 20 % de 600 € = 120 €. 
-* 600 € - 120 € = 480 €. Mais nous venons de prouver ci-dessus que le prix HT était de 500 € !
-
-Pourquoi ? Parce que la taxe de 20 % a été appliquée sur le plus petit chiffre (500), et non sur le grand (600).
-
-**Formule : Prix HT = Prix TTC ÷ Multiplicateur**
-* Prix HT = 600 ÷ 1,20 = **500 €**. Notre calculatrice utilise cette division exacte.
-
-## Récupération de la TVA pour les Touristes (Détaxe)
-
-Si vous êtes un touriste non-résident de l'UE visitant la France (ex: Américain ou Suisse), vous pouvez récupérer une grande partie de la TVA sur vos achats.
-* Lors de l'achat de biens physiques (sacs, parfums), demandez un "Bordereau de détaxe" (Tax-Free).
-* À l'aéroport, vous devez présenter les biens non utilisés et les bordereaux aux douanes (ou bornes PABLO) avant d'enregistrer vos bagages.
-* Vous serez remboursé d'une grande partie de la TVA. Les services (hôtels, restaurants) ne sont pas détaxables.
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Comment passer du prix TTC au prix HT ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Pour retrouver le prix HT à partir d'un prix TTC avec une TVA à 20 %, vous devez diviser le prix TTC par 1,20. Ne soustrayez pas simplement 20 %, car cela donnera un résultat mathématiquement incorrect."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Qu'est-ce que le taux réduit de TVA ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "En France, à côté du taux normal de 20 %, il existe des taux réduits (ex: 10 % pour la restauration, 5,5 % pour les produits de première nécessité comme l'alimentation et 2,1 % pour certains médicaments)."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Qui paie réellement la TVA ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Bien que les entreprises la collectent et la reversent à l'État, le consommateur final est celui qui supporte l'intégralité de la charge financière de la TVA."
-      }
-    }
-  ]
-}
-</script>
+Affinez vos devis et marges commerciales avec notre [Calculatrice de Marge](/fr/calculatrices/calculatrice-de-marge), [Calculateur de Pourcentage de Réduction](/fr/calculatrices/calculateur-pourcentage-reduction), [Calculatrice de Taxe de Vente](/fr/calculatrices/calculatrice-taxe-de-vente), [Convertisseur de Devises](/fr/calculatrices/convertisseur-de-devises) et [Calculatrice de Pourcentage](/fr/calculatrices/calculatrice-de-pourcentage).

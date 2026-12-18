@@ -1,141 +1,75 @@
 ---
 title: "VAT Calculator"
-description: "Free UK & EU VAT calculator. Add VAT to net prices or use the reverse VAT formula to remove 20% (or custom) VAT from gross amounts with instant breakdown."
-metaTitle: "VAT & Reverse VAT Calculator — Add or Remove 20% VAT"
-metaDescription: "Free UK & EU VAT calculator. Add VAT to net prices or use the reverse VAT formula to remove 20% (or custom) VAT from gross amounts with instant breakdown."
-metaKeywords: "VAT calculator, value added tax, add VAT, remove VAT, calculate gross price, reverse VAT calculator, UK VAT rate, EU tax calculator, business tax math"
+description: "Free UK, EU & Global VAT Calculator (2026). Add VAT to net prices, extract VAT using the reverse formula, find net from VAT, or build mixed-rate invoices."
+metaTitle: "VAT & Reverse VAT Calculator (2026) — Add or Remove"
+metaDescription: "Free UK, EU & Global VAT Calculator (2026). Add or remove 20% VAT, calculate net from VAT, build mixed-rate invoices & check 35 country VAT rates."
+metaKeywords: "vat calculator, reverse vat calculator, vat removal calculator, add vat, remove 20% vat, uk vat calculator, eu vat rates 2026, italian vat calculator, multi rate vat invoice"
 faqs:
-  - question: "What is the difference between VAT and US Sales Tax?"
-    answer: "US Sales Tax is a single-stage tax collected only once, at the very end of the supply chain when the final consumer buys the product. Value-Added Tax (VAT) is a multi-stage tax. It is collected by the government at every single stage of production (e.g., when the lumberjack sells wood to the factory, when the factory sells furniture to the retailer, and when the retailer sells to the consumer). However, businesses can reclaim the VAT they paid, meaning the ultimate financial burden still falls entirely on the final consumer."
   - question: "How do I add 20% VAT to a net price?"
-    answer: "To manually add 20% VAT to a net (pre-tax) price, simply multiply the net price by 1.20. The resulting number is your gross (tax-inclusive) price. For example, if a product costs £100 net, multiply 100 by 1.20 to get the £120 gross price. The extra £20 is the VAT amount."
-  - question: "How do I remove 20% VAT from a gross price?"
-    answer: "This is where most people make a mathematical error. You cannot just subtract 20% from the gross price. To properly extract a 20% VAT, you must divide the gross price by 1.20. If you have a gross price of £120, dividing by 1.20 gives you the correct net price of £100."
-  - question: "Can tourists reclaim VAT on their purchases?"
-    answer: "Yes, many countries with high VAT systems (especially in Europe) offer 'Tax-Free Shopping' for non-resident tourists. If you buy physical goods (like luxury clothing or electronics) and take them out of the country in your luggage, you can often claim a refund for the VAT at the airport before you fly home. However, you cannot reclaim VAT on services consumed within the country, like hotel stays or restaurant meals."
-  - question: "Do all products have the same VAT rate?"
-    answer: "No. Most countries operate on a tiered VAT system. There is a 'Standard Rate' (e.g., 20% in the UK) that applies to most luxury and standard goods. However, many governments offer a 'Reduced Rate' (e.g., 5%) for things like home energy or children's car seats, and a 'Zero Rate' (0%) for absolute essentials like basic groceries, children's clothing, and prescription medications."
+    answer: "Multiply the net (pre-tax) price by 1.20. For example, £100 net × 1.20 = £120 gross, where £20 is the 20% VAT amount. For any custom rate r%, multiply by (1 + r / 100)."
+  - question: "How do I remove (reverse-calculate) 20% VAT from a gross price?"
+    answer: "Divide the gross (VAT-inclusive) price by 1.20—never subtract 20% directly. For example, £120 ÷ 1.20 = £100 net, so the VAT is £20 (exactly 1/6, or 16.67% of the gross price). Subtracting 20% from £120 gives £96, which understates net revenue by £4."
+  - question: "How do I find the Net and Gross price if I only know the VAT amount?"
+    answer: "Divide the VAT amount by the decimal VAT rate (r / 100) to recover the Net price, then add the VAT to get Gross. For example, if 20% VAT on a receipt equals £40, Net = £40 ÷ 0.20 = £200 and Gross = £240. Use our 'From VAT Amount' mode to compute this instantly."
+  - question: "What are the current 2025/2026 standard VAT rates across the UK and EU?"
+    answer: "Key 2025/2026 standard rates include UK 20%, Germany 19%, France 20%, Spain 21%, Italy 22%, Netherlands 21%, Ireland 23%, Portugal 23%, Poland 23%, Belgium 21%, Austria 20%, Switzerland 8.1%, Hungary 27%, Sweden 25%, Denmark 25%, Finland 25.5% (since Sept 2024), Estonia 24% (since July 2025), Slovakia 23% (since Jan 2025), and Romania 21% (since Aug 2025)."
+  - question: "How do trade discounts affect VAT on an invoice?"
+    answer: "Under HMRC and EU VAT Directive rules, trade discounts are deducted from the net price BEFORE VAT is calculated. For example, £100 net with a 10% trade discount becomes £90 net, and 20% VAT is charged on £90 (£18 VAT, £108 gross)—not on the pre-discount £100."
+  - question: "How does a mixed-rate VAT invoice work?"
+    answer: "When a single invoice includes standard-rated (e.g., 20% UK / 19% DE), reduced-rate (5% UK / 7% DE), and zero-rated (0%) goods, VAT must be calculated separately per line and summarized by tax rate band for VAT returns (such as HMRC MTD or EU CA3/UStVA filings). Use our Multi-Line VAT Invoice tab to generate grouped totals and export CSV."
+  - question: "Can tourists still reclaim VAT at airports in London or the EU?"
+    answer: "Non-EU tourists can still reclaim VAT on physical goods exported from European Union countries (such as France, Italy, Spain, and Germany) via Customs-validated Tax-Free forms. However, Great Britain abolished its airport VAT Retail Export Scheme on 1 January 2021—tourists flying out of London cannot claim airport VAT refunds unless goods are shipped directly overseas by the retailer."
+  - question: "What is the difference between VAT and US Sales Tax?"
+    answer: "US Sales Tax is collected once at final retail checkout and added on top of shelf prices. Value-Added Tax (VAT) is collected at every supply-chain stage, with VAT-registered businesses reclaiming input VAT paid to suppliers so the end consumer bears the tax—usually built directly into advertised retail prices."
 ---
 
-## The Complete Guide to Value-Added Tax (VAT)
+## Complete Guide to VAT & Reverse VAT Calculations (2025/2026)
 
-If you live in the United States, you are accustomed to a simple retail pricing system: the price on the shelf is the base price, and a local sales tax is tacked onto your receipt at the cash register. 
+Value-Added Tax (**VAT** / **GST** / **IVA** / **TVA** / **MwSt**) is used in more than 170 countries—including the United Kingdom, all 27 European Union member states, Switzerland, Australia, Canada, Japan, and Latin America. Unlike US retail sales tax, VAT is embedded directly into advertised gross prices, making **reverse VAT extraction** and **mixed-rate invoice grouping** essential skills for businesses, accountants, freelancers, and shoppers.
 
-However, if you travel outside the U.S.—or if you run an e-commerce business that sells internationally—you will immediately crash into a completely different taxation system: **The Value-Added Tax (VAT)**. 
-
-Used by over 170 countries worldwide (including the entire European Union, the United Kingdom, Australia, and much of Asia), VAT is a sophisticated, multi-stage consumption tax. Unlike US sales tax, VAT is deeply integrated into the entire supply chain and is almost always baked directly into the advertised sticker price of an item.
-
-Because VAT is baked into the final price, the mathematics required to extract the tax or calculate the base net price can be highly unintuitive. Simply subtracting the tax percentage from the total price will result in a mathematical error that can severely damage a business's accounting or a traveler's budget.
-
-Our **VAT Calculator** is a precision tool designed for both international consumers and global businesses. By inputting a price and a specific country's VAT rate, this tool can instantly add the tax to generate a Gross Price, or perform the complex reverse-math required to strip the tax away and reveal the underlying Net Price. 
-
-This comprehensive guide will break down exactly how VAT works, teach you the mathematical formulas required to add and remove the tax manually, and explain how global businesses and tourists navigate the VAT reclamation process.
-
----
-
-## How to Use the VAT Calculator
-
-To accurately calculate international taxes, you must clearly define whether you are starting with a pre-tax number or a post-tax number. Our calculator features two distinct modes to handle both scenarios instantly.
-
-### Mode 1: Adding VAT (Net to Gross)
-Use this mode if you are a business owner pricing a new product, or if you are looking at a wholesale catalog that lists prices excluding tax.
-1.  **Input the Net Price:** Enter the base price of the item before any taxes are applied.
-2.  **Input the VAT Rate:** Enter the standard tax percentage for the specific country (e.g., 20% for the UK, 19% for Germany, 21% for Spain).
-3.  **The Output:** The calculator will multiply the net price by the tax rate to generate the **VAT Amount** (the cash going to the government) and the **Gross Price** (the final, tax-inclusive sticker price the consumer will pay).
-
-### Mode 2: Removing VAT (Gross to Net)
-Use this mode if you are a consumer looking at a retail receipt, or a tourist trying to figure out exactly how much tax you can reclaim at the airport.
-1.  **Input the Gross Price:** Enter the final, tax-inclusive price that you paid at the cash register.
-2.  **Input the VAT Rate:** Enter the percentage rate that was applied to the item.
-3.  **The Output:** The calculator will perform the complex "reverse calculation." It will strip out the tax, revealing the exact **Net Price** the retailer kept as revenue, and the exact **VAT Amount** that was forwarded to the government.
+Our **VAT & Reverse VAT Calculator** supports **3 calculation modes** (`Add VAT`, `Remove VAT`, and `From VAT Amount`), **35 verified 2025/2026 country rate presets**, **pre-VAT trade discounts**, and a **Multi-Line Mixed-Rate VAT Invoice Builder** with Excel-ready CSV export.
 
 ---
 
-## What Exactly is VAT? (And How it Differs from Sales Tax)
+### Core VAT Formulas (Forward, Reverse & From-VAT)
 
-To understand why the math is so complicated, you must understand how a Value-Added Tax actually moves through an economy.
+| Calculation Goal | Exact Mathematical Formula | Example at 20% UK VAT |
+| :--- | :--- | :--- |
+| **Add VAT (Net → Gross)** | $\text{Gross} = \text{Net} \times \left(1 + \frac{r}{100}\right)$ | $£100 \times 1.20 = £120$ (`£20` VAT) |
+| **Remove VAT (Gross → Net)** | $\text{Net} = \frac{\text{Gross}}{1 + r/100}$ | $£120 \div 1.20 = £100$ (`£20` VAT = $\frac{1}{6}$ of gross) |
+| **Find Net from VAT Amount** | $\text{Net} = \frac{\text{VAT}}{r/100}, \quad \text{Gross} = \text{Net} + \text{VAT}$ | $£40 \div 0.20 = £200$ Net (`£240` Gross) |
 
-In the United States, Sales Tax is a **single-stage tax**. The lumberjack sells wood to a factory (No Tax). The factory makes a chair and sells it to a retailer (No Tax). The retailer sells the chair to a consumer (Sales Tax is applied at the register). The government only collects tax once.
-
-A Value-Added Tax is a **multi-stage tax**. The government collects a fraction of the tax at every single step of the supply chain, taxing the "value" that was added at that specific stage. 
-
-**The VAT Supply Chain Example (Assuming 20% VAT):**
-1.  **The Lumberjack:** Chops down a tree and sells the raw wood to a factory for £100 + 20% VAT. The factory pays £120. The lumberjack sends the £20 VAT to the government.
-2.  **The Factory:** Turns the wood into a beautiful dining chair. They sell the chair to a retailer for £200 + 20% VAT. The retailer pays £240. The factory owes the government £40 in VAT. *However*, because the factory already paid £20 in VAT to the lumberjack, they get to deduct that cost. The factory only sends £20 to the government.
-3.  **The Retailer:** Puts the chair in their showroom and sells it to a consumer for £300 + 20% VAT. The consumer pays a final gross price of £360. The retailer owes the government £60 in VAT. But they deduct the £40 they paid to the factory, meaning the retailer only sends £20 to the government.
-
-**The Conclusion:** The government collected £20 from the lumberjack, £20 from the factory, and £20 from the retailer, for a total of £60 in tax. Who actually paid that £60? The final consumer, who paid £360 for a £300 chair. 
-
-VAT is a brilliant system for governments because it prevents tax evasion. Every business in the chain is highly incentivized to report their transactions accurately so they can reclaim the VAT they paid to their suppliers. 
+> **Avoid the Reverse-VAT Subtraction Trap:** Removing `20%` VAT from a `£600` gross invoice is **NOT** `£600 - 20% = £480`. Because the `20%` tax was originally applied to the smaller net base (`£500`), dividing by `1.20` recovers the exact `£500` net price and `£100` VAT—preventing a `£20` accounting error.
 
 ---
 
-## The Mathematics of Adding VAT (Gross Calculation)
+### Verified 2025/2026 UK, European & Global Standard VAT / GST Rates
 
-Adding VAT to a base price is mathematically straightforward. You are simply calculating a percentage and adding it to the original number. 
-
-### The Formula for Adding VAT
-To find the Gross Price, you must convert the VAT percentage into a decimal multiplier by dividing it by 100 and adding 1. 
-*   A 20% VAT becomes a multiplier of **1.20**.
-*   A 15% VAT becomes a multiplier of **1.15**.
-*   A 5% VAT becomes a multiplier of **1.05**.
-
-**Gross Price = Net Price × Multiplier**
-
-**Example:** You are a UK business selling a television. Your base Net Price is **£500**. The UK standard VAT rate is **20%**.
-*   Multiplier = 1.20
-*   Gross Price = 500 × 1.20
-*   **Gross Price = £600**
-
-You will list the television on your website for £600. The £100 difference is the VAT amount you must collect and send to HMRC (the UK tax authority).
-
----
-
-## The Mathematics of Removing VAT (The Reverse Trick)
-
-This is the exact calculation where thousands of tourists and new business owners make catastrophic mathematical errors. 
-
-If a television costs £600 Gross (which includes a 20% VAT), human intuition tells you to just subtract 20% from £600 to find the Net Price. 
-**If you do this, you are wrong.** 
-*   20% of £600 is £120. 
-*   £600 - £120 = £480. 
-But we just proved in the section above that the actual Net Price was £500, not £480! 
-
-Why does subtracting the percentage fail? Because the 20% tax was originally applied to the *smaller* net number (£500), not the *larger* gross number (£600). 20% of a small number is a completely different value than 20% of a large number.
-
-### The Formula for Removing VAT
-To correctly extract the tax from a gross price, you must **divide** by the multiplier, not subtract the percentage.
-
-**Net Price = Gross Price ÷ Multiplier**
-
-**Example:** You buy a luxury watch in London for a final sticker price of **£2,400**. You want to know exactly how much of that is the 20% VAT.
-1.  **Find the Net Price:** £2,400 ÷ 1.20 = **£2,000 Net Price**
-2.  **Find the VAT Amount:** £2,400 (Gross) - £2,000 (Net) = **£400 VAT**
-
-If you had simply subtracted 20% from £2,400, you would have calculated a tax amount of £480, throwing your accounting off by a massive £80 margin of error. Our calculator uses this exact division formula to guarantee absolute precision.
+| Country | Tax Name | Standard Rate | Reduced / Super-Reduced Rates | Recent 2024–2025 Updates |
+| :--- | :---: | :---: | :--- | :--- |
+| **United Kingdom** | VAT | **20%** | 5%, 0% | Standard 20%; HMRC MTD digital filing |
+| **Germany** | MwSt | **19%** | 7%, 0% | 7% on food, books & print |
+| **France** | TVA | **20%** | 10%, 5.5%, 2.1% | 4-tier EU VAT system |
+| **Spain** | IVA | **21%** | 10%, 4% | 4% super-reduced essentials |
+| **Italy** | IVA | **22%** | 10%, 5%, 4% | Standard 22% (popular B2B/import rate) |
+| **Netherlands** | BTW / VAT | **21%** | 9%, 0% | 9% reduced food/books |
+| **Ireland** | VAT | **23%** | 13.5%, 9%, 4.8% | 13.5% hospitality/construction |
+| **Switzerland** | MwSt | **8.1%** | 3.8%, 2.6% | Raised from 7.7% → 8.1% (Jan 2024) |
+| **Finland** | ALV / VAT | **25.5%** | 14%, 10% | Raised from 24% → 25.5% (Sept 2024) |
+| **Estonia** | KM / VAT | **24%** | 9%, 0% | Raised from 22% → 24% (July 2025) |
+| **Slovakia** | DPH / VAT | **23%** | 19%, 5% | Raised from 20% → 23% (Jan 2025) |
+| **Romania** | TVA / VAT | **21%** | 11%, 0% | Raised from 19% → 21% (Aug 2025) |
+| **Hungary** | ÁFA / VAT | **27%** | 18%, 5% | Highest standard VAT rate in the EU |
+| **Australia / Singapore** | GST | **10% / 9%** | 0% | Singapore raised to 9% (Jan 2024) |
 
 ---
 
-## Reclaiming VAT: A Guide for Tourists
+### Mixed-Rate Invoicing, Pre-VAT Discounts & Tourist VAT Refunds
 
-Because VAT is designed as a tax on domestic consumption, governments generally do not want to tax goods that are going to be permanently exported and consumed in another country. This creates a massive financial loophole for international tourists.
+1. **Trade Discounts Before Tax:** Under UK HMRC and EU VAT Directive Article 79, unconditional trade discounts reduce the taxable net base *before* VAT is calculated. Use the **Quantity & Pre-VAT Discount** toggle above to compute exact discounted invoices.
+2. **Mixed-Rate Invoicing:** Switch to the **Multi-Line VAT Invoice** tab to mix standard, reduced, and zero-rated line items, verify your effective blended VAT rate, and export a rate-grouped CSV spreadsheet ready for bookkeeping or VAT returns.
+3. **EU vs. UK Tourist Tax-Free Shopping:** Non-EU visitors purchasing physical goods in **EU member states** (France, Italy, Spain, Germany, etc.) can still obtain Customs-stamped VAT refunds at departure airports (minus operator handling fees). Note that **Great Britain ended airport tourist VAT refunds on 1 January 2021**—only items shipped directly overseas by the retailer qualify for zero-rating in GB.
 
-If you are an American tourist visiting Paris, London, or Rome, you can effectively treat VAT as a massive discount if you understand the reclamation rules.
+### Related Tax, Pricing & Commerce Calculators
 
-### The Tax-Free Shopping Process
-1.  **The Purchase:** When you buy a physical, luxury item (like a designer handbag, jewelry, or electronics), you pay the full Gross Price at the register, which includes the local 20% to 22% VAT.
-2.  **The Paperwork:** You must immediately ask the retailer for a "VAT Refund Form" or "Tax-Free Form." They will require you to present your physical passport to prove you are a non-resident.
-3.  **The Airport Customs Validation:** When you arrive at the airport to fly home, you **must not** put the luxury goods into your checked luggage immediately. You must take the goods, your receipts, and your VAT forms to the Customs desk. A customs officer will physically inspect the goods to verify they are leaving the country and will stamp your paperwork.
-4.  **The Refund:** Once stamped, you take the paperwork to a VAT refund kiosk (operated by companies like Global Blue or Planet). They will refund the VAT amount directly to your credit card or give you cash.
-
-**Important Caveats:** 
-*   You cannot reclaim VAT on services consumed *inside* the country. You cannot get a refund on your hotel bill, restaurant meals, or train tickets. 
-*   The refund kiosks are private companies; they will take a processing fee (often 3% to 5%) out of your refund. You will not get the full 20% back, but you will still save a massive amount of money on high-end purchases.
-
----
-
-## Conclusion: Mastering Global Tax Mathematics
-
-Whether you are scaling an e-commerce empire into Europe, managing corporate accounting, or simply trying to calculate how much money you will save on a luxury watch during your vacation in Milan, understanding VAT mathematics is a mandatory financial skill.
-
-By utilizing our VAT Calculator, you instantly eliminate the risk of the "subtraction error." You can rapidly transition between Net and Gross pricing, ensuring your profit margins remain intact and your tax reporting remains flawlessly compliant with international law.
+Need US sales tax, retail profit margins, or currency conversions? Pair this tool with our [Sales Tax Calculator](/en/calculators/sales-tax-calculator), [Profit Margin Calculator](/en/calculators/margin-calculator), [Percent Off Discount Calculator](/en/calculators/percent-off-calculator), [Currency Converter](/en/calculators/currency-calculator), or [Percentage Calculator](/en/calculators/percentage-calculator).
