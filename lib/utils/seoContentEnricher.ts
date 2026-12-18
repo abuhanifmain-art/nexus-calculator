@@ -33,47 +33,56 @@ function formatRangeVal(input: CalculatorField, locale: string): string {
 
 export function getLocalizedReviewerByline(category: string, locale: string, lastUpdated?: string) {
   const catLower = (category || 'financial').toLowerCase();
-  const isFinance = catLower.includes('financ');
+  const isUkFinance = catLower.includes('uk-financ');
+  const isFinance = isUkFinance || catLower.includes('financ');
   const isHealth = catLower.includes('health') || catLower.includes('fitness');
 
   const bylines: Record<string, { reviewedBy: string; reviewer: string; updatedLabel: string; verifiedBadge: string }> = {
     en: {
       reviewedBy: 'Engineered & Verified by',
-      reviewer: isFinance
-        ? 'Nexus Quantitative Engineering Team (CFPB Reg Z & Standard Actuarial Conventions)'
-        : isHealth
-          ? 'Nexus Biometric Verification Team (WHO, NIH & Peer-Reviewed Clinical Literature)'
-          : 'Nexus Systems Engineering Team (NIST Constants & ISO 80000-2 Mathematical Standards)',
+      reviewer: isUkFinance
+        ? 'Nexus UK Quantitative Finance Team (UK FCA, Bank of England & HMRC SDLT / LBTT / LTT 2025–2026 Standards)'
+        : isFinance
+          ? 'Nexus Quantitative Engineering Team (CFPB Reg Z & Standard Actuarial Conventions)'
+          : isHealth
+            ? 'Nexus Biometric Verification Team (WHO, NIH & Peer-Reviewed Clinical Literature)'
+            : 'Nexus Systems Engineering Team (NIST Constants & ISO 80000-2 Mathematical Standards)',
       updatedLabel: 'Last Verified',
       verifiedBadge: 'Institutional Formula & Benchmark Verification',
     },
     es: {
       reviewedBy: 'Desarrollado y verificado por',
-      reviewer: isFinance
-        ? 'Equipo de Ingeniería Cuantitativa Nexus (Estándares Actuariales y TAE/APR)'
-        : isHealth
-          ? 'Equipo de Verificación Biométrica Nexus (Literatura Publicada OMS y NIH)'
-          : 'Equipo de Ingeniería de Sistemas Nexus (Constantes NIST e ISO 80000-2)',
+      reviewer: isUkFinance
+        ? 'Equipo de Finanzas Cuantitativas UK de Nexus (Normativa FCA, Banco de Inglaterra y HMRC SDLT/LBTT/LTT 2025–2026)'
+        : isFinance
+          ? 'Equipo de Ingeniería Cuantitativa Nexus (Estándares Actuariales y TAE/APR)'
+          : isHealth
+            ? 'Equipo de Verificación Biométrica Nexus (Literatura Publicada OMS y NIH)'
+            : 'Equipo de Ingeniería de Sistemas Nexus (Constantes NIST e ISO 80000-2)',
       updatedLabel: 'Última verificación',
       verifiedBadge: 'Fórmula y Metodología Verificadas',
     },
     fr: {
       reviewedBy: 'Conçu et vérifié par',
-      reviewer: isFinance
-        ? 'Équipe d’Ingénierie Quantitative Nexus (Normes Actuarielles et TAEG/APR)'
-        : isHealth
-          ? 'Équipe de Vérification Biométrique Nexus (Publications de Référence OMS et NIH)'
-          : 'Équipe d’Ingénierie des Systèmes Nexus (Constantes NIST et Norme ISO 80000-2)',
+      reviewer: isUkFinance
+        ? 'Équipe Finance Quantitative UK Nexus (Normes FCA, Banque d’Angleterre & HMRC SDLT/LBTT/LTT 2025–2026)'
+        : isFinance
+          ? 'Équipe d’Ingénierie Quantitative Nexus (Normes Actuarielles et TAEG/APR)'
+          : isHealth
+            ? 'Équipe de Vérification Biométrique Nexus (Publications de Référence OMS et NIH)'
+            : 'Équipe d’Ingénierie des Systèmes Nexus (Constantes NIST et Norme ISO 80000-2)',
       updatedLabel: 'Dernière vérification',
       verifiedBadge: 'Formule et Méthodologie Validées',
     },
     de: {
       reviewedBy: 'Entwickelt & geprüft von',
-      reviewer: isFinance
-        ? 'Nexus Quantitative Engineering Team (Finanzmathematische & Effektivzins-Standards)'
-        : isHealth
-          ? 'Nexus Biometrie-Prüfteam (Publizierte WHO- & NIH-Referenzformeln)'
-          : 'Nexus Systems Engineering Team (NIST-Konstanten & ISO 80000-2 Standards)',
+      reviewer: isUkFinance
+        ? 'Nexus UK-Finanzmathematik-Team (UK FCA-, Bank-of-England- & HMRC-SDLT/LBTT/LTT-Standards 2025–2026)'
+        : isFinance
+          ? 'Nexus Quantitative Engineering Team (Finanzmathematische & Effektivzins-Standards)'
+          : isHealth
+            ? 'Nexus Biometrie-Prüfteam (Publizierte WHO- & NIH-Referenzformeln)'
+            : 'Nexus Systems Engineering Team (NIST-Konstanten & ISO 80000-2 Standards)',
       updatedLabel: 'Zuletzt geprüft',
       verifiedBadge: 'Geprüfte Referenzformel & Methodik',
     },

@@ -103,4 +103,4 @@ Real estate investing is not about finding the perfect house; it is about findin
 
 By aggressively utilizing the **Rental Property Calculator**, you remove emotion and guesswork from the equation. Do not fall in love with a property with a beautiful kitchen if the Cash-on-Cash return is only 2%. Do not buy a cheap property if factoring in a realistic CapEx budget puts the Cash Flow into the negative. 
 
-Run the numbers on dozens of properties. Be ruthlessly conservative with your expense estimates. Wait patiently until the calculator proves that a property meets your strict investment criteria, and then strike with total confidence.
+Run the numbers on dozens of properties. Be ruthlessly conservative with your expense estimates. Wait patiently until the calculator proves that a property meets your strict investment criteria, and then strike with total confidence. Evaluating a UK Buy-to-Let investment? Run Interest-Only cash flows, +5% SDLT / +8% LBTT ADS surcharges, gross rental yield, and 5.5% ICR stress tests in our [UK Mortgage Calculator](/en/tools/mortgage-calculator-uk).

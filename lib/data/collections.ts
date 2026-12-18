@@ -34,6 +34,7 @@ export const collections: CollectionDef[] = [
     seoDescription: 'A curated bundle of calculators for real estate investors: mortgages, ROI, cap rates, rental yield, and depreciation.',
     toolSlugs: [
       'mortgage-calculator',
+      'mortgage-calculator-uk',
       'rental-property-calculator',
       'real-estate-calculator',
       'irr-calculator',
@@ -180,6 +181,7 @@ export const collections: CollectionDef[] = [
     seoDescription: 'A complete toolkit for homebuyers. Calculate mortgage payments, home affordability, down payments, FHA loans, and HELOC options.',
     toolSlugs: [
       'mortgage-calculator',
+      'mortgage-calculator-uk',
       'house-affordability-calculator',
       'down-payment-calculator',
       'fha-loan-calculator',

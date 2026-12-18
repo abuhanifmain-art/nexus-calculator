@@ -3165,9 +3165,16 @@ export function getGuideForTool(toolSlug: string, category?: string): Guide | un
   const direct = allGuides.find((g) => g.relatedCalculator === toolSlug);
   if (direct) return direct;
 
+  if (toolSlug === 'mortgage-calculator-uk') {
+    const mortgageGuide = financeGuides.find((g) => g.slug === 'how-to-calculate-mortgage-payments');
+    if (mortgageGuide) return mortgageGuide;
+  }
+
   const catLower = (category || '').toLowerCase();
   let pool: Guide[] = productivityUtilitiesGuides;
-  if (catLower.includes('security') || catLower.includes('crypto') || catLower.includes('privacy')) {
+  if (catLower.includes('financ')) {
+    pool = financeGuides;
+  } else if (catLower.includes('security') || catLower.includes('crypto') || catLower.includes('privacy')) {
     pool = privacyGuides;
   } else if (catLower.includes('image') || catLower.includes('design') || catLower.includes('media') || catLower.includes('color')) {
     pool = designMediaGuides;

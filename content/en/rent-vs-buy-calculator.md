@@ -131,6 +131,6 @@ If the buyer's total unrecoverable costs are lower than the renter's total rent 
 Our Rent vs. Buy Calculator is designed to adapt to your financial adjustments:
 *   **Extra Monthly Payments:** Input an extra payment to see how accelerating your mortgage payoff shrinks the break-even year.
 *   **Adjustable Investment Rates:** Test how a conservative stock portfolio (e.g., 6%) compared to an aggressive stock portfolio (e.g., 10%) impacts the renter's wealth.
-*   **Export and Sharing:** Once you've created a custom comparison, save it locally to your browser's profile list, copy a text summary, or export a CSV table for deep spreadsheet analysis.
+*   **Export and Sharing:** Once you've created a custom comparison, save it locally to your browser's profile list, copy a text summary, or export a CSV table for deep spreadsheet analysis. Comparing renting versus buying in the United Kingdom? Factor in 2025/2026 Stamp Duty (SDLT/LBTT/LTT), deposit LTV tiers, and 5-year fixed repayments with our [UK Mortgage Calculator](/en/tools/mortgage-calculator-uk).
 
 *Disclaimer: This calculator is designed to provide general estimates and educational guidance. It does not constitute formal financial, investment, or legal advice. Real estate markets, tax regulations, and investment performances can vary widely based on location and personal financial circumstances. Consult a licensed financial advisor and real estate professional before making major purchasing decisions.*

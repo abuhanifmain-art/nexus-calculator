@@ -67,4 +67,4 @@ $$I_k = B_{k-1} \cdot r, \qquad \text{Principal}_k = M - I_k, \qquad B_k = B_{k-
 
 ## Related Loan & Mortgage Calculators
 
-Need specialized tax, trade-in, or escrow calculations? Try our [Mortgage Calculator](/en/calculators/mortgage-calculator), [Auto Loan Calculator](/en/calculators/auto-loan-calculator), [Mortgage Amortization Calculator](/en/calculators/mortgage-amortization-calculator), or [General Loan Calculator](/en/calculators/loan-calculator).
+Need specialized tax, trade-in, or escrow calculations? Try our [Mortgage Calculator](/en/calculators/mortgage-calculator), [UK Mortgage Calculator](/en/tools/mortgage-calculator-uk) (GBP repayments, Stamp Duty & 10% overpayments), [Auto Loan Calculator](/en/calculators/auto-loan-calculator), [Mortgage Amortization Calculator](/en/calculators/mortgage-amortization-calculator), or [General Loan Calculator](/en/calculators/loan-calculator).

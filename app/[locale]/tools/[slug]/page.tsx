@@ -24,7 +24,7 @@ import { getLocalizedCalcMeta, localizeFallbackToolTitle } from '@/lib/utils/too
 import { getCanonicalAndAlternates, optimizeSerpTitle, optimizeSerpDescription, getCanonicalUrl, canonicalizeInternalHref } from '@/lib/utils/seoUtils';
 import { getCalculatorBySlug } from '@/lib/data/calculators';
 import { enrichToolSeoContent, getLocalizedReviewerByline } from '@/lib/utils/seoContentEnricher';
-import { ChevronRight, ArrowRight, Lightbulb, Zap, HelpCircle, Code, Layers, BookOpen, Clock, Wrench } from 'lucide-react';
+import { ChevronRight, ArrowRight, Lightbulb, Zap, HelpCircle, Code, Layers, BookOpen, Clock, Wrench, Calculator } from 'lucide-react';
 
 import fs from "fs";
 import path from "path";
@@ -98,6 +98,7 @@ const toolPathSegments: Record<string, string> = {
 const toolPageTranslations: Record<string, {
   home: string;
   developerTools: string;
+  financialCalculators: string;
   howToUse: (title: string) => string;
   step: string;
   realExamples: string;
@@ -106,7 +107,9 @@ const toolPageTranslations: Record<string, {
   commonUseCases: string;
   relatedTools: string;
   moreToolsHeading: string;
+  moreFinanceHeading: string;
   viewAllTools: string;
+  viewAllFinance: string;
   guideBadge: string;
   guideCta: string;
   minRead: string;
@@ -116,6 +119,7 @@ const toolPageTranslations: Record<string, {
   en: {
     home: "Home",
     developerTools: "Developer Tools",
+    financialCalculators: "Financial Calculators",
     howToUse: (title) => `How to Use ${title}`,
     step: "Step",
     realExamples: "Real Examples",
@@ -124,7 +128,9 @@ const toolPageTranslations: Record<string, {
     commonUseCases: "Common Use Cases",
     relatedTools: "Related Tools",
     moreToolsHeading: "Explore More Tools in This Category",
+    moreFinanceHeading: "Explore Related Mortgage & Finance Calculators",
     viewAllTools: "View All Developer & Utility Tools",
+    viewAllFinance: "View All Financial Calculators",
     guideBadge: "In-Depth Technical Guide",
     guideCta: "Read Complete Guide",
     minRead: "min read",
@@ -134,6 +140,7 @@ const toolPageTranslations: Record<string, {
   es: {
     home: "Inicio",
     developerTools: "Herramientas de Desarrollador",
+    financialCalculators: "Calculadoras Financieras",
     howToUse: (title) => `Cómo usar ${title}`,
     step: "Paso",
     realExamples: "Ejemplos Reales",
@@ -142,7 +149,9 @@ const toolPageTranslations: Record<string, {
     commonUseCases: "Casos de Uso Comunes",
     relatedTools: "Herramientas Relacionadas",
     moreToolsHeading: "Explorar Más Herramientas de Esta Categoría",
+    moreFinanceHeading: "Explorar Calculadoras Hipotecarias y Financieras",
     viewAllTools: "Ver Todas las Herramientas",
+    viewAllFinance: "Ver Todas las Calculadoras Financieras",
     guideBadge: "Guía Técnica Detallada",
     guideCta: "Leer la Guía Completa",
     minRead: "min de lectura",
@@ -152,6 +161,7 @@ const toolPageTranslations: Record<string, {
   de: {
     home: "Startseite",
     developerTools: "Entwickler-Tools",
+    financialCalculators: "Finanzrechner",
     howToUse: (title) => `Anleitung: ${title} verwenden`,
     step: "Schritt",
     realExamples: "Praxisbeispiele",
@@ -160,7 +170,9 @@ const toolPageTranslations: Record<string, {
     commonUseCases: "Typische Anwendungsbereiche",
     relatedTools: "Verwandte Tools",
     moreToolsHeading: "Weitere Tools in dieser Kategorie entdecken",
+    moreFinanceHeading: "Weitere Hypotheken- & Finanzrechner entdecken",
     viewAllTools: "Alle Entwickler-Tools anzeigen",
+    viewAllFinance: "Alle Finanzrechner anzeigen",
     guideBadge: "Ausführlicher Technik-Ratgeber",
     guideCta: "Vollständigen Ratgeber Lesen",
     minRead: "Min. Lesezeit",
@@ -170,6 +182,7 @@ const toolPageTranslations: Record<string, {
   fr: {
     home: "Accueil",
     developerTools: "Outils Développeur",
+    financialCalculators: "Calculatrices Financières",
     howToUse: (title) => `Comment utiliser ${title}`,
     step: "Étape",
     realExamples: "Exemples Concrets",
@@ -178,7 +191,9 @@ const toolPageTranslations: Record<string, {
     commonUseCases: "Cas d'Utilisation Fréquents",
     relatedTools: "Outils Connexes",
     moreToolsHeading: "Découvrir Plus d'Outils dans Cette Catégorie",
+    moreFinanceHeading: "Découvrir nos Calculatrices Hypothécaires & Financières",
     viewAllTools: "Voir Tous les Outils",
+    viewAllFinance: "Voir Toutes les Calculatrices Financières",
     guideBadge: "Guide Technique Complet",
     guideCta: "Lire le Guide Complet",
     minRead: "min de lecture",
@@ -282,7 +297,9 @@ export default async function ToolPage({ params }: { params: Promise<{ locale: s
     localizedFaqs: localizedData?.faqs,
     localizedHowToSteps: localizedData?.howToSteps,
   });
-  const reviewerByline = getLocalizedReviewerByline(config.category || 'Engineering', locale, '2026-11-19');
+  const isFinancialTool = config.category === 'Financial Calculators';
+  const reviewerCategory = config.slug === 'mortgage-calculator-uk' ? 'uk-financial' : (config.category || 'Engineering');
+  const reviewerByline = getLocalizedReviewerByline(reviewerCategory, locale, isFinancialTool ? '2026-12-18' : '2026-11-19');
   const ioLabels: Record<string, { input: string; output: string }> = {
     en: { input: 'Input', output: 'Output' },
     es: { input: 'Entrada', output: 'Salida' },
@@ -303,38 +320,61 @@ export default async function ToolPage({ params }: { params: Promise<{ locale: s
   // Curated workflow collections lookup for bidirectional internal linking
   const relatedCollections = getCollectionsForSlug(config.slug, config.category, 2);
 
-  // Circular window of 8 sibling tools in the same category (guarantees uniform internal link graph degree across all 135 tools)
+  // Circular window of 8 sibling tools in the same category (for Financial Calculators tools, show 8 Finance/Mortgage calculators to preserve YMYL topical coherence)
+  const financialSiblingSlugs = [
+    'mortgage-calculator',
+    'amortization-calculator',
+    'mortgage-payoff-calculator',
+    'mortgage-refinance-calculator',
+    'mortgage-amortization-calculator',
+    'house-affordability-calculator',
+    'down-payment-calculator',
+    'canadian-mortgage-calculator',
+  ];
+  const siblingCalcs = isFinancialTool
+    ? financialSiblingSlugs
+        .map((cSlug) => getCalculatorBySlug(cSlug))
+        .filter((c): c is NonNullable<ReturnType<typeof getCalculatorBySlug>> => Boolean(c))
+    : [];
+
   const allToolsList = Object.values(allToolsConfig);
   const categoryTools = allToolsList.filter((item) => item.category === config.category);
   const currentCategoryIdx = Math.max(0, categoryTools.findIndex((item) => item.slug === config.slug));
   const siblingTools: typeof allToolsList = [];
   const seenSlugs = new Set<string>([config.slug]);
 
-  for (let offset = 1; offset < categoryTools.length && siblingTools.length < 8; offset++) {
-    const candidate = categoryTools[(currentCategoryIdx + offset) % categoryTools.length];
-    if (candidate && !seenSlugs.has(candidate.slug)) {
-      seenSlugs.add(candidate.slug);
-      siblingTools.push(candidate);
-    }
-  }
-  if (siblingTools.length < 8) {
-    const currentGlobalIdx = Math.max(0, allToolsList.findIndex((item) => item.slug === config.slug));
-    for (let offset = 1; offset < allToolsList.length && siblingTools.length < 8; offset++) {
-      const candidate = allToolsList[(currentGlobalIdx + offset) % allToolsList.length];
+  if (!isFinancialTool) {
+    for (let offset = 1; offset < categoryTools.length && siblingTools.length < 8; offset++) {
+      const candidate = categoryTools[(currentCategoryIdx + offset) % categoryTools.length];
       if (candidate && !seenSlugs.has(candidate.slug)) {
         seenSlugs.add(candidate.slug);
         siblingTools.push(candidate);
       }
     }
+    if (siblingTools.length < 8) {
+      const currentGlobalIdx = Math.max(0, allToolsList.findIndex((item) => item.slug === config.slug));
+      for (let offset = 1; offset < allToolsList.length && siblingTools.length < 8; offset++) {
+        const candidate = allToolsList[(currentGlobalIdx + offset) % allToolsList.length];
+        if (candidate && !seenSlugs.has(candidate.slug)) {
+          seenSlugs.add(candidate.slug);
+          siblingTools.push(candidate);
+        }
+      }
+    }
   }
 
   // Generate Schemas
+  const breadcrumbCategoryName = isFinancialTool ? t.financialCalculators : t.developerTools;
+  const breadcrumbCategoryItem = isFinancialTool
+    ? getCanonicalUrl('/calculators/category/[category]', locale, 'financial')
+    : getCanonicalUrl('/tools', locale);
+
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": t.home, "item": getCanonicalUrl('/', locale) },
-      { "@type": "ListItem", "position": 2, "name": t.developerTools, "item": getCanonicalUrl('/tools', locale) },
+      { "@type": "ListItem", "position": 2, "name": breadcrumbCategoryName, "item": breadcrumbCategoryItem },
       { "@type": "ListItem", "position": 3, "name": pageTitle, "item": canonicalUrl }
     ]
   };
@@ -356,7 +396,7 @@ export default async function ToolPage({ params }: { params: Promise<{ locale: s
     "@context": "https://schema.org",
     "@type": "WebApplication",
     "name": pageTitle,
-    "applicationCategory": "DeveloperApplication",
+    "applicationCategory": isFinancialTool ? "FinanceApplication" : "DeveloperApplication",
     "operatingSystem": "All",
     "browserRequirements": "Requires JavaScript. Requires HTML5.",
     "description": pageShortDesc,
@@ -380,7 +420,7 @@ export default async function ToolPage({ params }: { params: Promise<{ locale: s
     "offers": {
       "@type": "Offer",
       "price": "0",
-      "priceCurrency": "USD"
+      "priceCurrency": config.slug === 'mortgage-calculator-uk' ? "GBP" : "USD"
     }
   };
 
@@ -416,7 +456,16 @@ export default async function ToolPage({ params }: { params: Promise<{ locale: s
         <nav className="flex items-center space-x-2 text-sm text-slate-500 dark:text-slate-400">
           <Link href="/" className="hover:text-[#518231] transition-colors">{t.home}</Link>
           <ChevronRight size={14} />
-          <Link href="/tools" className="hover:text-[#518231] transition-colors">{t.developerTools}</Link>
+          {isFinancialTool ? (
+            <Link
+              href={{ pathname: '/calculators/category/[category]', params: { category: 'financial' } }}
+              className="hover:text-[#518231] transition-colors"
+            >
+              {t.financialCalculators}
+            </Link>
+          ) : (
+            <Link href="/tools" className="hover:text-[#518231] transition-colors">{t.developerTools}</Link>
+          )}
           <ChevronRight size={14} />
           <span className="text-slate-900 dark:text-slate-200 font-medium">{pageTitle}</span>
         </nav>
@@ -489,6 +538,7 @@ export default async function ToolPage({ params }: { params: Promise<{ locale: s
               HmacGenerator: m?.HmacGenerator,
               PasswordGenerator: m?.PasswordGenerator,
               QrCodeGenerator: m?.QrCodeGenerator,
+              MortgageCalculatorUk: m?.MortgageCalculatorUk,
             }))}
           >
             <ToastProvider>
@@ -800,8 +850,45 @@ export default async function ToolPage({ params }: { params: Promise<{ locale: s
           </div>
         </div>
 
+        {/* Related Finance Calculators Grid (for Financial Calculators tools) */}
+        {isFinancialTool && siblingCalcs.length > 0 && (
+          <section className="mt-16 border-t border-slate-200 dark:border-slate-800 pt-16">
+            <div className="flex items-center justify-between mb-8 flex-wrap gap-4">
+              <h2 className="text-2xl font-bold text-slate-900 dark:text-white">{t.moreFinanceHeading}</h2>
+              <Link
+                href={{ pathname: '/calculators/category/[category]', params: { category: 'financial' } }}
+                className="text-sm font-bold text-[#518231] hover:text-[#436a28] dark:text-[#6fa844] dark:hover:text-[#518231] hover:underline inline-flex items-center"
+              >
+                {t.viewAllFinance} <ChevronRight className="w-4 h-4 ml-1 rtl:rotate-180" />
+              </Link>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+              {siblingCalcs.map((calc) => {
+                const localizedMeta = getLocalizedCalcMeta(calc.slug, locale, calc.title, calc.description);
+                return (
+                  <Link
+                    key={calc.slug}
+                    href={{ pathname: '/calculators/[slug]', params: { slug: calc.slug } } as any}
+                    className="group flex flex-col bg-white dark:bg-slate-900 p-6 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-md hover:border-[#518231]/30 dark:hover:border-[#518231]/40 transition-all"
+                  >
+                    <div className="w-10 h-10 rounded-full bg-[#518231]/10 text-[#518231] flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                      <Calculator className="w-5 h-5" />
+                    </div>
+                    <h3 className="font-semibold text-slate-900 dark:text-white mb-2 group-hover:text-[#518231] transition-colors">
+                      {localizedMeta.title}
+                    </h3>
+                    <p className="text-sm text-slate-500 dark:text-slate-400 line-clamp-2">
+                      {localizedMeta.description}
+                    </p>
+                  </Link>
+                );
+              })}
+            </div>
+          </section>
+        )}
+
         {/* Circular Category Sibling Tools Grid (Uniform Internal Link Graph) */}
-        {siblingTools.length > 0 && (
+        {!isFinancialTool && siblingTools.length > 0 && (
           <section className="mt-16 border-t border-slate-200 dark:border-slate-800 pt-16">
             <div className="flex items-center justify-between mb-8 flex-wrap gap-4">
               <h2 className="text-2xl font-bold text-slate-900 dark:text-white">{t.moreToolsHeading}</h2>
