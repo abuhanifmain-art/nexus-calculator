@@ -180,7 +180,6 @@ export const programmaticPresets: CalculatorDef[] = [
   },
   {
     slug: "rv-loan-calculator",
-    parentSlug: "auto-loan-calculator",
     slugs: {
       en: "rv-loan-calculator",
       es: "calculadora-de-prestamos-para-casas-rodantes",
@@ -189,49 +188,55 @@ export const programmaticPresets: CalculatorDef[] = [
     },
     title: "RV Loan Calculator",
     category: "Financial",
-    description: "Calculate monthly payments, interest outlay, and financing terms for recreational vehicles, campers, and motorhomes.",
+    description: "Calculate monthly RV, camper van, travel trailer, and motorhome payments across 5 to 20-year terms with 5-year residual balance, negative-equity check, ownership budget, and IRS deduction estimates.",
     meta: {
-      title: "RV Loan Calculator – Motorhome & Camper Financing Estimator",
-      description: "Estimate monthly financing payments for RVs, camper vans, travel trailers, and motorhomes with extended 10 to 15-year loan terms.",
-      keywords: "rv loan calculator, motorhome financing, camper loan calculator, recreational vehicle loan",
-      lastUpdated: "2026-09-08",
+      title: "RV Loan Calculator: 5–20 Yr Payment & Equity (2026)",
+      description: "Free RV & motorhome loan calculator for 5 to 20-year terms. Compare Class A/B/C payments, 5-year residual balance, underwater equity, TCO & IRS Pub 936 rules.",
+      keywords: "rv loan calculator, motorhome financing calculator, camper loan payment, travel trailer loan rates 2026, 15 year rv loan, 20 year rv loan",
+      lastUpdated: "2026-12-18",
     },
     translations: {
       es: {
-        title: "Calculadora de Préstamos para Casas Rodantes",
-        description: "Calcula pagos mensuales para casas rodantes, autocaravanas y remolques de viaje con plazos de hasta 15 o 20 años.",
+        title: "Calculadora de Préstamos para Casas Rodantes y Autocaravanas",
+        description: "Simula cuotas mensuales, deuda al 5.º año, patrimonio negativo y gastos mensuales reales para casas rodantes, campers y autocaravanas (5 a 20 años).",
         meta: {
-          title: "Calculadora de Préstamos para Casas Rodantes y Autocaravanas",
-          description: "Simula el financiamiento a largo plazo para casas rodantes y autocaravanas con plazos de 10 a 20 años.",
-          keywords: "prestamo casa rodante, financiamiento autocaravana, credito motorhome",
+          title: "Calculadora de Préstamo Autocaravana y RV (2026)",
+          description: "Calcula la cuota mensual y los intereses de tu autocaravana, camper o casa rodante (5 a 20 años). Incluye deuda al 5.º año, patrimonio negativo y gastos VDL.",
+          keywords: "prestamo casa rodante, financiamiento autocaravana, credito motorhome, simulador camper",
         },
       },
       fr: {
         title: "Calculatrice de Prêt Camping-Car",
-        description: "Calculez les mensualités de financement pour camping-car, caravane ou fourgon aménagé sur des durées jusqu'à 15 ans.",
+        description: "Calculez vos mensualités, le capital restant dû (CRD) à 5 ans, la valeur de revente et le budget mensuel global pour un crédit camping-car ou fourgon aménagé.",
         meta: {
-          title: "Calculatrice de Prêt Camping-Car – Simulateur de Crédit",
-          description: "Estimez le coût de financement de votre camping-car ou van aménagé avec calendrier d'amortissement détaillé.",
+          title: "Calculatrice de Prêt Camping-Car 5–15 Ans (2026)",
+          description: "Simulez votre crédit camping-car, van ou fourgon aménagé sur 5 à 20 ans : mensualité, capital restant dû (CRD) à 5 ans, décote, reprise et budget mensuel.",
           keywords: "pret camping car, credit camping car, simulateur pret van amenage, financement caravane",
         },
       },
       de: {
         title: "Wohnmobil-Kreditrechner",
-        description: "Berechnen Sie Raten und Gesamtkosten für Wohnmobile, Caravans und Campingbusse mit langen Laufzeiten.",
+        description: "Berechnen Sie Monatsrate, 5-Jahres-Restschuld, Gesamtzinsen, Sondertilgung und laufende Nebenkosten für Wohnmobile, Kastenwagen und Caravans.",
         meta: {
-          title: "Wohnmobil Kreditrechner – Finanzierung & Raten Berechnen",
-          description: "Kreditraten und Zinskosten für Wohnmobile und Wohnwagen berechnen. Laufzeiten bis zu 180 Monaten.",
+          title: "Wohnmobil-Kreditrechner: Rate & Restschuld (2026)",
+          description: "Berechnen Sie Monatsrate, Gesamtzinsen und 5-Jahres-Restschuld für Wohnmobile & Caravans (5–20 Jahre) inkl. Sondertilgung, Restwert-Check & Nebenkosten.",
           keywords: "wohnmobil kreditrechner, camper finanzierung, wohnwagen kredit, caravan darlehen",
         },
       },
     },
     defaultValues: {
-      vehiclePrice: 75000,
+      rvPrice: 75000,
       downPayment: 15000,
-      loanTerm: 120,
-      interestRate: 7.99,
+      termMonths: 120,
+      aprPct: 7.99,
     },
-    fields: [],
+    fields: [
+      { id: "rvPrice", label: "RV Purchase Price", type: "currency", defaultValue: 75000, min: 0 },
+      { id: "downPayment", label: "Cash Down Payment", type: "currency", defaultValue: 15000, min: 0 },
+      { id: "aprPct", label: "Interest Rate (APR %)", type: "percent", defaultValue: 7.99, min: 0, max: 35, step: 0.05 },
+      { id: "termMonths", label: "Loan Term (Months)", type: "number", defaultValue: 120, min: 12, max: 240, step: 12 },
+      { id: "extraMonthlyPayment", label: "Extra Monthly Principal", type: "currency", defaultValue: 0, min: 0 }
+    ],
     logicModule: "financial",
   },
 

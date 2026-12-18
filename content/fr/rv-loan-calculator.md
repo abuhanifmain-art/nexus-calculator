@@ -1,18 +1,24 @@
 ---
 title: "Calculatrice de Prêt Camping-Car"
-metaTitle: "Calculatrice de Prêt Camping-Car : Crédit de 1 à 15 Ans"
-description: "Calculez vos mensualités, le coût des intérêts et l'amortissement d'un crédit camping-car, fourgon aménagé ou van jusqu'à 180 mois."
-metaDescription: "Simulez votre prêt camping-car ou van aménagé : estimez vos mensualités sur 12 à 180 mois, comparez le coût total des intérêts et optimisez votre apport."
-metaKeywords: "calculatrice prêt camping-car, simulation crédit camping-car, financement fourgon aménagé, crédit véhicule de loisirs 180 mois, calcul mensualité van"
+metaTitle: "Calculatrice de Prêt Camping-Car 5–15 Ans (2026)"
+description: "Calculez vos mensualités, le capital restant dû (CRD) à 5 ans, la valeur de revente et le budget mensuel global pour un crédit camping-car, van ou fourgon aménagé."
+metaDescription: "Simulez votre crédit camping-car, van ou fourgon aménagé sur 5 à 20 ans : mensualité, capital restant dû (CRD) à 5 ans, décote, reprise et budget mensuel."
+metaKeywords: "calculatrice prêt camping-car, simulation crédit camping-car, financement fourgon aménagé, crédit véhicule de loisirs 180 mois, capital restant dû camping-car, calcul mensualité van"
 faqs:
   - question: "Pourquoi un crédit camping-car peut-il durer jusqu'à 144 ou 180 mois ?"
     answer: "Contrairement à une voiture particulière dont la valeur résiduelle chute rapidement après 5 ans, un camping-car ou un fourgon aménagé affiche une longévité mécanique et une tenue à la cote exceptionnelles sur 12 à 15 ans. Les organismes financiers spécialisés dans les véhicules de loisirs (VDL) acceptent donc d'étaler l'amortissement jusqu'à 12 ou 15 ans (144 à 180 mois) afin d'adapter la mensualité au budget des ménages et des retraités."
   - question: "Quel est l'impact du seuil légal de 75 000 € sur un prêt camping-car ?"
     answer: "En France, le régime protecteur du crédit à la consommation (délai de rétractation de 14 jours, plafonnement des indemnités de remboursement anticipé, protection du prêt affecté) s'applique de plein droit aux emprunts jusqu'à 75 000 €. Si vous achetez un intégral neuf à 95 000 €, verser un apport personnel d'au moins 20 000 € permet de maintenir le capital emprunté sous 75 000 € et de conserver l'intégralité de ces protections légales."
+  - question: "Comment calculer mon capital restant dû (CRD) en cas de revente après 5 ans ?"
+    answer: "Ouvrez l'onglet Revente & CRD Intermédiaire de la calculatrice et déplacez le curseur sur l'année souhaitée (par défaut An 5 / 60 mois). L'outil confronte instantanément votre CRD exact à la cote occasion estimée de votre profilé, fourgon ou intégral pour afficher votre capital net récupéré."
+  - question: "Quel budget mensuel réel prévoir au-delà de la mensualité du crédit camping-car ?"
+    answer: "Ajoutez les charges fixes VDL dans le panneau avancé : hivernage ou gardiennage couvert (70 €–150 €/mois), assurance tous risques (65 €–110 €/mois) et provision entretien / contrôle d'étanchéité annuel / pneus (60 €–100 €/mois) afin de visualiser votre Budget Mensuel Global VDL."
   - question: "L'extension de garantie cellule et porteur liée au crédit est-elle rentable ?"
-    answer: "Les financements souscrits en concession incluent souvent une extension de garantie couvrant à la fois le porteur mécanique et les équipements de la cellule (étanchéité, réfrigérateur, chauffage combiné, centrale électrique) pendant toute la durée du prêt. Cette couverture est rassurante hors garantie constructeur, mais elle est facturée sous forme de prime mensuelle fixe : comparez toujours le coût du crédit nu de votre banque avec le package concessionnaire."
+    answer: "Les financements souscrits en concession incluent souvent une extension de garantie couvrant à la fois le porteur mécanique et les équipements de la cellule (étanchéité, réfrigérateur, chauffage combiné, centrale électrique) pendant toute la durée du prêt. Comparez toujours le coût du crédit nu de votre banque avec le package concessionnaire."
   - question: "Que se passe-t-il si je revends mon camping-car au bout de 5 ans sur un prêt de 12 ans ?"
     answer: "C'est le scénario le plus fréquent sur le marché du VDL. Lors de la vente ou de la reprise en concession, vous soldez par anticipation le capital restant dû à cette date. Aucun intérêt futur sur les 7 années restantes n'est dû : seule une indemnité légale plafonnée à 1 % du capital remboursé peut s'appliquer si le solde excède 10 000 €."
+  - question: "Combien économise un remboursement mensuel supplémentaire sur un crédit de 10 ou 12 ans ?"
+    answer: "Saisissez un montant dans le champ Remboursement Mensuel Extra : chaque euro versé directement en amortissement réduit la durée réelle de plusieurs mois à plusieurs années et évite des milliers d'euros d'intérêts cumulés."
   - question: "Peut-on financer un camping-car d'occasion sur une longue durée ?"
     answer: "Oui, mais les établissements prêteurs appliquent une règle d'âge cumulé : l'âge du véhicule au jour de la souscription additionné à la durée du crédit ne doit généralement pas dépasser 15 à 18 ans. Ainsi, un fourgon d'occasion âgé de 6 ans pourra être financé sur 96 à 120 mois maximum."
 ---
@@ -75,3 +81,11 @@ Ce tableau illustre l'arbitrage entre mensualité, intérêts totaux au terme et
 * **Dissociez le besoin de trésorerie de l'extension de garantie** : certains vendeurs conditionnent l'extension de garantie cellule/porteur à la souscription d'un crédit maison. Vous pouvez souvent emprunter uniquement le montant minimal requis pour activer l'extension (par exemple 10 000 € ou 15 000 €) et financer le solde au comptant ou via votre banque à un taux inférieur.
 * **Anticipez votre budget à la retraite** : si vous achetez un camping-car à 58 ans avec un prêt sur 12 ans, la seconde moitié du crédit sera prélevée sur votre pension de retraite. Calibrez votre mensualité selon vos revenus futurs après cessation d'activité, ou prévoyez un remboursement anticipé partiel lors du versement de votre prime de départ.
 * **Intégrez les charges fixes annuelles de détention** : au-delà du crédit, un camping-car génère entre 2 000 € et 3 500 € de frais fixes par an hors carburant (assurance tous risques VDL, contrôle annuel d'étanchéité de la cellule obligatoire pour maintenir la garantie constructeur, hivernage couvert et révision du porteur).
+
+## Calculatrices de Financement et Véhicules Associées
+
+* [Calculateur de Prêt Bateau](/fr/calculatrices/calculateur-pret-bateau) — Simulez le financement nautique longue durée (10 à 20 ans) et les coûts de port et d'entretien.
+* [Calculatrice de Prêt Auto](/fr/calculatrices/calculatrice-pret-auto) — Estimez votre crédit automobile classique avec reprise et comparaison de durées.
+* [Calculatrice de Prêt Moto](/fr/calculatrices/calculatrice-de-pret-moto) — Calculez les mensualités pour motos et véhicules de loisirs sur 36 à 72 mois.
+* [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement) — Consultez le tableau mensuel détaillé capital/intérêts et vos remboursements anticipés.
+* [Calculateur de Budget](/fr/calculatrices/calculateur-budget) — Intégrez votre mensualité camping-car et vos frais d'hivernage dans votre budget mensuel.

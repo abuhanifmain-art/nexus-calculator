@@ -1,9 +1,9 @@
 ---
 title: "RV Loan Calculator"
-metaTitle: "RV Loan Calculator — Camper & Motorhome Payment Guide"
-description: "Calculate monthly payments, total interest, and financing costs for travel trailers, camper vans, and motorhomes."
-metaDescription: "Calculate monthly RV, camper, and motorhome payments across 5 to 20-year terms. Compare 2026 RV loan interest costs, down payments, and IRS tax rules."
-metaKeywords: "rv loan calculator, motorhome financing calculator, camper loan payment, travel trailer loan rates 2026, 15 year rv loan, rv mortgage interest deduction IRS"
+metaTitle: "RV Loan Calculator: 5–20 Yr Payment & Equity (2026)"
+description: "Calculate monthly RV, camper van, travel trailer, and motorhome payments across 5 to 20-year terms with 5-year residual balance, negative-equity check, ownership budget, and IRS deduction estimates."
+metaDescription: "Free RV & motorhome loan calculator for 5 to 20-year terms. Compare Class A/B/C payments, 5-year residual balance, underwater equity, TCO & IRS Pub 936 rules."
+metaKeywords: "rv loan calculator, motorhome financing calculator, camper loan payment, travel trailer loan rates 2026, 15 year rv loan, 20 year rv loan, rv negative equity, rv mortgage interest deduction IRS"
 faqs:
   - question: "How long of a loan term can I get for an RV or motorhome?"
     answer: "RV loan terms scale directly with the amount financed. Loans under $25,000 generally cap at 60 to 120 months (5 to 10 years), loans between $25,000 and $50,000 stretch to 120 to 144 months, and financed balances of $50,000 to $100,000+ commonly qualify for 180 to 240 months (15 to 20 years) through specialty RV lenders and credit unions."
@@ -11,8 +11,14 @@ faqs:
     answer: "Most dedicated RV lenders and banks require at least 10% down on new or late-model travel trailers and 15% to 20% down on motorhomes, used coaches, or loans above $100,000. Putting 20% down also protects against the steep 20% to 30% first-year depreciation drop common on brand-new RVs."
   - question: "Can I deduct RV loan interest on my federal taxes as a second home?"
     answer: "Yes, if you itemize deductions on Schedule A and meet IRS Publication 936 rules. The RV must serve as your primary or sole second residence, include permanent built-in sleeping, cooking, and toilet facilities, and legally secure the loan. Deductible acquisition debt across your primary house and RV combined is capped at $750,000 ($375,000 if married filing separately)."
+  - question: "How do I avoid going underwater (negative equity) on a 15- or 20-year RV loan?"
+    answer: "Use the Resale & Underwater Check tab in our calculator to compare your estimated RV resale value against your remaining loan balance at Year 3, 5, or 7. Putting at least 20% down, paying sales tax/prep fees upfront, or adding $100–$200/month in extra principal keeps your equity positive far sooner."
+  - question: "What monthly RV ownership costs should I budget beyond the loan payment?"
+    answer: "Plan for RV storage or covered parking ($120–$350/month), specialized RV insurance ($75–$220/month), and a maintenance/tire/roof-seal reserve equal to roughly 1% to 2% of the RV's purchase price per year. Our calculator combines these into a True Monthly RV Budget."
   - question: "Will banks approve an RV loan if I plan to live in the RV full-time?"
     answer: "Many mainstream banks and credit unions explicitly decline full-time RV borrowers due to higher wear-and-tear and repossession difficulty. Full-timers typically finance through specialized RV brokers or niche credit unions, maintain a verified domicile address, carry dedicated full-timer RV liability insurance, and demonstrate stronger credit (700+) and liquid reserves."
+  - question: "How much credit score do I need for the best 2026 RV loan APRs?"
+    answer: "Specialty RV lenders reserve their lowest tier-1 rates (roughly 6.9% to 8.2% on 10-to-15-year loans) for borrowers with 720+ FICO scores, 15%–20% down, and a debt-to-income ratio below 40%–45%. Scores between 660 and 719 can qualify but often see 1% to 3% higher APRs."
   - question: "Does taking a 15- or 20-year RV loan and paying extra each month make sense?"
     answer: "It can work as a cash-flow safety valve—provided your contract has no prepayment penalty and you actually automate extra principal payments. Remember that longer RV terms often carry a slightly higher APR, and failing to send extra payments can easily double your total interest cost while trapping you underwater for a decade."
 ---
@@ -80,3 +86,11 @@ Unlike standard used car loans, a qualifying RV loan can unlock **qualified resi
 - **Hidden Ownership Costs Beyond `M`:** Lenders look at your debt-to-income ratio (generally under 40%–45%), but your household budget must also absorb RV storage ($150–$400/month), specialized RV insurance, tow-vehicle upgrades, campground fees, and roughly 1% to 2% of the rig's value annually for roof sealing, tires (replaced every 5–7 years regardless of tread), and appliance maintenance.
 - **Stricter Underwriting on 10+ Year-Old RVs:** Many specialty lenders refuse collateral older than 10 to 12 model years or cap older coaches at 60 to 84 months with a 1% to 2% APR surcharge. Always hire an **NRVIA-certified RV inspector** ($600–$1,200) to check for roof delamination and moisture intrusion before closing on a pre-owned coach.
 - **Prepayment Penalties & Simple vs. Precomputed Interest:** Confirm in writing that your RV note uses daily simple interest with zero prepayment penalty — a handful of indirect RV lenders still attach early-payoff fees during the first 12 to 24 months.
+
+## Related Vehicle & Financing Calculators
+
+- [Boat Loan Calculator](/en/calculators/boat-loan-calculator) — Compare 10-to-20-year marine financing, slip/maintenance ownership budgets, and depreciation curves.
+- [Auto Loan Calculator](/en/calculators/auto-loan-calculator) — Model tow-vehicle financing, trade-in tax credits, and dealer rebate vs. low-APR offers.
+- [Motorcycle Loan Calculator](/en/calculators/motorcycle-loan-calculator) — Estimate shorter 36-to-72-month powersports and touring motorcycle loan terms.
+- [Amortization Calculator](/en/calculators/amortization-calculator) — Inspect month-by-month principal vs. interest schedules and extra lump-sum payoffs.
+- [Budget Calculator](/en/calculators/budget-calculator) — Fit your total monthly RV loan, storage, insurance, and travel budget into the 50/30/20 framework.
