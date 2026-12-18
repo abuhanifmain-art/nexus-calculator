@@ -175,14 +175,19 @@ const baseCalculators: CalculatorDef[] = [
     },
     title: "IRR Calculator",
     category: "Financial",
-    description: "Calculate the Internal Rate of Return (IRR) for your investments to evaluate profitability.",
+    description: "Calculate Internal Rate of Return (IRR), Modified IRR (MIRR), Irregular-Date XIRR, Net Present Value (NPV), Profitability Index, MOIC, and Payback Period.",
     meta: {
-      title: "IRR Calculator | Calculate Internal Rate of Return",
-      description: "Free online IRR calculator to compute the Internal Rate of Return for business investments and cash flows.",
-      keywords: "irr calculator, internal rate of return calculator, return on investment, financial calculator IRR",
-      lastUpdated: "2025-03-01"
+      title: "IRR, MIRR & XIRR Calculator (2026) — NPV & Payback",
+      description: "Free Internal Rate of Return (IRR), MIRR, XIRR & NPV Calculator. Model irregular dates, WACC hurdle tests, Profitability Index, MOIC & DCF tables.",
+      keywords: "irr calculator, internal rate of return calculator, mirr calculator, xirr calculator, npv calculator, financial calculator IRR",
+      lastUpdated: "2026-12-18"
     },
-    fields: [],
+    fields: [
+      { id: "initialInvestment", label: "Initial Investment (Period 0)", type: "currency", defaultValue: 100000, min: 0, max: 1000000000 },
+      { id: "discountRate", label: "Discount / Hurdle Rate (WACC %)", type: "percent", defaultValue: 8, min: -50, max: 200 },
+      { id: "financeRate", label: "MIRR Finance Rate (%)", type: "percent", defaultValue: 8, min: -50, max: 200 },
+      { id: "reinvestRate", label: "MIRR Reinvestment Rate (%)", type: "percent", defaultValue: 8, min: -50, max: 200 }
+    ],
     logicModule: "financial"
   },
   {

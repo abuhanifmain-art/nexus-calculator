@@ -1,131 +1,48 @@
 ---
-title: "Calculadora TIR"
-metaTitle: "Calculadora TIR | Calcular la Tasa Interna de Retorno"
-metaDescription: "Calculadora TIR gratuita en línea para calcular la Tasa Interna de Retorno (TIR) de inversiones comerciales y flujos de efectivo."
-metaKeywords: "calculadora tir, tasa interna de retorno calculadora, retorno de la inversion, calculadora financiera tir, roi vs tir"
+title: "Calculadora TIR y VAN"
+description: "Calcula gratis la Tasa Interna de Retorno (TIR), TIR Modificada (TIRM), XIRR para fechas irregulares, Valor Actual Neto (VAN), Índice de Rentabilidad y Payback."
+metaTitle: "Calculadora TIR y VAN 2026 — TIRM, XIRR y Payback"
+metaDescription: "Calcula gratis la Tasa Interna de Retorno (TIR), TIR Modificada (TIRM), XIRR con fechas irregulares, VAN, Índice de Rentabilidad y tabla DCF."
+metaKeywords: "calculadora tir, calcular la tir, calculadora tir y van, tasa interna de retorno, calculadora tirm mirr, xirr fechas irregulares, payback descontado"
 faqs:
-  - question: "¿Qué es una 'buena' Tasa Interna de Retorno?"
-    answer: "No existe una TIR 'buena' universal porque depende completamente de su costo de capital y del perfil de riesgo de la inversión. En general, una inversión se considera buena si su TIR supera la tasa límite (hurdle rate) de su empresa o el Costo Promedio Ponderado de Capital (WACC)."
-  - question: "¿Cuál es la diferencia entre TIR y ROI?"
-    answer: "El Retorno de la Inversión (ROI) es un cálculo simple que mide el crecimiento total de principio a fin, ignorando el valor del dinero en el tiempo. La TIR resuelve esto calculando la tasa de rendimiento anualizada y ponderada en el tiempo. La TIR se considera la métrica superior para analizar inversiones en múltiples períodos."
-  - question: "¿Cuáles son las limitaciones del cálculo de la TIR?"
-    answer: "La mayor limitación de la TIR es que supone que todos los flujos de efectivo futuros se reinvierten exactamente a la misma tasa que la TIR misma, lo que a menudo es poco realista. Para proyectos altamente rentables, esto puede sobreestimar el rendimiento real. En estos casos, a veces se utiliza la Tasa Interna de Retorno Modificada (TIRM)."
-  - question: "¿Cómo afecta la Tasa de Descuento a los resultados?"
-    answer: "La Tasa de Descuento no tiene absolutamente ningún efecto en la TIR en sí: la TIR es una métrica independiente derivada únicamente de los flujos de efectivo. Sin embargo, la Tasa de Descuento dicta directamente el Valor Actual Neto (VAN o VPN). Una tasa de descuento más alta reducirá el VAN."
-  - question: "¿Por qué mi TIR muestra 'No se puede calcular'?"
-    answer: "La tasa interna de retorno requiere al menos un flujo de efectivo negativo (una inversión inicial o desembolso) y al menos un flujo de efectivo positivo (un retorno). Si su proyecto solo pierde dinero cada año, o si genera dinero instantáneamente sin ninguna inversión inicial, la ecuación no tiene solución matemática."
+  - question: "¿Qué se considera una 'buena' Tasa Interna de Retorno (TIR)?"
+    answer: "Una TIR es atractiva siempre que supere el coste de capital (WACC) o la tasa mínima exigida (hurdle rate) ajustada al riesgo. En inmuebles residenciales suele situarse entre el 8% y el 12%, en proyectos corporativos entre el 12% y el 18% y en capital riesgo (VC) por encima del 25%."
+  - question: "¿Cuál es la diferencia entre TIR, TIRM (MIRR) y XIRR?"
+    answer: "La TIR tradicional asume periodos regulares (anuales, trimestrales o mensuales) y supone que los flujos positivos se reinvierten a la propia TIR. La TIRM (TIR Modificada) corrige ese supuesto usando tasas realistas de financiación y reinversión. El XIRR calcula la rentabilidad anual exacta para fechas de calendario irregulares (base 365 días, idéntica a =TIR.NO.PER() en Excel)."
+  - question: "¿Por qué pueden existir múltiples TIR en un mismo proyecto?"
+    answer: "Según la regla de los signos de Descartes, si los flujos de caja cambian de signo más de una vez (por ejemplo, una inversión inicial y un gasto CapEx importante en el año 3), la ecuación del VAN puede cruzar cero en varios puntos. Nuestra calculadora detecta automáticamente múltiples cambios de signo y te muestra la TIRM y el VAN."
+  - question: "¿En qué se diferencian la TIR, el VAN y el ROI?"
+    answer: "El ROI mide el porcentaje total ganado sin considerar el valor del dinero en el tiempo. La TIR indica la tasa anual compuesta donde el VAN es cero, mientras que el VAN muestra el importe monetario exacto de riqueza creada hoy a tu tasa de descuento."
+  - question: "¿Qué son el Índice de Rentabilidad (IR) y el Múltiplo de Capital (MOIC)?"
+    answer: "El Índice de Rentabilidad (IR = VP de Entradas ÷ VP de Salidas) mide el valor actual generado por cada euro invertido (IR > 1 equivale a VAN positivo). El MOIC (Entradas Totales ÷ Salidas Totales) indica cuántas veces multiplicas el capital invertido."
+  - question: "¿Afecta la tasa de descuento (WACC) al valor de la TIR?"
+    answer: "No. La TIR depende exclusivamente del importe y momento de los flujos de caja. Sin embargo, la tasa de descuento determina directamente el VAN, el Índice de Rentabilidad, el Payback descontado y si el proyecto supera tu umbral de rentabilidad."
+  - question: "¿Qué diferencia hay entre el Payback simple y el Payback descontado?"
+    answer: "El Payback simple calcula los años exactos hasta recuperar el desembolso inicial con flujos nominales. El Payback descontado actualiza primero cada flujo futuro según tu WACC para medir la recuperación real en valor presente."
+  - question: "¿Por qué aparece 'Sin Solución Real' en algunos flujos de caja?"
+    answer: "Para que exista una TIR real se necesita al menos un flujo negativo (inversión) y al menos un flujo positivo (retorno). Si todos los flujos tienen el mismo signo, el VAN nunca cruza cero."
 ---
 
-## ¿Qué es la Calculadora de la Tasa Interna de Retorno (TIR)?
+## Guía Completa de la Calculadora TIR, TIRM, XIRR y VAN (2026)
 
-La Calculadora de la Tasa Interna de Retorno (TIR, o IRR por sus siglas en inglés) es una poderosa herramienta financiera diseñada para evaluar la rentabilidad de posibles inversiones. En términos simples, la TIR es la tasa de rendimiento compuesta efectiva anualizada que hace que el valor actual neto (VAN o VPN) de todos los flujos de efectivo (tanto positivos como negativos) de una inversión en particular sea igual a cero.
+La **Tasa Interna de Retorno (TIR)** es el tipo de descuento compuesto anualizado que iguala a cero el **Valor Actual Neto (VAN)** de todos los flujos de caja de una inversión. Nuestra herramienta profesional combina un motor numérico híbrido sin divergencias con **TIR Modificada (TIRM)**, **XIRR para fechas irregulares**, **Índice de Rentabilidad (IR)**, **Múltiplo de Capital (MOIC)**, **Payback simple y descontado**, **Perfil del VAN**, pegado masivo desde Excel y exportación CSV.
 
-Al analizar su desembolso de capital inicial junto con todas las entradas de efectivo futuras proyectadas, esta calculadora le brinda una única cifra porcentual. Luego, puede comparar este porcentaje con la tasa de rentabilidad mínima exigida por su empresa, el costo de capital o alternativas de inversión para tomar decisiones financieras informadas y basadas en datos. Ya sea que esté analizando una empresa de bienes raíces, la adquisición de un nuevo negocio o un proyecto de expansión de capital, comprender la Tasa Interna de Retorno es fundamental para maximizar el crecimiento de su cartera.
+### Fórmulas Fundamentales
 
-Nuestra calculadora recientemente actualizada va mucho más allá de los simples rendimientos porcentuales. Calcula dinámicamente el Valor Actual Neto (VAN), el Retorno de la Inversión (ROI) general y proporciona indicadores de rentabilidad en tiempo real que comparan su TIR proyectada con la tasa de descuento requerida.
+1. **Tasa Interna de Retorno (TIR):** Halla la tasa $r$ que resuelve:
+   $$\text{VAN}(r) = \sum_{t=0}^{n} \frac{CF_t}{(1+r)^t} = 0$$
+2. **XIRR (Fechas Irregulares — Excel `=TIR.NO.PER`):** Usa días exactos $(d_i - d_0)/365$:
+   $$\text{XNPV}(r) = \sum_{i=0}^{n} \frac{CF_i}{(1+r)^{(d_i - d_0)/365}} = 0$$
+3. **TIR Modificada (TIRM / MIRR):** Aplica una tasa de financiación $r_f$ a los flujos negativos y una tasa de reinversión $r_r$ a los positivos:
+   $$\text{TIRM} = \left(\frac{\text{VF}(\text{Flujos Positivos},\, r_r)}{-\text{VP}(\text{Flujos Negativos},\, r_f)}\right)^{\frac{1}{n}} - 1$$
 
-## Cómo Usar Esta Calculadora
+### Ejemplo Práctico: Inversión Inmobiliaria a 5 Años (100.000 €)
 
-Usar nuestra Calculadora TIR para pronosticar el rendimiento de su inversión es sencillo. Siga estos pasos precisos para obtener un análisis preciso de su proyecto financiero:
+Con una compra inicial de **100.000 €**, rentas netas de **8.000 €** del Año 1 al Año 4 y una venta en el Año 5 por **120.000 €** más la renta anual (`128.000 €`), con un coste de capital del **8 %**:
+- **TIR:** **11,20 %** (supera el 8 % exigido en `+3,20` puntos porcentuales)
+- **TIRM (8 % / 8 %):** **10,79 %**
+- **VAN al 8 %:** **13.612 €** · **IR:** **1,14×** · **MOIC:** **1,60×**
 
-1. **Ingrese su Inversión Inicial:** Comience ingresando su desembolso de capital inicial en el "Año 0". Esto representa el dinero que debe gastar por adelantado para comenzar el proyecto o realizar la inversión. Tenga en cuenta que esto se trata automáticamente como una salida de efectivo (un número negativo en la fórmula subyacente).
-2. **Establezca su Tasa de Descuento:** Ingrese su costo de capital o tasa mínima de rentabilidad. Este es el rendimiento mínimo aceptable que requiere su empresa para justificar una inversión. La calculadora utiliza esta tasa para calcular instantáneamente el Valor Actual Neto (VAN). Si no está seguro, entre un 8% y un 10% es una línea de base estándar para el mercado de valores.
-3. **Agregue Flujos de Efectivo Futuros:** Ingrese los retornos de efectivo netos esperados para cada año subsiguiente. Estos deben ser la ganancia neta o el efectivo generado por la inversión al final de cada período, no los ingresos brutos.
-4. **Agregar o Eliminar Años:** Haga clic en el botón "+ Agregar año" si su proyecto abarca más del plazo predeterminado, o use el botón "✕" para eliminar años innecesarios.
-5. **Analice los Resultados:** A medida que ingresa sus datos, la calculadora generará instantáneamente su Tasa Interna de Retorno (TIR), Valor Actual Neto (VAN), Beneficio Neto y Retorno de la Inversión (ROI) Total.
-6. **Revise los Indicadores de Rentabilidad:** Nuestra interfaz dinámica marcará inmediatamente la inversión como una "Buena Inversión" (si la TIR supera la tasa de descuento) o le alertará si cae "Por debajo de la tasa de rentabilidad mínima". Del mismo modo, el cuadro de VAN resaltará si se logra "Valor Agregado".
+### Calculadoras Financieras e Inmobiliarias Relacionadas
 
-## La Fórmula Explicada (Cómo Funciona)
-
-Las matemáticas detrás de la Tasa Interna de Retorno son complejas porque no se pueden calcular algebraicamente de manera sencilla; deben encontrarse a través de prueba y error o métodos numéricos. La TIR es la tasa de descuento ($r$) que satisface la siguiente ecuación donde el Valor Actual Neto (VAN) es igual a cero:
-
-**VAN = $\sum_{t=0}^{n} \frac{C_t}{(1+TIR)^t} = 0$**
-
-Donde:
-* **$C_t$** = Entrada de efectivo neta durante el período $t$
-* **$C_0$** = Costos totales de inversión inicial (un valor negativo)
-* **$t$** = El número de períodos de tiempo (generalmente años)
-* **$TIR$** = La tasa interna de retorno
-
-Debido a que resolver esta ecuación manualmente involucra raíces polinómicas complejas, nuestra calculadora utiliza el **método de Newton-Raphson**, un sofisticado algoritmo matemático que ejecuta cientos de cálculos iterativos por segundo para identificar la tasa porcentual exacta donde el VAN llega a cero.
-
-### Entendiendo el Valor Actual Neto (VAN)
-Mientras que la TIR le brinda un rendimiento porcentual, el **Valor Actual Neto (VAN)** le brinda una cantidad bruta en dólares que representa el valor agregado a su riqueza hoy. El VAN descuenta todos los flujos de efectivo futuros al presente utilizando su Tasa de Descuento especificada. Si el VAN es positivo, la inversión es teóricamente rentable. Si es negativo, perderá valor al continuar con el proyecto. Al comparar la TIR y el VAN lado a lado, obtiene una visión integral del potencial de una inversión.
-
-## Ejemplo del Mundo Real: Inversión Inmobiliaria
-
-Para hacer concretos estos conceptos financieros abstractos, veamos un escenario altamente realista.
-
-Imagine que está comprando una propiedad de alquiler por $100,000 (Su Inversión Inicial en el Año 0). Planea conservar la propiedad durante cinco años, cobrando ingresos por alquiler, y luego vender la propiedad al final del Año 5.
-
-Aquí está su programa de flujo de efectivo proyectado:
-* **Año 0:** -$100,000 (El precio de compra)
-* **Año 1:** $8,000 (Ingreso neto por alquiler)
-* **Año 2:** $8,000 (Ingreso neto por alquiler)
-* **Año 3:** $8,000 (Ingreso neto por alquiler)
-* **Año 4:** $8,000 (Ingreso neto por alquiler)
-* **Año 5:** $128,000 (Ingreso neto por alquiler más la venta de $120,000 de la propiedad)
-
-Si ingresa estas cifras exactas en la Calculadora TIR, descubrirá que la Tasa Interna de Retorno para esta empresa de bienes raíces es del **12.56%**.
-
-Ahora, imagine que su tasa mínima personal (o la tasa de interés que está pagando por un préstamo para financiar esta compra) es del 8%. Usted ingresa el 8% en el campo Tasa de Descuento. La calculadora revela que su **Valor Actual Neto (VAN)** es de **$18,155**.
-
-Debido a que su TIR (12.56%) es sustancialmente mayor que su Tasa de Descuento (8%), y su VAN es positivo ($18,155), esta es una inversión matemáticamente sólida y muy atractiva. El gráfico dinámico de flujo de efectivo acumulado también mostrará exactamente cuándo recupera su desembolso de capital inicial de $100,000.
-
-## ¿Cuándo Debería Usar la TIR?
-
-La Tasa Interna de Retorno es la métrica de referencia en varias industrias. Debe priorizar esta calculadora cuando:
-* **Comparar Múltiples Proyectos:** Si su empresa tiene capital limitado pero varios proyectos de expansión potenciales, debe clasificarlos por su TIR y financiar aquellos con el mayor rendimiento en relación con su riesgo.
-* **Capital Privado y Capital de Riesgo (Venture Capital):** Los inversores institucionales dependen en gran medida de la TIR para evaluar el desempeño de los administradores de fondos y las carteras de startups.
-* **Sindicaciones Inmobiliarias:** Los acuerdos de bienes raíces comerciales a menudo tienen complejas cascadas de flujo de efectivo. La TIR es el método preferido para medir el retorno de los socios comanditarios (LPs).
-
-Aunque es increíblemente útil, siempre recuerde combinar su análisis de TIR con el Valor Actual Neto (VAN). Un proyecto con una TIR del 50% que solo rinde $1,000 es objetivamente menos valioso que un proyecto con una TIR del 15% que rinde $1,000,000. Nuestra calculadora muestra ambos resultados sin problemas, brindándole la imagen financiera completa.
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "¿Qué es una 'buena' Tasa Interna de Retorno?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No existe una TIR 'buena' universal porque depende completamente de su costo de capital y del perfil de riesgo de la inversión. En general, una inversión se considera buena si su TIR supera la tasa límite (hurdle rate) de su empresa o el Costo Promedio Ponderado de Capital (WACC)."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Cuál es la diferencia entre TIR y ROI?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "El Retorno de la Inversión (ROI) es un cálculo simple que mide el crecimiento total de principio a fin, ignorando el valor del dinero en el tiempo. La TIR resuelve esto calculando la tasa de rendimiento anualizada y ponderada en el tiempo. La TIR se considera la métrica superior para analizar inversiones en múltiples períodos."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Cuáles son las limitaciones del cálculo de la TIR?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "La mayor limitación de la TIR es que supone que todos los flujos de efectivo futuros se reinvierten exactamente a la misma tasa que la TIR misma, lo que a menudo es poco realista. Para proyectos altamente rentables, esto puede sobreestimar el rendimiento real. En estos casos, a veces se utiliza la Tasa Interna de Retorno Modificada (TIRM)."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Cómo afecta la Tasa de Descuento a los resultados?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "La Tasa de Descuento no tiene absolutamente ningún efecto en la TIR en sí: la TIR es una métrica independiente derivada únicamente de los flujos de efectivo. Sin embargo, la Tasa de Descuento dicta directamente el Valor Actual Neto (VAN o VPN). Una tasa de descuento más alta reducirá el VAN."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Por qué mi TIR muestra 'No se puede calcular'?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "La tasa interna de retorno requiere al menos un flujo de efectivo negativo (una inversión inicial o desembolso) y al menos un flujo de efectivo positivo (un retorno). Si su proyecto solo pierde dinero cada año, o si genera dinero instantáneamente sin ninguna inversión inicial, la ecuación no tiene solución matemática."
-      }
-    }
-  ]
-}
-</script>
+Complementa tu análisis de rentabilidad con nuestra [Calculadora de Valor Presente](/es/calculadoras/calculadora-valor-presente), [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones), [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto), [Calculadora de Cap Rate](/es/calculadoras/calculadora-de-cap-rate) y [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion).

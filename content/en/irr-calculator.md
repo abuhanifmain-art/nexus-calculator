@@ -1,99 +1,63 @@
 ---
 title: "IRR Calculator"
-metaTitle: "IRR Calculator — Internal Rate of Return & NPV Cash Flows"
-metaDescription: "Calculate Internal Rate of Return (IRR), Net Present Value (NPV), and total ROI for multi-year business or real estate cash flows using Newton-Raphson math."
-metaKeywords: "irr calculator, internal rate of return calculator, irr calculator online, npv and irr calculator, real estate irr, return on investment"
+description: "Free Internal Rate of Return (IRR), MIRR, XIRR & NPV Calculator. Analyze multi-year or irregular-date cash flows with Profitability Index, MOIC, and Payback Period."
+metaTitle: "IRR, MIRR & XIRR Calculator (2026) — NPV & Payback"
+metaDescription: "Free Internal Rate of Return (IRR), MIRR, XIRR & NPV Calculator. Model irregular dates, WACC hurdle tests, Profitability Index, MOIC & DCF tables."
+metaKeywords: "irr calculator, internal rate of return calculator, mirr calculator, xirr calculator, npv and irr calculator, irr financial calculator, real estate irr, equity multiple moic"
 faqs:
-  - question: "What is a 'Good' Internal Rate of Return?"
-    answer: "There is no universal 'good' IRR because it entirely depends on your cost of capital and the risk profile of the investment. Generally, an investment is considered good if its IRR exceeds your company's hurdle rate or the Weighted Average Cost of Capital (WACC)."
-  - question: "What is the difference between IRR and ROI?"
-    answer: "Return on Investment (ROI) is a simple calculation measuring total growth from start to finish, ignoring the time value of money. IRR solves this by calculating the annualized, time-weighted rate of return. IRR is considered the superior metric for analyzing investments over multiple periods."
-  - question: "What are the limitations of the IRR calculation?"
-    answer: "The biggest limitation of IRR is that it assumes all future cash flows are reinvested at the exact same rate as the IRR itself, which is often unrealistic. For highly profitable projects, this can overstate the actual return. In these cases, the Modified Internal Rate of Return (MIRR) is sometimes used."
-  - question: "How does the Discount Rate affect the results?"
-    answer: "The Discount Rate has absolutely zero effect on the IRR itself—the IRR is an independent metric derived solely from the cash flows. However, the Discount Rate directly dictates the Net Present Value (NPV). A higher discount rate will lower the NPV."
-  - question: "Why is my IRR showing as 'Cannot Calculate'?"
-    answer: "The internal rate of return requires at least one negative cash flow (an investment) and at least one positive cash flow (a return). If your project only loses money every year, or if it instantly generates money without any upfront investment, the equation has no mathematical solution."
+  - question: "What is a 'good' Internal Rate of Return (IRR)?"
+    answer: "A 'good' IRR is any rate that exceeds your Weighted Average Cost of Capital (WACC) or target hurdle rate after adjusting for risk. Core real estate investments often target 8%–12% IRR, value-add real estate 14%–18%, private equity 20%+, and early-stage venture capital 25%–35%+."
+  - question: "What is the difference between IRR, MIRR, and XIRR?"
+    answer: "Regular IRR solves for the compound return of equally spaced cash flows (annual, quarterly, or monthly) assuming positive inflows are reinvested at the IRR itself. MIRR (Modified IRR) fixes that assumption using separate Finance and Reinvestment rates. XIRR calculates the exact annualized return for irregular calendar dates using a 365-day year basis, matching Excel's =XIRR() function."
+  - question: "Why can an investment have multiple IRRs, and how should I handle them?"
+    answer: "By Descartes' Rule of Signs, whenever projected cash flows switch between negative and positive more than once (for example, an initial purchase followed by mid-project CapEx or decommissioning costs), the NPV polynomial can cross zero at multiple rates. Our engine detects multiple sign changes automatically and computes MIRR and NPV so you always have a single, unambiguous decision metric."
+  - question: "How does IRR differ from Net Present Value (NPV) and ROI?"
+    answer: "ROI measures total percentage gain while ignoring the time value of money. IRR gives the annualized compound return rate where NPV equals zero, whereas NPV measures the exact dollar value created today at your discount rate. Pair both: a small project with a 50% IRR can add less total wealth than a larger project with a 15% IRR."
+  - question: "What is the Profitability Index (PI) and Equity Multiple (MOIC)?"
+    answer: "Profitability Index (PI = PV of Inflows ÷ PV of Outflows) measures present value created per dollar invested—PI > 1.0 corresponds directly to positive NPV. Equity Multiple (MOIC = Total Cash Inflows ÷ Total Cash Outflows) shows how many times your invested capital is returned (e.g., 1.60× means $1.60 returned for every $1.00 invested)."
+  - question: "How does the Discount Rate (WACC) affect IRR vs. NPV?"
+    answer: "The Discount Rate does not change the IRR itself—IRR depends solely on cash flow amounts and timing. However, the Discount Rate directly drives NPV, Profitability Index, Discounted Payback, and whether the project clears your hurdle rate."
+  - question: "What is the difference between Simple Payback and Discounted Payback?"
+    answer: "Simple Payback calculates the exact interpolated number of years until cumulative undiscounted cash inflows recover your initial capital. Discounted Payback discounts each future cash flow by your WACC first, showing how long it takes to break even in true present-value terms."
+  - question: "Why does IRR show 'No Real Solution' for some cash flow lists?"
+    answer: "Calculating a real Internal Rate of Return requires at least one negative cash outflow (investment) and at least one positive cash inflow (return). If every cash flow is positive or every cash flow is negative, NPV never crosses zero."
 ---
 
-## What is the Internal Rate of Return (IRR) Calculator?
+## Institutional Guide to IRR, MIRR, XIRR & Capital Budgeting
 
-The Internal Rate of Return (IRR) Calculator is a powerful financial tool designed to evaluate the profitability of potential investments. In simple terms, IRR is the annualized effective compounded return rate that makes the net present value (NPV) of all cash flows (both positive and negative) from a particular investment equal to zero. 
+The **Internal Rate of Return (IRR)** is the annualized compound discount rate at which the **Net Present Value (NPV)** of all project cash inflows and outflows equals exactly zero. Used across **Commercial Real Estate**, **Private Equity**, **Venture Capital**, and **Corporate Capital Budgeting**, IRR condenses complex multi-year cash flow schedules into a single comparable rate of return.
 
-By analyzing your initial capital outlay alongside all projected future cash inflows, this calculator gives you a single percentage figure. You can then compare this percentage against your company's hurdle rate, cost of capital, or alternative investment opportunities to make informed, data-driven financial decisions. Whether you are analyzing a real estate venture, a new business acquisition, or a capital expansion project, understanding the Internal Rate of Return is critical to maximizing your portfolio's growth.
+Our **IRR, MIRR & XIRR Calculator** pairs a safeguarded hybrid numerical solver (`[-99.9%, +5,000%]`, zero divergence) with **Modified IRR (MIRR)**, **Excel-exact irregular-date XIRR/XNPV**, **Profitability Index (PI)**, **Equity Multiple (MOIC)**, **Simple & Discounted Payback**, an interactive **NPV Profile Curve**, bulk Excel paste, and CSV export.
 
-Our newly updated calculator goes far beyond simple percentage returns. It dynamically computes Net Present Value (NPV), overall Return on Investment (ROI), and provides real-time profitability badges that compare your projected IRR against your required discount rate.
+---
 
-## How to Use This Calculator
+### Core Mathematical Formulas
 
-Using our IRR Calculator to forecast your investment returns is straightforward. Follow these precise steps to get an accurate analysis of your financial project:
+1. **Internal Rate of Return (IRR):** Solves for the discount rate $r$ where:
+   $$\text{NPV}(r) = \sum_{t=0}^{n} \frac{CF_t}{(1 + r)^t} = 0$$
+2. **Irregular-Date XIRR (Excel 365-Day Convention):** Uses exact day counts $d_i - d_0$:
+   $$\text{XNPV}(r) = \sum_{i=0}^{n} \frac{CF_i}{(1 + r)^{(d_i - d_0)/365}} = 0$$
+3. **Modified IRR (MIRR):** Eliminates the unrealistic IRR reinvestment assumption by compounding positive inflows at the reinvestment rate $r_r$ and discounting negative outflows at the finance rate $r_f$:
+   $$\text{MIRR} = \left(\frac{\text{FV}(\text{Positive Cash Flows},\, r_r)}{-\text{PV}(\text{Negative Cash Flows},\, r_f)}\right)^{\frac{1}{n}} - 1$$
 
-1. **Enter Your Initial Investment:** Start by inputting your initial capital outlay in "Year 0". This represents the money you must spend upfront to begin the project or make the investment. Note that this is automatically treated as a cash outflow (a negative number in the underlying formula).
-2. **Set Your Discount Rate:** Input your cost of capital or hurdle rate. This is the minimum acceptable return your company requires to justify an investment. The calculator uses this rate to instantly compute the Net Present Value (NPV). If you are unsure, 8% to 10% is a standard baseline for the stock market.
-3. **Add Future Cash Flows:** Enter the expected net cash returns for each subsequent year. These should be the net profit or cash generated by the investment at the end of each period, not gross revenue.
-4. **Add or Remove Years:** Click the "+ Add Year" button if your project spans more than the default timeframe, or use the "✕" button to remove unnecessary years.
-5. **Analyze the Results:** As you input your data, the calculator will instantly generate your Internal Rate of Return (IRR), Net Present Value (NPV), Net Profit, and Total Return on Investment (ROI). 
-6. **Review the Profitability Badges:** Our dynamic UI will immediately flag the investment as a "Good Investment" (if IRR exceeds the Discount Rate) or alert you if it falls "Below Hurdle Rate". Similarly, the NPV box will highlight if "Value Added" is achieved.
+---
 
-## The Formula Explained (How it Works)
+### Worked Example: 5-Year Commercial Real Estate Hold
 
-The math behind the Internal Rate of Return is complex because it cannot be calculated algebraically; it must be found through trial and error or numerical methods. The IRR is the discount rate ($r$) that satisfies the following equation where the Net Present Value (NPV) equals zero:
+Suppose you acquire a rental property for **$100,000** (`Year 0: -$100,000`), collect **$8,000/year** in net operating cash flow for Years 1–4, and sell the asset in Year 5 for **$120,000** plus Year-5 rent (`Year 5: $128,000`) with an **8.0% WACC / hurdle rate**:
 
-**NPV = $\sum_{t=0}^{n} \frac{C_t}{(1+IRR)^t} = 0$**
+| Metric | Computed Result | Capital Budgeting Interpretation |
+| :--- | :---: | :--- |
+| **Internal Rate of Return (IRR)** | **11.20%** | Clears the `8.0%` hurdle rate by `+320 bps` |
+| **Modified IRR (MIRR @ 8%/8%)** | **10.79%** | Realistic return assuming cash flows reinvest at `8%` |
+| **Net Present Value (NPV @ 8%)** | **$13,612** | Positive present-value wealth added today |
+| **Profitability Index (PI)** | **1.14×** | `$1.14` of discounted value per `$1.00` invested |
+| **Equity Multiple (MOIC)** | **1.60×** | `$160,000` gross inflows on `$100,000` equity (`60%` ROI) |
 
-Where:
-* **$C_t$** = Net cash inflow during the period $t$
-* **$C_0$** = Total initial investment costs (a negative value)
-* **$t$** = The number of time periods (usually years)
-* **$IRR$** = The internal rate of return
+Switch to the **NPV Profile Curve** chart above to visualize how NPV declines as your discount rate increases—crossing the horizontal `$0` line precisely at **`11.20%`**.
 
-Because solving this equation manually involves complex polynomial roots, our calculator uses the **Newton-Raphson method**, a sophisticated mathematical algorithm that runs hundreds of iterative calculations per second to pinpoint the exact percentage rate where NPV hits zero.
+---
 
-### Understanding Net Present Value (NPV)
-While IRR gives you a percentage return, **Net Present Value (NPV)** gives you a raw dollar amount representing the value added to your wealth today. NPV discounts all future cash flows back to the present day using your specified Discount Rate. If the NPV is positive, the investment is theoretically profitable. If it is negative, you will lose value by pursuing the project. By comparing both IRR and NPV side-by-side, you achieve a comprehensive view of an investment's potential.
+### Related Investment & Underwriting Calculators
 
-## Real-World Example: Real Estate Investment
-
-To make these abstract financial concepts concrete, let's walk through a highly realistic scenario. 
-
-Imagine you are purchasing a rental property for $100,000 (Your Initial Investment in Year 0). You plan to hold the property for five years, collecting rental income, and then sell the property at the end of Year 5.
-
-Here is your projected cash flow schedule:
-* **Year 0:** -$100,000 (The purchase price)
-* **Year 1:** $8,000 (Net rental income)
-* **Year 2:** $8,000 (Net rental income)
-* **Year 3:** $8,000 (Net rental income)
-* **Year 4:** $8,000 (Net rental income)
-* **Year 5:** $128,000 (Net rental income plus the $120,000 sale of the property)
-
-If you input these exact figures into the IRR Calculator, you will discover that the Internal Rate of Return for this real estate venture is **12.56%**. 
-
-Now, imagine your personal hurdle rate (or the interest rate you are paying on a loan to fund this purchase) is 8%. You input 8% into the Discount Rate field. The calculator reveals that your **Net Present Value (NPV)** is **$18,155**. 
-
-Because your IRR (12.56%) is substantially higher than your Discount Rate (8%), and your NPV is positive ($18,155), this is a mathematically sound and highly attractive investment. The dynamic cumulative cash flow chart will also show exactly when you break even on your initial $100,000 capital outlay.
-
-## When Should You Use IRR?
-
-Internal Rate of Return is the gold standard metric across several industries. You should prioritize this calculator when:
-* **Comparing Multiple Projects:** If your business has limited capital but several potential expansion projects, you should rank them by their IRR and fund the ones with the highest return relative to their risk.
-* **Private Equity & Venture Capital:** Institutional investors heavily rely on IRR to evaluate the performance of fund managers and startup portfolios.
-* **Real Estate Syndications:** Commercial real estate deals often have complex cash flow waterfalls. IRR is the preferred method for measuring the return to limited partners (LPs).
-
-While incredibly useful, always remember to pair your IRR analysis with Net Present Value (NPV). A project with a 50% IRR that only returns $1,000 is objectively less valuable than a project with a 15% IRR that returns $1,000,000. Our calculator seamlessly displays both, giving you the complete financial picture. Underwriting a rental property or financed acquisition? Pair this with our [Cap Rate Calculator](/en/calculators/cap-rate-calculator), [Amortization Calculator](/en/calculators/amortization-calculator), or [UK Mortgage Calculator](/en/tools/mortgage-calculator-uk) to check unlevered yield and debt service side by side.
-
-## Frequently Asked Questions (FAQ)
-
-**1. What is a "Good" Internal Rate of Return?**
-There is no universal "good" IRR because it entirely depends on your cost of capital and the risk profile of the investment. Generally, an investment is considered good if its IRR exceeds your company's hurdle rate or the Weighted Average Cost of Capital (WACC). For high-risk venture capital, a "good" IRR might be 30%+, while for a stable real estate investment, 10% might be excellent.
-
-**2. What is the difference between IRR and ROI?**
-Return on Investment (ROI) is a simple calculation measuring total growth from start to finish, completely ignoring the time value of money. An ROI of 50% looks great, but if it took 20 years to achieve, the investment is actually quite poor. IRR solves this by calculating the annualized, time-weighted rate of return. IRR is generally considered the superior metric for analyzing investments over multiple periods.
-
-**3. What are the limitations of the IRR calculation?**
-The biggest limitation of IRR is that it assumes all future cash flows are reinvested at the exact same rate as the IRR itself, which is often unrealistic. For highly profitable projects, this can overstate the actual return. In these cases, the Modified Internal Rate of Return (MIRR) is sometimes used. Additionally, if an investment alternates between positive and negative cash flows over its lifespan, the math can produce multiple IRR values, leading to confusion.
-
-**4. How does the Discount Rate affect the results?**
-The Discount Rate has absolutely zero effect on the IRR itself—the IRR is an independent metric derived solely from the cash flows. However, the Discount Rate directly dictates the Net Present Value (NPV). A higher discount rate will lower the NPV, reflecting the fact that future cash is worth less to you today if you have lucrative alternative investments.
-
-**5. Why is my IRR showing as "Cannot Calculate"?**
-The internal rate of return requires at least one negative cash flow (an investment) and at least one positive cash flow (a return). If your project only loses money every year, or if it instantly generates money without any upfront investment, the equation has no mathematical solution, and the IRR cannot be calculated.
+Underwriting a financed acquisition or comparing long-term investment strategies? Pair this tool with our [Cap Rate Calculator](/en/calculators/cap-rate-calculator), [Rental Property Calculator](/en/calculators/rental-property-calculator), [Present Value Calculator](/en/calculators/present-value-calculator), [Amortization Calculator](/en/calculators/amortization-calculator), [Investment Calculator](/en/calculators/investment-calculator), or [UK Mortgage Calculator](/en/tools/mortgage-calculator-uk).

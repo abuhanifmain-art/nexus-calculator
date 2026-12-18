@@ -71,7 +71,7 @@ export const calculatorRelationships: Record<string, string[]> = {
   ],
   'rent-vs-buy-calculator': [
     'mortgage-calculator', 'house-affordability-calculator', 'investment-calculator',
-    'amortization-calculator', 'va-mortgage-calculator', 'rent-calculator', 'mortgage-payoff-calculator'
+    'amortization-calculator', 'irr-calculator', 'rent-calculator', 'va-mortgage-calculator', 'mortgage-payoff-calculator'
   ],
   'mortgage-payoff-calculator': [
     'mortgage-calculator', 'mortgage-amortization-calculator', 'amortization-calculator',
@@ -133,7 +133,7 @@ export const calculatorRelationships: Record<string, string[]> = {
   ],
   'compound-interest-calculator': [
     'simple-interest-calculator', 'interest-calculator', 'investment-calculator',
-    'savings-calculator', 'future-value-calculator', 'cd-calculator', 'zakat-calculator', 'finance-calculator'
+    'savings-calculator', 'irr-calculator', 'future-value-calculator', 'cd-calculator', 'zakat-calculator', 'finance-calculator'
   ],
   'simple-interest-calculator': [
     'compound-interest-calculator', 'interest-calculator', 'loan-calculator',
@@ -145,7 +145,7 @@ export const calculatorRelationships: Record<string, string[]> = {
   ],
   'savings-calculator': [
     'compound-interest-calculator', 'investment-calculator', 'retirement-calculator',
-    'future-value-calculator', 'budget-calculator', 'interest-calculator',
+    'future-value-calculator', 'irr-calculator', 'budget-calculator', 'interest-calculator',
     'interest-rate-calculator', 'college-cost-calculator', 'cd-calculator'
   ],
   'apr-calculator': [
@@ -160,20 +160,21 @@ export const calculatorRelationships: Record<string, string[]> = {
     'commission-calculator', 'cd-calculator', 'zakat-calculator', 'finance-calculator'
   ],
   'irr-calculator': [
-    'investment-calculator', 'real-estate-calculator', 'finance-calculator',
-    'present-value-calculator', 'average-return-calculator', 'vat-calculator'
+    'investment-calculator', 'present-value-calculator', 'real-estate-calculator',
+    'rental-property-calculator', 'finance-calculator', 'compound-interest-calculator',
+    'average-return-calculator', 'future-value-calculator'
   ],
   'retirement-calculator': [
-    '401k-calculator', 'roth-ira-calculator', 'investment-calculator', 'age-calculator',
-    'annuity-calculator', 'social-security-calculator', 'early-retirement-fire-calculator', 'cd-calculator'
+    '401k-calculator', 'roth-ira-calculator', 'investment-calculator', 'irr-calculator',
+    'annuity-calculator', 'social-security-calculator', 'early-retirement-fire-calculator', 'age-calculator', 'cd-calculator'
   ],
   '401k-calculator': [
     'retirement-calculator', 'roth-ira-calculator', 'investment-calculator',
-    'compound-interest-calculator', 'rmd-calculator'
+    'compound-interest-calculator', 'rmd-calculator', 'irr-calculator'
   ],
   'roth-ira-calculator': [
     '401k-calculator', 'retirement-calculator', 'investment-calculator',
-    'income-tax-calculator', 'rmd-calculator'
+    'income-tax-calculator', 'rmd-calculator', 'irr-calculator'
   ],
   'rmd-calculator': [
     '401k-calculator', 'roth-ira-calculator', 'retirement-calculator', 'age-calculator',
@@ -181,11 +182,11 @@ export const calculatorRelationships: Record<string, string[]> = {
   ],
   'annuity-calculator': [
     'annuity-payout-calculator', 'retirement-calculator', 'present-value-calculator',
-    'future-value-calculator', 'investment-calculator', 'finance-calculator'
+    'future-value-calculator', 'irr-calculator', 'investment-calculator', 'finance-calculator'
   ],
   'annuity-payout-calculator': [
     'annuity-calculator', 'retirement-calculator', 'present-value-calculator',
-    'social-security-calculator', 'rmd-calculator'
+    'social-security-calculator', 'rmd-calculator', 'irr-calculator'
   ],
   'mutual-fund-calculator': [
     'investment-calculator', 'compound-interest-calculator', 'average-return-calculator',
@@ -193,24 +194,24 @@ export const calculatorRelationships: Record<string, string[]> = {
   ],
   'bond-calculator': [
     'investment-calculator', 'interest-rate-calculator', 'present-value-calculator',
-    'future-value-calculator', 'compound-interest-calculator', 'cd-calculator'
+    'irr-calculator', 'future-value-calculator', 'compound-interest-calculator', 'cd-calculator'
   ],
   'average-return-calculator': [
     'investment-calculator', 'irr-calculator', 'mutual-fund-calculator',
     'compound-interest-calculator', 'future-value-calculator'
   ],
   'future-value-calculator': [
-    'present-value-calculator', 'compound-interest-calculator', 'investment-calculator',
-    'annuity-calculator', 'savings-calculator', 'finance-calculator'
+    'present-value-calculator', 'compound-interest-calculator', 'irr-calculator',
+    'investment-calculator', 'annuity-calculator', 'savings-calculator', 'finance-calculator'
   ],
   'present-value-calculator': [
     'future-value-calculator', 'irr-calculator', 'bond-calculator',
     'annuity-calculator', 'compound-interest-calculator', 'finance-calculator'
   ],
   'finance-calculator': [
-    'future-value-calculator', 'present-value-calculator', 'payment-calculator',
-    'amortization-calculator', 'auto-loan-calculator', 'vat-calculator', 'loan-calculator', 'compound-interest-calculator',
-    'annuity-calculator', 'irr-calculator'
+    'future-value-calculator', 'present-value-calculator', 'irr-calculator',
+    'amortization-calculator', 'auto-loan-calculator', 'vat-calculator', 'payment-calculator', 'loan-calculator', 'compound-interest-calculator',
+    'annuity-calculator'
   ],
 
   // ─── Financial: Tax & Income ─────────────────────
@@ -279,11 +280,11 @@ export const calculatorRelationships: Record<string, string[]> = {
   ],
   'inflation-calculator': [
     'compound-interest-calculator', 'investment-calculator', 'salary-calculator',
-    'present-value-calculator', 'vat-calculator', 'future-value-calculator'
+    'present-value-calculator', 'vat-calculator', 'irr-calculator', 'future-value-calculator'
   ],
   'margin-calculator': [
     'vat-calculator', 'sales-tax-calculator', 'percent-off-calculator', 'finance-calculator',
-    'business-loan-calculator', 'commission-calculator'
+    'business-loan-calculator', 'irr-calculator', 'commission-calculator'
   ],
   'percent-off-calculator': [
     'margin-calculator', 'sales-tax-calculator', 'vat-calculator', 'percentage-calculator',
@@ -291,7 +292,7 @@ export const calculatorRelationships: Record<string, string[]> = {
   ],
   'depreciation-calculator': [
     'lease-calculator', 'auto-loan-calculator', 'real-estate-calculator',
-    'vat-calculator', 'investment-calculator', 'rental-property-calculator'
+    'vat-calculator', 'investment-calculator', 'irr-calculator', 'rental-property-calculator'
   ],
   'cash-back-vs-low-interest-calculator': [
     'apr-calculator', 'credit-cards-payoff', 'interest-rate-calculator',
@@ -794,7 +795,7 @@ export const calculatorRelationships: Record<string, string[]> = {
   ],
   'cd-calculator': [
     'savings-calculator', 'compound-interest-calculator', 'investment-calculator',
-    'retirement-calculator', 'loan-calculator', 'budget-calculator', 'bond-calculator',
+    'retirement-calculator', 'loan-calculator', 'irr-calculator', 'budget-calculator', 'bond-calculator',
     'interest-calculator', 'interest-rate-calculator'
   ],
   'snow-day-calculator': [
