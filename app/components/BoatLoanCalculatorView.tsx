@@ -452,16 +452,16 @@ export function BoatLoanCalculatorView({ calcDef: _calcDef }: BoatLoanCalculator
         </div>
 
         {/* 2-Column Body */}
-        <div className="p-5 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-7">
+        <div className="p-5 sm:p-6 grid grid-cols-1 xl:grid-cols-12 gap-6">
           {/* LEFT: Financing & Ownership Inputs (5 cols) */}
-          <div className="lg:col-span-5 flex flex-col gap-5">
+          <div className="xl:col-span-5 min-w-0 flex flex-col gap-5">
             <div className="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/30 p-4 space-y-4">
               <h3 className="text-sm font-bold text-slate-900 dark:text-white flex items-center gap-2 pb-2 border-b border-slate-200 dark:border-slate-700/70">
                 <Anchor className="w-4 h-4 text-blue-600 dark:text-blue-400" />
                 {t('financingSection')}
               </h3>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-1 2xl:grid-cols-2 gap-3.5">
                 {renderInput('boatPrice', t('boatPrice'), { prefix: curMeta.symbol })}
                 <div>
                   {renderInput('downPayment', `${t('downPayment')} (${result.effectiveDownPct.toFixed(0)}%)`, {
@@ -482,7 +482,7 @@ export function BoatLoanCalculatorView({ calcDef: _calcDef }: BoatLoanCalculator
                 </div>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-1 2xl:grid-cols-2 gap-3.5">
                 {renderInput('interestRatePct', t('interestRatePct'), { suffix: '%' })}
                 <div>
                   {renderInput('termMonths', t('termMonths'), { suffix: t('monthsUnit') })}
@@ -505,12 +505,12 @@ export function BoatLoanCalculatorView({ calcDef: _calcDef }: BoatLoanCalculator
                 </div>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-1 2xl:grid-cols-2 gap-3.5">
                 {renderInput('tradeInValue', t('tradeInValue'), { prefix: curMeta.symbol })}
                 {renderInput('salesTaxPct', t('salesTaxPct'), { suffix: '%' })}
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-1 2xl:grid-cols-2 gap-3.5">
                 {renderInput('closingFees', t('closingFees'), { prefix: curMeta.symbol })}
                 {renderInput('extraMonthlyPayment', t('extraMonthlyPayment'), {
                   prefix: curMeta.symbol,
@@ -593,7 +593,7 @@ export function BoatLoanCalculatorView({ calcDef: _calcDef }: BoatLoanCalculator
           </div>
 
           {/* RIGHT: Hero Dashboard, Charts, Equity Risk & Term Matrix (7 cols) */}
-          <div className="lg:col-span-7 flex flex-col gap-5">
+          <div className="xl:col-span-7 min-w-0 flex flex-col gap-5">
             {/* Hero Monthly Payment Banner */}
             <div className="rounded-2xl bg-gradient-to-br from-blue-600 to-indigo-700 dark:from-blue-700 dark:to-indigo-900 p-5 sm:p-6 text-white shadow-md relative overflow-hidden">
               <div className="absolute -right-4 -bottom-4 opacity-10 pointer-events-none">
@@ -662,7 +662,7 @@ export function BoatLoanCalculatorView({ calcDef: _calcDef }: BoatLoanCalculator
             )}
 
             {/* 4 Core Financial KPI Cards */}
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <div className="grid grid-cols-2 gap-3">
               <div className="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/50 p-3.5">
                 <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
                   {t('kpiLoanAmount')}
@@ -745,11 +745,11 @@ export function BoatLoanCalculatorView({ calcDef: _calcDef }: BoatLoanCalculator
               </div>
             )}
 
-            {/* 2 Native SVG Charts Side-by-Side (Zero Recharts!) */}
+            {/* 2 Native SVG Charts (Zero Recharts!) */}
             {result.loanAmount > 0 ? (
-              <div className="grid grid-cols-1 md:grid-cols-12 gap-4">
-                {/* Donut Breakdown (5 cols) */}
-                <div className="md:col-span-5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 flex flex-col justify-between">
+              <div className="grid grid-cols-1 gap-4">
+                {/* Donut Breakdown */}
+                <div className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 flex flex-col justify-between min-w-0">
                   <h3 className="text-xs font-bold uppercase tracking-wide text-slate-700 dark:text-slate-300 flex items-center gap-1.5 mb-2">
                     <PieChartIcon className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />
                     {t('chartBreakdownTitle')}
@@ -793,8 +793,8 @@ export function BoatLoanCalculatorView({ calcDef: _calcDef }: BoatLoanCalculator
                   </div>
                 </div>
 
-                {/* Loan Balance Amortization Curve (7 cols) */}
-                <div className="md:col-span-7 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 flex flex-col justify-between">
+                {/* Loan Balance Amortization Curve */}
+                <div className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 flex flex-col justify-between min-w-0">
                   <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
                     <h3 className="text-xs font-bold uppercase tracking-wide text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
                       <TrendingDown className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />

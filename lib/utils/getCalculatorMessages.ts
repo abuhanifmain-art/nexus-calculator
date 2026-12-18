@@ -129,8 +129,8 @@ export function getMessageNamespaceCalcMeta(
   parentSlug?: string
 ): { title?: string; description?: string } {
   if (!locale || locale === 'en') return {};
-  const effectiveSlug = parentSlug || slug;
-  const namespaces = SLUG_TO_NAMESPACE[effectiveSlug] || SLUG_TO_NAMESPACE[slug] || [];
+  const namespaces =
+    SLUG_TO_NAMESPACE[slug] || (parentSlug ? SLUG_TO_NAMESPACE[parentSlug] : undefined) || [];
   if (namespaces.length === 0) return {};
 
   const allMessages = loadLocaleMessages(locale);
@@ -162,8 +162,10 @@ export function pickCalculatorMessages(
   calc: Pick<CalculatorDef, 'slug' | 'parentSlug'>,
   allMessages: Record<string, any>
 ): Record<string, any> {
-  const effectiveSlug = calc.parentSlug || calc.slug;
-  const namespaces = SLUG_TO_NAMESPACE[effectiveSlug] || SLUG_TO_NAMESPACE[calc.slug] || [];
+  const namespaces =
+    SLUG_TO_NAMESPACE[calc.slug] ||
+    (calc.parentSlug ? SLUG_TO_NAMESPACE[calc.parentSlug] : undefined) ||
+    [];
   const picked: Record<string, any> = {};
 
   for (const ns of namespaces) {

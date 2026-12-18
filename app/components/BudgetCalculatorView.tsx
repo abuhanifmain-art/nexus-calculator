@@ -601,9 +601,9 @@ export const BudgetCalculatorView: React.FC<Props> = () => {
         </div>
 
         {/* Main 2-Column Workspace */}
-        <div className="p-5 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-7">
+        <div className="p-5 sm:p-6 grid grid-cols-1 xl:grid-cols-12 gap-6">
           {/* LEFT COLUMN: Income & Categorized Inputs (5 cols) */}
-          <div className="lg:col-span-5 flex flex-col gap-5">
+          <div className="xl:col-span-5 min-w-0 flex flex-col gap-5">
             {/* Income Box */}
             <div className="rounded-xl border border-blue-200 dark:border-blue-900/60 bg-blue-50/50 dark:bg-blue-950/20 p-4 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2">
@@ -722,7 +722,7 @@ export const BudgetCalculatorView: React.FC<Props> = () => {
           </div>
 
           {/* RIGHT COLUMN: Live Executive Dashboard, SVG Charts & Diagnostics (7 cols) */}
-          <div className="lg:col-span-7 flex flex-col gap-5">
+          <div className="xl:col-span-7 min-w-0 flex flex-col gap-5">
             {/* Health Score Banner + Zero-Based Action */}
             <div className={`rounded-xl border p-4 flex flex-wrap items-center justify-between gap-4 ${activeTier.bg}`}>
               <div className="flex items-center gap-3.5">
@@ -785,7 +785,7 @@ export const BudgetCalculatorView: React.FC<Props> = () => {
             </div>
 
             {/* 4 Executive KPI Cards */}
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <div className="grid grid-cols-2 gap-3">
               <div className="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/50 p-3.5">
                 <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
                   {t('kpiNetIncome')}

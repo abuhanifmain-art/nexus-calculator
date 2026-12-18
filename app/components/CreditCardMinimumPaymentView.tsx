@@ -440,16 +440,16 @@ export function CreditCardMinimumPaymentView({ calcDef: _calcDef }: Props) {
         </div>
 
         {/* 2-Column Workspace */}
-        <div className="p-5 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-7">
+        <div className="p-5 sm:p-6 grid grid-cols-1 xl:grid-cols-12 gap-6">
           {/* LEFT: Inputs (5 cols) */}
-          <div className="lg:col-span-5 flex flex-col gap-5">
+          <div className="xl:col-span-5 min-w-0 flex flex-col gap-5">
             {/* Balance & Issuer Minimum Rule */}
             <div className="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/30 p-4 space-y-4">
               <h3 className="text-sm font-bold text-slate-900 dark:text-white pb-2 border-b border-slate-200 dark:border-slate-700/70">
                 {t('cardSection')}
               </h3>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-1 2xl:grid-cols-2 gap-3.5">
                 {renderInput('balance', t('balanceLabel'), { prefix: curMeta.symbol })}
                 {renderInput('aprPct', t('aprLabel'), { suffix: '%' })}
               </div>
@@ -459,11 +459,11 @@ export function CreditCardMinimumPaymentView({ calcDef: _calcDef }: Props) {
                 <span className="block text-xs font-semibold text-slate-700 dark:text-slate-300">
                   {t('formulaLabel')}
                 </span>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+                <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-1 gap-1.5">
                   <button
                     type="button"
                     onClick={() => handleFormulaSwitch('pctPlusInterest')}
-                    className={`px-3 py-2 text-xs font-bold rounded-lg border transition-colors ${
+                    className={`px-3 py-2 text-xs font-bold rounded-lg border transition-colors text-left sm:text-center xl:text-left ${
                       formula === 'pctPlusInterest'
                         ? 'bg-rose-600 border-rose-600 text-white'
                         : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300'
@@ -474,7 +474,7 @@ export function CreditCardMinimumPaymentView({ calcDef: _calcDef }: Props) {
                   <button
                     type="button"
                     onClick={() => handleFormulaSwitch('flatPct')}
-                    className={`px-3 py-2 text-xs font-bold rounded-lg border transition-colors ${
+                    className={`px-3 py-2 text-xs font-bold rounded-lg border transition-colors text-left sm:text-center xl:text-left ${
                       formula === 'flatPct'
                         ? 'bg-rose-600 border-rose-600 text-white'
                         : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300'
@@ -485,7 +485,7 @@ export function CreditCardMinimumPaymentView({ calcDef: _calcDef }: Props) {
                 </div>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-1 2xl:grid-cols-2 gap-3.5">
                 <div>
                   {renderInput('minPct', t('minPctLabel'), { suffix: '%' })}
                   <div className="flex flex-wrap gap-1 mt-1.5">
@@ -596,7 +596,7 @@ export function CreditCardMinimumPaymentView({ calcDef: _calcDef }: Props) {
           </div>
 
           {/* RIGHT: CARD Act Box, Trap Bar, Hero KPIs, Charts & Refinance (7 cols) */}
-          <div className="lg:col-span-7 flex flex-col gap-5">
+          <div className="xl:col-span-7 min-w-0 flex flex-col gap-5">
             {/* Negative Amortization Alert */}
             {(result.minimumPath.isNegativeAmortization || result.userFixedPath.isNegativeAmortization) && (
               <div className="rounded-xl border border-rose-300 dark:border-rose-800 bg-rose-50 dark:bg-rose-950/50 p-4 flex items-start gap-3 text-rose-800 dark:text-rose-200">
@@ -611,7 +611,7 @@ export function CreditCardMinimumPaymentView({ calcDef: _calcDef }: Props) {
             )}
 
             {/* 4 Headline Impact KPIs */}
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <div className="grid grid-cols-2 gap-3">
               <div className="rounded-xl border border-rose-200 dark:border-rose-900/60 bg-rose-50/70 dark:bg-rose-950/30 p-3.5">
                 <div className="text-[11px] font-semibold uppercase tracking-wide text-rose-700 dark:text-rose-400">
                   {t('kpiMinPayoff')}
@@ -765,9 +765,9 @@ export function CreditCardMinimumPaymentView({ calcDef: _calcDef }: Props) {
 
             {/* 2 Native SVG Visualizations (Zero External Chart Libraries!) */}
             {result.balance > 0 && (
-              <div className="grid grid-cols-1 md:grid-cols-12 gap-4">
-                {/* Multi-Curve Balance Payoff Chart (7 cols) */}
-                <div className="md:col-span-7 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4">
+              <div className="grid grid-cols-1 gap-4">
+                {/* Multi-Curve Balance Payoff Chart */}
+                <div className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 min-w-0">
                   <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
                     <h3 className="text-xs font-bold uppercase tracking-wide text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
                       <TrendingDown className="w-3.5 h-3.5 text-rose-600 dark:text-rose-400" />
@@ -853,8 +853,8 @@ export function CreditCardMinimumPaymentView({ calcDef: _calcDef }: Props) {
                   </svg>
                 </div>
 
-                {/* Stacked Total Cost Comparison Bars (5 cols) */}
-                <div className="md:col-span-5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 flex flex-col justify-between">
+                {/* Stacked Total Cost Comparison Bars */}
+                <div className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 flex flex-col justify-between min-w-0">
                   <h3 className="text-xs font-bold uppercase tracking-wide text-slate-700 dark:text-slate-300 flex items-center gap-1.5 mb-2">
                     <BarChart3 className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />
                     {t('chartBarsTitle')}
@@ -897,7 +897,7 @@ export function CreditCardMinimumPaymentView({ calcDef: _calcDef }: Props) {
             )}
 
             {/* Credit Utilization & Refinance Alternatives Strip */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-1 2xl:grid-cols-2 gap-4">
               {/* 0% Balance Transfer Card */}
               <div className="rounded-xl border border-teal-200 dark:border-teal-900/60 bg-teal-50/50 dark:bg-teal-950/20 p-4 space-y-2">
                 <div className="text-xs font-bold uppercase tracking-wide text-teal-800 dark:text-teal-300">

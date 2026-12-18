@@ -1263,7 +1263,6 @@ export const programmaticPresets: CalculatorDef[] = [
   },
   {
     slug: "credit-card-minimum-payment-calculator",
-    parentSlug: "debt-payoff-calculator",
     slugs: {
       en: "credit-card-minimum-payment-calculator",
       es: "calculadora-de-pago-minimo-de-tarjeta-de-credito",
