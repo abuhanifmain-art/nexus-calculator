@@ -1,20 +1,26 @@
 ---
 title: "Calculateur de Prêt Bateau"
-metaTitle: "Calculateur de Prêt Bateau : Mensualités et Coût Total"
-description: "Calculez vos mensualités, les intérêts totaux et le coût global d'un financement nautique en fonction du prix du bateau, de la taxe, de l'apport, du taux et de la durée."
-metaDescription: "Simulez votre prêt bateau en ligne : estimez la mensualité, les intérêts totaux et l'impact de la durée de 5 à 20 ans sur le coût de votre financement."
-metaKeywords: "calculateur de prêt bateau, financement maritime, crédit bateau, simulation crédit nautique, prêt voilier, mensualité bateau, LOA bateau"
+metaTitle: "Calculateur Prêt Bateau (2026) — Mensualité & TAEG"
+description: "Calculez vos mensualités, remboursements anticipés, tableau d'amortissement, comparatif 5 à 20 ans et coût annuel réel de votre financement nautique."
+metaDescription: "Simulez votre prêt bateau 2026 en euros : mensualité, tableau d'amortissement, remboursement anticipé, comparatif 5 à 20 ans et coût réel de propriété."
+metaKeywords: "calculateur de prêt bateau, financement maritime, crédit bateau, simulation crédit nautique, prêt voilier, mensualité bateau, tableau amortissement bateau"
 faqs:
   - question: "Quel apport personnel les banques demandent-elles pour financer un bateau ?"
     answer: "La plupart des organismes de financement nautique exigent un apport initial compris entre 10 % et 20 % du prix TTC du navire, et jusqu'à 25 % ou 30 % pour un bateau d'occasion âgé de plus de dix ans ou une unité hauturière. Un apport d'au moins 20 % réduit fortement le risque de valeur nette négative lié à la décote initiale et permet souvent de négocier un taux d'intérêt plus avantageux."
   - question: "Dois-je saisir la TVA dans le champ taxe de vente si le prix du bateau est déjà affiché TTC ?"
-    answer: "Non. Si le prix saisi inclut déjà la TVA (cas habituel des annonces en France, en Belgique ou en Suisse), vous devez entrer 0 % dans le champ de taxe afin de ne pas la compter deux fois. Utilisez ce champ uniquement lorsque vous partez d'un prix catalogue hors taxe de chantier naval (par exemple 20 % de TVA en France, 21 % en Belgique, 8,1 % en Suisse) ou d'un tarif avant taxes au Canada (14,975 % de TPS et TVQ au Québec, 13 % de TVH en Ontario)."
+    answer: "Non. En France, en Belgique ou en Suisse, les annonces pour particuliers affichent des prix TTC ; notre calculateur initialise donc la taxe à 0 % en euros afin d'éviter tout double comptage. Saisissez 20 % (France), 21 % (Belgique), 8,1 % (Suisse) ou 14,975 % (Québec) uniquement sur un tarif chantier hors taxe."
   - question: "Quelle est la différence entre un crédit bateau classique et une LOA nautique ?"
     answer: "Avec un crédit bateau amortissable, vous devenez immédiatement propriétaire du navire dès la livraison et remboursez le capital plus les intérêts sur une durée fixe. Avec une Location avec Option d'Achat (LOA), l'organisme financier demeure propriétaire du bateau pendant le contrat et vous versez un premier loyer majoré suivi de loyers mensuels, avec une option de rachat finale. En France, la réfaction forfaitaire de 50 % de TVA sur les loyers de LOA a pris fin en novembre 2020 ; toute exonération exige désormais de justifier le temps réel passé hors des eaux territoriales de l'Union européenne."
   - question: "Pourquoi la durée d'un prêt bateau peut-elle atteindre 15 ou 20 ans contrairement à un crédit auto ?"
     answer: "Contrairement à une automobile dont la valeur résiduelle chute rapidement après cinq à huit ans, un voilier ou une vedette bien entretenue conserve une durée de vie structurelle de vingt à trente ans. Pour les montants élevés (souvent à partir de 50 000 € ou 75 000 €), les prêteurs maritimes accordent des amortissements longs de 12 à 15 ans, voire 20 ans sur les yachts, en prenant parfois une hypothèque maritime en garantie."
   - question: "Quels frais annexes annuels faut-il ajouter à la mensualité du crédit bateau ?"
     answer: "La mensualité bancaire ne couvre que l'acquisition. Selon la règle empirique des 10 %, l'entretien et l'exploitation annuels d'un bateau de plaisance représentent en moyenne 8 % à 12 % de sa valeur : anneau de port ou port à sec, assurance plaisance tous risques (obligatoire pour tout financement), carénage et antifouling, révision moteur, hivernage, carburant et taxe annuelle sur les engins maritimes à usage personnel en France (ex-DAFN dès 7 mètres ou 22 CV administratifs)."
+  - question: "Quel est l'impact d'un remboursement anticipé mensuel sur un prêt bateau ?"
+    answer: "Ajouter même 100 € à 150 € par mois directement en amortissement du capital réduit drastiquement les intérêts cumulés et raccourcit la durée de plusieurs années, particulièrement sur les crédits de 15 à 20 ans où la part d'intérêts domine les premières années."
+  - question: "Comment éviter le risque de valeur nette négative (solde supérieur à la cote du bateau) ?"
+    answer: "Un bateau neuf perd 15 % à 25 % de sa valeur dès la première année et environ 30 % en trois ans. Notre indicateur d'équité à 3 ans compare votre capital restant dû à la valeur résiduelle estimée : visez au moins 20 % d'apport et une durée de 10 à 12 ans maximum."
+  - question: "Une expertise maritime est-elle obligatoire pour obtenir un crédit bateau d'occasion ?"
+    answer: "Oui, la majorité des banques et assureurs exigent une expertise à sec indépendante (600 € à 1 500 €) pour les navires d'occasion. Le montant finançable est plafonné à la valeur vénale estimée par l'expert, et non au prix demandé par le vendeur."
 ---
 
 Financer un voilier, une vedette habitable ou un semi-rigide diffère nettement d'un crédit automobile classique. Entre des montants d'acquisition élevés, des durées d'amortissement qui s'étendent couramment de **5 à 20 ans**, des régimes fiscaux distincts entre tarifs hors taxe et prix TTC (en Europe comme au Canada), et des frais portuaires récurrents, la structure de l'emprunt conditionne directement le coût réel de la plaisance. Maîtriser le lien entre apport personnel, taux nominal et durée d'amortissement permet d'arbitrer lucidement entre confort de trésorerie mensuel et total des intérêts versés.
@@ -85,3 +91,7 @@ Allonger le crédit de $10$ à $20$ ans réduit la mensualité de $189,01\text{ 
 3. **Anticiper la décote initiale** : un bateau neuf perd $15\text{ \%}$ à $25\text{ \%}$ de sa valeur dès la première année. Un emprunt sur $15$ à $20$ ans avec moins de $15\text{ \%}$ d'apport crée un risque de solde bancaire supérieur à la valeur de revente du navire.
 4. **Prévoir l'expertise maritime sur l'occasion** : les prêteurs et assureurs exigent quasi systématiquement une expertise à sec ($600\text{ €}$ à $1\,500\text{ €}$) contrôlant l'absence d'osmose, l'état du moteur et la valeur vénale réelle.
 5. **Provisionner la règle des 10 % annuels** : ajoutez environ $10\text{ \%}$ par an de la valeur du bateau pour couvrir place de port, assurance plaisance, carénage, entretien mécanique et taxe annuelle de navigation.
+
+## Calculatrices de Crédit et Budget Complémentaires
+
+Comparez votre projet nautique avec notre [Calculatrice de Prêt Auto](/fr/calculatrices/calculatrice-pret-auto), [Calculatrice de Prêt Camping-Car](/fr/calculatrices/calculatrice-de-pret-camping-car), [Calculatrice de Prêt Moto](/fr/calculatrices/calculatrice-de-pret-moto), [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret), [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement), [Calculateur de TAEG](/fr/calculatrices/calculateur-taeg) et [Calculateur de Budget Mensuel](/fr/calculatrices/calculateur-budget).

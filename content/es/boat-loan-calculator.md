@@ -1,8 +1,8 @@
 ---
 title: "Calculadora de Préstamo para Barcos"
-metaTitle: "Calculadora de Préstamo para Barcos | Cuotas e Intereses"
-description: "Calcula la cuota mensual de tu préstamo para barco o yate, el interés total acumulado, el cuadro de amortización y el coste real de propiedad náutica."
-metaDescription: "Calcula la cuota mensual de tu préstamo para barco o yate, los intereses totales y el cuadro de amortización según enganche, TAE, plazo y gastos."
+metaTitle: "Calculadora Préstamo Barco (2026) — Cuota y TAE"
+description: "Calcula la cuota mensual de tu préstamo para barco o yate, ahorro por pagos extra, comparativa de 5 a 20 años, cuadro de amortización y coste anual náutico."
+metaDescription: "Calculadora gratuita de préstamo para barcos y yates 2026: cuota mensual, amortización anticipada, comparativa de 5 a 20 años y coste anual náutico."
 metaKeywords: "calculadora de préstamo para barcos, financiación náutica, préstamo para yate, cuota mensual barco, cuadro de amortización náutico, tasa TAE barco"
 faqs:
   - question: "¿Qué pago inicial o enganche mínimo exigen los bancos para financiar un barco?"
@@ -15,6 +15,12 @@ faqs:
     answer: "El peritaje naval o inspección técnica independiente es casi siempre obligatorio en embarcaciones de segunda mano, especialmente si superan los 7 metros de eslora o cinco años de antigüedad. El banco calcula el capital financiable sobre el valor tasado en dicho informe, no sobre el precio pedido por el vendedor."
   - question: "¿Qué gastos anuales adicionales debo presupuestar aparte de la cuota mensual del préstamo?"
     answer: "Como referencia práctica en el sector náutico, además de la cuota bancaria conviene reservar en torno al 10 % del valor de la embarcación cada año para mantenimiento y reparaciones, entre el 1,5 % y el 2 % para el seguro marítimo obligatorio, las tarifas de amarre o marina seca según eslora y el combustible."
+  - question: "¿Cómo reduce el coste total realizar amortizaciones mensuales extraordinarias?"
+    answer: "Aportar un pago extra mensual directo al capital —por ejemplo 100 € o 150 € adicionales— puede recortar entre 3 y 5 años de un préstamo náutico a 15 años y ahorrar miles de euros en intereses acumulados."
+  - question: "¿Debo introducir IVA en el campo de impuestos si el precio ya es final?"
+    answer: "Si compras un barco con IVA incluido o entre particulares, deja el impuesto en 0 % (valor por defecto en euros) para evitar duplicarlo. Introduce el IVA o impuesto de matriculación solo si partes de un precio neto de astillero."
+  - question: "¿Cómo funciona el análisis de patrimonio negativo en el Año 3?"
+    answer: "Las embarcaciones suelen depreciarse cerca de un 30 % durante los primeros tres años. La calculadora compara ese valor residual estimado con tu saldo pendiente en el mes 36 para avisarte si corres riesgo de deber más de lo que vale el barco."
 ---
 
 Financiar una embarcación de recreo —desde una lancha deportiva hasta un velero o yate— responde a criterios bancarios distintos a los de un automóvil o una vivienda. Al tratarse de un activo discrecional sometido al desgaste marino y a depreciación rápida, los préstamos náuticos combinan plazos prolongados de hasta veinte años con mayores exigencias de enganche, tasación e historial crediticio.
@@ -85,3 +91,7 @@ Si pactas 70.000 € por una embarcación usada y el perito naval la tasa en 58.
 
 ### 3. Firmar sin Comparar la Financiera del Distribuidor
 Las náuticas suelen sumar márgenes de intermediación sobre el tipo bancario base. Obtén una preaprobación en tu banco o cooperativa antes de negociar y revisa las comisiones por amortización anticipada.
+
+## Calculadoras de Préstamos y Financiación Relacionadas
+
+Compara tu financiación náutica con nuestra [Calculadora de Préstamo de Auto](/es/calculadoras/calculadora-prestamo-auto), [Calculadora de Préstamo para Casas Rodantes](/es/calculadoras/calculadora-de-prestamos-para-casas-rodantes), [Calculadora de Préstamo de Motos](/es/calculadoras/calculadora-de-prestamos-de-motos), [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos), [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion), [Calculadora TAE](/es/calculadoras/calculadora-tae) y [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto).

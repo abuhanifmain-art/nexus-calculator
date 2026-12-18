@@ -1,27 +1,33 @@
 ---
 title: "Bootskredit-Rechner"
-metaTitle: "Bootskredit-Rechner: Rate, Zinsen & Finanzierung planen"
-description: "Berechnen Sie monatliche Kreditraten, Gesamtzinsen und Finanzierungskosten für Motorboote, Segelboote und Yachten inklusive Anzahlung, Laufzeit und Umsatzsteuer."
-metaDescription: "Kostenloser Bootskredit-Rechner: Ermitteln Sie Monatsrate, Zinskosten und Gesamtaufwand für Boot oder Yacht nach Kaufpreis, Anzahlung und Laufzeit."
-metaKeywords: "bootskredit rechner, bootsfinanzierung berechnen, yachtfinanzierung, bootskredit zinsen, ratenrechner boot, annuitätendarlehen boot, schiffshypothek"
+metaTitle: "Bootskredit-Rechner (2026) — Rate & Tilgungsplan"
+description: "Berechnen Sie Monatsrate, Sondertilgung, Tilgungsplan, 5–20 Jahre Vergleich und laufende Unterhaltskosten für Motorboote, Segelboote und Yachten in Euro oder CHF."
+metaDescription: "Kostenloser Bootskredit-Rechner 2026 in Euro & CHF: Monatsrate, Sondertilgung, Tilgungsplan, 5–20 Jahre Vergleich und laufende Boots-Unterhaltskosten."
+metaKeywords: "bootskredit rechner, bootsfinanzierung berechnen, yachtfinanzierung, bootskredit zinsen, tilgungsplan boot, annuitätendarlehen boot, schiffshypothek"
 faqs:
   - question: "Was unterscheidet eine klassische Bootsfinanzierung von einer Schiffshypothek?"
     answer: "Kleinere bis mittlere Motor- und Segelboote bis etwa 50.000 bis 100.000 € werden im DACH-Raum meist über einen unbesicherten Ratenkredit oder eine Sicherungsübereignung finanziert. Bei größeren Yachten fordern spezialisierte Yachtbanken häufig die Eintragung einer Schiffshypothek im deutschen Seeschiffs- oder Binnenschiffsregister (bzw. im österreichischen Seeschiffsregister oder Schweizer Schiffsregister), was zusätzliche Notar- und Registergebühren auslöst."
   - question: "Welchen Steuersatz muss ich im Feld für Kauf- bzw. Umsatzsteuer im DACH-Raum eintragen?"
-    answer: "Wenn Ihnen ein Händler einen Bruttokaufpreis inklusive Mehrwertsteuer nennt oder Sie von privat kaufen, tragen Sie 0 % ein, damit die Steuer nicht doppelt aufgeschlagen wird. Liegt hingegen ein Nettopreis vor – etwa bei Neubooten ab Werft oder bei der Einfuhr aus einem Nicht-EU-Land –, setzen Sie den jeweiligen Regelsatz ein: 19 % in Deutschland, 20 % in Österreich oder 8,1 % in der Schweiz."
+    answer: "In der Euro-Ansicht startet unser Rechner standardmäßig mit 0 %, da Händler- und Privatangebote meist Bruttopreise inklusive EU-Mehrwertsteuer ausweisen. Liegt ein Nettopreis ab Werft oder ein Nicht-EU-Import vor, tragen Sie den jeweiligen Regelsatz ein: 19 % in Deutschland, 20 % in Österreich oder 8,1 % in der Schweiz."
   - question: "Wie hoch sollte die Anzahlung bei einem Bootskredit idealerweise sein?"
     answer: "Spezialisierte Bootsfinanzierer verlangen in der Regel mindestens 10 bis 20 % Eigenkapital, für Top-Konditionen meist 20 bis 30 %. Eine solide Anzahlung senkt nicht nur die Zinskosten über die Laufzeit, sondern verhindert auch eine Unterdeckung, falls der Marktwert des Bootes in den ersten Jahren schneller sinkt als die Restschuld."
   - question: "Welche laufenden Nebenkosten für ein Boot deckt die Kreditrate nicht ab?"
     answer: "Die monatliche Annuität umfasst ausschließlich Zins und Tilgung. Hinzu kommen Sommerliegeplatz und Winterlager, Haftpflicht- und Kaskoversicherung, jährliche Wartung (Motorservice, Antifouling, Einwintern) sowie Kraftstoff. Als erfahrene Faustregel im Wassersport gelten jährliche Unterhaltskosten von rund 8 bis 12 % des Bootswerts."
   - question: "Warum sind die Zinsen für Bootskredite oft höher als bei Autokrediten?"
     answer: "Banken stufen Freizeitboote und Yachten als Luxusgüter mit geringerer Marktliquidität und schwerer kalkulierbarem Wiederverkaufswert ein. Zudem führen lange Laufzeiten von 10 bis 15 Jahren zu einem höheren Zinsänderungs- und Ausfallrisiko, weshalb die Sollzinssätze typischerweise 1 bis 2,5 Prozentpunkte über klassischen Kfz-Finanzierungen liegen."
+  - question: "Was bringt eine monatliche Sondertilgung bei langen Bootskrediten?"
+    answer: "Schon 100 € bis 150 € monatliche Sondertilgung verkürzen einen 15-Jahres-Bootskredit oft um 3 bis 4,5 Jahre und sparen mehrere tausend Euro Zinsen, da jeder zusätzlich getilgte Euro sofort den Zinseszins-Effekt bremst."
+  - question: "Wann droht bei einer Bootsfinanzierung eine Unterdeckung (negatives Eigenkapital)?"
+    answer: "Neuboote verlieren in den ersten drei Jahren häufig rund 25 bis 30 % an Marktwert. Bei nur 10 % Anzahlung und 15 bis 20 Jahren Laufzeit sinkt die Restschuld anfangs langsamer als der Bootswert. Unser Jahr-3-Check warnt Sie automatisch vor einer möglichen Deckungslücke."
+  - question: "Sollte ich Gutachten- und Registergebühren mitfinanzieren oder bar zahlen?"
+    answer: "Zahlen Sie Kaufnebenkosten (Bootsgutachten 600–1.500 €, Register- und Notargebühren) idealerweise direkt aus Eigenkapital statt über 15 Jahre zu verzinsen. Im Rechner können Sie per Klick zwischen Mitfinanzierung und Direktzahlung umschalten."
 ---
 
 ## Boots- und Yachtfinanzierung realistisch durchkalkulieren
 
 Ob wendiges Sportboot für den Bodensee, familientauglicher Daycruiser für die Ostsee oder hochseetaugliche Segelyacht im Mittelmeer: Die Anschaffung eines eigenen Wasserfahrzeugs bindet erhebliches Kapital. Anders als bei vielen Pkw-Finanzierungen erstrecken sich **Bootskredite** im DACH-Raum häufig über **5 bis 15 Jahre**, bei höherwertigen Yachten teilweise sogar bis zu **20 Jahre**. Durch diese langen Laufzeiten reagiert die gesamte Zinsbelastung äußerst empfindlich auf Sollzinssatz, Eigenkapitalquote und Tilgungsdauer.
 
-Unser **Bootskredit-Rechner** bildet ein klassisches **Annuitätendarlehen** mit gleichbleibenden monatlichen Raten ab. Anhand von **Kaufpreis**, **Anzahlung**, optionaler **Umsatz- bzw. Kaufsteuer**, **jährlichem Sollzinssatz** und **Laufzeit in Monaten** ermittelt das Werkzeug sofort die monatliche Rate, die Summe aller anfallenden Zinsen sowie den gesamten Kauf- und Finanzierungsaufwand. Da die zugrunde liegende Finanzmathematik währungsunabhängig arbeitet, gelten alle Ergebnisse gleichermaßen für Beträge in Euro (`€`), Schweizer Franken (`CHF`) oder US-Dollar (`USD`) – selbst wenn die Eingabemaske ein neutrales Währungssymbol anzeigt.
+Unser **Bootskredit-Rechner** bildet ein klassisches **Annuitätendarlehen** samt **Sondertilgungen**, **Tilgungsplan**, **Laufzeitenvergleich (5–20 Jahre)**, **Jahr-3-Unterdeckungsprüfung** und **laufenden Unterhaltskosten** direkt in Euro (`€`), Schweizer Franken (`CHF`) oder US-Dollar (`$`) ab.
 
 ## Die exakte Annuitätenformel für den Bootskredit
 
@@ -83,3 +89,7 @@ Der Vergleich verdeutlicht die enorme Zinswirkung langer Laufzeiten: Eine Streck
 - **Laufende Unterhaltskosten realistisch einplanen:** Kalkulieren Sie neben der Kreditrate ein festes Jahresbudget für Liegeplatz (1.500 bis 6.000 €), Winterlager, Kasko- und Haftpflichtversicherung (häufig Pflichtauflage der finanzierenden Bank), Motorservice sowie Antifouling ein. Wer seine gesamte freie Liquidität in die Monatsrate steckt, gerät bei unvorhergesehenen Reparaturen rasch in finanzielle Engpässe.
 - **Sachverständigengutachten und Beleihungsgrenze beachten:** Bei gebrauchten Yachten verlangen Kreditinstitute regelmäßig ein unabhängiges Bootsgutachten. Liegt der geschätzte Marktwert unter dem Kaufpreis, begrenzt die Bank das Darlehen am Gutachtenwert; die Lücke muss vollständig aus Eigenkapital geschlossen werden.
 - **Effektivzins, Zinsbindung und Sondertilgung vergleichen:** Vergleichen Sie Finanzierungsangebote immer anhand des **effektiven Jahreszinses** nach Preisangabenverordnung (PAngV) und achten Sie auf eine durchgehende Zinsbindung ohne versteckte Bearbeitungsgebühren. Vereinbarte kostenlose Sondertilgungen oder eine gesetzlich begrenzte Vorfälligkeitsentschädigung von maximal 1 % der Restschuld (bei deutschen Verbraucherdarlehen über zwölf Monate Restlaufzeit) verschaffen wertvolle Flexibilität bei einem vorzeitigen Bootsverkauf.
+
+## Verwandte Kredit- & Finanzierungsrechner
+
+Vergleichen Sie Ihre Bootsfinanzierung mit unserem [Autokreditrechner](/de/rechner/autokreditrechner), [Wohnmobil-Kreditrechner](/de/rechner/wohnmobil-kreditrechner), [Motorrad-Kreditrechner](/de/rechner/motorrad-kreditrechner), [Kreditrechner](/de/rechner/kreditrechner), [Tilgungsrechner](/de/rechner/tilgungsrechner), [Effektivzins-Rechner](/de/rechner/effektivzins-rechner) und [Budgetrechner](/de/rechner/budgetrechner).

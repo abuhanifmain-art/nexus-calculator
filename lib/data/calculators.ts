@@ -2824,24 +2824,21 @@ If your DTI is higher than you'd like, you have two primary levers to improve it
     },
     title: "Boat Loan Calculator",
     category: "Financial",
-    description: "Calculate your monthly payments and total interest for a boat or yacht loan.",
+    description: "Calculate monthly boat loan payments, extra-payment payoff savings, 5–20 year term comparisons, amortization schedules, and true marine ownership costs.",
     meta: {
-      title: "Boat Loan Calculator | Estimate Marine Financing",
-      description: "Free online Boat Loan Calculator. Estimate your monthly marine financing payments, total interest, and payoff schedule.",
-      keywords: "boat loan calculator, marine financing calculator, yacht loan calculator",
-      lastUpdated: "2025-06-01"
+      title: "Boat Loan Calculator (2026) — Payment & True Cost",
+      description: "Free 2026 boat loan calculator with amortization schedule, extra-payment savings, 5–20 year term comparison, trade-in tax credit, and true ownership costs.",
+      keywords: "boat loan calculator, marine financing calculator, yacht loan calculator, boat amortization schedule, boat payment calculator",
+      lastUpdated: "2026-12-18"
     },
-    fields: [],
-    logicModule: "financial",
-    seoContent: `
-## How to Use the Boat Loan Calculator
-
-Buying a boat is an exciting milestone, but understanding the financing is crucial before you set sail. This Boat Loan Calculator helps you estimate your monthly payments, total interest, and the overall cost of your marine loan.
-
-### Understanding Boat Financing
-
-Boat loans are similar to auto loans but often have longer terms and different interest rate structures. 
-    `
+    fields: [
+      { id: "boatPrice", label: "Boat Purchase Price", type: "currency", defaultValue: 50000, min: 0, max: 10000000 },
+      { id: "downPayment", label: "Cash Down Payment", type: "currency", defaultValue: 10000, min: 0, max: 5000000 },
+      { id: "interestRatePct", label: "Interest Rate (APR %)", type: "percent", defaultValue: 6.99, min: 0, max: 40 },
+      { id: "termMonths", label: "Loan Term (Months)", type: "number", defaultValue: 180, min: 6, max: 360 },
+      { id: "salesTaxPct", label: "Sales Tax / VAT (%)", type: "percent", defaultValue: 7, min: 0, max: 35 }
+    ],
+    logicModule: "financial"
   },
   {
     slug: "rental-property-calculator",
