@@ -2994,37 +2994,34 @@ Saving a significant amount of money takes time and discipline. Consider setting
     },
     title: "Future Value Calculator",
     category: "Financial",
-    description: "Calculate the future value of an investment or present value based on a constant interest rate.",
+    description: "Calculate the future value (FV) of a lump sum and periodic annuity with annual to continuous compounding, inflation-adjusted real purchasing power, and a reverse goal solver.",
     meta: {
-      title: "Future Value Calculator | Investment Growth Projection",
-      description: "Free online Future Value Calculator. Determine the future value of a single sum or periodic deposits with compound interest. Ideal for retirement and savings analysis.",
-      keywords: "future value calculator, compound interest, investment growth, fv calculator, savings calculator",
-      lastUpdated: "2025-06-01"
+      title: "Future Value Calculator (FV) & Annuity (2026)",
+      description: "Free Future Value (FV) calculator for lump sums & annuities. Compare annual to continuous compounding, inflation-adjusted real FV, and goal solver instantly.",
+      keywords: "future value calculator, fv calculator, future value of an annuity calculator, future value of a lump sum, compound interest, continuous compounding, real future value",
+      lastUpdated: "2026-12-18"
     },
-    fields: [],
-    logicModule: "financial",
-    seoContent: `
-## How to Use the Future Value Calculator
-
-The Future Value (FV) Calculator helps you determine the worth of an investment or an asset at a specific date in the future based on the assumed rate of growth. This is a fundamental concept in finance, especially for retirement planning and wealth accumulation.
-
-### Understanding the Key Variables
-
-*   **Present Value (PV):** The current worth of your investment. It's the starting balance or the initial amount of cash you have right now.
-*   **Periodic Contributions (PMT):** The amount of money you add to your investment at regular intervals (e.g., monthly deposits into a savings account).
-*   **Interest Rate (R):** The expected annual return or interest rate on your investment. 
-*   **Number of Periods (N):** The total time your money will be invested, usually expressed in years.
-*   **Compounding Frequency:** How often the interest is applied to the balance. The more frequent the compounding (e.g., daily vs. annually), the more your money will grow.
-
-### The Power of Compound Interest
-
-Future value calculations deeply rely on compound interest—the process where you earn interest not only on your initial investment but also on the accumulated interest from previous periods. This "interest on interest" effect can cause your wealth to grow exponentially over long periods.
-
-Use our calculator to test different scenarios:
-*   See how adding an extra $100 a month affects your retirement stash.
-*   Compare the growth difference between a 5% vs. an 8% annual return.
-*   Visualize how starting to invest 5 years earlier dramatically changes your final balance.
-    `
+    fields: [
+      { id: "presentValue", label: "Present Value (Starting Amount)", type: "currency", defaultValue: 10000, min: 0 },
+      { id: "periodicDeposit", label: "Periodic Deposit (PMT)", type: "currency", defaultValue: 500, min: 0 },
+      { id: "annualRatePct", label: "Nominal Annual Rate (%)", type: "percent", defaultValue: 7, min: -50, max: 100, step: 0.1 },
+      { id: "years", label: "Time Horizon (Years)", type: "years", defaultValue: 20, min: 0.1, max: 100, step: 0.5 },
+      {
+        id: "compoundingFrequency",
+        label: "Compounding Frequency",
+        type: "select",
+        defaultValue: "monthly",
+        options: [
+          { label: "Monthly (12x/yr)", value: "monthly" },
+          { label: "Annually (1x/yr)", value: "annually" },
+          { label: "Semi-Annually (2x/yr)", value: "semiannually" },
+          { label: "Quarterly (4x/yr)", value: "quarterly" },
+          { label: "Daily (365x/yr)", value: "daily" },
+          { label: "Continuous (e^rt)", value: "continuous" }
+        ]
+      }
+    ],
+    logicModule: "financial"
   },
   {
     slug: "mortgage-amortization-calculator",

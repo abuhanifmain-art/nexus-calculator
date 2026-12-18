@@ -1,9 +1,9 @@
 ---
 title: "Calculateur de Valeur Future"
-metaTitle: "Calculateur de Valeur Future (VF) et Intérêts Composés"
-description: "Calculez la valeur future (VF) d'un capital initial et de versements périodiques en ajustant la fréquence de capitalisation, le taux nominal et la durée."
-metaDescription: "Calculez la valeur future (VF) de vos placements avec versements en début ou fin de période, fréquence de capitalisation au choix et taux effectif."
-metaKeywords: "calculateur valeur future, formule valeur future, intérêts composés, annuité ordinaire, terme à échoir, fréquence de capitalisation, taux effectif annuel, valeur capitalisée"
+metaTitle: "Calculateur de Valeur Future (VF) & Rente (2026)"
+description: "Calculez la valeur future (VF) d'un capital initial et de versements périodiques avec capitalisation jusqu'à continue, taux effectif, valeur réelle et solveur d'objectif."
+metaDescription: "Calculez la valeur future (VF) d'un capital et de versements périodiques : capitalisation continue, taux effectif, valeur réelle et objectif patrimonial."
+metaKeywords: "calculateur valeur future, formule valeur future, intérêts composés, annuité ordinaire, terme à échoir, capitalisation continue, taux effectif annuel, valeur capitalisée"
 faqs:
   - question: "Quelle est la différence entre un versement en début de période et un versement en fin de période ?"
     answer: "Lorsque vos versements périodiques ont lieu en début de période (annuité à terme à échoir), chaque dépôt commence immédiatement à produire des intérêts dès le premier jour du mois ou de l'année, ce qui multiplie la part des versements par (1 + i_p). En fin de période (annuité ordinaire ou à terme échu), le dépôt ne capitalise qu'à partir de la période suivante. Sur 15 ans à 6 % mensuel avec 350 € par mois, verser en début de mois procure 508,93 € d'intérêts supplémentaires."
@@ -13,8 +13,14 @@ faqs:
     answer: "La Valeur Future (VF) projette un capital ou une série de dépôts vers l'avant dans le temps par capitalisation, en multipliant par (1 + i_p)^N. La Valeur Actuelle (VA) effectue l'opération symétrique d'actualisation : elle ramène un montant futur à sa valeur équivalente aujourd'hui en le divisant par (1 + i_p)^N, afin de comparer des flux financiers reçus à des dates différentes."
   - question: "Quel est l'écart réel entre une capitalisation annuelle, trimestrielle, mensuelle et quotidienne ?"
     answer: "Plus la capitalisation est fréquente, plus les intérêts nouvellement créés produisent eux-mêmes des intérêts rapidement. Pour un dépôt unique de 10 000 € placé à 6 % nominal pendant 20 ans, la valeur future atteint 32 071,35 € en composition annuelle, 32 906,63 € en trimestrielle, 33 102,04 € en mensuelle et 33 197,90 € en quotidienne — très proche de la limite théorique de capitalisation continue (10 000 × e^(1,2) = 33 201,17 €)."
+  - question: "Comment déterminer le versement mensuel ou le capital de départ nécessaire pour atteindre un objectif ?"
+    answer: "Ouvrez l'onglet Calculateur d'Objectif Inversé dans l'outil et indiquez le capital cible souhaité (par exemple 300 000 € ou 500 000 $ CA). Le solveur calcule automatiquement le dépôt mensuel exact requis avec votre capital actuel, ou le capital unique à investir dès aujourd'hui."
+  - question: "Pourquoi activer l'indexation annuelle des versements dans une simulation long terme ?"
+    answer: "Augmenter automatiquement vos dépôts de 2 % à 3 % chaque année (en phase avec l'inflation ou l'évolution salariale) préserve votre effort d'épargne réel et accélère nettement la capitalisation sur un horizon de 20 à 30 ans."
+  - question: "Le calculateur gère-t-il des durées fractionnaires comme 7,5 ans ou 12,5 ans ?"
+    answer: "Oui. Contrairement aux simulateurs simplifiés qui tronquent les années partielles, notre moteur actuariel capitalise exactement chaque période entière puis applique la fraction exacte d'intérêt composé sur la dernière tranche jusqu'à la date d'échéance."
   - question: "Comment intégrer l'inflation et la fiscalité dans le calcul de la valeur future ?"
-    answer: "Deux approches complémentaires permettent d'éviter l'illusion monétaire : saisir un taux net de frais et d'impôts locaux (PFU de 30 % en France, précompte mobilier en Belgique, impôt sur les revenus mobiliers en Suisse ou fiscalité hors CELI/REER au Canada) puis diviser la valeur future nominale par (1 + inflation)^t, ou bien entrer directement un rendement réel net corrigé de l'inflation selon la relation de Fisher."
+    answer: "Utilisez le panneau Inflation, Indexation & Fiscalité intégré à l'outil pour déduire simultanément l'impôt sur les plus-values (PFU de 30 % en France, précompte mobilier en Belgique ou fiscalité hors CELI/REER au Canada) et lire votre valeur future réelle en pouvoir d'achat d'aujourd'hui."
 ---
 
 En mathématiques financières, la **valeur future ($VF$)** évalue le montant qu'un capital de départ — complété ou non par des dépôts réguliers — atteindra à une date donnée grâce aux **intérêts composés**. Que vous analysiez un plan d'épargne programmé (PEA, assurance-vie, CELI, REER, épargne-pension ou dépôt à terme) ou une réserve de trésorerie, ce calculateur dissocie précisément **capital versé** et **intérêts cumulés** en paramétrant indépendamment la fréquence des dépôts, la cadence de capitalisation et le moment du versement.
@@ -76,3 +82,11 @@ Passer d'une capitalisation annuelle à mensuelle crée **$5\,157{,}40\text{ €
 * **Ajuster la valeur future à l'inflation** : Sur vingt ans, l'érosion monétaire modifie fortement le pouvoir d'achat. Sous $2{,}0\,\%$ d'inflation annuelle, divisez $221\,367\text{ €}$ par $(1{,}02)^{20} \approx 1{,}4859$ pour lire sa valeur réelle en euros d'aujourd'hui (environ **$148\,974\text{ €}$**).
 * **Caler le moment du dépôt sur la date réelle du virement** : Un prélèvement programmé en tout début de mois juste après réception du salaire suit la mécanique d'une **annuité de début de période** ; négliger ce réglage sous-estime la capitalisation sur les horizons supérieurs à $15\text{ ans}$.
 * **Intégrer frais courants, fiscalité et volatilité** : L'équation suppose un rendement constant $r$. Pour les actifs boursiers ou immobiliers, saisissez un taux net de frais de gestion et d'impôts locaux (PFU, précompte mobilier, fiscalité hors CELI/REER) et testez plusieurs scénarios.
+
+## Calculatrices Financières Associées
+
+* [Calculateur de Valeur Actuelle](/fr/calculatrices/calculateur-valeur-actuelle) — Actualisez des flux financiers futurs pour déterminer leur valeur équivalente aujourd'hui.
+* [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes) — Simulez la capitalisation d'un capital et comparez différentes cadences d'épargne.
+* [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement) — Modélisez vos portefeuilles ETF, frais de gestion, fiscalité et règle des 4 %.
+* [Calculateur de Rente](/fr/calculatrices/calculateur-rente) — Planifiez la constitution et le versement d'une rente pour la retraite.
+* [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation) — Évaluez l'érosion du pouvoir d'achat sur plusieurs décennies.

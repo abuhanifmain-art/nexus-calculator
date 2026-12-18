@@ -1,18 +1,24 @@
 ---
 title: "Calculadora de Valor Futuro"
-metaTitle: "Calculadora de Valor Futuro | Interés Compuesto y Aportes"
-description: "Calcula el valor futuro de tus inversiones combinando capital inicial, aportaciones periódicas, frecuencia de capitalización y modalidad vencida o anticipada."
-metaDescription: "Calcula el valor futuro de tu inversión con capital inicial y aportes periódicos. Proyecta el interés compuesto, la TAE y el poder adquisitivo real."
-metaKeywords: "calculadora de valor futuro, fórmula valor futuro, interés compuesto, aportaciones periódicas, renta vencida y anticipada, TAE, planificación jubilación"
+metaTitle: "Calculadora de Valor Futuro y Anualidades (2026)"
+description: "Calcula el valor futuro (VF) de un capital único y aportes periódicos con capitalización anual hasta continua, TAE, poder adquisitivo real y calculador de meta."
+metaDescription: "Calcula el valor futuro (VF) de un capital único o aportes periódicos con capitalización hasta continua, TAE, poder adquisitivo real y calculador de meta."
+metaKeywords: "calculadora de valor futuro, fórmula valor futuro, valor futuro de una anualidad, interés compuesto, capitalización continua, TAE, poder adquisitivo real, planificación jubilación"
 faqs:
   - question: "¿Qué diferencia existe entre realizar los aportes al inicio del período o al final?"
     answer: "Cuando depositas al inicio de cada período (renta anticipada o prepagable), cada aportación comienza a devengar intereses desde el primer día del mes o año, obteniendo exactamente un período adicional de capitalización respecto a la modalidad vencida (al final del período). En plazos largos, esta simple disciplina incrementa el capital final sin invertir dinero extra."
   - question: "¿Cómo afecta la frecuencia de capitalización al valor futuro y a la TAE?"
-    answer: "Cuanto mayor sea la frecuencia con que los intereses generados se incorporan al capital (diaria o mensual frente a anual), mayor será la Tasa Anual Equivalente (TAE) para un mismo tipo nominal. Por ejemplo, un 7,20 % nominal capitalizado mensualmente equivale a una TAE del 7,44 %, acelerando el crecimiento compuesto del saldo."
+    answer: "Cuanto mayor sea la frecuencia con que los intereses generados se incorporan al capital (diaria, mensual o continua frente a anual), mayor será la Tasa Anual Equivalente (TAE) para un mismo tipo nominal. Por ejemplo, un 7,20 % nominal capitalizado mensualmente equivale a una TAE del 7,44 %, acelerando el crecimiento compuesto del saldo."
   - question: "¿Por qué conviene calcular tanto el valor futuro nominal como el valor futuro real?"
     answer: "El valor futuro nominal indica la cantidad exacta de euros o dólares que aparecerá en tu cuenta al vencimiento, pero ignora la pérdida de poder adquisitivo provocada por la inflación. Descontar la inflación anual esperada revela a cuánto equivale realmente ese patrimonio en moneda de hoy."
   - question: "¿Cómo gestiona la calculadora una frecuencia de aportes distinta a la de capitalización?"
-    answer: "Primero convierte la tasa nominal anual y su frecuencia de capitalización en una tasa efectiva equivalente ajustada al calendario exacto de tus depósitos. De este modo puedes combinar, por ejemplo, aportaciones mensuales con productos bancarios que liquidan intereses trimestral o anualmente sin introducir errores de cálculo."
+    answer: "Primero convierte la tasa nominal anual y su frecuencia de capitalización en una tasa efectiva equivalente ajustada al calendario exacto de tus depósitos. De este modo puedes combinar, por ejemplo, aportaciones mensuales con productos bancarios que liquidan intereses trimestral, anual o continuamente sin introducir errores de cálculo."
+  - question: "¿Cómo calculo cuánto ahorrar al mes para alcanzar un valor futuro objetivo?"
+    answer: "Abre la pestaña Calculador de Meta Inversa dentro de la herramienta e introduce el capital objetivo que deseas lograr (por ejemplo, 250.000 € o 500.000 €). El motor calcula al instante la aportación periódica exacta (PMT) o el capital inicial único (VP) necesarios con tu tasa y plazo actuales."
+  - question: "¿Qué diferencia hay entre capitalización diaria y capitalización continua (e^rt)?"
+    answer: "La capitalización continua representa el límite teórico de reinversión instantánea de intereses con una TAE igual a e^r − 1. En la práctica, el salto de capitalización anual a mensual genera miles de euros adicionales a 20 años, mientras que la brecha entre diaria y continua es mínima."
+  - question: "¿Qué es el incremento anual de aportes y por qué protege tu plan de ahorro?"
+    answer: "Incrementar automáticamente tus aportaciones periódicas entre un 2 % y un 3 % cada año compensa la inflación salarial y de precios, evitando que tu esfuerzo real de ahorro se reduzca con el paso de las décadas."
   - question: "¿Qué tasa de rendimiento es prudente utilizar para proyectar la jubilación a 20 o 30 años?"
     answer: "Para carteras diversificadas de renta variable global suele emplearse un rango conservador del 6 % al 8 % nominal anual (o entre un 4 % y un 5,5 % en términos reales, una vez descontada la inflación). En perfiles conservadores con alto peso en renta fija o depósitos, conviene proyectar rendimientos nominales del 2,5 % al 4 %."
 ---
@@ -86,3 +92,11 @@ El salto exponencial domina la segunda mitad del recorrido: entre el año 20 y e
 * **Omitir el peaje fiscal durante la acumulación:** Los productos que tributan cada año por intereses o dividendos compuestos crecen más despacio que los vehículos de acumulación con diferimiento fiscal hasta el reembolso.
 * **Confundir media aritmética con tasa geométrica:** En mercados bursátiles volátiles, una caída del 50 % exige una subida del 100 % para recuperarse. Ese arrastre por volatilidad provoca que la tasa compuesta real sea inferior al promedio aritmético anual.
 * **Guiarse solo por el valor nominal:** Ignorar la inflación en metas a dos o tres décadas distorsiona la capacidad de consumo futura; al 2,50 % anual, los precios se duplican en menos de 29 años.
+
+## Calculadoras Financieras Relacionadas
+
+* [Calculadora de Valor Presente](/es/calculadoras/calculadora-valor-presente) — Descuenta flujos de efectivo futuros a dinero de hoy según tu tasa de descuento.
+* [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto) — Analiza el crecimiento compuesto de ahorros e inversiones con distintas frecuencias.
+* [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones) — Simula escenarios de carteras ETF, comisiones TER, impuestos y la regla del 4 %.
+* [Calculadora de Anualidad](/es/calculadoras/calculadora-anualidad) — Proyecta rentas periódicas vencidas y anticipadas para la jubilación.
+* [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion) — Mide el desgaste acumulado del poder adquisitivo a lo largo del tiempo.

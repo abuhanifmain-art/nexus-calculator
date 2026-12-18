@@ -1,18 +1,24 @@
 ---
 title: "Zukunftswert-Rechner"
-metaTitle: "Zukunftswert-Rechner | Zinseszins & Rendite berechnen"
-description: "Ermitteln Sie den exakten Zukunftswert (Endwert) von Einmalanlagen und laufenden Sparplänen unter Berücksichtigung von Zinseszins, Intervallen und Inflation."
-metaDescription: "Berechnen Sie den Zukunftswert Ihrer Kapitalanlagen inklusive Zinseszins, Sparraten und Inflation. Planen Sie Vermögensaufbau und Altersvorsorge präzise."
-metaKeywords: "zukunftswert rechner, endwert berechnen, zinseszinsrechner, kapitalendwert formel, rendite rechner, altersvorsorge planen, realwert inflation"
+metaTitle: "Zukunftswert-Rechner & Rentenendwert (2026)"
+description: "Ermitteln Sie den exakten Zukunftswert (Endwert) und Rentenendwert für Einmalanlagen und Sparpläne inkl. stetiger Verzinsung, Inflation, Steuer & Zielkapital-Solver."
+metaDescription: "Berechnen Sie Zukunftswert & Rentenendwert für Einmalanlagen und Sparpläne inkl. Zinseszins, stetiger Verzinsung, realer Kaufkraft & Zielkapital-Solver."
+metaKeywords: "zukunftswert rechner, rentenendwert berechnen, endwert berechnen, zinseszinsrechner, kapitalendwert formel, stetige verzinsung, realwert inflation, altersvorsorge planen"
 faqs:
   - question: "Was ist der Unterschied zwischen nachschüssiger und vorschüssiger Einzahlung?"
-    answer: "Bei einer vorschüssigen Sparrate erfolgt die Einzahlung jeweils zu Beginn der Zinsperiode (z. B. am Monatsanfang), sodass jede Rate eine volle Periode länger verzinst wird als bei der nachschüssigen Zahlung am Periodenende. Mathematisch erhöht sich der Rentenendwert dadurch um den Faktor (1 + r/m)."
-  - question: "Wie wirkt sich eine monatliche gegenüber einer jährlichen Verzinsung auf den Zukunftswert aus?"
-    answer: "Je häufiger Zinsen dem Kapital gutgeschrieben werden (unterjährige Verzinsung), desto früher erwirtschaften diese Zinsen selbst neue Erträge. Ein nominaler Jahreszins von 6,00 % ergibt bei monatlicher Zinsgutschrift einen effektiven Jahreszins von rund 6,17 %, was über Jahrzehnte einen spürbaren Mehrwert erzeugt."
+    answer: "Bei einer vorschüssigen Sparrate erfolgt die Einzahlung jeweils zu Beginn der Zinsperiode (z. B. am Monatsanfang), sodass jede Rate eine volle Periode länger verzinst wird als bei der nachschüssigen Zahlung am Periodenende. Mathematisch erhöht sich der Rentenendwert dadurch um den Faktor (1 + i_p)."
+  - question: "Wie wirkt sich eine monatliche gegenüber einer jährlichen oder stetigen Verzinsung auf den Zukunftswert aus?"
+    answer: "Je häufiger Zinsen dem Kapital gutgeschrieben werden (unterjährige Verzinsung), desto früher erwirtschaften diese Zinsen selbst neue Erträge. Ein nominaler Jahreszins von 6,00 % ergibt bei monatlicher Zinsgutschrift einen effektiven Jahreszins von rund 6,17 % und bei stetiger Verzinsung (e^r - 1) rund 6,18 %, was über Jahrzehnte einen spürbaren Mehrwert erzeugt."
+  - question: "Wie berechne ich den Rentenendwert für einen monatlichen ETF-Sparplan?"
+    answer: "Tragen Sie Ihr optionales Startkapital (PV), die monatliche Sparrate (PMT), das Sparintervall (Monatlich), den erwarteten Jahreszins und die Laufzeit ein. Der Rechner zerlegt den Endwert exakt in Einmalanlagen-Wachstum und Rentenendwert der Sparraten und zeigt zusätzlich den realen Kaufkraftwert nach Inflation an."
+  - question: "Wie finde ich heraus, welche Sparrate ich für ein festes Zielkapital brauche?"
+    answer: "Wechseln Sie im Rechner auf den Tab Zielkapital-Rückwärtsrechner und geben Sie Ihr Wunschendkapital ein (z. B. 250.000 € oder 500.000 CHF). Das Tool berechnet sofort die exakt benötigte Sparrate bei vorhandenem Startkapital sowie alternativ das erforderliche Einmal-Startkapital."
   - question: "Wie berücksichtige ich die Kapitalertragsteuer im DACH-Raum bei der Endwertberechnung?"
-    answer: "Bei ausschüttenden Anlagen oder jährlicher Besteuerung (wie der Vorabpauschale in Deutschland mit 26,375 % inkl. Solidaritätszuschlag, der KESt von 27,5 % in Österreich oder der Verrechnungssteuer auf Dividenden in der Schweiz) reduziert der Steuerabzug den jährlichen Zinseszinseffekt. Für eine realistische Netto-Simulation sollten Sie entweder den Zinssatz nach Steuern ansetzen oder den Steuerabzug bei Endfälligkeit vom Gewinn abziehen."
+    answer: "Tragen Sie im Bereich Inflation, Dynamik & Kapitalertragsteuer Ihren effektiven Steuersatz ein – etwa 26,375 % Abgeltungsteuer in Deutschland (bzw. 18,46 % bei Aktien-ETFs mit 30 % Teilfreistellung), 27,5 % KESt in Österreich oder 0 % auf private Kursgewinne in der Schweiz – um den realistischen Netto-Endwert nach Steuern zu prüfen."
   - question: "Warum weicht die reale Kaufkraft des Zukunftswerts vom nominalen Endbetrag ab?"
     answer: "Der nominale Zukunftswert zeigt den Kontostand in künftigen Euro oder Schweizer Franken. Da die Inflation das Preisniveau jährlich erhöht, sinkt die reale Kaufkraft. Bei 2,00 % Jahresinflation entspricht ein nominaler Endwert von 100.000,00 € in 20 Jahren einer heutigen Kaufkraft von rund 67.297,13 €."
+  - question: "Was bewirkt eine jährliche Sparraten-Dynamik von 2 % bis 3 %?"
+    answer: "Wer seine monatliche Sparrate jedes Jahr um 2 % bis 3 % anpasst, gleicht den schleichenden Kaufkraftverlust aus und verhindert, dass die reale Sparleistung im Zeitverlauf schrumpft. Unser Rechner berücksichtigt diese Dynamik direkt in der Jahresverlauf-Tabelle."
   - question: "Ab welchem Anlagehorizont übersteigt der Zinseszinsertrag das eingezahlte Eigenkapital?"
     answer: "Nach der sogenannten 72er-Regel verdoppelt sich eine Einmalanlage nach etwa 72 geteilt durch den jährlichen Prozentsatz (bei 6,00 % Rendite also nach rund 12 Jahren). Ab diesem Zeitpunkt besteht mehr als die Hälfte des Zukunftswerts aus erwirtschafteten Zins- und Zinseszinserträgen."
 ---
@@ -110,3 +116,11 @@ Während der Unterschied zwischen `3,00 %` und `7,00 %` Rendite nach einem Jahr 
 1. **Laufende Produktkosten (TER) vorab vom Zinssatz abziehen:** Wenn Sie am Aktienmarkt `7,00 %` Bruttorendite erwarten, Ihr aktiv gemanagter Fonds jedoch `1,50 %` jährliche Verwaltungsgebühren einbehält, dürfen Sie nur mit **5,50 %** Nettorendite vor Steuern kalkulieren. Über 30 Jahre reduziert eine Kostendifferenz von `1,50 %` das Endvermögen um rund ein Drittel.
 2. **Steuerstundungseffekt gezielt nutzen:** In Deutschland unterliegen Kapitalerträge oberhalb des Sparer-Pauschbetrags (`1.000,00 €` pro Person) der Abgeltungsteuer inklusive Solidaritätszuschlag (`26,375 %`), wobei Aktien-ETFs von `30 %` Teilfreistellung profitieren (`18,4625 %` effektive Steuer). In Österreich fällt `27,50 %` KESt an, während in der Schweiz private Kursgewinne steuerfrei bleiben und nur Zinsen sowie Dividenden als Einkommen versteuert werden. Thesaurierende ETFs verschieben den Hauptteil der Steuerlast auf den Verkaufszeitpunkt, sodass mehr Kapital im Zinseszinsprozess verbleibt.
 3. **Dynamisierung der Sparrate einplanen:** Wer über 25 Jahre eine konstante nominale Monatsrate einzahlt, spart kaufkraftbereinigt jedes Jahr weniger. Erhöhen Sie Ihre Sparrate jährlich um `2,00 %` bis `3,00 %`, um den realen Vermögensaufbau gegen die Inflation zu schützen.
+
+## Verwandte Finanz- und Kapitalrechner
+
+- [Barwertrechner](/de/rechner/barwertrechner) — Diskontieren Sie zukünftige Zahlungsströme exakt auf den heutigen Barwert (Present Value).
+- [Zinseszinsrechner](/de/rechner/zinseszinsrechner) — Simulieren Sie langfristige Zinseszinseffekte für Tagesgeld, Festgeld und Sparpläne.
+- [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner) — Vergleichen Sie ETF-Szenarien inklusive TER-Gebühren, Steuern und 4-%-Entnahmeregel.
+- [Annuitätenrechner](/de/rechner/annuitaetenrechner) — Planen Sie regelmäßige Rentenzahlungen und Kapitalaufbau für den Ruhestand.
+- [Inflationsrechner](/de/rechner/inflationsrechner) — Berechnen Sie den langfristigen Kaufkraftverlust von Euro oder Schweizer Franken.

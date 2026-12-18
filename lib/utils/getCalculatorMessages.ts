@@ -32,6 +32,7 @@ export const SLUG_TO_NAMESPACE: Record<string, string[]> = {
   'apr-calculator': ['APRCalculator'],
   'heloc-calculator': ['HELOCCalculator'],
   'present-value-calculator': ['PresentValueCalculator'],
+  'future-value-calculator': ['FutureValueCalculator'],
   'percent-off-calculator': ['PercentOffCalculator'],
   '401k-calculator': ['Plan401kCalculator'],
   'marriage-tax-calculator': ['MarriageTaxCalculator'],
