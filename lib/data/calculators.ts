@@ -315,14 +315,53 @@ const baseCalculators: CalculatorDef[] = [
     },
     title: "Amortization Calculator",
     category: "Financial",
-    description: "Generate a complete amortization schedule for your loan.",
+    description: "Generate monthly and annual loan amortization schedules with extra monthly, annual, or lump-sum payments, biweekly savings, and CSV export.",
     meta: {
-      title: "Amortization Calculator | Free Loan Schedule Generator",
-      description: "Calculate your monthly payments and generate a complete loan amortization schedule. See exactly how much goes to principal and interest over time.",
-      keywords: "amortization calculator, loan schedule, amortization table, principal and interest, payoff schedule",
-      lastUpdated: "2025-03-01"
+      title: "Amortization Calculator — Schedule & Extra Payments",
+      description: "Free Amortization Calculator with monthly & yearly schedules, extra monthly/annual/lump-sum payoff savings, biweekly option, French/German methods & CSV.",
+      keywords: "amortization calculator, loan amortization schedule, extra payment amortization, mortgage amortization table, biweekly payoff, csv amortization schedule",
+      lastUpdated: "2026-12-18"
     },
-    fields: [], // Handled by custom view
+    fields: [
+      {
+        id: "loanAmount",
+        label: "Loan Amount",
+        type: "currency",
+        defaultValue: 300000,
+        min: 0,
+        step: 1000,
+        helpText: "Total principal borrowed for mortgage, auto, or personal loan",
+      },
+      {
+        id: "interestRate",
+        label: "Interest Rate (APR %)",
+        type: "percent",
+        defaultValue: 6.25,
+        min: 0,
+        max: 50,
+        step: 0.05,
+        helpText: "Annual nominal interest rate (supports 0% promotional financing)",
+      },
+      {
+        id: "loanTerm",
+        label: "Loan Term (Years)",
+        type: "years",
+        defaultValue: 30,
+        min: 1,
+        max: 50,
+        step: 1,
+        helpText: "Total repayment term in years (e.g., 15 or 30 for mortgage, 5 for auto)",
+      },
+      {
+        id: "extraMonthly",
+        label: "Extra Monthly Payment",
+        type: "currency",
+        defaultValue: 0,
+        min: 0,
+        step: 50,
+        helpText: "Optional recurring extra principal applied each month to cut interest",
+      },
+    ],
     logicModule: "financial"
   },
   {

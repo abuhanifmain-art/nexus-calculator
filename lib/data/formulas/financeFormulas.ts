@@ -127,13 +127,68 @@ export const financeFormulas: CalculatorFormulaDef[] = [
     },
   },
 
+  // 0c. Dedicated Loan Amortization Schedule & Extra-Payment Formula
+  {
+    slugs: ['amortization-calculator', 'mortgage-amortization-calculator'],
+    name: 'Loan Amortization Schedule & Recursive Balance Formula',
+    formula: 'M = P × [r(1 + r)^n] / [(1 + r)^n − 1];   I_k = B_(k−1)·r;   B_k = B_(k−1) − (M − I_k) − E_k',
+    latex: 'M = P\\frac{r(1 + r)^n}{(1 + r)^n - 1}, \\quad I_k = B_{k-1} \\cdot r, \\quad B_k = B_{k-1} - (M - I_k) - E_k',
+    variables: [
+      { symbol: 'M', name: 'Fixed Periodic Payment', description: 'Constant monthly installment covering scheduled principal and interest (P / n when r = 0)' },
+      { symbol: 'P', name: 'Initial Loan Principal', description: 'Starting borrowed loan balance (B_0)' },
+      { symbol: 'r', name: 'Effective Monthly Rate', description: 'APR / 1200 for monthly compounding, or (1 + APR / 200)^(1/6) − 1 for Canadian semi-annual compounding' },
+      { symbol: 'I_k', name: 'Month k Interest', description: 'Interest accrued on prior ending balance B_(k−1)' },
+      { symbol: 'E_k', name: 'Extra Principal Payment', description: 'Optional extra monthly, annual, or one-time principal applied in month k' },
+    ],
+    stepByStep: '1. Compute effective monthly rate r and fixed payment M across n months. 2. For each month k, multiply prior balance B_(k−1) by r to get interest I_k. 3. Subtract I_k from M to obtain scheduled principal, add any extra payment E_k, and subtract from balance to get ending balance B_k.',
+    faq: {
+      question: 'How is each monthly row of a loan amortization schedule calculated?',
+      answer: 'First solve fixed monthly payment M = P × [r(1 + r)^n] / [(1 + r)^n − 1]. Then for each month k, compute interest I_k = B_(k−1) × r, scheduled principal = M − I_k, and new balance B_k = B_(k−1) − (M − I_k) − Extra_k until B_k reaches 0.',
+    },
+    translations: {
+      es: {
+        name: 'Fórmula del Cuadro de Amortización y Pagos Extra',
+        variables: [
+          { symbol: 'M', name: 'Cuota Periódica Fija', description: 'Pago mensual constante de capital e intereses (P / n si r = 0)' },
+          { symbol: 'P', name: 'Capital Inicial', description: 'Saldo inicial del préstamo (B_0)' },
+          { symbol: 'r', name: 'Tasa Mensual Efectiva', description: 'TIN / 1200 (mensual) o (1 + TIN / 200)^(1/6) − 1 (semestral Canadá)' },
+          { symbol: 'I_k', name: 'Interés del Mes k', description: 'Interés devengado sobre el saldo vivo anterior B_(k−1)' },
+          { symbol: 'E_k', name: 'Pago Extra a Capital', description: 'Amortización anticipada mensual, anual o puntual aplicada en el mes k' },
+        ],
+        stepByStep: '1. Calcule la tasa mensual efectiva r y la cuota fija M. 2. Cada mes multiplique el saldo anterior por r para hallar el interés I_k. 3. Reste I_k de M para obtener capital amortizado, sume el abono extra E_k y actualice el saldo final B_k.',
+      },
+      fr: {
+        name: 'Formule du Tableau d’Amortissement et Remboursement Anticipé',
+        variables: [
+          { symbol: 'M', name: 'Mensualité Constante', description: 'Échéance mensuelle fixe capital + intérêts (P / n si r = 0)' },
+          { symbol: 'P', name: 'Capital Emprunté', description: 'Solde initial du prêt (B_0)' },
+          { symbol: 'r', name: 'Taux Mensuel Effectif', description: 'Taux / 1200 (mensuel) ou (1 + Taux / 200)^(1/6) − 1 (semestriel Canada)' },
+          { symbol: 'I_k', name: 'Intérêts du Mois k', description: 'Intérêts calculés sur le capital restant dû précédent B_(k−1)' },
+          { symbol: 'E_k', name: 'Versement Anticipé', description: 'Remboursement supplémentaire mensuel, annuel ou ponctuel au mois k' },
+        ],
+        stepByStep: '1. Déterminez le taux mensuel r et la mensualité M sur n mois. 2. Chaque mois, calculez I_k = B_(k−1) × r. 3. Déduisez le capital amorti (M − I_k) plus tout versement extra E_k du solde pour obtenir B_k.',
+      },
+      de: {
+        name: 'Tilgungsplan-Formel (Annuität, Restschuld & Sondertilgung)',
+        variables: [
+          { symbol: 'M', name: 'Konstante Monatsrate', description: 'Feste monatliche Annuität aus Zins und Tilgung (P / n bei 0 %)' },
+          { symbol: 'P', name: 'Darlehensbetrag', description: 'Anfangsschuld bei Auszahlung (B_0)' },
+          { symbol: 'r', name: 'Monatlicher Zinssatz', description: 'Sollzins / 1200 (DACH/EU/US) bzw. (1 + Zins / 200)^(1/6) − 1 (Kanada)' },
+          { symbol: 'I_k', name: 'Zinsanteil im Monat k', description: 'Zinsen auf die Restschuld des Vormonats B_(k−1)' },
+          { symbol: 'E_k', name: 'Sondertilgung', description: 'Zusätzliche monatliche, jährliche oder einmalige Tilgung im Monat k' },
+        ],
+        stepByStep: '1. Berechnen Sie Monatszins r und Monatsrate M. 2. Multiplizieren Sie monatlich die Restschuld mit r für den Zinsanteil I_k. 3. Ziehen Sie Tilgung (M − I_k) plus Sondertilgung E_k von der Restschuld ab.',
+      },
+    },
+  },
+
   // 1. Standard Amortization
   {
     slugs: [
-      'mortgage-calculator', 'loan-calculator', 'amortization-calculator',
+      'mortgage-calculator', 'loan-calculator',
       'personal-loan-calculator', 'student-loan-calculator', 'business-loan-calculator',
       'fha-loan-calculator', 'va-mortgage-calculator', 'heloc-calculator',
-      'mortgage-amortization-calculator', 'canadian-mortgage-calculator', 'payment-calculator',
+      'canadian-mortgage-calculator', 'payment-calculator',
       '15-year-mortgage-calculator', '30-year-mortgage-calculator', 'jumbo-mortgage-calculator',
       'va-loan-calculator',
     ],
