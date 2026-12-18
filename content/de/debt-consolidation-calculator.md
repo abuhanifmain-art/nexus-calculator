@@ -1,20 +1,26 @@
 ---
-title: "Schuldenkonsolidierungsrechner: Geld sparen und das Leben vereinfachen"
-metaTitle: "Schuldenkonsolidierungsrechner: Kredite umschulden & sparen"
-description: "Vergleichen Sie Ihre laufenden Kredite, Dispokredite und Kreditkartenschulden mit einem gebündelten Umschuldungskredit und berechnen Sie Zinsersparnis und Laufzeit."
-metaDescription: "Fassen Sie teure Dispos, Kreditkarten und Ratenkredite zusammen: Berechnen Sie Monatsrate, Mischzins, Vorfälligkeitsentschädigung und Nettoersparnis."
-metaKeywords: "schuldenkonsolidierungsrechner, umschuldungsrechner, kredite zusammenfassen, dispokredit ablösen, kreditkarte umschulden, vorfälligkeitsentschädigung, schulden bündeln"
+title: "Schuldenkonsolidierungsrechner"
+metaTitle: "Schuldenkonsolidierungsrechner: Umschuldung (2026)"
+description: "Vergleichen Sie laufende Ratenkredite, Dispo und Kreditkarten mit einem Umschuldungskredit: Mischzins, Vorfälligkeitsentschädigung, Laufzeitfalle & echte Nettoersparnis."
+metaDescription: "Vergleichen Sie Dispo, Kreditkarten & Ratenkredite mit einem Umschuldungskredit: Mischzins, Vorfälligkeitsentschädigung, Laufzeitfalle & echte Nettoersparnis."
+metaKeywords: "schuldenkonsolidierungsrechner, umschuldungsrechner, kredite zusammenfassen, dispokredit ablösen, kreditkarte umschulden, vorfälligkeitsentschädigung, schulden bündeln, mischzins"
 faqs:
   - question: "Wann lohnt sich eine Schuldenkonsolidierung rechnerisch wirklich?"
     answer: "Eine Umschuldung rechnet sich erst dann, wenn die Gesamtkosten des neuen Kredits inklusive eventueller Vorfälligkeitsentschädigungen und Zusatzgebühren unter den verbleibenden Restzinsen Ihrer bestehenden Schulden liegen. Eine niedrigere Monatsrate allein ist kein Gewinn, wenn sie durch eine stark verlängerte Laufzeit erkauft wird und die Zinslast insgesamt steigen lässt."
   - question: "Welche Vorfälligkeitsentschädigung gilt bei vorzeitiger Kreditablösung im DACH-Raum?"
     answer: "In Deutschland (§ 502 BGB) und Österreich (§ 16 VKrG) darf die Bank bei vorzeitiger Ablösung eines Verbraucherkredits höchstens 1,0 % der offenen Restschuld als Vorfälligkeitsentschädigung verlangen; bei weniger als zwölf Monaten Restlaufzeit maximal 0,5 %. Für Dispokredite und Kreditkarten mit variablem Zins entfällt die Gebühr komplett. In der Schweiz garantiert Art. 17 KKG sogar eine jederzeitige kostenfreie Rückzahlung von Konsumkrediten mit anteiligem Zinserlass."
   - question: "Warum kann ein Umschuldungskredit mit deutlich niedrigerem Zins trotzdem teurer sein?"
-    answer: "Verantwortlich ist fast immer die Laufzeitstreckung: Selbst wenn der Zinssatz von über 11 % auf rund 6 % fällt, summieren sich die Zinsen über 72 statt 36 Monate auf einen höheren Gesamtbetrag. Am meisten sparen Kreditnehmer, wenn sie die bisherige Gesamtmonatsrate weitgehend beibehalten und den Zinsvorteil für eine schnellere Tilgung nutzen."
-  - question: "Wie wirkt sich eine Umschuldung auf SCHUFA, KSV1870 oder ZEK aus?"
-    answer: "Wichtig ist die Art der Anfrage: Stellen Sie in Deutschland beim Angebotsvergleich unbedingt eine schufaneutrale Konditionsanfrage statt mehrerer verbindlicher Kreditanfragen. Nach erfolgreicher Zusammenfassung bewertet die Auskunftei (SCHUFA in Deutschland, KSV1870 in Österreich, ZEK in der Schweiz) einen ordentlich bedienten Einzelkredit meist deutlich positiver als mehrere parallele Kleinkredite und dauerhaft ausgeschöpfte Kreditrahmen."
+    answer: "Verantwortlich ist fast immer die Laufzeitstreckung: Selbst wenn der Zinssatz von über 11 % auf rund 6 % fällt, summieren sich die Zinsen über 72 statt 36 Monate auf einen höheren Gesamtbetrag. Unsere Laufzeit- & Fallen-Matrix (24 bis 84 Monate) markiert diese Streckungsfalle sofort sichtbar."
   - question: "Welche bestehenden Schulden sollten besser nicht mit umgeschuldet werden?"
-    answer: "Bestehende Null-Prozent-Finanzierungen, Förderkredite oder ältere Ratenkredite, deren Sollzins unter dem neuen Umschuldungszins liegt, sollten bewusst unverändert weiterlaufen. Dasselbe gilt für Kredite kurz vor Laufzeitende, bei denen die Vorfälligkeitsentschädigung höher ausfällt als die wenigen verbleibenden Restzinsen."
+    answer: "Bestehende Null-Prozent-Finanzierungen, Förderkredite oder ältere Ratenkredite, deren Sollzins unter dem neuen Umschuldungszins liegt, sollten bewusst unverändert weiterlaufen. Unsere Einzelschuld-Prüfung markiert solche Kredite automatisch und lässt sie mit einem Klick ausklammern."
+  - question: "Was passiert, wenn meine aktuelle Kreditkartenrate nicht einmal die Monatszinsen deckt?"
+    answer: "Liegt die Monatszahlung unter oder genau auf den laufenden Monatszinsen, schrumpft die Restschuld nie (negative Tilgung / Schuldenspirale). Unser Rechner warnt sofort vor solchen Konten und zeigt den festen Tilgungsplan nach der Umschuldung."
+  - question: "Wie stark beschleunigt die Turbo-Tilgung (alte Gesamtrate beibehalten) meine Schuldenfreiheit?"
+    answer: "Wenn Sie nach dem Zinswechsel weiterhin Ihre bisherige Gesamtmonatsrate zahlen, fließt die gesamte Zinsersparnis direkt in die Tilgung. So sparen Sie zusätzlich Hunderte bis Tausende Euro und sind viele Monate früher schuldenfrei."
+  - question: "Wie wirkt sich eine Umschuldung auf SCHUFA, KSV1870 oder ZEK aus?"
+    answer: "Wichtig ist die Art der Anfrage: Stellen Sie in Deutschland beim Angebotsvergleich unbedingt eine schufaneutrale Konditionsanfrage statt mehrerer verbindlicher Kreditanfragen. Nach erfolgreicher Zusammenfassung bewertet die Auskunftei (SCHUFA, KSV1870, ZEK) einen ordentlich bedienten Einzelkredit meist deutlich positiver als mehrere parallele Kleinkredite und dauerhaft ausgeschöpfte Dispos."
+  - question: "Ist ein Effektivzinsvergleich nach PAngV verlässlicher als der reine Sollzins?"
+    answer: "Ja. Der effektive Jahreszins nach PAngV berücksichtigt neben dem nominalen Sollzins auch mitfinanzierte oder vorab fällige Gebühren sowie die unterjährige Zahlungsfrequenz. Unser Rechner weist sowohl den effektiven APR als auch den PAngV-Effektivzins aus."
 ---
 
 Mehrere parallele Ratenkredite, ein dauerhaft überzogener Dispokredit und offene Kreditkartenrechnungen mit Teilzahlungsfunktion erzeugen unübersichtliche Abbuchungen und oft zweistellige Effektivzinsen. Mit einer **Schuldenkonsolidierung** – im deutschsprachigen Raum meist **Umschuldung** genannt – bündeln Sie teure Einzelschulden in einem einzigen, günstiger verzinsten Ratenkredit. Unser **Schuldenkonsolidierungsrechner** ermittelt exakt, ob sich die Ablösung nach allen Gebühren lohnt, wie stark Ihre Monatsrate sinkt und ab welcher Laufzeit eine vermeintliche Entlastung in eine versteckte Zinsfalle umschlägt.
@@ -76,3 +82,11 @@ Enthält Ihr Schuldenmix neben teurem Dispo und Kreditkarte einen günstigen Alt
 - **Sondertilgungsrechte direkt mitverhandeln:** Wählen Sie einen Umschuldungskredit, der kostenfreie Teil- oder Vollrückzahlungen erlaubt, sodass Boni oder Steuerrückerstattungen die Laufzeit ohne Strafgebühr weiter verkürzen.
 - **Restschuldversicherung kritisch prüfen:** Optionale Ratenschutzpolicen verteuern den Kreditbetrag oft um 10 % bis 20 % und werden mitverzinst. Kontrollieren Sie vor Unterschrift, ob bestehende Versicherungen das Risiko bereits abdecken.
 - **Lawinenmethode bei ungünstiger Bonität einsetzen:** Liegt kein Angebot unterhalb Ihres Mischzinses vor, tilgen Sie nach der **Lawinenmethode** überall die Mindestrate und leiten jeden freien Euro gezielt in die höchstverzinste Schuld.
+
+## Verwandte Kredit- und Tilgungsrechner
+
+- [Schulden-Tilgungs-Rechner](/de/rechner/schulden-tilgungs-rechner) — Vergleichen Sie Schneeball- und Lawinenmethode zur schrittweisen Entschuldung ohne Neukredit.
+- [Kreditkarten-Mindestzahlungsrechner](/de/rechner/kreditkarten-mindestzahlungsrechner) — Berechnen Sie die wahren Langzeitkosten der Teilzahlungsfunktion.
+- [Privatkredit-Rechner](/de/rechner/privatkredit-rechner) — Kalkulieren Sie Ratenhöhe, Zinsanteil und Gesamtkosten eines Ratenkredits.
+- [Effektivzins-Rechner](/de/rechner/effektivzins-rechner) — Prüfen Sie den wahren effektiven Jahreszins inklusive Gebühren und Nebenkosten.
+- [Budgetrechner](/de/rechner/budgetrechner) — Schaffen Sie monatlichen Tilgungsspielraum mit der 50/30/20-Haushaltsregel.

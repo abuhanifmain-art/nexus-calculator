@@ -1,20 +1,26 @@
 ---
-title: "Calculateur de Consolidation de Dettes : Économisez et Simplifiez votre Vie"
-metaTitle: "Calculateur de Consolidation de Dettes et Rachat de Crédit"
-description: "Comparez le coût total et les mensualités de vos emprunts actuels avec un prêt de consolidation unique, frais de dossier inclus, pour mesurer la rentabilité réelle d'un regroupement de dettes."
-metaDescription: "Simulez le regroupement de vos dettes et crédits à taux élevé. Comparez mensualités, frais de dossier et économies d'intérêts avant de consolider."
-metaKeywords: "calculateur de consolidation de dettes, rachat de crédit, regroupement de prêts, taux moyen pondéré, économie d'intérêts, amortissement prêt personnel, frais de dossier"
+title: "Calculateur de Consolidation de Dettes"
+metaTitle: "Calculateur de Consolidation de Dettes (2026)"
+description: "Comparez le coût total, le TAEG et les mensualités de vos emprunts actuels avec un rachat de crédit unique (frais financés ou comptant, matrice des durées et audit par prêt)."
+metaDescription: "Simulez votre regroupement de dettes et rachat de crédit : comparez TAEG réel avec frais de dossier, nouvelle mensualité, piège de durée et économie nette."
+metaKeywords: "calculateur de consolidation de dettes, rachat de crédit, regroupement de prêts, taux moyen pondéré, TAEG frais dossier, économie d'intérêts, amortissement prêt personnel"
 faqs:
   - question: "Une baisse de mensualité signifie-t-elle toujours que la consolidation de dettes est rentable ?"
-    answer: "Non. Réduire la mensualité en allongeant fortement la durée de remboursement peut augmenter le coût total des intérêts, même lorsque le nouveau taux nominal est nettement inférieur au taux moyen pondéré de vos dettes actuelles. Une opération n'est financièrement avantageuse que si le coût total du prêt consolidé (intérêts et frais de dossier inclus) demeure inférieur au coût résiduel cumulé de vos emprunts séparés."
+    answer: "Non. Réduire la mensualité en allongeant fortement la durée de remboursement (72 ou 84 mois) peut augmenter le coût total des intérêts, même lorsque le nouveau taux nominal est nettement inférieur au taux moyen pondéré de vos dettes actuelles. Utilisez notre Matrice Durées / Pièges pour visualiser le point de bascule."
   - question: "Comment les frais de dossier et les indemnités de remboursement anticipé modifient-ils le calcul ?"
-    answer: "Lorsque les frais de dossier ou de courtage sont financés à même le nouveau prêt, ils majorent le capital emprunté et génèrent eux-mêmes des intérêts pendant toute la durée du contrat. En France, pour un crédit à la consommation dont le capital remboursé par anticipation dépasse 10 000 € sur douze mois, l'indemnité de remboursement anticipé (IRA) est plafonnée à 1 % du montant remboursé (0,5 % s'il reste moins d'un an). Ajoutez ces frais au pourcentage de frais initiaux pour obtenir une comparaison fidèle."
+    answer: "Lorsque les frais de dossier ou de courtage sont financés à même le nouveau prêt, ils majorent le capital emprunté et génèrent eux-mêmes des intérêts pendant toute la durée du contrat. En France, pour un crédit à la consommation dont le capital remboursé par anticipation dépasse 10 000 € sur douze mois, l'indemnité de remboursement anticipé (IRA) est plafonnée à 1 % du montant remboursé (0,5 % s'il reste moins d'un an). Saisissez-les dans le champ Frais Fixes / IRA."
   - question: "Quelle est la différence entre le taux nominal et le TAEG lors d'un rachat de crédit ?"
-    answer: "Le taux nominal (ou taux débiteur) sert uniquement à calculer les intérêts sur le capital restant dû. Le Taux Annuel Effectif Global (TAEG), obligatoire en France et en Belgique, agrège le taux nominal, les frais de dossier, les commissions de courtage et l'assurance emprunteur exigée. Pour comparer objectivement deux offres de regroupement de crédits, confrontez toujours leur TAEG et leur coût total en euros ou en dollars canadiens."
+    answer: "Le taux nominal sert uniquement à calculer les intérêts sur le capital restant dû. Le Taux Annuel Effectif Global (TAEG), obligatoire en France et en Belgique, agrège le taux nominal et les frais initiaux. Notre moteur calcule automatiquement votre TAEG réel afin de comparer deux offres objectivement."
+  - question: "Faut-il inclure un prêt existant dont le taux est inférieur à celui du rachat ?"
+    answer: "Non. Inclure un crédit auto ou un prêt personnel à taux inférieur dans un regroupement plus cher dégrade votre bilan net. Notre onglet Audit par Crédit repère automatiquement ces emprunts et permet de les exclure en un clic."
   - question: "Que se passe-t-il si la mensualité d'une dette actuelle est inférieure aux intérêts mensuels ?"
-    answer: "Si la mensualité versée sur une carte de crédit ou un crédit renouvelable ne couvre pas les intérêts générés chaque mois (M ≤ B × r), le capital ne s'amortit jamais et la dette croît indéfiniment (amortissement négatif). Dans une telle situation, la formule logarithmique de durée n'a pas de solution finie : augmenter immédiatement le versement mensuel ou consolider vers un prêt amortissable à taux fixe devient prioritaire."
+    answer: "Si la mensualité versée sur une carte de crédit ou un crédit renouvelable ne couvre pas les intérêts générés chaque mois (M ≤ B × r), le capital ne s'amortit jamais et la dette croît indéfiniment (amortissement négatif). Notre calculateur signale immédiatement cette spirale et montre comment un prêt amortissable fixe y met fin."
+  - question: "Que gagne-t-on en conservant la même mensualité globale après le regroupement ?"
+    answer: "Si votre trésorerie le permet, réaffecter la baisse de mensualité au remboursement accéléré du nouveau prêt (à taux plus faible) réduit fortement la durée et multiplie les économies d'intérêts. Le bandeau d'accélération affiche ce gain automatiquement."
   - question: "Un prêt de consolidation de dettes affecte-t-il le dossier ou la cote de crédit ?"
-    answer: "Au Canada, la demande initiale entraîne une brève enquête de crédit, mais solder des cartes de crédit saturées abaisse le ratio d'utilisation du crédit renouvelable et améliore généralement la cote à moyen terme, à condition de ne pas réendetter les cartes libérées. En France (FICP), en Belgique (Centrale des crédits aux particuliers) et en Suisse (ZEK), un regroupement consenti hors incident de paiement n'entraîne aucun fichage négatif et peut ramener le taux d'endettement sous le seuil bancaire usuel de 35 %."
+    answer: "Au Canada, la demande initiale entraîne une brève enquête de crédit, mais solder des cartes de crédit saturées abaisse le ratio d'utilisation du crédit renouvelable et améliore généralement la cote à moyen terme. En France (FICP), en Belgique et en Suisse (ZEK), un regroupement consenti hors incident n'entraîne aucun fichage négatif et peut ramener le taux d'endettement sous 35 %."
+  - question: "Quand privilégier la méthode avalanche plutôt qu'un rachat de crédit ?"
+    answer: "Si aucune banque ne propose un TAEG inférieur à votre taux moyen pondéré actuel, ou si les frais de dossier annulent l'économie, conservez vos prêts séparés et affectez chaque euro excédentaire au crédit le plus cher (méthode avalanche)."
 ---
 
 Cumuler plusieurs soldes de cartes de crédit, un crédit renouvelable et des prêts personnels complique le suivi budgétaire et alourdit la charge d'intérêts. La **consolidation de dettes** — appelée **rachat de crédit** ou **regroupement de prêts** en France et en Belgique — consiste à solder ces encours grâce à un emprunt unique à mensualité fixe. Avant de signer, il convient de vérifier si l'opération produit une réelle économie ou si elle se contente d'alléger la mensualité au prix d'un surcoût global.
@@ -83,3 +89,11 @@ Dès $72\text{ mois}$, l'allongement efface l'avantage d'un taux pourtant divis�
 * **Confronter la consolidation à la méthode avalanche** : Si votre capacité d'épargne mensuelle suffit, concentrer chaque euro ou dollar excédentaire sur la dette au taux le plus élevé (ici le crédit renouvelable à $19{,}80\,\%$) permet parfois d'économiser sans payer de frais de dossier.
 * **Clôturer les réserves reconstituées** : Le piège majeur après consolidation consiste à réutiliser les cartes de crédit ou réserves renouvelables soldées, ce qui double l'endettement.
 * **Limiter l'allongement de durée** : Passer de $60$ à $48\text{ mois}$ exige $101\text{ €}$/mois en plus mais économise $927\text{ €}$. Si vous devez allonger pour revenir sous le seuil d'endettement de $35\,\%$ (repère HCSF en France), prévoyez des remboursements anticipés partiels dès que votre budget le permet.
+
+## Calculatrices de Crédit et de Dettes Associées
+
+* [Calculateur de Remboursement de Dette](/fr/calculatrices/calculateur-remboursement-dette) — Comparez les méthodes boule de neige et avalanche sans contracter de nouvel emprunt.
+* [Calculatrice de Paiement Minimum Carte](/fr/calculatrices/calculatrice-de-paiement-minimum-carte-de-credit) — Mesurez le coût réel des paiements minimums sur vos cartes renouvelables.
+* [Calculateur de Prêt Personnel](/fr/calculatrices/calculateur-pret-personnel) — Évaluez vos mensualités et tableaux d'amortissement pour un crédit amortissable fixe.
+* [Calculateur de TAEG](/fr/calculatrices/calculateur-taeg) — Déterminez le coût annuel effectif global frais de dossier et assurance inclus.
+* [Calculateur de Budget](/fr/calculatrices/calculateur-budget) — Dégagez une capacité de remboursement mensuelle grâce à la règle 50/30/20.

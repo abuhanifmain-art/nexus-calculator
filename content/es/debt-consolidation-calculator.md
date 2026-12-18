@@ -1,18 +1,24 @@
 ---
-title: "Calculadora de Consolidación de Deuda: Ahorre Dinero y Simplifique su Vida"
-metaTitle: "Calculadora de Consolidación de Deuda | Ahorre Intereses"
-description: "Calcule sus ahorros con nuestra Calculadora de Consolidación de Deuda. Compare tasas de interés, pagos mensuales y costos totales para ver si la consolidación es adecuada para usted."
-metaDescription: "Combine sus deudas de alto interés en un solo préstamo manejable. Calcule su nueva cuota mensual, el ahorro en intereses y el plazo real de amortización."
-metaKeywords: "calculadora de consolidacion de deuda, consolidar deuda, consolidacion de tarjetas de credito, reunificacion de deudas, comparacion de prestamos, calculo de cuota mensual"
+title: "Calculadora de Consolidación de Deuda"
+metaTitle: "Calculadora de Consolidación de Deudas (2026)"
+description: "Compare sus tarjetas y préstamos actuales frente a un único crédito consolidado: calcule TAE real con comisiones, trampa de plazos, cuota mensual y ahorro neto."
+metaDescription: "Simula la consolidación de tus deudas en un solo préstamo fijo. Calcula TAE real con comisiones, nueva cuota, trampa de plazos y ahorro neto en intereses."
+metaKeywords: "calculadora de consolidacion de deuda, reunificacion de deudas, consolidar tarjetas de credito, TAE real prestamo, trampa de plazos, ahorro de intereses, cuota mensual"
 faqs:
   - question: "¿Cuándo conviene realmente consolidar mis deudas en un solo préstamo?"
-    answer: "La consolidación resulta rentable cuando la Tasa Anual Equivalente (TAE) del nuevo préstamo, incluyendo comisiones de apertura o transferencia, es inferior a la tasa media ponderada de sus deudas actuales y el plazo elegido no infla el costo total de los intereses."
+    answer: "La consolidación resulta rentable cuando la Tasa Anual Equivalente (TAE) del nuevo préstamo, incluyendo comisiones de apertura o cancelación, es inferior a la tasa media ponderada de sus deudas actuales y el plazo elegido no infla el costo total de los intereses."
   - question: "¿Cómo afecta la consolidación de deuda a mi historial y puntaje crediticio?"
     answer: "A corto plazo puede registrarse una variación leve por la consulta crediticia del nuevo prestamista. A mediano plazo suele mejorar el puntaje al saldar tarjetas de crédito, reduciendo drásticamente su tasa de utilización de crédito revolvente y facilitando el pago puntual de una sola cuota."
   - question: "¿Qué diferencia hay entre reducir la cuota mensual y ahorrar en intereses totales?"
-    answer: "Reducir la cuota mensual libera liquidez inmediata, pero si se logra extendiendo el plazo a muchos años, podría pagar más intereses acumulados. Para maximizar el ahorro neto, elija un plazo igual o menor al tiempo que tardaría en liquidar sus deudas actuales."
-  - question: "¿Debo incluir la comisión de apertura en el cálculo de consolidación?"
-    answer: "Sí. Muchos préstamos personales y transferencias de saldo aplican una comisión inicial del 1 % al 5 % sobre el monto consolidado. Nuestra calculadora permite descontar este cargo para determinar el ahorro neto real de la operación."
+    answer: "Reducir la cuota mensual libera liquidez inmediata, pero si se logra extendiendo el plazo a 72 u 84 meses, podría pagar más intereses acumulados (trampa de alargamiento). Use nuestra Matriz de Plazos (6) para verificar el punto óptimo."
+  - question: "¿Debo incluir la comisión de apertura financiada o pagada al contado?"
+    answer: "Nuestra calculadora admite ambas modalidades: comisiones financiadas dentro del préstamo (generan intereses adicionales) o pagadas al contado al inicio, calculando en ambos casos la TAE real efectiva y el mes de recuperación de la comisión."
+  - question: "¿Debo consolidar un préstamo cuya tasa ya es más baja que el nuevo crédito?"
+    answer: "No. Incluir un préstamo barato (por ejemplo al 6 %) dentro de una consolidación al 10,8 % encarece el costo total. La pestaña Auditoría por Deuda detecta automáticamente qué pasivos conviene excluir con un solo clic."
+  - question: "¿Qué ocurre si mi cuota actual de tarjeta no cubre ni los intereses mensuales?"
+    answer: "Cuando el pago mensual es igual o inferior al interés devengado cada mes, la deuda entra en amortización negativa y nunca se liquida por sí sola. La calculadora emite una alerta inmediata para detener la espiral mediante un crédito amortizable fijo."
+  - question: "¿Cuánto puedo ahorrar si mantengo mi desembolso mensual actual en el nuevo préstamo?"
+    answer: "Al aplicar el ahorro mensual de cuota como abono extra a capital en el nuevo préstamo con menor tasa, acorta drásticamente el plazo y multiplica el ahorro total. En nuestro ejemplo de 20.000 $, mantener 638,41 $/mes liquida la deuda en 37 meses en lugar de 48."
   - question: "¿Qué deudas se pueden incluir en un proceso de reunificación?"
     answer: "Se integran principalmente pasivos no garantizados de alto costo, como tarjetas de crédito bancarias, tarjetas departamentales, líneas de sobregiro, facturas médicas y préstamos personales con tasas elevadas."
 ---
@@ -83,7 +89,7 @@ $$M = 20.000 \times \frac{0,009 \times 1,537361}{1,537361 - 1} = \$514,97\text{/
 * **Costo total con comisión ($1,5\% = \$300,00$):** $\$4.718,56 + \$300,00 = \$5.018,56$.
 * **Ahorro mensual en cuota:** $\$638,41 - \$514,97 = \$123,44\text{/mes}$.
 * **Ahorro neto total:** $\$10.644,03 - \$5.018,56 = \$5.625,47$.
-* **Amortización acelerada:** Destinando los mismos $\$638,41\text{/mes}$ al nuevo crédito, saldará la deuda en **37 meses** pagando solo $\$3.588,12$ en intereses.
+* **Amortización acelerada:** Destinando los mismos $\$638,41\text{/mes}$ al nuevo crédito, saldará la deuda en **37 meses** pagando solo $\$3.600,22$ en intereses.
 
 ## Comparativa de Alternativas para Consolidar Deudas
 
@@ -100,3 +106,11 @@ $$M = 20.000 \times \frac{0,009 \times 1,537361}{1,537361 - 1} = \$514,97\text{/
 * **No reutilice las tarjetas liberadas:** El principal error tras consolidar es volver a endeudarse en las tarjetas saldadas. Conserve abierta solo su tarjeta más antigua para cuidar su historial crediticio y cancele el resto.
 * **Proteja su vivienda:** Reunificar tarjetas dentro de una hipoteca transforma deuda no garantizada en un gravamen sobre su hogar. Hágalo solo si cuenta con ingresos estables.
 * **Compare siempre la TAE:** El Tipo de Interés Nominal (TIN) omite comisiones de apertura y seguros vinculados; compare siempre la **Tasa Anual Equivalente (TAE)**.
+
+## Calculadoras de Deuda y Préstamos Relacionadas
+
+* [Calculadora de Pago de Deudas](/es/calculadoras/calculadora-pago-deudas) — Compare los métodos Bola de Nieve y Avalancha para liquidar deudas sin un nuevo préstamo.
+* [Calculadora de Pago Mínimo de Tarjeta](/es/calculadoras/calculadora-de-pago-minimo-de-tarjeta-de-credito) — Descubra cuánto tiempo y dinero cuesta pagar solo el mínimo mensual.
+* [Calculadora de Préstamos Personales](/es/calculadoras/calculadora-prestamos-personales) — Simule cuotas fijas y calendarios de amortización para préstamos al consumo.
+* [Calculadora de TAE](/es/calculadoras/calculadora-tae) — Calcule el costo real anual incluyendo comisiones de apertura y gastos iniciales.
+* [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto) — Libere liquidez mensual con la regla 50/30/20 para acelerar su salida de deudas.
