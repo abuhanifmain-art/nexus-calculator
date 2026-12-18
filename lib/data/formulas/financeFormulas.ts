@@ -65,16 +65,77 @@ export const financeFormulas: CalculatorFormulaDef[] = [
     },
   },
 
+  // 0b. Dedicated Out-the-Door Auto & Vehicle Loan Formula
+  {
+    slugs: [
+      'auto-loan-calculator',
+      'used-car-loan-calculator',
+      'new-car-loan-calculator',
+      'motorcycle-loan-calculator',
+      'rv-loan-calculator',
+      'boat-loan-calculator',
+    ],
+    name: 'Out-the-Door Auto Loan & Monthly Payment Formula',
+    formula: 'P = V + Tax + Fees − Down − (Trade − Owed);   M = P × [r(1 + r)^n] / [(1 + r)^n − 1]',
+    latex: 'P = V + T_{\\text{tax}} + F - D - (V_{\\text{trade}} - O_{\\text{owed}}), \\quad M = P \\frac{r(1 + r)^n}{(1 + r)^n - 1}',
+    variables: [
+      { symbol: 'M', name: 'Monthly Car Payment', description: 'Fixed monthly principal and interest installment across n months' },
+      { symbol: 'P', name: 'Net Amount Financed', description: 'Out-the-door loan balance after sales tax, fees, down payment, and net trade-in equity' },
+      { symbol: 'V', name: 'Vehicle Price', description: 'Negotiated purchase price before sales tax and dealer fees' },
+      { symbol: 'r', name: 'Monthly Interest Rate', description: 'Annual APR divided by 12 and 100 (for 0% APR, M simplifies to P / n)' },
+      { symbol: 'n', name: 'Loan Term (Months)', description: 'Total monthly payments (commonly 36, 48, 60, 72, or 84 months)' },
+    ],
+    stepByStep: '1. Calculate taxable price (subtract trade-in in states with a trade-in tax credit) and add sales tax + fees if rolling into the loan. 2. Subtract cash down payment and net trade-in equity (or add negative equity if Owed > Trade) to find financed principal P. 3. Convert APR to monthly rate r = APR / 1200 and apply the amortization equation to solve M.',
+    faq: {
+      question: 'What is the exact formula for a monthly auto loan payment including sales tax and trade-in?',
+      answer: 'First compute financed principal P = Vehicle Price + Sales Tax + Fees − Down Payment − (Trade-In Value − Trade-In Owed). Then compute monthly payment M = P × [r(1 + r)^n] / [(1 + r)^n − 1], where r = APR / 1200 and n is the loan term in months (or M = P / n at 0% APR).',
+    },
+    translations: {
+      es: {
+        name: 'Fórmula de Préstamo Automotriz (Precio Puesto en Calle y Cuota)',
+        variables: [
+          { symbol: 'M', name: 'Cuota Mensual', description: 'Pago mensual fijo de capital e intereses durante n meses' },
+          { symbol: 'P', name: 'Capital Neto Financiado', description: 'Importe del préstamo tras impuestos, gastos, enganche y retoma neta' },
+          { symbol: 'V', name: 'Precio del Vehículo', description: 'Precio negociado antes de impuestos y gastos de matriculación' },
+          { symbol: 'r', name: 'Tasa Mensual', description: 'Tasa anual APR/TAE dividida entre 1200 (al 0 %, M = P / n)' },
+          { symbol: 'n', name: 'Plazo en Meses', description: 'Número total de cuotas mensuales (36, 48, 60, 72 u 84 meses)' },
+        ],
+        stepByStep: '1. Calcula los impuestos y comisiones financiadas. 2. Resta el enganche y el valor neto de retoma (o suma el capital negativo) para hallar P. 3. Convierte la tasa anual a r = APR / 1200 y aplica la fórmula de cuota fija para obtener M.',
+      },
+      fr: {
+        name: 'Formule de Crédit Auto (Capital Emprunté & Mensualité)',
+        variables: [
+          { symbol: 'M', name: 'Mensualité Auto', description: 'Échéance mensuelle constante (capital + intérêts) sur n mois' },
+          { symbol: 'P', name: 'Capital Financé', description: 'Montant emprunté après taxes, frais, apport et valeur de reprise nette' },
+          { symbol: 'V', name: 'Prix du Véhicule', description: 'Prix négocié du véhicule neuf ou d’occasion' },
+          { symbol: 'r', name: 'Taux Mensuel', description: 'TAEG annuel divisé par 1200 (à 0 %, M = P / n)' },
+          { symbol: 'n', name: 'Durée (Mois)', description: 'Nombre total de mensualités (36, 48, 60, 72 ou 84 mois)' },
+        ],
+        stepByStep: '1. Ajoutez les taxes et frais éventuellement financés au prix du véhicule. 2. Déduisez l’apport personnel et la reprise nette pour obtenir le capital P. 3. Divisez le taux annuel par 1200 (r) puis calculez la mensualité constante M.',
+      },
+      de: {
+        name: 'Autokredit-Formel (Nettodarlehensbetrag & Monatsrate)',
+        variables: [
+          { symbol: 'M', name: 'Monatliche Autorate', description: 'Konstante monatliche Annuität aus Zins und Tilgung über n Monate' },
+          { symbol: 'P', name: 'Nettodarlehensbetrag', description: 'Finanzierungssumme nach Gebühren, Anzahlung und Netto-Inzahlungnahme' },
+          { symbol: 'V', name: 'Fahrzeugpreis', description: 'Verhandelter Kaufpreis vor Nebenkosten' },
+          { symbol: 'r', name: 'Monatszinssatz', description: 'Jahreszins geteilt durch 1200 (bei 0 % gilt M = P / n)' },
+          { symbol: 'n', name: 'Laufzeit (Monate)', description: 'Anzahl der Monatsraten (üblicherweise 36 bis 84 Monate)' },
+        ],
+        stepByStep: '1. Addieren Sie mitfinanzierte Nebenkosten zum Fahrzeugpreis. 2. Ziehen Sie Baranzahlung und Netto-Inzahlungnahme ab (bzw. addieren Sie eine Restschuld), um P zu erhalten. 3. Rechnen Sie den Jahreszins in r = Zins / 1200 um und berechnen Sie die Monatsrate M.',
+      },
+    },
+  },
+
   // 1. Standard Amortization
   {
     slugs: [
-      'mortgage-calculator', 'loan-calculator', 'amortization-calculator', 'auto-loan-calculator',
+      'mortgage-calculator', 'loan-calculator', 'amortization-calculator',
       'personal-loan-calculator', 'student-loan-calculator', 'business-loan-calculator',
-      'fha-loan-calculator', 'va-mortgage-calculator', 'boat-loan-calculator', 'heloc-calculator',
+      'fha-loan-calculator', 'va-mortgage-calculator', 'heloc-calculator',
       'mortgage-amortization-calculator', 'canadian-mortgage-calculator', 'payment-calculator',
       '15-year-mortgage-calculator', '30-year-mortgage-calculator', 'jumbo-mortgage-calculator',
-      'va-loan-calculator', 'used-car-loan-calculator', 'new-car-loan-calculator',
-      'motorcycle-loan-calculator', 'rv-loan-calculator',
+      'va-loan-calculator',
     ],
     name: 'Standard Amortization Payment Formula',
     formula: 'M = P [ i(1 + i)^n ] / [ (1 + i)^n - 1 ]',

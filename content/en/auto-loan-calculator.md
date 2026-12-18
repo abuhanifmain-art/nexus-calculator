@@ -1,96 +1,75 @@
 ---
 title: "Auto Loan Calculator"
-metaTitle: "Auto Loan & Car Payment Calculator — Monthly Payment & APR"
-metaDescription: "Calculate monthly car payments, total interest, and loan amortization instantly. Compare 36–72 month auto loan terms with down payment, trade-in, and APR."
-metaKeywords: "auto loan calculator, car payment calculator, calculate car payment, auto finance calculator, monthly car payment, vehicle loan calculator, car loan payment estimator"
+metaTitle: "Auto Loan Calculator — Car Payment, Tax & Trade-In"
+metaDescription: "Free 2026 Auto Loan Calculator with sales tax, trade-in credit, negative equity, 36–84 mo comparison, affordability & cash rebate vs 0% APR + amortization."
+metaKeywords: "auto loan calculator, car payment calculator, car loan calculator, calculate car payment with tax and trade in, auto loan amortization, how much car can i afford, cash rebate vs 0 apr"
+features:
+  - "True Out-the-Door (OTD) car payment engine with Sales Tax, State Trade-In Tax Credit, Negative Equity rollover, and Title/Dealer Fees"
+  - "3 Built-In Modes: Standard Car Loan & Tax, Reverse Affordability ('How Much Car Can I Afford?'), and Cash Rebate vs 0% Promo APR Duel"
+  - "2026 Credit-Score APR presets (Super Prime 781+ through Subprime) for both New and Used vehicles, plus 0% APR support"
+  - "Monthly vs Biweekly payment toggle and Extra Monthly Payment simulator calculating exact months and interest saved"
+  - "Side-by-side 36, 48, 60, 72, and 84-month comparison table exposing the dealer monthly-payment trap"
+  - "20/4/10 Financial Health Rule check, LTV Underwater Risk meter, interactive Donut & Balance Area charts, and CSV amortization export"
 faqs:
-  - question: "Does a longer loan term lower my car payment?"
-    answer: "Yes, spreading a loan over 72 or 84 months will lower your monthly payment. However, it will drastically increase the total amount of interest you pay over the life of the loan. Furthermore, cars depreciate quickly, so long loan terms increase the risk of being 'underwater' (owing more than the car is worth)."
-  - question: "How does a down payment affect my auto loan?"
-    answer: "A down payment directly reduces the principal amount you are borrowing. This lowers your monthly payment and reduces the total interest paid. A larger down payment can also help you secure a better interest rate from the lender."
-  - question: "What is a good interest rate for a car loan?"
-    answer: "Interest rates fluctuate based on the Federal Reserve, but generally, borrowers with excellent credit (750+) can secure rates between 4% and 6% for new cars. Used cars typically have higher interest rates because they are riskier collateral for the bank."
-  - question: "Should I finance through the dealership or my bank?"
-    answer: "You should always get pre-approved by your local bank or credit union before going to the dealership. This gives you a baseline interest rate. If the dealership can beat your bank's rate, finance with them. If not, stick with your bank."
-  - question: "What does it mean to be 'underwater' on a car loan?"
-    answer: "Being 'underwater' or having 'negative equity' means you owe the bank more money than the car is currently worth. This usually happens when buyers put zero money down and finance a new car for 72+ months, as the car's value depreciates faster than they are paying off the loan principal."
+  - question: "How do I calculate my real monthly car payment with sales tax and trade-in?"
+    answer: "Start with the negotiated vehicle price, subtract your trade-in value before applying state sales tax (in the 42+ US states with a trade-in tax credit), add title/registration/doc fees, then subtract your cash down payment and net trade-in equity (adding back any remaining trade-in payoff balance). Apply the fixed-rate amortization formula M = P × [r(1 + r)^n] / [(1 + r)^n − 1] to that financed principal."
+  - question: "Does a longer 72 or 84-month auto loan save money?"
+    answer: "No. Stretching an auto loan from 48 to 72 or 84 months lowers the monthly payment, but increases total interest by 50% to 100%+ and dramatically raises your risk of being underwater (owing more than the car's resale value) during the first 3–4 years."
+  - question: "What is a good auto loan APR in 2026 by credit score?"
+    answer: "In 2026, Super Prime borrowers (781–850) typically see ~5.0%–5.5% APR on new cars (~6.5%–7.2% used), Prime borrowers (661–780) average ~6.4%–7.0% new (~8.8%–9.5% used), Near Prime (601–660) averages ~9.5%–10.5% new, and Subprime scores (501–600) often exceed 13%–18%. Getting pre-approved at a local credit union before visiting the dealer almost always beats dealership markup."
+  - question: "Which is better at the dealership: a manufacturer cash rebate or 0% APR financing?"
+    answer: "Use our 'Cash Rebate vs 0% APR' tab to compare exact total cost. On shorter loans (36–48 months) or when you can secure a moderate bank/credit-union APR (~5%–6%), taking a $2,500–$4,000 cash rebate often saves more money than 0% APR at full MSRP. On longer 60–72 month loans with large balances, 0% APR typically wins."
+  - question: "How does rolling negative equity from a trade-in affect my car loan?"
+    answer: "If you owe more on your trade-in than the dealer offers (e.g., $15,000 owed vs $12,000 value), the $3,000 negative equity gets added directly onto your new loan principal. You immediately pay interest on that rolled-over debt and start above 100% Loan-to-Value (LTV), making GAP insurance strongly advisable."
+  - question: "Does paying an auto loan biweekly really save interest?"
+    answer: "Yes. Paying half your monthly payment every two weeks equals 26 half-payments (13 full monthly payments) per year instead of 12. That extra annual payment goes straight to principal, typically cutting 4–6 months off a 60-month loan and saving hundreds in interest—provided your lender applies biweekly payments immediately rather than holding them."
+  - question: "What is the 20/4/10 rule for buying a car?"
+    answer: "The 20/4/10 rule recommends putting at least 20% down (cash plus net trade-in equity), financing for no more than 4 years (48 months), and keeping total monthly transportation expenses (loan payment, insurance, fuel/charging) at or below 10% of your gross monthly income."
+  - question: "Should I roll sales tax and dealer fees into my auto loan or pay them upfront?"
+    answer: "Paying sales tax, title, and registration upfront avoids paying 5%–10% APR interest on taxes over 5–6 years and keeps your Loan-to-Value (LTV) ratio lower. Toggle 'Roll sales tax & fees into loan' off in our calculator to compare exact cash due at signing versus lifetime interest savings."
 ---
 
-## What is the Auto Loan Calculator?
+## Out-the-Door Auto Loan & Car Payment Calculator (2026)
 
-Buying a car is one of the largest financial decisions you will make, second only to buying a house. However, car dealerships are notoriously opaque when it comes to financing. They often try to negotiate based on the "monthly payment" rather than the actual price of the vehicle, which can lead buyers to unknowingly accept terrible financial terms.
+Most simple car payment widgets only multiply a sticker price by an interest rate—ignoring the **sales tax, trade-in tax credit, negative equity payoff, and title/doc fees** that add **$2,500 to $5,500+** to the real contract you sign at the dealership.
 
-Our **Free Auto Loan Calculator** puts the power back in your hands. By inputting the vehicle price, your down payment, the loan term, and the interest rate, this tool instantly calculates exactly what your monthly payment should be. 
+Our **Auto Loan Calculator** models the complete **Out-the-Door (OTD)** financing contract in real time across three modes:
+1. **Car Loan & Tax:** Exact monthly or biweekly payment, state trade-in tax credit, upfront cash due at signing, extra monthly payoff savings, 36–84 month term comparison, and downloadable CSV amortization schedule.
+2. **How Much Car Can I Afford? (Reverse Solver):** Enter your comfortable target monthly payment to back-solve the exact maximum vehicle sticker price after tax, fees, down payment, and trade-in.
+3. **Cash Rebate vs 0% APR Duel:** Compares taking a manufacturer cash rebate with your own bank/credit-union loan against taking the dealer's promotional 0%–1.9% APR—plus the exact break-even APR.
 
-More importantly, the calculator generates a clear visual breakdown showing exactly how much of your money is going toward the actual car (the principal) versus how much is being pocketed by the bank (the interest). 
+---
 
-## How Car Loans Work (The Amortization Process)
+## Real Out-the-Door Auto Loan Formula
 
-When you finance a car, you are not simply dividing the price of the car by the number of months in the loan. You are taking out an amortizing loan. 
+Dealership finance desks compute your financed principal ($P$) first, then apply fixed-rate monthly amortization:
 
-In an amortizing loan, your monthly payment remains exactly the same every month. However, the *composition* of that payment changes over time.
-1. **Early in the loan:** The bank charges interest based on the total outstanding balance. Because the balance is highest at the beginning, a massive portion of your early monthly payments goes entirely toward interest. Very little goes toward paying off the actual car.
-2. **Late in the loan:** As the principal balance finally starts to shrink, the interest charges drop. By the end of the loan, almost your entire monthly payment is going toward the principal.
+$$P = V_{\text{price}} + T_{\text{tax}} + F_{\text{fees}} - D_{\text{down}} - (V_{\text{trade}} - O_{\text{owed}})$$
 
-Our calculator runs this complex amortization formula instantly, telling you the exact **Total Interest** you will pay if you carry the loan to the end of its term. Want a month-by-month principal vs. interest breakdown with extra-payment savings? Open our [Amortization Calculator](/en/calculators/amortization-calculator), or compare high-APR balances with our [Debt Consolidation Calculator](/en/calculators/debt-consolidation-calculator).
+$$M = P \times \frac{r(1 + r)^n}{(1 + r)^n - 1}, \qquad r = \frac{\text{APR}}{12 \times 100}$$
 
-## Monthly Car Payment Reference Table (6.5% APR)
+* **State Trade-In Tax Credit:** In 42+ US states (including Texas, Florida, New York, Illinois, Pennsylvania, and Ohio), sales tax is charged only on $(V_{\text{price}} - V_{\text{trade}})$. In states without a trade-in credit (such as California, Hawaii, and Virginia), uncheck *"Trade-in reduces taxable price"* to tax the full vehicle price.
+* **Negative Equity ($O_{\text{owed}} > V_{\text{trade}}$):** Any unpaid balance remaining on your trade-in adds directly to $P$ and raises your Loan-to-Value (LTV) ratio.
 
-Use this benchmark table to compare how loan amount and term length affect both your **monthly car payment** and **total interest paid** (assuming a standard 6.5% APR after down payment and trade-in):
+---
 
-| Amount Financed | 48 Months (Monthly / Total Interest) | 60 Months (Monthly / Total Interest) | 72 Months (Monthly / Total Interest) |
-| :--- | :--- | :--- | :--- |
-| **$20,000** | $474.30 / $2,766 | $391.32 / $3,479 | $336.20 / $4,206 |
-| **$30,000** | $711.45 / $4,150 | $586.98 / $5,219 | $504.30 / $6,309 |
-| **$40,000** | $948.60 / $5,533 | $782.65 / $6,959 | $672.40 / $8,413 |
-| **$50,000** | $1,185.75 / $6,916 | $978.31 / $8,698 | $840.50 / $10,516 |
+## 2026 Auto Loan Reference Table (6.25% APR, After Down Payment & Trade-In)
 
-## The Danger of the "Monthly Payment" Trap
+Compare how **amount financed** and **loan term** change both your monthly payment and total interest paid at **6.25% APR**:
 
-When you sit down with a car salesman, their first question is usually: *"What monthly payment are you trying to hit?"* **Never answer this question.**
+| Amount Financed | 36 Months (Mo / Interest) | 48 Months (Mo / Interest) | 60 Months (Mo / Interest) | 72 Months (Mo / Interest) |
+| :--- | :--- | :--- | :--- | :--- |
+| **$20,000** | $610.70 / $1,985 | $472.00 / $2,656 | $388.99 / $3,339 | $333.82 / $4,035 |
+| **$30,000** | $916.05 / $2,978 | $708.00 / $3,984 | $583.48 / $5,009 | $500.73 / $6,053 |
+| **$40,000** | $1,221.40 / $3,970 | $944.00 / $5,312 | $777.97 / $6,678 | $667.64 / $8,070 |
+| **$50,000** | $1,526.75 / $4,963 | $1,180.00 / $6,640 | $972.46 / $8,348 | $834.55 / $10,088 |
 
-If you tell a dealer you can only afford $400 a month, they can easily manipulate the numbers to hit that exact target—even if they are overcharging you for the car. How? By extending the **Loan Term**.
+---
 
-### Example of the Trap:
-You want to buy a $25,000 car with zero down payment at a 6% interest rate. 
-* On a standard **48-month loan**, your payment is **$587/mo**. You tell the dealer this is too high.
-* The dealer says, "I can get you down to **$414/mo**!"
-* It sounds like a great deal, but the dealer simply extended the loan to **72 months**. 
+## How to Beat the Dealership "Monthly Payment Trap"
 
-What is the hidden cost?
-* On the 48-month loan, your Total Interest paid to the bank is **$3,180**.
-* On the 72-month loan, your Total Interest paid to the bank is **$4,830**. 
-* The dealer got you the monthly payment you wanted, but it cost you an extra $1,650 in interest, and you will be stuck paying off an aging, depreciating car for six full years.
+When a salesperson opens with *"What monthly payment are you hoping for?"*, negotiate the **Out-the-Door Cash Price** first instead:
 
-## Tips for a Better Auto Loan
-
-Before you sign a contract, run your numbers through our calculator and follow these best practices:
-
-### 1. Get Pre-Approved First
-Never walk into a dealership relying solely on their financing department. Go to your local bank or a credit union and get pre-approved for an auto loan. They will give you a blank check up to a certain amount at a locked-in interest rate. You can use this as leverage at the dealership. If the dealer can't beat your bank's rate, simply hand them the check from your bank.
-
-### 2. Follow the 20/4/10 Rule
-Financial experts generally recommend the 20/4/10 rule for buying a car:
-* **20% Down:** Put at least 20% down to ensure you are never "underwater" (owing more than the car is worth).
-* **4-Year Term:** Finance the car for no more than 4 years (48 months) to minimize interest payments.
-* **10% of Income:** Your total car expenses (loan payment + insurance + gas) should not exceed 10% of your gross monthly income.
-
-### 3. Consider Buying Used
-A brand-new car loses roughly 20% of its value the minute you drive it off the dealership lot. By purchasing a vehicle that is just 2 or 3 years old, you let the original owner absorb that massive depreciation hit, allowing you to finance a much smaller principal amount.
-
-## Frequently Asked Questions (FAQ)
-
-**1. Does a longer loan term lower my car payment?**
-Yes, spreading a loan over 72 or 84 months will lower your monthly payment. However, it will drastically increase the total amount of interest you pay over the life of the loan. Furthermore, cars depreciate quickly, so long loan terms increase the risk of being "underwater" (owing more than the car is worth).
-
-**2. How does a down payment affect my auto loan?**
-A down payment directly reduces the principal amount you are borrowing. This lowers your monthly payment and reduces the total interest paid. A larger down payment can also help you secure a better interest rate from the lender.
-
-**3. What is a good interest rate for a car loan?**
-Interest rates fluctuate based on the Federal Reserve, but generally, borrowers with excellent credit (750+) can secure rates between 4% and 6% for new cars. Used cars typically have higher interest rates because they are riskier collateral for the bank.
-
-**4. Should I finance through the dealership or my bank?**
-You should always get pre-approved by your local bank or credit union before going to the dealership. This gives you a baseline interest rate. If the dealership can beat your bank's rate, finance with them. If not, stick with your bank.
-
-**5. What does it mean to be "underwater" on a car loan?**
-Being "underwater" or having "negative equity" means you owe the bank more money than the car is currently worth. This usually happens when buyers put zero money down and finance a new car for 72+ months, as the car's value depreciates faster than they are paying off the loan principal.
+1. **Get Pre-Approved Before Visiting:** Lock a written auto-loan pre-approval from a local credit union or online bank. Let the dealership finance office try to beat that APR.
+2. **Watch the Term Stretch:** Dropping a payment from **$708/mo (48 mo)** to **$501/mo (72 mo)** on a $30,000 loan looks like $207/mo in relief—but silently adds **$2,069 in extra interest** and keeps you underwater for years.
+3. **Compare Buying vs. Leasing & Specialized Vehicles:** Shopping pre-owned or alternative vehicles? Check our [Used Car Loan Calculator](/en/calculators/used-car-loan-calculator), [New Car Loan Calculator](/en/calculators/new-car-loan-calculator), [Auto Lease Calculator](/en/calculators/lease-calculator), or full [Amortization Calculator](/en/calculators/amortization-calculator).
