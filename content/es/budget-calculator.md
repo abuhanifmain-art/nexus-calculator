@@ -1,20 +1,26 @@
 ---
 title: "Calculadora de Presupuesto Personal y Familiar"
-metaTitle: "Calculadora de Presupuesto Personal | Regla 50/30/20"
-description: "Crea y analiza tu presupuesto mensual con la regla 50/30/20. Controla tus ingresos netos, necesidades, gastos personales y metas de ahorro con nuestra calculadora gratuita."
-metaDescription: "Organiza tus ingresos y gastos mensuales con la regla 50/30/20. Calcula tu flujo de caja neto, detecta fugas de dinero y alcanza tus metas de ahorro."
-metaKeywords: "calculadora de presupuesto, presupuesto mensual personal, regla 50 30 20, control de gastos, finanzas personales, presupuesto familiar, flujo de caja neto, tasa de ahorro"
+metaTitle: "Calculadora de Presupuesto (2026) — Regla 50/30/20"
+description: "Crea y analiza tu presupuesto mensual o base cero con la regla 50/30/20 o 60/20/20. Controla ingresos netos, fondos anuales (÷ 12), fondo de emergencia y ahorro."
+metaDescription: "Calculadora gratuita de presupuesto mensual y base cero 2026. Aplica la regla 50/30/20 o 60/20/20, fondos anuales (÷ 12), fondo de emergencia y exporta CSV."
+metaKeywords: "calculadora de presupuesto, presupuesto mensual personal, regla 50 30 20, presupuesto base cero, fondo de emergencia, control de gastos, finanzas personales"
 faqs:
   - question: "¿Debo usar mi salario bruto o mi ingreso neto al crear un presupuesto mensual?"
     answer: "Utilice siempre el ingreso neto disponible, es decir, el dinero que ingresa realmente en su cuenta bancaria tras descontar impuestos sobre la renta, cotizaciones a la seguridad social y retenciones obligatorias. Presupuestar sobre el salario bruto genera un espejismo de liquidez y conduce sistemáticamente al déficit."
   - question: "¿Qué gastos pertenecen a necesidades y cuáles a deseos en la regla 50/30/20?"
-    answer: "Las necesidades abarcan compromisos indispensables para mantener el hogar y evitar impagos: alquiler o hipoteca, alimentación básica, suministros, transporte esencial, seguros, salud y cuotas mínimas de deuda. Los deseos incluyen ocio, restaurantes, suscripciones de entretenimiento, viajes y compras discrecionales."
+    answer: "Las necesidades abarcan compromisos indispensables para mantener el hogar y evitar impagos: alquiler o hipoteca, alimentación básica en supermercado, suministros, transporte esencial, seguros, salud y cuotas mínimas de deuda. Los deseos incluyen ocio, restaurantes, cafés, suscripciones de entretenimiento, viajes y compras discrecionales."
   - question: "¿Cómo incluyo gastos anuales o irregulares como seguros e impuestos municipales?"
-    answer: "Cree un fondo de provisión mensual: sume todos sus pagos anuales previsibles (seguro del automóvil, impuesto de bienes inmuebles, revisiones mecánicas o regalos) y divida el total entre 12. Trate esa cuota mensual como un gasto fijo y transfiérala cada mes a una cuenta separada."
+    answer: "Cree un fondo de provisión mensual (sinking fund): introduzca sus pagos anuales previsibles (seguro del automóvil, IBI, revisiones mecánicas o regalos) en el bloque de Fondos Anuales de la calculadora y esta los dividirá automáticamente entre 12 para reservar esa cuota cada mes."
   - question: "¿Qué debo hacer si mis necesidades básicas superan el 50 % de mis ingresos?"
-    answer: "En ciudades con vivienda encarecida es frecuente que los gastos esenciales alcancen el 60 % o 65 %. No abandone el presupuesto: adapte temporalmente la proporción a un esquema 60/20/20 reduciendo el bloque de ocio, y trabaje en renegociar costes fijos o incrementar sus ingresos netos."
+    answer: "En ciudades con vivienda encarecida es frecuente que los gastos esenciales alcancen el 60 %. Active el modo 60/20/20 en la calculadora para absorber el sobrecoste desde el bloque de deseos (20 %) sin sacrificar el 20 % destinado a ahorro e inversión."
   - question: "¿Cuál es el tamaño adecuado para un fondo de emergencia dentro del presupuesto?"
-    answer: "El objetivo estándar equivale a entre 3 y 6 meses de sus gastos estrictamente esenciales (vivienda, comida, suministros, transporte y cuotas mínimas), no de sus ingresos totales. Para hogares con ingresos variables o autónomos conviene ampliar ese colchón hasta entre 6 y 9 meses."
+    answer: "El objetivo estándar equivale a entre 3 y 6 meses de sus gastos estrictamente esenciales (necesidades), no de sus ingresos totales. Para hogares con ingresos variables o autónomos conviene ampliar ese colchón hasta entre 6 y 9 meses en una cuenta remunerada líquida."
+  - question: "¿Qué es un presupuesto de base cero y cómo aplicarlo aquí?"
+    answer: "Un presupuesto de base cero asigna un destino concreto a cada euro o dólar de ingreso neto antes de empezar el mes, de forma que Ingresos menos Gastos menos Ahorro sea igual a 0. Use el botón 'Asignar Excedente al Ahorro' para transferir automáticamente cualquier saldo libre a sus metas."
+  - question: "¿Dónde clasifico las cuotas mínimas de préstamos frente a amortizaciones extra?"
+    answer: "La cuota contractual mínima obligatoria de un préstamo o tarjeta es una Necesidad (50 %) porque su impago provoca intereses de demora y morosidad. Cualquier pago adicional voluntario por encima del mínimo cuenta dentro del 20 % de Ahorro y Desendeudamiento."
+  - question: "¿Por qué la calculadora separa el gasto real del ahorro?"
+    answer: "El ahorro y las amortizaciones extraordinarias aumentan su patrimonio neto, no son dinero consumido. Separar el Gasto Real (Necesidades + Deseos) del Ahorro Planificado permite ver con exactitud su tasa real de ahorro y proyectar su capital acumulado a 5 años."
 ---
 
 Administrar con acierto las finanzas del hogar no depende solo del salario, sino de cómo se distribuye cada euro o dólar entre obligaciones esenciales, consumo discrecional y acumulación patrimonial. Sin un control estructurado, las suscripciones olvidadas y las facturas anuales imprevistas erosionan silenciosamente la capacidad de ahorro.
@@ -83,3 +89,7 @@ Cada etapa vital y coste local de vivienda requiere calibrar los porcentajes obj
 * **Separe cuotas mínimas de amortizaciones extraordinarias:** La cuota contractual obligatoria de un crédito es una necesidad porque su impago genera intereses de demora; en cambio, cualquier pago adicional para reducir capital antes de plazo pertenece al bloque de ahorro y saneamiento.
 * **Audite gastos fantasma cada trimestre:** Revise sus extractos para detectar cobros silenciosos en aplicaciones, seguros duplicados o entregas a domicilio. Suprimir apenas $75\text{ €}$ mensuales de fugas improductivas libera **$900\text{ €}$ anuales netos**.
 * **Actualice las proporciones tras cambios vitales:** Un aumento salarial, una revisión hipotecaria o la llegada de hijos exigen recalibrar el presupuesto al menos dos veces al año para evitar la inflación del estilo de vida.
+
+## Calculadoras de Finanzas Personales Relacionadas
+
+Complete su planificación financiera con nuestra [Calculadora de Salario](/es/calculadoras/calculadora-de-salario), [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos), [Calculadora de Alquiler](/es/calculadoras/calculadora-de-alquiler), [Calculadora de Asequibilidad de Vivienda](/es/calculadoras/calculadora-asequibilidad-vivienda), [Calculadora de Ratio Deuda-Ingreso](/es/calculadoras/calculadora-ratio-deuda-ingreso), [Calculadora de Pago de Deudas](/es/calculadoras/calculadora-pago-deudas) y [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros).

@@ -1,20 +1,26 @@
 ---
 title: "Planificateur de Budget Mensuel"
-metaTitle: "Calculateur de Budget Mensuel : Règle 50/30/20 et Épargne"
-description: "Répartissez votre revenu net mensuel selon la méthode 50/30/20, calculez votre reste à vivre et optimisez votre capacité d'épargne et de désendettement."
-metaDescription: "Planifiez votre budget mensuel avec la règle 50/30/20 : calculez vos charges fixes, votre reste à vivre et votre taux d'épargne selon votre salaire net."
-metaKeywords: "calculateur budget mensuel, planificateur budget familial, règle 50 30 20, calcul reste à vivre, taux d'effort logement, capacité d'épargne mensuelle, gestion budget personnel"
+metaTitle: "Calculateur Budget Mensuel (2026) — Règle 50/30/20"
+description: "Répartissez votre revenu net mensuel selon la méthode 50/30/20, 60/20/20 ou base zéro, lissez vos charges annuelles (÷ 12) et optimisez votre épargne."
+metaDescription: "Calculateur de budget mensuel gratuit 2026 : méthode 50/30/20 ou 60/20/20, budget base zéro, provisions annuelles (÷ 12), matelas de sécurité et export CSV."
+metaKeywords: "calculateur budget mensuel, planificateur budget familial, règle 50 30 20, budget base zéro, reste à vivre, taux d'effort logement, capacité d'épargne mensuelle"
 faqs:
   - question: "Faut-il calculer son budget 50/30/20 sur le salaire net avant ou après impôt ?"
     answer: "Le calcul doit toujours reposer sur votre revenu net disponible réellement encaissé sur votre compte bancaire, c'est-à-dire le salaire net après prélèvement à la source (PAS) en France ou après retenue d'impôt à la source en Belgique, en Suisse et au Canada. Si vous bénéficiez de tickets-restaurant ou d'une mutuelle d'entreprise, leur part patronale ne doit pas gonfler artificiellement votre trésorerie disponible."
   - question: "Comment adapter la règle 50/30/20 si mon loyer dépasse déjà 35 % de mes revenus ?"
-    answer: "Dans les métropoles à forte tension immobilière (Paris, Lyon, Genève, Bruxelles, Montréal, Vancouver), les besoins incompressibles atteignent fréquemment 55 % à 60 % du revenu net. Il convient alors d'adopter une variante 60/20/20 : vous absorbez le surcoût des charges fixes en réduisant l'enveloppe des loisirs à 20 %, afin de sanctuariser les 20 % dédiés à l'épargne."
+    answer: "Dans les métropoles à forte tension immobilière (Paris, Lyon, Genève, Bruxelles, Montréal), les besoins incompressibles atteignent fréquemment 55 % à 60 % du revenu net. Sélectionnez la variante 60/20/20 dans le calculateur : vous absorbez le surcoût du logement en ramenant les loisirs à 20 %, afin de sanctuariser les 20 % dédiés à l'épargne."
   - question: "Où classer les courses alimentaires et les repas au restaurant dans le budget ?"
-    answer: "Seule l'alimentation de base achetée en supermarché ou au marché pour cuisiner à domicile relève de la catégorie des Besoins (50 %). Les restaurants, les livraisons de repas à domicile, les cafés à emporter et l'épicerie fine festive doivent être comptabilisés dans les Envies (30 %), car ils constituent des dépenses de confort modulables."
+    answer: "Seule l'alimentation de base achetée en supermarché ou au marché pour cuisiner à domicile relève de la catégorie des Besoins (50 %). Les restaurants, les livraisons de repas à domicile, les cafés à emporter et les sorties doivent être comptabilisés dans les Envies (30 %), car ils constituent des dépenses de confort modulables."
   - question: "Qu'est-ce que le reste à vivre bancaire et quel est le seuil minimal ?"
     answer: "Le reste à vivre correspond à la somme dont dispose le foyer chaque mois après règlement de toutes les charges fixes et mensualités de crédits pour couvrir l'alimentation, l'habillement et les loisirs. Les banques françaises exigent généralement un reste à vivre minimal compris entre 700 € et 1 000 € pour une personne seule, majoré de 300 € à 400 € par personne à charge."
   - question: "Comment intégrer les dépenses annuelles irrégulières dans un budget mensuel ?"
-    answer: "Additionnez l'ensemble de vos factures non mensuelles (taxe foncière, assurance auto annuelle, entretien de chaudière, cadeaux de fin d'année, budget vacances) et divisez ce total par 12. Virez ce douzième chaque mois sur un livret d'épargne dédié aux charges annuelles pour éviter tout découvert lors des mois d'échéance."
+    answer: "Saisissez vos charges non mensuelles (taxe foncière, assurance auto annuelle, entretien, cadeaux et vacances) dans la section Provisions Annuelles (÷ 12) : le calculateur divise automatiquement le total par 12 pour lisser votre trésorerie et éviter tout découvert."
+  - question: "Qu'est-ce que la méthode du budget base zéro ?"
+    answer: "Le budget base zéro consiste à attribuer une destination précise à chaque euro de revenu net dès le début du mois afin que Revenus nets − Dépenses − Épargne = 0 €. Le bouton 'Affecter le Surplus à l'Épargne' permet d'équilibrer instantanément votre solde non affecté."
+  - question: "Faut-il classer le remboursement anticipé d'un crédit dans les Besoins ou dans l'Épargne ?"
+    answer: "Seules les mensualités contractuelles minimales obligatoires appartiennent aux Besoins (50 %). Tout remboursement anticipé supplémentaire au-dessus du minimum relève de l'enveloppe Épargne et Désendettement (20 %) car il réduit vos intérêts futurs et augmente votre patrimoine net."
+  - question: "Quel montant viser pour son épargne de précaution (matelas de sécurité) ?"
+    answer: "Visez entre 3 et 6 mois de vos Besoins incompressibles sur un support liquide et sans risque (Livret A, LDDS, LEP ou CELI). Notre panneau de diagnostic calcule automatiquement votre cible à 3 et 6 mois ainsi que le nombre de mois nécessaires pour l'atteindre."
 ---
 
 Tenir un budget personnel ou familial ne consiste pas à noter passivement chaque ticket de caisse après coup, mais à attribuer une mission précise à chaque euro ou dollar perçu dès le début du mois. Sans structure claire, l'inflation des dépenses courantes et l'accumulation d'abonnements tacites absorbent progressivement votre capacité d'investissement à long terme.
@@ -81,3 +87,7 @@ Un couple actif résidant à Lyon perçoit un revenu net combiné après impôt 
 - **Appliquez le principe « Payez-vous en premier »** : n'attendez jamais le 30 du mois pour épargner le solde résiduel de votre compte. Programmez un virement automatique permanent de vos 20 % d'épargne le lendemain du versement de votre salaire.
 - **Séparez vos comptes bancaires par fonction** : conservez un compte principal dédié au prélèvement des 50 % de charges fixes, et alimentez une carte secondaire avec votre budget 30 % pour les loisirs.
 - **Ne confondez pas épargne et provision pour dépenses différées** : mettre $150\text{ €}$ de côté chaque mois pour payer ses vacances d'été ou sa taxe foncière d'octobre est une **provision de trésorerie**, et non une épargne patrimoniale à long terme.
+
+## Calculatrices de Finances Personnelles Complémentaires
+
+Complétez votre gestion budgétaire avec notre [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire), [Calculatrice d'Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu), [Calculateur de Loyer](/fr/calculatrices/calculateur-de-loyer), [Calculateur d'Abordabilité Immobilière](/fr/calculatrices/calculateur-abordabilite-maison), [Calculateur de Ratio d'Endettement](/fr/calculatrices/calculateur-ratio-endettement), [Calculateur de Remboursement de Dette](/fr/calculatrices/calculateur-remboursement-dette) et [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne).

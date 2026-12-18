@@ -1,20 +1,26 @@
 ---
 title: "Budgetrechner: Haushaltsbuch & 50/30/20 Regel"
-metaTitle: "Budgetrechner | Haushaltsbudget nach der 50/30/20 Regel"
-description: "Planen und analysieren Sie Ihr monatliches Haushaltsbudget nach der 50/30/20-Regel und dem Nullsummenprinzip. Ermitteln Sie Fixkostenquote, Sparpotenzial und freien Überschuss auf einen Blick."
-metaDescription: "Kostenloser Budgetrechner für Ihr Haushaltsbudget: Berechnen Sie Fixkosten, 50/30/20-Aufteilung, Sparquote und Notgroschen präzise in Euro."
-metaKeywords: "budgetrechner, haushaltsbuch online, 50 30 20 regel, monatsbudget berechnen, fixkostenquote, sparquote berechnen, notgroschen, finanzplanung privat"
+metaTitle: "Budgetrechner (2026) — Haushaltsbuch & 50/30/20"
+description: "Planen und analysieren Sie Ihr Monatsbudget nach der 50/30/20-, 60/20/20-Regel oder als Nullsummen-Budget. Mit Jahresrücklagen (÷ 12), Notgroschen-Ziel & CSV-Export."
+metaDescription: "Kostenloser Budgetrechner 2026: Berechnen Sie Monatsbudget, 50/30/20- oder 60/20/20-Regel, Jahresrücklagen (÷ 12), Notgroschen & Sparquote mit CSV-Export."
+metaKeywords: "budgetrechner, haushaltsbuch online, 50 30 20 regel, nullsummen budget, monatsbudget berechnen, fixkostenquote, sparquote berechnen, notgroschen, finanzplanung privat"
 faqs:
   - question: "Was besagt die 50/30/20-Regel für das private Haushaltsbudget?"
     answer: "Die 50/30/20-Regel gliedert das monatliche Nettoeinkommen in drei klare Zielkorridore: höchstens 50 % für unverzichtbare Grundbedürfnisse (Warmmiete, Energie, Grundnahrungsmittel, Pflichtversicherungen, Mobilität und Mindesttilgung), bis zu 30 % für persönliche Wünsche (Freizeit, Gastronomie, Urlaub, Abonnements) sowie mindestens 20 % für Rücklagen, Vermögensaufbau und beschleunigte Schuldentilgung."
   - question: "Welches Einkommen trage ich im Budgetrechner ein – Brutto oder Netto?"
     answer: "Maßgeblich ist immer das tatsächlich ausgezahlte Nettoeinkommen auf dem Girokonto, also nach Abzug von Lohnsteuer, Solidaritätszuschlag, Kirchensteuer und Sozialabgaben (Kranken-, Pflege-, Renten- und Arbeitslosenversicherung). Bei schwankenden Einkünften, etwa aus Selbstständigkeit oder Provisionen, sollten Sie konservativ mit dem niedrigsten Monatsdurchschnitt der letzten zwölf Monate kalkulieren."
   - question: "Wie berücksichtige ich unregelmäßige Jahreskosten wie Kfz-Versicherung oder Nebenkosten?"
-    answer: "Über monatliche Rücklagentöpfe (sogenannte Sinking Funds): Addieren Sie alle jährlichen, halbjährlichen oder quartalsweisen Fixbeträge – etwa Kfz-Haftpflicht, Rundfunkbeitrag (bzw. ORF-Beitrag oder Serafe), Vereinsbeiträge, Inspektionen und Urlaubsbudget – und teilen Sie die Jahressumme durch zwölf. Dieser Monatsbetrag wird als feste Ausgabe auf ein separates Unterkonto überwiesen, sodass Jahresrechnungen das laufende Budget nie sprengen."
+    answer: "Über monatliche Rücklagentöpfe (Sinking Funds): Tragen Sie jährliche Fixbeträge – etwa Kfz-Haftpflicht, Rundfunkbeitrag, Inspektionen und Urlaub – direkt im Bereich 'Jahresrücklagen (÷ 12)' des Rechners ein. Der Betrag wird automatisch durch 12 geteilt und im Grundbedarf reserviert."
   - question: "Wie hoch sollte der Notgroschen im DACH-Raum sein?"
-    answer: "Als eiserne Liquiditätsreserve gelten drei bis sechs monatliche Grundbedürfnis-Ausgaben auf einem täglich verfügbaren Tagesgeldkonto mit gesetzlicher Einlagensicherung. Angestellte mit sicherem Arbeitsplatz und Anspruch auf Arbeitslosengeld kommen oft mit drei bis vier Monats-Fixkosten aus; Selbstständige, Familien mit Alleinverdiener oder Immobilienbesitzer sollten mindestens sechs Monatsausgaben vorhalten."
+    answer: "Als eiserne Liquiditätsreserve gelten drei bis sechs monatliche Grundbedürfnis-Ausgaben auf einem täglich verfügbaren Tagesgeldkonto mit gesetzlicher Einlagensicherung. Angestellte kommen oft mit 3–4 Monats-Fixkosten aus; Selbstständige, Familien mit Alleinverdiener oder Immobilienbesitzer sollten mindestens 6 Monatsausgaben vorhalten."
   - question: "Funktioniert die 50/30/20-Regel auch bei hohen Großstadtmieten in München, Wien oder Zürich?"
-    answer: "In angespannten Wohnungsmärkten überschreiten die Grundbedürfnisse allein wegen der Warmmiete häufig 55 % bis 60 % des Nettoeinkommens. Die Regel bleibt dennoch als Diagnoseinstrument wertvoll: Der Mehrbedarf im Fixkostenblock muss bewusst aus dem 30-%-Wunschbudget ausgeglichen werden, damit die 20-%-Sparquote für Altersvorsorge und Rücklagen nicht dauerhaft wegbricht."
+    answer: "In angespannten Wohnungsmärkten überschreiten die Grundbedürfnisse allein wegen der Warmmiete häufig 55 % bis 60 % des Nettoeinkommens. Wählen Sie im Rechner die Vorlage 60/20/20: Der Mehrbedarf im Fixkostenblock wird bewusst aus dem Wunschbudget (20 %) ausgeglichen, damit die 20-%-Sparquote erhalten bleibt."
+  - question: "Was ist ein Nullsummen-Budget (Zero-Based Budgeting)?"
+    answer: "Beim Nullsummen-Budget wird jedem einzelnen Euro des Nettoeinkommens bereits vor Monatsbeginn eine konkrete Kategorie oder Sparrate zugewiesen, sodass am Ende exakt 0 € unverplant bleiben. Über 'Überschuss dem Sparen zuweisen' gleicht unser Rechner den freien Puffer per Klick aus."
+  - question: "Wie trenne ich Grundnahrungsmittel von Gastronomie und Lieferdiensten?"
+    answer: "Basis-Supermarkteinkäufe für den täglichen Haushaltsbedarf zählen zu den Grundbedürfnissen (50 %). Restaurantbesuche, Coffee-to-go, Lieferdienste und Bars gehören hingegen in den Block Wünsche (30 %), da sie sich bei Bedarf kurzfristig reduzieren lassen."
+  - question: "Warum zählt der Rechner Sparraten nicht zu den Ausgaben?"
+    answer: "Sparraten für Tagesgeld, ETF-Sparpläne oder freiwillige Sondertilgungen erhöhen Ihr Nettovermögen und sind kein Konsum. Die saubere Trennung zwischen realen Ausgaben (Bedarf + Wünsche) und Sparen zeigt Ihre echte Sparquote und erlaubt eine realistische 5-Jahres-Vermögensprognose."
 ---
 
 Ein hohes Gehalt schützt allein nicht vor finanziellen Engpässen: Ohne klare Zuordnung der monatlichen Zahlungsströme fließen überschüssige Beträge erfahrungsgemäß unbemerkt in laufenden Konsum, schleichende Abonnements und ungeplante Einzelkäufe. Ein strukturiertes **Haushaltsbudget** schafft dagegen Transparenz über die eigene **Fixkostenquote**, deckt versteckte Kostenfresser auf und macht planbar, welcher Betrag monatlich sicher für Rücklagen, Altersvorsorge und Vermögensaufbau zur Verfügung steht.
@@ -85,3 +91,7 @@ Wer sein Budget im DACH-Raum plant, sollte landestypische Zahlungsstrukturen sau
 - **Schuldentilgung sauber trennen:** Vertraglich verpflichtende Mindestraten laufender Kredite gehören zu den Grundbedürfnissen, weil ein Zahlungsverzug sofort Konsequenzen hat. Freiwillige Sondertilgungen über das Pflichtminimum hinaus zählen dagegen rechnerisch zum 20-%-Block für Entschuldung und Vermögensaufbau.
 - **Drei-Konten-Modell etablieren:** Trennen Sie Fixkostenkonto, variables Alltagskonto und Tagesgeldkonto strikt voneinander. So sehen Sie auf dem Konsumkonto jederzeit das tatsächlich noch verfügbare Freizeitbudget, ohne Miete, Versicherungen oder Sparziele zu gefährden.
 - **Quartalsweise Budgetprüfung durchführen:** Überprüfen Sie alle drei Monate laufende Strom-, Mobilfunk-, Internet- und Versicherungsverträge sowie kaum genutzte Abonnements auf Einsparpotenziale und passen Sie Ihre Daueraufträge bei jeder Gehaltserhöhung proportional an, damit Ihr Lebensstandard nicht schleichend Ihre Sparquote auffrisst.
+
+## Verwandte Finanz- & Haushaltsrechner
+
+Vertiefen Sie Ihre private Finanzplanung mit unserem [Gehaltsrechner](/de/rechner/gehaltsrechner), [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner), [Mietrechner](/de/rechner/mietrechner), [Haus-Erschwinglichkeits-Rechner](/de/rechner/haus-erschwinglichkeits-rechner), [Schulden-Einkommens-Verhältnis-Rechner](/de/rechner/schulden-einkommens-verhaeltnis-rechner), [Schulden-Tilgungs-Rechner](/de/rechner/schulden-tilgungs-rechner) und [Spar-Rechner](/de/rechner/spar-rechner).
