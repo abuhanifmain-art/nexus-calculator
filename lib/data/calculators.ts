@@ -1180,14 +1180,45 @@ const baseCalculators: CalculatorDef[] = [
     },
     title: "Currency Calculator",
     category: "Financial",
-    description: "Convert between global currencies with our free online currency converter. Instantly get up-to-date exchange rates.",
+    description: "Convert 160+ global currencies at live mid-market exchange rates, simulate Visa, bank, and DCC FX markups, and compare 8 major currencies side-by-side.",
     meta: {
-       title: "Currency Calculator | Live Exchange Rates & Converter",
-       description: "Free online currency calculator. Instantly convert between global currencies using live exchange rates. perfect for travel, business, and finance.",
-       keywords: "currency calculator, currency converter, exchange rates, foreign exchange, money converter",
-      lastUpdated: "2025-03-01"
+      title: "Currency Converter & Live Exchange Rates (2026)",
+      description: "Free live currency converter for 160+ currencies. Compare mid-market rates, Visa & bank FX markups, hidden DCC fees, and multi-currency payouts instantly.",
+      keywords: "currency converter, currency calculator, exchange rate calculator, foreign exchange calculator, visa currency converter, multi currency calculator, live exchange rates",
+      lastUpdated: "2026-12-18"
     },
-    fields: [],
+    fields: [
+      { id: "amount", label: "Amount to Convert", type: "currency", defaultValue: 1000, min: 0 },
+      {
+        id: "fromCurrency",
+        label: "From Currency",
+        type: "select",
+        defaultValue: "USD",
+        options: [
+          { label: "USD — US Dollar ($)", value: "USD" },
+          { label: "EUR — Euro (€)", value: "EUR" },
+          { label: "GBP — British Pound (£)", value: "GBP" },
+          { label: "CHF — Swiss Franc", value: "CHF" },
+          { label: "CAD — Canadian Dollar", value: "CAD" },
+          { label: "JPY — Japanese Yen (¥)", value: "JPY" }
+        ]
+      },
+      {
+        id: "toCurrency",
+        label: "To Currency",
+        type: "select",
+        defaultValue: "EUR",
+        options: [
+          { label: "EUR — Euro (€)", value: "EUR" },
+          { label: "USD — US Dollar ($)", value: "USD" },
+          { label: "GBP — British Pound (£)", value: "GBP" },
+          { label: "CHF — Swiss Franc", value: "CHF" },
+          { label: "CAD — Canadian Dollar", value: "CAD" },
+          { label: "JPY — Japanese Yen (¥)", value: "JPY" }
+        ]
+      },
+      { id: "markupPct", label: "Bank / Card FX Markup (%)", type: "percent", defaultValue: 0, min: 0, max: 25, step: 0.1 }
+    ],
     logicModule: "financial"
   },
   {

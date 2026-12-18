@@ -1,18 +1,24 @@
 ---
 title: "Währungsrechner"
-metaTitle: "Währungsrechner: Aktuelle Wechselkurse präzise berechnen"
-description: "Rechnen Sie Weltwährungen wie EUR, CHF, USD und GBP zum aktuellen Devisenmittelkurs um und durchschauen Sie Kreuzkurse sowie versteckte Bankaufschläge."
-metaDescription: "Kostenloser Währungsrechner für EUR, CHF, USD & GBP zum Devisenmittelkurs. Verstehen Sie Kreuzkurse, Geld-Brief-Spannen und vermeiden Sie Gebühren."
-metaKeywords: "währungsrechner, wechselkurs rechner, devisenrechner, eur in chf, usd in eur, kreuzkurs berechnen, devisenmittelkurs, fremdwährungsgebühr"
+metaTitle: "Währungsrechner: Aktuelle Wechselkurse (2026)"
+description: "Rechnen Sie über 160 Weltwährungen (EUR, CHF, USD, GBP) zum Live-Devisenmittelkurs um, simulieren Sie Bankaufschläge, Visa- & DCC-Gebühren und vergleichen Sie 8 Währungen gleichzeitig."
+metaDescription: "Rechnen Sie 160+ Währungen (EUR, CHF, USD, GBP) zum Live-Devisenmittelkurs um. Vergleichen Sie Bankaufschläge, Visa-Kurse, DCC-Gebühren & Multi-Währungen."
+metaKeywords: "währungsrechner, wechselkurs rechner, devisenrechner, eur in chf, usd in eur, visa wechselkurs rechner, kreuzkurs berechnen, devisenmittelkurs, fremdwährungsgebühr"
 faqs:
   - question: "Warum weicht der Kurs meiner Bank oder Kreditkarte vom angezeigten Devisenmittelkurs ab?"
     answer: "Der Währungsrechner zeigt den neutralen Devisenmittelkurs aus dem Interbankenhandel an, also die exakte Mitte zwischen Ankaufs- und Verkaufskurs. Banken, Kartenanbieter und Wechselstuben rechnen dagegen mit einer Geld-Brief-Spanne und oft einem zusätzlichen Fremdwährungsentgelt von 1,5 % bis 2,5 %, wodurch Ihr realer Abrechnungskurs ungünstiger ausfällt."
   - question: "Wie ermittelt der Währungsrechner den direkten Kurs zwischen zwei Währungen wie Euro und Schweizer Franken?"
-    answer: "Der Rechner nutzt den US-Dollar als gemeinsame Basiswährung und berechnet daraus den exakten Kreuzkurs durch Triangulation: Der Zielkurs pro US-Dollar wird durch den Ausgangskurs pro US-Dollar geteilt. So bleiben alle Umrechnungen über mehr als hundert Weltwährungen hinweg konsistent und in beide Richtungen sofort umkehrbar."
+    answer: "Der Rechner nutzt den US-Dollar als gemeinsame Basiswährung und berechnet daraus den exakten Kreuzkurs durch Triangulation: Der Zielkurs pro US-Dollar wird durch den Ausgangskurs pro US-Dollar geteilt. So bleiben alle Umrechnungen über mehr als 160 Weltwährungen hinweg konsistent und in beide Richtungen sofort umkehrbar."
   - question: "Worin liegt der Unterschied zwischen Devisenkurs und Sortenkurs?"
     answer: "Der Devisenkurs gilt für unbare Zahlungen wie Überweisungen, Wertpapierkäufe und Kartenzahlungen. Der Sortenkurs betrifft physisches Bargeld am Bankschalter oder in Wechselstuben. Da Transport, Lagerung und Versicherung von Banknoten hohe Kosten verursachen, liegt die Spanne beim Sortenkurs häufig zwischen 4 % und 10 %."
   - question: "Sollte ich am Kartenterminal im Ausland in Euro oder in der Landeswährung bezahlen?"
     answer: "Wählen Sie am Kartenterminal und am Geldautomaten grundsätzlich die Abrechnung in der Landeswährung, also beispielsweise CHF in der Schweiz oder USD in den USA. Die angebotene Abrechnung in Euro oder Heimatwährung nutzt die dynamische Währungsumrechnung (DCC) und schlägt regelmäßig 5 % bis 12 % auf den echten Wechselkurs auf."
+  - question: "Wie vergleiche ich Visa-Reisekarten, Hausbanken und Flughafen-Wechselstuben direkt im Rechner?"
+    answer: "Nutzen Sie den integrierten Gebührensimulator direkt unter dem Umrechner: Mit einem Klick vergleichen Sie den neutralen Devisenmittelkurs, gebührenfreie Visa-Reisekarten (~0,4 %), spezialisierte FX-Dienste, Hausbank-Überweisungen (Aufschlag + Fixgebühr) sowie Flughafen-Wechselstuben und sehen sofort Ihren echten Nettobetrag."
+  - question: "Kann ich einen Betrag gleichzeitig in mehrere Währungen wie CHF, USD und GBP umrechnen?"
+    answer: "Ja. Im Tab Multi-Währungs-Board (8) wird Ihr eingegebener Betrag parallel in 8 wichtige Weltwährungen (USD, EUR, GBP, CHF, CAD, AUD, JPY, MXN) umgerechnet – inklusive Netto-Ansicht nach Gebühren und Ein-Klick-Wechsel der Zielwährung."
+  - question: "Warum zeigen Währungen wie der Japanische Yen (JPY) keine Nachkommastellen an?"
+    answer: "Währungen wie JPY, KRW, HUF, VND oder ISK werden im täglichen Zahlungsverkehr ohne Nachkommastellen abgerechnet, während etwa der Kuwait-Dinar (KWD) drei Nachkommastellen verwendet. Unser Rechner berücksichtigt automatisch die offizielle Dezimalpräzision jeder Währung."
   - question: "Welche Wechselkurse gelten für Rechnungen und die Steuererklärung im DACH-Raum?"
     answer: "Für geschäftliche Rechnungen, Umsatzsteuer und Einkommensteuer sind amtliche Referenzkurse maßgeblich statt beliebiger Tageskurse. In Deutschland und Österreich veröffentlichen die Europäische Zentralbank (EZB) und die Finanzministerien verbindliche monatliche Umsatzsteuer-Umrechnungskurse, in der Schweiz gibt die Eidgenössische Steuerverwaltung (ESTV) amtliche Monatsmittelkurse vor."
 ---
@@ -73,3 +79,11 @@ Allein die Entscheidung zwischen einer gebührenfreien Reise-Kreditkarte und der
 - **Wochenendaufschläge beachten:** Viele Direkt- und Smartphone-Banken erheben zwischen Freitagabend und Sonntagabend 0,5 % bis 1,0 % Sicherheitsaufschlag, weil der globale Devisenhandel ruht. Planen Sie größere Währungstausche und Überweisungen möglichst an Werktagen.
 - **Euro-Schweiz-Überweisungen korrekt anweisen:** Kostenfreie SEPA-Überweisungen gelten in der Schweiz nur für Beträge in Euro. Bei einer CHF-Überweisung aus Deutschland oder Österreich fallen Auslandsgebühren und mitunter Korrespondenzbankkosten an; prüfen Sie die Entgeltregelung (`SHARE`, `OUR`, `BEN`) oder nutzen Sie spezialisierte Grenzgängerkonten.
 - **Amtliche Steuerkurse für Buchhaltung nutzen:** Unternehmer und Grenzgänger sollten für Umsatzsteuer- und Einkommensteuererklärungen die offiziellen Monatskurse von EZB, BMF (Deutschland und Österreich) oder ESTV (Schweiz) heranziehen, statt zufällige Momentaufnahmen zu verbuchen.
+
+## Verwandte Finanz- und Umrechnungsrechner
+
+- [Mehrwertsteuer-Rechner](/de/rechner/mehrwertsteuer-rechner) — Berechnen Sie Netto-, Brutto- und MwSt.-Beträge für Deutschland, Österreich und die Schweiz.
+- [Trinkgeldrechner](/de/rechner/trinkgeldrechner) — Ermitteln Sie Trinkgeld und Pro-Kopf-Anteile auf Auslandsreisen schnell und fehlerfrei.
+- [Inflationsrechner](/de/rechner/inflationsrechner) — Berechnen Sie den realen Kaufkraftverlust von Euro, Franken oder US-Dollar über die Jahre.
+- [Budgetrechner](/de/rechner/budgetrechner) — Planen Sie Reisebudgets, monatliche Fixkosten und Auslandsüberweisungen strukturiert.
+- [Einheitenumrechner](/de/rechner/einheitenumrechner) — Rechnen Sie Längen, Gewichte, Temperaturen und Volumen direkt neben Ihren Währungen um.
