@@ -6,6 +6,7 @@ import { routing, resolveIntlHref } from '../../i18n/routing';
 import { FavoriteCalculatorLink } from "../components/FavoriteCalculatorLink";
 import { HomeSearchBar } from "../components/HomeSearchBar";
 import { NewsletterForm } from "../components/NewsletterForm";
+import { AdSenseContainer } from "../components/AdSenseContainer";
 import dynamic from 'next/dynamic';
 import {
   heroCopy,
@@ -414,6 +415,17 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       <section className="relative z-20 -mt-6 sm:-mt-10 max-w-[900px] mx-auto px-4 sm:px-6 w-full">
         <HomeSearchBar />
       </section>
+
+      {/* High-Viewability Homepage Horizontal Display Banner (Cleanly separated below search bar) */}
+      <div className="max-w-[970px] mx-auto px-4 sm:px-6 pt-8 print:hidden">
+        <AdSenseContainer
+          slot="home_content_top"
+          format="horizontal"
+          responsive={true}
+          lazy={false}
+          className="my-0"
+        />
+      </div>
 
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16 space-y-16 sm:space-y-24">
         

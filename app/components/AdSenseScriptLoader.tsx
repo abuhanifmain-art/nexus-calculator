@@ -68,43 +68,32 @@ export function AdSenseScriptLoader({ adClientId }: { adClientId: string }) {
   const pathname = usePathname();
 
   useEffect(() => {
-    if (!adClientId || typeof window === 'undefined') return;
+    if (!adClientId || typeof window === 'undefined' || typeof document === 'undefined') return;
 
     // 1. Never load AdSense on blocked utility/auth/search/admin/community/legal/SaaS routes
-    if (isAdSenseBlockedPath(pathname)) {
+    if (isAdSenseBlockedPath(pathname) || isAdSenseBlockedPath(window.location.pathname)) {
       return;
     }
 
-    // 2. Verify after DOM paint that this is not a 404/error view or thin/empty shell
-    const timer = window.setTimeout(() => {
-      if (isAdSenseBlockedPath(window.location.pathname)) return;
+    // 2. Never load on 404 / NotFoundView or pages marked noindex
+    if (document.querySelector('[data-nexus-404="true"]')) return;
+    const robotsMeta = document.querySelector('meta[name="robots"]');
+    if (robotsMeta && robotsMeta.getAttribute('content')?.toLowerCase().includes('noindex')) {
+      return;
+    }
 
-      // Never load on 404 / NotFoundView or pages marked noindex
-      if (document.querySelector('[data-nexus-404="true"]')) return;
-      const robotsMeta = document.querySelector('meta[name="robots"]');
-      if (robotsMeta && robotsMeta.getAttribute('content')?.toLowerCase().includes('noindex')) {
-        return;
-      }
+    // 3. Avoid duplicate script injection (load immediately without stacked setTimeout latency
+    //    so fast calculator sessions start bidding immediately for higher Active View Viewability)
+    const existingScript = document.querySelector(
+      'script[src*="pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"]'
+    );
+    if (existingScript) return;
 
-      // Ensure substantial publisher text content exists in #global-content (>= 600 chars)
-      const mainEl = document.getElementById('global-content');
-      const visibleTextLength = (mainEl?.innerText || '').replace(/\s+/g, ' ').trim().length;
-      if (visibleTextLength < 600) return;
-
-      // Avoid duplicate script injection
-      const existingScript = document.querySelector(
-        'script[src*="pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"]'
-      );
-      if (existingScript) return;
-
-      const script = document.createElement('script');
-      script.async = true;
-      script.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adClientId}`;
-      script.crossOrigin = 'anonymous';
-      document.head.appendChild(script);
-    }, 50);
-
-    return () => window.clearTimeout(timer);
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adClientId}`;
+    script.crossOrigin = 'anonymous';
+    document.head.appendChild(script);
   }, [adClientId, pathname]);
 
   return null;

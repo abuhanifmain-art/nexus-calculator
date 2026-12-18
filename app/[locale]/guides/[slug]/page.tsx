@@ -674,9 +674,9 @@ export default async function GuideArticlePage({
           </section>
         )}
 
-        {/* ── In-Content Ad Placement (After In-Depth Guide) ────────────── */}
+        {/* ── Lazy-Loaded In-Content Ad Placement (After In-Depth Guide) ────────────── */}
         <div className="my-10 block w-full print:hidden">
-          <AdSenseContainer slot="guide_content_bottom" />
+          <AdSenseContainer slot="guide_content_bottom" lazy={true} />
         </div>
 
         {/* ── Prev / Next Navigation ─────────────────────────────────── */}

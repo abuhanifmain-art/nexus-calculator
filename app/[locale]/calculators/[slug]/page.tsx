@@ -948,6 +948,17 @@ export default async function CalculatorPage({ params }: { params: Promise<{ slu
             locale={resolvedParams.locale}
           />
 
+          {/* High-Viewability Above-Calculator Horizontal Display Ad (Mobile & Desktop, cleanly separated from interactive inputs) */}
+          <div className="my-6 w-full max-w-[728px] mx-auto print:hidden">
+            <AdSenseContainer
+              slot="calculator_content_top"
+              format="horizontal"
+              responsive={true}
+              lazy={false}
+              className="my-0"
+            />
+          </div>
+
           {/* 1-Click Real-World Scenario Presets Bar */}
           <ScenarioPresetsBar
             fields={clientCalcDef.fields}
@@ -977,11 +988,6 @@ export default async function CalculatorPage({ params }: { params: Promise<{ slu
             title={pageTitle || calc.title} 
             calcSlug={calc.slug}
           />
-
-          {/* High-Viewability Display Ad immediately below calculation results (Mobile & Desktop, cleanly separated from inputs) */}
-          <div className="my-8 w-full print:hidden">
-            <AdSenseContainer slot="calculator_content_top" format="auto" />
-          </div>
 
           {/* Next-Step Workflow Chaining Engine */}
           <NextStepWorkflowCard
@@ -1149,9 +1155,9 @@ export default async function CalculatorPage({ params }: { params: Promise<{ slu
             <ProbabilitySeoContent />
           )}
 
-          {/* Ad Placement below in-depth guide (Separated from top ad for clean UX & policy compliance) */}
+          {/* Lazy-Loaded Ad Placement below in-depth guide (IntersectionObserver prevents 0%–3% unviewed requests) */}
           <div className="my-10 w-full print:hidden">
-            <AdSenseContainer slot="calculator_content_bottom" format="auto" />
+            <AdSenseContainer slot="calculator_content_bottom" format="auto" lazy={true} />
           </div>
 
           {/* FAQ Section — Animated Accordion */}
@@ -1324,13 +1330,13 @@ export default async function CalculatorPage({ params }: { params: Promise<{ slu
             </ul>
           </div>
 
-          {/* Sticky Working-Area Sidebar Display Ad (Desktop only — stays visible while user works in calculator & scrolls) */}
-          <div className="hidden lg:block sticky top-28 self-start w-full pt-2">
+          {/* Lazy Sticky Working-Area Sidebar Display Ad (Desktop only — responsive vertical unlocks 300x600 Half-Page + 300x250 bids) */}
+          <div className="hidden lg:block sticky top-28 self-start w-full max-w-[300px] mx-auto pt-2">
             <AdSenseContainer
               slot="calculator_sidebar_sticky"
-              format="rectangle"
-              responsive={false}
-              style={{ width: '300px', height: '250px' }}
+              format="vertical"
+              responsive={true}
+              lazy={true}
               className="my-0"
             />
           </div>

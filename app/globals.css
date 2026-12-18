@@ -149,9 +149,9 @@ article table,
 /* ── Back to Top Button ─────────────────────────────────── */
 .back-to-top {
   position: fixed;
-  bottom: calc(2rem + env(safe-area-inset-bottom, 0px));
-  right: 2rem;
-  z-index: 999;
+  bottom: calc(6rem + env(safe-area-inset-bottom, 0px));
+  right: 1.25rem;
+  z-index: 40;
   background: var(--color-brand);
   color: #fff;
   border: none;

@@ -468,12 +468,13 @@ export default async function ToolPage({ params }: { params: Promise<{ locale: s
           href={currentToolHref}
         />
 
-        {/* Above-the-Fold Horizontal Leaderboard Banner (Desktop/Tablet only — responsive horizontal for higher match rate) */}
-        <div className="hidden md:block w-full max-w-[728px] mx-auto print:hidden">
+        {/* Above-the-Fold Horizontal Leaderboard Banner (Mobile & Desktop — responsive horizontal for high viewability) */}
+        <div className="block w-full max-w-[728px] mx-auto print:hidden">
           <AdSenseContainer
             slot="tools_content_top"
             format="horizontal"
             responsive={true}
+            lazy={false}
             className="my-2"
           />
         </div>
@@ -505,9 +506,9 @@ export default async function ToolPage({ params }: { params: Promise<{ locale: s
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 pt-8">
           <div className="lg:col-span-2 space-y-12">
-            {/* High-Viewability Horizontal Ad (Safely separated below interactive tool workspace) */}
+            {/* Lazy-Loaded Horizontal Ad (Safely separated below interactive tool workspace; loads on scroll for high viewability) */}
             <div className="block w-full max-w-[728px] mx-auto print:hidden">
-              <AdSenseContainer slot="tools_content_middle" />
+              <AdSenseContainer slot="tools_content_middle" format="horizontal" lazy={true} />
             </div>
 
             {/* Companion Guide Callout */}
@@ -786,13 +787,13 @@ export default async function ToolPage({ params }: { params: Promise<{ locale: s
               </div>
             )}
 
-            {/* Sticky Working-Area Sidebar Display Ad (Desktop only — stays visible while user scrolls tool docs) */}
-            <div className="hidden lg:block sticky top-28 w-full pt-2">
+            {/* Lazy Sticky Working-Area Sidebar Display Ad (Desktop only — unlocks 300x600 Half-Page & 300x250 bids) */}
+            <div className="hidden lg:block sticky top-28 w-full max-w-[300px] mx-auto pt-2">
               <AdSenseContainer
                 slot="tools_sidebar_sticky"
-                format="rectangle"
-                responsive={false}
-                style={{ width: '300px', height: '250px' }}
+                format="vertical"
+                responsive={true}
+                lazy={true}
                 className="my-0"
               />
             </div>

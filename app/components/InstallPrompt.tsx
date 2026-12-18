@@ -32,8 +32,8 @@ export function InstallPrompt() {
     const handler = (e: Event) => {
       e.preventDefault();
       setDeferredPrompt(e as BeforeInstallPromptEvent);
-      // Show banner after a 5 second delay so it doesn't feel aggressive
-      setTimeout(() => setShowPrompt(true), 5000);
+      // Delay prompt so it never interrupts immediate calculator usage or initial ad viewability
+      setTimeout(() => setShowPrompt(true), 45000);
     };
 
     window.addEventListener("beforeinstallprompt", handler);
@@ -60,8 +60,8 @@ export function InstallPrompt() {
 
   return (
     <div
-      className="fixed left-4 right-4 sm:left-auto sm:right-6 sm:max-w-sm z-50 animate-in slide-in-from-bottom duration-500"
-      style={{ bottom: 'calc(1rem + env(safe-area-inset-bottom, 0px))' }}
+      className="fixed left-4 right-4 sm:left-auto sm:right-6 sm:max-w-sm z-40 animate-in slide-in-from-bottom duration-500"
+      style={{ bottom: 'calc(6.5rem + env(safe-area-inset-bottom, 0px))' }}
     >
       <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-2xl p-5 relative overflow-hidden">
         {/* Decorative gradient strip */}
