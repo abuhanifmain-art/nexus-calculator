@@ -379,14 +379,20 @@ const baseCalculators: CalculatorDef[] = [
     },
     title: "Investment Calculator",
     category: "Financial",
-    description: "Calculate the future value of your investment and see compound growth over time.",
+    description: "Project future portfolio growth with compound interest, inflation-adjusted purchasing power, ETF fee drag, capital gains tax, and 4% rule passive income.",
     meta: {
-      title: "Investment Calculator | Track Future Wealth Projection",
-      description: "Explore how your money can grow over time with compound interest. Calculate starting principles, monthly contributions, and estimated returns.",
-      keywords: "investment calculator, compounding interest, future value of money, investment growth, earnings calculator",
-      lastUpdated: "2025-03-01"
+      title: "Investment Calculator (2026) — Compound & Real ROI",
+      description: "Free 2026 investment calculator with inflation adjustment, ETF fee drag (TER), capital gains tax, 4% rule passive income, return scenarios & CSV export.",
+      keywords: "investment calculator, compound interest calculator, inflation adjusted return, etf fee drag, 4 percent rule, future wealth projection",
+      lastUpdated: "2026-12-18"
     },
-    fields: [], // Handled by custom view
+    fields: [
+      { id: "startingAmount", label: "Starting Principal", type: "currency", defaultValue: 10000, min: 0, max: 100000000 },
+      { id: "additionalContribution", label: "Recurring Monthly Contribution", type: "currency", defaultValue: 500, min: 0, max: 1000000 },
+      { id: "expectedReturnPct", label: "Expected Annual Return (%)", type: "percent", defaultValue: 7, min: -20, max: 50 },
+      { id: "inflationRatePct", label: "Annual Inflation Rate (%)", type: "percent", defaultValue: 3, min: 0, max: 25 },
+      { id: "yearsToGrow", label: "Investment Horizon (Years)", type: "years", defaultValue: 20, min: 1, max: 60 }
+    ],
     logicModule: "financial"
   },
   {

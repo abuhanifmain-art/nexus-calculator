@@ -1,9 +1,9 @@
 ---
 title: "Calculatrice d'Investissement"
-metaTitle: "Calculatrice d'Investissement : Intérêts Composés et Gains"
-description: "Projetez la valeur future de votre patrimoine financier à partir de votre capital initial, de vos versements périodiques et de votre taux de rendement annuel."
-metaDescription: "Simulez la valeur future de vos placements avec intérêts composés, versements mensuels ou annuels et ajustement à l'inflation pour bâtir votre capital."
-metaKeywords: "calculatrice investissement, simulateur intérêts composés, valeur future placement, versements programmés, rendement réel inflation, PEA assurance-vie, règle des 72"
+metaTitle: "Calculatrice Investissement (2026) — Intérêts Composés"
+description: "Projetez la valeur future de votre patrimoine avec intérêts composés, inflation réelle, frais ETF (TER), fiscalité sur plus-values et rente mensuelle (règle des 4 %)."
+metaDescription: "Calculatrice d'investissement gratuite 2026 : intérêts composés, pouvoir d'achat réel, frais ETF (TER), fiscalité, règle des 4 % et export Excel CSV."
+metaKeywords: "calculatrice investissement, simulateur intérêts composés, valeur future placement, frais etf ter, rendement réel inflation, PEA assurance-vie, règle des 4 pour cent"
 faqs:
   - question: "Comment la fréquence des versements influence-t-elle la valeur finale d'un placement ?"
     answer: "À effort d'épargne annuel identique, des versements mensuels produisent un capital final supérieur à un versement annuel unique effectué en fin d'exercice. Chaque mensualité commence à capitaliser immédiatement au lieu d'attendre la fin de l'année. Sur les marchés boursiers volatils, des apports mensuels réguliers permettent aussi de lisser automatiquement le prix moyen d'acquisition des titres."
@@ -15,6 +15,12 @@ faqs:
     answer: "Les frais annuels de gestion amputent directement le taux de capitalisation composé : passer d'un rendement net de 7,00 % à 5,50 % à cause de 1,50 % de frais supplémentaires réduit le capital final de plus de 18 % sur 20 ans. De même, loger ses placements dans une enveloppe capitalisante fiscalement optimisée (PEA, assurance-vie ou PER en France, CELI ou REER au Canada, Pilier 3a en Suisse) évite un frottement fiscal annuel sur les plus-values et dividendes."
   - question: "À quoi sert la règle des 72 pour vérifier rapidement une projection ?"
     answer: "La règle des 72 est une formule mentale simple qui estime le nombre d'années nécessaires au doublement d'un capital sans apport supplémentaire : il suffit de diviser 72 par le taux de rendement annuel exprimé en pourcentage. À 6 % par an, un capital double en environ 12 ans ; à 8 %, il double en 9 ans."
+  - question: "Comment fonctionne la règle des 4 % pour calculer une rente mensuelle ?"
+    answer: "La règle des 4 % indique qu'un portefeuille diversifié permet de retirer environ 4 % de sa valeur par an (ajusté à l'inflation) sur 30 ans. Notre simulateur affiche directement la rente mensuelle réelle nette d'impôt correspondante."
+  - question: "Quel avantage procure une indexation annuelle (hausse) des versements ?"
+    answer: "Revaloriser automatiquement votre épargne mensuelle de 2 % à 3 % chaque année au rythme de vos revenus protège votre effort contre l'inflation et augmente nettement le capital final à 20 ou 30 ans."
+  - question: "Quelle différence entre versement en début ou en fin de période ?"
+    answer: "Effectuer votre virement programmé en début de mois plutôt qu'en fin de mois permet à chaque mensualité de capitaliser un mois de plus, améliorant mécaniquement le capital final sur le long terme."
 ---
 
 Construire un patrimoine financier solide — pour préparer la retraite, financer les études de ses enfants ou bâtir un complément de revenu — repose rarement sur une opération spéculative isolée. L'enrichissement durable obéit à une mécanique mathématique éprouvée qui conjugue trois leviers multiplicatifs : le **capital initial**, la **régularité des versements programmés** et la **durée de capitalisation composée**.
@@ -77,3 +83,7 @@ Durant les dix premières années, vos propres versements forment encore l'essen
 * **Déduire les frais annuels courants** : Saisissez toujours un rendement *net de frais*. Sur notre exemple à 20 ans, un surcoût de **1,50 %** de frais (ramenant le rendement de 7,00 % à 5,50 %) réduit le solde final de **196 665 €** à **160 654 €**, soit **36 011 €** évaporés.
 * **Privilégier des enveloppes fiscales capitalisantes** : Sur un compte-titres ordinaire, l'imposition immédiate des dividendes et arbitrages (prélèvement forfaitaire unique de 30 % en France ou précompte mobilier en Belgique) freine la capitalisation. Recourir au PEA, au PER, à l'assurance-vie, au CELI ou REER au Canada, ou au Pilier 3a en Suisse maximise la croissance brute jusqu'au retrait.
 * **Maintenir la discipline et gérer la séquence des rendements** : Les marchés financiers alternent années haussières et replis temporaires, rendant vaine toute tentative d'anticiper les points bas. Automatiser un virement mensuel supprime le biais émotionnel, tandis que la sécurisation progressive du portefeuille trois à cinq ans avant votre objectif protège le capital acquis contre une baisse boursière tardive.
+
+## Calculatrices d'Investissement et de Patrimoine Complémentaires
+
+Affinez votre stratégie patrimoniale avec notre [Calculatrice TRI (IRR)](/fr/calculatrices/calculatrice-tri), [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes), [Calculatrice de Réinvestissement des Dividendes](/fr/calculatrices/calculatrice-de-reinvestissement-des-dividendes), [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite), [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation), [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne) et [Calculateur de Budget Mensuel](/fr/calculatrices/calculateur-budget).

@@ -1,20 +1,26 @@
 ---
 title: "Calculadora de Inversiones"
-metaTitle: "Calculadora de Inversiones | Proyección de Riqueza Futura"
-description: "Calcula el valor futuro de tus inversiones combinando capital inicial, aportaciones periódicas, interés compuesto, inflación e impuestos."
-metaDescription: "Explora cómo puede crecer tu dinero con el tiempo usando el interés compuesto. Calcula tu capital, contribuciones mensuales y rendimientos estimados."
-metaKeywords: "calculadora de inversiones, interes compuesto, valor futuro, crecimiento de inversion, calculadora de ganancias, rentabilidad cartera, tasa anual equivalente"
+metaTitle: "Calculadora de Inversiones (2026) — Interés Compuesto"
+description: "Calcula el valor futuro de tus inversiones con interés compuesto, ajuste por inflación, impacto de comisiones (TER), impuestos y renta pasiva del 4 %."
+metaDescription: "Calculadora gratuita de inversiones 2026: interés compuesto, inflación real, impacto de comisiones (TER), impuestos, regla del 4 % y exportación CSV."
+metaKeywords: "calculadora de inversiones, interes compuesto, valor futuro, crecimiento de inversion, comisiones etf ter, regla del 4 por ciento, rentabilidad real"
 faqs:
   - question: "¿Cuál es la diferencia entre interés simple e interés compuesto en una inversión?"
     answer: "El interés simple calcula los rendimientos únicamente sobre el capital inicial depositado, generando un crecimiento lineal. El interés compuesto reinvierte automáticamente los dividendos y ganancias obtenidos en cada período, de modo que los intereses pasados generan nuevos intereses y producen una curva de crecimiento exponencial."
   - question: "¿Qué tasa de rentabilidad anual es realista proyectar a largo plazo?"
     answer: "Para una cartera diversificada 100 % en renta variable global (como los índices S&P 500 o MSCI World), la rentabilidad histórica nominal media se sitúa entre el 8 % y el 10 % anual antes de inflación (6 % a 7 % real). Para una cartera mixta equilibrada (60 % acciones y 40 % bonos), una estimación prudente oscila entre el 5.5 % y el 7 % nominal anual."
   - question: "¿Cómo afecta la frecuencia de capitalización al valor futuro de mi cartera?"
-    answer: "Cuanto mayor sea la frecuencia con la que se liquidan y reinvierten los rendimientos (mensual o diaria frente a anual), mayor será la Tasa Anual Equivalente (TAE). Por ejemplo, un tipo nominal anual del 8 % capitalizado mensualmente equivale a una TAE efectiva del 8.30 %."
+    answer: "Cuanto mayor sea la frecuencia con la que se liquidan y reinvierten los rendimientos (mensual frente a anual), mayor será la Tasa Anual Equivalente (TAE). Por ejemplo, un tipo nominal anual del 8 % capitalizado mensualmente equivale a una TAE efectiva del 8.30 %."
   - question: "¿Es mejor invertir una suma global de golpe o realizar aportaciones mensuales?"
     answer: "Estadísticamente, invertir un capital disponible de una sola vez supera a las aportaciones fraccionadas en dos tercios de los períodos históricos porque el dinero permanece expuesto al mercado durante más tiempo. Sin embargo, realizar aportaciones mensuales periódicas reduce el riesgo psicológico de entrar justo antes de una corrección bursátil y se adapta al ahorro procedente del salario mensual."
   - question: "¿Por qué debo descontar la inflación y las comisiones al calcular mi patrimonio futuro?"
     answer: "Un millón de dólares o euros dentro de 25 años no tendrá el mismo poder de compra que hoy. Una inflación media del 2.5 % anual reduce el poder adquisitivo a la mitad en 28 años, mientras que una comisión de gestión del 1.5 % anual en un fondo activo puede absorber más del 28 % del patrimonio acumulado en tres décadas."
+  - question: "¿Qué es la regla del 4 % para ingresos pasivos de jubilación?"
+    answer: "La regla del 4 % estima que una cartera diversificada puede financiar un retiro anual inicial del 4 % (ajustado después por inflación) durante 30 años sin agotarse. La calculadora muestra automáticamente tu renta pasiva mensual equivalente en moneda real."
+  - question: "¿Qué diferencia existe entre aportar al principio o al final de cada mes?"
+    answer: "Aportar al inicio del periodo (renta prepagable) pone cada transferencia a capitalizar un mes antes, incrementando la parte del patrimonio procedente de aportaciones periódicas."
+  - question: "¿Cómo funciona la regla del 72 para estimar cuándo se duplica mi capital?"
+    answer: "Divide 72 entre tu rentabilidad neta anual en porcentaje: a un 7 % anual tu capital se duplica aproximadamente cada 10,3 años; al 9 %, cada 8 años."
 ---
 
 ## Proyección Patrimonial y el Motor del Interés Compuesto
@@ -83,3 +89,7 @@ En la siguiente tabla se analiza cómo evoluciona el mismo esfuerzo de ahorro (*
 * **El impacto silencioso de las comisiones anuales:** Una diferencia aparentemente reducida entre un fondo indexado con gastos corrientes del $0.15\%$ anual y un fondo activo que cobra un $1.75\%$ anual resta $1.60$ puntos porcentuales a tu crecimiento compuesto cada año. En el ejemplo anterior a 20 años, esa comisión recorta el patrimonio final de $301,008.80\text{ €}$ a $242,415.10\text{ €}$, drenando más de **$58,593\text{ €}$** en comisiones acumuladas.
 * **Diferimiento fiscal frente a tributación anual:** Utilizar vehículos financieros de acumulación (como fondos de inversión traspasables o planes de jubilación con ventaja fiscal) evita tributar por los dividendos cada año, permitiendo que el $100\%$ del rendimiento bruto continúe capitalizando hasta el rescate final.
 * **Riesgo de secuencia de retornos:** Las rentabilidades bursátiles no son lineales. Para metas financieras a menos de 5 años, evita proyectar retornos de renta variable ($8\% - 10\%$), pues una corrección de mercado cercana a tu fecha de retiro puede comprometer el capital acumulado.
+
+## Calculadoras de Inversión y Patrimonio Relacionadas
+
+Complementa tu estrategia patrimonial con nuestra [Calculadora TIR](/es/calculadoras/calculadora-tir), [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto), [Calculadora de Reinversión de Dividendos](/es/calculadoras/calculadora-de-reinversion-de-dividendos), [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion), [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion), [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros) y [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto).

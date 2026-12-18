@@ -1,9 +1,9 @@
 ---
 title: "Investmentrechner"
-metaTitle: "Investmentrechner: Zinseszins & Endvermögen berechnen"
-description: "Berechnen Sie das zukünftige Endvermögen Ihrer Geldanlage inklusive Startkapital, laufender Sparraten, Zinseszinseffekt und realer Kaufkraft nach Inflation."
-metaDescription: "Berechnen Sie Ihr zukünftiges Vermögen mit Startkapital, Sparrate, Zinseszins und Inflation. Inklusive Formeln, DACH-Steuerhinweisen und Beispielrechnung."
-metaKeywords: "investmentrechner, anlagerechner, zinseszinsrechner, sparplan rechner, endvermögen berechnen, rendite nach inflation, etf sparplan rechner, kapitalwachstum"
+metaTitle: "Investmentrechner (2026) — ETF-Sparplan & Zinseszins"
+description: "Berechnen Sie Endvermögen, reale Kaufkraft nach Inflation, ETF-Kostenquote (TER), Abgeltungsteuer, Sparraten-Dynamik und 4-%-Entnahmerente."
+metaDescription: "Kostenloser Investment- & ETF-Sparplan-Rechner 2026: Endvermögen, reale Kaufkraft nach Inflation, TER-Kosten, Abgeltungsteuer, 4-%-Rente & CSV-Export."
+metaKeywords: "investmentrechner, etf sparplan rechner, zinseszinsrechner, endvermögen berechnen, rendite nach inflation, ter kosten rechner, abgeltungsteuer etf"
 faqs:
   - question: "Wie wirkt sich das Verzinsungsintervall auf das Endvermögen aus?"
     answer: "Je häufiger Zinsen oder Erträge dem Kapital zugeschlagen werden, desto schneller greift der Zinseszinseffekt. Bei einem Nominalzins von 7,00 % p. a. wächst ein Startkapital von 10.000 € über 20 Jahre bei jährlicher Verzinsung auf 38.696,84 €, bei monatlicher Verzinsung hingegen auf 40.387,39 € – allein durch die unterjährige Wiederanlage entstehen 1.690,55 € Mehrertrag."
@@ -14,7 +14,13 @@ faqs:
   - question: "Welche realistische Jahresrendite eignet sich für einen ETF-Sparplan?"
     answer: "Breit gestreute globale Aktienindizes erzielten historisch über lange Zeiträume rund 7 % bis 9 % nominale Rendite vor Steuern und Kosten. Für eine vorsichtige Langfristplanung im DACH-Raum empfiehlt es sich, nach laufenden Fondskosten (TER) konservativ mit 5 % bis 7 % nominal zu kalkulieren."
   - question: "Wie mindern Steuern in Deutschland, Österreich und der Schweiz den Zinseszins?"
-    answer: "Laufende Steuerabzüge verringern das wiederangelegte Kapital und bremsen das exponentielle Wachstum. In Deutschland greifen die Abgeltungsteuer (26,375 % inkl. Soli) und die jährliche Vorabpauschale unter Berücksichtigung der 30-%-Teilfreistellung bei Aktienfonds; in Österreich fallen 27,5 % KESt an. Privatanleger in der Schweiz versteuern Dividenden als Einkommen, profitieren aber von steuerfreien privaten Kursgewinnen."
+    answer: "Laufende Steuerabzüge verringern das wiederangelegte Kapital und bremsen das exponentielle Wachstum. In Deutschland greifen die Abgeltungsteuer (26,375 % inkl. Soli) und die 30-%-Teilfreistellung bei Aktienfonds (effektiv ~18,46 %); in Österreich fallen 27,5 % KESt an. Privatanleger in der Schweiz versteuern Dividenden als Einkommen, profitieren aber von steuerfreien privaten Kursgewinnen."
+  - question: "Wie stark schmälern laufende Fondskosten (TER) das Endvermögen?"
+    answer: "Jeder Prozentpunkt laufender Kosten bremst den Zinseszins Jahr für Jahr. Unser Kosten-Effekt-Hinweis zeigt sofort an, wie viele tausend Euro durch 1,0 % Fondsgebühren gegenüber einem 0,20-%-Index-ETF samt entgangenem Zinseszins verloren gehen."
+  - question: "Was bringt eine jährliche Sparraten-Dynamik von 2 % bis 3 %?"
+    answer: "Wenn Sie Ihre Sparrate jährlich passend zur Gehaltsentwicklung um 2 % bis 3 % anheben, gleichen Sie die Inflation automatisch aus und steigern Ihr Endvermögen nach 20 bis 30 Jahren oft um 20 % bis 35 % ohne spürbare Mehrbelastung."
+  - question: "Wie berechnet der Rechner die monatliche Zusatzrente nach der 4-%-Regel?"
+    answer: "Der Rechner multipliziert Ihr reales Endvermögen nach Steuern mit 4 % und teilt durch 12 Monate. So sehen Sie unmittelbar, welche inflationsbereinigte monatliche Zusatzrente Ihr künftiges Depot tragen könnte."
 ---
 
 Langfristiger Vermögensaufbau folgt weniger dem perfekten Einstiegszeitpunkt an der Börse als einer unbestechlichen finanzmathematischen Gesetzmäßigkeit: dem **Zinseszinseffekt**. Sobald erwirtschaftete Zinsen, Dividenden oder Kursgewinne im Depot verbleiben, generieren sie in den Folgejahren selbst neue Erträge. Der **Investmentrechner** verbindet einmaliges Startkapital, regelmäßige Sparraten, erwartete Jahresrendite, Anlagedauer und Teuerungsrate zu einer belastbaren Prognose, sowohl als nominales Endvermögen in Euro als auch inflationsbereinigt in heutiger Kaufkraft.
@@ -65,3 +71,7 @@ Für die spätere **Ruhestandsplanung** gilt im DACH-Raum zudem eine vorsichtige
 - **Steuerlast länderspezifisch berücksichtigen:** In **Deutschland** fallen oberhalb des Sparer-Pauschbetrags (1.000 € bzw. 2.000 € bei Zusammenveranlagung) **26,375 % Abgeltungsteuer** inkl. Solidaritätszuschlag an (zzgl. ggf. Kirchensteuer); Aktienfonds mit über 50 % Aktienquote erhalten jedoch nach § 20 InvStG eine **30-%-Teilfreistellung**, sodass effektiv nur rund 18,46 % auf Gewinne und die jährliche Vorabpauschale anfallen. In **Österreich** werden Dividenden, realisierte Kursgewinne und ausschüttungsgleiche Erträge thesaurierender Fonds einheitlich mit **27,5 % KESt** besteuert. In der **Schweiz** unterliegen laufende Dividenden und Zinsen dem persönlichen Einkommensteuersatz, während Kursgewinne im Privatvermögen steuerfrei bleiben.
 - **Fisher-Gleichung statt einfacher Subtraktion:** Die exakte reale Jahresrendite beträgt nicht pauschal `r − π`, sondern `(1 + r) / (1 + π) − 1`. Bei 7,00 % Nominalrendite und 2,00 % Inflation liegt die echte Realrendite bei **4,90 %** statt 5,00 %.
 - **Renditereihenfolgerisiko bei der Entnahme bedenken:** Jeder Investmentrechner unterstellt eine geglättete Jahresrendite. An den Kapitalmärkten wechseln jedoch starke Börsenjahre mit zweistelligen Rückgängen. Planen Sie das Geld für ein festes Zieldatum wie den Immobilienkauf oder Renteneintritt, sollten Sie die Schwankungsanfälligkeit Ihres Depots mehrere Jahre vorher schrittweise reduzieren.
+
+## Verwandte Anlage- & Vermögensrechner
+
+Ergänzen Sie Ihre Depot- und Vermögensplanung mit unserem [IRR-Rechner](/de/rechner/irr-rechner), [Zinseszinsrechner](/de/rechner/zinseszinsrechner), [Dividenden-Reinvestitionsrechner](/de/rechner/dividenden-reinvestitionsrechner), [Rentenrechner](/de/rechner/rentenrechner), [Inflationsrechner](/de/rechner/inflationsrechner), [Spar-Rechner](/de/rechner/spar-rechner) und [Budgetrechner](/de/rechner/budgetrechner).
