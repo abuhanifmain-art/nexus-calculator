@@ -1,8 +1,8 @@
 ---
 title: "Calculadora de Sueldo Quincenal (26 Pagos al Año)"
-metaTitle: "Calculadora de Sueldo Quincenal — 26 y 24 Pagos al Año"
-description: "Calcula el importe exacto de tu cheque de nómina quincenal (26 períodos al año o 24 quincenas fijas) a partir de tu salario anual o tarifa por hora."
-metaDescription: "Calcula tu sueldo quincenal bruto y neto en nóminas de 26 pagos al año (biweekly) o 24 quincenas. Descubre cómo aprovechar los 2 meses de 3 cheques."
+metaTitle: "Calculadora de Sueldo Quincenal: 26 Pagos (2026)"
+description: "Calcula el importe exacto bruto y neto de tu cheque de nómina quincenal (26 o 27 períodos al año vs. 24 quincenas fijas) con impuestos, 401(k) y horas extra."
+metaDescription: "Calcula tu cheque quincenal bruto y neto en 2026 (26 o 27 pagos al año vs. 24 quincenas), horas extra FLSA, impuestos, 401(k) y meses de 3 cheques."
 metaKeywords: "calculadora de sueldo quincenal, pago cada dos semanas, 26 pagos al año, diferencia biweekly y quincenal, calcular cheque quincenal, salario quincenal"
 faqs:
   - question: "¿Cuál es la diferencia exacta entre cobrar cada dos semanas (biweekly) y cobrar por quincena (semi-monthly)?"
@@ -15,6 +15,12 @@ faqs:
     answer: "Dado que un año común tiene 365 días (52 semanas más 1 día) y un bisiesto 366 días, aproximadamente cada 11 años el día de pago semanal coincide 27 veces en el mismo año natural. La mayoría de los departamentos de recursos humanos siguen dividiendo tu salario anual entre 26, aunque algunas corporaciones dividen el salario anual de ese año específico entre 27 para no exceder el presupuesto."
   - question: "¿Cómo se descuentan el seguro médico y los beneficios en los meses de 3 cheques?"
     answer: "Muchas empresas dividen la prima anual del seguro médico o dental entre 24 deducciones (2 por mes). Cuando llega un mes con 3 cheques, el tercer cheque suele quedar exento de descuentos de seguro médico, haciendo que ese pago neto sea incluso más alto que tus cheques habituales."
+  - question: "¿Cómo convierto mi cheque quincenal (26 pagos) a ingreso mensual real para un crédito o alquiler?"
+    answer: "Multiplica tu cheque quincenal bruto por 26 y divide el resultado entre 12 (equivalente a multiplicar por 2,1667). Multiplicar solo por 2 subestima tu ingreso anual real en un 7,69 % porque omite los dos meses adicionales de tres cheques."
+  - question: "¿Puede mi empleador promediar 80 horas en dos semanas para evitar pagar horas extra?"
+    answer: "No bajo la ley laboral federal de EE. UU. (FLSA) para empleados por hora no exentos: las horas extra se calculan de forma independiente por cada semana de 7 días. Trabajar 44 horas en la Semana 1 y 38 horas en la Semana 2 exige pagar 4 horas extra al 1,5×, nunca 80 ordinarias más 2 extra."
+  - question: "¿Cuánto debo aportar por cheque en 2026 para alcanzar el tope anual del plan 401(k)?"
+    answer: "En 2026 el límite individual del IRS para aportaciones a un 401(k) es de $24,500 USD ($32,500 para mayores de 50 años). En un año de 26 pagos equivale a $942.31 por cheque ($1,250.00 con catch-up), o $907.41 por cheque si tu calendario laboral cae en un año especial de 27 pagos."
 ---
 
 En español se utiliza con frecuencia el término **sueldo quincenal** para describir dos sistemas de nómina matemáticamente distintos: el pago **cada dos semanas o catorcenal** (*biweekly*, estándar en Estados Unidos, Canadá y empresas multinacionales, con **26 pagos al año**) y el pago **quincenal de calendario** (*semi-monthly*, habitual en México, Colombia y gran parte de Latinoamérica, con **24 pagos al año** los días 15 y 30). Confundir ambos divisores genera desviaciones del **8,33 %** al calcular el importe de cada cheque y planificar los gastos domésticos.
@@ -86,3 +92,11 @@ Equivalencia salarial bruta según frecuencia de nómina para una jornada comple
 
 - **Basa tu presupuesto mensual fijo en 2 cheques, nunca en $S_{\text{anual}} / 12$**: Si ganas `$52,000` al año, tu media mensual estadística es `$4,333.33`, pero en 10 de los 12 meses solo ingresas **`$4,000` brutos** (dos cheques de `$2,000`). Si ajustas tu alquiler, hipoteca y suministros al límite de 2 cheques, los **dos terceros cheques del año (`$4,000` brutos en total)** actuarán como pagas extra íntegras para invertir o amortizar deudas.
 - **Sincroniza tu hipoteca a pagos cada dos semanas (*Biweekly Mortgage*)**: Pagar media cuota hipotecaria cada 14 días suma 26 medios pagos al año, equivalentes a **13 mensualidades completas en lugar de 12**, recortando entre 4 y 6 años una hipoteca de 30 años sin esfuerzo adicional.
+
+## Calculadoras de Salario, Impuestos y Presupuesto Relacionadas
+
+- [Calculadora de Salario](/es/calculadoras/calculadora-de-salario) — Convierte sueldos por hora, diarios, semanales, mensuales y anuales al instante.
+- [Calculadora de Impuestos sobre la Renta](/es/calculadoras/calculadora-de-impuestos) — Estima tus tramos fiscales anuales, retenciones efectivas y deducciones.
+- [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto) — Organiza tus gastos fijos mensuales sobre 2 cheques netos con la regla 50/30/20.
+- [Calculadora 401(k)](/es/calculadoras/calculadora-401k) — Proyecta el crecimiento de tus aportes de jubilación en 26 o 27 nóminas anuales.
+- [Calculadora de Horas](/es/calculadoras/calculadora-de-horas) — Registra jornadas laborales, pausas y horas extra semanales con precisión.

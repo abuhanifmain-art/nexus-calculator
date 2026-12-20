@@ -51,6 +51,7 @@ const registry: Record<string, ComponentType<CalcComponentProps>> = {
   'compound-interest-calculator': dynamic(() => import('@/app/components/CompoundInterestCalculatorView').then(m => ({ default: m.CompoundInterestCalculatorView as ComponentType<CalcComponentProps> }))),
   'dividend-reinvestment-calculator': dynamic(() => import('@/app/components/DripCalculatorView').then(m => ({ default: m.DripCalculatorView as ComponentType<CalcComponentProps> }))),
   'salary-calculator': dynamic(() => import('@/app/components/SalaryCalculatorView').then(m => ({ default: m.SalaryCalculatorView as ComponentType<CalcComponentProps> }))),
+  'biweekly-salary-calculator': dynamic(() => import('@/app/components/BiweeklyPaycheckCalculatorView').then(m => ({ default: m.BiweeklyPaycheckCalculatorView as ComponentType<CalcComponentProps> }))),
   'interest-rate-calculator': dynamic(() => import('@/app/components/InterestRateCalculatorView').then(m => ({ default: m.InterestRateCalculatorView as ComponentType<CalcComponentProps> }))),
   'sales-tax-calculator': dynamic(() => import('@/app/components/SalesTaxCalculatorView').then(m => ({ default: m.SalesTaxCalculatorView as ComponentType<CalcComponentProps> }))),
   'student-loan-calculator': dynamic(() => import('@/app/components/StudentLoanCalculatorView').then(m => ({ default: m.StudentLoanCalculatorView as ComponentType<CalcComponentProps> }))),

@@ -1,8 +1,8 @@
 ---
 title: "Calculateur de Salaire Bihebdomadaire et Bimensuel (26 Paies par An)"
-metaTitle: "Calculateur de Salaire Bihebdomadaire (26 Paies par An)"
-description: "Calculez le montant brut et net de votre paie versée toutes les deux semaines (26 périodes par an) et comparez-la au versement bimensuel (24 paies)."
-metaDescription: "Estimez votre paie aux deux semaines (26 versements/an) à partir de votre salaire annuel ou taux horaire et maîtrisez vos 2 mois à 3 paies par année."
+metaTitle: "Calculateur Salaire Bihebdomadaire: 26 Paies (2026)"
+description: "Calculez le montant brut et net de votre paie aux deux semaines (26 ou 27 périodes/an), comparez au bimensuel (24 paies) et repérez vos 2 mois à 3 paies."
+metaDescription: "Calculez votre paie bihebdomadaire brute et nette en 2026 (26 ou 27 paies/an vs 24 bimensuelles), heures supp. et calendrier des 2 mois à 3 paies."
 metaKeywords: "calculateur salaire bihebdomadaire, paie aux deux semaines, salaire 26 périodes par an, différence bihebdomadaire et bimensuel, calcul fiche de paie 14 jours"
 faqs:
   - question: "Quelle est la différence exacte entre un salaire bihebdomadaire et un salaire bimensuel ?"
@@ -15,6 +15,12 @@ faqs:
     answer: "Ne multipliez surtout pas votre paie aux deux semaines par 2 : vous oublieriez 2 paies sur les 26 de l'année (soit une sous-estimation de 7,69 %). Pour obtenir votre salaire mensuel réel, multipliez votre paie bihebdomadaire par 26, puis divisez le résultat par 12 (ce qui revient à multiplier votre paie aux deux semaines par le coefficient 2,1667)."
   - question: "Comment synchroniser son prêt hypothécaire avec une paie aux deux semaines au Canada ?"
     answer: "En choisissant un versement hypothécaire bihebdomadaire accéléré, vous payez la moitié de votre mensualité normale toutes les deux semaines (26 fois par an). Au bout de l'année, vous aurez versé l'équivalent de 13 mensualités complètes au lieu de 12, ce qui retranche 3 à 4 années sur un amortissement de 25 ans et économise des dizaines de milliers de dollars d'intérêts."
+  - question: "Quels sont les mois à 3 paies en 2026 selon la date de votre première paie ?"
+    answer: "Si votre première paie bihebdomadaire de 2026 tombe le vendredi 2 janvier, vos deux mois à 3 paies seront janvier (2, 16, 30) et juillet (3, 17, 31). Si elle tombe le vendredi 9 janvier, ils se décalent à mai et octobre. Si vous êtes payé un jeudi sur deux dès le 1er janvier 2026, l'année comptera exceptionnellement 27 paies (janvier, juillet et décembre)."
+  - question: "Pourquoi la troisième paie d'un mois à 3 paies est-elle parfois plus élevée en net ?"
+    answer: "De nombreux employeurs nord-américains répartissent les primes annuelles d'assurance collective (santé, dentaire, invalidité) sur 24 prélèvements par an (deux par mois). Lors des deux troisièmes paies de l'année, ces retenues fixes tombent à 0 $, augmentant mécaniquement le salaire net versé."
+  - question: "Peut-on moyenner 80 heures sur deux semaines pour éviter de payer des heures supplémentaires ?"
+    answer: "Non : au Québec, au Canada et aux États-Unis (FLSA), le seuil d'heures supplémentaires (souvent 40 h/semaine) s'apprécie semaine par semaine et non sur 14 jours. Travailler 44 h la semaine 1 et 36 h la semaine 2 ouvre droit à 4 heures majorées à 1,5×, même si le cumul reste à 80 heures."
 ---
 
 Le versement de la paie **toutes les deux semaines** (cycle **bihebdomadaire**, soit 26 périodes de paie de 14 jours par an) constitue la norme salariale au Canada, au Québec et aux États-Unis, tandis que la mensualisation sur 12 mois domine en France, en Belgique et en Suisse. Comprendre la mécanique mathématique des **26 versements annuels** est essentiel pour éviter de confondre ce rythme avec la paie **bimensuelle** (24 versements par an) et pour gérer efficacement le décalage entre vos factures mensuelles fixes et vos rentrées d'argent toutes les deux semaines.
@@ -80,3 +86,11 @@ Analysons la rémunération de Marc, analyste financier à Montréal, embauché 
 - **Calibrer ses dépenses fixes sur 2 paies par mois** : Construisez votre budget mensuel courant (loyer ou hypothèque, assurances, abonnements, alimentation) sur la base de **2 paies bihebdomadaires** seulement (24 paies sur 26). Ainsi, les dix mois à deux versements ne créent aucune tension de trésorerie.
 - **Transformer les deux « troisièmes paies » en accélérateur patrimonial** : Lors des deux mois comportant un troisième vendredi de paie, vos charges fixes mensuelles sont déjà couvertes par les deux premiers versements. Ce troisième chèque représente **7,69 % de votre revenu annuel** ($\frac{2}{26}$) et peut être affecté intégralement à votre épargne (CELI, REER, PEA) ou au désendettement.
 - **Surveiller le plafonnement des cotisations sociales à l'automne** : Au Canada (RRQ/RPC et Assurance-emploi), les retenues sociales cessent dès l'atteinte du maximum des gains admissibles annuel, augmentant sensiblement le montant net de vos dernières paies bihebdomadaires de l'année.
+
+## Calculatrices de Salaire, Impôt et Budget Associées
+
+- [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire) — Convertissez facilement votre salaire horaire, hebdomadaire, mensuel et annuel.
+- [Calculatrice d'Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu) — Estimez vos tranches d'imposition annuelles et votre taux effectif.
+- [Calculateur de Budget](/fr/calculatrices/calculateur-budget) — Calibrez vos dépenses fixes mensuelles sur 2 paies nettes sans découvert.
+- [Calculateur 401(k)](/fr/calculatrices/calculateur-401k) — Planifiez vos cotisations retraite périodiques et l'abondement employeur.
+- [Calculateur d'Heures](/fr/calculatrices/calculateur-d-heures) — Additionnez vos quarts de travail, pauses et heures supplémentaires hebdomadaires.

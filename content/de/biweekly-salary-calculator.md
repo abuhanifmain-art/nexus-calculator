@@ -1,8 +1,8 @@
 ---
 title: "Zweiwöchentlicher Gehaltsrechner"
-metaTitle: "Zweiwöchentlicher Gehaltsrechner: 26 Auszahlungen/Jahr"
-description: "Ermitteln Sie Ihr Bruttogehalt pro 14-tägigem Auszahlungszyklus (26 Perioden pro Jahr) und planen Sie Ihr Haushaltsbudget rund um Drei-Gehalts-Monate."
-metaDescription: "Berechnen Sie Ihr Bruttogehalt bei 14-tägiger Auszahlung (26 Perioden). Vergleichen Sie zweiwöchentlich vs. halbmonatlich und 3-Gehalts-Monate."
+metaTitle: "Zweiwöchentlicher Gehaltsrechner (2026): 26× Netto"
+description: "Ermitteln Sie Ihr Brutto- und Nettogehalt je 14-tägigem Auszahlungszyklus (26 oder 27 Perioden/Jahr) inkl. Steuern, Überstunden und 3-Gehalts-Monaten."
+metaDescription: "Berechnen Sie 2026 Ihr zweiwöchentliches Brutto & Netto (26 vs. 27 Auszahlungen), Überstunden, Steuern, 401(k)-Limit und die beiden 3-Gehalts-Monate."
 metaKeywords: "zweiwöchentlicher Gehaltsrechner, 14 tägige Gehaltszahlung berechnen, 26 Auszahlungen pro Jahr, zweiwöchentlich vs halbmonatlich, Gehalt alle zwei Wochen, drei Gehalts Monate Budget"
 faqs:
   - question: "Was ist der genaue Unterschied zwischen zweiwöchentlicher (26×) und halbmonatlicher (24×) Auszahlung?"
@@ -15,6 +15,12 @@ faqs:
     answer: "Da 26 Perioden à 14 Tage nur 364 Tage umfassen, wandert der Zahltag jedes Jahr um einen Tag (in Schaltjahren um zwei Tage) nach vorn. Ungefähr alle elf Jahre ergeben sich daher 27 Zahltage in einem Kalenderjahr. Klären Sie mit der Personalabteilung, ob Ihr Jahresgehalt in diesem Jahr durch 27 geteilt wird (3,70 % kleinere Einzelüberweisung) oder unverändert durch 26 läuft – und passen Sie etwaige Sparplan- oder 401(k)-Raten an."
   - question: "Wie wirken sich Steuern und Wechselkurse aus, wenn ein ausländischer Arbeitgeber alle 14 Tage zahlt?"
     answer: "Wer mit Wohnsitz im DACH-Raum direkt für ein US-, UK-, kanadisches oder australisches Unternehmen arbeitet, unterliegt grundsätzlich der Einkommensteuer am Wohnsitz (in Deutschland per Lohnsteuer über einen Employer of Record oder per Einkommensteuer-Vorauszahlung). Achten Sie zudem auf Bankgebühren: 26 Auslandsüberweisungen in Fremdwährung pro Jahr verursachen bei ungünstigen Hausbank-Kursaufschlägen von 1,5 % bis 2,5 % spürbare versteckte Kosten."
+  - question: "Wie rechne ich ein zweiwöchentliches Gehalt korrekt in das monatliche Einkommen für Miete oder Kredit um?"
+    answer: "Multiplizieren Sie eine 14-tägige Auszahlung mit 26 und teilen Sie das Ergebnis durch 12 (Faktor 2,1667). Eine schlichte Verdopplung (× 2) unterschlägt 7,69 % Ihres tatsächlichen Jahreseinkommens, da die beiden Drei-Gehalts-Monate fehlen."
+  - question: "Welche beiden Monate bringen 2026 drei zweiwöchentliche Gehaltszahlungen?"
+    answer: "Bei einer ersten Zahlung am Freitag, den 2. Januar 2026, fallen drei Zahltage auf Januar (2., 16., 30.) und Juli (3., 17., 31.). Bei Start am 9. Januar verschieben sie sich auf Mai und Oktober. Erfolgt die Auszahlung donnerstags ab dem 1. Januar 2026, entsteht sogar ein seltenes 27-Perioden-Jahr mit drei Zahltagen in Januar, Juli und Dezember."
+  - question: "Warum fällt die dritte Auszahlung im Drei-Gehalts-Monat oft netto noch höher aus?"
+    answer: "Viele internationale Arbeitgeber buchen feste Prämien für Zusatzkranken- oder Zahnversicherungen nur 24-mal pro Jahr (zweimal pro Monat) ab. In den beiden Drei-Gehalts-Monaten entfällt dieser Fixabzug auf der dritten Abrechnung, sodass spürbar mehr Netto auf Ihrem Konto landet."
 ---
 
 Während im deutschsprachigen Raum die monatliche Gehaltsüberweisung mit zwölf Abrechnungen im Jahr der Standard ist, wickeln Unternehmen in den USA, Kanada, Großbritannien und Australien ihre Lohnbuchhaltung mehrheitlich im **14-Tage-Takt** ab. Immer mehr Fachkräfte aus Deutschland, Österreich und der Schweiz begegnen diesem Rhythmus – sei es als Remote-Angestellte internationaler Tech-Konzerne, bei einer Entsendung ins Ausland oder in Branchen mit zweiwöchentlicher Lohnabrechnung.
@@ -78,3 +84,11 @@ Alle etwa elf Jahre liefert der Kalender **27 statt 26** vierzehntägige Zahltag
 
 ### Prämienabzüge und Wechselkurs-Spreads prüfen
 Viele internationale Lohnabrechnungssysteme ziehen feste Kranken- oder Zusatzversicherungsbeiträge nur `24`-mal pro Jahr ab – die beiden dritten Auszahlungen fallen dann netto spürbar höher aus. Erhalten Sie Ihr zweiwöchentliches Gehalt aus dem Ausland in USD, GBP oder CAD auf ein Euro-Konto, lohnt ein Multi-Währungskonto mit transparentem Interbankenkurs: Bei `26` Konvertierungen im Jahr sparen bereits `1,2 %` geringerer Wechselkursaufschlag rund **`780 €`** jährlich.
+
+## Verwandte Gehalts-, Steuer- & Budgetrechner
+
+- [Gehaltsrechner](/de/rechner/gehaltsrechner) — Rechnen Sie Stunden-, Wochen-, Monats- und Jahresgehälter flexibel um.
+- [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner) — Schätzen Sie Ihre jährliche Steuerlast, Grenzsteuersätze und Abzüge.
+- [Budgetrechner](/de/rechner/budgetrechner) — Planen Sie Ihre monatlichen Fixkosten sicher auf Basis von 2 Netto-Auszahlungen.
+- [401(k)-Rechner](/de/rechner/401k-rechner) — Berechnen Sie US-Altersvorsorge-Beiträge, Arbeitgeber-Match und Zinseszinseffekt.
+- [Stundenrechner](/de/rechner/stundenrechner) — Erfassen Sie Arbeitszeiten, Pausen und wöchentliche Überstunden exakt.
