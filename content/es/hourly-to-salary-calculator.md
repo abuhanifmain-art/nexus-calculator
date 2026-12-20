@@ -1,8 +1,8 @@
 ---
 title: "Calculadora de Pago por Hora a Salario Anual"
-metaTitle: "Calculadora de Pago por Hora a Salario Anual y Mensual"
-description: "Convierte cualquier tarifa por hora en tu salario anual bruto, sueldo mensual, pago quincenal y semanal según tus horas trabajadas y semanas remuneradas."
-metaDescription: "Convierte tu tarifa por hora en salario anual, mensual (12 o 14 pagas) y quincenal. Calcula el impacto de 40 horas semanales, horas extra y vacaciones."
+metaTitle: "Calculadora de Pago por Hora a Salario Anual (2026)"
+description: "Convierte cualquier tarifa por hora en salario anual y mensual bruto y neto (12 o 14 pagas), con horas extra, vacaciones sin goce y tarifa freelance."
+metaDescription: "Convierte tu tarifa por hora en salario anual y mensual (12 o 14 pagas) en 2026. Incluye horas extra, vacaciones no pagadas, neto y tarifa freelance."
 metaKeywords: "calculadora de pago por hora a salario anual, convertir tarifa por hora a sueldo mensual, 2080 horas anuales, salario anual equivalente, horas extra"
 faqs:
   - question: "¿Por qué se multiplica la tarifa por hora por 2.080 para calcular el salario anual?"
@@ -15,6 +15,12 @@ faqs:
     answer: "Una vez obtenido el salario bruto anual total, divídelo entre 12 si tienes las pagas extraordinarias prorrateadas mensualmente, o entre 14 si tu convenio colectivo establece 12 mensualidades ordinarias más 2 pagas extra (normalmente en verano y diciembre)."
   - question: "¿Cómo sumo las horas extra pagadas al 150 % en la conversión anual?"
     answer: "Multiplica tu tarifa horaria base por el coeficiente de recargo (por ejemplo, 1,5 para horas al 150 %) y por el número de horas extra semanales. Suma ese importe a tu sueldo semanal ordinario antes de multiplicarlo por las semanas trabajadas al año."
+  - question: "¿Cuánto equivale ganar 20 euros o dólares por hora al mes y al año?"
+    answer: "En una jornada completa de 40 horas semanales y 52 semanas pagadas (2.080 horas), 20 €/h o $20/h equivalen a 800 semanales, 1.600 cada dos semanas, 3.466,67 mensuales (en 12 pagas) o 2.971,43 en 14 pagas, y 41.600 brutos anuales. Con 4 semanas sin sueldo, el anual baja a 38.400."
+  - question: "¿Qué tarifa por hora debo facturar como autónomo o 1099 para igualar un sueldo en plantilla?"
+    answer: "Por lo general necesitas facturar entre un 35 % y un 65 % más por hora productiva para compensar la doble cuota de Seguridad Social, vacaciones y festivos no cobrados, seguro médico, gastos de gestoría y un 15 %–25 % de horas no facturables dedicadas a gestión y clientes."
+  - question: "¿Cómo comparar justamente una oferta por horas frente a un salario anual fijo?"
+    answer: "Compara el paquete anual total sumando horas extra esperadas, pagas extraordinarias o bonos, seguro médico cubierto por la empresa y aportaciones patronales de jubilación, y descuenta siempre las semanas sin sueldo si el contrato horario no paga festivos ni vacaciones."
 ---
 
 Transformar una tarifa horaria en su equivalente salarial anual y mensual es imprescindible al evaluar una oferta de empleo, solicitar una hipoteca donde el banco exige ingresos anuales demostrables, o fijar tus honorarios como profesional independiente. Una variación de apenas **2,50 € o dólares por hora** representa **5.200 € o dólares al año** en una jornada completa de cuarenta horas semanales, una diferencia capaz de alterar tu tramo fiscal, tu capacidad de endeudamiento hipotecario y tu tasa de ahorro mensual a largo plazo.
@@ -90,3 +96,11 @@ Ingresos brutos para **40 horas semanales**, comparando un contrato de **52 sema
 
 - **Cotizaciones sociales, impuestos y seguros**: Un trabajador autónomo o contratista independiente (*1099* en Estados Unidos) abona de su propio bolsillo tanto la cuota obrera como la patronal de la Seguridad Social (el 15,3 % de *Self-Employment Tax* en EE. UU. o la cuota mensual de autónomos por tramos de rendimientos netos en España), además de seguro médico privado, equipos informáticos y asesoría fiscal.
 - **Impacto de las horas no facturables**: Entre un 15 % y un 25 % de la jornada semanal de un autónomo se invierte en elaborar presupuestos, captar clientes, facturar y actualizarse técnicamente. Por ello, para igualar el sueldo líquido y la cobertura social de un empleado en plantilla que cobra 20 €/h (41.600 € anuales), un profesional independiente necesita facturar entre **30 € y 35 € por hora productiva**.
+
+## Calculadoras de Salario, Nómina e Impuestos Relacionadas
+
+- [Calculadora de Sueldo Quincenal](/es/calculadoras/calculadora-de-salario-quincenal) — Desglosa tus 26 o 27 cheques al año, impuestos y los 2 meses de 3 cheques.
+- [Calculadora de Salario](/es/calculadoras/calculadora-de-salario) — Convierte cualquier sueldo anual, mensual, quincenal o diario en segundos.
+- [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos) — Estima tu retención efectiva de renta y tramos fiscales anuales.
+- [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto) — Organiza tu sueldo neto mensual con la regla 50/30/20 de ahorro y gasto.
+- [Calculadora de Horas](/es/calculadoras/calculadora-de-horas) — Suma turnos diarios, pausas no remuneradas y horas extra semanales.

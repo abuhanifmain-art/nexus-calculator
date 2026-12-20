@@ -1,8 +1,8 @@
 ---
 title: "Stundenlohn in Jahresgehalt Rechner"
-metaTitle: "Stundenlohn in Jahresgehalt Rechner: Monatsbrutto 2026"
-description: "Rechnen Sie Ihren Bruttostundenlohn exakt in Wochen-, Monats- und Jahresgehalt um – inklusive Wochenstunden, unbezahlter Ausfallwochen und Tarifmodellen."
-metaDescription: "Rechnen Sie Ihren Stundenlohn exakt in Monats- und Jahresbrutto um. Mit Faktor 4,33, 35- bis 40-Stunden-Woche, Mindestlohn 2026 und Sonderzahlungen."
+metaTitle: "Stundenlohn in Jahresgehalt Rechner: Netto & 2026"
+description: "Rechnen Sie Ihren Bruttostundenlohn exakt in Monats- und Jahresgehalt (Brutto & Netto) um – inkl. Faktor 4,33, Mindestlohn 13,90 €, Minijob 603 € & Freelancer."
+metaDescription: "Stundenlohn in Jahres- & Monatsgehalt umrechnen (2026): Faktor 4,33, 35–40h Tarif, Mindestlohn 13,90 €, Minijob 603 €, Netto & Freelancer-Stundensatz."
 metaKeywords: "Stundenlohn in Jahresgehalt Rechner, Stundenlohn in Monatsgehalt umrechnen, Faktor 4,33 Arbeitsstunden, 173,33 Stunden Monat, Mindestlohn 2026 Jahresgehalt, Minijob 603 Euro Stunden"
 faqs:
   - question: "Warum rechnet man im Monat mit 4,33 Wochen (173,33 Stunden bei 40 h) statt mit 4 Wochen?"
@@ -15,6 +15,12 @@ faqs:
     answer: "Ein reiner Stundenlohn ohne Sonderzahlungen bildet zwölf gleichmäßige Monatsdurchschnitte ab. Vergleichen Sie diesen Wert mit einem deutschen Tarifvertrag (oft 13 Gehälter), einem Schweizer Arbeitsvertrag (häufig 13 Monatslöhne) oder einem österreichischen Kollektivvertrag (standardmäßig 14 Monatsbezüge mit steuerbegünstigtem Urlaubs- und Weihnachtsgeld), rechnen Sie stets über das volle Jahreszielbrutto – erst danach teilen Sie durch 12, 13 oder 14."
   - question: "Warum entspricht ein Freelancer-Stundensatz von 60 € nicht einem Angestellten-Stundenlohn von 60 €?"
     answer: "Selbstständige und Freiberufler müssen Arbeitgeber- und Arbeitnehmeranteile der Kranken- und Pflegeversicherung sowie ihre gesamte Altersvorsorge allein tragen, erhalten keine bezahlte Entgeltfortzahlung bei Urlaub oder Krankheit und verbringen regelmäßig 25 % bis 35 % ihrer Arbeitszeit mit nicht fakturierbarer Akquise und Buchhaltung. Wirtschaftlich entspricht ein Freelancer-Stundensatz von 60 € netto oft nur etwa 28 € bis 33 € Bruttostundenlohn in einer Festanstellung."
+  - question: "Wie viel Jahres- und Monatsbrutto ergeben 24 € Stundenlohn bei 40 vs. 38,5 Stunden?"
+    answer: "Bei 40 Wochenstunden (52 bezahlte Wochen = 2.080 Std.) entsprechen 24,00 €/Std. genau 4.160,00 € Monatsbrutto und 49.920,00 € Jahresbrutto. Bei einer 38,5-Stunden-Tarifwoche (2.002 Std.) ergeben sich 4.004,00 € im Monat (12 Gehälter) bzw. 3.432,00 € bei 14 österreichischen Monatsbezügen und 48.048,00 € im Jahr."
+  - question: "Wie wirken sich 4 unbezahlte Wochen pro Jahr auf meinen effektiven Stundenlohn aus?"
+    answer: "Bei 4 unbezahlten Wochen (48 statt 52 bezahlte Wochen) sinkt Ihr Jahresbrutto um exakt 7,69 %. Ein Stundenlohn von 24,00 € schrumpft so von 49.920 € auf 46.080 € – rechnerisch entspricht das einem 52-Wochen-Vergleichslohn von nur noch 22,15 €/Std."
+  - question: "Wie vergleiche ich einen Stundenlohn-Job fair mit einem Festgehalt-Angebot?"
+    answer: "Rechnen Sie beide Angebote auf das volle Jahresbrutto inklusive bezahlter Überstunden, 13./14. Monatsgehalt, Urlaubs- und Weihnachtsgeld sowie Arbeitgeberzuschüssen zu betrieblicher Altersvorsorge und Benefits hoch und vergleichen Sie erst dann das Nettoergebnis."
 ---
 
 Ob Jobwechsel aus der Zeitarbeit in ein Festgehalt, Vergleich zweier Teilzeitangebote oder Prüfung eines Werkstudentenvertrags: Ein nackter **Stundenlohn** lässt sich erst dann sauber gegen ein monatliches oder jährliches **Festgehalt** abwägen, wenn vertragliche Wochenstunden, der korrekte Monatsfaktor und eventuelle unbezahlte Ausfallwochen sauber eingerechnet werden.
@@ -94,3 +100,11 @@ Arbeitspausen gelten arbeitsrechtlich nicht als bezahlte Arbeitszeit. Wer von 8:
 
 ### 4. Minijob- und Midijob-Schwellen 2026 im Blick behalten
 Durch den Anstieg der Geringfügigkeitsgrenze auf **`603 €` monatlich** (ab 2026) beginnt der sozialversicherungspflichtige Übergangsbereich (*Midijob*) bei `603,01 €` bis `2.000 €`. Wer knapp über `603 €` landet, zahlt stark ermäßigte Arbeitnehmer-Sozialabgaben, erwirbt dafür aber vollen Kranken- und Rentenversicherungsschutz.
+
+## Verwandte Gehalts-, Steuer- & Budgetrechner
+
+- [Zweiwöchentlicher Gehaltsrechner](/de/rechner/zweiwochentliches-gehalt-rechner) — Berechnen Sie 26/27 Auszahlungen im Jahr, Steuern und 3-Gehalts-Monate.
+- [Gehaltsrechner](/de/rechner/gehaltsrechner) — Rechnen Sie Jahres-, Monats-, Wochen- und Tagesgehälter beliebig um.
+- [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner) — Schätzen Sie Ihre jährliche Steuerlast, Grenzsteuersätze und Abzüge.
+- [Budgetrechner](/de/rechner/budgetrechner) — Strukturieren Sie Ihr monatliches Nettoeinkommen nach der 50/30/20-Regel.
+- [Stundenrechner](/de/rechner/stundenrechner) — Erfassen Sie Arbeitszeiten, gesetzliche Pausen und Überstunden exakt.

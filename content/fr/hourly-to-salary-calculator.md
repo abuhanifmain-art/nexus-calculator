@@ -1,8 +1,8 @@
 ---
 title: "Calculateur de Salaire Horaire en Salaire Annuel"
-metaTitle: "Calculateur Taux Horaire en Salaire Annuel et Mensuel"
-description: "Convertissez votre taux horaire en salaire annuel, mensuel, bimensuel et hebdomadaire selon votre durée légale de travail (35h, 38h, 40h ou 42h)."
-metaDescription: "Convertissez votre taux horaire brut ou net en salaire annuel et mensuel : formules exactes pour 35h (151,67 h/mois), 38h, 40h et indépendants."
+metaTitle: "Calculateur Taux Horaire en Salaire Annuel (2026)"
+description: "Convertissez votre taux horaire en salaire annuel et mensuel brut/net (35h, 39h, 40h, 42h), heures supplémentaires, primes IFM/ICP et tarif freelance."
+metaDescription: "Convertissez votre taux horaire en salaire annuel et mensuel brut/net en 2026 : 35h (151,67 h), 39h heures supp., IFM intérim et équivalent freelance."
 metaKeywords: "taux horaire en salaire annuel, convertir salaire horaire en mensuel, calcul salaire 35h 151.67, salaire horaire brut en net, équivalent annuel taux horaire"
 faqs:
   - question: "Pourquoi multiplie-t-on le taux horaire par 151,67 heures par mois pour un contrat de 35 heures ?"
@@ -15,6 +15,12 @@ faqs:
     answer: "Pour un salarié mensualisé sur 52 semaines, multipliez votre taux horaire par 1 976 heures par an (164,67 h/mois) pour un régime belge de 38 heures, par 2 080 heures par an (173,33 h/mois) pour une semaine nord-américaine de 40 heures, et par 2 184 heures par an (182 h/mois) pour une semaine suisse de 42 heures."
   - question: "Comment un travailleur autonome ou freelance doit-il convertir son tarif horaire en revenu annuel ?"
     answer: "Contrairement au salarié, l'indépendant ne perçoit aucune rémunération pendant ses vacances, ses jours fériés ni ses heures de prospection et de gestion. Au lieu de multiplier son tarif horaire par 52 semaines, un freelance doit tabler sur 42 à 45 semaines facturables par an et déduire ses charges sociales (22 % à 45 % selon le statut) ainsi que ses frais professionnels."
+  - question: "Combien représente un taux horaire de 20 € par mois et par an aux 35 heures vs 40 heures ?"
+    answer: "À 20 €/h brut sur 52 semaines payées, un contrat français de 35 heures (151,67 h/mois) rapporte 3 033,33 € brut/mois et 36 400 € brut/an. Sur un contrat de 40 heures (173,33 h/mois), le même taux de 20 € génère 3 466,67 €/mois et 41 600 €/an."
+  - question: "Comment intégrer un 13e mois ou une prime annuelle dans la comparaison avec un taux horaire ?"
+    answer: "Calculez d'abord le salaire brut annuel global en ajoutant le 13e mois ou les primes contractuelles, puis divisez le total par 12 (mensuel lissé) ou 13 (mensualité hors 13e mois). Un 13e mois équivaut à une hausse réelle de +8,33 % du taux horaire facial."
+  - question: "Comment estimer le salaire net à partir d'un taux horaire brut en France ?"
+    answer: "En statut non-cadre du secteur privé, les cotisations salariales représentent environ 22 % à 23 % du brut (et ~25 % pour un cadre), avant prélèvement à la source de l'impôt sur le revenu. Les heures supplémentaires bénéficient toutefois d'une réduction de cotisations salariales portant le net conservé autour de 88 % à 90 %."
 ---
 
 Convertir un **taux horaire** en salaire mensuel ou annuel exige de distinguer deux réalités juridiques et mathématiques : celle du **salarié mensualisé**, dont la rémunération couvre 52 semaines par an (congés payés et jours fériés inclus), et celle du **travailleur payé à l'heure effective** (pigiste, contractuel sans congés payés ou indépendant), dont le revenu annuel dépend strictement du nombre de semaines facturées.
@@ -42,7 +48,7 @@ Si votre contrat ne prévoit pas le paiement des semaines de vacances ou des jou
 $$\text{Revenu Annuel Effectif} = T_{\text{horaire}} \times H_{\text{hebdo}} \times (52 - S_{\text{non\_payées}})$$
 
 > [!IMPORTANT]
-> **L'erreur des « 4 semaines par mois »** : Multiplier son salaire hebdomadaire par 4 sous-évalue votre rémunération mensuelle de **8,33 %**. Seul février non bissextile compte 28 jours ; les autres mois comptent 30 ou 31 jours, portant la moyenne à $\frac{52}{12} = 4{,}3333\text{ semaines par mois}$.
+> **L'erreur des « 4 semaines par mois »** : Multiplier son salaire hebdomadaire par 4 sous-évalue votre rémunération mensuelle de **7,69 %** (la moyenne réelle étant 8,33 % supérieure à 4 semaines). Seul février non bissextile compte 28 jours ; les autres mois comptent 30 ou 31 jours, portant la moyenne à $\frac{52}{12} = 4{,}3333\text{ semaines par mois}$.
 
 ## Pourquoi 35 heures par semaine équivalent à 151,67 heures par mois
 
@@ -87,3 +93,11 @@ Prenons un technicien en France embauché au taux horaire brut de **22,50 €/h*
 - **Vérifier le 13e mois et les pécules de vacances** : En Belgique, le double pécule de vacances (92 % d'un mois brut) et la prime de fin d'année portent souvent l'équivalent annuel à **13,92 fois** le salaire mensuel. En Suisse, vérifiez si le taux horaire inclut déjà le **13e salaire** (+8,33 %).
 - **Intégrer l'indemnité de vacances au Canada** : Pour un travailleur horaire au Québec ou ailleurs au Canada, l'employeur verse en sus une indemnité de congés annuels de **4 %** (2 semaines) ou **6 %** (3 semaines après 3 ans). Un taux de 25 $/h majoré de 4 % équivaut à 26 $/h de rémunération globale.
 - **Pondérer les frais de déplacement** : Une hausse de 2 €/h représente 3 640 € bruts annuels à 35 heures (~2 840 € nets). Si ce nouvel emploi impose 30 km supplémentaires en voiture par jour, le carburant et l'usure absorberont le gain.
+
+## Calculatrices de Salaire, Paie et Impôt Associées
+
+- [Calculatrice de Salaire Bihebdomadaire](/fr/calculatrices/calculatrice-de-salaire-bihebdomadaire) — Simulez vos 26 ou 27 paies par an et repérez vos 2 mois à 3 paies.
+- [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire) — Convertissez vos revenus annuels, mensuels, hebdomadaires et journaliers.
+- [Calculatrice d'Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu) — Estimez votre taux d'imposition effectif et vos tranches annuelles.
+- [Calculateur de Budget](/fr/calculatrices/calculateur-budget) — Répartissez votre salaire net mensuel selon la méthode 50/30/20.
+- [Calculateur d'Heures](/fr/calculatrices/calculateur-d-heures) — Additionnez vos heures travaillées, pauses et heures supplémentaires.

@@ -710,7 +710,6 @@ export const programmaticPresets: CalculatorDef[] = [
   // ─── 4. SALARY & WAGES ───────────────────────────────────────────────
   {
     slug: "hourly-to-salary-calculator",
-    parentSlug: "salary-calculator",
     slugs: {
       en: "hourly-to-salary-calculator",
       es: "calculadora-de-salario-por-hora-a-anual",
@@ -719,50 +718,56 @@ export const programmaticPresets: CalculatorDef[] = [
     },
     title: "Hourly to Salary Calculator",
     category: "Financial",
-    description: "Convert your hourly wage into annual salary, monthly pay, biweekly paychecks, and daily earnings based on weekly working hours.",
+    description: "Convert hourly wage to annual, monthly, and biweekly gross & net salary with 2026 IRS taxes, overtime multipliers, unpaid PTO, competing offers, and 1099 freelance rates.",
     meta: {
-      title: "Hourly to Salary Calculator – Convert Hourly Pay to Annual Income",
-      description: "Convert your hourly wage to annual salary. Calculate daily, weekly, biweekly, and monthly earnings with custom hours and vacation time.",
-      keywords: "hourly to salary calculator, wage converter, hourly rate to annual salary, paycheck calculator",
-      lastUpdated: "2026-09-08",
+      title: "Hourly to Salary Calculator: 2026 Annual & Net Pay",
+      description: "Free 2026 hourly to salary calculator: convert hourly pay to annual, monthly, and biweekly gross & net pay with overtime, unpaid PTO, and 1099 rates.",
+      keywords: "hourly to salary calculator, hourly wage to annual salary 2026, 2080 hours converter, net salary from hourly, 1099 freelance rate calculator",
+      lastUpdated: "2026-12-20",
     },
     translations: {
       es: {
         title: "Calculadora de Pago por Hora a Salario Anual",
-        description: "Convierte tu tarifa por hora a ingresos anuales, mensuales, quincenales y semanales equivalentes.",
+        description: "Convierte tu tarifa por hora en salario anual y mensual bruto y neto (12 o 14 pagas), con horas extra, vacaciones no pagadas y tarifa freelance.",
         meta: {
-          title: "Calculadora de Sueldo por Hora a Salario Anual – Conversión de Ingresos",
-          description: "Convierte cualquier tarifa horaria en salario anual equivalente considerando 40 horas semanales y horas extra.",
-          keywords: "calculadora hora a salario anual, convertir tarifa por hora a sueldo, calcular ingreso anual",
+          title: "Calculadora de Pago por Hora a Salario Anual (2026)",
+          description: "Convierte tu tarifa por hora en salario anual y mensual (12 o 14 pagas) en 2026. Incluye horas extra, vacaciones no pagadas, neto y tarifa freelance.",
+          keywords: "calculadora hora a salario anual 2026, convertir tarifa por hora a sueldo, 2080 horas, tarifa freelance",
         },
       },
       fr: {
         title: "Calculateur de Salaire Horaire en Salaire Annuel",
-        description: "Convertissez votre taux horaire en salaire annuel, mensuel et hebdomadaire équivalent.",
+        description: "Convertissez votre taux horaire en salaire annuel et mensuel brut/net (35h, 39h, 40h, 42h), heures supplémentaires, primes IFM/ICP et tarif freelance.",
         meta: {
-          title: "Calculateur Salaire Horaire en Salaire Annuel – Conversion Rapide",
-          description: "Convertissez facilement un taux horaire brut en salaire annuel et mensuel sur la base de 35h ou 40h par semaine.",
-          keywords: "taux horaire en salaire annuel, convertir salaire horaire, calcul salaire annuel",
+          title: "Calculateur Taux Horaire en Salaire Annuel (2026)",
+          description: "Convertissez votre taux horaire en salaire annuel et mensuel brut/net en 2026 : 35h (151,67 h), 39h heures supp., IFM intérim et équivalent freelance.",
+          keywords: "taux horaire en salaire annuel 2026, convertir salaire horaire 35h 151.67, calcul salaire brut net",
         },
       },
       de: {
         title: "Stundenlohn in Jahresgehalt Rechner",
-        description: "Wandeln Sie Ihren Stundenlohn in das entsprechende Jahres-, Monats- und Wochengehalt um.",
+        description: "Rechnen Sie Ihren Bruttostundenlohn in Monats- und Jahresgehalt (Brutto & Netto) um – inkl. Faktor 4,33, Mindestlohn 13,90 €, Minijob 603 € & Freelancer.",
         meta: {
-          title: "Stundenlohn in Jahresgehalt Rechner – Schnelle Umrechnung",
-          description: "Berechnen Sie Ihr Jahresbrutto und Monatsgehalt aus Ihrem Stundenlohn basierend auf Ihren Wochenstunden.",
-          keywords: "stundenlohn in jahresgehalt, stundenlohn umrechnen jahresgehalt, gehalt berechnen aus stundenlohn",
+          title: "Stundenlohn in Jahresgehalt Rechner: Netto & 2026",
+          description: "Stundenlohn in Jahres- & Monatsgehalt umrechnen (2026): Faktor 4,33, 35–40h Tarif, Mindestlohn 13,90 €, Minijob 603 €, Netto & Freelancer-Stundensatz.",
+          keywords: "stundenlohn in jahresgehalt 2026, mindestlohn 13.90 jahresgehalt, minijob 603 stunden, faktor 4.33",
         },
       },
     },
     defaultValues: {
-      amount: 30,
-      period: "hourly",
+      hourlyWage: 30,
       hoursPerWeek: 40,
-      daysPerWeek: 5,
       unpaidWeeks: 0,
+      overtimeHoursPerWeek: 0,
+      preTax401kPct: 6,
     },
-    fields: [],
+    fields: [
+      { id: "hourlyWage", label: "Hourly Wage (Gross)", type: "currency", defaultValue: 30, min: 0 },
+      { id: "hoursPerWeek", label: "Regular Hours / Week", type: "number", defaultValue: 40, min: 1, max: 100, step: 0.5 },
+      { id: "unpaidWeeks", label: "Unpaid Weeks Off / Year", type: "number", defaultValue: 0, min: 0, max: 51, step: 1 },
+      { id: "overtimeHoursPerWeek", label: "Overtime Hours / Week", type: "number", defaultValue: 0, min: 0, max: 60, step: 0.5 },
+      { id: "preTax401kPct", label: "Pre-Tax 401(k) (%)", type: "percent", defaultValue: 6, min: 0, max: 100, step: 0.5 }
+    ],
     logicModule: "financial",
   },
   {

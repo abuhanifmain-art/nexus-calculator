@@ -1,8 +1,8 @@
 ---
 title: "Hourly to Salary Calculator"
-metaTitle: "Hourly to Salary Calculator: Convert Wage to Annual Pay"
-description: "Convert your hourly wage into annual salary, monthly pay, biweekly paychecks, and daily earnings based on weekly working hours and unpaid time off."
-metaDescription: "Convert your hourly wage into annual salary, monthly pay, and biweekly checks. Factor in weekly hours and unpaid time off to compare job offers."
+metaTitle: "Hourly to Salary Calculator: 2026 Annual & Net Pay"
+description: "Convert your hourly wage into annual, monthly, and biweekly gross & net salary with 2026 IRS taxes, overtime, unpaid PTO, competing offers, and 1099 freelance rates."
+metaDescription: "Free 2026 hourly to salary calculator: convert hourly pay to annual, monthly, and biweekly gross & net pay with overtime, unpaid PTO, and 1099 rates."
 metaKeywords: "hourly to salary calculator, hourly wage to annual salary, convert hourly to yearly pay, 2080 hours rule, paycheck converter, hourly vs salary comparison"
 faqs:
   - question: "What is the fastest mental shortcut to convert an hourly wage to an annual salary?"
@@ -15,6 +15,12 @@ faqs:
     answer: "Under the federal Fair Labor Standards Act, non-exempt hourly workers earn at least 1.5 times their regular rate for hours worked past 40 in a single workweek (and double time in some states such as California). Even five weekly overtime hours at $30/hour ($45/hour OT) adds $11,250 over 50 weeks, allowing a $30/hour role to out-earn a $70,000 exempt salary."
   - question: "What hourly rate should a 1099 independent contractor charge to match a W-2 hourly wage?"
     answer: "Contractors typically need 25% to 40% more per billed hour than an equivalent W-2 rate. Unlike W-2 staff, 1099 workers pay both halves of FICA self-employment tax (15.3% up to the 2026 Social Security cap of $184,500), fund their own health insurance and retirement, absorb unpaid holidays, and spend non-billable hours on administration."
+  - question: "How much is $30 an hour annually after 2026 federal taxes and FICA?"
+    answer: "At $30/hour for 40 hours across 52 paid weeks, gross annual pay is $62,400 ($5,200/month). For a 2026 Single filer with a 6% traditional 401(k) deferral and a 4.5% state tax rate, estimated net take-home pay is roughly $46,384/year ($3,865/month or $1,784 per biweekly paycheck)."
+  - question: "Why should I subtract unpaid lunch breaks before converting hourly pay to annual salary?"
+    answer: "An 8:30 a.m. to 5:00 p.m. shift with a 30-minute unpaid lunch delivers 40 paid hours per week—not 42.5. Entering clock-in-to-clock-out hours instead of paid hours inflates your projected annual salary by 6.25%."
+  - question: "How do I compare an hourly W-2 job against an exempt salaried offer fairly?"
+    answer: "Add expected weekly overtime (paid at 1.5× for non-exempt hourly workers), subtract any unpaid holidays/vacation weeks, and include employer-paid health insurance subsidies and 401(k) matches on both sides. A $30/hour job averaging 5 overtime hours per week can easily beat a $68,000 exempt salary."
 ---
 
 Comparing a `$30/hour` wage against a `$65,000` salaried job offer looks simple until unpaid holidays, variable shift schedules, overtime eligibility, and payroll benefits enter the picture. Converting hourly pay into an annual salary requires anchoring your pay rate to the exact number of paid hours and paid weeks you actually work each year—not just assuming a flat 52-week calendar.
@@ -93,3 +99,11 @@ Two identical `$62,400` gross totals rarely deliver equal take-home wealth. A W-
 
 ### 4. Gross-to-Net Tax Gaps on 1099 Contracts
 If your hourly rate is a 1099 consulting rate rather than W-2 payroll, subtract self-employment tax (`15.3%` on 92.35% of net earnings up to `$184,500`, half deductible on Form 1040), unbilled administrative weeks, and individual ACA health insurance premiums before equating that hourly rate to a salaried offer.
+
+## Related Salary, Paycheck & Tax Calculators
+
+- [Biweekly Paycheck Calculator](/en/calculators/biweekly-salary-calculator) — Model 26/27 paychecks, 2026 IRS brackets, 401(k) caps, and three-paycheck months.
+- [Salary Calculator](/en/calculators/salary-calculator) — Convert annual, monthly, weekly, daily, and hourly compensation in any direction.
+- [Income Tax Calculator](/en/calculators/income-tax-calculator) — Break down 2026 federal tax brackets, marginal rates, and standard deductions.
+- [Budget Calculator](/en/calculators/budget-calculator) — Turn your net monthly take-home pay into a 50/30/20 spending and savings plan.
+- [Hours Calculator](/en/calculators/hours-calculator) — Sum daily shifts, unpaid meal breaks, and weekly FLSA overtime hours accurately.

@@ -24,6 +24,7 @@ export const SLUG_TO_NAMESPACE: Record<string, string[]> = {
   'dividend-reinvestment-calculator': ['DripCalculator'],
   'salary-calculator': ['SalaryCalculator'],
   'biweekly-salary-calculator': ['BiweeklyPaycheckCalculator'],
+  'hourly-to-salary-calculator': ['HourlyToSalaryCalculator'],
   'interest-rate-calculator': ['InterestRateCalculator'],
   'sales-tax-calculator': ['SalesTaxCalculator'],
   'student-loan-calculator': ['StudentLoanCalculator'],
