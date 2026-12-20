@@ -240,14 +240,56 @@ const baseCalculators: CalculatorDef[] = [
     },
     title: "Margin Calculator",
     category: "Financial",
-    description: "Calculate your profit margin, markup, revenue, and profit based on cost and margin percentage.",
+    description: "Calculate gross profit margin, markup, VAT-inclusive shelf pricing, discount erosion, e-commerce unit economics, and break-even ROAS.",
     meta: {
-      title: "Margin Calculator | Calculate Profit Margin & Markup",
-      description: "Free online margin calculator to find gross profit margin, markup, revenue, and profit. Ideal for business, retail, and sales.",
-      keywords: "margin calculator, profit margin calculator, gross margin calculator, markup calculator, retail margin",
-      lastUpdated: "2025-03-01"
+      title: "Margin Calculator 2026 — Profit Margin & Markup",
+      description: "2026 Margin Calculator: solve gross margin, markup, VAT-inclusive shelf price, discount erosion, net margin, break-even ROAS & price ladder CSV.",
+      keywords: "margin calculator 2026, profit margin calculator, gross margin vs markup, vat retail pricing, break even roas, unit economics calculator",
+      lastUpdated: "2026-12-20"
     },
-    fields: [],
+    translations: {
+      es: {
+        title: "Calculadora de Margen",
+        description: "Calcula margen bruto, markup, PVP con IVA, erosión por descuentos, margen neto por unidad y ROAS de equilibrio.",
+        meta: {
+          title: "Calculadora de Margen 2026 — Bruto, Neto y IVA",
+          description: "Calculadora de margen 2026: calcula margen bruto, markup, PVP con IVA, erosión por descuento, margen neto, ROAS de equilibrio y tabla de precios CSV.",
+          keywords: "calculadora de margen 2026, margen bruto vs markup, calcular pvp con iva, margen neto ecommerce, roas equilibrio",
+        },
+      },
+      fr: {
+        title: "Calculatrice de Marge",
+        description: "Calculez taux de marque, taux de marge (markup), prix HT/TTC avec TVA, impact des remises, marge nette et ROAS seuil.",
+        meta: {
+          title: "Calculatrice de Marge 2026 — Taux de Marque",
+          description: "Calculatrice de marge 2026 : calculez taux de marque, taux de marge (markup), prix HT/TTC (TVA), impact des remises, marge nette et ROAS seuil CSV.",
+          keywords: "calculatrice de marge 2026, taux de marque vs taux de marge, marge brute ht ttc, coefficient multiplicateur, marge nette",
+        },
+      },
+      de: {
+        title: "Margenrechner",
+        description: "Berechnen Sie Bruttomarge (Handelsspanne), Kalkulationsaufschlag, Ladenpreis inkl. MwSt, Rabatt-Effekt, Deckungsbeitrag und Nettomarge.",
+        meta: {
+          title: "Margenrechner 2026 – Marge, Aufschlag & MwSt",
+          description: "Margenrechner 2026: Bruttomarge (Handelsspanne), Kalkulationsaufschlag, Ladenpreis inkl. MwSt, Rabatt-Effekt, Nettomarge, Break-Even-ROAS & CSV.",
+          keywords: "margenrechner 2026, bruttomarge handelsspanne berechnen, aufschlag kalkulationsfaktor, ladenpreis mwst, break even roas",
+        },
+      },
+    },
+    defaultValues: {
+      cost: 60,
+      sellingPrice: 100,
+      targetMarginPct: 40,
+      vatRatePct: 0,
+      monthlyUnits: 500,
+    },
+    fields: [
+      { id: "cost", label: "Unit Cost (COGS)", type: "currency", defaultValue: 60, min: 0 },
+      { id: "sellingPrice", label: "Selling Price", type: "currency", defaultValue: 100, min: 0 },
+      { id: "targetMarginPct", label: "Target Gross Margin (%)", type: "percent", defaultValue: 40, min: 0, max: 99.9 },
+      { id: "vatRatePct", label: "VAT / Sales Tax (%)", type: "percent", defaultValue: 0, min: 0, max: 50 },
+      { id: "monthlyUnits", label: "Monthly Units Sold", type: "number", defaultValue: 500, min: 1 },
+    ],
     logicModule: "financial"
   },
   {

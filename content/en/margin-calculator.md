@@ -1,95 +1,107 @@
 ---
 title: "Margin Calculator"
-metaTitle: "Gross Margin Calculator | Calculate Profit Margin & Markup"
-metaDescription: "Free online margin calculator. Easily determine your gross profit margin, revenue, markup percentage, and pricing multiplier based on your product costs."
-metaKeywords: "margin calculator, gross margin calculator, profit margin, markup vs margin, pricing multiplier, retail margin calculator"
+metaTitle: "Margin Calculator 2026 — Profit Margin & Markup"
+description: "Calculate gross profit margin, markup, VAT-inclusive shelf pricing, discount erosion, e-commerce unit economics, and break-even ROAS."
+metaDescription: "2026 Margin Calculator: solve gross margin, markup, VAT-inclusive shelf price, discount erosion, net margin, break-even ROAS & price ladder CSV."
+metaKeywords: "margin calculator 2026, profit margin calculator, gross margin vs markup, vat retail pricing, break even roas, unit economics calculator"
 faqs:
-  - question: "What is the difference between Margin and Markup?"
-    answer: "Margin is the percentage of your selling price that is profit. Markup is the percentage by which the cost is increased to arrive at the selling price. For example, if a product costs $100 and you sell it for $150, your profit is $50. Your margin is 33.3% ($50 / $150), but your markup is 50% ($50 / $100)."
-  - question: "How do I calculate Gross Margin?"
-    answer: "Gross Margin is calculated by subtracting your Cost of Goods Sold (COGS) from your Total Revenue, dividing that number by your Total Revenue, and multiplying by 100 to get a percentage. The formula is: ((Revenue - Cost) / Revenue) * 100."
-  - question: "Why is Margin always lower than Markup?"
-    answer: "Margin is always mathematically lower than Markup because Margin is calculated relative to the final selling price (a larger number), while Markup is calculated relative to the wholesale cost (a smaller number). A 100% markup always equals a 50% profit margin."
-  - question: "What is a good Profit Margin?"
-    answer: "A 'good' profit margin varies wildly by industry. Grocery stores often operate on ultra-thin margins of 1-3% but rely on massive volume. Software companies often have gross margins of 70-90%. In general retail, a 50% gross margin (often called 'keystone pricing') is considered standard."
-  - question: "What is a Pricing Multiplier?"
-    answer: "A pricing multiplier is a quick shorthand used in retail to set prices. If you buy a shirt for $10 and want a 50% margin, your multiplier is 2x. You simply multiply your $10 cost by 2 to get your $20 retail price."
+  - question: "What is the exact difference between Profit Margin and Markup?"
+    answer: "Gross profit margin measures profit as a percentage of net selling price: (Price − Cost) ÷ Price. Markup measures profit as a percentage of product cost: (Price − Cost) ÷ Cost. For example, an item costing $60 and selling for $100 yields $40 profit — a 40.00% gross margin but a 66.67% markup."
+  - question: "How do I convert Markup % directly to Gross Margin % (and vice versa)?"
+    answer: "Use the exact identities Margin = Markup ÷ (1 + Markup) and Markup = Margin ÷ (1 − Margin). Because selling price is always larger than cost on a profitable item, margin is always lower than markup: a 100% markup (2.00× keystone multiplier) equals a 50.00% gross margin, while a 50% markup equals a 33.33% gross margin."
+  - question: "Should VAT or sales tax be included when calculating gross profit margin?"
+    answer: "No. VAT and sales tax are pass-through taxes collected for the government, not company revenue. Always strip tax out first: Net Revenue = Gross Shelf Price ÷ (1 + Tax Rate). Our calculator separates Net Ex-Tax Revenue from Gross Retail Shelf Price automatically for 0%, 19%, 20%, 21%, or any custom tax rate."
+  - question: "How badly does a 10% or 20% discount hurt my profit margin?"
+    answer: "Discounts come 100% out of your profit while COGS stays fixed. On a $100 item costing $60 (40% margin, $40 profit), a 10% discount cuts profit by 25% to $30 (33.3% margin), requiring +33.3% more unit sales just to earn the same total dollars. A 20% discount cuts profit in half to $20 (25% margin), requiring +100.0% (double) unit volume."
+  - question: "What is the difference between Gross Margin, Contribution Margin, and Net Margin?"
+    answer: "Gross Margin subtracts only product COGS from net revenue. Contribution Margin also subtracts variable selling costs such as marketplace/payment fees, shipping, packaging, and paid ad spend (CAC). Net Operating Margin subtracts monthly fixed overhead (rent, payroll, software) from total contribution profit."
+  - question: "How do I calculate Break-Even ROAS and Max Allowable CPA for e-commerce ads?"
+    answer: "First find pre-ad contribution profit per order (Net Price − COGS − Payment Fees − Shipping). That dollar amount is your Max Allowable CPA. Dividing Net Price by pre-ad contribution gives your Break-Even ROAS. On a $50 product with $28 pre-ad contribution (56%), your Max CPA is $28.00 and Break-Even ROAS is 1.79×."
+  - question: "What is a good gross profit margin by industry in 2026?"
+    answer: "Typical benchmarks vary widely by business model: grocery and wholesale distribution operate around 15%–25% gross margin; brick-and-mortar retail targets 45%–55% (keystone 50%); direct-to-consumer e-commerce generally needs 60%–75% to absorb shipping and ad CAC; and B2B SaaS typically runs 75%–88%."
+  - question: "Can I calculate selling price from wholesale cost and a pricing multiplier?"
+    answer: "Yes. Your pricing multiplier equals 1 ÷ (1 − Margin) or 1 + Markup. For a 65% target margin on a $6.00 custom coffee mug, the multiplier is 2.86× (185.71% markup), yielding an exact $17.14 net selling price and $11.14 gross profit per mug."
 ---
 
-## What is the Margin Calculator?
+Pricing determines whether a retail store, Shopify brand, agency, or SaaS company scales profitably or burns cash on every order. Yet countless operators still confuse **Gross Margin** with **Markup**, forget to strip **VAT / sales tax** out of retail shelf prices, or launch 20%-off promotions without realizing they must **double unit sales volume** just to break even on profit.
 
-The Margin Calculator is an essential financial tool for business owners, retail buyers, and eCommerce entrepreneurs. Pricing your products correctly is the fundamental difference between a thriving business and a failing one. However, the math behind retail pricing can often be confusing—especially the critical difference between "Profit Margin" and "Markup."
+This **2026 Margin Calculator** combines three commercial pricing engines in one tool:
 
-Our calculator simplifies this process. By inputting the wholesale cost of your product and your desired gross margin percentage, the tool instantly reverse-engineers the exact retail price you need to charge your customers. It also simultaneously calculates your raw dollar profit, your markup percentage, and your pricing multiplier. 
+1. **3-Way Gross Margin, Markup & Price Solver:** Enter **Cost + Selling Price**, **Cost + Target Margin %**, or **Cost + Markup %**, toggle optional **Sales Tax / VAT** (`0%`, `19%`, `20%`, `21%`, or custom), and inspect the live **Discount / Markdown Erosion Matrix**.
+2. **Unit Economics & Net Profit Margin:** Model COGS, payment/marketplace fees (`2.9%` Stripe/Shopify or `15%` Amazon FBA), shipping, ad CAC, and fixed monthly overhead to compute **Contribution Margin**, **Net Operating Margin**, **Break-Even Units**, **Max Allowable CPA**, and **Break-Even ROAS** — with CSV export.
+3. **Margin ↔ Markup Converter & Wholesale Price Ladder:** Convert instantly between margin %, markup %, and multiplier (`×`), and export a complete `15%–80%` retail price sheet for any wholesale cost.
 
-Whether you are dropshipping products on Shopify, running a local boutique, or pricing SaaS subscriptions, understanding your margins ensures that you have enough gross profit to cover your operating expenses (overhead, marketing, payroll) and generate net income.
+---
 
-## How to Use This Calculator
+## 1. Core Formulas: Gross Margin vs. Markup vs. Multiplier
 
-Using the Margin Calculator to dial in your retail pricing is fast and intuitive. Follow these steps:
+Let $C$ be landed unit Cost of Goods Sold (COGS, excluding recoverable tax) and $R$ be Net Selling Price (excluding VAT / sales tax):
 
-1. **Enter Your Cost:** Input the exact cost of the product. This should ideally be your fully landed Cost of Goods Sold (COGS), which includes the wholesale price, shipping costs to your warehouse, and any customs or import duties.
-2. **Set Your Target Margin:** Use the slider or input box to set your desired Gross Margin percentage. Remember, a 50% margin means that half of the final selling price will be pure gross profit.
-3. **Analyze the Revenue:** The calculator will instantly output the exact Revenue (Selling Price) you must charge your customer to achieve your target margin.
-4. **Review the Raw Profit:** The Gross Profit box shows you exactly how many dollars you will pocket after paying for the cost of the item.
-5. **Check Your Markup & Multiplier:** The calculator also reveals the underlying Markup Percentage and the Pricing Multiplier, giving you alternative ways to quickly think about your pricing model on the fly.
+$$\text{Gross Profit} = R - C, \qquad \text{Gross Margin} = \frac{R - C}{R} \times 100, \qquad \text{Markup} = \frac{R - C}{C} \times 100$$
 
-## Margin vs. Markup: The Critical Difference
+To solve retail price directly from cost and target margin ($m$) or convert cleanly between margin ($m$) and markup ($u$):
 
-The most common mistake new business owners make is confusing Margin with Markup. While they both describe profitability, they are calculated using different bases. Mistaking one for the other can cause you to severely underprice your products and lose money.
+$$R = \frac{C}{1 - m} = C \cdot (1 + u), \qquad u = \frac{m}{1 - m}, \qquad m = \frac{u}{1 + u}, \qquad \text{Multiplier} = \frac{1}{1 - m}$$
 
-### What is Gross Margin?
-Margin (specifically Gross Margin) is profit expressed as a percentage of the **Selling Price**. It tells you how much of every dollar of revenue you get to keep as gross profit.
-**Formula:** `((Revenue - Cost) / Revenue) × 100`
+When retail shelf tags include sales tax or VAT at rate $v$, always compute margin on the **net ex-tax price** $R = P_{\text{gross}} / (1 + v)$ so tax remittances never inflate your reported margin. Cross-check regional VAT and sales tax brackets with our [VAT Calculator](/en/calculators/vat-calculator) and [Sales Tax Calculator](/en/calculators/sales-tax-calculator).
 
-### What is Markup?
-Markup is profit expressed as a percentage of the **Cost**. It tells you how much you are adding to the wholesale price to reach your final retail price.
-**Formula:** `((Revenue - Cost) / Cost) × 100`
+### Worked Example: The Keystone Mistake vs. eCommerce Target Pricing
 
-### The "Keystone" Pricing Mistake
-Imagine you buy a product for $100 and you want to make a 50% profit margin on it. 
-A rookie mistake is to calculate a 50% *markup* instead of a 50% *margin*. If you add 50% of the cost ($50) to the item, you sell it for $150. 
-However, your actual margin is now only **33.3%** ($50 profit ÷ $150 revenue). 
+* **Cost `\$60.00`, Selling Price `\$100.00`:** Profit is `\$40.00`. Your **Gross Margin is `40.00%`**, your **Markup is `66.67%`**, and your **Multiplier is `1.67×`**.
+* **Keystone Trap (`\$100` cost, wanting `50%` margin):** Adding a `50%` *markup* prices the item at `\$150`, leaving only a **`33.33%` gross margin** (`\$50 / \$150`). A true **`50.00%` gross margin** requires a **`100.00%` markup (`2.00×`)** — selling at **`\$200.00`**.
+* **Custom Mug Example (`\$6.00` landed cost, `65%` target margin):** Required Net Selling Price = `\$6.00 / (1 − 0.65)` = **`\$17.14`**, Gross Profit = **`\$11.14`**, Markup = **`185.71%`**, Multiplier = **`2.86×`**.
 
-If you truly want a 50% profit margin, you must sell the item for $200. This is because $100 in profit ÷ $200 in revenue = 50% Margin. In this scenario, your *Markup* is 100%. (This 100% markup / 50% margin structure is so common in retail it is known as "Keystone Pricing").
+---
 
-## Real-World Example: eCommerce Pricing
+## 2. Discount Erosion: Why a 20% Sale Demands Double the Sales Volume
 
-Let's look at how an online seller would use this tool. 
+Every dollar discounted comes straight out of gross profit while supplier cost stays fixed. On a **`\$100.00` product costing `\$60.00`** (`40.00%` margin, `\$40.00` profit):
 
-You find a supplier who will manufacture and ship custom coffee mugs to your warehouse for **$6.00 each**. You have high digital advertising costs, so you determine you need a **65% Gross Margin** to ensure your business remains profitable after paying for Facebook ads.
+| Discount Off Price | New Sale Price | New Gross Profit | New Gross Margin | Profit Drop | Extra Units Needed to Break Even |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| **Baseline (0%)** | \$100.00 | \$40.00 | 40.0% | — | Baseline |
+| **-5% Off** | \$95.00 | \$35.00 | 36.8% | -12.5% | **+14.3% volume** |
+| **-10% Off** | \$90.00 | \$30.00 | 33.3% | -25.0% | **+33.3% volume** |
+| **-15% Off** | \$85.00 | \$25.00 | 29.4% | -37.5% | **+60.0% volume** |
+| **-20% Off** | \$80.00 | \$20.00 | 25.0% | -50.0% | **+100.0% (2× volume)** |
+| **-25% Off** | \$75.00 | \$15.00 | 20.0% | -62.5% | **+166.7% volume** |
 
-You input **$6.00** into the Cost field and set the Margin slider to **65%**.
+Before running seasonal promotions, model exact markdown prices with our [Percent Off Calculator](/en/calculators/percent-off-calculator) and verify your fixed-cost cushion in our [Break-Even Calculator](/en/calculators/break-even-calculator).
 
-The calculator instantly provides your pricing breakdown:
-* **Revenue (Selling Price):** $17.14
-* **Gross Profit:** $11.14
-* **Markup Percentage:** 185.71%
-* **Pricing Multiplier:** 2.86x
+---
 
-If you decide to round the price up to an attractive $17.99 for your website, you can confidently know that your margin will be slightly above your 65% target. Alternatively, you can memorize your **2.86x Pricing Multiplier**. In the future, anytime your supplier offers you a new product, you simply multiply their wholesale cost by 2.86 to instantly know your required retail price.
+## 3. E-Commerce & SaaS Unit Economics: Gross vs. Contribution vs. Net Margin
 
-## Why Profit Margins Matter
+A healthy `70%+` gross margin can still lose money once payment processing, fulfillment, paid ads, and fixed overhead hit the P&L. Consider a direct-to-consumer store selling **500 units/month at `\$50.00` net**:
 
-Understanding your gross margin is only the first step of business finance. The gross profit generated by your products does not go straight into your pocket. It is used to cover your **Operating Expenses (OpEx)**. 
+* **Product COGS (`\$14.00`):** Gross Profit = **`\$36.00/unit`** (**`72.00%` Gross Margin**).
+* **Payment/Platform Fee (`2.9%` = `\$1.45`) + Shipping/Pack (`\$6.55`):** Pre-Ad Contribution = **`\$28.00/unit`** (`56.00%`).
+  * **Max Allowable CPA:** **`\$28.00`** (spending above `\$28` per order loses cash on every sale).
+  * **Break-Even ROAS:** `\$50.00 / \$28.00` = **`1.79×`**.
+* **Paid Ad Spend (`\$12.00/unit`):** Post-Ad Contribution Profit = **`\$16.00/unit`** (**`32.00%` Contribution Margin**), or `\$8,000/month`.
+* **Fixed Monthly Overhead (`\$3,500` OpEx):**
+  * **Break-Even Volume:** `ceil(\$3,500 / \$16.00)` = **`219` units/month** (`\$10,950` revenue).
+  * **Monthly Net Operating Profit:** `\$8,000 − \$3,500` = **`\$4,500.00`** (**`18.00%` Net Margin**).
 
-Operating expenses include rent, software subscriptions, insurance, employee salaries, and marketing budgets. If your gross margins are too low, you will not generate enough gross profit to cover your OpEx, resulting in a negative **Net Profit Margin**.
+---
 
-By closely tracking your margins with our calculator, you can ensure your business model is financially sound before you launch a new product line.
+## 4. Margin ↔ Markup Quick Conversion Reference
 
-## Frequently Asked Questions (FAQ)
+| Gross Margin % | Equivalent Markup % | Pricing Multiplier | Example (`\$25.00` Cost → Net Price) |
+| :--- | ---: | ---: | ---: |
+| **20.0%** | 25.00% | 1.25× | \$31.25 |
+| **30.0%** | 42.86% | 1.43× | \$35.71 |
+| **40.0%** | 66.67% | 1.67× | \$41.67 |
+| **50.0% (Keystone)** | 100.00% | 2.00× | \$50.00 |
+| **60.0%** | 150.00% | 2.50× | \$62.50 |
+| **65.0%** | 185.71% | 2.86× | \$71.43 |
+| **75.0%** | 300.00% | 4.00× | \$100.00 |
+| **80.0% (SaaS)** | 400.00% | 5.00× | \$125.00 |
 
-**1. What is the difference between Margin and Markup?**
-Margin is the percentage of your selling price that is profit. Markup is the percentage by which the cost is increased to arrive at the selling price. For example, if a product costs $100 and you sell it for $150, your profit is $50. Your margin is 33.3% ($50 / $150), but your markup is 50% ($50 / $100).
+---
 
-**2. How do I calculate Gross Margin?**
-Gross Margin is calculated by subtracting your Cost of Goods Sold (COGS) from your Total Revenue, dividing that number by your Total Revenue, and multiplying by 100 to get a percentage. The formula is: ((Revenue - Cost) / Revenue) * 100.
+## Related Business & Financial Calculators
 
-**3. Why is Margin always lower than Markup?**
-Margin is always mathematically lower than Markup because Margin is calculated relative to the final selling price (a larger number), while Markup is calculated relative to the wholesale cost (a smaller number). A 100% markup always equals a 50% profit margin.
-
-**4. What is a good Profit Margin?**
-A "good" profit margin varies wildly by industry. Grocery stores often operate on ultra-thin margins of 1-3% but rely on massive volume. Software companies often have gross margins of 70-90%. In general retail, a 50% gross margin (often called "keystone pricing") is considered standard.
-
-**5. What is a Pricing Multiplier?**
-A pricing multiplier is a quick shorthand used in retail to set prices. If you buy a shirt for $10 and want a 50% margin, your multiplier is 2x. You simply multiply your $10 cost by 2 to get your $20 retail price. Our calculator automatically generates this multiplier for you.
+- **Pricing, Tax & Sales:** [VAT Calculator](/en/calculators/vat-calculator) · [Sales Tax Calculator](/en/calculators/sales-tax-calculator) · [Percent Off Calculator](/en/calculators/percent-off-calculator) · [Percentage Calculator](/en/calculators/percentage-calculator) · [Break-Even Calculator](/en/calculators/break-even-calculator) · [Commission Calculator](/en/calculators/commission-calculator) · [Currency Calculator](/en/calculators/currency-calculator)
+- **Business Finance & Returns:** [Business Loan Calculator](/en/calculators/business-loan-calculator) · [ROI Calculator](/en/calculators/roi-calculator) · [IRR Calculator](/en/calculators/irr-calculator) · [CAGR Calculator](/en/calculators/cagr-calculator) · [Depreciation Calculator](/en/calculators/depreciation-calculator) · [Budget Calculator](/en/calculators/budget-calculator) · [Inflation Calculator](/en/calculators/inflation-calculator)
+- **Payroll, Rates & Growth:** [Income Tax Calculator](/en/calculators/income-tax-calculator) · [Salary Calculator](/en/calculators/salary-calculator) · [Hourly to Salary Calculator](/en/calculators/hourly-to-salary-calculator) · [Biweekly Salary Calculator](/en/calculators/biweekly-salary-calculator) · [Interest Rate Calculator](/en/calculators/interest-rate-calculator) · [Interest Calculator](/en/calculators/interest-calculator) · [Investment Calculator](/en/calculators/investment-calculator) · [Future Value Calculator](/en/calculators/future-value-calculator)
