@@ -1,78 +1,84 @@
 ---
 title: "Calculatrice de Compte d'Épargne à Haut Rendement"
-metaTitle: "Calculatrice de Compte d'Épargne : Livrets et Intérêts"
-description: "Estimez les intérêts composés de votre épargne de précaution sur un livret bancaire à haut rendement, un livret réglementé ou un fonds monétaire."
-metaDescription: "Calculez vos gains sur un compte d'épargne à haut rendement ou livret boosté : simulez la règle des quinzaines, les versements mensuels et le gain net."
-metaKeywords: "calculatrice compte épargne haut rendement, simulation livret bancaire boosté, calcul intérêts livret A LEP, règle des quinzaines, épargne de précaution"
+metaTitle: "Calculatrice Compte Épargne Haut Rendement (2026)"
+description: "Simulez les intérêts composés nets après PFU (30 %) ou exonérés (Livret A / LDDS), évaluez les taux boostés temporaires, l'inflation et la garantie FGDR."
+metaDescription: "Simulez votre compte d'épargne haut rendement 2026 : taux effectif vs nominal, fiscalité PFU 30 % vs Livret A, taux boosté, inflation et export CSV."
+metaKeywords: "calculatrice compte épargne haut rendement, simulation livret bancaire boosté 2026, calcul intérêts livret A LEP PFU, règle des quinzaines, épargne de précaution"
 faqs:
   - question: "Comment fonctionne la règle des quinzaines sur les livrets d'épargne en France ?"
-    answer: "En France, les livrets réglementés (Livret A, LDDS, LEP) et la majorité des livrets bancaires calculent les intérêts par périodes de 15 jours, le 1er et le 16 de chaque mois (soit 24 quinzaines par an). Un versement effectué entre le 1er et le 15 ne commence à produire des intérêts que le 16 du mois. À l'inverse, un retrait effectué le 28 du mois annule rétroactivement les intérêts de toute la seconde quinzaine depuis le 16."
+    answer: "En France, les livrets réglementés (Livret A, LDDS, LEP) et la majorité des livrets bancaires calculent les intérêts par quinzaine, le 1er et le 16 de chaque mois (24 quinzaines par an). Un versement effectué entre le 1er et le 15 ne porte intérêt qu'à compter du 16 ; un retrait réalisé le 28 annule les intérêts de toute la seconde quinzaine depuis le 16."
   - question: "Comment comparer un livret bancaire fiscalisé avec le Livret A ?"
-    answer: "Les intérêts du Livret A, du LDDS et du LEP sont totalement nets d'impôt et de prélèvements sociaux. En revanche, les intérêts d'un livret bancaire à haut rendement non réglementé subissent en France le Prélèvement Forfaitaire Unique (PFU ou Flat Tax) de 30 % (12,8 % d'impôt sur le revenu + 17,2 % de prélèvements sociaux). Il faut donc multiplier le taux brut affiché par 0,70 : un livret fiscalisé à 4,00 % brut ne rapporte en réalité que 2,80 % net."
-  - question: "Un livret à taux boosté de 5 % pendant 3 mois est-il vraiment avantageux sur un an ?"
-    answer: "Le taux promotionnel annoncé par les banques en ligne est toujours un taux annuel nominal appliqué uniquement pendant 3 ou 4 mois (6 à 8 quinzaines sur 24). Une fois la période promotionnelle terminée, votre épargne est rémunérée au taux de base standard (souvent entre 1,50 % et 2,00 % brut). Sur 12 mois pleins, un boost de 5 % brut pendant 3 mois suivi de 2 % brut pendant 9 mois équivaut à un taux annuel brut moyen de 2,75 %, soit 1,925 % net après Flat Tax."
+    answer: "Les intérêts du Livret A, du LDDS et du LEP sont 100 % exonérés d'impôt et de prélèvements sociaux. À l'inverse, un livret bancaire non réglementé ou compte espèces rémunéré subit le Prélèvement Forfaitaire Unique (PFU / Flat Tax) de 30 % (12,8 % d'IR + 17,2 % de prélèvements sociaux). Il faut multiplier le taux brut par 0,70 : un livret à 3,60 % brut ne rapporte que 2,52 % net."
+  - question: "Un livret à taux boosté de 5 % pendant 3 mois bat-il un compte fixe à 3,60 % ?"
+    answer: "Rarement au-delà de quelques mois. Sur 25 000 € plus 300 €/mois pendant 24 mois avec PFU 30 %, un super-livret offrant 5,00 % brut pendant 3 mois puis 2,00 % brut pendant 21 mois ne génère que 943,57 € d'intérêts nets (capitalisation mensuelle), contre 1 467,49 € nets pour un compte fixe à 3,60 % brut — soit 523,92 € de manque à gagner."
+  - question: "Quelle différence entre taux nominal brut (APR) et taux effectif annuel (APY) ?"
+    answer: "Le taux nominal brut est le taux affiché avant prise en compte de la fréquence de versement des intérêts. Lorsque les intérêts sont versés chaque mois et capitalisés, le taux effectif annuel (APY) est légèrement supérieur : 3,60 % nominal mensuel correspond à 3,66 % effectif annuel brut (et 2,549 % effectif annuel net après PFU 30 %)."
   - question: "Quelle est la spécificité de la prime de fidélité sur les comptes d'épargne en Belgique ?"
-    answer: "Les comptes d'épargne réglementés belges combinent deux rémunérations : un taux de base (calculé pour chaque jour où l'argent reste sur le compte et versé au 1er janvier) et une prime de fidélité (acquise uniquement sur les sommes qui demeurent déposées sans interruption pendant 12 mois consécutifs, et versée le trimestre suivant son acquisition)."
-  - question: "Pourquoi certains comptes espèces rémunérés versent-ils des intérêts calculés au jour le jour ?"
-    answer: "Les courtiers européens, les néobanques et les comptes d'épargne à intérêt élevé (CEIE) au Canada calculent les intérêts sur une base quotidienne réelle (Act/360 ou Act/365) et les versent chaque fin de mois. Cette méthode évite toute perte de quinzaine lors des dépôts ou retraits et accélère légèrement la capitalisation puisque les intérêts perçus chaque mois produisent eux-mêmes des intérêts dès le mois suivant."
+    answer: "Les comptes d'épargne réglementés belges associent un taux de base (calculé au jour le jour et versé au 1er janvier) et une prime de fidélité, acquise uniquement sur les sommes restées déposées sans interruption pendant 12 mois consécutifs, puis versée le trimestre suivant."
+  - question: "Quel est le plafond de garantie des dépôts bancaires (FGDR, FDIC, esisuisse) ?"
+    answer: "En France et dans l'Union européenne, le FGDR protège les dépôts jusqu'à 100 000 € par déposant et par établissement bancaire (200 000 € pour un compte joint). Aux États-Unis, la FDIC couvre 250 000 USD par titulaire et banque, et esisuisse garantit 100 000 CHF en Suisse."
+  - question: "Pourquoi certains comptes espèces rémunérés calculent-ils les intérêts au jour le jour ?"
+    answer: "Les courtiers européens, néobanques et comptes d'épargne à intérêt élevé (CEIE) au Canada calculent les intérêts chaque jour (Act/365) avec versement mensuel. Cette méthode supprime toute perte de quinzaine lors des virements et accélère la capitalisation mensuelle."
+  - question: "Comment savoir si mon compte d'épargne bat réellement l'inflation ?"
+    answer: "Il faut comparer votre taux net après impôt à l'inflation via l'équation de Fisher : taux réel = ((1 + taux net) / (1 + inflation)) - 1. Avec 3,60 % brut (2,52 % net après PFU) et 2,00 % d'inflation, votre rendement réel n'est que de +0,51 %/an. Notre calculateur affiche en direct votre solde réel corrigé de l'inflation."
 ---
 
-Construire et rémunérer efficacement son **épargne de précaution** — l'équivalent de 3 à 6 mois de dépenses courantes disponibles à tout instant sans risque de perte en capital — est le socle d'une gestion patrimoniale saine. Face à la multiplication des offres de **comptes d'épargne à haut rendement**, de « super-livrets » à taux boosté, de comptes espèces rémunérés au jour le jour et de livrets réglementés, comparer le rendement facial brut ne suffit pas : la fréquence de capitalisation, la règle des quinzaines et la fiscalité modifient profondément le gain réellement encaissé.
+Construire et rémunérer efficacement son **épargne de précaution** — l'équivalent de 3 à 6 mois de dépenses courantes disponibles immédiatement sans risque de perte en capital — est la base de toute gestion patrimoniale rigoureuse. Entre les livrets réglementés exonérés, les **comptes d'épargne à haut rendement**, les « super-livrets » à taux boosté temporaire et les comptes espèces rémunérés au jour le jour, le taux facial brut ne suffit jamais : la fiscalité (PFU 30 %), la durée réelle du boost et l'inflation déterminent votre gain net véritable.
 
-Cette calculatrice de compte d'épargne à haut rendement simule la croissance exacte de votre trésorerie selon votre capital initial, vos versements mensuels, le taux d'intérêt nominal et la périodicité de capitalisation.
+Cette calculatrice 2026 convertit exactement **taux effectif (APY) et taux nominal (APR)**, compare la **Flat Tax de 30 %** face à une enveloppe exonérée (Livret A / LDDS / CELI), isole le coût d'un **taux boosté temporaire ou d'un plafond de rémunération**, vérifie la **garantie FGDR de 100 000 €** et exporte votre échéancier complet en CSV.
 
-## Fréquence de capitalisation, règle des quinzaines et taux net après fiscalité
+## Capitalisation, fiscalité nette (PFU 30 %) et équations clés
 
-Lorsqu'une banque ou une plateforme financière affiche un taux annuel nominal, deux paramètres techniques déterminent vos intérêts réels :
+Deux paramètres techniques gouvernent votre rendement net effectif : le **mode de capitalisation** (mensuelle au jour le jour vs annuelle par quinzaines) et le **prélèvement fiscal** ($\tau = 30\text{ \%}$ de PFU en France hors livrets réglementés).
 
-1. **Le mode de décompte des jours de valeur (Jour le jour vs Quinzaines)** :
-   * Sur les **comptes rémunérés au jour le jour** (néobanques, courtiers, comptes d'épargne canadiens ou suisses), chaque euro déposé porte intérêt dès le lendemain de sa réception jusqu'au jour de son retrait, avec un versement mensuel des intérêts.
-   * Sur les **livrets français soumis à la règle des 24 quinzaines**, l'année est découpée en 24 périodes fixes. Les intérêts acquis s'accumulent dans un compteur séparé et ne sont **capitalisés qu'une seule fois par an, le 31 décembre**.
-2. **Le passage du taux brut au taux net d'impôt** :
-   Hors enveloppes réglementées exonérées (Livret A, LDDS, LEP en France ; tranche exonérée de précompte mobilier en Belgique ; CELI au Canada), les intérêts bruts subissent une retenue fiscale à la source ($\tau = 30\text{ \%}$ de PFU en France). Le taux net réellement perçu vaut :
-   $$t_{\text{net}} = t_{\text{brut}} \times (1 - \tau)$$
+```text
+Taux net annuel :      t_net = t_brut × (1 - τ)
+Taux effectif (APY) :  APY   = (1 + t_brut / m)^m - 1
+Valeur future (VF) :   VF    = C_0 × (1 + r_m)^n  +  V × [ ((1 + r_m)^n - 1) / r_m ]
+```
 
-## Formules de calcul : capitalisation mensuelle et taux moyen pondéré
+Pour comparer une capitalisation mensuelle, trimestrielle ou annuelle sur des horizons plus longs, complétez votre analyse avec notre [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes), notre [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne) et notre [Calculatrice de Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet).
 
-### 1. Valeur acquise avec capitalisation mensuelle et versements réguliers
-Pour un compte d'épargne créditant les intérêts chaque mois au taux périodique mensuel net $r_m = \frac{t_{\text{net}}}{12}$, le solde final ($VF$) après $n$ mois pour un dépôt initial $C_0$ et un versement mensuel constant $V$ est donné par :
+## Cas pratique vérifié : 25 000 € + 300 €/mois sur 24 mois (PFU 30 %)
 
-$$VF = C_0 \times (1 + r_m)^n + V \times \frac{(1 + r_m)^n - 1}{r_m}$$
+Supposons que vos livrets défiscalisés (Livret A et LDDS) soient au plafond et que vous placiez **25 000 €** complétés par **300 €/mois** pendant **2 ans (`24` mois)**, soit **32 200,00 €** de versements cumulés, avec une inflation annuelle de **2,00 %**.
 
-### 2. Taux annuel réel d'un super-livret à taux promotionnel temporaire
-Lorsqu'un livret bancaire offre un taux promotionnel $t_{\text{boost}}$ pendant $q_{\text{boost}}$ quinzaines (ex. 6 quinzaines pour 3 mois), puis rémunère l'épargne au taux de base $t_{\text{base}}$ sur les $24 - q_{\text{boost}}$ quinzaines restantes de l'année, le taux annuel brut moyen sur 12 mois s'établit à :
+### Scénario A : Compte rémunéré fixe à 3,60 % nominal brut (capitalisation et PFU mensuels)
 
-$$t_{\text{moyen brut}} = \frac{t_{\text{boost}} \times q_{\text{boost}} + t_{\text{base}} \times (24 - q_{\text{boost}})}{24}$$
+1. **Taux mensuel net après PFU 30 % :** `r_m = (0,036 / 12) × 0,70 = 0,0021` (`0,21 %/mois`, soit `2,52 %` nominal net / an).
+2. **Capital net acquis par le dépôt initial de 25 000 € :** `25 000 × (1,0021)^24 = 26 290,90 €`.
+3. **Capital net acquis par les 24 versements de 300 € :** `300 × [((1,0021)^24 - 1) / 0,0021] = 7 376,59 €`.
+4. **Solde net final après 24 mois :** **`33 667,49 €`** — soit **`1 467,49 €` d'intérêts nets** (`2 096,41 €` d'intérêts bruts générés sur le solde fiscalisé moins **`628,92 €`** de PFU).
+5. **Pouvoir d'achat réel (inflation 2,00 %) :** **`32 360,14 €`** en euros d'aujourd'hui (le taux net surpasse légèrement l'inflation).
 
-## Cas pratique comparé : 25 000 € de trésorerie et 300 € par mois sur 2 ans
+### Scénario B : Super-livret boosté à 5,00 % brut pendant 3 mois, puis 2,00 % brut pendant 21 mois
 
-Supposons que vos livrets défiscalisés (Livret A et LDDS) soient au plafond et que vous placiez une réserve de **25 000 €** ($C_0$) tout en épargnant **300 € par mois** ($V$) pendant **24 mois (2 ans)**.
+1. **Taux effectif pondéré Année 1 :** seulement **`2,79 %` brut** (`2,75 %` nominal moyen sur 12 mois), puis **`2,00 %` brut** en Année 2.
+2. **Solde net final après 24 mois (PFU 30 %, capitalisation mensuelle) :** **`33 143,57 €`** — soit **`943,57 €` d'intérêts nets** (et `936,51 €` en capitalisation annuelle par quinzaines).
+3. **Verdict chiffré :** Le livret « boosté à 5 % » vous fait perdre **`523,92 €` nets** par rapport au compte stable à 3,60 % brut. Testez vos propres offres dans l'onglet **Taux Boosté & Comparatif**.
 
-### Scénario A : Compte rémunéré à taux fixe de 3,60 % brut (capitalisation mensuelle)
-* Après déduction de la Flat Tax de 30 % ($\tau = 0,30$), le taux annuel net ressort à $t_{\text{net}} = 3,60\text{ \%} \times 0,70 = \mathbf{2,52\text{ \% net / an}}$.
-* Le taux mensuel net est $r_m = \frac{0,0252}{12} = 0,0021$ ($0,21\text{ \%/mois}$). Sur $n = 24$ mois, $(1 + 0,0021)^{24} \approx 1,051637$.
-  1. **Valeur acquise par le dépôt initial de 25 000 €** : $25\,000 \times 1,051637 = 26\,290,93\text{ €}$.
-  2. **Valeur acquise par les 24 versements mensuels de 300 €** : $300 \times \frac{1,051637 - 1}{0,0021} = 7\,376,73\text{ €}$.
-  3. **Capital total net au bout de 24 mois** : $VF = 26\,290,93 + 7\,376,73 = \mathbf{33\,667,66\text{ €}}$.
-  * Sur **32 200,00 €** versés, vous encaissez **1 467,66 € d'intérêts nets d'impôt** (**2 096,66 € bruts** moins 629,00 € de PFU).
+## Comparatif 2026 des supports d'épargne sans risque (France, Belgique, Canada)
 
-### Scénario B : Super-livret avec taux boosté à 5,00 % brut pendant 3 mois (puis 2,00 % brut)
-* L'année 1, le taux moyen brut sur 24 quinzaines n'est que de **2,75 % brut** (**1,925 % net** après PFU). L'année 2, le rendement retombe à 2,00 % brut (**1,40 % net**).
-* Sur 24 mois, ce livret « boosté à 5 % » génère seulement **958,40 € d'intérêts nets**, soit **509,26 € de moins** que le compte régulier à 3,60 % brut.
+Comparez ces enveloppes avec notre [Calculateur de Compte à Terme / CD](/fr/calculatrices/calculateur-de-compte-de-depot) et notre [Calculateur d'Obligations](/fr/calculatrices/calculateur-d-obligations) :
 
-## Comparatif des supports d'épargne sans risque (France, Belgique, Canada)
-
-| Support d'épargne | Plafond | Capitalisation | Fiscalité | Taux net (pour 3 % brut) |
+| Support d'Épargne | Plafond | Capitalisation | Fiscalité | Taux Net Eff. (pour 3 % brut) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Livret A / LDDS (France)** | 22 950 € / 12 000 € | Quinzaine / Annuelle | 0 % (Exonéré) | **3,00 % net** |
 | **LEP (France)** | 10 000 € *(sous RFR)* | Quinzaine / Annuelle | 0 % (Exonéré) | **3,00 % net** |
 | **Super-Livret (France)** | 100 000 € à Illimité | Quinzaine / Annuelle | 30 % (PFU) | **2,10 % net** |
-| **Compte Espèces Rémunéré** | Variable | Jour le jour / Mensuelle | 30 % (PFU) | **2,13 % net** |
+| **Compte Espèces Rémunéré** | Variable | Jour le jour / Mensuelle | 30 % (PFU) | **2,12 % net** |
 | **Compte Réglementé (Belgique)** | Plafond fiscal | Jour + Fidélité 12 mois | 0 % sous plafond | **3,00 % net** |
 | **CEIE en CELI (Canada)** | Droits CELI | Jour le jour / Mensuelle | 0 % (CELI) | **3,04 % net** |
 
-## Bonnes pratiques pour optimiser la rémunération de votre trésorerie
+## Quatre réflexes pour optimiser votre trésorerie sans risque
 
-* **Saturez d'abord votre LEP (Livret d'Épargne Populaire) si vous y êtes éligible** : vérifiez votre Revenu Fiscal de Référence sur votre avis d'imposition ; son taux réglementé surpasse celui du Livret A en franchise totale d'impôt.
-* **Synchronisez vos virements avec les quinzaines** : versez entre le **12 et le 14 du mois** (valeur au 16) ou entre le **27 et le 29 du mois** (valeur au 1er), et retirez le **1er** ou le **16 du mois** pour ne perdre aucune quinzaine acquise.
-* **Utilisez les fonds monétaires (€STR) au-delà des plafonds** : pour une trésorerie excédant 50 000 €, un fonds monétaire indexé sur le taux €STR de la BCE capitalise les intérêts chaque jour ouvré sans perte de quinzaine.
+- **Saturez d'abord vos enveloppes défiscalisées (LEP, Livret A, LDDS ou CELI) :** Chaque point de rendement exonéré équivaut à `1,43 %` brut sur un livret soumis au PFU 30 %.
+- **Synchronisez vos virements avec les quinzaines :** Versements entre le **12 et le 14** ou entre le **27 et le 29** du mois ; retraits le **1er** ou le **16** pour ne perdre aucune quinzaine.
+- **Évitez l'excès de liquidités sur le long terme :** Une fois votre matelas de 3 à 6 mois et votre projet immobilier (voir [Calculateur d'Apport Initial](/fr/calculatrices/calculateur-apport-initial)) financés, orientez l'excédent vers des placements dynamiques via notre [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement) ou [Calculatrice de Réinvestissement des Dividendes](/fr/calculatrices/calculatrice-de-reinvestissement-des-dividendes).
+- **Respectez le plafond FGDR de 100 000 € :** Répartissez votre trésorerie entre plusieurs banques européennes ou utilisez un fonds monétaire indexé sur l'€STR au-delà du plafond.
+
+## Calculatrices financières complémentaires
+
+- **Épargne et Taux Fixe :** [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne) · [Calculateur de Compte à Terme (CD)](/fr/calculatrices/calculateur-de-compte-de-depot) · [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes) · [Calculatrice d'Intérêts](/fr/calculatrices/calculatrice-interets) · [Calculateur d'Intérêt Simple](/fr/calculatrices/calculateur-d-interet-simple) · [Calculatrice de Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet) · [Calculateur d'Obligations](/fr/calculatrices/calculateur-d-obligations)
+- **Fiscalité, Inflation et Budget :** [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation) · [Calculatrice d'Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu) · [Calculateur de Budget](/fr/calculatrices/calculateur-budget) · [Convertisseur de Devises](/fr/calculatrices/convertisseur-de-devises)
+- **Projets et Patrimoine Long Terme :** [Calculateur d'Apport Initial](/fr/calculatrices/calculateur-apport-initial) · [Calculateur de Coût des Études](/fr/calculatrices/calculateur-cout-etudes) · [Calculateur de Valeur Future](/fr/calculatrices/calculateur-valeur-future) · [Calculateur de Valeur Actuelle](/fr/calculatrices/calculateur-valeur-actuelle) · [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement) · [Calculatrice de Réinvestissement des Dividendes](/fr/calculatrices/calculatrice-de-reinvestissement-des-dividendes) · [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite) · [Calculateur 401(k)](/fr/calculatrices/calculateur-401k) · [Calculatrice Roth IRA](/fr/calculatrices/calculatrice-roth-ira)

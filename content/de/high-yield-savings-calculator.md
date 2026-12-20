@@ -1,86 +1,82 @@
 ---
 title: "Tagesgeldrechner mit hohen Zinsen"
-metaTitle: "Tagesgeldrechner: Hohe Zinsen, Sparplan & Zinseszins"
-description: "Berechnen Sie Zinserträge und Effektivzins für Ihr Tagesgeldkonto mit monatlicher oder jährlicher Zinsgutschrift und flexibler Sparrate."
-metaDescription: "Berechnen Sie Tagesgeldzinsen mit Startguthaben, Sparplan und monatlicher Gutschrift. Vergleichen Sie Effektivzins, Aktionszinsen und Steuerfreibetrag."
-metaKeywords: "tagesgeldrechner, tagesgeld zinsrechner, hohe zinsen tagesgeld, tagesgeld sparplan rechner, monatliche zinsgutschrift, notgroschen zinsen berechnen"
+metaTitle: "Tagesgeldrechner 2026 – Zinsen, Sparplan & Steuer"
+description: "Berechnen Sie Tagesgeldzinsen mit Effektiv-/Nominalzins, Abgeltungsteuer (26,375 %), Sparer-Pauschbetrag (1.000 € / 2.000 €), Aktionszins, Inflation und Einlagensicherung."
+metaDescription: "Tagesgeldrechner 2026: Berechnen Sie Zinseszins, monatliche Gutschrift, Sparer-Pauschbetrag, Aktionszins-Effekt, Inflation und CSV-Zinsplan."
+metaKeywords: "tagesgeldrechner 2026, tagesgeld zinsrechner, sparer pauschbetrag tagesgeld, abgeltungsteuer tagesgeld rechner, aktionszins rechner, monatliche zinsgutschrift, notgroschen berechnen"
 faqs:
   - question: "Wie stark wirkt sich monatliche gegenüber jährlicher Zinsgutschrift beim Tagesgeld aus?"
-    answer: "Bei monatlicher Gutschrift werden die verdienten Zinsen zwölfmal im Jahr dem Guthaben zugeschlagen und verzinsen sich sofort weiter. Bei 3,50 % Nominalzins p. a. steigt der Effektivzins dadurch auf 3,557 % – auf 25.000 € bringt das über drei Jahre knapp 46 € zusätzlichen Zinseszins ohne jeden Mehraufwand."
-  - question: "Was passiert mit meinem Tagesgeldzins, wenn die EZB den Leitzins senkt?"
-    answer: "Tagesgeldzinsen sind grundsätzlich variabel und orientieren sich eng an der Einlagenfazilität der Europäischen Zentralbank (oder in der Schweiz am SNB-Leitzins). Senkt die Zentralbank die Zinsen, passen Banken ihre variablen Bestandskundenzinsen meist innerhalb weniger Wochen entsprechend nach unten an – Ausnahmen gelten nur während einer befristeten Zinsgarantie."
+    answer: "Bei monatlicher Gutschrift werden die Zinsen zwölfmal jährlich dem Guthaben zugeschlagen und verzinsen sich sofort weiter. Bei 3,50 % Nominalzins p. a. steigt der Effektivzins auf 3,557 % – auf 25.000 € ohne weitere Sparrate bringt das über drei Jahre 45,58 € zusätzlichen Zinseszins."
+  - question: "Wie greift der Sparer-Pauschbetrag (1.000 € / 2.000 €) beim Tagesgeld?"
+    answer: "In Deutschland bleiben Kapitalerträge bis 1.000 € pro Jahr für Alleinstehende (2.000 € für zusammenveranlagte Ehepaare) komplett steuerfrei, sofern ein Freistellungsauftrag vorliegt. Erst jeder Euro darüber unterliegt 26,375 % Abgeltungsteuer inkl. Soli (zzgl. ggf. Kirchensteuer). Bei 50.000 € zu 3,40 % Nominalzins (monatliche Gutschrift) fallen im ersten Jahr auf 1.726,74 € Bruttozins nur 191,39 € Steuer an – es bleiben 1.534,27 € netto."
+  - question: "Was passiert mit meinem Tagesgeldzins, wenn die EZB den Leitzins ändert?"
+    answer: "Tagesgeldzinsen sind variabel und orientieren sich eng an der Einlagenfazilität der Europäischen Zentralbank (oder in der Schweiz am SNB-Leitzins). Senkt die Zentralbank die Zinsen, reduzieren Banken variable Bestandskundenzinsen meist innerhalb weniger Wochen – ausgenommen sind lediglich befristete Neukunden-Zinsgarantien."
   - question: "Bis zu welchem Betrag ist mein Guthaben auf einem Tagesgeldkonto abgesichert?"
-    answer: "Innerhalb der Europäischen Union gilt die gesetzliche Einlagensicherung bis 100.000 € pro Bank und Kontoinhaber (bei Gemeinschaftskonten 200.000 €). In der Schweiz schützt esisuisse Einlagen bis 100.000 CHF pro Kunde und Institut. Entscheidend ist dabei immer auch die finanzielle Stärke des jeweiligen Sitzlandes."
-  - question: "Lohnt sich Tagesgeld-Hopping für Neukunden-Aktionszinsen?"
-    answer: "Nur bei größeren Beträgen ab etwa 20.000 € und disziplinierter Terminkontrolle. Ein viermonatiger Aktionszins von 3,80 %, der anschließend auf 1,10 % fällt, bringt auf das ganze Jahr gerechnet lediglich 2,00 % Durchschnittszins – schlechter als ein dauerhaft faires Bestandskundenangebot mit 2,80 %."
+    answer: "In der Europäischen Union schützt die gesetzliche Einlagensicherung bis zu 100.000 € pro Bank und Kontoinhaber (200.000 € bei Gemeinschaftskonten). In der Schweiz sichert esisuisse bis 100.000 CHF pro Kunde und Institut ab. Unser Rechner warnt automatisch, sobald Ihr Endguthaben das gewählte Sicherungslimit überschreitet."
+  - question: "Lohnt sich Tagesgeld-Hopping für befristete Neukunden-Aktionszinsen?"
+    answer: "Oft weniger als erwartet. Ein viermonatiger Aktionszins von 3,80 % p. a., der danach auf 1,10 % fällt, entspricht über zwölf Monate lediglich einem Durchschnittszins von 2,00 % p. a. – deutlich schwächer als ein verlässliches Bestandskundenkonto mit 2,80 %. Prüfen Sie Lockangebote direkt im Reiter Aktionszins & Vergleich."
   - question: "Wie werden Tagesgeldzinsen in Deutschland, Österreich und der Schweiz versteuert?"
-    answer: "In Deutschland fallen oberhalb des Sparer-Pauschbetrags (1.000 € bzw. 2.000 € für Ehepaare) 25 % Abgeltungsteuer plus 5,5 % Soli (26,375 %, ggf. zzgl. Kirchensteuer) an. Österreich erhebt 25 % KESt auf Bankzinsen. In der Schweiz unterliegen Zinsen der regulären Einkommensteuer, wobei ab 200 CHF Jahreszins 35 % Verrechnungssteuer vorab abgezogen und über die Steuererklärung rückerstattet werden."
+    answer: "Deutschland erhebt oberhalb des Sparer-Pauschbetrags 25 % Abgeltungsteuer plus 5,5 % Soli (26,375 %, ggf. zzgl. 8 %/9 % Kirchensteuer). Österreich zieht 25 % KESt auf Bankzinsen ab. In der Schweiz werden Zinsen mit dem regulären Einkommen versteuert, wobei ab 200 CHF Jahreszins 35 % Verrechnungssteuer einbehalten und über die Steuererklärung rückerstattet werden."
+  - question: "Wann lohnt sich ein Euro-Geldmarkt-ETF (€STR) statt eines Tagesgeldkontos?"
+    answer: "Für Beträge oberhalb der 100.000-€-Einlagensicherung oder wenn Sie ständiges Tagesgeld-Hopping vermeiden möchten. Geldmarkt-ETFs zählen rechtlich zum geschützten Sondervermögen, bilden das laufende EZB-Zinsniveau tagesaktuell ab und kennen keine Neukunden-Befristung."
+  - question: "Wie hoch sollte mein Notgroschen auf dem Tagesgeldkonto sein?"
+    answer: "Als Richtwert gelten drei bis sechs Nettomonatsausgaben (bei Selbstständigen oder Alleinverdienern eher sechs bis neun Monate) sowie kurzfristige Rücklagen für Anschaffungen in den nächsten ein bis drei Jahren. Tragen Sie Ihre Monatsausgaben im Rechner ein, um exakt abzulesen, in welchem Monat Ihr 6-Monats-Ziel erreicht wird."
 ---
 
-## Tagesgeld als renditestarker Sicherheitsbaustein
+## Tagesgeld 2026 als liquider Sicherheitsbaustein
 
-Ein gut verzinstes Tagesgeldkonto bildet das liquide Fundament jeder soliden Finanzplanung. Es verbindet **tägliche Verfügbarkeit ohne Kündigungsfrist** mit deutlich höheren Zinsen als ein Girokonto oder klassisches Sparbuch. Typischerweise parken Privathaushalte hier ihren **Notgroschen** von drei bis sechs Nettomonatsausgaben sowie Rücklagen für absehbare Anschaffungen wie ein Auto, Steuernachzahlungen oder Eigenkapital für den Immobilienkauf.
+Ein gut verzinstes Tagesgeldkonto bildet das stabile Fundament jeder privaten Finanzplanung: **tägliche Verfügbarkeit ohne Kündigungsfrist**, gesetzliche Einlagensicherung bis **100.000 €** und deutlich höhere Zinserträge als auf dem Girokonto oder Sparbuch (`0,05 %–0,15 %`). Typischerweise liegen hier der **Notgroschen** von drei bis sechs Nettomonatsausgaben sowie kurzfristige Rücklagen für Steuernachzahlungen, ein Fahrzeug oder Eigenkapital beim Immobilienkauf.
 
-Da Banken ihre Angebote sowohl über den Nominalzinssatz als auch über das **Zinsgutschrift-Intervall** (monatlich, quartalsweise oder jährlich) unterscheiden, hilft Ihnen der Tagesgeldrechner dabei, den tatsächlichen Zinsertrag samt laufender Sparrate präzise zu kalkulieren.
+Dieser Tagesgeldrechner 2026 unterscheidet exakt zwischen **Effektivzins (APY) und Nominalzins (APR)**, berücksichtigt automatisch die **Abgeltungsteuer (`26,375 %`) samt jährlichem Sparer-Pauschbetrag (`1.000 €` / `2.000 €`)**, simuliert **befristete Aktionszinsen und Maximalbetrag-Grenzen**, vergleicht das Ergebnis mit Ihrer Hausbank und zeigt Ihren realen **Kaufkraftgewinn nach Inflation** inklusive CSV-Export.
 
 ## Zinsformel: Vom Nominalzins zum Effektivzins bei unterjähriger Gutschrift
 
-Wenn Sie ein Startguthaben (`K₀`) anlegen und zusätzlich jeden Monat einen festen Sparbetrag (`S`) nachschüssig einzahlen, ergibt sich bei monatlicher Zinsgutschrift (`m = 12`) über `t` Jahre (`n = 12 · t` Monate) folgendes Endguthaben (`K_n`):
+Wenn Sie ein Startguthaben (`K₀`) anlegen und jeden Monat eine konstante Sparrate (`S`) nachschüssig einzahlen, ergibt sich bei monatlicher Zinsgutschrift (`m = 12`) über `t` Jahre (`n = 12 · t` Monate) folgendes Brutto-Endguthaben (`K_n`):
 
-```
-K_n = K₀ · (1 + r / m)^(m · t) + S · [ ((1 + r / m)^(m · t) − 1) / (r / m) ]
-```
-
-Dabei stehen:
-
-- **`K₀`**: Einmalige Anfangseinlage auf dem Tagesgeldkonto.
-- **`S`**: Monatliche Sparrate, die am Monatsende eingezahlt wird.
-- **`r`**: Nomineller Jahreszinssatz in Dezimalschreibweise (z. B. `0,034` für 3,40 % p. a.).
-- **`m`**: Anzahl der Zinsgutschriften pro Jahr (`12` bei monatlicher, `4` bei quartalsweiser, `1` bei jährlicher Gutschrift).
-
-Um Angebote mit unterschiedlichen Gutschriftterminen sauber zu vergleichen, wandeln Sie den Nominalzins in den **effektiven Jahreszins (`r_eff`)** um:
-
-```
-r_eff = (1 + r / m)^m − 1
+```text
+r_eff = (1 + r / m)^m - 1
+K_n   = K₀ · (1 + r / 12)^n  +  S · [ ((1 + r / 12)^n - 1) / (r / 12) ]
 ```
 
-Bei 3,40 % Nominalzins und monatlicher Gutschrift steigt der reale Ertrag durch die unterjährige Mitverzinsung auf `(1 + 0,034 / 12)^12 − 1 = 3,4535 % p. a.`
+Bei `3,40 %` Nominalzins und monatlicher Gutschrift steigt der **effektive Jahreszins** durch die unterjährige Mitverzinsung auf `(1 + 0,034 / 12)^12 - 1 = 3,4535 % p. a.` Für weiterführende Simulationen vergleichen Sie unsere Werkzeuge [Zinseszinsrechner](/de/rechner/zinseszinsrechner), [Sparrechner](/de/rechner/spar-rechner) und [Zinssatzrechner](/de/rechner/zinssatzrechner).
 
-## Rechenbeispiel: Notgroschen aufbauen mit 15.000 € Start und 400 € Sparrate
+## Verifiziertes Rechenbeispiel: 15.000 € Start + 400 €/Monat über 3 Jahre (3,40 % p. a.)
 
-Eine Sparerin eröffnet ein Tagesgeldkonto mit **15.000 € Startguthaben** und richtet einen monatlichen Dauerauftrag über **400 €** ein, um in drei Jahren Rücklagen für eine größere Modernisierung aufzubauen. Die Bank zahlt **3,40 % p. a.** bei **monatlicher Zinsgutschrift** (`m = 12`, `n = 36 Monate`).
+Eine Sparerin eröffnet ein Tagesgeldkonto mit **15.000 € Startguthaben** und richtet einen monatlichen Dauerauftrag über **400 €** ein (`n = 36` Monate, **29.400,00 €** eigene Einzahlungen). Die Bank zahlt **3,40 % Nominalzins p. a.** bei **monatlicher Zinsgutschrift**; ein Freistellungsauftrag über **1.000 €** ist hinterlegt, die Inflation beträgt **2,20 %**.
 
-1. **Eigene Einzahlungen**: `15.000 € + (36 × 400 €) = 29.400,00 €`.
-2. **Monatszins**: `r / 12 = 0,034 / 12 = 0,00283333`.
-3. **Endwert des Startguthabens**: `15.000 € · (1 + 0,00283333)^36 = 16.608,36 €`.
-4. **Endwert der monatlichen Sparraten**: `400 € · [((1 + 0,00283333)^36 − 1) / 0,00283333] = 15.137,47 €`.
-5. **Gesamtguthaben nach 3 Jahren**: `16.608,36 € + 15.137,47 € = 31.745,83 €`. Die kumulierten **Bruttozinsen betragen 2.345,83 €**.
+1. **Monatszins:** `r / 12 = 0,034 / 12 = 0,00283333` (`Effektivzins = 3,4535 % p. a.`).
+2. **Endwert des Startguthabens:** `15.000 € · (1 + 0,00283333)^36 = 16.608,36 €`.
+3. **Endwert der 36 Sparraten:** `400 € · [((1 + 0,00283333)^36 - 1) / 0,00283333] = 15.137,47 €`.
+4. **Gesamtguthaben & Steuerwirkung nach 3 Jahren:** **`31.745,83 €`** (**`2.345,83 €`** Zinsertrag). Da die Jahreszinsen im ersten Jahr **`593,53 €`**, im zweiten Jahr **`779,80 €`** und im dritten Jahr **`972,50 €`** betragen, bleibt jedes Jahr unter dem **1.000-€-Sparer-Pauschbetrag** → **`0,00 €` Abgeltungsteuer**!
+5. **Kaufkraft & Hausbank-Vergleich:** Nach `2,20 %` Inflation entspricht Ihr Guthaben **`29.739,52 €`** realer Kaufkraft. Gegenüber einem Sparbuch mit `0,10 %` (`66,06 €` Zinsen) sichern Sie sich **`+2.279,77 €` Netto-Mehrertrag** bei voller täglicher Liquidität.
 
-Zum Vergleich: Bei identischem Zinssatz von 3,40 %, aber nur **jährlicher Zinsgutschrift**, stünden nach drei Jahren **31.709,87 €** auf dem Konto (2.309,87 € Zinsen) – die monatliche Gutschrift liefert hier **35,96 € Extra-Zins**. Da sich die Zinserträge mit **593,53 €** im ersten Jahr, **779,80 €** im zweiten Jahr und **972,50 €** im dritten Jahr jeweils unterhalb von 1.000 € bewegen, kassiert eine alleinstehende Anlegerin in Deutschland mit erteiltem Freistellungsauftrag den gesamten Zinsertrag komplett steuerfrei.
+*(Zum Steuervergleich bei höherem Guthaben: Bei **50.000 €** Einmalanlage zu `3,40 %` entstehen im ersten Jahr **`1.726,74 €`** Bruttozinsen; nach `1.000 €` Freibetrag werden **`191,39 €`** Abgeltungsteuer abgeführt, sodass **`1.534,27 €` netto** auf dem Konto verbleiben.)*
 
-## Vergleichstabelle: Einfluss von Zinsintervall und Zinssatz auf 25.000 €
-
-Für eine reine Einmalanlage von **25.000 € ohne weitere Sparrate** über **3 Jahre** zeigt die Tabelle, wie stark Zinssatz und Gutschriftintervall zusammenspielen:
+## Vergleichstabelle: Zinsintervall und Zinssatz auf 25.000 € (3 Jahre, ohne Sparrate)
 
 | Nominalzins | Effektivzins (monatl.) | Endbetrag (jährl.) | Endbetrag (monatl.) | Zinsertrag (monatl.) | Vorteil (monatl.) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | **2,00 %** | 2,018 % | 26.530,20 € | 26.544,59 € | 1.544,59 € | +14,39 € |
-| **3,00 %** | 3,042 % | 27.318,18 € | 27.351,29 € | 2.351,29 € | +33,11 € |
+| **3,00 %** | 3,042 % | 27.318,17 € | 27.351,29 € | 2.351,29 € | +33,11 € |
 | **3,50 %** | 3,557 % | 27.717,95 € | 27.763,52 € | 2.763,52 € | +45,58 € |
 | **4,00 %** | 4,074 % | 28.121,60 € | 28.181,80 € | 3.181,80 € | +60,20 € |
 
-Die Zahlen belegen eine klare Priorität: Ein um 0,50 Prozentpunkte höherer Nominalzins bringt auf 25.000 € über drei Jahre rund **410 € mehr Zinsen** – fast das Zehnfache des Vorteils einer monatlichen gegenüber einer jährlichen Gutschrift. Achten Sie zuerst auf einen stabil hohen Zinssatz und nutzen Sie die monatliche Gutschrift als willkommenes Zusatzplus.
+Ein um 0,50 Prozentpunkte höherer Nominalzins bringt auf 25.000 € über drei Jahre rund **410 € mehr Zinsen** – fast das Zehnfache des Vorteils einer monatlichen gegenüber einer jährlichen Gutschrift.
 
-## Tagesgeld gegen Geldmarkt-ETF: Wann sich die Alternative lohnt
+## Tagesgeld vs. Festgeld und Geldmarkt-ETF
 
-Wer liquide Beträge oberhalb der gesetzlichen **100.000-€-Einlagensicherung** parken möchte oder das ständige Wechseln zwischen Neukundenaktionen scheut, sollte auch einen **Euro-Geldmarkt-ETF** (etwa auf den Kurzfrist-Referenzzins €STR) als Ergänzung prüfen. Geldmarkt-ETFs bilden das jeweilige Marktzinsniveau laufend und ohne Lockzins-Ablaufdatum ab und zählen rechtlich zum geschützten **Sondervermögen** – auch jenseits von 100.000 €. Dem stehen allerdings geringe Ordergebühren, Geld-Brief-Spannen beim Kauf und Verkauf sowie eine Abwicklungsdauer von ein bis zwei Bankarbeitstagen gegenüber. Für den eigentlichen Notgroschen bis 20.000 € bleibt das klassische Tagesgeldkonto wegen sofortiger kostenfreier Überweisung meist unschlagbar.
-
-Beachten Sie bei kurzfristigen Einlagen zudem die hinterlegte **Zinsberechnungsmethode** Ihrer Bank: Während einige Institute exakt nach Kalendertagen rechnen (`act/365` oder `act/act`), wenden andere die kaufmännische deutsche Methode (`30/360`) mit einheitlich 30 Zinstagen pro Monat an. Über volle Jahre gleichen sich diese Verfahren weitgehend aus, bei unterjährigen Teilmonaten oder Schaltjahren erklären sie jedoch kleine Cent- oder Euro-Abweichungen zwischen eigener Rechnung und Jahressteuerbescheinigung.
+Wer Zinsen für 12 bis 36 Monate festschreiben möchte, vergleicht das Ergebnis am besten mit unserem [Festgeldrechner](/de/rechner/festgeldrechner) oder [Anleihenrechner](/de/rechner/anleihenrechner). Für Beträge jenseits der **100.000-€-Einlagensicherung** bietet ein **Euro-Geldmarkt-ETF (€STR)** geschütztes Sondervermögen ohne Aktionszins-Befristung, verursacht jedoch geringe Ordergebühren und 1–2 Bankarbeitstage Abwicklungszeit.
 
 ## Fünf Praxisregeln gegen typische Tagesgeld-Fallen
 
-- **Aktionszins über volle zwölf Monate nachrechnen**: Lockangebote mit 3,80 % für vier Monate und anschließend 1,10 % Bestandskundenzins ergeben im Jahresschnitt nur `(4 × 3,80 % + 8 × 1,10 %) / 12 = 2,00 % p. a.` Wer den Wechseltermin verpasst, verschenkt bares Geld.
-- **Freistellungsauftrag gezielt aufteilen**: In Deutschland sollten Sie Ihren Sparer-Pauschbetrag (1.000 € pro Person) passend auf Ihr Tagesgeldkonto legen, damit die Bank keine unnötige Abgeltungsteuer abführt. Bei Konten im EU-Ausland ohne automatischen deutschen Steuerabzug müssen Zinsen über die Anlage KAP deklariert werden.
-- **Bonität des Einlagensicherungslandes prüfen**: Die EU-Grenze von 100.000 € gilt juristisch überall, doch die wirtschaftliche Schlagkraft der nationalen Sicherungsfonds hängt an der Staatsbonität (etwa Deutschland, Niederlande, Schweden oder Österreich mit erstklassiger Bewertung).
-- **Valuta-Tage beim Kontowechsel bedenken**: Jeder Umbuchungsvorgang über das Referenzkonto kostet schnell zwei bis drei zinslose Bankarbeitstage – bei häufigem Hopping schrumpft der Zinsvorteil spürbar.
-- **Realzins nicht aus den Augen verlieren**: Liegt der Netto-Tagesgeldzins unterhalb der Inflationsrate, verliert überschüssiges Bargeld real an Kaufkraft. Parken Sie deshalb nur Liquiditätsreserven auf dem Tagesgeld und nutzen Sie für langfristige Ziele ertragreichere Anlageklassen oder eine gestaffelte Festgeldleiter.
+- **Aktionszinsen über volle zwölf Monate prüfen:** Lockangebote mit `3,80 %` für vier Monate und danach `1,10 %` liefern im Jahresschnitt nur `2,00 % p. a.` — testen Sie die reale Differenz im Reiter **Aktionszins & Vergleich**.
+- **Freistellungsauftrag gezielt verteilen:** Nutzen Sie Ihren **1.000-€-Sparer-Pauschbetrag** (2.000 € für Ehepaare) optimal aus; bei EU-Auslandsbanken ohne automatischen Steuerabzug erfolgt die Erklärung über die Anlage KAP.
+- **Länderbonität beachten:** Auch wenn die 100.000-€-Grenze EU-weit gilt, hängt die Stabilität der Sicherungssysteme von der Bonität des Sitzlandes ab.
+- **Valuta-Tage beim Hopping kalkulieren:** Jeder Kontowechsel kostet schnell 2–3 zinslose Bankarbeitstage.
+- **Realzins und Anlagehorizont im Blick behalten:** Prüfen Sie mit dem [Inflationsrechner](/de/rechner/inflationsrechner) und [Budgetrechner](/de/rechner/budgetrechner), wie viel Bargeld Sie wirklich kurzfristig benötigen; langfristiges Kapital wächst historisch deutlich stärker im [Investmentrechner](/de/rechner/investmentanlage-rechner) oder [Dividenden-Reinvestitionsrechner](/de/rechner/dividenden-reinvestitionsrechner).
+
+## Verwandte Finanz- & Zinsrechner
+
+- **Sparen & Zinsen:** [Sparrechner](/de/rechner/spar-rechner) · [Festgeldrechner](/de/rechner/festgeldrechner) · [Zinseszinsrechner](/de/rechner/zinseszinsrechner) · [Zinsrechner](/de/rechner/zinsrechner) · [Einfacher Zinsrechner](/de/rechner/einfacher-zinsrechner) · [Zinssatzrechner](/de/rechner/zinssatzrechner) · [Anleihenrechner](/de/rechner/anleihenrechner)
+- **Steuern, Inflation & Budget:** [Inflationsrechner](/de/rechner/inflationsrechner) · [Einkommensteuerrechner](/de/rechner/einkommensteuer-rechner) · [Budgetrechner](/de/rechner/budgetrechner) · [Währungsrechner](/de/rechner/waehrungsrechner)
+- **Ziele & Vermögensaufbau:** [Anzahlung-Rechner](/de/rechner/anzahlung-rechner) · [Studienkostenrechner](/de/rechner/studienkostenrechner) · [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner) · [Barwertrechner](/de/rechner/barwertrechner) · [Investmentrechner](/de/rechner/investmentanlage-rechner) · [Dividenden-Reinvestitionsrechner](/de/rechner/dividenden-reinvestitionsrechner) · [Rentenrechner](/de/rechner/rentenrechner) · [401(k)-Rechner](/de/rechner/401k-rechner) · [Roth-IRA-Rechner](/de/rechner/roth-ira-rechner)
