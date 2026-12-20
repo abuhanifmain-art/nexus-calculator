@@ -1,77 +1,110 @@
 ---
 title: "Calculadora de Tasa de Interés"
-metaTitle: "Calculadora de Tasa de Interés | TAE y Retorno Requerido"
-description: "Determina la tasa de interés anual compuesta (TAE) exacta que necesitas para hacer crecer tu capital inicial hasta un objetivo financiero en un plazo dado."
-metaDescription: "Calcula la tasa de interés anual compuesta (TAE) necesaria para alcanzar tu meta financiera desde un capital inicial. Convierte entre TIN y TAE."
-metaKeywords: "calculadora de tasa de interés, tasa de retorno requerida, calcular tae, tin vs tae, tasa de crecimiento anual compuesta, cagr, interés compuesto"
+metaTitle: "Calculadora Tasa de Interés 2026 — TIN y TAE"
+description: "Despeja el TIN y la TAE real de cualquier préstamo desde la cuota mensual, calcula la rentabilidad anual compuesta requerida con aportaciones o convierte TIN ↔ TAE."
+metaDescription: "Calculadora de tasa de interés 2026: despeja el TIN y la TAE real de préstamos, calcula la rentabilidad anual con aportaciones, convierte TIN a TAE y CSV."
+metaKeywords: "calculadora tasa de interes 2026, calcular tin y tae prestamo, tasa anual equivalente, rentabilidad requerida, conversor tin tae, tasa de crecimiento anual compuesta"
 faqs:
-  - question: "¿Qué determina exactamente la tasa de interés anual requerida?"
-    answer: "Determina la Tasa Anual Equivalente (TAE) o tasa de crecimiento anual compuesta que debe generar un capital inicial, sin aportaciones ni retiros intermedios, para transformarse exactamente en el valor futuro objetivo al concluir el plazo establecido en años."
-  - question: "¿Cuál es la diferencia entre el Tipo de Interés Nominal (TIN) y la Tasa Anual Equivalente (TAE)?"
-    answer: "El TIN expresa el porcentaje contractual anual sin reflejar la frecuencia de liquidación de intereses ni las comisiones. La TAE incorpora el efecto real de la capitalización compuesta periódica (mensual, trimestral o diaria), permitiendo comparar productos financieros sobre una base anual homogénea."
-  - question: "¿Por qué la tasa compuesta requerida es siempre menor que el rendimiento anual simple?"
-    answer: "Porque en el interés compuesto los rendimientos obtenidos cada año se reinvierten y producen nuevos intereses sobre un capital creciente. En cambio, el interés simple divide la ganancia total de manera lineal únicamente sobre el capital inicial, exigiendo un porcentaje aparente mucho más alto."
-  - question: "¿Cómo ajusto la tasa requerida si mi meta está expresada en poder adquisitivo actual?"
-    answer: "Si necesitas que el valor futuro conserve la capacidad de compra de hoy frente a una inflación esperada, aplica la ecuación de Fisher en sentido directo: multiplica uno más la tasa real obtenida por uno más la tasa de inflación anual y resta uno para obtener la rentabilidad nominal necesaria."
-  - question: "¿Sirve esta misma fórmula para hallar el tipo de interés de un préstamo con cuotas mensuales?"
-    answer: "No directamente. La raíz enésima del cociente entre valor futuro y valor presente solo aplica a operaciones de capitalización de pago único sin flujos intermedios. Para despejar la tasa implícita de un crédito con cuotas periódicas en un cuadro de amortización francés, es necesario resolver la Tasa Interna de Retorno (TIR) mediante iteración numérica."
+  - question: "¿Cómo puedo despejar el TIN y la TAE reales de un préstamo si solo conozco la cuota mensual?"
+    answer: "En el modo Tasa de Préstamo, introduce el capital solicitado, la cuota mensual ofertada, el plazo y las comisiones iniciales. Como el sistema de amortización francés no tiene despeje algebraico directo para el interés, el motor aplica iteración numérica Newton-Raphson para hallar el tipo mensual exacto, el TIN nominal y la TAE efectiva con y sin comisiones."
+  - question: "¿Cuál es la diferencia entre TIN, TAE sin comisiones y TAE real con comisión de apertura?"
+    answer: "El TIN (Tipo de Interés Nominal) es el porcentaje anual contractual sin efecto de capitalización ni gastos. La TAE básica incorpora la frecuencia de pago mensual: (1 + r_m)^12 − 1. La TAE real conforme a la normativa europea y del Banco de España descuenta además las comisiones de apertura del capital neto recibido, elevando el coste financiero real."
+  - question: "¿Cuánto sube la TAE al añadir una comisión de apertura a un préstamo personal?"
+    answer: "En un préstamo de 20.000 € con cuota de 410 € al mes durante 60 meses, el TIN implícito es del 8,47 % y la TAE sin gastos es del 8,80 % (4.600,00 € en intereses). Si el banco cobra 500 € de comisión de apertura, la TAE real salta inmediatamente al 9,98 %."
+  - question: "¿Por qué la cuota mensual baja en préstamos de 72 u 84 meses suele ser una trampa financiera?"
+    answer: "Alargar el plazo reduce la cuota mensual pero multiplica los intereses acumulados. En una financiación de 25.000 € a 450 €/mes durante 72 meses pagas 7.400,00 € en intereses (8,95 % TIN / 9,32 % TAE). Reducir el plazo a 48 meses al mismo tipo ahorra miles de euros en intereses."
+  - question: "¿Puedo calcular la tasa requerida de un plan de ahorro con aportaciones mensuales periódicas?"
+    answer: "Sí. En la pestaña Tasa de Inversión / Ahorro puedes introducir un capital inicial junto con aportaciones mensuales constantes. Por ejemplo, pasar de 10.000 € iniciales más 250 €/mes a 100.000 € en 15 años exige exactamente una TAE del 6,46 % (6,27 % TIN mensual)."
+  - question: "¿Cómo afectan la inflación y el IRPF del ahorro (19 %–28 %) a la rentabilidad bruta necesaria?"
+    answer: "Si tu objetivo está expresado en poder adquisitivo actual, aplica la ecuación de Fisher: r_nom = (1 + TAE) × (1 + inflación) − 1. Además, si los rendimientos tributan anualmente al 19 % en la base del ahorro del IRPF, para retener un 8,52 % neto necesitas generar un 10,51 % bruto anual."
+  - question: "¿Por qué los microcréditos con comisión fija esconden TAE superiores al 390 %?"
+    answer: "Un préstamo rápido de 500 € con una comisión fija de 75 € a devolver en 14 días supone un 15,00 % en solo dos semanas. Anualizado a 365/14 = 26,07 períodos por año equivale a un 391,07 % de TIN anualizado y a un 3.723,66 % de TAE efectiva si se encadena durante un año."
+  - question: "¿Qué tasa anual requerida resulta realista según mi perfil de inversión?"
+    answer: "Como referencia histórica: hasta el 3,5 % TAE corresponde a letras del Tesoro, depósitos o cuentas remuneradas; del 3,5 % al 6,5 % a carteras mixtas de renta fija y variable; del 6,5 % al 10,0 % a renta variable global diversificada a largo plazo; y superar el 10 % sostenido aconseja ampliar el plazo o aumentar tus aportaciones mensuales."
 ---
 
-En planificación patrimonial y análisis de inversiones, muchas metas se formulan a la inversa: conoces tu **capital inicial** disponible hoy, defines el **valor futuro objetivo** que necesitas reunir y cuentas con un **período en años** concreto. La incógnita central consiste en hallar la rentabilidad anual compuesta exacta que exige esa meta para confirmar si encaja con tu tolerancia al riesgo.
+En finanzas personales y análisis bancario, la pregunta decisiva suele plantearse al revés: **¿qué tipo de interés real me está cobrando el banco en esta cuota mensual?** o **¿qué rentabilidad anual compuesta exacta necesito para alcanzar mi meta de ahorro?** Esta **Calculadora de Tasa de Interés 2026** integra tres motores actuariales de precisión para responder ambas preguntas al instante:
 
-Esta **Calculadora de Tasa de Interés** despeja la ley del interés compuesto para ofrecer la **tasa anual requerida (TAE)** y el **interés total a ganar**. Con este referente puedes valorar si tu meta es viable mediante renta fija conservadora, si demanda diversificación en renta variable o si conviene ampliar el plazo antes de asumir riesgos excesivos.
+1. **Despeje de Tasa de Préstamo (TIN y TAE):** Resuelve el **TIN nominal**, la **TAE efectiva** y la **TAE real con comisión de apertura** a partir de cualquier cuota mensual, plazo y capital, incluyendo una **matriz comparativa de plazos** y exportación a CSV.
+2. **Tasa Requerida de Inversión y Ahorro:** Calcula la **TAE exacta** y el **TIN equivalente** en 6 frecuencias de capitalización tanto para inversión única como para **planes con aportaciones mensuales**, integrando el ajuste de **inflación de Fisher** y el **tipo bruto antes del IRPF**.
+3. **Conversor TIN ↔ TAE y Detector de Comisiones Fijas:** Convierte instantáneamente entre tipo nominal y efectivo (`Anual` a `Continuo`) y destapa la TAE real de microcréditos y pagos aplazados con comisión fija.
 
-## Ecuaciones Matemáticas de la Tasa de Interés Compuesta
+---
 
-El cálculo parte de la ley de capitalización compuesta anual, complementada con la equivalencia exacta entre tasa nominal y tasa efectiva según la frecuencia de liquidación y el ajuste inflacionario.
+## 1. Cómo Despejar el TIN y la TAE Real de un Préstamo
 
-### 1. Despeje de la Tasa Anual Efectiva Requerida (TAE)
+En un préstamo de cuota constante (sistema francés), la mensualidad $M$, el capital $P$, el tipo mensual $r_m$ y el número de cuotas $n$ cumplen:
 
-Desde la expresión general $VF = VP \cdot (1 + r)^t$, al aislar la tasa anual efectiva requerida ($r$) y la ganancia acumulada ($I_{\text{total}}$) se obtiene:
+$$M = P \cdot \frac{r_m (1 + r_m)^n}{(1 + r_m)^n - 1}$$
 
-$$r = \left( \frac{VF}{VP} \right)^{\frac{1}{t}} - 1, \qquad I_{\text{total}} = VF - VP$$
+Nuestra calculadora despeja $r_m$ mediante iteración Newton-Raphson con precisión inferior a `10⁻¹²` y calcula:
 
-Cada variable corresponde a:
+* **TIN nominal anual (UE / EE. UU.):** $\text{TIN} = 12 \cdot r_m$
+* **TAE efectiva (sin gastos):** $\text{TAE} = (1 + r_m)^{12} - 1$
+* **TAE real con comisiones iniciales:** Sustituye $P$ por el capital neto recibido $P_{\text{neto}} = P - \text{Comisión}$ para reflejar el coste financiero total.
 
-* **$r$ (Tasa anual requerida / TAE):** tasa efectiva de crecimiento compuesto anual en tanto por uno, multiplicada por 100 para expresarse en porcentaje.
-* **$VP$ (Capital inicial):** suma invertida o depositada al comenzar la operación.
-* **$VF$ (Valor futuro objetivo):** patrimonio meta deseado al vencimiento, siempre mayor al capital inicial.
-* **$t$ (Período en años):** horizonte temporal completo de capitalización.
-* **$I_{\text{total}}$ (Interés total a ganar):** ganancia monetaria acumulada durante el plazo elegido.
+### Ejemplo Práctico de Préstamo: 20.000 € a 410 €/mes en 60 Meses
 
-### 2. Conversión entre TAE y Tipo de Interés Nominal (TIN)
+Supón una oferta bancaria o de concesionario de **20.000 €** a devolver en **60 cuotas de 410,00 €**:
 
-Cuando una cuenta remunerada, bono o depósito abona intereses $m$ veces al año (mensualmente con $m = 12$ o trimestralmente con $m = 4$), el **Tipo de Interés Nominal ($\text{TIN}_m$)** equivalente a una TAE objetivo ($r$) cumple:
+* **Total devuelto:** `410 × 60 = 24.600,00 €` (**`4.600,00 €`** de intereses totales, equivalentes al `23,0 %` del capital).
+* **TIN nominal implícito:** **`8,47 %`** (`0,706 %` mensual).
+* **TAE efectiva sin comisiones:** **`8,80 %`**.
+* **Con 500 € de comisión de apertura:** El neto financiado baja a `19.500 €` y la **TAE real sube al `9,98 %`** (`+118` puntos básicos adicionales).
 
-$$\text{TIN}_m = m \cdot \left[ (1 + r)^{\frac{1}{m}} - 1 \right], \qquad \text{TAE} = \left( 1 + \frac{\text{TIN}_m}{m} \right)^m - 1$$
+Para auditar el cuadro completo mes a mes o comparar ofertas de vehículos y refinanciación, utiliza también nuestra [Calculadora de TAE](/es/calculadoras/calculadora-tae), la [Calculadora de Préstamo de Auto](/es/calculadoras/calculadora-prestamo-auto) y la [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion).
 
-Asimismo, si tu meta futura está expresada en poder adquisitivo actual y prevés una inflación media anual $\pi$, la rentabilidad nominal bruta requerida ($r_{\text{nom}}$) surge de la identidad de Fisher: $r_{\text{nom}} = (1 + r) \cdot (1 + \pi) - 1$.
+---
 
-## Ejemplo Práctico Paso a Paso: Crecer de 15.000 € a 40.000 € en 12 Años
+## 2. Ecuaciones de la Rentabilidad Requerida en Ahorro e Inversión
 
-Supongamos que un ahorrador parte con **15.000 € iniciales** y busca reunir **40.000 €** dentro de **12 años**, sin efectuar aportaciones periódicas adicionales:
+Cuando el objetivo es hacer crecer un patrimonio hasta un valor futuro ($VF$) en $t$ años:
 
-1. **Multiplicador de capital e interés total:** el cociente entre 40.000 € y 15.000 € equivale a un factor de **2,666667**, lo que implica acumular **25.000 €** en intereses.
-2. **Tasa anual compuesta requerida:** elevando 2,666667 al exponente 1/12 resulta 1,085169; al restar 1 se obtiene una tasa efectiva requerida del **8,52 % TAE**. Como comprobación, multiplicar 15.000 € por 1,085169 elevado a 12 reproduce exactamente **40.000,00 €**.
-3. **Equivalencia en TIN mensual:** extrayendo la raíz duodécima de 1,085169 y restando 1 se halla un 0,68346 % mensual. Al multiplicarlo por 12 resulta un **8,20 % TIN anual** con liquidación mensual, equivalente al 8,52 % TAE.
-4. **Contraste con interés simple e inflación:** bajo interés simple lineal, ganar 25.000 € sobre 15.000 € en 12 años exigiría un **13,89 % anual**, cifra engañosa que ignora la reinversión. Si los 40.000 € representan capacidad de compra actual frente a un 2,50 % de inflación anual, la tasa nominal necesaria asciende a **(1,085169 × 1,025) − 1 = 11,23 % anual**.
+* **Inversión única sin aportaciones ($PMT = 0$):**
+  $$\text{TAE} = \left(\frac{VF}{VP}\right)^{\frac{1}{t}} - 1, \qquad \text{TIN}_m = m \cdot \left[(1 + \text{TAE})^{\frac{1}{m}} - 1\right]$$
+* **Plan con aportaciones mensuales ($PMT > 0$):** Resuelve numéricamente $r_m$ en:
+  $$VF = VP(1 + r_m)^{12t} + PMT \cdot \frac{(1 + r_m)^{12t} - 1}{r_m}$$
+* **Ajuste por inflación (Fisher) e impuestos (IRPF del ahorro):**
+  $$r_{\text{nom, Fisher}} = (1 + \text{TAE})(1 + \pi) - 1, \qquad r_{\text{bruto}} = \frac{\text{TAE}}{1 - \tau}$$
 
-## Tabla de Referencia: Tasa Anual Requerida según Multiplicador y Plazo
+### Ejemplo Paso a Paso: De 15.000 € a 40.000 € en 12 Años (y Plan con Aportaciones)
 
-La tabla detalla la **TAE exacta** necesaria para multiplicar un capital inicial por 1,5, 2, 3 o 5 veces según el plazo disponible:
+1. **Pago único (15.000 € → 40.000 € en 12 años):**
+   * Ganancia acumulada: **`25.000,00 €`** (factor multiplicador `×2,67`).
+   * **TAE requerida:** **`8,52 %`** (equivalente a un **`8,20 % TIN`** con liquidación mensual).
+   * **Frente a interés simple:** Sin reinversión exigiría un **`13,89 %` anual** (el interés compuesto ahorra `5,37` puntos porcentuales).
+   * **Con `2,50 %` de inflación anual:** La rentabilidad nominal requerida asciende a **`11,23 %`**.
+   * **Con `19 %` de retención IRPF anual:** Necesitarías **`10,51 %` bruto** para conservar `8,52 %` netos.
+2. **Con aportación mensual (10.000 € + 250 €/mes → 100.000 € en 15 años):**
+   * Aportaciones propias acumuladas: **`55.000 €`**; intereses necesarios: **`45.000 €`**.
+   * **TAE requerida:** solo **`6,46 %`** (`6,27 % TIN` mensual).
+
+### Tabla de Referencia: TAE Requerida según Multiplicador y Plazo
 
 | Multiplicador | 5 Años | 10 Años | 15 Años | 20 Años | 30 Años |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **x1,5 (+50 %)** | 8,45 % | 4,14 % | 2,74 % | 2,05 % | 1,36 % |
-| **x2,0 (Duplicar)** | 14,87 % | 7,18 % | 4,73 % | 3,53 % | 2,34 % |
-| **x3,0 (Triplicar)** | 24,57 % | 11,61 % | 7,60 % | 5,65 % | 3,73 % |
-| **x5,0 (Quintuplicar)** | 37,97 % | 17,46 % | 11,33 % | 8,38 % | 5,51 % |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| **×1,5 (+50 %)** | 8,45 % | 4,14 % | 2,74 % | 2,05 % | 1,36 % |
+| **×2,0 (Duplicar)** | 14,87 % | 7,18 % | 4,73 % | 3,53 % | 2,34 % |
+| **×3,0 (Triplicar)** | 24,57 % | 11,61 % | 7,60 % | 5,65 % | 3,73 % |
+| **×5,0 (Quintuplicar)** | 37,97 % | 17,46 % | 11,33 % | 8,38 % | 5,51 % |
 
-Como referencia histórica: tasas inferiores al **3,5 %** encajan con letras del Tesoro, depósitos a plazo o fondos monetarios; entre **4,0 % y 6,5 %** corresponden a carteras mixtas; entre **7,0 % y 9,5 %** requieren renta variable global diversificada a largo plazo; y superar el **12 % anual sostenido** adentra el objetivo en terreno especulativo de alto riesgo.
+Proyecta escenarios futuros completos con nuestra [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto), la [Calculadora de Valor Futuro](/es/calculadoras/calculadora-valor-futuro) y la [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones).
 
-## Criterios Prácticos y Errores Frecuentes al Fijar Tasas Objetivo
+---
 
-* **Distinguir tasa bruta de tasa neta tras impuestos y comisiones:** plusvalías, intereses y dividendos tributan como rentas del ahorro (habitualmente entre el 19 % y el 28 % en España y tramos comparables en Latinoamérica) y los fondos aplican comisiones anuales de gestión. Para lograr un 7,0 % neto compuesto, la inversión deberá rendir por encima de ese umbral en términos brutos.
-* **Ajustar plazo o capital antes de forzar el riesgo:** cuando el cálculo exige más del 12 % anual, la decisión prudente no es concentrar el patrimonio en productos apalancados, sino ampliar el plazo, elevar el capital inicial o añadir aportaciones mensuales periódicas.
-* **Considerar la desviación estándar en horizontes breves:** aunque la renta variable diversificada promedie históricamente cerca del 8 % anual, su desviación estándar supera el 15 %. En plazos menores a cinco años, la volatilidad puede impedir cumplir la meta a tiempo.
-* **Diferenciar inversión de pago único frente a créditos amortizables:** esta fórmula aplica a capitalizaciones sin flujos intermedios. Para averiguar la tasa implícita de una hipoteca o préstamo con cuotas mensuales constantes, es imprescindible analizar el **cuadro de amortización** y resolver la Tasa Interna de Retorno periódica.
+## 3. Conversión TIN ↔ TAE y Trampa de Microcréditos con Comisión Fija
+
+Cuanto mayor es la frecuencia de liquidación $m$, mayor es la brecha entre el tipo nominal anunciado y la TAE real:
+
+* **Tarjeta de crédito al `20,00 %` TIN diario (`m = 365`):** Equivale a una **TAE real del `22,13 %`** (`+213` puntos básicos).
+* **Microcrédito de `500 €` con `75 €` de comisión a `14` días:** Representa un `15,00 %` por período durante `26,07` ciclos anuales (`365/14`), revelando un **TIN anualizado del `391,07 %`** y una **TAE efectiva compuesta del `3.723,66 %`** si se renueva todo el año.
+
+Si gestionas deuda cara en tarjetas, revisa el coste mínimo en la [Calculadora de Pago Mínimo de Tarjeta](/es/calculadoras/calculadora-de-pago-minimo-de-tarjeta-de-credito) o evalúa agrupar saldos con la [Calculadora de Consolidación de Deuda](/es/calculadoras/calculadora-de-consolidacion-de-deuda).
+
+---
+
+## Calculadoras Financieras Relacionadas
+
+- **Intereses y Ahorro:** [Calculadora de Interés](/es/calculadoras/calculadora-de-interes) · [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto) · [Calculadora de Interés Simple](/es/calculadoras/calculadora-de-interes-simple) · [Cuenta de Alto Rendimiento (HYSA)](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento) · [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros) · [Calculadora de CD](/es/calculadoras/calculadora-de-cd) · [Calculadora de Bonos](/es/calculadoras/calculadora-de-bonos)
+- **Préstamos y Deuda:** [Calculadora de TAE](/es/calculadoras/calculadora-tae) · [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos) · [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion) · [Calculadora de Préstamo de Auto](/es/calculadoras/calculadora-prestamo-auto) · [Préstamos Personales](/es/calculadoras/calculadora-prestamos-personales) · [Consolidación de Deuda](/es/calculadoras/calculadora-de-consolidacion-de-deuda) · [Pago Mínimo de Tarjeta](/es/calculadoras/calculadora-de-pago-minimo-de-tarjeta-de-credito)
+- **Hipotecas e Inversión:** [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas) · [Amortización de Hipoteca](/es/calculadoras/calculadora-amortizacion-hipoteca) · [Pago Anticipado de Hipoteca](/es/calculadoras/calculadora-pago-hipoteca) · [Hipoteca Canadiense](/es/calculadoras/calculadora-de-hipotecas-canadiense) · [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones) · [Calculadora de Valor Futuro](/es/calculadoras/calculadora-valor-futuro) · [Calculadora TIR](/es/calculadoras/calculadora-tir) · [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion)

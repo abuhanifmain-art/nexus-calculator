@@ -531,14 +531,56 @@ const baseCalculators: CalculatorDef[] = [
     },
     title: "Interest Rate Calculator",
     category: "Financial",
-    description: "Calculate the exact interest rate required to reach your financial goals.",
+    description: "Reverse-engineer true loan APR and EAR from any monthly payment, solve required investment growth rates with recurring deposits, or convert nominal APR to effective APY.",
     meta: {
-      title: "Interest Rate Calculator | Find Required Rate of Return",
-      description: "Discover the specific annual interest rate you need to grow your starting principal into a target future value. Real-world financial planning tool.",
-      keywords: "interest rate calculator, calculate ROI, required rate of return, target savings calculator, compound interest rate formula",
-      lastUpdated: "2025-03-01"
+      title: "Interest Rate Calculator 2026 — Loan APR & APY",
+      description: "2026 Interest Rate Calculator: reverse-solve loan APR & EAR from monthly payments, find required investment return with deposits, convert APR to APY & CSV.",
+      keywords: "interest rate calculator 2026, loan interest rate calculator, reverse apr calculator, required rate of return, apr to apy converter, effective annual rate",
+      lastUpdated: "2026-12-20"
     },
-    fields: [], // Handled by custom view
+    translations: {
+      es: {
+        title: "Calculadora de Tasa de Interés",
+        description: "Despeja el TIN y la TAE real de cualquier préstamo desde la cuota mensual, calcula la rentabilidad anual necesaria con aportaciones o convierte TIN a TAE.",
+        meta: {
+          title: "Calculadora Tasa de Interés 2026 — TIN y TAE",
+          description: "Calculadora de tasa de interés 2026: despeja el TIN y la TAE real de préstamos, calcula la rentabilidad anual con aportaciones, convierte TIN a TAE y CSV.",
+          keywords: "calculadora tasa de interes 2026, calcular tin y tae prestamo, tasa anual equivalente, rentabilidad requerida, conversor tin tae",
+        },
+      },
+      fr: {
+        title: "Calculatrice de Taux d'Intérêt",
+        description: "Retrouvez le taux nominal et le TAEG d'un prêt à partir de la mensualité, calculez le taux composé requis (TCAC) avec versements ou convertissez nominal en effectif.",
+        meta: {
+          title: "Calculatrice Taux d'Intérêt 2026 — TAEG & TCAC",
+          description: "Calculatrice taux d'intérêt 2026 : retrouvez le taux nominal et TAEG d'un prêt, calculez le TCAC requis avec versements, convertissez nominal/effectif et CSV.",
+          keywords: "calculatrice taux d'interet 2026, calculer taeg pret, taux nominal effectif, tcac requis, rendement annuel compose",
+        },
+      },
+      de: {
+        title: "Zinssatzrechner",
+        description: "Berechnen Sie Sollzins und Effektivzins aus Darlehen und Monatsrate, lösen Sie die Zielrendite für Sparpläne oder rechnen Sie Nominalzins in Effektivzins um.",
+        meta: {
+          title: "Zinssatzrechner 2026 – Kredit- & Sparzins",
+          description: "Zinssatzrechner 2026: Sollzins & Effektivzins aus Monatsrate berechnen, Zielrendite für Sparpläne lösen, Nominalzins in Effektivzins umrechnen & CSV-Export.",
+          keywords: "zinssatzrechner 2026, kreditzins berechnen, effektiver jahreszins rechner, zielrendite sparplan, nominalzins effektivzins umrechnen",
+        },
+      },
+    },
+    defaultValues: {
+      loanAmount: 25000,
+      monthlyPayment: 450,
+      termMonths: 72,
+      upfrontFees: 0,
+      targetValue: 40000,
+    },
+    fields: [
+      { id: "loanAmount", label: "Loan Amount / Principal", type: "currency", defaultValue: 25000, min: 0 },
+      { id: "monthlyPayment", label: "Monthly Payment", type: "currency", defaultValue: 450, min: 0 },
+      { id: "termMonths", label: "Loan Term (Months)", type: "number", defaultValue: 72, min: 1, max: 600 },
+      { id: "upfrontFees", label: "Upfront Fees", type: "currency", defaultValue: 0, min: 0 },
+      { id: "targetValue", label: "Target Future Value", type: "currency", defaultValue: 40000, min: 0 },
+    ],
     logicModule: "financial"
   },
   {
