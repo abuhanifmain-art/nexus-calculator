@@ -2224,34 +2224,57 @@ Use this calculator to compare financing offers, plan your monthly budget, and e
     },
     title: "Personal Loan Calculator",
     category: "Financial",
-    description: "Calculate monthly payments and total interest for personal loans, debt consolidation, or home improvements.",
+    description: "Calculate fixed monthly payments, True TILA APR & EU TAEG with origination fees, early payoff savings, credit card consolidation, and DTI affordability.",
     meta: {
-      title: "Personal Loan Calculator | Monthly Payments & Interest",
-      description: "Free personal loan calculator. Estimate monthly payments, view the amortization schedule, and calculate total interest for personal loans, debt consolidation, and home improvements.",
-      keywords: "personal loan calculator, monthly payment calculator, debt consolidation, unsecured loan, personal finance, amortization schedule",
-      lastUpdated: "2025-03-01"
+      title: "Personal Loan Calculator 2026 — APR & Payment",
+      description: "2026 Personal Loan Calculator: compute exact monthly payments, True TILA APR & TAEG with origination fees, early payoff savings, card consolidation, DTI & CSV.",
+      keywords: "personal loan calculator 2026, personal loan apr calculator, origination fee apr, debt consolidation personal loan, monthly loan payment, amortization schedule",
+      lastUpdated: "2026-12-20"
     },
-    fields: [],
-    logicModule: "financial",
-    seoContent: `
-## How to Use the Personal Loan Calculator
-
-A personal loan can be a versatile tool for consolidating high-interest debt, funding home improvements, or covering unexpected expenses. This personal loan calculator helps you estimate your monthly payments and total interest costs before you apply.
-
-### Key Factors in Personal Loans
-
-1. **Loan Amount:** The total sum you plan to borrow. Keep in mind that borrowing more increases both your monthly payment and total interest paid over time.
-2. **Interest Rate (APR):** Personal loans often have fixed interest rates. The rate you qualify for depends heavily on your credit score, income, and the lender's policies.
-3. **Loan Term:** The length of time you have to repay the loan (often 12 to 60 months). A longer term lowers your monthly payment but increases the total interest paid over the life of the loan.
-
-### Smart Borrowing Tips
-
-- **Check Your Credit:** Ensure your credit report is accurate before applying, as a higher score can secure a lower interest rate.
-- **Compare Offers:** Shop around with multiple lenders (banks, credit unions, and online lenders) to find the best rate and terms.
-- **Beware of Fees:** Look out for origination fees or prepayment penalties which can add to the cost of borrowing.
-
-By calculating your potential monthly payments and total interest, you can make informed decisions and choose a loan that fits comfortably within your budget.
-    `
+    translations: {
+      es: {
+        title: "Calculadora de Préstamos Personales",
+        description: "Calcula la cuota mensual fija, la TAE real con comisión de apertura, ahorro por amortización anticipada, reunificación de tarjetas y ratio de endeudamiento.",
+        meta: {
+          title: "Préstamos Personales 2026 — Cuota, TIN y TAE",
+          description: "Calculadora de préstamos personales 2026: cuota mensual exacta, TAE real con comisión de apertura, amortización anticipada, reunificación de tarjetas, DTI y CSV.",
+          keywords: "calculadora prestamos personales 2026, calcular cuota prestamo, tin y tae prestamo, comision apertura tae, reunificar tarjetas, cuadro amortizacion",
+        },
+      },
+      fr: {
+        title: "Calculateur de Prêt Personnel",
+        description: "Estimez votre mensualité constante, le TAEG actuariel avec frais de dossier, le gain d'un remboursement anticipé, le rachat de crédit et le taux d'endettement HCSF.",
+        meta: {
+          title: "Calculateur Prêt Personnel 2026 — Mensualité",
+          description: "Calculateur prêt personnel 2026 : mensualité fixe, TAEG réel avec frais de dossier, remboursement anticipé, rachat crédit renouvelable, taux HCSF 35% et CSV.",
+          keywords: "calculateur pret personnel 2026, simulation credit consommation, calcul mensualite taeg, frais dossier taeg, rachat credit, tableau amortissement",
+        },
+      },
+      de: {
+        title: "Privatkredit-Rechner",
+        description: "Berechnen Sie Monatsrate, Effektivzins nach § 16 PAngV, Sondertilgungs-Ersparnisse, Dispo-/Karten-Umschuldung und Ihre Haushalts-Belastungsquote (DTI).",
+        meta: {
+          title: "Privatkredit-Rechner 2026 – Rate & Effektivzins",
+          description: "Privatkredit-Rechner 2026: exakte Monatsrate, Effektivzins (§ 16 PAngV), Sondertilgung, Dispo-Umschuldung, Bonitätsklassen, Tilgungsplan & CSV-Export.",
+          keywords: "privatkredit rechner 2026, ratenkredit rechner, effektivzins pangv, sondertilgung berechnen, umschuldung rechner, tilgungsplan",
+        },
+      },
+    },
+    defaultValues: {
+      loanAmount: 15000,
+      nominalRatePct: 10.5,
+      termMonths: 36,
+      originationFeePct: 0,
+      extraMonthlyPayment: 0,
+    },
+    fields: [
+      { id: "loanAmount", label: "Loan Amount", type: "currency", defaultValue: 15000, min: 100 },
+      { id: "nominalRatePct", label: "Nominal Interest Rate (%)", type: "percent", defaultValue: 10.5, min: 0, max: 60 },
+      { id: "termMonths", label: "Loan Term (Months)", type: "number", defaultValue: 36, min: 1, max: 180 },
+      { id: "originationFeePct", label: "Origination Fee (%)", type: "percent", defaultValue: 0, min: 0, max: 20 },
+      { id: "extraMonthlyPayment", label: "Extra Monthly Payment", type: "currency", defaultValue: 0, min: 0 },
+    ],
+    logicModule: "financial"
   },
   {
     slug: "budget-calculator",
