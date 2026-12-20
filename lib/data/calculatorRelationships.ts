@@ -18,22 +18,22 @@ export const calculatorRelationships: Record<string, string[]> = {
   // ─── Financial: Mortgage & Housing ───────────────
   'mortgage-calculator': [
     'amortization-calculator', 'house-affordability-calculator', 'down-payment-calculator',
-    'fha-loan-calculator', 'debt-consolidation-calculator', 'budget-calculator', 'va-mortgage-calculator', 'mortgage-amortization-calculator', 'loan-calculator',
+    'motorcycle-loan-calculator', 'debt-consolidation-calculator', 'budget-calculator', 'fha-loan-calculator', 'va-mortgage-calculator', 'mortgage-amortization-calculator', 'loan-calculator',
     'interest-rate-calculator', 'rent-calculator', 'rent-vs-buy-calculator', 'commission-calculator',
     'mortgage-payoff-calculator', 'finance-calculator'
   ],
   'canadian-mortgage-calculator': [
     'mortgage-calculator', 'amortization-calculator', 'house-affordability-calculator',
-    'down-payment-calculator', 'interest-rate-calculator', 'budget-calculator'
+    'down-payment-calculator', 'motorcycle-loan-calculator', 'budget-calculator', 'interest-rate-calculator'
   ],
   'amortization-calculator': [
-    'mortgage-calculator', 'mortgage-payoff-calculator', 'rv-loan-calculator',
-    'auto-loan-calculator', 'debt-consolidation-calculator', 'boat-loan-calculator', 'loan-calculator', 'payment-calculator', 'mortgage-amortization-calculator',
+    'mortgage-calculator', 'motorcycle-loan-calculator', 'rv-loan-calculator',
+    'auto-loan-calculator', 'debt-consolidation-calculator', 'boat-loan-calculator', 'mortgage-payoff-calculator', 'loan-calculator', 'payment-calculator', 'mortgage-amortization-calculator',
     'interest-calculator', 'canadian-mortgage-calculator', 'debt-payoff-calculator'
   ],
   'mortgage-amortization-calculator': [
     'amortization-calculator', 'mortgage-calculator', 'loan-calculator',
-    'rv-loan-calculator', 'house-affordability-calculator', 'boat-loan-calculator', 'payment-calculator', 'mortgage-payoff-calculator'
+    'rv-loan-calculator', 'motorcycle-loan-calculator', 'boat-loan-calculator', 'house-affordability-calculator', 'payment-calculator', 'mortgage-payoff-calculator'
   ],
   'house-affordability-calculator': [
     'mortgage-calculator', 'rent-calculator', 'biweekly-salary-calculator', 'amortization-calculator',
@@ -41,16 +41,16 @@ export const calculatorRelationships: Record<string, string[]> = {
     'rent-vs-buy-calculator', 'mortgage-payoff-calculator'
   ],
   'down-payment-calculator': [
-    'mortgage-calculator', 'auto-loan-calculator', 'rv-loan-calculator', 'amortization-calculator',
-    'future-value-calculator', 'budget-calculator', 'house-affordability-calculator', 'fha-loan-calculator', 'va-mortgage-calculator', 'loan-calculator', 'savings-calculator'
+    'motorcycle-loan-calculator', 'auto-loan-calculator', 'rv-loan-calculator', 'amortization-calculator',
+    'future-value-calculator', 'budget-calculator', 'mortgage-calculator', 'house-affordability-calculator', 'fha-loan-calculator', 'va-mortgage-calculator', 'loan-calculator', 'savings-calculator'
   ],
   'fha-loan-calculator': [
-    'mortgage-calculator', 'down-payment-calculator', 'amortization-calculator', 'house-affordability-calculator',
-    'rv-loan-calculator', 'boat-loan-calculator', 'va-mortgage-calculator', 'loan-calculator', 'apr-calculator'
+    'mortgage-calculator', 'down-payment-calculator', 'amortization-calculator', 'motorcycle-loan-calculator',
+    'rv-loan-calculator', 'boat-loan-calculator', 'house-affordability-calculator', 'va-mortgage-calculator', 'loan-calculator', 'apr-calculator'
   ],
   'va-mortgage-calculator': [
     'mortgage-calculator', 'house-affordability-calculator', 'amortization-calculator', 'fha-loan-calculator',
-    'loan-calculator', 'boat-loan-calculator', 'down-payment-calculator', 'mortgage-amortization-calculator', 'rent-vs-buy-calculator',
+    'motorcycle-loan-calculator', 'boat-loan-calculator', 'loan-calculator', 'down-payment-calculator', 'mortgage-amortization-calculator', 'rent-vs-buy-calculator',
     'mortgage-payoff-calculator'
   ],
   'rent-calculator': [
@@ -74,8 +74,8 @@ export const calculatorRelationships: Record<string, string[]> = {
     'amortization-calculator', 'irr-calculator', 'biweekly-salary-calculator', 'rent-calculator', 'va-mortgage-calculator', 'mortgage-payoff-calculator'
   ],
   'mortgage-payoff-calculator': [
-    'mortgage-calculator', 'biweekly-salary-calculator', 'amortization-calculator',
-    'rv-loan-calculator', 'debt-consolidation-calculator', 'boat-loan-calculator', 'mortgage-amortization-calculator', 'house-affordability-calculator', 'rent-vs-buy-calculator', 'va-mortgage-calculator'
+    'motorcycle-loan-calculator', 'biweekly-salary-calculator', 'amortization-calculator',
+    'rv-loan-calculator', 'debt-consolidation-calculator', 'boat-loan-calculator', 'mortgage-calculator', 'mortgage-amortization-calculator', 'house-affordability-calculator', 'rent-vs-buy-calculator', 'va-mortgage-calculator'
   ],
 
   // ─── Financial: Loans ────────────────────────────
@@ -85,17 +85,17 @@ export const calculatorRelationships: Record<string, string[]> = {
     'cd-calculator', 'tip-calculator', 'zakat-calculator', 'finance-calculator'
   ],
   'auto-loan-calculator': [
-    'used-car-loan-calculator', 'new-car-loan-calculator', 'rv-loan-calculator',
-    'amortization-calculator', 'boat-loan-calculator', 'vat-calculator', 'lease-calculator', 'cash-back-vs-low-interest-calculator', 'loan-calculator',
+    'used-car-loan-calculator', 'motorcycle-loan-calculator', 'rv-loan-calculator',
+    'amortization-calculator', 'boat-loan-calculator', 'vat-calculator', 'new-car-loan-calculator', 'lease-calculator', 'cash-back-vs-low-interest-calculator', 'loan-calculator',
     'payment-calculator', 'finance-calculator'
   ],
   'used-car-loan-calculator': [
-    'auto-loan-calculator', 'new-car-loan-calculator', 'lease-calculator',
-    'amortization-calculator', 'rv-loan-calculator', 'boat-loan-calculator', 'loan-calculator', 'depreciation-calculator'
+    'auto-loan-calculator', 'new-car-loan-calculator', 'motorcycle-loan-calculator',
+    'amortization-calculator', 'rv-loan-calculator', 'boat-loan-calculator', 'lease-calculator', 'loan-calculator', 'depreciation-calculator'
   ],
   'new-car-loan-calculator': [
-    'auto-loan-calculator', 'used-car-loan-calculator', 'lease-calculator',
-    'rv-loan-calculator', 'amortization-calculator', 'boat-loan-calculator', 'cash-back-vs-low-interest-calculator', 'loan-calculator'
+    'auto-loan-calculator', 'used-car-loan-calculator', 'motorcycle-loan-calculator',
+    'rv-loan-calculator', 'amortization-calculator', 'boat-loan-calculator', 'lease-calculator', 'cash-back-vs-low-interest-calculator', 'loan-calculator'
   ],
   'motorcycle-loan-calculator': [
     'auto-loan-calculator', 'used-car-loan-calculator', 'rv-loan-calculator', 'amortization-calculator',
@@ -118,12 +118,12 @@ export const calculatorRelationships: Record<string, string[]> = {
     'vat-calculator', 'boat-loan-calculator', 'loan-calculator', 'margin-calculator', 'apr-calculator', 'payment-calculator'
   ],
   'boat-loan-calculator': [
-    'auto-loan-calculator', 'rv-loan-calculator', 'amortization-calculator', 'loan-calculator',
-    'debt-consolidation-calculator', 'budget-calculator', 'apr-calculator', 'motorcycle-loan-calculator', 'payment-calculator'
+    'auto-loan-calculator', 'rv-loan-calculator', 'amortization-calculator', 'motorcycle-loan-calculator',
+    'debt-consolidation-calculator', 'budget-calculator', 'loan-calculator', 'apr-calculator', 'payment-calculator'
   ],
   'lease-calculator': [
-    'auto-loan-calculator', 'loan-calculator', 'payment-calculator',
-    'rv-loan-calculator', 'boat-loan-calculator', 'vat-calculator', 'depreciation-calculator', 'finance-calculator'
+    'auto-loan-calculator', 'loan-calculator', 'motorcycle-loan-calculator',
+    'rv-loan-calculator', 'boat-loan-calculator', 'vat-calculator', 'payment-calculator', 'depreciation-calculator', 'finance-calculator'
   ],
 
   // ─── Financial: Interest & Savings ───────────────
@@ -136,8 +136,8 @@ export const calculatorRelationships: Record<string, string[]> = {
     'future-value-calculator', 'irr-calculator', 'currency-calculator', 'interest-calculator', 'savings-calculator', 'cd-calculator', 'zakat-calculator', 'finance-calculator'
   ],
   'simple-interest-calculator': [
-    'compound-interest-calculator', 'dividend-reinvestment-calculator', 'debt-consolidation-calculator',
-    'credit-card-minimum-payment-calculator', 'future-value-calculator', 'boat-loan-calculator', 'interest-calculator', 'loan-calculator', 'interest-rate-calculator', 'present-value-calculator'
+    'motorcycle-loan-calculator', 'dividend-reinvestment-calculator', 'debt-consolidation-calculator',
+    'credit-card-minimum-payment-calculator', 'future-value-calculator', 'boat-loan-calculator', 'compound-interest-calculator', 'interest-calculator', 'loan-calculator', 'interest-rate-calculator', 'present-value-calculator'
   ],
   'interest-rate-calculator': [
     'rv-loan-calculator', 'debt-consolidation-calculator', 'auto-loan-calculator', 'amortization-calculator',
@@ -256,8 +256,8 @@ export const calculatorRelationships: Record<string, string[]> = {
     'future-value-calculator', 'budget-calculator', 'annuity-payout-calculator', 'age-calculator', 'income-tax-calculator'
   ],
   'commission-calculator': [
-    'margin-calculator', 'biweekly-salary-calculator', 'vat-calculator', 'income-tax-calculator',
-    'currency-calculator', 'investment-calculator', 'sales-tax-calculator', 'salary-calculator', 'loan-calculator',
+    'motorcycle-loan-calculator', 'biweekly-salary-calculator', 'vat-calculator', 'income-tax-calculator',
+    'currency-calculator', 'investment-calculator', 'margin-calculator', 'sales-tax-calculator', 'salary-calculator', 'loan-calculator',
     'real-estate-calculator'
   ],
 
@@ -268,16 +268,16 @@ export const calculatorRelationships: Record<string, string[]> = {
   ],
   'debt-consolidation-calculator': [
     'debt-payoff-calculator', 'credit-card-minimum-payment-calculator', 'auto-loan-calculator', 'amortization-calculator',
-    'personal-loan-calculator', 'budget-calculator', 'credit-cards-payoff', 'interest-rate-calculator', 'payment-calculator'
+    'motorcycle-loan-calculator', 'budget-calculator', 'personal-loan-calculator', 'credit-cards-payoff', 'interest-rate-calculator', 'payment-calculator'
   ],
   'credit-cards-payoff': [
-    'credit-card-minimum-payment-calculator', 'debt-payoff-calculator', 'debt-consolidation-calculator',
-    'biweekly-salary-calculator', 'budget-calculator', 'boat-loan-calculator', 'apr-calculator', 'interest-calculator'
+    'credit-card-minimum-payment-calculator', 'motorcycle-loan-calculator', 'debt-consolidation-calculator',
+    'biweekly-salary-calculator', 'budget-calculator', 'boat-loan-calculator', 'debt-payoff-calculator', 'apr-calculator', 'interest-calculator'
   ],
   'credit-card-minimum-payment-calculator': [
     'credit-cards-payoff', 'debt-payoff-calculator', 'debt-consolidation-calculator',
-    'budget-calculator', 'apr-calculator', 'amortization-calculator',
-    'personal-loan-calculator', 'debt-to-income-ratio-calculator'
+    'budget-calculator', 'motorcycle-loan-calculator', 'amortization-calculator',
+    'apr-calculator', 'personal-loan-calculator', 'debt-to-income-ratio-calculator'
   ],
   'debt-to-income-ratio-calculator': [
     'rv-loan-calculator', 'auto-loan-calculator', 'credit-card-minimum-payment-calculator', 'budget-calculator',
@@ -298,20 +298,20 @@ export const calculatorRelationships: Record<string, string[]> = {
     'currency-calculator', 'vat-calculator', 'irr-calculator', 'compound-interest-calculator', 'salary-calculator', 'present-value-calculator'
   ],
   'margin-calculator': [
-    'vat-calculator', 'sales-tax-calculator', 'percent-off-calculator', 'finance-calculator',
-    'currency-calculator', 'irr-calculator', 'business-loan-calculator', 'commission-calculator'
+    'vat-calculator', 'sales-tax-calculator', 'motorcycle-loan-calculator', 'finance-calculator',
+    'currency-calculator', 'irr-calculator', 'percent-off-calculator', 'business-loan-calculator', 'commission-calculator'
   ],
   'percent-off-calculator': [
-    'margin-calculator', 'sales-tax-calculator', 'vat-calculator', 'credit-card-minimum-payment-calculator',
-    'currency-calculator', 'budget-calculator', 'inflation-calculator', 'percentage-calculator', 'tip-calculator'
+    'motorcycle-loan-calculator', 'sales-tax-calculator', 'vat-calculator', 'credit-card-minimum-payment-calculator',
+    'currency-calculator', 'budget-calculator', 'margin-calculator', 'inflation-calculator', 'percentage-calculator', 'tip-calculator'
   ],
   'depreciation-calculator': [
-    'lease-calculator', 'auto-loan-calculator', 'rv-loan-calculator',
-    'vat-calculator', 'investment-calculator', 'irr-calculator', 'real-estate-calculator', 'rental-property-calculator'
+    'motorcycle-loan-calculator', 'auto-loan-calculator', 'rv-loan-calculator',
+    'vat-calculator', 'investment-calculator', 'irr-calculator', 'lease-calculator', 'real-estate-calculator', 'rental-property-calculator'
   ],
   'cash-back-vs-low-interest-calculator': [
-    'credit-card-minimum-payment-calculator', 'apr-calculator', 'rv-loan-calculator',
-    'auto-loan-calculator', 'debt-consolidation-calculator', 'budget-calculator', 'credit-cards-payoff', 'interest-rate-calculator', 'loan-calculator'
+    'credit-card-minimum-payment-calculator', 'motorcycle-loan-calculator', 'rv-loan-calculator',
+    'auto-loan-calculator', 'debt-consolidation-calculator', 'budget-calculator', 'apr-calculator', 'credit-cards-payoff', 'interest-rate-calculator', 'loan-calculator'
   ],
   'college-cost-calculator': [
     'biweekly-salary-calculator', 'future-value-calculator', 'budget-calculator',

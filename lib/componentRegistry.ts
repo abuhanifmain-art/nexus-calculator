@@ -78,6 +78,7 @@ const registry: Record<string, ComponentType<CalcComponentProps>> = {
   'average-return-calculator': dynamic(() => import('@/app/components/AverageReturnCalculatorView').then(m => ({ default: m.AverageReturnCalculatorView as ComponentType<CalcComponentProps> }))),
   'debt-to-income-ratio-calculator': dynamic(() => import('@/app/components/DebtToIncomeRatioCalculatorView').then(m => ({ default: m.DebtToIncomeRatioCalculatorView as ComponentType<CalcComponentProps> }))),
   'boat-loan-calculator': dynamic(() => import('@/app/components/BoatLoanCalculatorView').then(m => ({ default: m.BoatLoanCalculatorView as ComponentType<CalcComponentProps> }))),
+  'motorcycle-loan-calculator': dynamic(() => import('@/app/components/MotorcycleLoanCalculatorView').then(m => ({ default: m.MotorcycleLoanCalculatorView as ComponentType<CalcComponentProps> }))),
   'rv-loan-calculator': dynamic(() => import('@/app/components/RvLoanCalculatorView').then(m => ({ default: m.RvLoanCalculatorView as ComponentType<CalcComponentProps> }))),
   'rental-property-calculator': dynamic(() => import('@/app/components/RentalPropertyCalculatorView').then(m => ({ default: m.RentalPropertyCalculatorView as ComponentType<CalcComponentProps> }))),
   'fha-loan-calculator': dynamic(() => import('@/app/components/FHALoanCalculatorView').then(m => ({ default: m.FHALoanCalculatorView as ComponentType<CalcComponentProps> }))),

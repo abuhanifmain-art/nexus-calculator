@@ -1,8 +1,8 @@
 ---
 title: "Calculadora de Préstamos para Motos"
-metaTitle: "Calculadora de Préstamos para Motos — Cuota, TIN y TAE"
-description: "Calcula la cuota mensual, los intereses totales y el cuadro de amortización para financiar motocicletas nuevas o de ocasión según el plazo y la entrada."
-metaDescription: "Simula la cuota mensual y el coste real de financiar tu moto nueva o usada. Compara plazos, entrada inicial, TIN, TAE y opciones con cuota final balón."
+metaTitle: "Calculadora de Préstamos para Motos: TAE y VFG (2026)"
+description: "Calcula la cuota mensual, TAE real, cuota balón (VFG), impacto de comisiones y cuadro de amortización para financiar motocicletas nuevas o usadas."
+metaDescription: "Simula en 2026 la cuota mensual y TAE de tu moto nueva o usada. Compara plazos, cuota balón (VFG), gastos financiados, valor residual y coste real."
 metaKeywords: "calculadora préstamo moto, financiar motocicleta, calcular cuota moto, simulador financiación moto, préstamo moto TIN TAE, cuadro amortización moto"
 faqs:
   - question: "¿Por qué los préstamos para motos suelen tener un interés más alto que los de coches?"
@@ -15,6 +15,12 @@ faqs:
     answer: "Es una cláusula inscrita en el Registro de Bienes Muebles mediante la cual la financiera conserva la titularidad dispositiva del vehículo hasta que pagas la última cuota. Mientras esté activa, no podrás transferir ni vender la moto a un particular sin liquidar antes el capital pendiente y solicitar la carta de cancelación."
   - question: "¿Qué comisión máxima me pueden cobrar por amortizar anticipadamente el préstamo de mi moto?"
     answer: "Bajo la normativa europea y española de créditos al consumo, la comisión por reembolso o amortización anticipada no puede superar el 1 % del capital reembolsado si falta más de un año para el vencimiento del contrato, o el 0,5 % si resta menos de doce meses. En Latinoamérica conviene revisar si el contrato penaliza prepagos o exige aviso previo."
+  - question: "¿Cuándo compensa un descuento al contado con préstamo bancario frente al 0 % del concesionario?"
+    answer: "Compara el porcentaje de descuento por pago al contado con el punto de equilibrio financiero de tu plazo y TIN. En una moto de 14.500 € con 3.000 € de entrada a 48 meses y un 6,49 % TIN bancario, cualquier descuento al contado superior al 9,6 % resulta más barato que financiar al 0 % sobre el precio de tarifa."
+  - question: "¿Qué entrada mínima conviene aportar para evitar patrimonio negativo los dos primeros años?"
+    answer: "Una motocicleta nueva pierde entre un 16 % y un 22 % de su valor comercial el primer año. Aportar al menos un 20 % de entrada y no superar los 48 meses evita que la deuda pendiente al mes 24 supere el valor de tasación en caso de venta anticipada o siniestro total."
+  - question: "¿Cómo afecta la cilindrada y tipo de moto al coste mensual real (TCO)?"
+    answer: "La cuota del préstamo es solo una parte del presupuesto: una deportiva de 600–1000 cc suele triplicar la prima de seguro a todo riesgo y duplicar el gasto en neumáticos frente a un scooter 125 cc o una cruiser. Incluye siempre seguro y mantenimiento mensual en la calculadora antes de firmar."
 ---
 
 Financiar la compra de una motocicleta exige analizar variables que van más allá de la cuota mensual anunciada en el concesionario. A diferencia de un turismo familiar, el crédito para las dos ruedas distingue entre un scooter urbano de 125 cc de uso diario y una moto deportiva o *trail* de más de 900 cc, aplicando primas de riesgo, comisiones de apertura, seguros vinculados y estructuras de valor residual que pueden duplicar el coste financiero si no se examina el cuadro de amortización completo.
@@ -74,3 +80,11 @@ Los programas de financiación flexible con valor futuro garantizado (conocidos 
 2. **No financies el equipamiento**: Cascos, chaquetas con airbag y neumáticos se desgastan en 3 a 5 años. Incorporar 1.200 € de equipamiento al préstamo a un 9 % TAE encarece innecesariamente elementos consumibles.
 3. **Exige la oferta sin seguros vinculados**: Pide el cuadro de amortización con y sin seguro de protección de pagos para comprobar cuánto sube la TAE real.
 4. **Cubre el riesgo de siniestro total o robo**: Si tu entrada es menor al 20 %, durante los primeros 18 meses la deuda pendiente puede superar el valor venal de indemnización. Contrata un seguro con reposición a valor de nuevo durante los dos primeros años.
+
+## Calculadoras de Vehículos y Préstamos Relacionadas
+
+- [Calculadora de Préstamo de Auto](/es/calculadoras/calculadora-prestamo-auto) — Compara cuotas, TIN/TAE y costes totales de financiación para automóviles.
+- [Calculadora de Préstamo de Barco](/es/calculadoras/calculadora-prestamo-barco) — Simula créditos náuticos a largo plazo, costes de amarre y amortización.
+- [Calculadora de Préstamo para Autocaravanas](/es/calculadoras/calculadora-de-prestamos-para-casas-rodantes) — Calcula cuotas de 5 a 20 años, deuda al 5.º año y gastos de autocaravana.
+- [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion) — Consulta cuadros de amortización francesa y ahorro por pagos anticipados.
+- [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos) — Contrasta un préstamo personal bancario sin reserva de dominio frente al concesionario.

@@ -1,8 +1,8 @@
 ---
 title: "Motorcycle Loan Calculator"
-metaTitle: "Motorcycle Loan Calculator — Bike Payments & Interest"
-description: "Estimate monthly motorcycle payments, total interest, and payoff costs for cruisers, sportbikes, and touring motorcycles."
-metaDescription: "Estimate monthly motorcycle payments, total interest, and lender rates for cruisers, sportbikes, and touring bikes. Compare 2026 bike loan options."
+metaTitle: "Motorcycle Loan Calculator: Bike Rates & TCO (2026)"
+description: "Estimate monthly motorcycle payments, dealer fee/gear padding, balloon residuals, depreciation equity, and true rider TCO for cruisers, sportbikes, and touring bikes."
+metaDescription: "Free 2026 motorcycle loan calculator: estimate monthly payments, dealer freight/gear padding, balloon loans, equity curve, insurance TCO & 0% rebate."
 metaKeywords: "motorcycle loan calculator, bike financing payment estimator, powersports loan rates 2026, cruiser financing calculator, motorcycle APR, credit union motorcycle loan"
 faqs:
   - question: "Why are motorcycle loan interest rates higher than standard car loan rates?"
@@ -15,6 +15,12 @@ faqs:
     answer: "Yes. Any secured motorcycle loan requires comprehensive and collision coverage (typically with a $500 to $1,000 maximum deductible) naming the lender as loss payee until the lien is released. For younger riders financing supersport bikes, annual full-coverage premiums can easily exceed $1,500 to $3,000—making an insurance quote essential before signing."
   - question: "Does a new motorcycle loan qualify for the 2026 federal vehicle interest deduction?"
     answer: "Brand-new motorcycles designed for public roads with a GVWR under 14,000 pounds, financed with a first-lien commercial loan for personal use, can qualify for the 2025-2028 federal auto loan interest deduction (up to $10,000/year, subject to MAGI phaseouts)—but ONLY if final assembly occurred in the United States. Used bikes, off-road dirt bikes, and imported motorcycles assembled abroad do not qualify."
+  - question: "How much does rolling dealer freight, setup fees, and riding gear into a bike loan really cost?"
+    answer: "Dealer freight, crate prep, and doc fees often add $900 to $1,800, and financed helmets or luggage easily add another $1,000+. Rolling $2,500 of fees and gear into a 60-month motorcycle loan at 8.99% APR costs an extra $613 in pure interest on top of the $2,500 principal—inflating your monthly bill by more than $51."
+  - question: "When does a cash discount + bank loan beat 0% dealer motorcycle financing?"
+    answer: "Compare the dealer's cash rebate percentage against your break-even discount threshold. On a $12,000 cruiser with $2,000 down financed over 36 months at 8.25% APR, a cash rebate above 9.73% beats 0% financing; on a 48-month 6.49% loan with 20% down, any cash discount above 9.6% comes out cheaper overall."
+  - question: "How much down payment should I put on a motorcycle to avoid being underwater?"
+    answer: "Put at least 15% to 20% down (or equivalent trade-in equity) and keep the term to 36–48 months. Street bikes typically depreciate 16% to 22% in Year 1; putting less than 15% down while financing dealer fees almost guarantees negative equity during the first 18 to 24 months."
 ---
 
 Financing a motorcycle follows a distinct underwriting playbook compared to four-wheel commuter cars. Lenders classify street bikes, cruisers, adventure bikes, and touring rigs as discretionary powersports collateral — assets that experience higher crash severity, elevated theft rates, and seasonal resale swings. Consequently, bike loans carry higher baseline APRs, shorter standard terms (36 to 60 months), and dealership fee stacks that can quietly inflate borrowed principal by 15% before you ever leave the showroom.
@@ -76,3 +82,11 @@ For **younger sportbike riders**, that insurance column matters enormously: if a
 2. **Financing Consumables and Gear:** Helmets expire in five years and tires last 4,000–10,000 miles — pay cash instead of paying 8%–12% interest on gear.
 3. **Opening Revolving Dealer Cards:** Powersports cards spike credit utilization (hurting FICO scores immediately) and impose retroactive interest if even $1 remains past the promo period.
 4. **Skipping Theft/GAP Protection:** Sportbikes and dual-sports top theft rankings; if putting under 20% down, price total-loss or GAP coverage through your insurer before accepting costly dealer GAP.
+
+## Related Vehicle & Loan Calculators
+
+- [Auto Loan Calculator](/en/calculators/auto-loan-calculator) — Compare four-wheel auto financing rates, trade-in sales tax credits, and payoff schedules.
+- [Boat Loan Calculator](/en/calculators/boat-loan-calculator) — Estimate marine financing terms (10–20 years), dockage TCO, and resale equity.
+- [RV Loan Calculator](/en/calculators/rv-loan-calculator) — Project motorhome and camper payments across 5 to 20-year recreational terms.
+- [Amortization Calculator](/en/calculators/amortization-calculator) — View exact principal-vs-interest schedules and extra-payment savings on any installment loan.
+- [Loan Calculator](/en/calculators/loan-calculator) — Compare unsecured personal loan payments and APRs against secured powersports financing.
