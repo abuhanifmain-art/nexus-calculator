@@ -1,73 +1,81 @@
 ---
 title: "Mietrechner"
-metaTitle: "Mietrechner: Wie viel Warmmiete passt zu Ihrem Gehalt?"
-description: "Ermitteln Sie mit der 30-%-Regel, der 40-fach-Vermieterformel und dem 50/30/20-Budget, welche monatliche Warmmiete dauerhaft zu Ihrem Einkommen passt."
-metaDescription: "Berechnen Sie Ihre tragbare Warmmiete mit der 30-%-Regel und dem 50/30/20-Budget. Inklusive Brutto-Netto-Vergleich, Tabelle und Mietkosten-Check."
-metaKeywords: "mietrechner, wie viel miete kann ich mir leisten, 30 prozent regel miete, warmmiete berechnen, mietbelastungsquote, 50 30 20 regel, wohnbudget"
+metaTitle: "Mietrechner 2026 – Warmmiete, 30-%-Regel & Budget"
+description: "Berechnen Sie Ihre tragbare Warmmiete und Kaltmiete nach der 30-%-Netto-Regel, DACH-Drittelregel, Kreditquote, Kaution (§ 551 BGB) und 50/30/20-Budget."
+metaDescription: "Mietrechner 2026: Prüfen Sie Warmmiete vs. Kaltmiete, 30-%-Netto-Regel, Drittelregel, laufende Kredite, Mietkaution, Indexmiete und 50/30/20-Budget."
+metaKeywords: "mietrechner 2026, wie viel miete kann ich mir leisten, warmmiete berechnen, 30 prozent regel netto, drittelregel miete, 50 30 20 budget, mietkaution 551 bgb"
 faqs:
   - question: "Sollte ich im Mietrechner mein Brutto- oder Nettoeinkommen eingeben?"
-    answer: "In Deutschland und Österreich sollten Sie unbedingt Ihr monatliches oder jährliches Haushaltsnettoeinkommen eingeben, weil Steuern und Sozialabgaben häufig 35 % bis 42 % des Bruttogehalts aufzehren. In der Schweiz orientieren sich Immobilienverwaltungen wegen geringerer Lohnabzüge hingegen oft an höchstens einem Drittel des Bruttoeinkommens als tragbare Bruttomiete."
-  - question: "Gilt die 30-%-Regel für die Kaltmiete oder für die Warmmiete?"
-    answer: "Für eine sichere Haushaltsplanung sollte die 30-%-Obergrenze stets die vollständige Warmmiete abdecken – also Kaltmiete plus kalte Betriebskosten und Heizkosten. Wer die 30 % bereits mit der reinen Kaltmiete ausschöpft, landet nach Nebenkosten, Strom und Internet schnell bei einer realen Wohnbelastung von 40 % und mehr."
-  - question: "Warum liefern die 30-%-Regel und die 40-fach-Vermieterregel im Rechner denselben Betrag?"
-    answer: "Mathematisch sind beide Kennzahlen identisch: Ein Jahreseinkommen in Höhe der 40-fachen Monatsmiete entspricht einem Monatsanteil von 12 geteilt durch 40, also exakt 30 %. In Deutschland und Österreich nutzen Vermieter als Gegenstück meist die Drittelregel und verlangen das Dreifache der Miete als monatliches Nettoeinkommen."
-  - question: "Wie hoch darf die Mietbelastungsquote in teuren Großstädten wie München, Wien oder Zürich sein?"
-    answer: "In angespannten Metropolregionen lassen sich 30 % des Nettoeinkommens bei Alleinstehenden oder Berufseinsteigern oft nicht halten. Quoten zwischen 33 % und 38 % bleiben tragbar, sofern Sie die Mehrkosten gezielt im 30-%-Wunschbudget einsparen und weder Ihren Notgroschen noch Ihre langfristige Altersvorsorge dauerhaft streichen."
-  - question: "Welche Wohnkosten sind in der Warmmiete noch nicht enthalten?"
-    answer: "Haushaltsstrom, Internet- und Mobilfunkverträge, der Rundfunkbeitrag (bzw. ORF-Beitrag in Österreich oder Serafe in der Schweiz), ein separater Tiefgaragenstellplatz sowie die Hausrat- und Privathaftpflichtversicherung laufen außerhalb des Mietvertrags. Kalkulieren Sie dafür je nach Haushaltsgröße pauschal 150 € bis 300 € monatlich ein."
+    answer: "In Deutschland und Österreich sollten Sie Ihr monatliches Haushaltsnettoeinkommen nutzen (oder Brutto samt realistischer Abgabenquote von 35 %–42 %), weil Steuern und Sozialabgaben die reale Zahlungsfähigkeit stark mindern. In der Schweiz orientieren sich Verwaltungen wegen niedrigerer Lohnabzüge oft an höchstens einem Drittel des Bruttoeinkommens."
+  - question: "Gilt die 30-%-Regel für die Kaltmiete oder für die gesamte Warmmiete?"
+    answer: "Für eine solide Finanzplanung sollte die 30-%-Grenze immer die gesamte Warmmiete inklusive kalter Betriebskosten und Heizkosten abdecken. Bei 3.100 € Netto entspricht das 930 € Warmmiete – nach 210 € Nebenkosten bleiben exakt 720 € für die Nettokaltmiete."
+  - question: "Was ist der Unterschied zwischen 30-%-Netto-Regel, DACH-Drittelregel und 40-fach-Regel?"
+    answer: "Bei 3.100 € Netto (5.000 € Brutto) erlaubt die 30-%-Netto-Regel 930 € Warmmiete und die deutsche Vermieter-Drittelregel 1.033,33 € (33,3 % Netto). Die US-amerikanische 40-fach-Bruttoregel läge bei 1.500 € – was in Deutschland bereits 48,4 % des Nettogehalts verschlingen würde."
+  - question: "Wie wirken sich laufende Kredite (Auto, Ratenkredit, BAföG) auf meine maximale Miete aus?"
+    answer: "Warmmiete plus monatliche Kreditraten sollten zusammen höchstens 36 % des Brutto- bzw. 40 % des Nettoeinkommens ausmachen. Tragen Sie laufende Raten im Feld Kreditraten ein – unser Rechner zeigt sofort das sichere Mietlimit nach Schuldenabzug."
+  - question: "Wie hoch darf die Mietkaution gesetzlich sein und wie viel Startkapital brauche ich?"
+    answer: "In Deutschland begrenzt § 551 BGB die Kaution auf maximal drei Nettokaltmieten (zahlbar in drei Monatsraten), in der Schweiz gilt ebenfalls eine Obergrenze von drei Monatsmieten (Art. 257e OR). Bei 720 € Kaltmiete, 210 € Nebenkosten und 800 € Umzugskosten benötigen Sie 3.890 € Einzugs-Liquidität."
+  - question: "Wie berechnet der Mietrechner eine WG oder ein gemeinsames Paarbudget?"
+    answer: "Wählen Sie unter Personen / Teilung 2 bis 4 Bewohner aus, um Kaltmiete, Nebenkosten, Kaution und 5-Jahres-Gesamtkosten pro Person aufzuteilen, oder geben Sie bei Paaren das gemeinsame Haushaltsnetto ein."
+  - question: "Wie stark steigt meine Warmmiete bei einer 3-%-Indexmiete über fünf Jahre?"
+    answer: "Eine Warmmiete von 930 €/Monat klettert bei jährlich 3,0 % Mietsteigerung im fünften Jahr auf 1.046,72 €/Monat – über fünf Jahre summiert sich das auf 59.249,96 €. Über die Registerkarte 5-Jahres-Miete & CSV können Sie verschiedene Indexmieten direkt exportieren."
+  - question: "Wann lohnt sich der Vergleich zwischen Mieten und Kaufen?"
+    answer: "Wenn Sie langfristig (7+ Jahre) am Standort bleiben und Eigenkapital für Kaufnebenkosten und Anzahlung besitzen, vergleichen Sie Ihre 5-Jahres-Mietkosten direkt mit unserem Mieten-vs.-Kaufen-Rechner."
 ---
 
-Eine dauerhaft zu hohe Miete ist der häufigste Grund dafür, dass am Monatsende trotz soliden Gehalts kein finanzieller Spielraum für Rücklagen oder Altersvorsorge bleibt. Bevor Sie Besichtigungstermine vereinbaren oder einen Mietvertrag unterzeichnen, lohnt sich ein nüchterner Kassensturz. Unser **Mietrechner** bestimmt anhand Ihres Jahres- oder Monatseinkommens sofort Ihre empfohlene Wohnkostenobergrenze nach der **30-%-Regel**, prüft die klassische **40-fach-Vermieterformel** und bettet die Miete unmittelbar in das ganzheitliche **50/30/20-Budgetmodell** ein.
+Eine dauerhaft zu hohe Warmmiete ist der häufigste Grund dafür, dass trotz solidem Gehalt kaum Spielraum für Notgroschen und Vermögensaufbau bleibt. Wer sich nur an der Kaltmiete oder an Brutto-Faustregeln orientiert, unterschätzt sowohl die hohe Abgabenquote im DACH-Raum als auch Betriebs-, Heiz- und Nebenkosten.
 
-## Die Rechenformeln hinter 30-%-Regel, 40-fach-Grenze und 50/30/20-Budget
+Dieser **Mietrechner 2026** rechnet exakt zwischen **Netto- und Bruttoeinkommen** um, prüft **fünf Miet-Richtwerte gleichzeitig** (`25 %` konservativ, `30 %` Netto-Warmmiete, `Drittelregel`, `40-fach-Brutto` und **Kredit-bereinigtes Limit**), trennt **Kaltmiete und Nebenkosten**, visualisiert Ihr reales **50/30/20-Nettobudget als interaktives Ringdiagramm**, kalkuliert die **Einzugs-Liquidität (§ 551 BGB)** und projiziert **Index- oder Staffelmieten über 5 Jahre** inklusive CSV-Export.
 
-Der Rechner übersetzt Ihr angegebenes Einkommen zunächst in eine einheitliche Monatsgröße und wendet darauf drei etablierte Budgetkennzahlen an. Für den realistischen Abgleich im deutschsprachigen Raum ergänzen wir die **Mietbelastungsquote** auf Basis der gesamten Warmmiete:
+## Formeln für Warmmiete, Kaltmiete, Drittelregel & 50/30/20-Budget
+
+Mit monatlichem Haushaltsnetto $E_N$, Bruttoeinkommen $E_B$, monatlichen Nebenkosten $NK$ und laufenden Kreditraten $K$:
 
 ```text
-Monatseinkommen:         E_Monat = E_Jahr / 12
-Empfohlene Miete (30 %): M_30    = E_Monat × 0,30
-40-fach-Vermieterregel:  M_40    = E_Jahr / 40 = E_Monat × 0,30
-Mietbelastungsquote:     Q_Miete = (M_Warm / E_Netto) × 100 %
-50/30/20-Budgetmodell:   Bedürfnisse 50 % | Wünsche 30 % | Sparen 20 %
+Empfohlene Warmmiete (30 % Netto): M_30n  = 0,30 × E_N         Kaltmiete = M_30n - NK
+DACH-Drittelregel (33,3 % Netto):  M_3x   = E_N / 3
+40-fach-Bruttoformel (US / CH):    M_40x  = (12 × E_B) / 40 = 0,30 × E_B
+Sicheres Limit inkl. Kredite:      M_dti  = min(0,36 × E_B - K,  0,40 × E_N - K)
+50/30/20-Budget (Nettobasis):      Bedürfnisse 50 % | Wünsche 30 % | Sparen 20 %
 ```
 
-Dabei stehen **E_Jahr** für das Jahreseinkommen, **E_Monat** für das monatliche Einkommen, **M_30** für den 30-%-Richtwert, **M_40** für die 40-fach-Obergrenze, **M_Warm** für die gesamte Warmmiete (`Kaltmiete + kalte Betriebskosten + Heizkosten`), **E_Netto** für das tatsächliche Haushaltsnettoeinkommen und **Q_Miete** für Ihre prozentuale Mietbelastungsquote.
+Prüfen Sie vorab Ihr genaues Nettogehalt mit unserem [Gehaltsrechner](/de/rechner/gehaltsrechner), [Einkommensteuerrechner](/de/rechner/einkommensteuer-rechner) und [Budgetrechner](/de/rechner/budgetrechner).
 
-Ein aufschlussreiches mathematisches Detail zeigt sich im direkten Formelvergleich: Die international verbreitete 40-fach-Vermieterregel (`E_Jahr / 40`) liefert bei gleicher Eingangsgröße exakt denselben Euro-Betrag wie die 30-%-Regel, weil `12 / 40 = 0,30` gilt.
+## Verifiziertes Rechenbeispiel: 3.100 € Netto (60.000 € Brutto) in Deutschland
 
-### Brutto versus Netto: Der entscheidende Unterschied im DACH-Raum
+Eine alleinstehende Angestellte (Steuerklasse I) verdient **60.000 € brutto/Jahr** (`5.000 €` brutto/Monat, `38 %` Abgabenquote = **3.100,00 € netto/Monat**), hat keine Kredite und prüft eine 60-m²-Wohnung mit **720 € Kaltmiete** plus **210 € Nebenkosten & Heizung** (`3,50 €/m²`, Kaution `3` Kaltmieten, `800 €` Umzug, `3 %` Indexmiete):
 
-Ursprünglich stammen sowohl die 30-%-Bruttoregel als auch die 40-fach-Formel aus dem US-amerikanischen Mietmarkt mit geringeren verpflichtenden Lohnabzügen. In **Deutschland und Österreich** fließen bei Alleinstehenden jedoch rasch 35 % bis 42 % des Bruttogehalts in Lohnsteuer und Sozialversicherungen. Vermieter, Genossenschaften und Mieterverbände prüfen hierzulande deshalb fast ausnahmslos die **Netto-Drittelregel**: Das Haushaltsnettoeinkommen soll mindestens das **Dreifache der Warmmiete** betragen (maximal 33,3 %). Für eine belastbare Planung in Deutschland oder Österreich tragen Sie im Rechner am besten direkt Ihr **Nettoeinkommen** ein. In der **Schweiz** hingegen kalkulieren Immobilienverwaltungen angesichts niedrigerer direkter Lohnabzüge tatsächlich häufig mit maximal einem Drittel des **Bruttoeinkommens** als tragbare Bruttomiete.
-
-## Durchgerechnetes Rechenbeispiel: 60.000 € Brutto versus 3.100 € Netto
-
-Betrachten wir eine alleinstehende Angestellte in Deutschland (Steuerklasse I, gesetzlich krankenversichert, ohne Kirchensteuer) mit **60.000,00 € Bruttojahresgehalt** (`5.000,00 € brutto/Monat`), wovon rund **3.100,00 € netto im Monat** (`37.200,00 € netto/Jahr`) auf dem Konto ankommen.
-
-1. **Berechnung auf Bruttobasis:** Der Rechner ergibt mit `5.000,00 € × 0,30` (bzw. `60.000,00 € / 40`) eine scheinbar tragbare Miete von **1.500,00 €**. Bezogen auf das echte Nettogehalt entspricht das jedoch einer **Mietbelastungsquote von 48,39 %** (`1.500 / 3.100`) – fast der Hälfte des verfügbaren Einkommens. Nach zusätzlichen 120 € für Strom und Internet bleiben für den gesamten übrigen Lebensunterhalt samt Altersvorsorge nur noch **1.480,00 €**.
-2. **Berechnung auf Nettobasis (DACH-Standard):** Mit `3.100,00 €` Monatsnetto sinkt die empfohlene 30-%-Warmmiete auf **930,00 €**; die Vermieter-Drittelregel liegt bei **1.033,33 €**. Rechnen Sie für eine 60-m²-Wohnung realistische **3,50 €/m²** an Betriebs- und Heizkosten (`210,00 €`), bleibt bei 930,00 € Warmmiete Platz für eine **Nettokaltmiete von 720,00 €** (`12,00 €/m²`).
-3. **Prüfung im 50/30/20-Budget (Nettobasis):**
-   - **Grundbedürfnisse (50 % = 1.550,00 €):** Nach Abzug der 930,00 € Warmmiete stehen **620,00 €** für Strom, Internet, Lebensmittel, Nahverkehr und Pflichtversicherungen bereit.
-   - **Persönliche Wünsche (30 % = 930,00 €):** Spielraum für Freizeit, Gastronomie, Kleidung und Urlaub.
-   - **Sparen und Vorsorge (20 % = 620,00 €):** Feste monatliche Rücklage für Notgroschen, Wertpapiersparplan oder Schuldentilgung.
+1. **Vergleich der Mietgrenzen:**
+   - **Empfohlene 30-%-Netto-Warmmiete:** **`930 €`** (`720 €` Kaltmiete + `210 €` Nebenkosten) — die Wunschwohnung trifft punktgenau den **Ausgewogen**-Bereich!
+   - **Vermieter-Drittelregel (`33,3 %` Netto):** **`1.033,33 €`** Warmmiete (`823 €` Kaltmiete).
+   - **Brutto-Falle (`40-fach` / `30 %` Brutto):** `1.500 €` entsprächen bereits **`48,39 %`** des Nettos — im DACH-Raum deutlich zu hoch.
+2. **Echtes 50/30/20-Budget (auf 3.100 € Netto):**
+   - **Grundbedürfnisse (`50 %`):** `1.550 €` (nach `930 €` Warmmiete bleiben `620 €` für Lebensmittel, Strom, Internet & ÖPNV).
+   - **Wünsche (`30 %`):** `930 €` · **Sparen & Vorsorge (`20 %`):** `620 €/Monat` (`7.440 €/Jahr`).
+3. **Einzugs-Liquidität (§ 551 BGB) & 5-Jahres-Indexmiete (`3 %`):**
+   - **Startkapital:** `930 €` erste Warmmiete + `2.160 €` Kaution (`3 × 720 €`) + `800 €` Umzug = **`3.890 €`**.
+   - **Nach 5 Jahren (`3 %` p. a.):** Die Warmmiete erreicht **`1.046,72 €/Monat`** (`59.249,96 €` Gesamtkosten in fünf Jahren).
 
 ## Orientierungstabelle: Wohnbudget nach monatlichem Haushaltsnetto
-
-Die Übersicht zeigt für fünf typische Nettoeinkommen im DACH-Raum die resultierenden Mietkorridore sowie den verbleibenden Spielraum im 50-%-Bedürfnisbudget (nach 30-%-Warmmiete) und die 20-%-Sparrate:
 
 | Haushaltsnetto / Monat | Konservativ (25 %) | Empfohlene Warmmiete (30 %) | Drittelregel (33,3 %) | Rest im 50-%-Bedürfnistopf | Sparrate (20 %) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **2.200 €** | 550 € | **660 €** | 733 € | 440 € | 440 € |
-| **2.800 €** | 700 € | **840 €** | 933 € | 560 € | 560 € |
+| **3.100 €** | 775 € | **930 €** | 1.033 € | 620 € | 620 € |
 | **3.500 €** | 875 € | **1.050 €** | 1.167 € | 700 € | 700 € |
 | **4.500 €** | 1.125 € | **1.350 €** | 1.500 € | 900 € | 900 € |
 | **6.000 €** | 1.500 € | **1.800 €** | 2.000 € | 1.200 € | 1.200 € |
 
-Gerade bei niedrigeren Einkommen unter 2.500 € netto wiegt jeder zusätzliche Prozentpunkt schwer, weil Fixkosten wie Lebensmittel und Strom kaum schrumpfen. Steigt die Miete in Großstädten wie München, Frankfurt, Wien oder Zürich auf 35 % bis 38 %, sollte dieser Mehrbetrag bewusst aus dem 30-%-Wunschtopf gegenfinanziert werden, statt die 20-%-Sparrate vollständig zu opfern. Paare und Familien sollten neben der gemeinsamen Haushaltsquote zudem prüfen, ob die Warmmiete auch bei vorübergehendem Einkommensrückgang – etwa durch Elternzeit oder Jobwechsel – tragbar bleibt. Prüfen Sie bei Neuverträgen zugleich die lokale Marktangemessenheit über den kommunalen Mietspiegel und die Mietpreisbremse in Deutschland, die Richtwertmieten im österreichischen Altbau oder den hypothekarischen Referenzzinssatz in der Schweiz.
+## Vier Budgetfallen bei der Wohnungssuche vermeiden
 
-## Häufige Budgetfallen bei der Wohnungssuche vermeiden
+- **Nebenkosten und Energieausweis realistisch prüfen:** Verdächtig niedrige Nebenkostenvorauszahlungen führen im Folgejahr häufig zu vierstelligen Nachzahlungen.
+- **Laufende Kredite ehrlich ansetzen:** Prüfen Sie Ihre Gesamtbelastung zusätzlich im [Schulden-Einkommens-Verhältnis-Rechner](/de/rechner/schulden-einkommens-verhaeltnis-rechner).
+- **Kaution und Notgroschen sicher verzinsen:** Legen Sie Ihre Umzugs- und Kautionsrücklage vorab verzinst an — kalkulierbar im [Tagesgeldrechner](/de/rechner/tagesgeld-zinsrechner).
+- **Mieten und Kaufen langfristig abwägen:** Prüfen Sie ab fünf Jahren Mietdauer mit dem [Mieten-vs.-Kaufen-Rechner](/de/rechner/mieten-vs-kaufen-rechner) und [Hypothekenrechner](/de/rechner/hypothekenrechner), ob Eigentum günstiger wird.
 
-- **Nebenkosten und Energieausweis genau prüfen:** Betriebs- und Heizkosten machen oft 25 % bis 35 % der Warmmiete aus. Verdächtig niedrige Vorauszahlungen in Inseraten kaschieren häufig schlechte Energieeffizienzklassen und führen im Folgejahr zu vierstelligen Nachzahlungen.
-- **Wohnnebenkosten außerhalb des Mietvertrags mitrechnen:** Haushaltsstrom, Internet, Rundfunkbeitrag (bzw. ORF-Beitrag in Österreich oder Serafe in der Schweiz), Stellplatz und Hausratversicherung erscheinen nicht in der Warmmiete, schmälern aber direkt Ihr 50-%-Bedürfnisbudget.
-- **Indexmiete und Staffelmiete langfristig durchrechnen:** Eine heute noch passende 30-%-Miete kann bei einer an den Verbraucherpreisindex gekoppelten Indexmiete oder einer jährlichen Staffelmiete binnen weniger Jahre auf über 36 % klettern, wenn Ihr Gehalt nicht im gleichen Tempo wächst.
-- **Kaution und Umzugskosten als Liquidität einplanen:** In Deutschland beträgt die gesetzliche Höchstgrenze für die Kaution drei Nettokaltmieten (§ 551 BGB, in drei Monatsraten zahlbar), in Österreich sind bis zu sechs Bruttomonatsmieten zulässig (üblich sind drei) und in der Schweiz höchstens drei Monatsmieten auf einem Sperrkonto (Art. 257e OR).
-- **Miete immer zusammen mit Pendelkosten betrachten:** Eine um 250 € günstigere Wohnung im Umland entlastet Ihr Gesamtbudget nicht, wenn dafür ein Zweitwagen, höhere Treibstoffkosten oder teurere Zeitkarten von 320 € im Monat anfallen.
+## Verwandte Wohn-, Gehalts- & Budgetrechner
+
+- **Wohnen & Immobilien:** [Mieten-vs.-Kaufen-Rechner](/de/rechner/mieten-vs-kaufen-rechner) · [Haus-Erschwinglichkeits-Rechner](/de/rechner/haus-erschwinglichkeits-rechner) · [Hypothekenrechner](/de/rechner/hypothekenrechner) · [Anzahlung-Rechner](/de/rechner/anzahlung-rechner) · [Tilgungsrechner](/de/rechner/tilgungsrechner)
+- **Gehalt, Steuern & Budget:** [Budgetrechner](/de/rechner/budgetrechner) · [Gehaltsrechner](/de/rechner/gehaltsrechner) · [Zweiwöchentliches-Gehalt-Rechner](/de/rechner/zweiwochentliches-gehalt-rechner) · [Stundenlohn-in-Jahresgehalt-Rechner](/de/rechner/stundenlohn-in-jahresgehalt-rechner) · [Einkommensteuerrechner](/de/rechner/einkommensteuer-rechner)
+- **Kredite & Schulden:** [Schulden-Einkommens-Verhältnis-Rechner](/de/rechner/schulden-einkommens-verhaeltnis-rechner) · [Schuldenkonsolidierungsrechner](/de/rechner/schuldenkonsolidierungsrechner) · [Kreditkarten-Mindestzahlungsrechner](/de/rechner/kreditkarten-mindestzahlungsrechner) · [Autokreditrechner](/de/rechner/autokreditrechner) · [Studienkredit-Rechner](/de/rechner/studienkredit-rechner)
+- **Sparen & Vermögensaufbau:** [Tagesgeldrechner](/de/rechner/tagesgeld-zinsrechner) · [Sparrechner](/de/rechner/spar-rechner) · [Zinsrechner](/de/rechner/zinsrechner) · [Inflationsrechner](/de/rechner/inflationsrechner) · [Investmentrechner](/de/rechner/investmentanlage-rechner)

@@ -1,79 +1,81 @@
 ---
 title: "Calculateur de Loyer"
-metaTitle: "Calculateur de Loyer : Budget 30 %, 40× et 50/30/20"
-description: "Estimez instantanément le loyer adapté à votre salaire annuel ou mensuel grâce à la règle des 30 %, au critère du 40× annuel et à la répartition budgétaire 50/30/20."
-metaDescription: "Calculez votre loyer idéal selon votre revenu mensuel ou annuel : règle des 30 %, plafond 40×, critère des 3× le loyer et budget 50/30/20."
-metaKeywords: "calculateur de loyer, budget logement, règle des 30 pourcent, loyer maximum salaire, budget 50 30 20, capacité locative, taux d'effort logement"
+metaTitle: "Calculateur de Loyer 2026 — Budget 30 %, 3× & 40×"
+description: "Estimez votre loyer idéal charges comprises selon votre salaire net ou brut : règle 30 % net, critère 3× net GLI et 40× brut, crédits, dépôt et budget 50/30/20."
+metaDescription: "Calculateur de loyer 2026 : testez la règle des 30 % net, le plafond GLI 3× net, le critère 40× brut, les charges, le dépôt de garantie et la révision IRL."
+metaKeywords: "calculateur de loyer 2026, budget logement net, règle des 30 pourcent, règle 3 fois le loyer GLI, taux d'effort logement, budget 50 30 20, dépôt de garantie"
 faqs:
   - question: "Faut-il saisir son salaire brut ou son salaire net dans le calculateur de loyer ?"
-    answer: "Tout dépend de votre objectif. Saisir le revenu brut permet de vérifier l'éligibilité aux normes nord-américaines (règle des 30 % de la SCHL au Canada et critère du 40× annuel) ainsi qu'à de nombreux barèmes suisses. En France et en Belgique, il est toutefois plus pertinent de saisir votre revenu net mensuel afin d'obtenir une répartition 50/30/20 réaliste après impôt et de vérifier la règle des bailleurs exigeant 3 fois le loyer charges comprises en net."
-  - question: "Pourquoi le plafond du 40× annuel affiche-t-il exactement le même montant que la règle des 30 % ?"
-    answer: "C'est une identité algébrique exacte : comme le revenu annuel vaut 12 fois le revenu mensuel, diviser le revenu annuel par 40 revient à calculer (12 / 40) × revenu mensuel, soit exactement 0,30 × revenu mensuel (30 %). La différence pratique intervient lorsqu'un propriétaire français exige un revenu mensuel net égal à 3 fois le loyer charges comprises, ce qui porte le plafond à 33,33 % du net."
-  - question: "Le plafond des 30 % doit-il inclure les charges locatives et l'énergie ?"
-    answer: "Oui, raisonner en loyer « charges comprises » (provision d'eau, chauffage collectif, entretien de l'immeuble, taxe d'ordures ménagères) — voire en coût complet incluant électricité, gaz et assurance habitation — sécurise votre budget. Si le loyer nu absorbe déjà 30 % de vos revenus, les charges annexes peuvent faire grimper votre taux d'effort réel au-delà de 36 %, comprimant les autres dépenses essentielles."
-  - question: "Comment ajuster son budget logement dans une métropole tendue comme Paris, Genève, Bruxelles ou Montréal ?"
-    answer: "Dans les zones à loyers élevés, dépasser ponctuellement 30 % pour atteindre 33 % à 36 % du revenu net reste fréquent, à condition de réduire volontairement le poste « Envies » afin de préserver votre capacité d'épargne. Explorez également les dispositifs d'aide ou de sécurisation du dossier : APL et garantie Visale en France, allocation loyer en Belgique, colocation ou logements coopératifs en Suisse et au Québec."
-  - question: "Quels critères d'accès à la location distinguent la France, la Belgique, la Suisse et le Canada ?"
-    answer: "En France, les assurances loyers impayés (GLI) exigent couramment un revenu net égal à 3 fois le loyer charges comprises (taux d'effort maximal de 33,3 %), avec un dépôt de garantie légal limité à 1 mois hors charges en location vide (2 mois en meublé). En Belgique, les bailleurs ciblent généralement un tiers du net avec une garantie maximale de 2 mois. En Suisse, les régies retiennent le tiers du revenu et jusqu'à 3 mois de garantie. Au Canada, la norme SCHL fixe le logement abordable sous 30 % du revenu brut, et aucun dépôt de garantie n'est légalement exigible au Québec."
+    answer: "Utilisez le sélecteur Brut / Net selon votre pays : en France et en Belgique, saisissez votre revenu net mensuel (ou votre brut avec votre taux de prélèvement) pour vérifier exactement la règle des 3× le loyer charges comprises exigée par les assurances GLI et bâtir un budget 50/30/20 réaliste. Au Canada et aux États-Unis, les bailleurs vérifient plutôt le revenu brut (30 % SCHL / 40× annuel)."
+  - question: "Quelle différence entre la règle des 30 % net, le plafond GLI 3× net et le critère 40× brut ?"
+    answer: "Sur un salaire de 2 700 € net/mois (3 500 € brut), la règle prudente des 30 % net fixe un plafond tout compris à 810 €, le critère bailleur GLI des 3× net autorise jusqu'à 900 € charges comprises (33,3 %), tandis que la norme 40× brut nord-américaine atteint 1 050 € — trop lourd en France après impôt."
+  - question: "Le budget loyer doit-il inclure les charges locatives et l'énergie ?"
+    answer: "Oui. Un loyer hors charges de 750 € additionné de 150 € de charges et d'énergie représente 900 € de coût logement complet. Raisonner en charges comprises (CC) évite de dépasser involontairement le tiers du revenu net."
+  - question: "Comment mes crédits en cours réduisent-ils mon loyer maximum ?"
+    answer: "Les banques et bailleurs surveillent votre taux d'endettement global (loyer + mensualités de crédits auto, conso ou étudiant). Notre indicateur Plafond Ajusté aux Crédits limite le total logement + dettes à 36 % du brut et 40 % du net."
+  - question: "Quelle trésorerie prévoir avant la signature du bail (dépôt de garantie et frais) ?"
+    answer: "En France, le dépôt de garantie légal est plafonné à 1 mois hors charges en location vide (2 mois en meublé), jusqu'à 2 mois en Belgique, 3 mois en Suisse, et interdit au Québec. Pour un loyer HC de 750 € + 150 € de charges, 1 mois de dépôt (750 €) et 650 € de frais d'agence/déménagement, prévoyez 2 300 € de trésorerie disponible."
+  - question: "Comment simuler une colocation ou un bail en couple ?"
+    answer: "Choisissez 2, 3 ou 4 occupants dans le champ Occupants / Partage pour diviser automatiquement loyer hors charges, charges, dépôt de garantie et coût cumulé sur 5 ans par personne."
+  - question: "Quel impact a la révision annuelle du loyer (IRL) sur 5 ans ?"
+    answer: "Un loyer charges comprises de 900 €/mois révisé à +2,5 % par an atteint 993,43 €/mois en année 5, pour un total cumulé de 56 768,35 € sur cinq ans. L'onglet Révision 5 Ans & CSV vous permet d'anticiper cette dérive."
+  - question: "Comment savoir s'il vaut mieux continuer à louer ou acheter ?"
+    answer: "Comparez vos 56 768 € de loyers sur 5 ans face aux frais de notaire, intérêts d'emprunt et taxe foncière grâce à notre Calculateur Louer vs Acheter avant de prendre votre décision."
 ---
 
-Avant de constituer un dossier locatif ou de signer un bail, connaître le loyer maximal compatible avec vos revenus évite deux écueils : subir des refus d'agences pour solvabilité insuffisante, ou vous engager dans un logement qui étouffe votre épargne.
+Avant de déposer un dossier locatif ou de signer un bail, vérifier votre **taux d'effort réel après impôt** évite deux erreurs coûteuses : essuyer des refus d'assurance loyers impayés (GLI) faute de revenu suffisant, ou signer un loyer hors charges qui étouffe votre épargne une fois ajoutées les charges et mensualités de crédit.
 
-Notre **calculateur de loyer** traduit votre revenu **annuel ou mensuel** en trois repères immédiats : le **Loyer Recommandé (30 %)**, le **Loyer Maximum (règle du 40× annuel)** et la ventilation complète **50/30/20** (Besoins, Envies, Épargne), utilisable en euros (`€`), francs suisses (`CHF`) ou dollars canadiens (`CAD`).
+Notre **Calculateur de Loyer 2026** convertit en direct **salaire brut et net**, confronte **cinq seuils locatifs** (`25 %` net prudent, `30 %` net équilibré, `3×` net GLI, `40×` brut et **plafond ajusté aux crédits**), affiche un **graphique anneau 50/30/20 sur revenu net**, évalue votre **trésorerie d'entrée** (dépôt de garantie + frais) et projette la **révision annuelle IRL sur 5 ans** avec export CSV.
 
-## Formules de Capacité Locative et Budget 50/30/20
+## Formules de capacité locative, GLI 3× net et 50/30/20
 
-À partir d'un revenu annuel $R_a$ (ou directement d'un revenu mensuel $R_m = R_a / 12$), le calculateur applique ces relations exactes :
+À partir du revenu brut mensuel $R_b$, du taux de prélèvement $\tau$, du revenu net $R_n = R_b(1 - \tau)$, des crédits mensuels $D$ et des charges $C$ :
 
-$$L_{30} = 0{,}30 \times R_m \qquad L_{40\times} = \frac{R_a}{40} = \frac{12 \times R_m}{40} = 0{,}30 \times R_m$$
+```text
+Loyer recommandé (30 % net) :    L_30n = 0,30 × R_n          Loyer HC = L_30n - C
+Plafond GLI / Bailleur (3× net): L_3x  = R_n / 3 ≈ 33,33 % × R_n
+Critère 40× brut annuel :        L_40x = (12 × R_b) / 40 = 0,30 × R_b
+Plafond ajusté crédits (DTI) :   L_dti = min(0,36 × R_b - D,  0,40 × R_n - D)
+Budget 50/30/20 (sur net) :      Besoins 50 % | Envies 30 % | Épargne 20 %
+```
 
-* **$R_a$ et $R_m$** : revenu annuel et équivalent mensuel (`€`, `CHF` ou `CAD`).
-* **$L_{30}$** : loyer recommandé au seuil de référence des **30 %**.
-* **$L_{40\times}$** : plafond exigé sur les marchés imposant un revenu annuel égal à **40 fois** le loyer mensuel — algébriquement identique à 30 % du revenu mensuel.
-* **$T_{\text{effort}} = (L_{\text{CC}} / R_m) \times 100$** : taux d'effort réel, rapportant le loyer **charges comprises** ($L_{\text{CC}}$) au revenu mensuel.
+Pour déterminer précisément votre salaire net mensuel, appuyez-vous sur notre [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire), notre [Calculatrice d'Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu) et notre [Calculateur de Budget](/fr/calculatrices/calculateur-budget).
 
-### Articulation avec le 50/30/20 et les Normes Francophones
+## Cas pratique vérifié : 2 700 € net/mois (42 000 € brut/an) en France
 
-Pour replacer le logement dans l'équilibre financier global, l'outil ventile le revenu mensuel en trois enveloppes :
+Prenons un salarié disposant de **2 700 € net/mois** (`3 500 €` brut/mois avec `22,86 %` de cotisations et prélèvement à la source), sans crédit en cours, visant un appartement à **750 € hors charges** + **150 € de charges et énergie** (`900 €` tout compris), dépôt de garantie `1` mois HC (`750 €`), frais `650 €` et révision IRL de `2,5 %/an` :
 
-$$B_{\text{besoins}} = 0{,}50 \times R_m \qquad B_{\text{envies}} = 0{,}30 \times R_m \qquad B_{\text{épargne}} = 0{,}20 \times R_m$$
+1. **Comparaison des seuils :**
+   - **Loyer recommandé (`30 %` net) :** **`810 €` CC** (`660 €` HC + `150 €` charges).
+   - **Plafond GLI (`3×` net) :** **`900 €` CC** (`750 €` HC) — le logement à `900 €` CC **passe exactement** le contrôle GLI (`33,3 %` du net).
+   - **Plafond `40×` brut :** `1 050 €` (soit `38,9 %` du net, trop élevé en pratique).
+2. **Budget 50/30/20 sur 2 700 € net :**
+   - **Besoins (`50 %`) :** `1 350 €` (il reste `450 €` après `900 €` logement pour alimentation, transport et assurances).
+   - **Envies (`30 %`) :** `810 €` · **Épargne (`20 %`) :** `540 €/mois` (`6 480 €/an`).
+3. **Trésorerie d'entrée & Projection IRL 5 ans (`2,5 %`) :**
+   - **À prévoir avant remise des clés :** `900 €` 1er mois + `750 €` dépôt + `650 €` frais = **`2 300 €`**.
+   - **Année 5 :** Le logement grimpe à **`993,43 €/mois`** pour **`56 768,35 €`** versés en 5 ans.
 
-Dans les pays francophones, distinguez bien **revenu brut** et **revenu net** : la norme nord-américaine des **30 %** (reprise par la SCHL au Canada et le seuil 40×) porte sur le brut, alors que les bailleurs français et belges retiennent la **règle des 3× le loyer charges comprises en net** ($L_{\max,\text{GLI}} = R_{\text{net}} / 3 \approx 33{,}33\,\%$). De même, le budget **50/30/20** reflète votre trésorerie réelle uniquement lorsqu'il repose sur le **net après impôt**.
+## Grille de référence selon le revenu net mensuel (`€`, `CHF` ou `CAD`)
 
-## Exemple Chiffré Pas à Pas : 42 000 € Brut/An (Soit 2 700 € Net/Mois)
+| Revenu Net / Mois | Prudent (25 %) | Recommandé (30 %) | Plafond GLI (1/3) | Besoins (50 %) | Envies (30 %) | Épargne (20 %) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **1 800 €** | 450 € | **540 €** | 600 € | 900 € | 540 € | 360 € |
+| **2 700 €** | 675 € | **810 €** | 900 € | 1 350 € | 810 € | 540 € |
+| **3 500 €** | 875 € | **1 050 €** | 1 167 € | 1 750 € | 1 050 € | 700 € |
+| **4 500 €** | 1 125 € | **1 350 €** | 1 500 € | 2 250 € | 1 350 € | 900 € |
+| **6 000 €** | 1 500 € | **1 800 €** | 2 000 € | 3 000 € | 1 800 € | 1 200 € |
 
-Considérons un salarié percevant **42 000 € brut par an** en France, soit **3 500 € brut/mois** et environ **2 700 € net mensuel** après cotisations sociales et prélèvement à la source.
+## Quatre réflexes pour sécuriser votre dossier locatif
 
-1. **Calcul sur le revenu brut (critère 30 % / 40×)** :
-   * Revenu mensuel brut : $42\,000 / 12 = 3\,500{,}00\,\text{€}$.
-   * Loyer à 30 % brut : $0{,}30 \times 3\,500 = \mathbf{1\,050{,}00\,\text{€}}$ (égal à $42\,000 / 40$).
-2. **Contrôle de solvabilité sur le net disponible (2 700 €/mois)** :
-   * Un loyer de **1 050 €** pèserait en réalité $1\,050 / 2\,700 = \mathbf{38{,}89\,\%}$ du net, au-dessus du plafond d'assurance loyers impayés ($2\,700 / 3 = \mathbf{900{,}00\,\text{€}}$ charges comprises).
-   * Sur une poche « Besoins » de 50 % du net (**1 350 €**), il ne resterait que **300 €** pour l'alimentation, l'énergie, le transport et les assurances.
-3. **Budget équilibré en saisissant le net mensuel (2 700 €)** :
-   * **Loyer recommandé (30 % net)** : $0{,}30 \times 2\,700 = \mathbf{810{,}00\,\text{€}}$ charges comprises.
-   * **Besoins essentiels (50 %)** : **1 350 €**, dégageant **540 €** après loyer pour les dépenses courantes.
-   * **Envies (30 %)** : **810 €** pour les loisirs et sorties.
-   * **Épargne et dettes (20 %)** : **540 €/mois**, soit **6 480 €/an**.
+- **Distinguez toujours loyer HC et coût logement complet :** Intégrez eau, chauffage, électricité, internet et assurance habitation avant de valider le taux d'effort.
+- **Mesurez votre endettement global :** Si vous remboursez un prêt auto ou étudiant, vérifiez votre marge sur notre [Calculateur de Ratio d'Endettement](/fr/calculatrices/calculateur-ratio-endettement).
+- **Placez votre épargne de précaution sur un support rémunéré :** Simulez votre réserve d'entrée sur notre [Calculatrice de Compte d'Épargne à Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement).
+- **Arbitrez location vs achat :** Testez la rentabilité d'un achat immobilier avec notre [Calculateur Louer vs Acheter](/fr/calculatrices/calculateur-louer-vs-acheter) et notre [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire).
 
-## Grille Comparative Selon le Revenu Net Mensuel
+## Calculatrices financières complémentaires
 
-Ce tableau situe votre loyer cible et vos enveloppes mensuelles (valable en `€`, `CHF` ou `CAD`) :
-
-| Revenu Net/Mois | Revenu Annuel | Loyer Prudent (25 %) | Recommandé (30 %) | Plafond 1/3 | Besoins (50 %) | Épargne (20 %) |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1 800 €** | 21 600 € | 450 € | 540 € | 600 € | 900 € | 360 € |
-| **2 400 €** | 28 800 € | 600 € | 720 € | 800 € | 1 200 € | 480 € |
-| **3 000 €** | 36 000 € | 750 € | 900 € | 1 000 € | 1 500 € | 600 € |
-| **4 000 €** | 48 000 € | 1 000 € | 1 200 € | 1 333 € | 2 000 € | 800 € |
-| **5 000 €** | 60 000 € | 1 250 € | 1 500 € | 1 667 € | 2 500 € | 1 000 € |
-| **6 500 €** | 78 000 € | 1 625 € | 1 950 € | 2 167 € | 3 250 € | 1 300 € |
-
-Un foyer à **4 000 € nets** vise idéalement **1 200 €** charges comprises (plafond bailleur autour de **1 333 €**) tout en préservant **800 €** d'épargne mensuelle.
-
-## Pièges Fréquents et Repères Régionaux Avant de Signer
-
-* **Confondre loyer hors charges (HC) et charges comprises (CC)** : Un loyer nu de 850 € peut atteindre **1 020 € à 1 080 €** une fois intégrés charges de copropriété, chauffage, électricité, internet et assurance habitation. Évaluez toujours votre taux d'effort sur le coût logement complet.
-* **Oublier les crédits en cours** : Une mensualité auto ou étudiante de **250 €/mois** réduit d'autant la marge des 50 % dédiés aux besoins ; visez alors un loyer proche de **25 %** du net afin de préserver vos 20 % d'épargne.
-* **Négliger la trésorerie d'entrée et la révision annuelle** : Prévoyez le premier loyer, le déménagement, les honoraires d'agence (plafonnés en France) et le dépôt de garantie (1 mois HC en location vide et 2 mois en meublé en France ; jusqu'à 2 mois en Belgique et 3 mois en Suisse ; interdit au Québec). Anticipez enfin l'indexation annuelle (IRL en France, indice santé en Belgique, taux hypothécaire de référence en Suisse).
-* **Compter sur des revenus variables** : Primes exceptionnelles et heures supplémentaires ponctuelles étant rarement retenues par les assureurs loyers impayés, dimensionnez votre bail sur votre fixe régulier et gardez les aides (APL, allocations régionales) comme marge de sécurité.
+- **Logement et Immobilier :** [Calculateur Louer vs Acheter](/fr/calculatrices/calculateur-louer-vs-acheter) · [Calculateur d'Abordabilité Maison](/fr/calculatrices/calculateur-abordabilite-maison) · [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire) · [Calculateur d'Apport Initial](/fr/calculatrices/calculateur-apport-initial) · [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement)
+- **Salaire, Impôts et Budget :** [Calculateur de Budget](/fr/calculatrices/calculateur-budget) · [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire) · [Salaire Bihebdomadaire](/fr/calculatrices/calculatrice-de-salaire-bihebdomadaire) · [Salaire Horaire en Annuel](/fr/calculatrices/calculatrice-de-salaire-horaire-en-annuel) · [Calculatrice d'Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu)
+- **Endettement et Crédits :** [Calculateur de Ratio d'Endettement](/fr/calculatrices/calculateur-ratio-endettement) · [Consolidation de Dettes](/fr/calculatrices/calculateur-de-consolidation-de-dettes) · [Paiement Minimum Carte de Crédit](/fr/calculatrices/calculatrice-de-paiement-minimum-carte-de-credit) · [Calculatrice Prêt Auto](/fr/calculatrices/calculatrice-pret-auto) · [Calculatrice Prêt Étudiant](/fr/calculatrices/calculatrice-pret-etudiant)
+- **Épargne et Investissement :** [Compte Épargne Haut Rendement (HYSA)](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement) · [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne) · [Calculatrice d'Intérêts](/fr/calculatrices/calculatrice-interets) · [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation) · [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement)

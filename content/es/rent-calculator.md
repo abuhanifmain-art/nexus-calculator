@@ -1,81 +1,82 @@
 ---
 title: "Calculadora de Alquiler"
-metaTitle: "Calculadora de Alquiler | ¿Cuánto Alquiler Puedo Pagar?"
-description: "Calcula cuánto alquiler puedes pagar según tu salario bruto o neto aplicando la regla del 30 %, el criterio de 40 veces el ingreso anual y el presupuesto 50/30/20."
-metaDescription: "Calcula cuánto alquiler puedes pagar según tu sueldo mensual o anual con la regla del 30 %, el filtro de solvencia 40× y el presupuesto 50/30/20."
-metaKeywords: "calculadora de alquiler, cuánto alquiler puedo pagar, regla del 30 por ciento, presupuesto de vivienda, tasa de esfuerzo alquiler, regla 50 30 20, asequibilidad de renta, solvencia inquilino"
+metaTitle: "Calculadora de Alquiler 2026 — ¿Cuánto Puedo Pagar?"
+description: "Calcula cuánto alquiler puedes pagar sobre tu salario neto o bruto con la regla del 30 %, filtro 40× y 3× neto, límite por deudas DTI, fianza y presupuesto 50/30/20."
+metaDescription: "Calculadora de alquiler 2026: analiza regla del 30 % neto, filtro 40× y 3× solvencia, gastos de suministros, fianza inicial, presupuesto 50/30/20 y subidas IPC."
+metaKeywords: "calculadora de alquiler 2026, cuánto alquiler puedo pagar, regla del 30 por ciento neto, tasa de esfuerzo alquiler, presupuesto 50 30 20, fianza alquiler"
 faqs:
   - question: "¿La regla del 30 % del alquiler se calcula sobre el salario bruto o sobre el salario neto?"
-    answer: "Históricamente la regla del 30 % se formula sobre el salario bruto mensual y es el filtro rápido que usan muchas agencias inmobiliarias. Sin embargo, para proteger tu liquidez real conviene calcular también tu tasa de esfuerzo sobre el salario neto —después de IRPF, impuestos sobre la renta y cotizaciones sociales—, procurando que la renta más suministros no rebase el 30 % o 35 % de lo que efectivamente ingresa en tu cuenta."
-  - question: "¿Qué significa la regla de las 40 veces el ingreso anual que exigen muchos propietarios?"
-    answer: "En mercados de alquiler muy competitivos los arrendadores suelen exigir que el salario anual bruto del inquilino sea al menos 40 veces la renta mensual. Matemáticamente, dividir el ingreso anual entre 40 equivale exactamente al 30 % del salario bruto mensual (12 dividido entre 40 es 0,30), de modo que ambos criterios arrojan el mismo techo de aprobación."
-  - question: "¿Debe incluirse el gasto de suministros, comunidad y seguro dentro del 30 % destinado a vivienda?"
-    answer: "En una planificación financiera prudente, sí. El alquiler base anunciado en un portal rara vez refleja el costo habitacional completo: electricidad, gas, agua, fibra óptica, gastos de comunidad, garaje y seguro del hogar pueden añadir entre un 12 % y un 25 % extra cada mes, por lo que conviene sumarlos antes de firmar el contrato."
-  - question: "¿Cómo ajustar el presupuesto de alquiler si ya tengo deudas activas o préstamos con TAE elevada?"
-    answer: "Si pagas cuotas fijas por préstamos personales, financiación de automóvil o tarjetas de crédito con TAE elevada, reduce tu techo de vivienda al 20 %–25 % de tus ingresos. La suma de alquiler más todas las cuotas mensuales de deuda no debería superar el 35 %–40 % de tu ingreso mensual para no comprometer tu capacidad de ahorro ni tu fondo de emergencia."
-  - question: "¿Qué costos iniciales debo tener ahorrados antes de firmar un contrato de arrendamiento?"
-    answer: "Además del primer mes de renta por adelantado, conviene contar con un colchón líquido equivalente a entre tres y cuatro mensualidades de alquiler. Esa reserva cubre la fianza legal, garantías adicionales o seguro de impago, mudanza, alta de suministros y equipamiento básico sin recurrir a deuda costosa."
+    answer: "El filtro clásico estadounidense (30 % bruto o 40× anual) usa salario bruto, pero en España y Latinoamérica los impuestos y cotizaciones reducen el líquido real entre un 18 % y un 35 %. Nuestra calculadora convierte automáticamente entre bruto y neto y aplica la regla del 30 % y el presupuesto 50/30/20 sobre tu ingreso neto disponible."
+  - question: "¿Qué diferencia existe entre la regla 40× anual y la regla europea de 3 veces el salario neto?"
+    answer: "La regla 40× anual bruto equivale matemáticamente al 30 % del sueldo bruto mensual (12 / 40 = 0,30). En cambio, las aseguradoras de impago en España suelen exigir que el alquiler total no supere un tercio (33,3 %) del salario neto mensual, un filtro mucho más realista tras el IRPF."
+  - question: "¿Debe incluirse el gasto de suministros, comunidad y seguro dentro del presupuesto de alquiler?"
+    answer: "Sí. Electricidad, gas, agua, fibra óptica, comunidad y seguro del hogar suman fácilmente entre 150 € y 250 € al mes sobre la renta anunciada. La calculadora separa renta base y gastos para que conozcas el desembolso habitacional completo y tu tasa de esfuerzo real."
+  - question: "¿Cómo reducen las deudas activas (coche, préstamos o tarjetas) mi alquiler máximo?"
+    answer: "Las entidades y asesores vigilan el endeudamiento total (DTI): la suma de alquiler total más cuotas mensuales de deuda no debería superar el 36 % del bruto ni el 40 % del neto. Nuestra tarjeta de Techo Seguro con Deudas descuenta automáticamente tus cuotas mensuales."
+  - question: "¿Cuánto dinero en efectivo necesito ahorrado antes de firmar un contrato de alquiler?"
+    answer: "Entre 3 y 4 mensualidades de renta base. Por ejemplo, en un piso de 850 €/mes con 200 € de gastos, 2 meses de fianza/garantía (1.700 €) y 600 € de mudanza, necesitarás 3.350 € líquidos antes de recibir las llaves."
+  - question: "¿Cómo funciona el reparto si comparto piso con pareja o compañeros?"
+    answer: "Selecciona 2, 3 o 4 ocupantes en el selector Ocupantes / Reparto para dividir al instante renta base, suministros, fianza inicial y coste acumulado a 5 años, manteniendo tu prueba de solvencia individual exacta."
+  - question: "¿Cómo afecta la actualización anual del alquiler (IPC / IRAV) a mi presupuesto en 5 años?"
+    answer: "Un gasto total de 1.050 €/mes que sube un 3 % anual alcanza los 1.181,78 €/mes en el Año 5 (66.895,11 € acumulados en cinco años). Revisa la pestaña Subida 5 Años y CSV para comprobar si tu margen salarial absorbe futuras revisiones."
+  - question: "¿Cuándo conviene comparar seguir alquilando frente a comprar vivienda con hipoteca?"
+    answer: "Si proyectas permanecer más de 5 a 7 años en la misma ciudad y ya cuentas con el 20 %–30 % ahorrado para entrada y gastos de compraventa, contrasta ambos escenarios en nuestra Calculadora de Alquilar vs. Comprar."
 ---
 
-Elegir vivienda sin calcular tu techo real de pago suele desembocar en **sobrecarga habitacional**: cubres la renta mensual, pero sacrificas el fondo de emergencia, la inversión a largo plazo y el margen frente a imprevistos médicos o laborales.
+Elegir vivienda guiándose únicamente por el salario bruto conduce con frecuencia a **sobrecarga habitacional**: cumples el filtro mínimo de la agencia, pero tras pagar IRPF, suministros y cuotas mensuales de préstamos te quedas sin capacidad de ahorro.
 
-Esta **Calculadora de Alquiler** convierte tu salario mensual o anual —en `EUR €`, `USD $` o tu divisa local— en tres referencias inmediatas: el **alquiler recomendado** mediante la regla del 30 %, el **techo de solvencia** exigido bajo el criterio de las 40 veces el ingreso anual y un **desglose del presupuesto 50/30/20** para equilibrar necesidades, estilo de vida y ahorro.
+Esta **Calculadora de Alquiler 2026** convierte entre **sueldo bruto y neto real**, compara **cinco umbrales de asequibilidad simultáneos**, resta **suministros y deudas mensuales (DTI)**, evalúa cualquier piso anunciado frente a los filtros **40× bruto y 3× neto (seguro de impago)**, muestra un **gráfico circular 50/30/20 sobre neto**, calcula la **liquidez inicial de entrada (fianza + mudanza)** y proyecta **subidas anuales por IPC/IRAV** con descarga CSV.
 
-## Fórmulas de Asequibilidad de Vivienda y Presupuesto 50/30/20
+## Fórmulas de asequibilidad neta, DTI y presupuesto 50/30/20
 
-Estimar cuánto puedes destinar a renta combina los filtros de solvencia exigidos por propietarios y aseguradoras con indicadores de liquidez personal que protegen tu flujo de caja.
+A partir del ingreso bruto mensual $I_b$, retención fiscal efectiva $\tau$, sueldo neto $I_n = I_b(1 - \tau)$, cuotas de deuda $D$ y suministros/comunidad $S$:
 
-### 1. Ingreso Mensual, Regla del 30 % y Criterio de Solvencia 40×
+```text
+Alquiler Recomendado (30 % Neto):  R_30n  = 0,30 × I_n       Renta Base = R_30n - S
+Filtro Seguro Impago (3× Neto):    R_3x   = I_n / 3 ≈ 0,3333 × I_n
+Techo 40× Anual / 30 % Bruto:      R_40x  = (12 × I_b) / 40 = 0,30 × I_b
+Techo Seguro con Deudas (DTI):     R_dti  = min(0,36 × I_b - D,  0,40 × I_n - D)
+Presupuesto 50/30/20 (sobre neto): Necesidades 50 % | Deseos 30 % | Ahorro 20 %
+```
 
-A partir del salario anual bruto ($I_a$) o mensual bruto ($I_m$), la calculadora determina el alquiler de referencia ($R_{30}$) y el límite de aprobación ($R_{40\times}$):
+Para afinar primero tu sueldo líquido tras retenciones, utiliza nuestra [Calculadora de Salario](/es/calculadoras/calculadora-de-salario), [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos) y [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto).
 
-$$I_m = \frac{I_a}{12}, \qquad R_{30} = 0{,}30 \cdot I_m, \qquad R_{40\times} = \frac{I_a}{40} = \frac{12 \cdot I_m}{40} = 0{,}30 \cdot I_m$$
+## Ejemplo verificado paso a paso: 42.000 € brutos/año (2.730 € netos/mes)
 
-Esta identidad revela una equivalencia práctica: exigir un ingreso anual igual a 40 veces la renta mensual coincide exactamente con el 30 % del sueldo bruto mensual. Otros arrendadores aplican el criterio de **3 veces el salario mensual** ($I_m / 3 = 33{,}33\,\%$), mientras que las aseguradoras de impago en España y Latinoamérica suelen limitar la renta al `30 %–35 %` del ingreso neto demostrable.
+Supongamos un salario bruto anual de **42.000 €** (`3.500 €/mes` brutos), retención combinada del **22 %** (`2.730,00 €/mes` líquidos), sin deudas activas, **200 €/mes** de suministros y comunidad, y un piso anunciado por **850 €/mes** de renta base (`2` meses de fianza/garantía, `600 €` de mudanza, subida anual del `3 %`):
 
-### 2. Costo Habitacional Total, Tasa de Esfuerzo Neta y Marco 50/30/20
+1. **Umbrales de asequibilidad:**
+   - **Recomendado (`30 %` Neto):** **`819 €` totales/mes** (`619 €` renta base + `200 €` suministros).
+   - **Límite Seguro de Impago (`3×` Neto / `33,3 %`):** **`910,00 €` totales/mes** (`710 €` renta base).
+   - **Filtro `40×` Bruto (`30 %` Bruto):** **`1.050 €`/mes**.
+2. **Test de esfuerzo del piso de 850 € + 200 € suministros (`1.050 €` totales):**
+   - Absorbe el **`38,46 %`** de tu ingreso neto (superando tanto el `30 %` neto como el `3×` neto). Conviene negociar renta, compartir gastos o ajustar el bloque de ocio.
+3. **Presupuesto 50/30/20 real sobre 2.730 € netos:**
+   - **Necesidades (`50 %`):** `1.365 €` · **Deseos (`30 %`):** `819 €` · **Ahorro (`20 %`):** `546 €/mes`.
+4. **Liquidez inicial y coste a 5 años (`3 %` IPC):**
+   - **Efectivo antes de firmar:** `1.050 €` primer mes + `1.700 €` fianza (`2×`) + `600 €` mudanza = **`3.350 €`**.
+   - **Proyección a 5 años:** En el Año 5 el gasto mensual sube a **`1.181,78 €/mes`** (**`66.895,11 €`** acumulados).
 
-Para comprobar si el contrato es sostenible tras impuestos y gastos fijos, suma suministros ($G_{\text{sum}}$) y comunidad o seguro ($G_{\text{com}}$) y evalúa el peso real sobre tu salario neto ($I_{\text{neto}}$):
+## Tabla orientativa por ingresos brutos y netos (`22 %` retención)
 
-$$R_{\text{real}} = R_{\text{base}} + G_{\text{sum}} + G_{\text{com}}, \qquad E_{\text{neto}} = \frac{R_{\text{real}}}{I_{\text{neto}}} \times 100\,\%$$
+| Ingreso Anual Bruto | Mensual Neto (`-22 %`) | Ideal 30 % Neto | Límite 3× Neto | Techo 40× Bruto | Necesidades (50 %) | Ahorro (20 %) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **24.000 €** | 1.560 € | **468 €** | 520 € | 600 € | 780 € | 312 € |
+| **36.000 €** | 2.340 € | **702 €** | 780 € | 900 € | 1.170 € | 468 € |
+| **42.000 €** | 2.730 € | **819 €** | 910 € | 1.050 € | 1.365 € | 546 € |
+| **60.000 €** | 3.900 € | **1.170 €** | 1.300 € | 1.500 € | 1.950 € | 780 € |
+| **84.000 €** | 5.460 € | **1.638 €** | 1.820 € | 2.100 € | 2.730 € | 1.092 € |
 
-$$\text{Necesidades} = 0{,}50 \cdot I_m, \qquad \text{Deseos} = 0{,}30 \cdot I_m, \qquad \text{Ahorro y Deuda} = 0{,}20 \cdot I_m$$
+## Cuatro claves prácticas antes de firmar tu contrato
 
-Donde:
+- **Separa renta anunciada y gasto total real:** Nunca evalúes un piso sin sumar luz, gas, agua, fibra y seguro del hogar.
+- **Controla tus cuotas financieras previas:** Verifica tu ratio completo con nuestra [Calculadora de Ratio Deuda-Ingreso](/es/calculadoras/calculadora-ratio-deuda-ingreso).
+- **Rentabiliza tu colchón de fianza y emergencia:** Mantén tu reserva inicial en liquidez remunerada calculada con nuestra [Calculadora de Cuenta de Alto Rendimiento (HYSA)](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento).
+- **Evalúa comprar vs. alquilar a medio plazo:** Compara tu proyección a 5 años con la [Calculadora de Alquilar vs. Comprar](/es/calculadoras/calculadora-alquilar-vs-comprar) y la [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas).
 
-* **$I_a$ e $I_m$**: Salario anual y mensual bruto antes de impuestos y cotizaciones.
-* **$I_{\text{neto}}$**: Sueldo líquido disponible en cuenta tras IRPF o impuesto sobre la renta y seguridad social.
-* **$R_{30}$ y $R_{40\times}$**: Alquiler recomendado por la regla del 30 % y límite de solvencia 40×.
-* **$R_{\text{base}}$ y $R_{\text{real}}$**: Renta contractual anunciada frente al desembolso real incluyendo suministros ($G_{\text{sum}}$) y comunidad o seguro ($G_{\text{com}}$).
-* **$E_{\text{neto}}$**: Tasa de esfuerzo habitacional efectiva sobre el ingreso neto mensual.
+## Calculadoras financieras relacionadas
 
-## Ejemplo Práctico Paso a Paso: Salario Bruto de 42.000 € al Año
-
-Supongamos un salario anual bruto de **$I_a = 42.000\text{ €}$** con retención combinada de impuestos y cotizaciones del `22 %`, sin deudas de consumo:
-
-1. **Ingreso mensual bruto:** `42.000 € / 12` arroja **`3.500,00 €`** brutos al mes.
-2. **Alquiler recomendado (regla 30 % y 40×):** `3.500 € × 0,30` —equivalente a `42.000 € / 40`— fija un techo bruto de **`1.050,00 €`** mensuales.
-3. **Distribución 50/30/20 sobre bruto:** `1.750,00 €` para necesidades (50 %), `1.050,00 €` para deseos (30 %) y `700,00 €` para ahorro (20 %).
-4. **Prueba de esfuerzo sobre ingreso neto:** descontando el `22 %`, el ingreso líquido baja a $3.500 \times 0{,}78 = \mathbf{2.730{,}00\text{ €}}$. Si pagas `1.050 €` de renta base más `140 €` de suministros (luz, agua, gas e internet) y `60 €` de comunidad y seguro, tu gasto habitacional sube a **`1.250,00 €`**.
-5. **Tasa de esfuerzo real:** `1.250 € / 2.730 €` supone un **`45,79 %`** del sueldo neto, dejando solo `1.480 €` para alimentación, transporte, salud y ahorro. En cambio, fijar el objetivo del `30 %` sobre neto (`2.730 × 0,30 = 819,00 €` todo incluido) sitúa la renta base prudente en **`619 €`** (o cerca de **`850 €`** base —`38,46 %` neto con gastos— en capitales tensionadas).
-
-## Tabla de Referencia de Alquiler y Presupuesto por Ingresos
-
-Cifras orientativas de la calculadora para cinco escalones salariales (válidas en `EUR €` o `USD $` manteniendo la misma divisa):
-
-| Ingreso Anual Bruto | Mensual Bruto | Alquiler 30 % / 40× | Techo 25 % | Necesidades (50 %) | Ahorro (20 %) |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **24.000 €** | 2.000 € | 600 € | 500 € | 1.000 € | 400 € |
-| **36.000 €** | 3.000 € | 900 € | 750 € | 1.500 € | 600 € |
-| **48.000 €** | 4.000 € | 1.200 € | 1.000 € | 2.000 € | 800 € |
-| **60.000 €** | 5.000 € | 1.500 € | 1.250 € | 2.500 € | 1.000 € |
-| **84.000 €** | 7.000 € | 2.100 € | 1.750 € | 3.500 € | 1.400 € |
-
-Con tipos marginales elevados o si ahorras para la entrada de una hipoteca, desplazarte hacia el **techo del 25 %** libera liquidez inmediata sin comprometer tus metas. Del mismo modo, compartir vivienda con pareja o compañeros permite sumar los ingresos brutos del hogar y reducir drásticamente la tasa de esfuerzo individual en áreas metropolitanas de alto costo.
-
-## Errores Frecuentes al Presupuestar tu Alquiler
-
-* **Confundir techo de aprobación con presupuesto ideal:** superar la regla 40× del casero acredita solvencia bruta mínima, pero no garantiza ahorro mensual neto ni resiliencia ante imprevistos.
-* **Subestimar gastos accesorios y de entrada:** además de suministros y comunidad, firmar exige fianza, garantías y mudanza; financiarlo con tarjetas a una TAE superior al 18 % encarece severamente el primer año.
-* **Ignorar deudas activas en el bloque de necesidades:** préstamos personales, vehículo o estudios compiten con la vivienda dentro del 50 % esencial; si absorben un 12 % del ingreso, recorta la renta objetivo en igual proporción para mantener el endeudamiento total por debajo del 35 %–40 %.
-* **Olvidar actualizaciones anuales por inflación:** muchos contratos revisan la renta cada año según el IPC o índices oficiales de referencia; dejar margen inicial absorbe futuras subidas sin forzar mudanzas.
+- **Vivienda e Hipotecas:** [Calculadora Alquilar vs. Comprar](/es/calculadoras/calculadora-alquilar-vs-comprar) · [Calculadora de Asequibilidad de Vivienda](/es/calculadoras/calculadora-asequibilidad-vivienda) · [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas) · [Calculadora de Pago Inicial](/es/calculadoras/calculadora-pago-inicial) · [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion)
+- **Salario, Impuestos y Presupuesto:** [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto) · [Calculadora de Salario](/es/calculadoras/calculadora-de-salario) · [Calculadora de Salario Quincenal](/es/calculadoras/calculadora-de-salario-quincenal) · [Calculadora de Salario por Hora](/es/calculadoras/calculadora-de-salario-por-hora-a-anual) · [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos)
+- **Deudas y Financiación:** [Calculadora Ratio Deuda-Ingreso](/es/calculadoras/calculadora-ratio-deuda-ingreso) · [Calculadora de Consolidación de Deuda](/es/calculadoras/calculadora-de-consolidacion-de-deuda) · [Pago Mínimo de Tarjeta](/es/calculadoras/calculadora-de-pago-minimo-de-tarjeta-de-credito) · [Calculadora Préstamo de Auto](/es/calculadoras/calculadora-prestamo-auto) · [Préstamos Estudiantiles](/es/calculadoras/calculadora-prestamos-estudiantiles)
+- **Ahorro e Inversión:** [Cuenta de Alto Rendimiento (HYSA)](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento) · [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros) · [Calculadora de Interés](/es/calculadoras/calculadora-de-interes) · [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion) · [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones)

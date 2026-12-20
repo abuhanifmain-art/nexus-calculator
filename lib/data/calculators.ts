@@ -1231,14 +1231,56 @@ const baseCalculators: CalculatorDef[] = [
     },
     title: "Rent Calculator",
     category: "Financial",
-    description: "Calculate how much rent you can afford based on your income. Our free rent affordability calculator uses the 30% rule.",
+    description: "Calculate how much rent you can afford after taxes and debts using the 30% net rule, 40x NYC & 3x EU landlord tests, after-tax 50/30/20 budget, and move-in cash estimator.",
     meta: {
-       title: "Rent Affordability Calculator | How Much Rent Can I Afford?",
-       description: "Free online rent calculator. Instantly figure out how much rent you can afford based on your annual or monthly salary.",
-       keywords: "rent calculator, rent affordability, how much rent can i afford, 30 percent rule, apartment budget, housing calculator",
-      lastUpdated: "2025-03-01"
+       title: "Rent Calculator 2026 — How Much Rent Can I Afford?",
+       description: "2026 Rent Affordability Calculator: check 30% net vs. 40x gross NYC rule, debt-adjusted DTI cap, utilities, move-in cash, 50/30/20 donut chart & 5-year hikes.",
+       keywords: "rent calculator 2026, how much rent can i afford, rent affordability calculator, 30 percent rule net pay, 40x rent rule nyc, 50 30 20 rent budget",
+      lastUpdated: "2026-12-20"
     },
-    fields: [],
+    translations: {
+      es: {
+        title: "Calculadora de Alquiler",
+        description: "Calcula cuánto alquiler puedes pagar sobre tu salario neto o bruto con la regla del 30 %, filtro 40× y 3× neto, límite por deudas DTI, fianza y presupuesto 50/30/20.",
+        meta: {
+          title: "Calculadora de Alquiler 2026 — ¿Cuánto Puedo Pagar?",
+          description: "Calculadora de alquiler 2026: analiza regla del 30 % neto, filtro 40× y 3× solvencia, gastos de suministros, fianza inicial, presupuesto 50/30/20 y subidas IPC.",
+          keywords: "calculadora de alquiler 2026, cuanto alquiler puedo pagar, regla del 30 por ciento neto, tasa de esfuerzo alquiler, presupuesto 50 30 20",
+        },
+      },
+      fr: {
+        title: "Calculateur de Loyer",
+        description: "Estimez votre loyer idéal charges comprises selon votre salaire net ou brut : règle 30 % net, critère 3× net GLI et 40× brut, crédits, dépôt et budget 50/30/20.",
+        meta: {
+          title: "Calculateur de Loyer 2026 — Budget 30 %, 3× & 40×",
+          description: "Calculateur de loyer 2026 : testez la règle des 30 % net, le plafond GLI 3× net, le critère 40× brut, les charges, le dépôt de garantie et la révision IRL.",
+          keywords: "calculateur de loyer 2026, budget logement net, regle 3 fois le loyer gli, taux d effort logement, budget 50 30 20",
+        },
+      },
+      de: {
+        title: "Mietrechner",
+        description: "Berechnen Sie Ihre tragbare Warmmiete und Kaltmiete nach der 30-%-Netto-Regel, DACH-Drittelregel, Kreditquote, Kaution (§ 551 BGB) und 50/30/20-Budget.",
+        meta: {
+          title: "Mietrechner 2026 – Warmmiete, 30-%-Regel & Budget",
+          description: "Mietrechner 2026: Prüfen Sie Warmmiete vs. Kaltmiete, 30-%-Netto-Regel, Drittelregel, laufende Kredite, Mietkaution, Indexmiete und 50/30/20-Budget.",
+          keywords: "mietrechner 2026, wie viel miete kann ich mir leisten, warmmiete berechnen, 30 prozent regel netto, drittelregel miete, 50 30 20 budget",
+        },
+      },
+    },
+    defaultValues: {
+      income: 60000,
+      effectiveTaxRate: 22,
+      monthlyDebts: 300,
+      monthlyUtilities: 180,
+      targetRent: 1350,
+    },
+    fields: [
+      { id: "income", label: "Annual Household Income", type: "currency", defaultValue: 60000, min: 0 },
+      { id: "effectiveTaxRate", label: "Effective Tax Rate (%)", type: "percent", defaultValue: 22, min: 0, max: 65, step: 1 },
+      { id: "monthlyDebts", label: "Monthly Debt Payments", type: "currency", defaultValue: 300, min: 0 },
+      { id: "monthlyUtilities", label: "Monthly Utilities & Fees", type: "currency", defaultValue: 180, min: 0 },
+      { id: "targetRent", label: "Asking Base Rent", type: "currency", defaultValue: 1350, min: 0 },
+    ],
     logicModule: "financial"
   },
   {
