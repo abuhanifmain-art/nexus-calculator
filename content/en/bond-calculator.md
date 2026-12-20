@@ -1,126 +1,104 @@
 ---
 title: "Bond Calculator"
-description: "Calculate bond prices, Current Yield, and Yield to Maturity (YTM). Understand the inverse relationship between market interest rates and bond valuations."
-metaTitle: "Bond Calculator | Calculate Price, Yield, and YTM"
-metaDescription: "Free online bond calculator. Instantly calculate Yield to Maturity (YTM), Current Yield, and bond pricing based on face value and coupon rates."
-metaKeywords: "bond calculator, yield to maturity calculator, calculate ytm, bond pricing, current yield, bond market, inverse interest rate relationship, treasury bonds"
+description: "Calculate fair bond Clean and Dirty prices, Yield to Maturity (YTM), Effective Annual Yield (EAY), Macaulay & Modified Duration, Convexity, Yield to Call (YTC), and Municipal Tax-Equivalent Yield."
+metaTitle: "Bond Calculator: Price, YTM, Duration & YTC (2026)"
+metaDescription: "Free 2026 bond calculator: compute fair Clean/Dirty price, YTM & EAY, Macaulay/Modified Duration, convexity, Callable YTC/YTW, and Muni TEY."
+metaKeywords: "bond calculator, yield to maturity calculator, bond price calculator, modified duration convexity, clean vs dirty price accrued interest, yield to call ytc, muni tax equivalent yield 2026"
 faqs:
-  - question: "What exactly is a bond?"
-    answer: "A bond is a formal loan made by an investor to a borrower (typically a corporation or a government). In exchange for the capital, the borrower promises to pay the investor a fixed amount of interest (the coupon) at regular intervals, and then return the original principal amount (the face value) in full on a specific future date (the maturity date)."
-  - question: "Why do bond prices fluctuate in the market?"
-    answer: "Once a bond is issued, it can be bought and sold on the open secondary market. Its price fluctuates based on prevailing economic interest rates. If the U.S. Federal Reserve raises interest rates, newly issued bonds will pay higher interest. Consequently, older bonds that pay lower interest instantly become less desirable, causing their market price to drop. Bond prices and interest rates share a strict inverse relationship."
-  - question: "What is the difference between Coupon Rate and Current Yield?"
-    answer: "The Coupon Rate is a fixed percentage of the bond's original Face Value that is paid out every year. It never changes. The Current Yield is a dynamic metric that calculates your return based on the bond's *current market price*. If you buy a bond at a massive discount (below its face value), your Current Yield will be significantly higher than the printed Coupon Rate."
-  - question: "What is Yield to Maturity (YTM)?"
-    answer: "Yield to Maturity (YTM) is the most important metric in bond investing. It is the estimated total annualized return you will receive if you buy a bond at its current market price and hold it all the way until it matures. It accounts for all remaining coupon payments plus the capital gain (or loss) you will experience when the bond pays out its final face value."
-  - question: "Are government bonds completely risk-free?"
-    answer: "U.S. Treasury bonds are considered 'risk-free' regarding default risk because the U.S. government can legally print money to pay its debts. However, they are NOT free from interest rate risk or inflation risk. If you buy a 30-year Treasury bond paying 2% and inflation skyrockets to 5%, your bond is generating a negative real return, effectively destroying your purchasing power."
+  - question: "What is the exact difference between Coupon Rate, Current Yield, and Yield to Maturity (YTM)?"
+    answer: "The Coupon Rate is fixed to Face Value (e.g., 5% of $1,000 = $50/year) and never changes. Current Yield divides that annual coupon by today's market price ($50 ÷ $925.61 = 5.402%), ignoring principal gain or loss at maturity. Yield to Maturity (YTM) is the bond's true annualized internal rate of return combining every remaining coupon plus the capital gain or loss from Clean Price to Par at maturity."
+  - question: "Why do bond prices fall when interest rates rise?"
+    answer: "An existing bond's dollar coupon is contractually locked in. When prevailing market yields climb above your bond's coupon rate, buyers demand a discount below Par so the capital gain at maturity offsets the lower coupon. For a 10-year 5% semi-annual bond, a +1.00% jump in yield from 5.0% to 6.0% pushes its fair price down from $1,000.00 to $925.61 (-7.44%)."
+  - question: "What is the difference between Clean Price and Dirty Price (Accrued Interest)?"
+    answer: "Bond quotes display the Clean Price (excluding interest accrued since the last coupon date). When you actually buy a bond between coupon dates, you pay the Dirty Settlement Price—Clean Price plus Accrued Interest owed to the seller for holding the bond during the partial period. You recover that accrued interest when the full next coupon pays out."
+  - question: "How do Modified Duration and Convexity measure interest-rate risk?"
+    answer: "Modified Duration estimates the percentage price drop for a +1.00% (+100 bps) rise in market yields—for example, a Modified Duration of 7.67 implies roughly a -7.67% move per +1% yield hike. Positive Convexity curves the price-yield line upward, so price gains when rates fall (+100 bps drop → +8.05%) exceed price losses when rates rise symmetrically (+100 bps hike → -7.30%)."
+  - question: "What is Yield to Call (YTC) and Yield to Worst (YTW) on a callable bond?"
+    answer: "A callable bond allows the issuer to redeem the bond early at a stated call price (often 100%–102% of Par) once rates drop. Yield to Call computes your annualized return assuming the issuer redeems on the earliest call date, and Yield to Worst (YTW = min(YTM, YTC)) tells you the lowest return you could receive without default—the headline metric institutional buyers rely on for premium callable bonds."
+  - question: "How do you convert a semi-annual Bond-Equivalent Yield (BEY) into an Effective Annual Yield (EAY)?"
+    answer: "U.S. Treasuries and corporate bonds quote nominal semi-annual YTM (2× the 6-month rate). To compare fairly against annual-pay European bonds (OATs, Bunds), compute EAY = (1 + YTM / 2)^2 − 1. A 6.000% semi-annual U.S. bond delivers an Effective Annual Yield of 6.090%."
+  - question: "How does Municipal Bond Tax-Equivalent Yield (TEY) work in 2026?"
+    answer: "Interest on qualified U.S. municipal bonds is generally exempt from federal income tax. Divide the tax-free muni yield by (1 − your marginal tax bracket) to compare against taxable Treasuries or corporate bonds: at a 32% federal bracket, a 4.16% tax-free municipal bond equals a 6.12% taxable corporate yield."
+  - question: "Why is a Zero-Coupon Bond's Macaulay Duration always equal to its maturity?"
+    answer: "Because a zero-coupon Treasury STRIP pays zero intermediate cash flows—100% of your return arrives at final maturity. With all present-value weight concentrated on the final payment date, a 10-year zero-coupon bond has an exact Macaulay Duration of 10.00 years, making it far more sensitive to rate swings than a 10-year coupon bond."
 ---
 
-## The Complete Guide to Bond Pricing and Yields
+## Fixed-Income Valuation: Pricing Bonds, Yields, Duration & Call Risk
 
-When most people think of investing, they immediately think of the stock market. However, the global bond market is massively larger and arguably far more critical to the functioning of the global economy. 
+Fixed-income securities—from U.S. Treasuries and tax-exempt municipal bonds to investment-grade corporate notes and European sovereign OATs or Bunds—are valued by discounting every contractual future cash flow back to today. Yet headline **coupon rates** rarely equal an investor's true return on the secondary market. Because market interest rates shift daily, bonds routinely trade at a **discount** (below Par), **at Par** (`100%`), or at a **premium** (above Par).
 
-While buying a stock represents taking an ownership stake in a company, buying a bond represents acting as a bank. You are lending your money to a corporation, a municipality, or a sovereign government. In return for your cash, the entity signs a legally binding contract promising to pay you a fixed, predictable stream of interest over a specific period of time, culminating in the return of your original capital.
+Our **Bond Calculator** solves fixed-income valuation bidirectionally (**Fair Clean Price ↔ Yield to Maturity**) while computing institutional risk metrics used on professional bond desks: **Effective Annual Yield (EAY)**, **Macaulay & Modified Duration**, **Effective Convexity**, **DV01**, **Clean vs. Dirty Accrued Interest**, **Callable Yield to Call (YTC) / Yield to Worst (YTW)**, and **After-Tax / Municipal Tax-Equivalent Yield (TEY)**.
 
-Because bonds offer predictable income and are mathematically senior to stocks in the event of a corporate bankruptcy, they are the bedrock of conservative portfolio management and wealth preservation. However, bond mathematics can be extraordinarily complex. Once a bond is issued, it is traded on the open market, and its price violently fluctuates every single day based on macroeconomic data, Federal Reserve policy, and corporate credit ratings.
+## Core Bond Valuation, Duration & Convexity Equations
 
-Our **Bond Calculator** is a precision financial tool designed to strip away the complexity of fixed-income investing. By inputting a bond's face value, coupon rate, and current market price, this tool will instantly calculate the critical metrics used by institutional traders: Current Yield and Yield to Maturity (YTM). 
+For a fixed-rate bond with Face Value `F`, annual coupon rate `c`, payment frequency `m` (`2` semi-annual in the U.S./Canada, `1` annual in Europe), years to maturity `T` (`N = T × m` periods), periodic coupon `C = F × c / m`, and periodic yield `r = YTM / m`:
 
-This comprehensive guide will explain the fundamental mechanics of debt instruments, break down the strict inverse relationship between bond prices and interest rates, and teach you how to evaluate default risk using corporate credit ratings.
+```text
+Clean Price (P)    = C × [ 1 − (1 + r)^(-N) ] / r  +  F / (1 + r)^N
+Effective Annual   = (1 + YTM / m)^m − 1
+Current Yield (CY) = (F × c) / P
+Macaulay Duration  = [ Σ (k / m) × PV(CF_k) ] / P
+Modified Duration  = Macaulay Duration / (1 + r)
+Dirty Price        = Clean Price + C × (Days_Since_Last_Coupon / Days_In_Period)
+Muni TEY           = Tax_Free_Yield / (1 − Marginal_Tax_Rate)
+```
 
----
+Notice the strict mathematical hierarchy between yields:
+- **Discount Bond (`P < F`):** `Coupon Rate < Current Yield < YTM`
+- **Par Bond (`P = F`):** `Coupon Rate = Current Yield = YTM`
+- **Premium Bond (`P > F`):** `Coupon Rate > Current Yield > YTM` (and if callable, check `YTC < YTM`!)
 
-## How to Use the Bond Calculator
+## Worked Examples: Fair Price, Deep-Discount YTM & Callable Muni YTW
 
-To accurately evaluate whether a bond is a lucrative investment or a financial trap, you must calculate its exact yield. Here are the core variables you need to input into the calculator:
+### Example 1: Fair Price & Duration of a 10-Year U.S. Corporate Bond
+Suppose a **$1,000 Par** corporate bond pays a **5.00% semi-annual coupon** (`C = $25.00`, `m = 2`, `N = 20`) and comparable market bonds yield **6.00% YTM** (`r = 3.00%` per half-year):
 
-### 1. Face Value (Par Value)
-This is the amount of money the bond issuer promises to pay you on the exact day the bond matures. For corporate and government bonds, the standard face value is almost universally **$1,000** per bond. 
+1. **PV of 20 Semi-Annual Coupons:** `$25.00 × [1 − (1.03)^(-20)] / 0.03 = $371.94`.
+2. **PV of $1,000 Par Redemption:** `$1,000 / (1.03)^20 = $553.68`.
+3. **Fair Clean Price:** **`$925.61`** (`92.56%` of Par — a `$74.39` discount).
+4. **Yield Metrics:** **Current Yield = `5.402%`**, **Nominal YTM (BEY) = `6.000%`**, **Effective Annual Yield (EAY) = `6.090%`**.
+5. **Rate Risk Metrics:** **Macaulay Duration = `7.89 years`**, **Modified Duration = `7.67`**, **Convexity = `71.8`**, and **DV01 = `$0.71`** per 1 basis point move.
 
-### 2. Coupon Rate
-This is the fixed annual interest rate the bond pays, expressed as a percentage of the Face Value. 
-*   If a bond has a $1,000 Face Value and a **5% Coupon Rate**, it will pay you exactly $50 every single year, regardless of what happens to the bond's market price. This dollar amount is locked in on the day the bond is issued.
+### Example 2: Solving Exact YTM on a Deep-Discount 5-Year Bond
+You buy a **$1,000 Par**, **5.00% semi-annual coupon** bond with **5 years** remaining (`N = 10`) for a Clean Price of **`$800.00`**:
 
-### 3. Current Market Price
-If you are buying a bond on the secondary market (not directly from the issuer on the day it is created), you will rarely pay exactly $1,000. 
-*   If the bond is highly desirable, it may trade at a **Premium** (e.g., $1,050).
-*   If the bond is undesirable, it may trade at a **Discount** (e.g., $920).
-Enter the exact price the bond is currently trading for.
+- **Current Yield:** `$50.00 / $800.00 = 6.250%`.
+- **Exact Yield to Maturity (YTM):** Solving `$25 × [1 − (1+r)^(-10)] / r + $1,000 / (1+r)^10 = $800` yields **`10.206%`** nominal BEY (`10.467%` EAY)—combining the `$250` total coupons plus the `$200` capital gain at maturity.
 
-### 4. Years to Maturity
-Enter the exact number of years remaining until the bond expires and the issuer is forced to pay back the Face Value. The longer the duration, the more sensitive the bond's price will be to interest rate changes.
+### Example 3: Callable Premium Municipal Bond (YTC, YTW & TEY)
+Consider a **10-year**, **5.00% tax-free municipal bond** trading at **`$1,068.00`**, callable at Par (`$1,000`) in **5 years**:
 
-### 5. Payment Frequency
-Enter how often the bond pays its coupon interest. The vast majority of U.S. corporate and Treasury bonds pay interest **semi-annually** (twice a year).
+- **YTM (if held 10 years):** **`4.162%`** (equals **`6.12%`** Taxable-Equivalent Yield in a `32%` federal bracket).
+- **Yield to Call (YTC at Year 5):** **`3.505%`**—because you lose the `$68` premium in 5 years instead of 10.
+- **Yield to Worst (YTW):** **`3.505%`** (`min(YTM, YTC)`), alerting you immediately to call risk before paying above Par.
 
----
+## Interest-Rate Sensitivity Table: 10-Year 5% Semi-Annual Bond ($1,000 Par)
 
-## The Inverse Relationship: Prices vs. Interest Rates
+See how positive **convexity** cushions losses during rate hikes and amplifies gains when rates drop relative to the `6.00%` baseline (`$925.61`):
 
-The single most confusing concept for new bond investors is the behavior of bond prices on the secondary market. You must memorize this unbreakable mathematical law: **When market interest rates go up, existing bond prices must go down. When interest rates go down, bond prices go up.**
+| Market YTM | Shock vs. 6.00% | Fair Clean Price | Price Change ($) | Price Change (%) | Current Yield |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **4.00%** | −200 bps | **$1,081.76** | +$156.14 | +16.87% | 4.622% |
+| **5.00%** | −100 bps | **$1,000.00** *(Par)* | +$74.39 | +8.04% | 5.000% |
+| **5.50%** | −50 bps | **$961.93** | +$36.32 | +3.92% | 5.198% |
+| **6.00%** | **0 bps (Base)** | **$925.61** | $0.00 | 0.00% | 5.402% |
+| **6.50%** | +50 bps | **$890.95** | −$34.67 | −3.75% | 5.612% |
+| **7.00%** | +100 bps | **$857.88** | −$67.74 | −7.32% | 5.828% |
+| **8.00%** | +200 bps | **$796.15** | −$129.47 | −13.99% | 6.280% |
 
-### Why Does This Happen?
-Imagine you buy a newly issued 10-year Treasury bond with a Face Value of $1,000 and a Coupon Rate of **3%**. It pays you $30 a year. 
+Notice the convexity bonus: a `-100 bps` yield drop produces a **`+8.04%`** gain (`+$74.39`), whereas an identical `+100 bps` hike causes only a **`−7.32%`** loss (`−$67.74`).
 
-One year later, inflation spikes. To combat inflation, the Federal Reserve raises interest rates. Because rates are higher, the U.S. Treasury issues a brand new batch of 10-year bonds, but this new batch pays a **5%** Coupon Rate ($50 a year).
+## Practical Fixed-Income Traps to Avoid in 2026
 
-You suddenly have a financial emergency and need to sell your 3% bond on the open market to raise cash. 
-You offer your bond to a buyer for $1,000. 
-The buyer will laugh at you. Why would they pay you $1,000 for a bond that only generates $30 a year when they can buy a brand new bond from the government for $1,000 that generates $50 a year?
+- **Always Check Clean vs. Dirty Settlement Cash:** Buying halfway through a semi-annual period (`91` days) adds `$12.50` per `$1,000` bond in accrued interest to your trade confirmation.
+- **Account for Call Provisions on Premium Bonds:** Never value a high-coupon bond trading at `$105–$112` on YTM alone; issuers call high-coupon debt as soon as refinancing rates fall, locking investors into the lower **YTW**.
+- **Compare Taxable Treasuries vs. Munis After Taxes:** U.S. Treasury interest is exempt from state and local income taxes, while qualified municipal interest is federally tax-free—always compare using **After-Tax YTM** and **Tax-Equivalent Yield (TEY)**.
+- **Match Duration to Your Time Horizon:** Holding a 20-year bond or zero-coupon STRIP for a 3-year cash goal exposes your principal to double-digit rate drawdowns; match bond maturity (or build a bond ladder) to when you actually need the cash.
 
-To convince the buyer to purchase your inferior 3% bond, you must drop the price. You must put your bond on sale at a **Discount**. You might have to drop the price to $850. At a price of $850, the math balances out for the buyer, making your 3% bond mathematically equivalent to the new 5% bond.
+## Related Fixed-Income & Investment Calculators
 
-This is interest rate risk. If you are forced to sell a bond before it matures in a rising interest rate environment, you will take a massive capital loss.
-
----
-
-## Understanding Bond Yields
-
-When evaluating a bond, you cannot simply look at the Coupon Rate. Because the bond's price constantly fluctuates, the actual return on your investment fluctuates as well. You must evaluate the Yield.
-
-### 1. Current Yield
-Current Yield calculates your return based on the *actual price you paid* for the bond, rather than its Face Value.
-*   **Formula:** Annual Coupon Payment ÷ Current Market Price
-*   **Example:** You buy a bond that pays $50 a year (a 5% coupon). However, because interest rates rose, you were able to buy the bond at a massive discount for only **$800**. 
-*   $50 ÷ $800 = **6.25% Current Yield**. 
-Even though the bond only has a 5% coupon, your actual cash-on-cash return is 6.25% because you bought it so cheaply.
-
-### 2. Yield to Maturity (YTM)
-YTM is the holy grail of bond metrics. It calculates your *total* annualized return if you hold the bond until the day it expires. It factors in all your coupon payments, plus the capital gain you will make when the bond matures.
-
-*   **Example Continued:** You bought that bond for $800. It has 5 years left until maturity. 
-Every year, you collect your $50 coupon payment. But in exactly 5 years, the bond matures. The corporation is legally required to pay you the full **$1,000 Face Value**. 
-You bought it for $800, and they just handed you $1,000. You just made a massive $200 capital gain on top of all your interest payments. 
-
-The YTM formula mathematically combines those interest payments and that $200 capital gain into a single, annualized percentage rate. This allows you to perfectly compare a discount bond against a premium bond to see which is the mathematically superior investment. Our calculator handles this highly complex algorithmic calculation instantly.
-
----
-
-## Default Risk: Treasuries vs. Junk Bonds
-
-When you buy a stock, you accept the risk that the company might not make a profit. When you buy a bond, you only accept one risk: **Default Risk**. Will the company go bankrupt and fail to pay you back?
-
-To help investors assess this risk, private credit rating agencies (like Standard & Poor's, Moody's, and Fitch) analyze the financial health of the borrower and assign the bond a letter grade.
-
-### 1. Investment Grade Bonds (AAA to BBB)
-These bonds are issued by extremely stable, cash-rich entities (like Microsoft, Johnson & Johnson, or the U.S. Government). 
-*   **The Pro:** The risk of them going bankrupt is incredibly close to zero. Your capital is extremely safe.
-*   **The Con:** Because they are so safe, they do not have to offer high interest rates to attract investors. Their yields are very low.
-
-### 2. High-Yield Bonds (Junk Bonds) (BB and below)
-These bonds are issued by struggling companies, highly leveraged startups, or nations with unstable governments.
-*   **The Con:** There is a very real, statistical probability that the company will go bankrupt before the bond matures. If they default, you could lose your entire investment.
-*   **The Pro:** To convince you to take on that terrifying risk, the company must offer a massive interest rate. While a Treasury bond might pay 4%, a junk bond might pay 9% or 11%. 
-
-**The Risk Premium:** The difference in yield between a risk-free U.S. Treasury bond and a corporate bond is called the "credit spread" or "risk premium." You must always ask yourself: Is the extra 3% in yield truly worth the risk of losing my entire principal if the company goes bankrupt?
-
----
-
-## Conclusion: The Bedrock of a Portfolio
-
-Bonds lack the exponential growth potential and the glamorous headlines of the stock market. However, they provide the ballast that keeps a portfolio from capsizing during an economic hurricane. 
-
-When the stock market crashes 30% in a single month, a properly constructed bond portfolio will continue to generate steady, predictable cash flow, preventing you from having to sell your stocks at absolute rock-bottom prices. 
-
-By utilizing our Bond Calculator, you transition from a passive saver to a sophisticated fixed-income investor. You can analyze precisely how interest rate fluctuations impact your wealth, calculate exact Yield to Maturity metrics to identify underpriced assets on the secondary market, and build a fortress of predictable income to secure your financial independence.
+- [Present Value Calculator](/en/calculators/present-value-calculator) — Discount lump sums and fixed cash-flow streams back to today's fair value.
+- [Future Value Calculator](/en/calculators/future-value-calculator) — Project reinvested fixed-income coupons and compounded lump sums over time.
+- [Investment Calculator](/en/calculators/investment-calculator) — Compare balanced stock-and-bond portfolios with inflation and recurring deposits.
+- [IRR Calculator](/en/calculators/irr-calculator) — Compute exact internal rate of return across irregular fixed-income or private debt cash flows.
+- [Dividend Reinvestment (DRIP) Calculator](/en/calculators/dividend-reinvestment-calculator) — Compare equity dividend compounding and tax drag against bond yields.

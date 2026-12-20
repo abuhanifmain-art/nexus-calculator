@@ -1,8 +1,8 @@
 ---
 title: "Calculateur d'Obligations : Rendement et Valorisation"
-metaTitle: "Calculateur d'Obligations : Prix et Rendement Actuariel"
-description: "Calculez la juste valeur d'une obligation à taux fixe, son taux de rendement actuariel à l'échéance, son rendement courant et ses flux de coupons annuels ou semestriels."
-metaDescription: "Estimez le prix d'une obligation, son taux de rendement actuariel et son rendement courant selon le nominal, le coupon, la fréquence et l'échéance."
+metaTitle: "Calculateur d'Obligations: Prix, TRA & Duration 2026"
+description: "Calculez la juste valeur pied de coupon, le prix dirty (coupon couru), le TRA et taux effectif, la duration modifiée, la convexité et le rendement au rappel (YTC)."
+metaDescription: "Calculez en 2026 le cours pied de coupon, TRA/effectif, duration modifiée, convexité, coupon couru, rendement au rappel (YTC) et rendement net."
 metaKeywords: "calculateur d'obligations, taux de rendement actuariel, prix d'une obligation, rendement à l'échéance, rendement courant, coupon obligataire, obligation OAT, sensibilité obligataire"
 faqs:
   - question: "Quelle est la différence entre taux de coupon, rendement courant et taux de rendement actuariel ?"
@@ -15,6 +15,12 @@ faqs:
     answer: "Sur les marchés obligataires francophones, le cours affiché est le prix pied de coupon (ou cours nu), exprimé en pourcentage de la valeur nominale. Si vous achetez le titre entre deux dates de détachement, vous réglez ce cours majoré du coupon couru, qui indemnise le vendeur au prorata des jours écoulés depuis le dernier paiement d'intérêts."
   - question: "Comment la fiscalité francophone impacte-t-elle le rendement net d'une obligation ?"
     answer: "Les coupons et gains de cession sont soumis à la fiscalité nationale hors enveloppes dédiées : Prélèvement Forfaitaire Unique de 30 % en France (sauf option au barème progressif), précompte mobilier de 30 % en Belgique, imposition au revenu ordinaire en Suisse pour les intérêts (les gains en capital privés étant généralement exonérés) et inclusion intégrale des intérêts au revenu imposable au Canada hors CELI et REER."
+  - question: "Comment la duration modifiée et la convexité mesurent-elles le risque de taux ?"
+    answer: "La duration modifiée indique la variation approximative du cours pour une hausse de +1 % des taux (ex. duration modifiée de 6,63 sur notre OAT 8 ans = baisse proche de −6,4 % à +100 pb). La convexité positive fait que le gain en cas de baisse des taux dépasse toujours la perte lors d'une hausse symétrique."
+  - question: "Qu'est-ce que le rendement au premier rappel (YTC) et le Yield to Worst (YTW) ?"
+    answer: "Pour une obligation assortie d'une clause de remboursement anticipé (callable), le YTC calcule le rendement actuariel en supposant un rappel dès la première date prévue. Le Yield to Worst (YTW) retient le minimum entre TRA et YTC : c'est l'indicateur prudent à privilégier dès qu'un titre rappelable cote au-dessus du pair."
+  - question: "Pourquoi la duration de Macaulay d'une obligation zéro-coupon égale-t-elle toujours sa maturité ?"
+    answer: "En l'absence de coupons intermédiaires, 100 % des flux sont encaissés au remboursement final. Le délai moyen pondéré des flux actualisés (duration de Macaulay) est donc strictement égal à la durée résiduelle (10,00 ans pour un zéro-coupon de 10 ans), maximisant la sensibilité aux taux."
 ---
 
 Les obligations à taux fixe constituent le socle de la gestion obligataire — des OAT françaises, OLO belges et emprunts de la Confédération suisse aux obligations du gouvernement du Canada et aux émissions d'entreprises. Savoir relier le **cours de marché** d'un titre à son **taux de rendement actuariel** (TRA) permet d'évaluer objectivement tout achat ou arbitrage sur le marché secondaire.
@@ -83,3 +89,11 @@ L'allongement de la maturité démultiplie la sensibilité : une hausse des taux
 * **Mesurer l'hypothèse de réinvestissement** : Le $TRA$ suppose l'absence de défaut et le réinvestissement de chaque coupon au même taux jusqu'à l'échéance ; seules les obligations zéro-coupon verrouillent un rendement indépendant des taux futurs.
 * **Harmoniser la fréquence entre marchés** : Un taux nominal semestriel de $6{,}00\,\%$ équivaut à un taux annuel effectif de $(1 + 0{,}03)^2 - 1 = \mathbf{6{,}09\,\%}$. Convertissez toujours en base annuelle équivalente avant de comparer une obligation canadienne à un titre européen.
 * **Surveiller les clauses de rappel et le risque de crédit** : Une obligation remboursable par anticipation à l'initiative de l'émetteur plafonne sa hausse en cas de détente des taux ; évaluez alors le **rendement au premier rappel** plutôt que le seul $TRA$ final.
+
+## Calculatrices d'Obligations et d'Investissement Associées
+
+- [Calculateur de Valeur Actuelle](/fr/calculatrices/calculateur-valeur-actuelle) — Actualisez vos flux de trésorerie futurs et remboursements au pair.
+- [Calculateur de Valeur Future](/fr/calculatrices/calculateur-valeur-future) — Projetez la capitalisation de vos coupons réinvestis sur 5 à 30 ans.
+- [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement) — Comparez portefeuilles obligataires et actions avec inflation.
+- [Calculatrice de TRI (IRR)](/fr/calculatrices/calculatrice-tri) — Calculez le taux de rentabilité interne exact de flux irréguliers.
+- [Calculatrice de Réinvestissement des Dividendes](/fr/calculatrices/calculatrice-de-reinvestissement-des-dividendes) — Comparez la capitalisation des dividendes (DRIP) aux coupons fixes.

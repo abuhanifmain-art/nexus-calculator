@@ -2664,14 +2664,49 @@ Failing to withdraw your RMD can result in severe tax penalties. While this calc
     },
     title: "Bond Calculator",
     category: "Financial",
-    description: "Calculate bond price, yield to maturity, and current yield for fixed-income securities.",
+    description: "Calculate fair bond Clean & Dirty prices, Yield to Maturity (YTM), Effective Annual Yield (EAY), Macaulay & Modified Duration, Convexity, Callable YTC/YTW, and Muni TEY.",
     meta: {
-      title: "Bond Calculator | Calculate Bond Price & Yield to Maturity",
-      description: "Free online bond calculator. Estimate the price, current yield, and yield to maturity (YTM) of a bond using its face value, coupon rate, and maturity date.",
-      keywords: "bond calculator, bond price calculator, yield to maturity, ytm calculator, current yield, fixed income calculator, coupon rate math",
-      lastUpdated: "2025-06-01"
+      title: "Bond Calculator: Price, YTM, Duration & YTC (2026)",
+      description: "Free 2026 bond calculator: compute fair Clean/Dirty price, YTM & EAY, Macaulay/Modified Duration, convexity, Callable YTC/YTW, and Muni TEY.",
+      keywords: "bond calculator, bond price calculator, yield to maturity, ytm calculator, modified duration convexity, callable ytc ytw, muni tax equivalent yield 2026",
+      lastUpdated: "2026-12-20"
     },
-    fields: [],
+    translations: {
+      es: {
+        title: "Calculadora de Bonos",
+        description: "Calcula el precio limpio y sucio, TIR al vencimiento (YTM), Duración Modificada, convexidad, cupón corrido, Yield to Call (YTC) y rentabilidad neta.",
+        meta: {
+          title: "Calculadora de Bonos: Precio, TIR (YTM) y YTC (2026)",
+          description: "Calcula en 2026 el precio limpio/sucio de un bono, TIR (YTM), Duración Modificada, convexidad, cupón corrido, bonos callable (YTC) y rentabilidad neta.",
+          keywords: "calculadora de bonos 2026, precio bono tir ytm, duracion modificada convexidad, cupon corrido ytc",
+        },
+      },
+      fr: {
+        title: "Calculateur d'Obligations",
+        description: "Calculez le cours pied de coupon, prix dirty (coupon couru), TRA/effectif, duration modifiée, convexité, rendement au rappel (YTC) et rendement net.",
+        meta: {
+          title: "Calculateur d'Obligations: Prix, TRA & Duration 2026",
+          description: "Calculez en 2026 le cours pied de coupon, TRA/effectif, duration modifiée, convexité, coupon couru, rendement au rappel (YTC) et rendement net.",
+          keywords: "calculateur obligations 2026, prix obligation tra, duration modifiee convexite, coupon couru ytc",
+        },
+      },
+      de: {
+        title: "Anleihenrechner",
+        description: "Berechnen Sie fairen Clean- und Dirty-Kurs (Stückzinsen), YTM & Effektivzins, Modified Duration, Konvexität, Yield to Call (YTC) und Nettorendite.",
+        meta: {
+          title: "Anleihenrechner: Kurs, YTM, Duration & Zinsen (2026)",
+          description: "Anleihenrechner 2026: Berechnen Sie fairen Clean/Dirty-Kurs, YTM, Modified Duration, Konvexität, Stückzinsen, Yield to Call (YTC) & Nettorendite.",
+          keywords: "anleihenrechner 2026, anleihekurs ytm berechnen, modified duration konvexitaet, stueckzinsen ytc",
+        },
+      },
+    },
+    fields: [
+      { id: "faceValue", label: "Face / Par Value", type: "currency", defaultValue: 1000, min: 1 },
+      { id: "couponRatePct", label: "Annual Coupon Rate (%)", type: "percent", defaultValue: 5, min: 0, max: 50, step: 0.125 },
+      { id: "yearsToMaturity", label: "Years to Maturity", type: "years", defaultValue: 10, min: 0.5, max: 100, step: 0.5 },
+      { id: "ytmInputPct", label: "Target Market YTM (%)", type: "percent", defaultValue: 6, min: -25, max: 150, step: 0.05 },
+      { id: "taxRatePct", label: "Investor Tax Rate (%)", type: "percent", defaultValue: 24, min: 0, max: 60, step: 0.5 }
+    ],
     logicModule: "financial",
     seoContent: `
 ## How to Use the Bond Calculator

@@ -1,8 +1,8 @@
 ---
 title: "Anleihenrechner"
-metaTitle: "Anleihenrechner: Kurs, laufende Rendite & YTM berechnen"
-description: "Ermitteln Sie fairen Anleihekurs, laufende Verzinsung und Rendite bis zur Fälligkeit (YTM) für Staatsanleihen, Unternehmensanleihen und internationale Bonds."
-metaDescription: "Berechnen Sie fairen Anleihekurs, laufende Verzinsung und Rendite bis zur Fälligkeit (YTM) für Bundesanleihen, Corporate Bonds und US-Treasuries."
+metaTitle: "Anleihenrechner: Kurs, YTM, Duration & Zinsen (2026)"
+description: "Ermitteln Sie fairen Clean- und Dirty-Kurs (Stückzinsen), YTM & Effektivzins, Modified Duration, Konvexität, Yield to Call (YTC) und Nettorendite."
+metaDescription: "Anleihenrechner 2026: Berechnen Sie fairen Clean/Dirty-Kurs, YTM, Modified Duration, Konvexität, Stückzinsen, Yield to Call (YTC) & Nettorendite."
 metaKeywords: "anleihenrechner, anleihekurs berechnen, rendite bis zur fälligkeit, ytm rechner, laufende rendite anleihe, bundesanleihe rendite, kupon und kurs, stückzinsen"
 faqs:
   - question: "Warum fallen Anleihekurse, wenn die Marktzinsen steigen?"
@@ -15,6 +15,12 @@ faqs:
     answer: "Ja. Deutsche Bundesanleihen, österreichische Staatsanleihen, Schweizer Obligationen und die meisten Euro-Unternehmensanleihen schütten ihre Zinsen standardmäßig einmal jährlich aus. US-Staatsanleihen (Treasuries) und US-Dollar-Unternehmensanleihen zahlen dagegen fast durchgängig halbjährlich, weshalb die Kuponfrequenz im Rechner korrekt gewählt werden muss."
   - question: "Welche Besonderheit gilt bei kündbaren Anleihen (Callable Bonds)?"
     answer: "Bei kündbaren Anleihen besitzt der Emittent das Recht, das Papier vor dem regulären Fälligkeitstermin zu einem festgelegten Kurs zurückzukaufen – meist genau dann, wenn die Marktzinsen gefallen sind. Prüfen Sie bei solchen Titeln neben der regulären YTM unbedingt die Rendite bis zum frühesten Kündigungstermin (Yield to Call), um keine böse Überraschung zu erleben."
+  - question: "Was sagen Modified Duration, Konvexität und DV01 über das Zinsrisiko aus?"
+    answer: "Die Modified Duration gibt näherungsweise den prozentualen Kursverlust bei einem Zinsanstieg um +1,00 % (+100 Basispunkte) an. Dank positiver Konvexität fällt der Kursgewinn bei einem Zinsrückgang um 1 % größer aus als der Verlust bei einem gleich starken Zinsanstieg. Der DV01 beziffert die exakte Euro- oder Dollar-Kursänderung je 1 Basispunkt (0,01 %) Renditebewegung."
+  - question: "Warum liefern niedrig verzinste Anleihen unter pari in der Schweiz oft eine höhere Nettorendite?"
+    answer: "In der Schweiz unterliegen laufende Zinskupons der regulären Einkommensteuer, während Kapitalgewinne bei Fälligkeit von regulär verzinsten Obligationen (außerhalb überwiegend einmalverzinslicher Papiere) für Privatanleger grundsätzlich steuerfrei bleiben. Aktivieren Sie dazu im Rechner die Option zur steuerfreien Kapitalgewinn-Rückzahlung."
+  - question: "Wie vergleiche ich eine halbjährliche US-Treasury-YTM fair mit einer jährlichen Bundesanleihe?"
+    answer: "US-Anleihen geben die nominale halbjährliche Rendite (Bond-Equivalent Yield) an. Um sie exakt mit einer jährlich ausschüttenden Euro-Bundesanleihe zu vergleichen, rechnet der Rechner automatisch die effektive Jahresrendite aus: (1 + YTM / 2)^2 − 1. Aus 6,000 % halbjährlich werden so exakt 6,090 % effektiv p. a."
 ---
 
 Wer eine **Anleihe** (*Obligation* oder *Bond*) an der Börse erwirbt, sollte sich nie allein vom aufgedruckten **Kupon** leiten lassen. Im Sekundärhandel notieren Staats- und Unternehmensanleihen selten exakt bei 100 % ihres Nennwerts. Verändert sich das allgemeine Zinsniveau nach der Emission, passt sich der Börsenkurs laufend an – und genau das Zusammenspiel aus Kaufpreis, Kuponzahlungen und garantierter Rückzahlung zum Nennwert bestimmt Ihre reale Gesamtrendite. Mit dem **Anleihenrechner** bestimmen Sie in beide Richtungen sowohl den **fairen Barwert (Kurs)** bei vorgegebener Zielrendite als auch die exakte **Endfälligkeitsrendite (Yield to Maturity, YTM)** aus einem beobachteten Marktpreis.
@@ -69,3 +75,11 @@ Steigt der Marktzins um 1,50 Prozentpunkte von 3,50 % auf 5,00 %, verliert der K
 - **Clean Price vs. Dirty Price einplanen:** Beim Kauf berechnet Ihr Broker zusätzlich zum Börsenkurs die seit dem letzten Zinstermin aufgelaufenen **Stückzinsen**. Sie erhalten diese zwar mit dem nächsten vollen Kupon zurück, müssen den höheren Gesamtbetrag am Kauftag jedoch auf dem Verrechnungskonto bereithalten.
 - **Steuerliche Unterschiede zwischen DE, AT und CH:** In Deutschland unterliegen Kupons wie auch Kursgewinne bis zur Fälligkeit oberhalb des Sparer-Pauschbetrags (1.000 € / 2.000 €) der **Abgeltungsteuer von 26,375 %** (inkl. Soli, ggf. zzgl. Kirchensteuer); in Österreich fallen einheitlich **27,5 % KESt** an. Für Privatanleger in der **Schweiz** entsteht dagegen ein markanter Vorteil: Zinskupons werden voll als Einkommen besteuert, während Kursgewinne bei regulär verzinsten Obligationen (außerhalb überwiegend einmalverzinslicher Papiere) steuerfrei bleiben – niedrig verzinste Anleihen unter pari liefern dort nach Steuern oft die höhere Nettorendite.
 - **Bonität und Stückelung prüfen:** Eine auffällig hohe YTM ist kein Geschenk, sondern spiegelt erhöhtes Ausfallrisiko im Hochzinssegment (unterhalb von BBB−) wider. Achten Sie bei Privatanleger-Stückelungen (1.000 € statt 100.000 € Mindeststückelung) zudem auf enge Geld-Brief-Spannen an liquiden Handelsplätzen wie Frankfurt, Stuttgart oder SIX.
+
+## Verwandte Zins-, Barwert- & Investmentrechner
+
+- [Barwertrechner](/de/rechner/barwertrechner) — Zinsen Sie künftige Zahlungsströme und Rückzahlungen exakt auf heute ab.
+- [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner) — Berechnen Sie den Endwert wiederangelegter Kupons und Kapitalanlagen.
+- [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner) — Vergleichen Sie gemischte Aktien- und Anleiheportfolios inkl. Inflation.
+- [IRR-Rechner](/de/rechner/irr-rechner) — Ermitteln Sie den exakten internen Zinsfuß bei unregelmäßigen Zahlungsströmen.
+- [Dividenden-Reinvestitionsrechner](/de/rechner/dividenden-reinvestitionsrechner) — Vergleichen Sie den Dividenden-Schneeballeffekt mit festen Zinskupons.

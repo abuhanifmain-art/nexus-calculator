@@ -1,8 +1,8 @@
 ---
 title: "Calculadora de Bonos"
-metaTitle: "Calculadora de Bonos: Precio, TIR (YTM) y Rendimiento"
-description: "Valore instrumentos de renta fija calculando el precio teórico del bono, el rendimiento corriente (Current Yield) y la TIR al vencimiento (YTM)."
-metaDescription: "Calcule el precio de mercado de un bono, el rendimiento actual y la TIR al vencimiento (YTM). Analice emisiones bajo la par, sobre la par y sensibilidad."
+metaTitle: "Calculadora de Bonos: Precio, TIR (YTM) y YTC (2026)"
+description: "Valore instrumentos de renta fija calculando el precio limpio y sucio, TIR (YTM), Duración Modificada, convexidad, cupón corrido, bonos callable (YTC) y rentabilidad neta."
+metaDescription: "Calcula en 2026 el precio limpio/sucio de un bono, TIR (YTM), Duración Modificada, convexidad, cupón corrido, bonos callable (YTC) y rentabilidad neta."
 metaKeywords: "calculadora de bonos, precio teorico de un bono, rendimiento al vencimiento ytm, tir de un bono, rendimiento corriente current yield, renta fija cupones bajo la par"
 faqs:
   - question: "¿Por qué baja el precio de mercado de un bono cuando suben los tipos de interés oficiales?"
@@ -15,6 +15,12 @@ faqs:
     answer: "Las pantallas de cotización financiera muestran habitualmente el precio limpio (excluido el cupón en curso). Sin embargo, si compra un bono entre dos fechas de pago de cupón, deberá abonar al vendedor el llamado precio sucio o precio total de liquidación, que es igual al precio limpio más el cupón corrido (la fracción proporcional de intereses devengados desde el último pago de cupón hasta el día de la compra)."
   - question: "¿La TIR al vencimiento (YTM) garantiza exactamente esa rentabilidad anual pase lo que pase?"
     answer: "Solo bajo tres condiciones estrictas: que mantenga el bono en cartera hasta la fecha de vencimiento final, que el emisor no incurra en impago o reestructuración (riesgo de crédito) y que usted pueda reinvertir todos los cupones intermedios cobrados exactamente a esa misma tasa YTM. Si los tipos de interés bajan durante la vida del bono, sus cupones se reinvertirán a tasas menores, reduciendo ligeramente la rentabilidad realizada."
+  - question: "¿Qué miden exactamente la Duración Modificada, la Convexidad y el DV01?"
+    answer: "La Duración Modificada estima qué porcentaje varía el precio del bono ante un movimiento de +1 % (+100 puntos básicos) en los tipos de interés. La Convexidad positiva corrige esa aproximación lineal y hace que las ganancias cuando bajan los tipos superen a las pérdidas cuando suben de forma simétrica. El DV01 indica la variación monetaria exacta del bono por cada punto básico (0,01 %) de cambio en la TIR."
+  - question: "¿Por qué debo calcular la Yield to Call (YTC) y la Yield to Worst (YTW) en bonos rescatables?"
+    answer: "Si un bono corporativo cotiza sobre la par (por ejemplo, al 106,8 %) e incluye una opción de rescate anticipado (callable), el emisor suele recomprarlo en la primera fecha call cuando bajan los tipos, acortando el plazo para amortizar la prima pagada. La Yield to Worst (mínimo entre YTM y YTC) muestra la menor rentabilidad posible en ausencia de impago."
+  - question: "¿Cómo comparar una YTM semestral estadounidense frente a un bono anual europeo?"
+    answer: "Los bonos de EE. UU. cotizan una YTM nominal semestral (2 × tasa semestral). Para equipararla a un bono del Estado español o europeo con cupón anual, conviértala a tasa anual efectiva (EAY = (1 + YTM / 2)^2 − 1): un 6,00 % semestral equivale exactamente a un 6,09 % anual efectivo."
 ---
 
 A pesar de su denominación tradicional, la **renta fija** no ofrece un precio estático ni una rentabilidad única a menos que se comprenda su mecánica de actualización de flujos. Cuando un inversor adquiere un bono del Tesoro, una obligación del Estado o un bono corporativo en el mercado secundario, el rendimiento real depende de cuatro magnitudes: el **Valor Nominal ($VN$)** de reembolso, la **tasa de cupón anual ($c$)**, el **plazo hasta el vencimiento ($n$)** y el **precio de cotización vigente ($P_0$)**.
@@ -83,3 +89,11 @@ Esta tabla resume las relaciones matemáticas entre el precio de cotización y l
 * **Sensibilidad a tipos y Duración Modificada:** Cuanto más largo sea el vencimiento ($n$) y más bajo el cupón ($c$), mayor será la **Duración Modificada**. Un bono a 20 años con cupón del 2 % tiene una duración modificada cercana a $15$, por lo que una subida de $1\%$ en los tipos de interés provocará una caída aproximada del $15\%$ en su precio de mercado.
 * **Bonos rescatables (*Callable Bonds*):** Muchas emisiones corporativas permiten al emisor amortizar anticipadamente el bono a un precio prefijado. Si los tipos caen, la empresa rescatará el título para refinanciarse más barato, limitando su plusvalía; verifique siempre el *Yield to Call (YTC)*.
 * **Fiscalidad entre cupones y ganancia de capital:** Los cupones periódicos tributan en el año de cobro como rendimiento del capital mobiliario, mientras que la plusvalía de un bono comprado bajo la par se difiere fiscalmente hasta su venta o amortización.
+
+## Calculadoras de Renta Fija e Inversión Relacionadas
+
+- [Calculadora de Valor Presente](/es/calculadoras/calculadora-valor-presente) — Descuenta flujos futuros y pagos únicos para hallar su valor actual neto.
+- [Calculadora de Valor Futuro](/es/calculadoras/calculadora-valor-futuro) — Proyecta el capital acumulado al reinvertir cupones e intereses compuestos.
+- [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones) — Combina carteras de renta fija y renta variable con aportes periódicos.
+- [Calculadora de TIR (IRR)](/es/calculadoras/calculadora-tir) — Calcula la tasa interna de retorno exacta sobre flujos de caja irregulares.
+- [Calculadora de Reinversión de Dividendos](/es/calculadoras/calculadora-de-reinversion-de-dividendos) — Compara la bola de nieve de dividendos crecientes frente a cupones fijos.
