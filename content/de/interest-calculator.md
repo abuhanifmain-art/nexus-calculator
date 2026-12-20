@@ -1,98 +1,78 @@
 ---
 title: "Zinsrechner"
-metaTitle: "Zinsrechner | Zinseszins, Endkapital & Rendite berechnen"
-description: "Berechnen Sie einfache Zinsen, Zinseszinsen, monatliche Sparpläne und Ihr Endkapital inklusive Steuerabzug und Inflationsbereinigung."
-metaDescription: "Kostenloser Zinsrechner: Berechnen Sie einfache Zinsen, Zinseszins, Endkapital und Sparplan-Renditen bei jährlicher oder monatlicher Zinsgutschrift."
-metaKeywords: "zinsrechner, zinseszinsrechner, zinsen berechnen, endkapital berechnen, einfache zinsen formel, sparplan zinseszins, effektivzins berechnen"
+metaTitle: "Zinsrechner 2026 – Zinseszins, Sparplan & Steuer"
+description: "Berechnen Sie einfache Zinsen, Zinseszins und stetige Verzinsung mit Sparplan, deutscher 30/360-Zinsmethode, Effektivzins, Abgeltungsteuer, Inflation und CSV-Plan."
+metaDescription: "Zinsrechner 2026: Berechnen Sie einfache Zinsen, Zinseszins, Sparplanraten, 30/360-Zinstage, Steuerabzug, Inflation und vergleichen Sie alle 7 Zinsmodi."
+metaKeywords: "zinsrechner 2026, zinseszinsrechner, zinsen berechnen, endkapital berechnen, sparplan zinseszins, 30/360 zinsmethode, effektivzins berechnen, 72er regel"
 faqs:
   - question: "Worin besteht der genaue Unterschied zwischen einfachen Zinsen und Zinseszinsen?"
-    answer: "Bei einfachen Zinsen (linearer Verzinsung) werden die Zinsen in jeder Periode ausschließlich auf das ursprünglich eingezahlte Anfangskapital berechnet und separat ausgeschüttet. Beim Zinseszins (exponentieller Verzinsung) werden die erwirtschafteten Zinsen dem Anlagekapital am Ende jeder Zinsperiode gutgeschrieben (kapitalisiert) und in den Folgeperioden selbst mitverzinst."
-  - question: "Wie wirkt sich eine monatliche statt einer jährlichen Zinsgutschrift auf die Rendite aus?"
-    answer: "Je häufiger Zinsen unterjährig gutgeschrieben werden, desto früher beginnen diese Erträge selbst Zinseszinsen zu erwirtschaften. Bei einem Nominalzinssatz von 5,00 % p. a. ergibt eine jährliche Zinsgutschrift einen Effektivzins von genau 5,00 %, während eine monatliche Zinsgutschrift (je 0,4167 % pro Monat) zu einer effektiven Jahresrendite von 5,116 % führt."
-  - question: "Was bedeutet die deutsche Zinsmethode 30/360 bei der unterjährigen Zinsberechnung?"
-    answer: "Nach der im deutschsprachigen Bankwesen verbreiteten deutschen kaufmännischen Zinsmethode (30/360) wird jeder Kalendermonat unabhängig von seiner tatsächlichen Tagesanzahl pauschal mit 30 Zinstagen und das Zinsjahr mit 360 Zinstagen angesetzt. Im Gegensatz dazu rechnen viele Tagesgeldkonten und Anleihen nach der taggenauen Methode act/act (365 bzw. 366 Tage im Schaltjahr)."
+    answer: "Bei einfachen Zinsen (linearer Verzinsung) fallen Zinsen ausschließlich auf das eingezahlte Kapital an. Beim Zinseszins werden erwirtschaftete Zinsen am Ende jeder Periode dem Guthaben zugeschlagen und in Folgeperioden selbst mitverzinst. Bei 20.000 € zu 4,50 % über 15 Jahre ergeben einfache Zinsen 33.500,00 €, während monatlicher Zinseszins 39.231,10 € erreicht (+5.731,10 € Zinseszinseffekt)."
+  - question: "Wie wirkt sich eine monatliche statt einer jährlichen Zinsgutschrift auf den Effektivzins aus?"
+    answer: "Je häufiger Zinsen gutgeschrieben werden, desto höher der effektive Jahreszins: Aus 5,00 % Nominalzins p. a. entstehen bei jährlicher Gutschrift genau 5,000 %, bei quartalsweiser Gutschrift 5,095 %, bei monatlicher Gutschrift 5,116 % und bei täglicher Gutschrift 5,127 % Effektivzins."
+  - question: "Was bedeutet die deutsche Zinsmethode 30/360 im Vergleich zu Act/365?"
+    answer: "Nach der deutschen kaufmännischen Zinsmethode (30/360) zählt jeder Monat pauschal 30 Zinstage und das Zinsjahr 360 Tage. Bei Act/365 wird mit exakten Kalendertagen und 365 Jahrestagen gerechnet. Auf 20.000 € zu 4,50 % über 90 Tage liefert 30/360 exakt 225,00 € Zinsen gegenüber 221,92 € bei Act/365."
+  - question: "Wie berechne ich einen Sparplan mit Startkapital und monatlichen Einzahlungen?"
+    answer: "Tragen Sie einfach Ihr Startkapital und zusätzlich Ihre monatliche Sparrate (sowie optional eine jährliche Sonderzahlung) ein und wählen Sie zwischen nachschüssiger (Monatsende) oder vorschüssiger (Monatsanfang) Zahlung. Bei 20.000 € Start plus 250 €/Monat zu 4,50 % über 15 Jahre (65.000 € Einzahlungen) wächst das Endkapital exakt auf 103.334,77 €."
   - question: "Wie berechnet man mit der 72er-Regel die Verdopplungszeit eines Kapitals?"
-    answer: "Teilen Sie die Zahl 72 durch den jährlichen Zinssatz in Prozent, um die ungefähre Anzahl der Jahre bis zur Kapitalverdopplung durch den Zinseszinseffekt zu erhalten. Bei einem Zinssatz von 4,50 % p. a. verdoppelt sich Ihr angelegtes Kapital beispielsweise nach rund 72 / 4,5 = 16 Jahren (exakt nach 15,75 Jahren)."
-  - question: "Wie beeinflussen Abgeltungsteuer und KESt den Zinseszinseffekt im DACH-Raum?"
-    answer: "Wird die Kapitalertragsteuer (in Deutschland 25 % Abgeltungsteuer plus 5,5 % Solidaritätszuschlag = 26,375 % oberhalb des Sparer-Pauschbetrags von 1.000 €; in Österreich 25 % auf Sparzinsen bzw. 27,5 % auf Wertpapiere) bei jeder Zinsgutschrift direkt abgezogen, wächst das Kapital nur mit dem Nettozinssatz weiter. Dadurch fällt das Endkapital nach vielen Jahren spürbar geringer aus als bei steuerstundenden thesaurierenden Anlageformen."
+    answer: "Teilen Sie 72 durch den jährlichen Zinssatz in Prozent: Bei 4,50 % p. a. ergibt 72 / 4,5 = 16,00 Jahre (exakt bei jährlicher Gutschrift: 15,75 Jahre; bei monatlicher Gutschrift: 15,43 Jahre). Für stetige Verzinsung gilt die 69,3er-Regel (15,40 Jahre)."
+  - question: "Wie beeinflussen Abgeltungsteuer (26,375 %) und KESt das Endkapital?"
+    answer: "Wird die deutsche Abgeltungsteuer inkl. Soli (26,375 % oberhalb des 1.000-€-Sparer-Pauschbetrags) oder die österreichische KESt (25 % bzw. 27,5 %) jährlich abgezogen, sinkt die Basis für den Zinseszins. Im 15-Jahres-Sparplan (20.000 € + 250 €/Monat zu 4,50 %) reduziert ein 26,375-%-Steuersatz das Endkapital von 103.334,77 € brutto auf 91.209,27 € netto."
+  - question: "Was sagt der Realzins nach der Fisher-Gleichung über meine Kaufkraft aus?"
+    answer: "Der Realzins bereinigt Ihren Nettozins exakt um die Inflation: r_real = ((1 + r_netto) / (1 + Inflation)) - 1. Bei 4,594 % Brutto-Effektivzins und 2,20 % Inflation entspricht ein Endkapital von 103.334,77 € nach 15 Jahren einer realen heutigen Kaufkraft von 74.556,07 €."
+  - question: "Wann lohnt sich der Wechsel zum spezialisierten Tagesgeld- oder Festgeldrechner?"
+    answer: "Der universelle Zinsrechner vergleicht alle 7 Zinsmodelle inklusive stetiger Verzinsung und 30/360-Zinstagen. Wenn Sie konkret den deutschen Sparer-Pauschbetrag (1.000 €/2.000 €), Aktionszins-Ablauf und Einlagensicherung prüfen möchten, nutzen Sie ergänzend unseren spezialisierten Tagesgeldrechner."
 ---
 
-Ob beim Tagesgeld- und Festgeldsparen, bei verzinsten Anleihen, beim langfristigen Vermögensaufbau über Sparpläne oder bei der Kalkulation von Darlehenskosten: Die **Zins- und Zinseszinsrechnung** bildet das mathematische Fundament jeder Finanzplanung. Während über kurze Zeiträume von wenigen Monaten der Unterschied zwischen einfacher Verzinsung und unterjähriger Kapitalisierung gering bleibt, entfaltet der **Zinseszinseffekt** über mehrjährige Anlagehorizonte ein exponentielles Wachstum, bei dem die Zinserträge nach einiger Zeit das ursprünglich eingesetzte Startkapital übersteigen.
+Ob Tagesgeld, Festgeld, Anleihen, langfristiger ETF- und Banksparplan oder die genaue Kalkulation von Darlehenszinsen: Die **Zins- und Zinseszinsrechnung** bildet das mathematische Rückgrat jeder Finanzentscheidung. Während über wenige Monate einfache und unterjährige Verzinsung kaum auseinanderliegen, sorgt der **Zinseszinseffekt** über 10 bis 30 Jahre für exponentielles Wachstum.
 
-Unser Zinsrechner unterstützt sowohl die lineare Verzinsung ohne Wiederanlage als auch die Zinseszinsberechnung mit frei wählbaren Verzinsungsintervallen (jährlich, quartalsweise, monatlich oder täglich) sowie regelmäßigen Sparplanraten.
+Dieser **Zinsrechner 2026** berechnet alle **sieben Zinsmodelle** (`Einfache Zinsen`, `Jährlich`, `Halbjährlich`, `Quartalsweise`, `Monatlich`, `Täglich` und `Stetig`) gleichzeitig, unterstützt **Jahre, Monate und Tage (`30/360` deutsch & `Act/365`)**, kombiniert **Startkapital mit monatlichen und jährlichen Sparraten**, berücksichtigt **Steuerabzug und Inflation (Fisher)** und bietet eine komplette **CSV-Exportfunktion**.
 
-## Mathematische Formeln für einfache Zinsen, Zinseszins und Sparpläne
+## Formeln für einfache Zinsen, Zinseszins, 30/360-Tage & Sparplan
 
-In der Finanzmathematik hängt die Wahl der Berechnungsformel davon ab, ob erwirtschaftete Zinsen am Periodenende ausgezahlt oder dem Kapitalkonto wieder gutgeschrieben (thesauriert) werden.
+Mit Anfangskapital $K_0$, Nominalzins $r$ (dezimal), Laufzeit $n$ in Jahren und $m \in \{1, 2, 4, 12, 365\}$ Zinsgutschriften pro Jahr:
 
-### 1. Lineare Verzinsung (Einfache Zinsen ohne Wiederanlage)
+```text
+Einfache Zinsen (Jahre):     K_n   = K₀ · (1 + r · n)
+Deutsche Zinsmethode 30/360: Z     = (K₀ · p · Tage) / (100 · 360)
+Zinseszins (unterjährig):    K_n   = K₀ · (1 + r / m)^(m · n)      r_eff = (1 + r / m)^m - 1
+Stetige Verzinsung:          K_n   = K₀ · e^(r · n)                r_eff = e^r - 1
+Sparplan (monatl. Rate R):   K_ges = K₀ · (1 + i_m)^N  +  R · [ ((1 + i_m)^N - 1) / i_m ]
+```
 
-Werden die Zinsen am Ende jedes Jahres auf ein separates Konto überwiesen, bleibt die Verzinsungsbasis über die gesamte Laufzeit konstant beim Anfangskapital $K_0$. Nach $n$ Jahren beträgt das Gesamtkapital $K_n$:
+Für spezialisierte Bankprodukte kombinieren Sie dieses Werkzeug direkt mit unserem [Tagesgeldrechner](/de/rechner/tagesgeld-zinsrechner), [Festgeldrechner](/de/rechner/festgeldrechner) und [Zinseszinsrechner](/de/rechner/zinseszinsrechner).
 
-$$K_n = K_0 \cdot \left(1 + n \cdot r_{\text{nom}}\right)$$
+## Exakt verifiziertes Praxisbeispiel: 20.000 € über 15 Jahre zu 4,50 % p. a.
 
-Für unterjährige Zeiträume von $t$ Zinstagen berechnet sich der Zinsertrag $Z$ nach der im DACH-Bankwesen üblichen kaufmännischen Zinsformel (`30/360`):
+Ein Anleger legt **20.000,00 €** Startkapital für **15 Jahre** (`180` Monate) zu **4,50 % Nominalzins p. a.** (`r = 0,045`) bei `2,20 %` Inflation an:
 
-$$Z = \frac{K_0 \cdot p \cdot t}{100 \cdot 360}$$
+1. **Szenario A – Einfache Zinsen (linear):** `20.000 € × (1 + 0,045 × 15) =` **`33.500,00 €`** (`13.500,00 €` Zinsen).
+2. **Szenario B – Jährlicher Zinseszins (`m = 1`):** `20.000 € × (1,045)^15 =` **`38.705,65 €`** (`+5.205,65 €` Zinseszinsvorteil).
+3. **Szenario C – Monatlicher Zinseszins (`m = 12`, `i_m = 0,00375`):** `20.000 € × (1,00375)^180 =` **`39.231,10 €`** (`Effektivzins 4,594 %`, weitere `+525,45 €` Vorteil).
+4. **Szenario D – Monatlicher Zinseszins plus 250 €/Monat Sparrate (`65.000,00 €` Gesamteinzahlung):**
+   - Sparplananteil nach 180 Monaten: `250 € × [((1,00375)^180 - 1) / 0,00375] =` **`64.103,67 €`**.
+   - **Brutto-Endkapital gesamt:** `39.231,10 € + 64.103,67 € =` **`103.334,77 €`** (**`38.334,77 €`** Bruttozinsen; reale heutige Kaufkraft bei `2,20 %` Inflation: **`74.556,07 €`**).
+   - **Nach `26,375 %` Abgeltungsteuer (jährlicher Abzug ohne Freibetrag):** **`91.209,27 €`** netto (**`26.209,27 €`** Nettozins nach `9.389,06 €` Steuern).
 
-Hierbei steht $p$ für den Jahreszinsfuß in Prozent (z. B. $4{,}5$ für `4,50 %`) und $t$ für die Anzahl der Zinstage.
+*(Kurzfrist-Check Zinstage: Auf **20.000 €** zu **4,50 %** über **90 Tage** einfache Zinsen zahlt die deutsche `30/360`-Methode exakt **`225,00 €`**, während `Act/365` **`221,92 €`** ergibt.)*
 
-### 2. Exponentielle Verzinsung (Zinseszins mit unterjähriger Gutschrift)
+## Referenzmatrix: 10.000,00 € Einmalanlage bei 5,00 % Nominalzins p. a.
 
-Fließen die Zinsen $m$-mal pro Jahr in das Anlagekapital zurück, wird in jeder Teilperiode ein anteiliger Periodenzins von $\frac{r_{\text{nom}}}{m}$ auf das bereits angewachsene Kapital gezahlt. Für das Endkapital $K_n$ nach $n$ Jahren gilt:
+| Verzinsungsmodell | Effektivzins (`r_eff`) | Nach 5 Jahren | Nach 10 Jahren | Nach 20 Jahren | Nach 30 Jahren |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Einfache Zinsen (linear)** | 5,000 % | 12.500,00 € | 15.000,00 € | 20.000,00 € | 25.000,00 € |
+| **Jährlicher Zinseszins (`m = 1`)** | 5,000 % | 12.762,82 € | 16.288,95 € | 26.532,98 € | 43.219,42 € |
+| **Quartalszinseszins (`m = 4`)** | 5,095 % | 12.820,37 € | 16.436,19 € | 27.014,85 € | 44.402,13 € |
+| **Monatszinseszins (`m = 12`)** | 5,116 % | 12.833,59 € | 16.470,09 € | 27.126,40 € | 44.677,44 € |
+| **Tageszinseszins (`m = 365`)** | 5,127 % | 12.840,03 € | 16.486,65 € | 27.180,96 € | 44.812,29 € |
 
-$$K_n = K_0 \cdot \left(1 + \frac{r_{\text{nom}}}{m}\right)^{m \cdot n}$$
+## Wichtige Praxisfaktoren im DACH-Raum
 
-Die Variablen sind wie folgt definiert:
-*   $K_0$: Angelegtes Startkapital in Euro (`€`) oder Schweizer Franken (`CHF`)
-*   $r_{\text{nom}}$: Jährlicher Nominalzinssatz als Dezimalwert (z. B. $0{,}045$ für `4,50 %` p. a.)
-*   $m$: Anzahl der Zinsgutschriften pro Jahr ($m = 1$ jährlich, $m = 4$ vierteljährlich, $m = 12$ monatlich, $m = 365$ täglich)
-*   $n$: Gesamte Anlagedauer in Jahren
+- **Steuerbremse realistisch kalkulieren:** In Deutschland greifen oberhalb des Sparer-Pauschbetrags (`1.000 €` / `2.000 €`) **26,375 %** Abgeltungsteuer inkl. Soli; in Österreich **25 %** KESt auf Bankzinsen (**27,5 %** auf Wertpapiere). Tragen Sie Ihren effektiven Steuersatz direkt im Rechner ein.
+- **Kaufkraft mit der Fisher-Gleichung prüfen:** Vergleichen Sie das reale Endkapital zusätzlich im [Inflationsrechner](/de/rechner/inflationsrechner) und planen Sie Ihre Sparquote mit dem [Budgetrechner](/de/rechner/budgetrechner).
+- **Vorschüssig vs. nachschüssig testen:** Ein Dauerauftrag am Monatsanfang (`Vorschüssig`) verschafft jeder Sparrate einen vollen zusätzlichen Zinsmonat — vergleichen Sie beide Schalter direkt im Eingabefeld.
 
-Aus der unterjährigen Zinseszinsformel leitet sich der **effektive Jahreszins ($r_{\text{eff}}$)** ab, der Zinsangebote mit unterschiedlichen Ausschüttungsintervallen vergleichbar macht:
+## Verwandte Zins-, Spar- & Kreditrechner
 
-$$r_{\text{eff}} = \left(1 + \frac{r_{\text{nom}}}{m}\right)^m - 1$$
-
-### 3. Kombination aus Startkapital und monatlichem Sparplan
-
-Wird zusätzlich zum Anfangskapital $K_0$ am Monatsende (nachschüssig) eine konstante Sparrate $R$ eingezahlt, setzt sich das Gesamtkapital nach $N = 12 \cdot n$ Monaten bei monatlicher Verzinsung ($i_m = \frac{r_{\text{nom}}}{12}$) aus dem aufgezinsten Startkapital und dem Rentenendwert zusammen:
-
-$$K_{\text{gesamt}} = K_0 \cdot \left(1 + i_m\right)^N + R \cdot \frac{\left(1 + i_m\right)^N - 1}{i_m}$$
-
-## Praxisbeispiel: Schritt-für-Schritt-Rechnung über 15 Jahre
-
-Ein Sparer legt ein Startkapital von **$K_0 = 20.000{,}00\text{ €}$** für **$n = 15\text{ Jahre}$** zu einem festen Nominalzinssatz von **$r_{\text{nom}} = 4{,}50\text{ \%}$ p. a.** ($0{,}045$) an. Wir vergleichen vier Szenarien:
-
-1.  **Szenario A – Einfache Zinsen (jährliche Auszahlung):**
-    Pro Jahr entstehen $20.000{,}00\text{ €} \cdot 0{,}045 = 900{,}00\text{ €}$ Zinsen. Nach 15 Jahren beträgt die Zinssumme $15 \cdot 900{,}00\text{ €} = 13.500{,}00\text{ €}$.
-    $$K_{15,\text{einfach}} = 20.000{,}00\text{ €} + 13.500{,}00\text{ €} = 33.500{,}00\text{ €}$$
-2.  **Szenario B – Jährlicher Zinseszins ($m = 1$):**
-    $$K_{15,\text{jährlich}} = 20.000{,}00\text{ €} \cdot (1 + 0{,}045)^{15} = 20.000{,}00\text{ €} \cdot 1{,}935282 = 38.705{,}65\text{ €}$$
-    Durch die Wiederanlage der Zinsen entsteht ein Mehrertrag von **5.205,65 €** gegenüber der einfachen Verzinsung.
-3.  **Szenario C – Monatlicher Zinseszins ($m = 12$, Monatszins $i_m = 0{,}375\text{ \%} = 0{,}00375$, $N = 180$ Monate):**
-    $$K_{15,\text{monatlich}} = 20.000{,}00\text{ €} \cdot (1{,}00375)^{180} = 20.000{,}00\text{ €} \cdot 1{,}961543 = 39.230{,}85\text{ €}$$
-    Die monatliche Kapitalisierung hebt den Effektivzins auf `4,594 %` p. a. und bringt weitere **525,20 €** Zinsvorteil.
-4.  **Szenario D – Monatlicher Zinseszins plus 250,00 € monatliche Sparrate ($R = 250{,}00\text{ €}$):**
-    Der Sparplananteil wächst über 180 Monate auf:
-    $$K_{\text{Sparplan}} = 250{,}00\text{ €} \cdot \frac{1{,}961543 - 1}{0{,}00375} = 250{,}00\text{ €} \cdot 256{,}4114 = 64.102{,}85\text{ €}$$
-    Zusammen mit dem aufgezinsten Startkapital aus Szenario C ergibt sich ein Endvermögen von **$39.230{,}85\text{ €} + 64.102{,}85\text{ €} = 103.333{,}70\text{ €}$** (bei `65.000,00 €` Gesamteinzahlungen und `38.333,70 €` Zinserträgen).
-
-## Referenzmatrix: Entwicklung von 10.000,00 € bei 5,00 % Nominalzins p. a.
-
-Die Tabelle zeigt, wie stark das Verzinsungsintervall und die Haltedauer das Endkapital einer Einmalanlage von **10.000,00 €** bei **5,00 % p. a.** beeinflussen:
-
-| Verzinsungsmodell | Effektivzins ($r_{\text{eff}}$) | Nach 5 Jahren | Nach 10 Jahren | Nach 20 Jahren | Nach 30 Jahren |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Einfache Zinsen (linear)** | `5,000 %` (ohne Wiederanlage) | `12.500,00 €` | `15.000,00 €` | `20.000,00 €` | `25.000,00 €` |
-| **Jährlicher Zinseszins ($m = 1$)** | **5,000 % p. a.** | `12.762,82 €` | `16.288,95 €` | `26.532,98 €` | `43.219,42 €` |
-| **Quartalszinseszins ($m = 4$)** | **5,095 % p. a.** | `12.820,37 €` | `16.436,19 €` | `27.014,85 €` | `44.402,13 €` |
-| **Monatszinseszins ($m = 12$)** | **5,116 % p. a.** | `12.833,59 €` | `16.470,09 €` | `27.126,40 €` | `44.677,44 €` |
-| **Tageszinseszins ($m = 365$)** | **5,127 % p. a.** | `12.840,03 €` | `16.486,65 €` | `27.180,96 €` | `44.812,29 €` |
-
-## Wichtige Praxisfaktoren: Steuern und Realverzinsung im DACH-Raum
-
-*   **Kapitalertragsteuer direkt in den Nettozins einrechnen:** In Deutschland unterliegen Zinserträge oberhalb des Sparer-Pauschbetrags (`1.000,00 €` für Ledige, `2.000,00 €` für Zusammenveranlagte) der Abgeltungsteuer von `25,00 %` zuzüglich `5,50 %` Solidaritätszuschlag (insgesamt **26,375 %** ohne Kirchensteuer). In Österreich fällt auf Bankzinsen eine Kapitalertragsteuer (KESt) von **25,00 %** (bei Wertpapieren **27,50 %**) an. Um das Endkapital nach Steuern im Zinsrechner abzubilden, multiplizieren Sie Ihren Bruttozinssatz bei ausgeschöpftem Freibetrag mit $0{,}73625$ (Deutschland) bzw. $0{,}75$ (Österreich): Aus `4,00 %` Bruttozins werden so rund `2,95 %` bzw. `3,00 %` Nettozins.
-*   **Exakte Kaufkraftberechnung über die Fisher-Gleichung:** Um zu prüfen, ob Ihr Erspartes nach Abzug der Inflation ($\pi$) real an Kaufkraft gewinnt, berechnet sich der reale Kaufkraftzuwachs exakt nach:
-    $$r_{\text{real}} = \frac{1 + r_{\text{netto}}}{1 + \pi} - 1$$
-    Liegt Ihr Nettozins nach Steuern bei `3,00 %` und die Inflationsrate bei `2,40 %`, beträgt Ihre reale Kaufkraftrendite $\frac{1{,}03}{1{,}024} - 1 = 0{,}586\text{ \%}$ p. a.
-*   **Vorschüssige vs. nachschüssige Sparplanraten:** Wird ein Dauerauftrag am Monatsanfang (vorschüssig) ausgeführt, wird jede Rate einen Monat länger verzinst als am Monatsende (nachschüssig). Dazu wird der nachschüssige Sparplan-Endwert mit $(1 + i_m)$ multipliziert.
+- **Zinsen & Sparen:** [Tagesgeldrechner](/de/rechner/tagesgeld-zinsrechner) · [Zinseszinsrechner](/de/rechner/zinseszinsrechner) · [Einfacher Zinsrechner](/de/rechner/einfacher-zinsrechner) · [Zinssatzrechner](/de/rechner/zinssatzrechner) · [Sparrechner](/de/rechner/spar-rechner) · [Festgeldrechner](/de/rechner/festgeldrechner) · [Anleihenrechner](/de/rechner/anleihenrechner)
+- **Geldanlage & Zeitwert:** [Investmentrechner](/de/rechner/investmentanlage-rechner) · [Dividenden-Reinvestitionsrechner](/de/rechner/dividenden-reinvestitionsrechner) · [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner) · [Barwertrechner](/de/rechner/barwertrechner) · [Inflationsrechner](/de/rechner/inflationsrechner) · [Rentenrechner](/de/rechner/rentenrechner)
+- **Kredite, Effektivzins & Budget:** [Effektivzins-Rechner](/de/rechner/effektivzins-rechner) · [Kreditrechner](/de/rechner/kreditrechner) · [Tilgungsrechner](/de/rechner/tilgungsrechner) · [Autokreditrechner](/de/rechner/autokreditrechner) · [Hypothekenrechner](/de/rechner/hypothekenrechner) · [Kreditkarten-Mindestzahlungsrechner](/de/rechner/kreditkarten-mindestzahlungsrechner) · [Budgetrechner](/de/rechner/budgetrechner)

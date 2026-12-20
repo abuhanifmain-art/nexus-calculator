@@ -1550,14 +1550,56 @@ To engineer a flawless cross-border data transfer:
     },
     title: "Interest Calculator",
     category: "Financial",
-    description: "Calculate simple and compound interest over time.",
+    description: "Calculate simple, compound, and continuous interest with recurring deposits, 30/360 or Act/365 days, EAR/APY conversion, taxes, inflation, and CSV schedules.",
     meta: {
-      title: "Interest Calculator | Accurately Calculate Compound Interest",
-      description: "Easily compute total interest, compound totals, and principal over time with our free Interest Calculator. Works with monthly, daily, and annual compounding.",
-      keywords: "interest calculator, compound interest, simple interest, investment calculator",
-      lastUpdated: "2025-03-01"
+      title: "Interest Calculator 2026 — Compound & Simple Growth",
+      description: "2026 Interest Calculator: compute simple, compound (daily/monthly/annual), and continuous interest with recurring deposits, tax, inflation, 7-mode matrix & CSV.",
+      keywords: "interest calculator, compound interest calculator, simple interest calculator, continuous compounding, effective annual rate apy, 2026 interest schedule",
+      lastUpdated: "2026-12-20"
     },
-    fields: [], // Handled by custom view
+    translations: {
+      es: {
+        title: "Calculadora de Interés",
+        description: "Calcula interés simple, compuesto y continuo con aportes mensuales o anuales, días Act/365 o 30/360, TAE efectiva, impuestos, inflación y tabla CSV.",
+        meta: {
+          title: "Calculadora de Interés 2026 — Simple y Compuesto",
+          description: "Calculadora de interés 2026: simula interés simple, compuesto y continuo con aportes periódicos, TAE efectiva, impuestos, inflación y matriz de 7 modos.",
+          keywords: "calculadora de interes 2026, interes compuesto, interes simple, capitalizacion continua, calcular tae tea",
+        },
+      },
+      fr: {
+        title: "Calculatrice d'Intérêts",
+        description: "Calculez vos intérêts simples, composés (annuels à quotidiens) et continus avec versements réguliers, base 30/360, taux effectif, fiscalité et inflation.",
+        meta: {
+          title: "Calculatrice d'Intérêts 2026 — Simple et Composé",
+          description: "Calculatrice d'intérêts 2026 : comparez 7 modes de capitalisation, ajoutez des versements mensuels, appliquez fiscalité et inflation et exportez en CSV.",
+          keywords: "calculatrice interets 2026, interet compose, interet simple, capitalisation continue, taux effectif annuel",
+        },
+      },
+      de: {
+        title: "Zinsrechner",
+        description: "Berechnen Sie einfache Zinsen, Zinseszins und stetige Verzinsung mit Sparplan, deutscher 30/360-Zinsmethode, Effektivzins, Steuer, Inflation und CSV-Plan.",
+        meta: {
+          title: "Zinsrechner 2026 – Zinseszins, Sparplan & Steuer",
+          description: "Zinsrechner 2026: Berechnen Sie einfache Zinsen, Zinseszins, Sparplanraten, 30/360-Zinstage, Steuerabzug, Inflation und vergleichen Sie alle 7 Zinsmodi.",
+          keywords: "zinsrechner 2026, zinseszinsrechner, zinsen berechnen, sparplan rechner, 30/360 zinsmethode, effektivzins",
+        },
+      },
+    },
+    defaultValues: {
+      principal: 10000,
+      monthlyContribution: 100,
+      interestRate: 5,
+      years: 10,
+      taxRate: 0,
+    },
+    fields: [
+      { id: "principal", label: "Principal Amount", type: "currency", defaultValue: 10000, min: 0 },
+      { id: "monthlyContribution", label: "Monthly Contribution", type: "currency", defaultValue: 100, min: 0 },
+      { id: "interestRate", label: "Annual Interest Rate (%)", type: "percent", defaultValue: 5, min: 0, max: 100, step: 0.1 },
+      { id: "years", label: "Time Period (Years)", type: "years", defaultValue: 10, min: 1, max: 100, step: 1 },
+      { id: "taxRate", label: "Tax Rate on Interest (%)", type: "percent", defaultValue: 0, min: 0, max: 60, step: 0.5 },
+    ],
     logicModule: "financial"
   },
   {
