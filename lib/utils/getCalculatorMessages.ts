@@ -12,7 +12,7 @@ export const SLUG_TO_NAMESPACE: Record<string, string[]> = {
   'cash-back-vs-low-interest-calculator': ['CashBackLowInterest'],
   'margin-calculator': ['MarginCalculator'],
   'real-estate-calculator': ['calculator'],
-  'lease-calculator': ['calculator'],
+  'lease-calculator': ['LeaseCalculator'],
   'amortization-calculator': ['AmortizationCalculator'],
   'mortgage-amortization-calculator': ['MortgageAmortizationCalculator'],
   'irr-calculator': ['IrrCalculator'],

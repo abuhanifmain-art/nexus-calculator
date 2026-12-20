@@ -198,16 +198,58 @@ const baseCalculators: CalculatorDef[] = [
       de: "leasingrechner",
       fr: "calculatrice-de-location"
     },
-    title: "Lease Calculator",
+    title: "Car Lease Calculator",
     category: "Financial",
-    description: "Calculate your monthly car lease payments, including taxes and depreciation.",
+    description: "Calculate monthly car lease payments with separate MSRP and negotiated price, convert Money Factor to APR, score German Leasingfaktor, and compare Lease vs. Buy.",
     meta: {
-      title: "Lease Calculator | Calculate Car Lease Payments",
-      description: "Free online lease calculator to estimate your monthly auto lease payments based on vehicle price, residual value, money factor, and term.",
-      keywords: "lease calculator, car lease calculator, auto lease calculator, money factor calculator, lease payment calculator",
-      lastUpdated: "2025-03-01"
+      title: "Car Lease Calculator 2026 — Payment & Money Factor",
+      description: "2026 Car Lease Calculator: compute monthly lease payments with separate MSRP & negotiated price, Money Factor, Leasingfaktor, Lease vs. Buy & CSV.",
+      keywords: "car lease calculator 2026, auto lease calculator, money factor to apr, lease vs buy calculator, residual value msrp, leasingfaktor",
+      lastUpdated: "2026-12-20"
     },
-    fields: [],
+    translations: {
+      es: {
+        title: "Calculadora de Leasing de Auto",
+        description: "Calcula cuotas mensuales de arrendamiento con MSRP y precio negociado separados, Money Factor, Leasingfaktor y comparativa Leasing vs. Compra.",
+        meta: {
+          title: "Calculadora de Leasing 2026 — Cuota y Renting",
+          description: "Calculadora de leasing de auto 2026: calcula cuota mensual, valor residual sobre MSRP, Money Factor, Leasingfaktor, comparativa Leasing vs. Compra y CSV.",
+          keywords: "calculadora de leasing 2026, calculadora arrendamiento auto, valor residual msrp, money factor, leasing vs compra",
+        },
+      },
+      fr: {
+        title: "Calculatrice de Leasing Auto (LOA / LLD)",
+        description: "Estimez votre loyer mensuel LOA/LLD, calculez la valeur résiduelle sur prix catalogue, convertissez Money Factor et comparez Leasing vs. Crédit Auto.",
+        meta: {
+          title: "Calculatrice Leasing Auto 2026 — LOA, LLD & Taux",
+          description: "Calculatrice leasing auto 2026 (LOA/LLD) : loyer mensuel, valeur résiduelle, Money Factor, indice Leasingfaktor, comparatif Leasing vs. Crédit et CSV.",
+          keywords: "calculatrice leasing auto 2026, simulateur loa lld, valeur residuelle, money factor taeg, leasing vs credit auto",
+        },
+      },
+      de: {
+        title: "Auto-Leasingrechner",
+        description: "Berechnen Sie monatliche Leasingrate, echten deutschen Leasingfaktor (inkl. Sonderzahlung & Überführung), Restwert und den Vergleich Leasing vs. Autokauf.",
+        meta: {
+          title: "Leasingrechner Auto 2026 – Rate & Leasingfaktor",
+          description: "Auto-Leasingrechner 2026: Monatsrate, echten Leasingfaktor (inkl. Sonderzahlung & Überführung), Restwert, Kauf-vs.-Leasing-Vergleich & CSV-Export.",
+          keywords: "leasingrechner auto 2026, leasingfaktor berechnen, effektiver leasingfaktor, leasingrate rechner, leasing vs kauf",
+        },
+      },
+    },
+    defaultValues: {
+      msrp: 40000,
+      negotiatedPrice: 38000,
+      downPayment: 2000,
+      termMonths: 36,
+      aprPct: 4.8,
+    },
+    fields: [
+      { id: "msrp", label: "Vehicle MSRP / List Price", type: "currency", defaultValue: 40000, min: 0 },
+      { id: "negotiatedPrice", label: "Negotiated Selling Price", type: "currency", defaultValue: 38000, min: 0 },
+      { id: "downPayment", label: "Down Payment", type: "currency", defaultValue: 2000, min: 0 },
+      { id: "termMonths", label: "Lease Term (Months)", type: "number", defaultValue: 36, min: 6, max: 84 },
+      { id: "aprPct", label: "Interest Rate (APR %)", type: "percent", defaultValue: 4.8, min: 0, max: 30 },
+    ],
     logicModule: "financial"
   },
   {

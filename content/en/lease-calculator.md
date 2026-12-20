@@ -1,100 +1,95 @@
 ---
 title: "Car Lease Calculator"
-metaTitle: "Car Lease Calculator | Calculate Auto Lease Payments & Money Factor"
-metaDescription: "Free car lease calculator to estimate your monthly payments, taxes, and depreciation. Easily convert APR to Money Factor and find your total lease cost."
-metaKeywords: "car lease calculator, auto lease calculator, money factor calculator, lease depreciation, car lease monthly payment"
+metaTitle: "Car Lease Calculator 2026 — Payment & Money Factor"
+description: "Calculate monthly car lease payments with separate MSRP and negotiated price, convert Money Factor to APR, score German Leasingfaktor, and compare Lease vs. Buy."
+metaDescription: "2026 Car Lease Calculator: compute monthly lease payments with separate MSRP & negotiated price, Money Factor, Leasingfaktor, Lease vs. Buy & CSV."
+metaKeywords: "car lease calculator 2026, auto lease calculator, money factor to apr, lease vs buy calculator, residual value msrp, leasingfaktor"
 faqs:
-  - question: "What is a Money Factor and how is it calculated?"
-    answer: "The Money Factor (or lease factor) is the interest rate on your lease, expressed as a small decimal instead of an annual percentage rate (APR). To convert an APR to a Money Factor, you divide the APR by 2,400. For example, a 4.8% APR equals a Money Factor of 0.00200."
-  - question: "What is the Capitalized Cost (Cap Cost) in a lease?"
-    answer: "The Capitalized Cost, often called Cap Cost, is the final negotiated price of the vehicle, plus any fees or taxes rolled into the lease, minus any down payment, trade-in equity, or dealer incentives. It represents the starting balance of what you are financing."
-  - question: "What is Residual Value?"
-    answer: "Residual Value is the estimated worth of the vehicle at the end of the lease term. It is set by the leasing company and is usually expressed as a percentage of the MSRP. A higher residual value results in lower monthly payments because you are paying for less depreciation."
-  - question: "Is it better to put a large down payment on a lease?"
-    answer: "Financial experts generally advise against putting money down on a lease. Unlike a loan, a down payment on a lease doesn't build equity; it only prepays your depreciation. If the car is totaled or stolen early in the lease, your insurance covers the car, but you will permanently lose your down payment."
-  - question: "Are taxes included in my monthly lease payment?"
-    answer: "In most states, yes. Unlike buying a car where you pay tax on the full purchase price upfront, lease taxes are typically calculated and added to your monthly payment based on your local sales tax rate applied to your base payment."
+  - question: "Why must Residual Value be calculated from MSRP instead of the negotiated selling price?"
+    answer: "Captive finance banks set residual percentages strictly against the factory window sticker (MSRP), never the discounted selling price. On a $40,000 MSRP SUV negotiated down to $38,000 with a 58% residual, the true residual value is $23,200 ($40,000 × 58%) — not $22,040. Negotiating $2,000 off MSRP directly reduces your depreciation dollar-for-dollar."
+  - question: "How do I convert a dealer's Money Factor to APR (and spot rate markups)?"
+    answer: "Multiply the dealer's quoted Money Factor by 2,400 to reveal the equivalent APR, or divide APR by 2,400 to get the Money Factor. For example, a Money Factor of 0.00200 equals 4.80% APR. If a dealer marks up a 0.00200 base rate to 0.00250 (+0.00050), they quietly added +1.20% APR to your finance charge."
+  - question: "Should I put a large cash down payment (cap cost reduction) on a car lease?"
+    answer: "Generally no. Unlike an auto loan, cash down on a lease builds zero equity — it merely prepays depreciation to advertise a lower monthly figure. If the vehicle is totaled or stolen in Month 3, gap insurance pays the leasing bank, and your upfront down payment is permanently lost. Keep cash down minimal and track Effective Monthly Cost instead."
+  - question: "What is Due at Signing vs. Down Payment on a car lease?"
+    answer: "Down Payment (Cap Cost Reduction) is only one component of Due at Signing. Your actual check at pickup equals Down Payment + First Month's Payment + any unrolled Acquisition/Delivery Fee + Upfront Sales Taxes (in states like Texas that tax the full selling price upfront)."
+  - question: "How do sales taxes work on a car lease vs. buying with an auto loan?"
+    answer: "In most US states (such as California, Florida, and Pennsylvania), sales tax applies only to each monthly lease payment — saving thousands compared to paying tax on the full purchase price of an auto loan. A few states (like Texas) tax the full negotiated price upfront, while European Brutto-Leasing quotes already include 19%–21% VAT."
+  - question: "What is the European Leasingfaktor (LF) and how is it different from US Money Factor?"
+    answer: "Despite similar names, they are completely different formulas. US Money Factor (APR ÷ 2,400, e.g., 0.00200) measures interest rate. European Leasingfaktor (LF = Monthly Payment ÷ MSRP × 100) measures overall lease deal value relative to sticker price: an Effective LF below 0.75 is a top bargain, 0.75–1.00 is good value, 1.00–1.30 is market average, and above 1.30 is expensive."
+  - question: "How do Acquisition Fees, Disposition Fees, and Excess Mileage Penalties affect total lease cost?"
+    answer: "Acquisition fees ($595–$1,095) are charged upfront or rolled into Cap Cost; disposition fees ($350–$500) apply only if you return the car instead of buying it out; and excess mileage penalties ($0.15–$0.30 per mile over your annual limit) add directly to your turn-in bill. Our calculator models all three automatically."
+  - question: "When is Leasing cheaper than Buying with a 60-month auto loan?"
+    answer: "Over a 36-month driving horizon, leasing often beats buying in both monthly cash flow and net wealth cost when the lease APR is subsidized below loan rates, the residual percentage is high (58%+), and your state taxes monthly lease payments rather than the full vehicle price. Buying wins decisively when you keep the car for 6–10+ years after paying off the loan."
 ---
 
-## What is the Auto Lease Calculator?
+Decoding an auto dealer's lease worksheet requires separating **factory MSRP**, **negotiated selling price**, **residual value**, **Money Factor**, **rolled bank fees**, and **local tax rules**. Confusing even two of those inputs — such as multiplying the residual percentage by the negotiated price instead of MSRP — can skew a monthly payment estimate by `\$30–\$60/month`.
 
-The Car Lease Calculator is a comprehensive financial tool designed to help you decode dealer quotes and estimate your exact monthly payments before you step foot on the dealership lot. While a traditional auto loan simply finances the total purchase price of a vehicle, a lease operates differently. When you lease a car, you are essentially paying for the vehicle's depreciation during the time you drive it, plus a finance charge (interest) and local taxes.
+This **2026 Car Lease Calculator** packs three transparent automotive tools into one dashboard:
 
-Because the math behind a car lease involves specialized industry terminology—such as Capitalized Cost, Residual Value, and Money Factor—dealerships often use the complexity to their advantage to hide hidden markups. Our calculator levels the playing field. By inputting the core figures of your deal, our tool breaks down exactly where every dollar goes: into depreciation, finance charges, or taxes. 
+1. **Car Lease Payment Calculator:** Keeps **MSRP** and **Negotiated Price** cleanly separated, supports **APR ↔ Money Factor** input switching, models **Acquisition & Disposition Fees**, **Excess Mileage Penalties**, **US Monthly / Upfront / EU VAT-Inclusive Tax**, **Due at Signing**, **Effective Monthly Cost**, and **European Leasingfaktor (`LF`)** — plus a live `24/36/48/60`-month comparison table.
+2. **Lease vs. Buy (Auto Loan) Net Wealth Comparison:** Runs an exact month-by-month loan amortization alongside your lease over the same horizon (`36` months), comparing monthly cash flow, remaining loan balance, vehicle equity owned, and **Net Wealth Cost (`Cash Spent − Net Equity`)** — with CSV export.
+3. **Money Factor ↔ APR & Leasingfaktor Evaluator:** Instantly converts dealer Money Factors (`× 2,400`) to expose hidden interest markups and grades European/US lease quotes by Effective Leasingfaktor.
 
-Understanding these metrics empowers you to negotiate a better deal, spot inflated interest rates, and decide whether purchasing the vehicle at the end of the lease is a financially sound decision.
+---
 
-## How to Use This Calculator
+## 1. Exact Car Lease Formula (MSRP vs. Negotiated Price)
 
-Using our Car Lease Calculator is straightforward, but it requires gathering a few specific numbers from your dealer's quote. Follow these steps to generate a precise breakdown of your monthly auto lease payment:
+Every standard closed-end auto lease breaks down into **Monthly Depreciation**, **Monthly Finance (Rent) Charge**, and **Monthly Tax**:
 
-1. **Enter the Vehicle Price (MSRP / Negotiated Price):** Start by inputting the final agreed-upon price of the vehicle. If you have negotiated a discount off the MSRP, use the lower, negotiated price.
-2. **Input Your Down Payment (Cap Cost Reduction):** Enter any cash you plan to put down at signing. Remember, in a lease, this is technically called a "Capitalized Cost Reduction."
-3. **Include Trade-in Value:** If you are trading in a vehicle with positive equity, enter that amount here. Like a down payment, it reduces the total amount you are financing.
-4. **Set the Lease Term:** Enter the duration of the lease in months. The standard lease terms are usually 24, 36, or 48 months.
-5. **Enter the Interest Rate (APR):** Input the annual percentage rate. Our calculator will automatically convert this behind the scenes into the industry-standard "Money Factor" for its calculations.
-6. **Determine Residual Value:** Enter the residual value as a percentage of the MSRP. This is a non-negotiable figure set by the bank or leasing company estimating what the car will be worth at the end of the lease.
-7. **Add Local Sales Tax:** Enter your county or state's local sales tax rate, as taxes are usually assessed on the monthly payment itself in most jurisdictions.
+$$\text{Net Cap Cost} = \text{Negotiated Price} + \text{Rolled Fees} - \text{Down Payment} - \text{Trade-In}$$
 
-As you enter these values, the calculator will automatically compute your Total Monthly Payment, the Total Cost of the Lease over the term, your Equivalent Money Factor, and the Total Cost if Purchased at the end of the lease. 
+$$\text{Residual Value} = \text{MSRP} \times \text{Residual \%}, \qquad \text{Money Factor} = \frac{\text{APR}}{2{,}400}$$
 
-## The Lease Formula Explained (How it Works)
+$$\text{Monthly Depreciation} = \frac{\text{Net Cap Cost} - \text{Residual Value}}{\text{Term (Months)}}, \qquad \text{Monthly Finance Charge} = (\text{Net Cap Cost} + \text{Residual Value}) \times \text{Money Factor}$$
 
-Unlike a standard amortization schedule, a lease payment is calculated using three distinct mathematical buckets: Depreciation, the Finance (Rent) Charge, and Taxes. Here is exactly how our calculator determines your payment:
+Notice why negotiating the selling price is so powerful: **Residual Value stays anchored to original MSRP**, so every `\$1,000` you negotiate off MSRP reduces `Net Cap Cost` without shrinking `Residual Value` — cutting your monthly depreciation by `\$27.78/mo` on a 36-month lease!
 
-### 1. Calculating Monthly Depreciation
-This is the core of your lease payment. You are paying for the value the car loses while you drive it.
-**Formula:** `(Net Capitalized Cost - Residual Value) ÷ Lease Term`
-* *Net Capitalized Cost* is the Vehicle Price minus your Down Payment and Trade-In.
-* *Residual Value* is the Vehicle Price multiplied by the Residual Percentage.
+### Worked Example: \$40,000 MSRP Midsize SUV Negotiated to \$38,000
 
-### 2. Calculating the Monthly Finance Charge (Rent Charge)
-This is the interest the bank charges you for tying up their capital in the vehicle. 
-**Formula:** `(Net Capitalized Cost + Residual Value) × Money Factor`
-* Note that you are adding the Cap Cost and Residual Value together here. This seems counterintuitive, but it is the mathematical shortcut the banking industry uses alongside the Money Factor to calculate average outstanding balance interest.
-* The *Money Factor* is calculated by dividing your APR by 2,400. 
+Suppose you lease a **\$40,000 MSRP** SUV negotiated to **\$38,000**, with **\$2,000 cash down**, `\$0` fees, **36-month term**, **4.80% APR (`0.00200` Money Factor)**, **58% residual of MSRP**, and **7.0% monthly sales tax**:
 
-### 3. Calculating Monthly Taxes
-In most states, sales tax is levied on the sum of your Depreciation and Finance Charge.
-**Formula:** `(Monthly Depreciation + Monthly Finance Charge) × Sales Tax Rate`
+* **Net Capitalized Cost:** `\$38,000 − \$2,000` = **`\$36,000.00`**
+* **True Residual Value (`58%` of `\$40,000` MSRP):** **`\$23,200.00`**
+* **Total Depreciation:** `\$36,000 − \$23,200` = `\$12,800.00` → **`\$355.56/month`**
+* **Monthly Finance Charge:** `(\$36,000 + \$23,200) × 0.00200` = **`\$118.40/month`**
+* **Base Monthly Payment:** `\$355.56 + \$118.40` = **`\$473.96/month`**
+* **Monthly Sales Tax (`7%`):** **`\$33.18/month`**
+* **Total Monthly Lease Payment:** **`\$507.13/month`**
+* **Total 36-Month Lease Cost (incl. `\$2,000` down):** **`\$20,256.77`** (**Effective Monthly Cost: `\$562.69/month`**)
 
-Your **Total Monthly Payment** is the sum of these three buckets: Depreciation + Finance Charge + Taxes.
+---
 
-## Real-World Example: Leasing a Midsize SUV
+## 2. Lease vs. Buy (Auto Loan): 36-Month Net Wealth Comparison
 
-To see how these abstract numbers interact in the real world, let's walk through an example of leasing a popular $40,000 SUV.
+Should you lease that `\$38,000` SUV for 36 months or finance it with a standard **60-month auto loan at `6.00%` APR** (`\$2,000` down, `7%` sales tax on purchase price)? Assuming the SUV is worth its `\$23,200` residual value at Month 36:
 
-Imagine you negotiate a price of **$38,000** for the SUV. You decide to put **$2,000** down, and you have no trade-in. 
-The dealer offers you a **36-month lease** with an interest rate of **4.8% APR**. The bank has set the residual value at **58%** of the MSRP. Your local sales tax is **7%**.
+| Metric at Month 36 | 36-Month Lease (`4.8%` APR) | 60-Month Auto Loan (`6.0%` APR) | Difference |
+| :--- | ---: | ---: | ---: |
+| **Monthly Payment** | **\$507.13** | \$747.41 | Lease saves **`\$240.27/mo`** |
+| **Total Cash Spent (36 mo)** | \$20,256.77 | \$28,906.62 | Lease keeps `\$8,649.85` liquid |
+| **Ending Loan Balance** | \$0.00 | \$16,863.62 | — |
+| **Est. Vehicle Equity Owned** | \$0.00 | **\$6,336.38** | Buyer owns equity |
+| **Net 36-Month Wealth Cost** | **\$20,256.77** | \$22,570.24 | **Lease saves `\$2,313.48`** |
 
-Here is how the calculator breaks down your deal:
-* **Net Capitalized Cost:** $36,000 ($38,000 Negotiated Price - $2,000 Down Payment)
-* **Residual Value:** $22,040 ($38,000 × 58%)
-* **Monthly Depreciation:** $387.78 (($36,000 - $22,040) / 36 months)
-* **Money Factor:** 0.00200 (4.8% APR / 2,400)
-* **Monthly Finance Charge:** $116.08 (($36,000 + $22,040) × 0.00200)
-* **Base Monthly Payment:** $503.86 ($387.78 Depreciation + $116.08 Finance Charge)
-* **Monthly Taxes:** $35.27 ($503.86 × 7%)
+Over a short **3-year replacement cycle**, leasing wins here because you avoid paying 7% sales tax on the entire `\$38,000` upfront (`\$2,660` vs. `\$1,194` lease tax) and capture the lower `4.8%` subsidized Money Factor. However, if you drive the SUV for **7–10 years**, buying wins decisively once the loan is paid off at Month 60. Model full multi-year financing in our [Auto Loan Calculator](/en/calculators/auto-loan-calculator), [New Car Loan Calculator](/en/calculators/new-car-loan-calculator), and [Cash Back vs. Low Interest Calculator](/en/calculators/cash-back-vs-low-interest-calculator).
 
-Your **Total Monthly Payment** will be **$539.13**.
+---
 
-Our calculator will also reveal your big-picture metrics. Over the 36 months, your **Total Lease Cost** (including your down payment) will be **$21,408.68**. 
+## 3. Money Factor Reference & European Leasingfaktor Scale
 
-If you absolutely love the SUV and decide to buy it out at the end of the lease, you would pay the residual value ($22,040). Our calculator shows that your **Total Cost if Purchased at End** would be **$43,448.68**. You can compare this number against a traditional 60-month auto loan calculator to see if buying it upfront would have been cheaper!
+| Equivalent APR | Dealer Money Factor (`APR ÷ 2,400`) | Effective Leasingfaktor (`Eff. Rate ÷ MSRP × 100`) | Deal Rating |
+| :--- | ---: | :--- | :--- |
+| **2.40% APR** | `0.00100` | **`< 0.75`** | Top Deal / Bargain |
+| **3.60% APR** | `0.00150` | **`0.75 – 1.00`** | Good Value |
+| **4.80% APR** | `0.00200` | **`1.00 – 1.30`** | Market Average |
+| **6.00% APR** | `0.00250` | **`> 1.30`** | Expensive — Negotiate |
+| **7.20% APR** | `0.00300` | — | Check [APR Calculator](/en/calculators/apr-calculator) |
 
-## Frequently Asked Questions (FAQ)
+---
 
-**1. What is a Money Factor and how is it calculated?**
-The Money Factor (or lease factor) is the interest rate on your lease, expressed as a small decimal instead of an annual percentage rate (APR). To convert an APR to a Money Factor, you divide the APR by 2,400. For example, a 4.8% APR equals a Money Factor of 0.00200. Conversely, to find out what APR the dealer is charging you, multiply their quoted Money Factor by 2,400.
+## Related Auto, Loan & Budget Calculators
 
-**2. What is the Capitalized Cost (Cap Cost) in a lease?**
-The Capitalized Cost, often called Cap Cost, is the final negotiated price of the vehicle, plus any fees or taxes rolled into the lease, minus any down payment, trade-in equity, or dealer incentives. It represents the starting balance of what you are financing. Always negotiate the Cap Cost before discussing monthly payments.
-
-**3. What is Residual Value?**
-Residual Value is the estimated worth of the vehicle at the end of the lease term. It is set by the leasing company and is usually expressed as a percentage of the MSRP. A higher residual value results in lower monthly payments because you are paying for less depreciation. However, a high residual makes it more expensive to buy the car at the end of the lease.
-
-**4. Is it better to put a large down payment on a lease?**
-Financial experts generally advise against putting money down on a lease. Unlike a loan, a down payment on a lease doesn't build equity; it only prepays your depreciation to lower the monthly payment artificially. If the car is totaled or stolen early in the lease, your insurance covers the car, but you will permanently lose your down payment. It is safer to keep that cash in a savings account and use it to subsidize the higher monthly payment.
-
-**5. Are taxes included in my monthly lease payment?**
-In most states, yes. Unlike buying a car where you pay tax on the full purchase price upfront, lease taxes are typically calculated and added to your monthly payment based on your local sales tax rate applied to your base payment (Depreciation + Rent Charge). However, a few states (like Texas and New York) require you to pay taxes on the entire value of the vehicle upfront, which alters the calculation slightly.
+- **Vehicle Financing:** [Auto Loan Calculator](/en/calculators/auto-loan-calculator) · [New Car Loan Calculator](/en/calculators/new-car-loan-calculator) · [Used Car Loan Calculator](/en/calculators/used-car-loan-calculator) · [Motorcycle Loan Calculator](/en/calculators/motorcycle-loan-calculator) · [RV Loan Calculator](/en/calculators/rv-loan-calculator) · [Boat Loan Calculator](/en/calculators/boat-loan-calculator) · [Cash Back vs. Low Interest Calculator](/en/calculators/cash-back-vs-low-interest-calculator)
+- **Loans, Rates & Depreciation:** [Loan Calculator](/en/calculators/loan-calculator) · [Personal Loan Calculator](/en/calculators/personal-loan-calculator) · [Business Loan Calculator](/en/calculators/business-loan-calculator) · [APR Calculator](/en/calculators/apr-calculator) · [Interest Rate Calculator](/en/calculators/interest-rate-calculator) · [Amortization Calculator](/en/calculators/amortization-calculator) · [Payment Calculator](/en/calculators/payment-calculator) · [Depreciation Calculator](/en/calculators/depreciation-calculator)
+- **Tax, Budget & Mileage:** [Sales Tax Calculator](/en/calculators/sales-tax-calculator) · [VAT Calculator](/en/calculators/vat-calculator) · [Budget Calculator](/en/calculators/budget-calculator) · [Debt-to-Income Ratio Calculator](/en/calculators/debt-to-income-ratio-calculator) · [Debt Consolidation Calculator](/en/calculators/debt-consolidation-calculator) · [Margin Calculator](/en/calculators/margin-calculator) · [Kilometers to Miles Converter](/en/calculators/km-to-miles)
