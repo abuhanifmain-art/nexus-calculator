@@ -1,8 +1,8 @@
 ---
 title: "Calculatrice de Réinvestissement des Dividendes (DRIP)"
-metaTitle: "Calculatrice de Réinvestissement des Dividendes (DRIP)"
+metaTitle: "Calculatrice Réinvestissement Dividendes (2026)"
 description: "Mesurez l'effet boule de neige du réinvestissement automatique de vos dividendes (DRIP) sur le nombre d'actions détenues et votre rente future."
-metaDescription: "Simulez votre portefeuille d'actions à dividendes (DRIP) : calculez la croissance du dividende, le rendement sur coût d'achat (YoC) et l'impact fiscal."
+metaDescription: "Simulez l'effet boule de neige DRIP : actions cumulées, croissance du dividende, Yield on Cost et impact fiscal PEA (0 %) vs CTO (PFU 30 %)."
 metaKeywords: "calculatrice réinvestissement dividendes, simulateur DRIP bourse, rendement sur coût d'achat YoC, actions à dividendes croissants, calcul rente dividendes"
 faqs:
   - question: "Qu'est-ce que le rendement sur coût d'achat (Yield on Cost ou YoC) ?"
@@ -15,6 +15,12 @@ faqs:
     answer: "Un rendement facial très élevé (supérieur à 7 % ou 8 %) est souvent le symptôme d'une chute du cours de bourse liée à des difficultés structurelles. Si l'entreprise ne génère pas assez de flux de trésorerie disponible (Free Cash Flow), elle finira par réduire ou supprimer son coupon. Sur un horizon de 10 à 20 ans, une entreprise qui verse 3 % mais augmente son dividende de 7 % par an génère une rente et un capital nettement supérieurs."
   - question: "Peut-on réinvestir automatiquement des dividendes sur des fractions d'actions ?"
     answer: "Sur un Compte-Titres Ordinaire, de nombreux courtiers modernes proposent un plan DRIP automatisé achetant des fractions d'actions dès le jour du paiement du coupon. En revanche, la réglementation française du PEA n'autorise que la détention d'actions entières : les dividendes s'accumulent alors sur le compte espèces du PEA et vous passez manuellement un ordre d'achat dès que le solde couvre le prix d'un titre entier."
+  - question: "Quelle différence entre réinvestir des dividendes (DRIP) et choisir un ETF capitalisant ?"
+    answer: "Un ETF capitalisant (Acc) réinvestit automatiquement les dividendes à l'intérieur du fonds sans générer de distribution imposable en CTO, supprimant ainsi le frottement annuel du PFU de 30 %. En PEA, un portefeuille d'actions individuelles avec réinvestissement des coupons bénéficie déjà de l'exonération d'impôt intermédiaire."
+  - question: "À quel moment faut-il arrêter le DRIP pour encaisser ses dividendes en cash ?"
+    answer: "Il est pertinent de désactiver le réinvestissement lorsque vous entrez en phase de rente ou de retraite pour compléter vos revenus sans vendre vos titres, ou lorsqu'une ligne dépasse 10 % à 15 % de votre portefeuille et que les coupons en espèces permettent de rééquilibrer gratuitement vers d'autres valeurs."
+  - question: "Comment la fréquence de versement (mensuelle, trimestrielle, annuelle) influence-t-elle la capitalisation ?"
+    answer: "Les actions américaines (versement trimestriel) et certaines foncières (versement mensuel) permettent d'acheter de nouvelles actions plusieurs fois par an, accélérant légèrement l'effet boule de neige par rapport aux actions européennes versant un coupon annuel unique au printemps."
 ---
 
 Le réinvestissement systématique des dividendes — connu sous l'acronyme **DRIP** (*Dividend Reinvestment Plan*) — constitue l'un des leviers les plus puissants de la création de richesse en bourse. Lorsqu'un investisseur perçoit un dividende en espèces et l'utilise immédiatement pour acquérir de nouvelles actions, il active une **double capitalisation** : son nombre d'actions augmente d'année en année sans effort d'épargne supplémentaire, et chaque action nouvelle génère à son tour des dividendes qui croissent au rythme des bénéfices de l'entreprise.
@@ -47,18 +53,18 @@ Prenons un investisseur plaçant un capital unique de **20 000 €** ($C_0$) au 
 Suivons la mécanique mathématique sur 15 ans :
 1. **Multiplication du nombre d'actions détenues** :
    Chaque année, le réinvestissement intégral d'un dividende de 3,80 % augmente le stock d'actions de 3,80 % :
-   $$N_{15} = 200 \times (1 + 0,038)^{15} = 349,95\text{ actions}$$
+   $$N_{15} = 200 \times (1 + 0,038)^{15} = 349,94\text{ actions}$$
    Sans rajouter un seul euro de sa poche, l'investisseur possède **74,97 % d'actions en plus** (près de 150 actions gratuites acquises grâce aux coupons).
 2. **Progression du cours et du dividende unitaire (à 5,50 %/an sur 15 ans)** :
    * Facteur de croissance : $(1 + 0,055)^{15} \approx 2,232476$.
    * Nouveau cours de l'action à 15 ans : $P_{15} = 100 \times 2,232476 = 223,25\text{ €}$.
    * Nouveau dividende unitaire par action : $\text{DPA}_{15} = 3,80 \times 2,232476 = 8,4834\text{ €}$.
 3. **Valorisation totale du portefeuille à 15 ans** :
-   $$V_{15} = 349,945\text{ actions} \times 223,2476\text{ €} = 78\,124,38\text{ €}$$
+   $$V_{15} = 349,937\text{ actions} \times 223,2476\text{ €} = 78\,122,69\text{ €}$$
    *(Sans réinvestissement des dividendes, les 200 actions initiales ne vaudraient que **44 649,53 €**).*
 4. **Rente annuelle et Rendement sur Coût d'Achat (YoC) à 15 ans** :
-   * Dividende annuel perçu à la 15e année : $349,945 \times 8,4834\text{ €} = 2\,968,73\text{ € / an}$ (rente multipliée par **3,91**).
-   * **Yield on Cost (YoC)** : $\frac{2\,968,73\text{ €}}{20\,000\text{ €}} = \mathbf{14,84\text{ \%}}$ de rendement annuel sur la mise initiale.
+   * Dividende annuel perçu à la 15e année : $349,937 \times 8,4834\text{ €} = 2\,968,66\text{ € / an}$ (rente multipliée par **3,91**).
+   * **Yield on Cost (YoC)** : $\frac{2\,968,66\text{ €}}{20\,000\text{ €}} = \mathbf{14,84\text{ \%}}$ de rendement annuel sur la mise initiale.
 
 ## Tableau comparatif : 3 profils d'actions à dividendes sur 20 ans (20 000 € en PEA)
 
@@ -70,6 +76,14 @@ Suivons la mécanique mathématique sur 15 ans :
 
 ## Stratégies d'optimisation fiscale et pièges à éviter
 
-* **Évitez la ponction fiscale précoce du Compte-Titres Ordinaire (CTO)** : si notre investisseur (rendement 3,80 %, croissance 5,50 %) loge ses actions sur un CTO soumis à la Flat Tax de 30 % sur chaque coupon au lieu d'un PEA, son taux de réinvestissement annuel tombe à **2,66 % net**. Au bout de 15 ans, son portefeuille atteint **66 140 €** au lieu de **78 124 €**, soit près de **12 000 € perdus** à cause du frottement fiscal.
+* **Évitez la ponction fiscale précoce du Compte-Titres Ordinaire (CTO)** : si notre investisseur (rendement 3,80 %, croissance 5,50 %) loge ses actions sur un CTO soumis à la Flat Tax de 30 % sur chaque coupon au lieu d'un PEA, son taux de réinvestissement annuel tombe à **2,66 % net**. Au bout de 15 ans, son portefeuille atteint **66 196,62 €** au lieu de **78 122,69 €**, soit près de **11 926 € perdus** à cause du frottement fiscal.
 * **Activez le nominatif administré pour obtenir +10 % de dividendes** : inscrire vos actions éligibles (Air Liquide, L'Oréal, Engie, Seb) au nominatif administré dans votre PEA est gratuit chez la plupart des courtiers en ligne et majore votre dividende de 10 % après deux années civiles pleines.
 * **Écartez les « pièges à dividendes » (*Dividend Traps*)** : vérifiez toujours que le **taux de distribution (*Payout Ratio*)** ne dépasse pas **65 % à 70 %** du bénéfice net et qu'il est couvert par le **flux de trésorerie disponible (*Free Cash Flow*)**.
+
+## Calculatrices d'Investissement et d'Intérêts Composés Associées
+
+- [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes) — Simulez la capitalisation mensuelle et annuelle de votre épargne financière.
+- [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement) — Comparez rendement boursier, apports mensuels et effet de l'inflation.
+- [Calculateur de Valeur Future](/fr/calculatrices/calculateur-valeur-future) — Projetez la valeur future exacte de votre capital sur 5 à 40 ans.
+- [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite) — Estimez le capital nécessaire pour financer votre rente de retraite.
+- [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation) — Vérifiez la protection de votre pouvoir d'achat face à la hausse des prix.
