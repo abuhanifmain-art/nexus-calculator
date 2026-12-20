@@ -1,111 +1,73 @@
 ---
 title: "Mortgage Amortization Calculator"
-metaTitle: "Mortgage Amortization Calculator"
-description: "The most powerful mathematical tool you can use to understand exactly how your home loan operates."
-metaDescription: "The most powerful mathematical tool you can use to understand exactly how your home loan operates."
+metaTitle: "Mortgage Amortization Calculator 2026 — Schedule"
+description: "Calculate monthly mortgage P&I, model extra monthly, lump-sum, and bi-weekly payments, track tipping point and Year-10 balance, and export yearly or monthly CSV schedules."
+metaDescription: "2026 Mortgage Amortization Calculator: generate yearly & monthly schedules, test extra monthly/lump-sum/bi-weekly payoff, PMI drop-off, 15–30 yr terms & CSV."
+metaKeywords: "mortgage amortization calculator 2026, mortgage amortization schedule, extra principal payment calculator, biweekly mortgage payoff, mortgage tipping point, piti pmi"
 faqs:
-  - question: "Why is most of my mortgage payment going to interest?"
-    answer: "Mortgages are amortized loans. Interest is calculated based on your current outstanding principal balance. Because your balance is highest at the very beginning of the loan, the interest charge is also highest. Therefore, early payments are heavily 'front-loaded' with interest."
-  - question: "How can I pay off my 30-year mortgage in 15 years?"
-    answer: "You can turn a 30-year mortgage into a 15-year mortgage by using our amortization calculator to figure out the required 15-year payment, and then making that higher payment every month. Make sure to instruct your lender that the extra funds must be applied directly to the principal balance."
-  - question: "What is the benefit of bi-weekly mortgage payments?"
-    answer: "Paying half your mortgage every two weeks results in 26 half-payments a year, which equals 13 full payments instead of 12. That 'extra' payment is applied directly to the principal, seamlessly shaving 4 to 6 years off a typical 30-year mortgage without stressing your monthly budget."
-  - question: "Should I pay extra on my mortgage or invest the money?"
-    answer: "This is a classic financial debate. Mathematically, if your mortgage interest rate is 3% and you can earn 8% in the stock market, you should invest. However, if your mortgage rate is 7% or higher, paying down the mortgage offers a guaranteed, risk-free return of 7%, making it a highly attractive option."
-  - question: "Does an amortization schedule include taxes and insurance?"
-    answer: "No. A pure amortization schedule only calculates the loan principal and interest. Your actual monthly bill to the bank will likely be higher because it includes escrow payments for local property taxes and homeowners insurance (often referred to as PITI)."
+  - question: "Why does most of my early mortgage payment go toward interest instead of principal?"
+    answer: "Each month's interest is charged strictly on your remaining loan balance. On a $400,000 30-year mortgage at 7.0%, Month 1 charges $2,333.33 in interest (87.7% of the $2,661.21 payment) and retires only $327.88 in principal. Your principal share doesn't overtake interest until the tipping point at Month 242 (Year 20, Month 2)."
+  - question: "How much does adding $300 extra per month actually save on a $400,000 mortgage at 7%?"
+    answer: "Sending $300/month directly to principal on a $400,000, 30-year mortgage at 7.0% shaves exactly 7 years and 9 months (93 payments) off the schedule and eliminates $168,391.20 in total interest—cutting lifetime interest from $558,035.59 down to $389,644.39."
+  - question: "How much do bi-weekly mortgage payments save over a 30-year loan?"
+    answer: "Paying half your monthly P&I every two weeks delivers 26 half-payments per year—equal to 13 full monthly payments instead of 12 (an extra 1/12th payment monthly). On $400,000 at 7.0% ($221.77/mo equivalent), toggling Bi-Weekly trims 6 years and 3 months off your loan and saves $136,565.95 in interest."
+  - question: "What is the impact of a one-time $10,000 lump sum in Year 2 versus later?"
+    answer: "Early lump sums eliminate decades of compounding interest. Applying a $10,000 lump sum at Month 24 on a $400,000, 7.0% 30-year mortgage cuts exactly 2 full years off your payoff date and saves $55,823.74 in total interest—more than 5.5× the cash contributed."
+  - question: "How does a 15-year mortgage compare mathematically against a 30-year mortgage?"
+    answer: "On $400,000, a 15-year mortgage at 6.5% requires $3,484.43/month versus $2,661.21/month on a 30-year at 7.0% (+$823.22/month), but slashes total interest from $558,035.59 to $227,197.30—saving $330,838.29 and building 100% home equity 15 years sooner."
+  - question: "Does a mortgage amortization schedule include property taxes, insurance, HOA, and PMI?"
+    answer: "Pure loan amortization covers Principal and Interest (P&I), while your actual lender escrow bill includes PITI (Principal, Interest, Taxes, Insurance) plus HOA and PMI if your down payment was under 20%. Expand our optional PITI Escrow & PMI panel to track total monthly outflow and exact automatic PMI drop-off at 78% LTV."
+  - question: "How does Canadian mortgage amortization differ from U.S. monthly compounding?"
+    answer: "U.S. and Eurozone mortgages use monthly compounding (r = APR / 12), whereas Canadian fixed-rate mortgages legally use semi-annual compounding: r_CA = (1 + APR / 2)^(1/6) - 1. Switch Compounding Basis to Semi-Annual (Canada) in the calculator to compute exact Canadian payments."
+  - question: "Should I pay extra toward my mortgage principal or invest surplus cash?"
+    answer: "Extra principal payments lock in a guaranteed, risk-free return equal to your mortgage APR. If your mortgage rate is 6.5%–7.5%, prepaying is highly compelling after building a 3-to-6-month emergency fund and capturing employer 401(k) matches. If you hold a legacy 3% mortgage, high-yield savings or diversified investments often beat prepayment."
 ---
 
-Welcome to the **Mortgage Amortization Calculator**, the most powerful mathematical tool you can use to understand exactly how your home loan operates. For most people, a mortgage is the largest financial transaction of their lives. Yet, millions of homeowners sign 30-year contracts without ever looking at an amortization schedule, blindly trusting the bank's monthly payment quote. 
+A mortgage is typically the largest debt a household will ever carry, yet most borrowers look only at the monthly payment quote and never inspect the underlying **amortization schedule**. Because fixed-rate mortgages front-load interest onto the highest initial principal balance, early equity builds slowly unless you intentionally accelerate principal reduction.
 
-In this exhaustive, 1,500+ word guide, we will pull back the curtain on mortgage mathematics. We will explore exactly how amortization front-loads your interest payments, the profound difference between 15-year and 30-year mortgages, how bi-weekly payments can quietly shave years off your loan, and how to use our calculator to build a customized, aggressive debt-elimination strategy. Stop guessing about your equity—let the math lead the way.
+This 2026 **Mortgage Amortization Calculator** builds complete **yearly and monthly schedules** (including `0%` rate loans), models **extra monthly, annual, lump-sum, and bi-weekly payments**, calculates your exact **tipping point ($k^*$)** and **Year-10 remaining balance**, supports **PITI escrow with automatic 78% LTV PMI drop-off**, switches between **US/EU Monthly, Canadian Semi-Annual, and German `Tilgung %`** standards, and exports clean CSV tables.
 
-## What is Mortgage Amortization?
+## Exact Amortization & Tipping-Point Equations
 
-Amortization is the financial process of gradually paying off a debt over a fixed period of time through regular, equal installments. 
+For loan principal $P$, monthly periodic rate $r$ (`APR / 12` in US/EU, or `(1 + APR / 2)^(1/6) - 1` in Canada), and $n = 12 \times \text{Years}$ monthly payments:
 
-When you take out a fixed-rate mortgage, your bank calculates a specific monthly payment that will ensure your balance hits exactly $0.00 at the end of the loan term (usually 15 or 30 years). Your total monthly payment—excluding taxes and insurance—remains identical for the entire life of the loan. 
+```text
+Fixed Monthly P&I:      M   = P × [ r(1 + r)^n ] / [ (1 + r)^n - 1 ]
+Month k Interest:       I_k = B_(k-1) × r
+Month k Principal:      P_k = (M - I_k) + Extra_k
+Tipping Point (P > I):  k*  = ceil( n + 1 - ln(2) / ln(1 + r) )
+```
 
-However, the internal composition of that payment changes drastically every single month. This internal shift is the secret of amortization.
+To estimate overall home purchase budgets or compare loan types alongside amortization, pair this tool with our [Mortgage Calculator](/en/calculators/mortgage-calculator), [Amortization Calculator](/en/calculators/amortization-calculator), and [House Affordability Calculator](/en/calculators/house-affordability-calculator).
 
-## How the Amortization Formula Works
+## Verified Walkthrough: $400,000 Mortgage at 7.00% for 30 Years
 
-The math behind an amortized loan dictates that interest is calculated strictly on the **current outstanding principal balance**. 
+Using the calculator's default U.S. preset (**$400,000 principal**, **$500,000 home value / 80% LTV**, **7.00% APR**, **30 years / 360 payments**):
 
-Because your principal balance is at its absolute highest on the very first day of the loan, the interest charge is also at its highest. Therefore, in the early years of your mortgage, the vast majority of your monthly payment is funneled directly to the bank as interest profit. Only a tiny, almost insulting fraction actually goes toward reducing the principal balance. 
+1. **Baseline Monthly P&I:** **`$2,661.21/month`**.
+   - **Month 1:** **`$2,333.33`** interest (`87.7%`) vs. **`$327.88`** principal (`12.3%`).
+   - **Month 12:** **`$2,311.67`** interest vs. **`$349.54`** principal.
+   - **Full Year 1:** Of `$31,934.52` paid in P&I, **`$27,871.28`** goes to interest and only **`$4,063.24`** reduces principal.
+2. **Tipping Point & Year-10 Checkpoint:**
+   - Principal finally exceeds interest at **Month `242`** (Year 20, Month 2).
+   - At **Year 10**, your remaining balance still stands at **`$343,249.53`**—meaning **85.8%** of the original debt remains if you refinance or sell after a decade.
+   - Over all 360 months, lifetime interest totals **`$558,035.59`** (`$958,035.59` total P&I).
 
-As the years pass, your principal balance slowly shrinks. Because the balance is smaller, the monthly interest charge becomes smaller. Since your total payment remains fixed, the extra money "left over" after the interest is paid goes toward the principal. 
+## Payoff Acceleration & 15-Year vs. 30-Year Comparison (`$400,000` Loan)
 
-This creates a snowball effect: 
-*   **Years 1-10:** Mostly paying interest, barely touching principal.
-*   **Years 11-20:** Paying a balanced mix of interest and principal.
-*   **Years 21-30:** Mostly paying principal, barely paying interest.
+| Mortgage Strategy | Monthly P&I Outflow | Payoff Time | Time Saved | Total Interest | Interest Saved |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **30-Yr Baseline (`7.00%`)** | $2,661.21 | 30y 0m | — | $558,035.59 | $0 |
+| **30-Yr + `$10,000` Lump Sum (Mo 24)** | $2,661.21 | 28y 0m | **2y 0m** | $502,211.85 | **$55,823.74** |
+| **30-Yr Bi-Weekly (`+$221.77/mo` eq.)** | $2,882.98 | 23y 9m | **6y 3m** | $421,469.64 | **$136,565.95** |
+| **30-Yr + `$300/mo` Extra Principal** | $2,961.21 | 22y 3m | **7y 9m** | $389,644.39 | **$168,391.20** |
+| **15-Yr Fixed (`6.50%`)** | $3,484.43 | 15y 0m | **15y 0m** | $227,197.30 | **$330,838.29** |
 
-## How to Use the Mortgage Amortization Calculator
+Notice the power of early principal attack: adding just **`$300/month`** keeps your contractual obligation flexible while saving **`$168,391.20`** and eliminating **7 years and 9 months** of payments. Test additional prepayment and refinance trade-offs in our [Mortgage Payoff Calculator](/en/calculators/mortgage-payoff-calculator) and [Mortgage Refinance Calculator](/en/calculators/mortgage-refinance-calculator). For UK properties in GBP (£), see our [UK Mortgage Calculator](/en/tools/mortgage-calculator-uk) with Stamp Duty (SDLT/LBTT/LTT), LTV tiers, and 10% ERC checks.
 
-Our free online Mortgage Amortization Calculator is designed to visualize this math instantly. To generate your customized schedule, input the following variables:
+## Related Mortgage, Loan & Homeownership Calculators
 
-1.  **Loan Amount:** The total amount you borrowed (Purchase Price minus Down Payment).
-2.  **Interest Rate:** Your Annual Percentage Rate (APR).
-3.  **Loan Term:** The duration of your mortgage (e.g., 15, 20, or 30 years).
-4.  **Extra Payments (Optional):** This is the most powerful feature. You can input extra monthly, yearly, or one-time principal payments to see how they impact your payoff date.
-
-Once you click "Calculate," our engine will generate two crucial outputs:
-*   **A Summary:** Showing your required monthly payment, the exact date you will be debt-free, and the **Total Interest Paid** over the life of the loan.
-*   **The Amortization Table:** A detailed month-by-month grid showing exactly how your payment is split, how much interest you paid that month, and your remaining principal balance. 
-
-## The Shocking Reality of a 30-Year Mortgage
-
-To truly grasp the power of amortization, we must look at a concrete mathematical example. 
-Imagine you take out a **$400,000 mortgage** at a **7% interest rate** for **30 years**.
-
-Your required monthly principal and interest payment is **$2,661**. 
-Let's look at what happens in the first year:
-*   **Month 1:** You pay $2,661. $2,333 goes to Interest. Only $328 goes to Principal. 
-*   **Month 12:** You pay $2,661. $2,317 goes to Interest. Only $344 goes to Principal. 
-
-After making $31,932 in payments during your first year in the house, you only reduced your actual loan balance by a pitiful $4,047. The bank kept nearly $28,000 in pure profit.
-
-Over the full 30 years, you will pay **$558,035 in interest alone**. 
-You borrowed $400,000, but you will pay back nearly $1,000,000. 
-
-## The 15-Year vs. 30-Year Debate
-
-When you use our calculator to compare a 15-year mortgage against a 30-year mortgage, the mathematical difference is staggering. 
-
-Let's use the same $400,000 loan, but run it on a 15-year term. (Banks also typically offer a slightly lower interest rate for 15-year loans, so we will use 6.5%).
-*   **15-Year Term (6.5%):** The monthly payment is **$3,484**. 
-*   **Total Interest Paid:** **$227,192**.
-
-**The Result:** The 15-year mortgage requires a higher monthly payment ($3,484 vs $2,661). However, because you are aggressively attacking the principal from day one, you save a breathtaking **$330,843 in total interest**. You also own your home free and clear a full decade and a half earlier, freeing up massive cash flow for retirement investing.
-
-If your budget can handle the higher monthly payment, a 15-year mortgage is mathematically superior in almost every scenario.
-
-## Strategies to Destroy Your Mortgage Faster
-
-If you are already locked into a 30-year mortgage, do not despair. Because of the way amortization is calculated, you can manually force your loan to behave like a 15-year loan by utilizing our calculator's "Extra Payments" feature.
-
-### 1. The Power of Extra Principal Payments
-Remember, interest is calculated on the *current outstanding balance*. Any extra dollar you send to the bank (clearly marked "Apply to Principal") immediately bypasses the interest calculation and reduces your balance directly.
-
-If you have that $400,000, 30-year loan at 7%, and you simply add an extra **$300 a month** specifically toward the principal:
-*   You will pay off the loan **6 years and 4 months early**.
-*   You will save **$139,000 in total interest**.
-
-Just $300 a month—the cost of a couple of nice dinners—saves you $139,000. This is the ultimate "hack" to beating bank amortization. 
-
-### 2. The Bi-Weekly Payment Strategy
-Instead of making one massive mortgage payment on the 1st of the month, you set up an automated system to pay exactly *half* of your mortgage payment every two weeks. 
-
-Why does this work?
-Because there are 52 weeks in a year, paying every two weeks results in 26 half-payments. That equals **13 full monthly payments per year** instead of the standard 12. 
-That "extra" 13th payment is applied entirely to the principal. Without even feeling the pinch in your monthly budget, this strategy typically shaves 4 to 6 years off a 30-year mortgage. 
-
-### 3. The One-Time Lump Sum
-If you receive an annual bonus at work, a large tax refund, or an inheritance, you can use our calculator to model a "One-Time Extra Payment." Dumping a $10,000 lump sum into your mortgage in Year 2 is infinitely more powerful than dumping $10,000 in Year 25, because you permanently destroy 28 years' worth of compounding interest that would have accrued on that specific $10,000.
-
-## Conclusion: Take Back Your Equity
-
-Amortization is not a scam, but it is a mathematical structure designed heavily in favor of the lender. Banks rely on the fact that most homeowners will sell their house or refinance within the first 7 to 10 years—meaning the bank collects the massive, front-loaded interest, and the homeowner walks away with very little equity.
-
-By utilizing the **Mortgage Amortization Calculator**, you can break that cycle. You can visualize exactly how your payments are being distributed. You can experiment with adding $100, $200, or $500 extra to your principal every month and watch the "Total Interest" number plummet in real-time. Understand the math, build an aggressive payoff strategy, and reclaim your hard-earned wealth from the bank. For UK properties in GBP (£), see our [UK Mortgage Calculator](/en/tools/mortgage-calculator-uk) with 2025/2026 Stamp Duty (SDLT/LBTT/LTT), LTV tiers, and 10% ERC overpayment checks.
+- **Core Mortgage & Refinance:** [Mortgage Calculator](/en/calculators/mortgage-calculator) · [Amortization Calculator](/en/calculators/amortization-calculator) · [Mortgage Payoff Calculator](/en/calculators/mortgage-payoff-calculator) · [Mortgage Refinance Calculator](/en/calculators/mortgage-refinance-calculator) · [15-Year Mortgage Calculator](/en/calculators/15-year-mortgage-calculator) · [30-Year Mortgage Calculator](/en/calculators/30-year-mortgage-calculator)
+- **Specialized & Regional Mortgages:** [FHA Loan Calculator](/en/calculators/fha-loan-calculator) · [VA Mortgage Calculator](/en/calculators/va-mortgage-calculator) · [Canadian Mortgage Calculator](/en/calculators/canadian-mortgage-calculator) · [HELOC Calculator](/en/calculators/heloc-calculator)
+- **Home Buying & Renting:** [House Affordability Calculator](/en/calculators/house-affordability-calculator) · [Down Payment Calculator](/en/calculators/down-payment-calculator) · [Rent vs. Buy Calculator](/en/calculators/rent-vs-buy-calculator) · [Rent Calculator](/en/calculators/rent-calculator)
+- **Rates, Debt & Cash Reserves:** [Loan Calculator](/en/calculators/loan-calculator) · [APR Calculator](/en/calculators/apr-calculator) · [Interest Calculator](/en/calculators/interest-calculator) · [Debt-to-Income Ratio Calculator](/en/calculators/debt-to-income-ratio-calculator) · [Budget Calculator](/en/calculators/budget-calculator) · [High-Yield Savings Calculator](/en/calculators/high-yield-savings-calculator)

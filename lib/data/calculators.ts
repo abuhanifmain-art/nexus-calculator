@@ -3128,14 +3128,56 @@ Saving a significant amount of money takes time and discipline. Consider setting
     },
     title: "Mortgage Amortization Calculator",
     category: "Financial",
-    description: "Calculate your monthly mortgage payment and see the full amortization schedule.",
+    description: "Calculate monthly mortgage P&I, model extra payments and bi-weekly payoff, view tipping point and Year-10 balance, and export yearly or monthly CSV schedules.",
     meta: {
-      title: "Mortgage Amortization Calculator | Payment Schedule",
-      description: "Free online Mortgage Amortization Calculator. Determine your mortgage payment and view a year-by-year and month-by-month breakdown of principal and interest.",
-      keywords: "mortgage amortization calculator, mortgage payment, loan amortization, amortization schedule, principal and interest",
-      lastUpdated: "2025-06-01"
+      title: "Mortgage Amortization Calculator 2026 — Schedule",
+      description: "2026 Mortgage Amortization Calculator: generate yearly & monthly schedules, test extra monthly/lump-sum/bi-weekly payoff, PMI drop-off, 15–30 yr terms & CSV.",
+      keywords: "mortgage amortization calculator 2026, mortgage amortization schedule, extra principal payment calculator, biweekly mortgage payoff, tipping point, piti pmi",
+      lastUpdated: "2026-12-20"
     },
-    fields: [],
+    translations: {
+      es: {
+        title: "Calculadora de Amortización de Hipoteca",
+        description: "Calcula cuota fija, cuadro de amortización mensual y anual, amortizaciones anticipadas, punto de inflexión, comparativa 15–30 años y exportación CSV.",
+        meta: {
+          title: "Amortización de Hipoteca 2026 — Cuadro Mensual",
+          description: "Calculadora de amortización de hipoteca 2026: genera tabla mensual y anual, simula pagos extra, calcula el punto de inflexión, compara 15–30 años y exporta CSV.",
+          keywords: "calculadora amortizacion hipoteca 2026, cuadro de amortizacion mensual, amortizacion anticipada hipoteca, sistema frances, punto de inflexion",
+        },
+      },
+      fr: {
+        title: "Calculateur d'Amortissement Hypothécaire",
+        description: "Simulez votre mensualité fixe, tableau d'amortissement annuel et mensuel, remboursement anticipé, point de bascule, taux semestriel canadien et export CSV.",
+        meta: {
+          title: "Amortissement Hypothécaire 2026 — Tableau Prêt",
+          description: "Calculateur d'amortissement hypothécaire 2026 : tableau annuel et mensuel, remboursement anticipé, point de bascule, capitalisation canadienne et export CSV.",
+          keywords: "calculateur amortissement hypothecaire 2026, tableau amortissement pret immobilier, remboursement anticipe, point de bascule, taux canadien",
+        },
+      },
+      de: {
+        title: "Hypothekentilgungs-Rechner",
+        description: "Berechnen Sie Monatsrate, kompletten Tilgungsplan, anfängliche Tilgung %, jährliche Sondertilgungen, Restschuld nach Zinsbindung und Anschlusszins-Risiko.",
+        meta: {
+          title: "Hypothekentilgungs-Rechner 2026 – Tilgungsplan",
+          description: "Hypothekentilgungs-Rechner 2026: Tilgungsplan monatlich/jährlich, anfängliche Tilgung %, Sondertilgung, Restschuld nach 10/15 Jahren Zinsbindung & CSV.",
+          keywords: "hypothekentilgungs rechner 2026, tilgungsplan baufinanzierung, restschuld nach zinsbindung, anfaengliche tilgung, sondertilgung rechner",
+        },
+      },
+    },
+    defaultValues: {
+      loanAmount: 400000,
+      interestRate: 7.0,
+      loanTerm: 30,
+      extraMonthly: 0,
+      homeValue: 500000,
+    },
+    fields: [
+      { id: "loanAmount", label: "Mortgage Principal", type: "currency", defaultValue: 400000, min: 0 },
+      { id: "interestRate", label: "Annual Interest Rate (%)", type: "percent", defaultValue: 7.0, min: 0, max: 30, step: 0.05 },
+      { id: "loanTerm", label: "Loan Term (Years)", type: "years", defaultValue: 30, min: 1, max: 50, step: 1 },
+      { id: "extraMonthly", label: "Extra Monthly Principal", type: "currency", defaultValue: 0, min: 0 },
+      { id: "homeValue", label: "Home Value (for LTV & PMI)", type: "currency", defaultValue: 500000, min: 0 },
+    ],
     logicModule: "financial",
     seoContent: `
 ## Understanding Mortgage Amortization

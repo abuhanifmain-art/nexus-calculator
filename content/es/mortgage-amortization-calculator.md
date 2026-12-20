@@ -1,86 +1,71 @@
 ---
 title: "Calculadora de Amortización de Hipoteca"
-metaTitle: "Calculadora de Amortización de Hipoteca | Cuadro Anual"
-description: "Calcula la cuota fija de tu hipoteca y consulta el cuadro de amortización mensual y anual con el desglose exacto de capital, intereses y saldo pendiente."
-metaDescription: "Genera el cuadro de amortización de tu hipoteca mes a mes. Analiza el reparto entre capital e intereses, el punto de inflexión y compara 15, 20 y 30 años."
-metaKeywords: "calculadora amortización hipoteca, cuadro de amortización hipotecaria, tabla pagos hipoteca, capital e intereses hipoteca, sistema francés, amortización anticipada"
+metaTitle: "Amortización de Hipoteca 2026 — Cuadro Mensual"
+description: "Calcula cuota fija, cuadro de amortización mensual y anual, amortizaciones anticipadas, punto de inflexión, comparativa 15–30 años y exportación CSV."
+metaDescription: "Calculadora de amortización de hipoteca 2026: genera tabla mensual y anual, simula pagos extra, calcula el punto de inflexión, compara 15–30 años y exporta CSV."
+metaKeywords: "calculadora amortización hipoteca 2026, cuadro de amortización mensual, tabla pagos hipoteca, sistema francés, amortización anticipada, punto de inflexión"
 faqs:
   - question: "¿En qué momento de una hipoteca fija a 30 años empiezo a amortizar más capital que intereses?"
-    answer: "El mes exacto depende únicamente del plazo y del tipo de interés nominal (TIN). En una hipoteca a 30 años con un 4,50 % TIN, el punto de inflexión se produce en el mes 176 (año 14 y 8 meses), cuando la amortización de capital supera por primera vez a la partida de intereses dentro de la cuota fija mensual."
-  - question: "¿Qué diferencia existe entre el TIN utilizado en el cuadro de amortización y la TAE hipotecaria?"
-    answer: "El Tipo de Interés Nominal (TIN) es el porcentaje pactado con el banco para calcular exactamente tu cuota mensual y cada fila de la tabla de amortización. La Tasa Anual Equivalente (TAE), en cambio, integra además comisiones de apertura, gastos de tasación y seguros vinculados para permitirte comparar el coste real entre distintas ofertas."
-  - question: "¿Cómo varía el cuadro de amortización en una hipoteca variable referenciada al Euríbor o la TIIE?"
-    answer: "En una hipoteca a tipo variable, el cuadro de amortización se recalcula en cada fecha de revisión (semestral o anual) tomando como nuevo principal el saldo vivo pendiente en ese momento, el plazo remanente y el nuevo tipo de interés actualizado. Si el índice sube, crece la cuota mensual y aumenta la proporción destinada a intereses."
+    answer: "Depende exclusivamente del plazo y del tipo nominal (TIN). En una hipoteca de 250.000 € a 30 años al 4,50 % TIN, el punto de inflexión exacto ocurre en el mes 176 (año 14 y 8 meses), cuando la amortización de capital (633,80 €) supera por primera vez a los intereses (632,92 €)."
+  - question: "¿Qué diferencia existe entre el TIN del cuadro de amortización y la TAE hipotecaria?"
+    answer: "El TIN (Tipo de Interés Nominal) calcula cada cuota y cada fila del cuadro de amortización. La TAE añade comisiones de apertura, tasación y seguros vinculados para comparar el coste real entre distintas entidades bancarias."
+  - question: "¿Cuánto ahorra amortizar 150 € extra cada mes en una hipoteca a 30 años?"
+    answer: "En una hipoteca de 250.000 € al 4,50 % TIN a 30 años, aportar 150 € adicionales al mes directamente a capital elimina 70 mensualidades (5 años y 10 meses) y ahorra exactamente 45.743,43 € en intereses."
   - question: "¿Ahorra más intereses amortizar hipoteca reduciendo plazo o reduciendo cuota?"
-    answer: "Reducir el plazo genera un ahorro de intereses sustancialmente mayor porque elimina mensualidades completas del tramo final y acorta el tiempo de devengo sobre la deuda viva. Reducir la cuota, en cambio, conserva el mismo horizonte temporal y resulta útil solo si priorizas rebajar tu compromiso financiero mensual."
-  - question: "¿Qué ocurre con el saldo pendiente si vendo la vivienda antes de que venza la hipoteca?"
-    answer: "En la fecha de compraventa únicamente debes cancelar el saldo vivo de capital pendiente que figura en ese mes del cuadro de amortización (más los intereses devengados desde la última cuota y la eventual comisión de cancelación anticipada), nunca los intereses futuros no transcurridos."
+    answer: "Reducir plazo ahorra sustancialmente más intereses porque recorta mensualidades enteras del tramo final y reduce el tiempo total de devengo. Reducir cuota solo conviene si necesitas aliviar tu flujo de caja mensual inmediato."
+  - question: "¿Cómo varía el cuadro en una hipoteca variable referenciada al Euríbor o la TIIE?"
+    answer: "En cada revisión semestral o anual el banco recalcula la cuota sobre el saldo vivo pendiente, el plazo restante y el nuevo tipo vigente. Usa nuestro bloque Revisión de Saldo y Test de Tipos para simular el impacto de una subida de tipos al año 5, 10 o 15."
+  - question: "¿Qué ocurre con el saldo pendiente si vendo la vivienda antes del vencimiento?"
+    answer: "En la fecha de venta solo cancelas el capital vivo reflejado en ese mes del cuadro de amortización (más intereses devengados del mes en curso y la posible comisión contractual de cancelación anticipada), nunca los intereses futuros no transcurridos."
+  - question: "¿Incluye el cuadro de amortización el IBI, seguro de hogar y comunidad?"
+    answer: "El cuadro hipotecario puro refleja capital e intereses, pero nuestra sección desplegable Impuestos, Seguros y Comunidad (Opcional) te permite añadir IBI, seguro y comunidad para ver tu desembolso mensual total real."
+  - question: "¿Puedo exportar la tabla de amortización mensual o anual a Excel / CSV?"
+    answer: "Sí. En la pestaña Tabla y CSV puedes alternar entre la vista anual y los 360 recibos mensuales completos y descargar el archivo CSV con un solo clic para abrirlo en Excel o Google Sheets."
 ---
 
-El **cuadro de amortización de una hipoteca** desglosa mes a mes y año a año cómo cada recibo bancario extingue la deuda contraída para comprar una vivienda. En España, Latinoamérica y Estados Unidos, la práctica totalidad de las hipotecas residenciales opera bajo el **sistema de amortización francés**, que mantiene una cuota constante mientras el tipo de interés permanece fijo.
+El **cuadro de amortización de una hipoteca** desglosa mes a mes y año a año cómo cada cuota extingue tu deuda inmobiliaria bajo el **sistema de amortización francés** (cuota constante a tipo fijo). Aunque el recibo mensual no cambia, los intereses dominan la primera mitad del préstamo mientras el capital amortizado crece progresivamente.
 
-Aunque el recibo mensual no varíe, su reparto interno cambia radicalmente con el tiempo: en los primeros años predominan los intereses sobre un capital todavía elevado, mientras la reducción de deuda avanza con lentitud. Examinar este calendario —en euros (€) o dólares estadounidenses (USD)— resulta esencial para comparar plazos de 15, 20 o 30 años, planificar amortizaciones anticipadas y conocer el saldo exacto de cancelación en caso de venta o subrogación.
+Esta **Calculadora de Amortización de Hipoteca 2026** calcula cuotas mensuales exactas (incluso al `0 %`), simula **amortizaciones anticipadas mensuales, anuales, puntuales o quincenales**, determina tu **punto de inflexión ($k^*$)** y **saldo vivo en el año 5–20**, incluye **test de estrés de tipos**, compara **15, 20, 25 y 30 años** y exporta el cuadro completo a CSV.
 
-## Ecuaciones del Cuadro de Amortización Hipotecario
+## Ecuaciones del sistema francés y punto de inflexión ($k^*$)
 
-Para una hipoteca de capital inicial $P$, Tipo de Interés Nominal anual ($\text{TIN}$) y $n$ mensualidades, la tasa mensual efectiva es $i = \frac{\text{TIN}}{12 \times 100}$ y la **cuota mensual fija** ($M$) es:
+Con capital financiado $P$, tasa mensual $i = \text{TIN} / 1.200$ y $n = 12 \times \text{años}$ cuotas:
 
-$$M = P \cdot \frac{i(1 + i)^n}{(1 + i)^n - 1}$$
+```text
+Cuota Mensual Fija:  M   = P × [ i(1 + i)^n ] / [ (1 + i)^n - 1 ]
+Interés del Mes k:   I_k = S_(k-1) × i
+Capital Amortizado:  A_k = (M - I_k) + Extra_k
+Punto de Inflexión:  k*  = ceil( n + 1 - ln(2) / ln(1 + i) )
+```
 
-### 1. Recurrencia mensual y saldo vivo cerrado
+Complementa tu análisis con nuestra [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas), [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion) y [Calculadora de Pago de Hipoteca](/es/calculadoras/calculadora-pago-hipoteca).
 
-Para cualquier mes $k$ (de $1$ a $n$), los intereses ($I_k$), el capital amortizado ($A_k$) y el saldo pendiente ($S_k$) derivan del saldo del período previo ($S_{k-1}$, con $S_0 = P$):
+## Ejemplo verificado paso a paso: 250.000 € al 4,50 % TIN a 30 años
 
-$$I_k = S_{k-1} \cdot i, \qquad A_k = M - I_k, \qquad S_k = S_{k-1} - A_k$$
+Para una hipoteca fija de **250.000,00 €** al **4,50 % TIN** durante **30 años** (`360` mensualidades, `i = 0,00375`):
 
-El saldo vivo en cualquier mes futuro $k$ también se calcula directamente sin iterar:
+1. **Cuota mensual fija (`M`):** **`1.266,71 €/mes`**.
+2. **Desglose inicial y mitad del contrato:**
+   - **Mes 1:** `937,50 €` intereses (`74,0 %`) + `329,21 €` capital → Saldo `249.670,79 €`.
+   - **Mes 180 (Año 15):** Todavía se deben **`165.584,89 €`** (`66,2 %` del préstamo), tras haber pagado **`143.593,28 €`** de intereses (`69,7 %` del total).
+3. **Punto de inflexión y coste total:**
+   - En el **Mes `176`** (año 14 y 8 meses), el capital amortizado (`633,80 €`) supera por primera vez a los intereses (`632,92 €`).
+   - Al cierre de los 30 años, el desembolso acumulado suma **`456.016,78 €`** (`206.016,78 €` en intereses).
 
-$$S_k = P \cdot \frac{(1 + i)^n - (1 + i)^k}{(1 + i)^n - 1}$$
-
-### 2. Punto de inflexión hipotecario ($k^*$)
-
-Como la amortización crece geométricamente según $A_k = \frac{M}{(1 + i)^{n - k + 1}}$, el primer mes en que el capital amortizado supera a los intereses ($A_k > I_k$) viene dado por:
-
-$$k^* = \max\!\left(1,\; \left\lceil n + 1 - \frac{\ln 2}{\ln(1 + i)} \right\rceil\right)$$
-
-Definición de variables:
-
-* **$P$:** Principal hipotecario financiado tras descontar la entrada o enganche.
-* **$i$ y $n$:** Tasa mensual efectiva ($\text{TIN} / 1.200$) y número total de recibos mensuales.
-* **$I_k$, $A_k$ y $S_k$:** Interés, amortización de capital y deuda viva correspondientes al mes $k$.
-* **$k^*$:** Mes de inflexión a partir del cual más del 50 % de cada cuota reduce deuda.
-
-## Ejemplo Numérico Paso a Paso: Hipoteca de 250.000 € al 4,50 % a 30 Años
-
-Evaluemos una hipoteca fija de **250.000,00 €** al **4,50 % TIN anual** con un plazo de **30 años** (360 mensualidades).
-
-1. **Tasa mensual y cuota constante ($M$):**
-   $$i = \frac{4,50}{12 \times 100} = 0,00375, \qquad (1 + 0,00375)^{360} \approx 3,84769805$$
-   $$M = 250.000 \times \frac{0,00375 \times 3,84769805}{3,84769805 - 1} = 1.266,71\text{ €/mes}$$
-2. **Desglose de los primeros recibos y de la mitad del plazo:**
-   * **Mes 1:** Los intereses suman 937,50 € (74,0 % de la cuota), el capital amortizado es de 329,21 € y el saldo vivo desciende a 249.670,79 €.
-   * **Mes 2:** Al reducirse la deuda, los intereses bajan a 936,27 €, la amortización asciende a 330,45 € y el saldo queda en 249.340,34 €.
-   * **Mes 180 (Año 15):** A mitad exacta del contrato todavía se deben **165.584,89 €** (el **66,2 %** del principal), pero ya se han pagado **143.593,28 €** en intereses (69,7 % del total).
-3. **Punto de inflexión y coste acumulado:**
-   $$k^* = \left\lceil 361 - \frac{0,693147}{0,003743} \right\rceil = \lceil 175,81 \rceil = \text{Mes } 176$$
-   En el **mes 176** (año 14 y 8 meses), los intereses caen a 632,92 € mientras el capital amortizado alcanza por primera vez 633,80 €. Tras 360 cuotas, el desembolso acumulado suma **456.016,78 €**, incluyendo **206.016,78 €** de intereses.
-
-## Comparativa de Amortización Hipotecaria: 15, 20, 25 y 30 Años
-
-La tabla contrasta la evolución de la misma hipoteca de **250.000 € al 4,50 % TIN** en cuatro plazos habituales:
+## Comparativa de plazos: 15, 20, 25 y 30 años (`250.000 €` al `4,50 %` TIN)
 
 | Plazo | Cuota Mensual | Interés Mes 1 | Capital Mes 1 | Punto de Inflexión | Intereses Totales | Desembolso Total |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **15 años (180)** | 1.912,48 € | 937,50 € | 974,98 € | Mes 1 | 94.246,98 € | 344.246,98 € |
 | **20 años (240)** | 1.581,62 € | 937,50 € | 644,12 € | Mes 56 | 129.589,63 € | 379.589,63 € |
 | **25 años (300)** | 1.389,58 € | 937,50 € | 452,08 € | Mes 116 | 166.874,36 € | 416.874,36 € |
 | **30 años (360)** | 1.266,71 € | 937,50 € | 329,21 € | Mes 176 | 206.016,78 € | 456.016,78 € |
 
-La palanca de las amortizaciones voluntarias es extraordinaria: añadir **150,00 € extra al mes** directamente a capital en la hipoteca a 30 años elimina **70 mensualidades** (5 años y 10 meses menos) y ahorra **45.743,43 €** en intereses, manteniendo la seguridad de una cuota contractual más baja.
+Añadir **150,00 € extra al mes** en la hipoteca a 30 años recorta **70 mensualidades** (5 años y 10 meses) y ahorra **`45.743,43 €`** en intereses. En el año 20 ya se habría pagado el **85,5 %** de todos los intereses (`176.235,49 €`), lo que confirma que amortizar anticipadamente rinde mucho más durante la primera década.
 
-## Aspectos Críticos y Errores Comunes al Analizar tu Hipoteca
+## Calculadoras hipotecarias y financieras relacionadas
 
-* **Confundir la cuota hipotecaria con el coste total de la vivienda:** El cuadro cubre únicamente capital e intereses; impuestos inmobiliarios (IBI o predial), seguros de hogar y vida vinculados y comunidad de propietarios se pagan aparte y añaden entre un 15 % y un 25 % al gasto mensual.
-* **Simular recibos con la TAE en vez del TIN:** La TAE sirve para comparar ofertas entre bancos integrando gastos y comisiones, pero el calendario de pagos real se calcula exclusivamente con el **TIN** pactado.
-* **Amortizar anticipadamente demasiado tarde:** En el año 20 de la hipoteca de 250.000 € a 30 años ya se ha pagado el **85,5 %** de todos los intereses (176.235,49 €). El mayor ahorro de los pagos extra se concentra en la primera década.
-* **Pasar por alto comisiones de cancelación anticipada:** Antes de realizar reembolsos extraordinarios en hipotecas fijas, revisa en la escritura las comisiones vigentes y sus topes legales para comprobar que el ahorro neto de intereses supera cualquier penalización.
+- **Hipotecas y Amortización:** [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas) · [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion) · [Calculadora Pago de Hipoteca](/es/calculadoras/calculadora-pago-hipoteca) · [Refinanciamiento Hipotecario](/es/calculadoras/calculadora-de-refinanciamiento-hipotecario) · [Hipoteca a 15 Años](/es/calculadoras/calculadora-de-hipoteca-a-15-anos) · [Hipoteca a 30 Años](/es/calculadoras/calculadora-de-hipoteca-a-30-anos)
+- **Modalidades Especiales:** [Calculadora Préstamo FHA](/es/calculadoras/calculadora-prestamo-fha) · [Calculadora Hipotecas VA](/es/calculadoras/calculadora-de-hipotecas-va) · [Hipotecas Canadiense](/es/calculadoras/calculadora-de-hipotecas-canadiense) · [Calculadora HELOC](/es/calculadoras/calculadora-heloc)
+- **Compra y Alquiler:** [Asequibilidad de Vivienda](/es/calculadoras/calculadora-asequibilidad-vivienda) · [Calculadora de Pago Inicial](/es/calculadoras/calculadora-pago-inicial) · [Alquilar vs. Comprar](/es/calculadoras/calculadora-alquilar-vs-comprar) · [Calculadora de Alquiler](/es/calculadoras/calculadora-de-alquiler)
+- **Tipos, Deuda y Ahorro:** [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos) · [Calculadora TAE](/es/calculadoras/calculadora-tae) · [Calculadora de Interés](/es/calculadoras/calculadora-de-interes) · [Ratio Deuda-Ingreso](/es/calculadoras/calculadora-ratio-deuda-ingreso) · [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto) · [Cuenta de Alto Rendimiento (HYSA)](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento)
