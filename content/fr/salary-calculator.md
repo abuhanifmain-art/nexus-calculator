@@ -1,79 +1,74 @@
 ---
 title: "Calculatrice de Salaire"
-metaTitle: "Calculatrice de Salaire : Horaire, Mensuel et Annuel"
-description: "Convertissez instantanément votre rémunération entre taux horaire, journalier, hebdomadaire, aux deux semaines, mensuel et annuel selon votre temps de travail."
-metaDescription: "Convertissez votre salaire entre taux horaire, journalier, hebdomadaire, aux deux semaines, mensuel et annuel selon votre temps de travail."
-metaKeywords: "calculatrice de salaire, convertisseur de salaire, taux horaire, salaire mensuel, salaire annuel, paie aux deux semaines, 151,67 heures, conversion salaire"
+metaTitle: "Calculatrice de Salaire 2026 — Horaire & Annuel"
+description: "Convertissez votre rémunération (horaire, journalier, hebdo, 2 semaines, 12/13/14 mois, annuel) aux 35h/38h/40h/42h avec estimation du net, comparateur d'offres et TJM indépendant."
+metaDescription: "Calculatrice de salaire 2026 : conversion taux horaire, 151,67h (35h), 12 ou 13 mois, paie aux 2 semaines, estimation du net, comparateur d'offres et TJM CSV."
+metaKeywords: "calculatrice de salaire 2026, convertisseur taux horaire annuel, salaire 151.67 heures, salaire 13 mois, tjm independant, paie aux deux semaines"
 faqs:
-  - question: "Pourquoi un salaire mensuel aux 35 heures en France repose-t-il sur 151,67 heures et non 140 heures ?"
-    answer: "Une année civile comporte 52 semaines réparties sur 12 mois, soit une moyenne de 4,333 semaines par mois et non 4 semaines exactes. La mensualisation légale française multiplie donc 35 heures par 52 semaines puis divise par 12 mois, ce qui donne exactement 151,666... heures, arrondies à 151,67 heures sur la fiche de paie."
-  - question: "Quelle est la différence entre une paie aux deux semaines et une paie bimensuelle au Canada ?"
-    answer: "Une paie aux deux semaines (courante au Québec et au Canada) correspond à un versement tous les 14 jours, soit 26 périodes par année, dont deux mois à trois versements. Une paie bimensuelle s'effectue deux fois par mois à dates fixes (par exemple le 15 et le dernier jour), soit 24 versements par an, chacun étant supérieur de 8,33 % pour un même salaire annuel."
-  - question: "Comment convertir un salaire versé sur 13 mois en France ou en Suisse, ou avec double pécule en Belgique ?"
-    answer: "Pour comparer deux offres sur des bases homogènes, saisissez l'enveloppe annuelle brute complète (13e mois ou pécule de vacances inclus) en période annuelle. Le résultat mensuel affiché représente alors votre revenu mensuel lissé sur 12 mois, même si votre virement mensuel ordinaire vaut un treizième (France, Suisse) ou un 13,92e (Belgique) de ce total."
-  - question: "À quoi sert le paramètre des semaines non rémunérées pour les indépendants et contractuels ?"
-    answer: "Pour un salarié dont les congés payés sont maintenus, les 52 semaines de l'année sont rémunérées et ce champ reste à 0. En revanche, un travailleur indépendant ou contractuel prenant 4 à 6 semaines sans facturation ramène son année rémunérée à 46 ou 48 semaines, réduisant son revenu annuel issu d'un taux horaire ou relevant le tarif nécessaire pour atteindre un revenu cible."
-  - question: "Cette calculatrice convertit-elle un salaire brut en salaire net après impôts ?"
-    answer: "Non : elle convertit une rémunération entre périodes à périmètre constant (brut vers brut, ou net vers net). Pour passer du brut au net, appliquez ensuite les retenues de votre pays : environ 22 % à 25 % de cotisations salariales dans le privé en France avant prélèvement à la source, 13,07 % d'ONSS plus précompte en Belgique, ou les cotisations et impôts applicables en Suisse et au Canada."
+  - question: "Pourquoi un salaire mensuel aux 35 heures en France repose-t-il sur 151,67 heures ?"
+    answer: "Une année civile comporte 52 semaines réparties sur 12 mois, soit 4,3333 semaines par mois en moyenne (et non 4 semaines). La mensualisation légale française multiplie 35 h × 52 ÷ 12 = 151,67 heures mensuelles."
+  - question: "Quelle est la différence entre paie aux deux semaines (26) et paie bimensuelle (24) au Canada ?"
+    answer: "Une paie aux deux semaines (Québec / Canada) tombe tous les 14 jours (26 versements/an, dont deux mois à 3 paies). Une paie bimensuelle tombe deux fois par mois à dates fixes (24 versements/an), chacun étant supérieur de 8,33 % pour un même annuel."
+  - question: "Comment convertir un salaire versé sur 13 mois (France / Suisse) ou 14 mois ?"
+    answer: "Saisissez soit votre enveloppe annuelle brute complète, soit votre mensualité en sélectionnant « Mensuel (13 mois FR/CH) » ou « Mensuel (14 mois) » : le tableau affiche simultanément les équivalents en 12, 13 et 14 mensualités."
+  - question: "Comment passer du salaire brut au salaire net estimé dans la calculatrice ?"
+    answer: "Utilisez le curseur de cotisations et impôts (environ 22 % à 25 % de cotisations salariales dans le privé en France avant prélèvement à la source) pour afficher immédiatement le brut, les retenues et le net estimé sur toutes les périodes."
+  - question: "À quoi servent les semaines non rémunérées pour un indépendant ou contractuel ?"
+    answer: "Un salarié bénéficiant de congés payés laisse ce champ à 0 (52 semaines payées). Un contractuel prenant 4 semaines sans facturation ramène son année rémunérée à 48 semaines, ce qui baisse son annuel de 7,69 % à taux horaire constant."
+  - question: "Comment calculer son TJM (Taux Journalier Moyen) équivalent salarié ?"
+    answer: "Dans l'onglet « Salarié vs. Indépendant (TJM) », indiquez le brut annuel salarié visé, les semaines non facturées, les charges sociales, la mutuelle et le taux d'occupation facturable pour obtenir le TJM et le taux horaire minimums requis."
+  - question: "Pourquoi multiplier un salaire hebdomadaire par 4 fausse-t-il le revenu mensuel ?"
+    answer: "Parce qu'un mois moyen compte 4,3333 semaines. Multiplier par 4 omet quatre semaines entières par an, soit une sous-estimation de 7,69 % (291,67 €/mois oubliés sur 45 500 €/an)."
+  - question: "Comment comparer une offre en télétravail à une offre mieux payée en présentiel ?"
+    answer: "L'onglet « Comparateur Offres & Trajet » intègre le temps de trajet aller-retour quotidien et les frais annuels de transport pour révéler le taux horaire réel effectif de chaque offre."
 ---
 
-## Convertir un Salaire Entre Toutes les Périodes de Paie
+Comparer deux offres d'emploi en France, en Belgique, en Suisse ou au Canada — ou chiffrer un passage vers le statut d'indépendant — impose de ramener chaque rémunération sur une base homogène. Notre **Calculatrice de Salaire 2026** réunit trois modules en temps réel : **(1) Convertisseur Brut & Net sur 9 Fréquences** (horaire, journalier, hebdo, aux 2 semaines 26×, bimensuel 24×, mensuel 12×, 13× et 14×, annuel + export CSV), **(2) Comparateur d'Offres avec Temps de Trajet**, et **(3) Calculateur de TJM Indépendant Équivalent Salarié**. Complétez votre analyse avec notre [Calculatrice Salaire Horaire en Annuel](/fr/calculatrices/calculatrice-de-salaire-horaire-en-annuel), la [Calculatrice Salaire Annuel en Horaire](/fr/calculatrices/calculatrice-de-salaire-annuel-en-horaire) et la [Calculatrice Salaire Bihebdomadaire](/fr/calculatrices/calculatrice-de-salaire-bihebdomadaire).
 
-Comparer deux offres d'emploi ou évaluer un passage vers le statut d'indépendant devient rapidement trompeur lorsque les rémunérations sont annoncées sur des bases hétérogènes : taux horaire au Québec ou en intérim, taux journalier moyen (TJM) pour les consultants, salaire mensuel brut sur 12 ou 13 mois en France et en Suisse, ou enveloppe annuelle globale. Multiplier un salaire hebdomadaire par 4 pour estimer un revenu mensuel crée déjà une erreur de **7,69 %**.
+---
 
-Notre **Calculatrice de Salaire** convertit instantanément un montant — horaire, journalier, hebdomadaire, mensuel ou annuel — vers toutes les fréquences de paie, y compris la paie aux deux semaines, selon vos heures hebdomadaires, vos jours ouvrés et vos semaines non rémunérées.
+## 1. Formules Exactes de Conversion Salariale (151,67 h & 13 Mois)
 
-## Formules Exactes de Conversion Salariale
+Avec `S_eff = 52 − Semaines Sans Solde`, toute saisie est d'abord convertie en **Salaire Brut Annuel ($R_{\text{ann}}$)** :
 
-L'outil calcule d'abord le nombre de semaines rémunérées dans l'année ($S_{\text{eff}}$) et le nombre moyen d'heures par jour ouvré ($h_j$) :
+$$R_{\text{ann}} = T_h \times H_{\text{sem}} \times S_{\text{eff}}, \qquad R_{12} = \frac{R_{\text{ann}}}{12}, \qquad R_{13} = \frac{R_{\text{ann}}}{13}, \qquad R_{2\text{sem}} = \frac{R_{\text{ann}}}{26}$$
 
-$$S_{\text{eff}} = 52 - S_{\text{np}}, \qquad h_j = \frac{H_{\text{sem}}}{J_{\text{sem}}}$$
+- **Mensualisation française (35 h) :** `35 × 52 ÷ 12 = 151,67 h/mois`.
+- **Simulation fiscale dédiée :** Pour affiner cotisations sociales et impôt sur le revenu, utilisez le [Calculateur Salaire Brut Net](/fr/calculatrices/calculateur-salaire-brut-net), la [Calculatrice Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu) et le [Calculateur Heures Supplémentaires](/fr/calculatrices/calculateur-heures-supplementaires).
 
-Tout montant saisi est converti vers la base annuelle de référence ($R_{\text{ann}}$), puis décliné sur chaque période :
+---
 
-$$R_{\text{ann}} = T_h \times H_{\text{sem}} \times S_{\text{eff}} = T_j \times J_{\text{sem}} \times S_{\text{eff}} = R_{\text{hebdo}} \times S_{\text{eff}} = 12 \times R_{\text{mens}}$$
+## 2. Exemple Chiffré Vérifié : 45 500 € Bruts/An aux 35 Heures
 
-$$R_{\text{mens}} = \frac{R_{\text{ann}}}{12}, \qquad R_{\text{hebdo}} = \frac{R_{\text{ann}}}{S_{\text{eff}}}, \qquad R_{2\text{sem}} = 2 \times R_{\text{hebdo}}, \qquad T_j = \frac{R_{\text{hebdo}}}{J_{\text{sem}}}, \qquad T_h = \frac{R_{\text{hebdo}}}{H_{\text{sem}}}$$
+1. **Base de travail :** `35 h` sur `5 jours` (`7,00 h/jour`), `151,67 h/mois`, `1 820 h/an` (52 semaines payées).
+2. **Équivalences brutes exactes :**
+   - **Mensuel (12 mois) :** **3 791,67 €/mois** · **Mensuel (13 mois) :** **3 500,00 €/mois**
+   - **Hebdomadaire :** **875,00 €** · **Aux 2 semaines (26) :** **1 750,00 €** · **Bimensuel (24) :** **1 895,83 €**
+   - **Journalier :** **175,00 €/jour** · **Horaire :** **25,00 €/heure**
+3. **Effet de 4 semaines sans solde (`48 semaines`) :** À 25,00 €/h aux 35 h, le revenu annuel passe de `45 500 €` à **42 000,00 €** (`-3 500 €` soit `-7,69 %`).
 
-### Définition des variables en euros (€) ou dollars canadiens (CAD)
+---
 
-* **$R_{\text{ann}}, R_{\text{mens}}, R_{\text{hebdo}}, R_{2\text{sem}}$** : rémunérations annuelle, mensuelle (12 mois), hebdomadaire et aux deux semaines (26 versements si $S_{\text{np}} = 0$), en euros (€) ou en dollars canadiens (CAD).
-* **$T_h$ et $T_j$** : taux horaire et rémunération journalière correspondants (bruts ou nets selon la donnée initiale).
-* **$H_{\text{sem}}$ et $J_{\text{sem}}$** : heures contractuelles par semaine ($35\text{ h}$ en France, $38\text{ h}$ en Belgique, $40\text{ h}$ au Canada, $42\text{ h}$ en Suisse) et jours travaillés par semaine (généralement $5$).
-* **$S_{\text{np}}$** : semaines non rémunérées par an ($0$ pour un salarié en congés payés ; congés sans solde ou intercontrats pour un indépendant).
+## 3. Comparatif des Standards de Temps de Travail Francophones (45 500 €/an)
 
-## Exemple Chiffré Pas à Pas : Salarié Temps Plein vs Contractuel
+| Régime de Référence | Heures / Sem. | Heures / Mois | Semaines Payées | Taux Horaire | Taux Journalier (5 j) | Salaire Mensuel (12×) |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| **France (durée légale)** | 35,0 h | 151,67 h | 52 | **25,00 €** | 175,00 € | 3 791,67 € |
+| **Belgique (temps plein)** | 38,0 h | 164,67 h | 52 | **23,03 €** | 175,00 € | 3 791,67 € |
+| **Allemagne / Autriche** | 38,5 h | 166,83 h | 52 | **22,73 €** | 175,00 € | 3 791,67 € |
+| **Canada / Québec** | 40,0 h | 173,33 h | 52 | **21,88 €** | 175,00 € | 3 791,67 € |
+| **Suisse (moyenne)** | 42,0 h | 182,00 h | 52 | **20,83 €** | 175,00 € | 3 791,67 € |
 
-Prenons un salarié rémunéré **45 500 € bruts/an**, travaillant **35 heures** sur **5 jours par semaine**, avec congés payés inclus ($S_{\text{np}} = 0$, soit $S_{\text{eff}} = 52$ semaines).
+---
 
-1. **Temps de travail mensualisé et journalier** :
-   $h_j = 35 / 5 = \mathbf{7{,}00\text{ h / jour}}$ et heures mensualisées $= 35 \times 52 / 12 = \mathbf{151{,}67\text{ h / mois}}$.
-2. **Équivalences salariales exactes** :
-   * Mensuel lissé : $45\,500 / 12 = \mathbf{3\,791{,}67\text{ € / mois}}$.
-   * Hebdomadaire : $45\,500 / 52 = \mathbf{875{,}00\text{ € / semaine}}$.
-   * Aux deux semaines : $875{,}00 \times 2 = \mathbf{1\,750{,}00\text{ € / 2 semaines}}$.
-   * Journalier : $875{,}00 / 5 = \mathbf{175{,}00\text{ € / jour}}$.
-   * Horaire : $875{,}00 / 35 = \mathbf{25{,}00\text{ € / heure}}$.
-3. **Effet de 4 semaines non rémunérées** :
-   Un contractuel payé **25,00 €/h** aux 35 heures qui prend **4 semaines sans solde** ($S_{\text{eff}} = 48$) perçoit $25{,}00 \times 35 \times 48 = \mathbf{42\,000{,}00\text{ € / an}}$ (**3 500,00 €/mois**), soit **3 500 € de moins (-7,69 %)**. Pour préserver 45 500 € annuels sur 48 semaines, son taux horaire doit atteindre $45\,500 / (35 \times 48) = \mathbf{27{,}08\text{ € / h}}$ (+8,33 %).
+## 4. Transformer son Salaire en Budget et Capacité d'Emprunt
 
-## Comparatif des Standards de Temps de Travail Francophones
+Reportez votre net mensuel dans notre [Calculateur de Budget](/fr/calculatrices/calculateur-budget), le [Calculateur de Loyer](/fr/calculatrices/calculateur-de-loyer) et le [Calculateur Ratio d'Endettement](/fr/calculatrices/calculateur-ratio-endettement) pour vérifier le plafond HCSF de 35 %.
 
-Pour une **rémunération annuelle identique de 45 500 €** (transposable à l'identique en **CAD** ou en **CHF**), voici la variation réelle du taux horaire selon la durée hebdomadaire du pays :
+---
 
-| Régime de Référence | Heures / Sem. | Heures / Mois | Semaines Payées | Taux Horaire | Taux Journalier (5 j) | Salaire Mensuel |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **France (durée légale)** | 35 h | 151,67 h | 52 | **25,00 €** | 175,00 € | 3 791,67 € |
-| **Belgique (temps plein)** | 38 h | 164,67 h | 52 | **23,03 €** | 175,00 € | 3 791,67 € |
-| **Canada / Québec** | 40 h | 173,33 h | 52 | **21,88 €** | 175,00 € | 3 791,67 € |
-| **Suisse (moyenne)** | 42 h | 182,00 h | 52 | **20,83 €** | 175,00 € | 3 791,67 € |
-| **Indépendant (6 sem. sans solde)** | 40 h | 153,33 h | 46 | **24,73 €** | 197,83 € | 3 791,67 € |
+## Calculateurs de Salaire, Impôts et Finances Associés
 
-À enveloppe annuelle constante, passer de **35 h** à **42 h** réduit la rémunération horaire réelle de **25,00 €** à **20,83 €** (-16,67 %).
-
-## Spécificités Nationales et Erreurs Fréquentes de Conversion
-
-* **Abandonnez la règle des 4 semaines par mois** : un mois compte **4,333 semaines** ($52 / 12$). Multiplier une paie hebdomadaire par 4 ou une paie aux deux semaines par 2 sous-estime votre revenu mensuel réel de **7,69 %** (soit **291,67 €/mois** oubliés sur 45 500 €/an).
-* **Distinguez paie aux deux semaines et paie bimensuelle** : au Canada, **45 500 CAD/an** donnent **1 750,00 CAD** aux deux semaines (26 paies), contre **1 895,83 CAD** en paie bimensuelle (24 paies).
-* **Comparez toujours sur l'enveloppe annuelle brute complète** : un salaire français ou suisse de **3 500 € sur 13 mois** équivaut à **45 500 €/an**, soit **3 791,67 €** lissés sur 12 mois ; en Belgique, double pécule de vacances et prime de fin d'année portent souvent la base autour de **13,92 mois**.
-* **Forfait jours cadres et tarif journalier d'indépendant** : pour un cadre français au forfait **218 jours/an**, la valeur par jour travaillé atteint **208,72 €** pour 45 500 €. Un travailleur indépendant doit majorer son taux journalier équivalent salarié afin d'absorber cotisations sociales, mutuelle, assurance professionnelle et périodes non facturées.
+- **Salaire, Paie et Temps :** [Horaire en Annuel](/fr/calculatrices/calculatrice-de-salaire-horaire-en-annuel) · [Annuel en Horaire](/fr/calculatrices/calculatrice-de-salaire-annuel-en-horaire) · [Salaire Bihebdomadaire](/fr/calculatrices/calculatrice-de-salaire-bihebdomadaire) · [Salaire Brut Net](/fr/calculatrices/calculateur-salaire-brut-net) · [Heures Supplémentaires](/fr/calculatrices/calculateur-heures-supplementaires) · [Calculateur de Commission](/fr/calculatrices/calculateur-de-commission) · [Calculateur d'Heures](/fr/calculatrices/calculateur-d-heures)
+- **Impôts, Cotisations et Retraite :** [Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu) · [Impôt Mariage](/fr/calculatrices/calculateur-impot-mariage) · [Sécurité Sociale](/fr/calculatrices/calculateur-de-securite-sociale) · [Calculateur 401(k)](/fr/calculatrices/calculateur-401k) · [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite) · [Calculatrice Roth IRA](/fr/calculatrices/calculatrice-roth-ira)
+- **Budget, Logement et Crédit :** [Calculateur de Budget](/fr/calculatrices/calculateur-budget) · [Calculateur de Loyer](/fr/calculatrices/calculateur-de-loyer) · [Ratio d'Endettement](/fr/calculatrices/calculateur-ratio-endettement) · [Épargne Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement) · [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne) · [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation) · [Prêt Personnel](/fr/calculatrices/calculateur-pret-personnel) · [Calculatrice de Paiement](/fr/calculatrices/calculatrice-de-paiement) · [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire)

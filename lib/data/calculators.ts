@@ -595,14 +595,56 @@ const baseCalculators: CalculatorDef[] = [
     },
     title: "Salary Calculator",
     category: "Financial",
-    description: "Convert your salary across hourly, daily, weekly, monthly, and annual ranges.",
+    description: "Convert wages across hourly, daily, weekly, biweekly, semi-monthly, 12/13/14-month, and annual pay with estimated net take-home, commute job-offer comparison, and freelance equivalency.",
     meta: {
-      title: "Salary Calculator | Hourly to Annual Income Converter",
-      description: "Easily convert your wage between hourly, daily, weekly, monthly, and annual amounts with our global Salary Calculator.",
-      keywords: "salary calculator, wage converter, hourly to salary, monthly income calculator, annual pay, paycheck calculator",
-      lastUpdated: "2025-03-01"
+      title: "Salary Calculator 2026 — Hourly, Monthly & Annual",
+      description: "2026 Salary Calculator: convert hourly, daily, weekly, biweekly, 12/13/14-month & annual pay with net take-home estimates, job offer commute value, freelance rate & CSV.",
+      keywords: "salary calculator 2026, hourly to annual salary, monthly salary converter, gross to net pay, 13th 14th salary, job offer commute comparison",
+      lastUpdated: "2026-12-24"
     },
-    fields: [], // Handled by custom view
+    translations: {
+      es: {
+        title: "Calculadora de Salario",
+        description: "Convierte sueldos entre hora, día, semana, quincena, bisemanal, 12 o 14 pagas y anual con estimación de neto, comparador de ofertas con traslado y tarifa de autónomo.",
+        meta: {
+          title: "Calculadora de Salario 2026 — Anual, 12 y 14 Pagas",
+          description: "Calculadora de salario 2026: convierte tarifa por hora, quincenal, 12 o 14 pagas y anual con neto estimado, comparador de ofertas, tarifa autónomo y CSV.",
+          keywords: "calculadora de salario 2026, conversor sueldo anual a mensual, 12 y 14 pagas, sueldo por hora, tarifa autonomo freelance, sueldo neto estimado",
+        },
+      },
+      fr: {
+        title: "Calculatrice de Salaire",
+        description: "Convertissez votre rémunération (horaire, journalier, hebdo, 2 semaines, 12/13/14 mois, annuel) aux 35h/38h/40h/42h avec estimation du net, comparateur d'offres et TJM indépendant.",
+        meta: {
+          title: "Calculatrice de Salaire 2026 — Horaire & Annuel",
+          description: "Calculatrice de salaire 2026 : conversion taux horaire, 151,67h (35h), 12 ou 13 mois, paie aux 2 semaines, estimation du net, comparateur d'offres et TJM CSV.",
+          keywords: "calculatrice de salaire 2026, convertisseur taux horaire annuel, salaire 151.67 heures, salaire 13 mois, tjm independant, paie aux deux semaines",
+        },
+      },
+      de: {
+        title: "Gehaltsrechner",
+        description: "Rechnen Sie Stunden-, Tages-, Wochen-, 12/13/14-Monats- und Jahresgehalt (35–42 Std.) um – inklusive Netto-Schätzung, Jobangebots-Pendelvergleich & Freiberufler-Stundensatz.",
+        meta: {
+          title: "Gehaltsrechner 2026 – Stunden-, Monats- & Jahreslohn",
+          description: "Gehaltsrechner 2026: Stundenlohn, Monatsgehalt (12×/13×/14×), Jahresbrutto & Netto-Schätzung für 35–42 Std. (DE/AT/CH), Pendel-Jobvergleich, Freiberufler-Satz & CSV.",
+          keywords: "gehaltsrechner 2026, stundenlohn jahresgehalt umrechner, 13 monatsgehalt, 14 gehalt oesterreich, brutto netto schaetzung, freiberufler stundensatz",
+        },
+      },
+    },
+    defaultValues: {
+      amount: 50000,
+      period: "annually",
+      hoursPerWeek: 40,
+      daysPerWeek: 5,
+      unpaidWeeks: 0,
+    },
+    fields: [
+      { id: "amount", label: "Compensation Amount", type: "currency", defaultValue: 50000, min: 1 },
+      { id: "hoursPerWeek", label: "Hours per Week", type: "number", defaultValue: 40, min: 1, max: 120 },
+      { id: "daysPerWeek", label: "Days per Week", type: "number", defaultValue: 5, min: 1, max: 7 },
+      { id: "unpaidWeeks", label: "Unpaid Weeks per Year", type: "number", defaultValue: 0, min: 0, max: 51 },
+      { id: "effectiveTaxSocialPct", label: "Effective Tax & Social (%)", type: "percent", defaultValue: 25, min: 0, max: 75 },
+    ],
     logicModule: "financial"
   },
   {
