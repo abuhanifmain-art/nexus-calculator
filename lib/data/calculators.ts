@@ -2806,32 +2806,50 @@ Input your current age, planned retirement age, current salary, and contribution
     },
     title: "Marriage Tax Calculator",
     category: "Financial",
-    description: "Determine if getting married will result in a tax penalty or a tax bonus based on your combined incomes.",
+    description: "Calculate your 2026 marriage tax penalty or bonus across US IRS, Spain IRPF, France Quotient Familial & Décote, and Germany § 32a EStG Ehegattensplitting.",
     meta: {
-      title: "Marriage Tax Calculator | Penalty or Bonus?",
-      description: "Free Marriage Tax Calculator. Check if filing taxes jointly will result in a marriage tax penalty or bonus based on combined progressive tax brackets.",
-      keywords: "marriage tax calculator, marriage penalty calculate, marriage bonus, filing jointly vs separately, tax brackets marriage",
-      lastUpdated: "2025-01-01"
+      title: "Marriage Tax Calculator 2026: Penalty or Bonus?",
+      description: "Free 2026 Marriage Tax Calculator: compare Single vs. Married Jointly & Separately across US IRS 2026, Spain IRPF, France Quotient Familial/Décote & Germany Ehegattensplitting.",
+      keywords: "marriage tax calculator 2026, marriage penalty calculator, marriage tax bonus, married filing jointly vs single, salt cap marriage penalty, ehegattensplitting",
+      lastUpdated: "2026-12-24"
     },
-    fields: [],
-    logicModule: "financial",
-    seoContent: `
-## Understanding the Marriage Tax Penalty and Bonus
-
-When a couple gets married and files their taxes jointly, their combined income may push them into a different tax situation than if they filed as two singles. Depending on how much each partner earns and the specific tax brackets of their country, this can result in either a "Marriage Bonus" or a "Marriage Penalty."
-
-### What is a Marriage Penalty?
-
-A marriage penalty occurs when a married couple pays more in income taxes filing jointly than they would have paid if they each remained single and filed individual returns. This often happens structurally in progressive tax systems when both spouses earn similar incomes, pushing their combined income into a disproportionately higher tax bracket.
-
-### What is a Marriage Bonus?
-
-Conversely, a marriage bonus happens when a married couple pays less in taxes filing jointly than they would have if they stayed single. This scenario is most common when one spouse earns significantly more than the other. The jointly filed return allows the higher earner to essentially "use" some of the lower earner's lower tax brackets, bringing their overall tax burden down.
-
-### Using the Calculator
-
-Enter the annual income for both Partner 1 and Partner 2. The calculator will estimate the total taxes owed if both partners filed as single individuals and compare it to the estimated taxes if they file jointly. It will immediately show you whether you can expect a tax bonus or penalty. Please note this provides a generalized estimation based on standard progressive bracket models to help international visitors conceptualize this financial consideration.
-    `
+    translations: {
+      es: {
+        title: "Calculadora de Impuesto por Matrimonio",
+        description: "Compara declaración conjunta vs. individual en el IRPF 2026, bono o penalización fiscal en EE. UU., Francia y Alemania con curva de reparto salarial.",
+        meta: {
+          title: "Calculadora Impuesto Matrimonio 2026: IRPF",
+          description: "Calcula gratis si conviene la declaración conjunta o individual en el IRPF 2026: reducción de 3.400 €, mínimo personal, hijos y simulador multi-país.",
+          keywords: "calculadora impuesto matrimonio 2026, declaracion conjunta o individual irpf, bono fiscal matrimonio, penalizacion fiscal pareja, reduccion tributacion conjunta"
+        }
+      },
+      fr: {
+        title: "Calculateur d'Impôt Mariage et PACS",
+        description: "Simulez le gain ou la pénalité d'impôt 2026 après mariage ou PACS : quotient familial, décote, taux individualisé PAS et comparateur multi-pays.",
+        meta: {
+          title: "Calculateur Impôt Mariage & PACS 2026",
+          description: "Simulez gratuitement l'impact fiscal du mariage ou du PACS en 2026 : barème progressif, quotient familial 2 parts, décote couple et taux individualisé.",
+          keywords: "calculateur impot mariage 2026, impot mariage ou pacs, quotient familial 2 parts, decote couple penalite, taux individualise pas"
+        }
+      },
+      de: {
+        title: "Heiratsstrafe- & Ehegattensplitting-Rechner",
+        description: "Berechnen Sie 2026 Splittingvorteil oder Heiratsstrafe nach § 32a EStG inkl. Soli, Kirchensteuer, Steuerklassen-Simulator (III/V vs. IV/IV mit Faktor) und US-Vergleich.",
+        meta: {
+          title: "Heiratsstrafe-Rechner 2026: Splitting-Bonus",
+          description: "Kostenloser Heiratsstrafe- & Ehegattensplitting-Rechner 2026 (§ 32a EStG): Einzel- vs. Zusammenveranlagung, Steuerklassen III/V vs. IV mit Faktor & CSV.",
+          keywords: "heiratsstrafe rechner 2026, ehegattensplitting rechner 2026, steuerklasse 3 5 vs 4 mit faktor, heiratsbonus berechnen, zusammenveranlagung vergleich"
+        }
+      }
+    },
+    fields: [
+      { id: "country", label: "Tax Regime (US / ES / FR / DE)", type: "select", defaultValue: "US", options: [{ label: "United States (IRS 2026)", value: "US" }, { label: "Spain (IRPF 2026)", value: "ES" }, { label: "France (Barème 2026)", value: "FR" }, { label: "Germany (§ 32a EStG 2026)", value: "DE" }] },
+      { id: "partner1Income", label: "Partner 1 Annual Income", type: "number", defaultValue: 420000 },
+      { id: "partner2Income", label: "Partner 2 Annual Income", type: "number", defaultValue: 420000 },
+      { id: "partner1PreTax", label: "Partner 1 Pre-Tax Deductions", type: "number", defaultValue: 24500 },
+      { id: "dependentChildren", label: "Dependent Children", type: "number", defaultValue: 0 }
+    ],
+    logicModule: "financial"
   },
   {
     slug: "annuity-calculator",
