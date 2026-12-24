@@ -950,6 +950,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "battery-runtime-calculator",
     "electricity-cost-calculator",
     "business-loan-calculator",
+    "used-car-loan-calculator",
   ],
   'molality-calculator': [
     "mole-calculator",
@@ -959,6 +960,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "battery-runtime-calculator",
     "electricity-cost-calculator",
     "cap-rate-calculator",
+    "used-car-loan-calculator",
   ],
   'mole-calculator': [
     "molar-mass-calculator",
@@ -968,6 +970,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "inverter-calculator",
     "battery-runtime-calculator",
     "cap-rate-calculator",
+    "used-car-loan-calculator",
   ],
   'molar-mass-calculator': [
     "percent-composition-calculator",
@@ -977,6 +980,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "solar-panel-calculator",
     "inverter-calculator",
     "cap-rate-calculator",
+    "used-car-loan-calculator",
   ],
   'percent-composition-calculator': [
     "molarity-dilution-calculator",
@@ -996,6 +1000,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "molar-mass-calculator",
     "percent-composition-calculator",
     "business-loan-calculator",
+    "used-car-loan-calculator",
   ],
   'dilution-calculator': [
     "stoichiometry-calculator",
@@ -1005,6 +1010,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "mole-calculator",
     "molar-mass-calculator",
     "cap-rate-calculator",
+    "used-car-loan-calculator",
   ],
   'stoichiometry-calculator': [
     "empirical-formula-calculator",
@@ -1014,6 +1020,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "molality-calculator",
     "percent-composition-calculator",
     "cap-rate-calculator",
+    "used-car-loan-calculator",
   ],
   'empirical-formula-calculator': [
     "molecular-formula-calculator",
@@ -1023,6 +1030,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "stoichiometry-calculator",
     "molarity-calculator",
     "cap-rate-calculator",
+    "used-car-loan-calculator",
   ],
   'molecular-formula-calculator': [
     "balancing-chemical-equations-calculator",
@@ -1032,6 +1040,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "mole-calculator",
     "stoichiometry-calculator",
     "cap-rate-calculator",
+    "used-car-loan-calculator",
   ],
   'balancing-chemical-equations-calculator': [
     "ph-calculator",
@@ -1041,6 +1050,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "molar-mass-calculator",
     "molarity-calculator",
     "business-loan-calculator",
+    "used-car-loan-calculator",
   ],
   'ph-calculator': [
     "poh-calculator",
@@ -1050,6 +1060,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "stoichiometry-calculator",
     "balancing-chemical-equations-calculator",
     "business-loan-calculator",
+    "used-car-loan-calculator",
   ],
   'poh-calculator': [
     "pka-calculator",
@@ -1059,6 +1070,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "molarity-dilution-calculator",
     "stoichiometry-calculator",
     "business-loan-calculator",
+    "used-car-loan-calculator",
   ],
   'pka-calculator': [
     "henderson-hasselbalch-equation-calculator",
@@ -1068,6 +1080,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "dilution-calculator",
     "stoichiometry-calculator",
     "business-loan-calculator",
+    "used-car-loan-calculator",
   ],
   'henderson-hasselbalch-equation-calculator': [
     "buffer-calculator",
@@ -1077,6 +1090,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "molarity-calculator",
     "dilution-calculator",
     "business-loan-calculator",
+    "used-car-loan-calculator",
   ],
   'buffer-calculator': [
     "acid-base-calculator",
@@ -1086,6 +1100,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "poh-calculator",
     "molarity-calculator",
     "business-loan-calculator",
+    "used-car-loan-calculator",
   ],
   'acid-base-calculator': [
     "ka-calculator",
@@ -1095,10 +1110,17 @@ export const calculatorRelationships: Record<string, string[]> = {
     "ph-calculator",
     "poh-calculator",
     "business-loan-calculator",
+    "used-car-loan-calculator",
   ],
   'ka-calculator': [
-    'kb-calculator', 'pka-calculator', 'acid-base-calculator', 'buffer-calculator',
-    'henderson-hasselbalch-equation-calculator', 'ph-calculator', 'poh-calculator'
+    "kb-calculator",
+    "pka-calculator",
+    "acid-base-calculator",
+    "buffer-calculator",
+    "henderson-hasselbalch-equation-calculator",
+    "ph-calculator",
+    "poh-calculator",
+    "used-car-loan-calculator",
   ],
   'kb-calculator': [
     "equilibrium-constant-calculator",
@@ -1243,6 +1265,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "stoichiometry-calculator",
     "mole-calculator",
     "cap-rate-calculator",
+    "used-car-loan-calculator",
   ],
   'combined-gas-law-calculator': [
     "boyles-law-calculator",
@@ -1252,14 +1275,25 @@ export const calculatorRelationships: Record<string, string[]> = {
     "hess-law-calculator",
     "stoichiometry-calculator",
     "cap-rate-calculator",
+    "used-car-loan-calculator",
   ],
   'boyles-law-calculator': [
-    'charles-law-calculator', 'combined-gas-law-calculator', 'ideal-gas-law-calculator', 'specific-heat-calculator',
-    'calorimetry-calculator', 'stoichiometry-calculator'
+    "charles-law-calculator",
+    "combined-gas-law-calculator",
+    "ideal-gas-law-calculator",
+    "specific-heat-calculator",
+    "calorimetry-calculator",
+    "stoichiometry-calculator",
+    "used-car-loan-calculator",
   ],
   'charles-law-calculator': [
-    'boyles-law-calculator', 'combined-gas-law-calculator', 'ideal-gas-law-calculator', 'specific-heat-calculator',
-    'calorimetry-calculator', 'mole-calculator'
+    "boyles-law-calculator",
+    "combined-gas-law-calculator",
+    "ideal-gas-law-calculator",
+    "specific-heat-calculator",
+    "calorimetry-calculator",
+    "mole-calculator",
+    "used-car-loan-calculator",
   ],
 
   // ─── Health & Fitness ────────────────────────────
@@ -1288,8 +1322,13 @@ export const calculatorRelationships: Record<string, string[]> = {
     'macro-calculator'
   ],
   'healthy-weight-calculator': [
-    'bmi-calculator', 'calorie-calculator', 'ideal-weight-calculator',
-    'body-fat-calculator', 'bmr-calculator', 'macro-calculator'
+    "bmi-calculator",
+    "calorie-calculator",
+    "ideal-weight-calculator",
+    "body-fat-calculator",
+    "bmr-calculator",
+    "macro-calculator",
+    "used-car-loan-calculator",
   ],
   'pace-calculator': [
     'time-calculator', 'calorie-calculator', 'bmi-calculator', 'bmr-calculator',
@@ -1473,7 +1512,13 @@ export const calculatorRelationships: Record<string, string[]> = {
     'standard-deviation-calculator', 'statistics-calculator', 'probability-calculator', 'p-value-calculator', 't-test-calculator', 'variance-calculator', 'confidence-interval-calculator'
   ],
   'variance-calculator': [
-    'standard-deviation-calculator', 'statistics-calculator', 'z-score-calculator', 't-test-calculator', 'mean-calculator', 'confidence-interval-calculator'
+    "standard-deviation-calculator",
+    "statistics-calculator",
+    "z-score-calculator",
+    "t-test-calculator",
+    "mean-calculator",
+    "confidence-interval-calculator",
+    "used-car-loan-calculator",
   ],
   'mean-calculator': [
     'median-calculator', 'mode-calculator', 'standard-deviation-calculator', 'variance-calculator', 'statistics-calculator', 'z-score-calculator', 'confidence-interval-calculator'
@@ -1485,6 +1530,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "variance-calculator",
     "statistics-calculator",
     "cap-rate-calculator",
+    "used-car-loan-calculator",
   ],
   'mode-calculator': [
     "mean-calculator",
@@ -1493,6 +1539,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "variance-calculator",
     "statistics-calculator",
     "cap-rate-calculator",
+    "used-car-loan-calculator",
   ],
   't-test-calculator': [
     "p-value-calculator",
@@ -1501,6 +1548,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "z-score-calculator",
     "confidence-interval-calculator",
     "cap-rate-calculator",
+    "used-car-loan-calculator",
   ],
 
   'confidence-interval-calculator': [
@@ -1518,6 +1566,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "bmi-calculator",
     "height-calculator",
     "finance-calculator",
+    "used-car-loan-calculator",
   ],
   'date-calculator': [
     "age-calculator",
@@ -1585,9 +1634,18 @@ export const calculatorRelationships: Record<string, string[]> = {
     "cap-rate-calculator",
   ],
   'conversion-calculator': [
-    'scientific-calculator', 'fraction-calculator', 'percentage-calculator',
-    'currency-calculator', 'margin-calculator', 'binary-calculator', 'concrete-calculator', 'volume-calculator',
-    'height-calculator', 'ip-subnet-calculator', 'time-calculator'
+    "scientific-calculator",
+    "fraction-calculator",
+    "percentage-calculator",
+    "currency-calculator",
+    "margin-calculator",
+    "binary-calculator",
+    "concrete-calculator",
+    "used-car-loan-calculator",
+    "height-calculator",
+    "ip-subnet-calculator",
+    "time-calculator",
+    "volume-calculator",
   ],
   'currency-calculator': [
     "vat-calculator",
@@ -1620,6 +1678,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "finance-calculator",
     "cap-rate-calculator",
     "business-loan-calculator",
+    "used-car-loan-calculator",
   ],
   'cd-calculator': [
     "high-yield-savings-calculator",
@@ -1849,8 +1908,13 @@ export const calculatorRelationships: Record<string, string[]> = {
     "va-mortgage-calculator",
   ],
   'snow-day-calculator': [
-    'celsius-to-fahrenheit', 'fahrenheit-to-celsius', 'date-calculator',
-    'time-calculator', 'mph-to-kmh', 'conversion-calculator'
+    "celsius-to-fahrenheit",
+    "fahrenheit-to-celsius",
+    "date-calculator",
+    "time-calculator",
+    "mph-to-kmh",
+    "conversion-calculator",
+    "used-car-loan-calculator",
   ],
   // ─── Automotive & Mileage Converters ─────────────
   'km-to-miles': [
@@ -1866,8 +1930,15 @@ export const calculatorRelationships: Record<string, string[]> = {
     'miles-to-km', 'rv-loan-calculator', 'motorcycle-loan-calculator', 'boat-loan-calculator', 'conversion-calculator'
   ],
   'mph-to-kmh': [
-    'lease-calculator', 'auto-loan-calculator', 'km-to-miles',
-    'miles-to-km', 'motorcycle-loan-calculator', 'rv-loan-calculator', 'velocity-calculator', 'conversion-calculator'
+    "lease-calculator",
+    "auto-loan-calculator",
+    "km-to-miles",
+    "miles-to-km",
+    "motorcycle-loan-calculator",
+    "rv-loan-calculator",
+    "velocity-calculator",
+    "used-car-loan-calculator",
+    "conversion-calculator",
   ],
   'psi-to-bar': [
     'lease-calculator', 'auto-loan-calculator', 'motorcycle-loan-calculator',

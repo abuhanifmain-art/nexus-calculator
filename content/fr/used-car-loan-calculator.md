@@ -1,88 +1,68 @@
 ---
 title: "Calculatrice de Prêt Auto d'Occasion"
-metaTitle: "Calculatrice de Prêt Auto d'Occasion : Crédit et TAEG"
-description: "Calculez vos mensualités, le coût total des intérêts et l'amortissement d'un crédit automobile pour l'achat d'un véhicule d'occasion."
-metaDescription: "Simulez vos mensualités de crédit auto pour un véhicule d'occasion. Calculez le TAEG, l'apport, la reprise et le coût total sur 36, 48 ou 60 mois."
-metaKeywords: "calculatrice prêt auto occasion, simulation crédit voiture occasion, calcul mensualité crédit auto, TAEG prêt auto occasion, financement véhicule occasion"
+metaTitle: "Prêt Auto Occasion 2026 — Mensualité, TAEG & Cote"
+description: "Calculatrice de Prêt Auto d'Occasion 2026 : mensualité, TAEG effectif, apport et reprise, cote vs solde à 24 mois, règle 20/4/10, comparateur 2 offres et CSV."
+metaDescription: "Calculatrice de Prêt Auto d'Occasion 2026 : mensualité, TAEG effectif, apport et reprise, cote vs solde à 24 mois, règle 20/4/10, comparateur 2 offres et CSV."
 faqs:
-  - question: "Pourquoi les taux de crédit pour une voiture d'occasion sont-ils plus élevés que pour une voiture neuve ?"
-    answer: "Deux facteurs expliquent cet écart de 1,50 % à 3,00 % : d'une part, les constructeurs automobiles ne subventionnent pas les taux sur le marché de l'occasion comme ils le font via leurs captives financières pour écouler des modèles neufs ; d'autre part, la valeur de revente du véhicule servant de garantie en cas de défaut est plus difficile à prévoir."
-  - question: "Existe-t-il une limite d'âge ou de kilométrage du véhicule pour obtenir un prêt auto affecté ?"
-    answer: "Oui. La majorité des banques et établissements spécialisés exigent que le véhicule d'occasion ait moins de 7 à 8 ans au moment de la souscription (et qu'il ne dépasse pas 10 à 12 ans à la dernière échéance du prêt), avec un kilométrage généralement inférieur à 150 000 kilomètres. Au-delà, il faut recourir à un prêt personnel non affecté."
-  - question: "Quelle est la durée idéale pour financer l'achat d'une voiture d'occasion ?"
-    answer: "Les experts financiers recommandent de limiter la durée entre 36 et 48 mois (3 à 4 ans), et de ne jamais dépasser 60 mois. Sur un véhicule ayant déjà 3 ou 4 ans d'usure, un crédit de 72 mois entraîne un risque élevé de devoir payer simultanément des mensualités de prêt et des réparations mécaniques coûteuses hors garantie."
-  - question: "Vaut-il mieux souscrire un crédit affecté ou un prêt personnel pour une occasion achetée à un particulier ?"
-    answer: "Le crédit auto affecté offre une protection juridique supérieure : si la vente n'aboutit pas ou si le véhicule n'est pas livré, le contrat de crédit est automatiquement annulé. Il exige toutefois un bon de commande ou une facture, ce qui est simple chez un professionnel mais nécessite une attestation de vente formelle entre particuliers."
-  - question: "Peut-on rembourser un prêt auto d'occasion par anticipation sans frais en cas de revente du véhicule ?"
-    answer: "Dans l'Union européenne (directive sur le crédit à la consommation, article L312-34 du Code de la consommation en France), le remboursement anticipé est totalement gratuit si le montant remboursé est inférieur à 10 000 € sur 12 mois. Au-delà, l'indemnité est plafonnée à 1 % du capital (ou 0,5 % s'il reste moins d'un an). Au Canada et aux États-Unis, la plupart des prêts auto standards sont ouverts sans pénalité."
+  - question: "Pourquoi les taux de crédit pour une voiture d'occasion sont-ils plus élevés que pour du neuf ?"
+    answer: "Les constructeurs subventionnent rarement les taux sur la seconde main et la valeur résiduelle d'un véhicule âgé est plus incertaine pour la banque. L'écart observé en 2026 atteint généralement 1,50 à 3,00 points par rapport au neuf."
+  - question: "Quelle est la règle 20/4/10 pour financer un véhicule d'occasion ?"
+    answer: "Mobilisez au moins 20 % d'apport (épargne + reprise), limitez le crédit à 4 ans (48 mois) maximum et veillez à ce que la mensualité plus l'assurance et le carburant ne dépassent pas 10 % de votre revenu mensuel brut."
+  - question: "Quelles limites d'âge, de kilométrage et de LTV les banques appliquent-elles ?"
+    answer: "La plupart des banques limitent le financement affecté aux véhicules de moins de 7 à 8 ans à la souscription (10 à 12 ans à la dernière échéance), sous 150 000 km, avec un ratio prêt/valeur (LTV) plafonné à 110 %–120 % de la cote Argus/marché."
+  - question: "Comment éviter le découvert patrimonial (solde supérieur à la cote) ?"
+    answer: "Un apport d'au moins 15 % à 20 % combiné à une durée de 36 ou 48 mois garantit que le capital restant dû baisse plus vite que la décote du véhicule, vous protégeant en cas de revente anticipée ou de sinistre."
+  - question: "Crédit auto affecté ou prêt personnel pour acheter à un particulier ?"
+    answer: "Le crédit auto affecté lie juridiquement le prêt à la livraison du véhicule (annulation automatique si la vente échoue), mais exige un justificatif de vente. Pour un véhicule plus ancien ou une transaction rapide entre particuliers, le prêt personnel offre plus de souplesse."
+  - question: "Le financement ballon (ou LOA d'occasion) est-il plus coûteux qu'un crédit classique ?"
+    answer: "Oui en coût total : la dernière échéance ballon n'est pas amortie pendant toute la durée du prêt et génère des intérêts chaque mois, ce qui augmente sensiblement la facture d'intérêts par rapport à un prêt amortissable classique."
+  - question: "Peut-on rembourser un prêt auto d'occasion par anticipation sans frais ?"
+    answer: "En France et dans l'UE (article L312-34 du Code de la consommation), le remboursement anticipé est totalement gratuit jusqu'à 10 000 € sur 12 mois ; au-delà, l'indemnité est plafonnée à 1 % du capital (0,5 % à moins d'un an du terme). Au Canada, la majorité des prêts auto sont ouverts sans pénalité."
+  - question: "Les assurances facultatives proposées en concession sont-elles obligatoires ?"
+    answer: "Non. L'assurance emprunteur, la garantie perte financière (GAP) et l'extension de garantie mécanique sont facultatives. Avec 20 % d'apport sur un véhicule d'occasion déjà décoté, vérifiez leur coût réel avant de les financer à crédit."
 ---
 
-## Financer un Véhicule d'Occasion : Maîtriser l'Équilibre entre Décote et Coût du Crédit
+Acheter une voiture d'occasion récente (2 à 4 ans) évite la décote initiale de `30 % à 40 %` d'un véhicule neuf, mais le financement demande une vigilance accrue : taux plus élevés que sur le neuf, plafond **LTV (`<= 120 %`)** indexé sur la cote, limite d'âge au terme du crédit et surcoût rapide au-delà de `48` mois.
 
-L'acquisition d'un véhicule d'occasion récent (de 2 à 4 ans) permet d'éviter la décote brutale des vingt-quatre premiers mois qui ampute une voiture neuve de **30 % à 40 %** de sa valeur catalogue. Cependant, cet avantage économique à l'achat peut être rapidement érodé si le financement est mal calibré. Sur le marché de la seconde main, les organismes de crédit et les banques appliquent des barèmes tarifaires segmentés selon l'ancienneté de la carte grise, le montant emprunté et la motorisation (les véhicules électriques ou hybrides d'occasion bénéficiant souvent de prêts « mobilité verte » à taux bonifié).
+Cette **Calculatrice de Prêt Auto d'Occasion 2026** rassemble trois outils essentiels : le **Mode 1** calcule mensualité ou échéance bimensuelle, carte grise/taxes, reprise nette (ou report de dette), option ballon, remboursements anticipés, tableau comparatif `36/48/60/72` mois et export CSV ; le **Mode 2** contrôle le **ratio LTV, la règle 20/4/10** et la **valeur nette face à la décote** ; et le **Mode 3** compare deux offres (banque vs. concessionnaire ou classique vs. ballon).
 
-Contrairement à une location avec option d'achat (LOA) souvent coûteuse sur l'occasion, le **crédit automobile amortissable à taux fixe** vous confère la pleine propriété du véhicule dès le premier jour tout en figeant contractuellement votre échéance mensuelle jusqu'au terme du contrat.
+## Formules clés : mensualité, ballon final, LTV et TAEG effectif
 
----
+La mensualité constante (crédit amortissable classique avec `B = 0` ou crédit ballon avec dernière échéance `B > 0`), le ratio prêt/valeur et le taux effectif annuel découlent de trois équations :
 
-## Formule Mathématique de la Mensualité et du Capital Net Financé
+$$M = \frac{(C - B) \cdot r(1 + r)^n}{(1 + r)^n - 1} + B \cdot r \qquad\Big|\qquad \text{LTV} = \frac{C}{\text{Cote Marché}} \times 100 \qquad\Big|\qquad \text{TAEG} = \left(1 + \frac{T_{\text{nom}}}{12}\right)^{12} - 1$$
 
-Pour déterminer votre mensualité exacte, il convient d'abord d'isoler le **capital net à emprunter ($C$)** à partir du prix de vente affiché, en intégrant les taxes d'immatriculation (certificat d'immatriculation ou taxes de vente provinciales/locales), l'apport personnel et la reprise éventuelle de votre ancien véhicule :
+- **Capital net emprunté (`C`):** `(Prix affiché + Carte grise/Taxes) − Apport − (Reprise − Crédit restant)`. Évaluez les taxes provinciales dans notre [Calculatrice de Taxe de Vente](/fr/calculatrices/calculatrice-taxe-de-vente) et vérifiez les frais de dossier dans le [Calculateur TAEG](/fr/calculatrices/calculateur-taeg).
+- **Décote vs. remboursement :** Surveillez l'écart entre solde restant et cote estimée (modélisez la perte de valeur via notre [Calculateur d'Amortissement Comptable](/fr/calculatrices/calculateur-amortissement)).
 
-$$C = \text{Prix du véhicule} + \text{Frais et taxes d'immatriculation} - \text{Apport personnel} - \text{Valeur nette de reprise}$$
+## Exemple chiffré vérifié : berline d'occasion à `19 500 €` (`15 000 €` empruntés)
 
-> **Attention au report de dette négative** : Si votre ancien véhicule repris par le concessionnaire fait encore l'objet d'un crédit dont le solde restant dû dépasse sa valeur de rachat, la différence vient s'ajouter au capital $C$.
+Un acheteur acquiert une berline de 3 ans à **`19 500 €`**, bénéficie d'une reprise de **`2 500 €`** et verse **`2 000 €`** d'apport, empruntant exactement **`15 000,00 €`** (`LTV = 78,9 %` sur une cote de `19 000 €`).
 
-Une fois le capital $C$ arrêté, la mensualité constante ($M$) sur $n$ mois est calculée à partir du taux périodique mensuel $r$ :
+1. **Sur `48` mois à `6,90 %` nominal (`7,12 %` TAEG effectif) :** Mensualité = **`358,50 €/mois`** (`86,25 €` d'intérêts et `272,25 €` de capital dès la 1re échéance). Total versé : `17 207,91 €`, dont **`2 207,91 €`** d'intérêts.
+2. **Comparatif exact de `24` à `72` mois (emprunt `15 000 €`, cote estimée `12 800 €` à 24 mois) :**
 
-$$M = C \times \frac{r(1 + r)^n}{(1 + r)^n - 1}$$
+| Durée du Prêt | Taux Nominal | TAEG Effectif | Mensualité | Intérêts Totaux | Solde à 24 Mois | Valeur Nette à 24m |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **24 mois (2 ans)** | `6,40 %` | `6,59 %` | **`667,52 €`** | **`1 020,38 €`** | `0 €` | `+12 800 €` |
+| **36 mois (3 ans)** | `6,60 %` | `6,80 %` | **`460,42 €`** | **`1 575,05 €`** | `5 332 €` | `+7 468 €` |
+| **48 mois (4 ans)** | `6,90 %` | `7,12 %` | **`358,50 €`** | **`2 207,91 €`** | `8 015 €` | `+4 785 €` |
+| **60 mois (5 ans)** | `7,40 %` | `7,66 %` | **`299,86 €`** | **`2 991,42 €`** | `9 654 €` | `+3 146 €` |
+| **72 mois (6 ans)** | `8,20 %` | `8,52 %` | **`264,47 €`** | **`4 041,54 €`** | `10 791 €` | `+2 009 €` |
 
-Où :
-* **$r$ (Taux mensuel)** : en Amérique du Nord et dans la majorité des simulateurs internationaux, $r$ s'obtient par la méthode proportionnelle $r = \frac{\text{Taux annuel}}{12}$. En Europe, lorsque l'établissement affiche directement le **TAEG** (Taux Annuel Effectif Global), vérifiez le taux débiteur nominal fixe servant de base à l'échéancier hors assurance facultative.
-* **$n$ (Nombre de mensualités)** : durée totale du prêt exprimée en mois (généralement $24$, $36$, $48$ ou $60\text{ mois}$).
-* **Coût total des intérêts ($I_{total}$)** : s'obtient par la différence $I_{total} = (M \times n) - C$.
+Allonger de `48` à `72` mois baisse la mensualité de `94,03 €`, mais fait bondir les intérêts de **`+1 833,63 €`** (`+83 %`) tout en laissant `10 791 €` à rembourser après 2 ans.
 
----
+## Quatre réflexes pour réussir votre crédit auto d'occasion
 
-## Exemple Chiffré Détaillé : Achat d'une Occasion de 19 500 € sur 48 Mois
+1. **Mettre la concession en concurrence avec votre banque :** L'écart de TAEG entre un financement vendeur et une banque en ligne atteint fréquemment `1,50 à 2,50` points.
+2. **Respecter la règle `20 / 4 / 10` :** Au moins `20 %` d'apport/reprise, `48` mois maximum et un budget auto global sous `10 %` des revenus bruts.
+3. **Arbitrer achat à crédit vs. LOA/Location :** Vérifiez toujours le coût total d'une location avec notre [Calculatrice de Location / Leasing](/fr/calculatrices/calculatrice-de-location).
+4. **Contrôler votre taux d'endettement global :** Vérifiez la place de cette mensualité dans votre foyer via le [Calculateur de Ratio d'Endettement](/fr/calculatrices/calculateur-ratio-endettement) et le [Calculateur de Budget](/fr/calculatrices/calculateur-budget).
 
-Simulons l'achat d'une berline compacte d'occasion de 3 ans affichée à **19 500 €** (ou `$`) chez un professionnel. L'acheteur fait reprendre son ancien véhicule pour **2 500 €** et verse un apport personnel de **2 000 €**. Il finance le solde sur **48 mois (4 ans)** à un taux annuel fixe de **6,90 %**.
+## Calculatrices automobiles et de crédit associées
 
-1. **Calcul du capital net emprunté ($C$)** :
-   $$C = 19\,500 - 2\,500 - 2\,000 = \mathbf{15\,000\text{ €}}$$
-2. **Conversion du taux annuel en taux mensuel ($r$)** :
-   $$r = \frac{0,069}{12} = 0,00575\text{ (soit } 0,575\,\%\text{ par mois)}$$
-3. **Calcul du coefficient de capitalisation sur 48 mois** :
-   $$(1 + 0,00575)^{48} \approx 1,316807$$
-4. **Calcul de la mensualité de crédit ($M$)** :
-   $$M = 15\,000 \times \frac{0,00575 \times 1,316807}{1,316807 - 1} = 15\,000 \times 0,02389988 = \mathbf{358,50\text{ € / mois}}$$
-5. **Coût total du financement et prix de revient global** :
-   * Total des 48 mensualités : $358,498 \times 48 = \mathbf{17\,207,91\text{ €}}$.
-   * Coût total des intérêts bancaires : $17\,207,91 - 15\,000 = \mathbf{2\,207,91\text{ €}}$.
-   * dès la première échéance, $86,25\text{ €}$ couvrent les intérêts ($15\,000 \times 0,00575$) et **$272,25\text{ €}$** remboursent immédiatement le capital.
+Poursuivez vos simulations financières avec nos calculateurs vérifiés :
 
----
-
-## Comparatif des Durées (24 à 72 Mois) et Suivi de la Valeur Résiduelle
-
-Allonger la durée d'un crédit auto d'occasion fait baisser la mensualité mais augmente fortement le coût total des intérêts et ralentit le désendettement face à l'usure mécanique du véhicule. Voici la comparaison complète pour un emprunt de **15 000 €** (pour une voiture achetée 19 500 € dont la cote sur le marché de l'occasion sera d'environ **12 800 €** après 2 ans de détention) :
-
-| Durée du Prêt Auto | Taux Moyen Observé | Mensualité ($M$) | Coût Total des Intérêts | Capital Restant Dû Après 24 Mois | Situation Patrimoniale à 24 Mois (Cote : 12 800 €) |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **24 mois (2 ans)** | **6,40 %** | **667,56 €** | **1 021,44 €** | **0 €** (Prêt soldé) | **+ 12 800 €** de capital net disponible |
-| **36 mois (3 ans)** | **6,60 %** | **460,41 €** | **1 574,76 €** | **5 327 €** | **+ 7 473 €** de valeur nette positive |
-| **48 mois (4 ans)** | **6,90 %** | **358,50 €** | **2 207,91 €** | **8 028 €** | **+ 4 772 €** de valeur nette positive |
-| **60 mois (5 ans)** | **7,40 %** | **299,86 €** | **2 991,60 €** | **9 730 €** | **+ 3 070 €** de marge de sécurité réduite |
-| **72 mois (6 ans)** | **8,20 %** | **264,50 €** | **4 044,00 €** | **10 924 €** | **+ 1 876 €** (Risque élevé en cas de panne) |
-
-Passer de 48 à 72 mois ne réduit la mensualité que de **94 €**, mais **fait presque doubler la facture d'intérêts** (+1 836 €) tout en vous laissant avec près de 11 000 € de dette résiduelle sur une voiture qui aura alors 5 à 6 ans d'âge.
-
----
-
-## Règles d'Or et Pièges à Éviter sur le Financement d'Occasion
-
-Pour sécuriser votre budget automobile, appliquez ces quatre principes de vérification avant de signer votre offre de prêt :
-
-* **Respectez la règle patrimoniale « 20 / 4 / 10 »** : Mobilisez au moins **20 % d'apport initial** (ou de reprise), limitez la durée de remboursement à **4 ans (48 mois) maximum**, et vérifiez que le coût mensuel global du véhicule (mensualité de crédit + assurance auto + carburant/entretien courant) ne dépasse pas **10 % à 12 % du revenu net mensuel** de votre foyer.
-* **Mettez en concurrence le crédit vendeur et votre banque** : Les concessionnaires perçoivent des commissions d'intermédiation sur les crédits vendus sur place. Demandez systématiquement une simulation à votre banque principale ou à une coopérative de crédit (*credit union*) avant de vous rendre en concession : l'écart de TAEG atteint fréquemment **1,50 à 2,50 points**.
-* **Refusez les assurances facultatives redondantes** : Les contrats de financement en concession incluent souvent par défaut des garanties perte financière (*GAP insurance*), des extensions de garantie mécanique financées à crédit ou des assurances emprunteur majorées. Si vous versez 20 % d'apport sur un véhicule d'occasion qui a déjà subi sa plus forte décote, la garantie perte financière est mathématiquement superflue.
+- **Auto & Véhicules :** [Calculatrice de Prêt Auto](/fr/calculatrices/calculatrice-pret-auto), [Prêt Auto Neuve](/fr/calculatrices/calculatrice-de-pret-auto-neuve), [Calculatrice de Location / Leasing](/fr/calculatrices/calculatrice-de-location), [Remise vs. Taux Bas](/fr/calculatrices/calculatrice-remise-en-argent-ou-taux-bas), [Prêt Moto](/fr/calculatrices/calculatrice-de-pret-moto), [Prêt Camping-Car](/fr/calculatrices/calculatrice-de-pret-camping-car) et [Prêt Bateau](/fr/calculatrices/calculateur-pret-bateau).
+- **Crédits, TAEG & Amortissement :** [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret), [Prêt Personnel](/fr/calculatrices/calculateur-pret-personnel), [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement), [Calculateur TAEG](/fr/calculatrices/calculateur-taeg), [Calculatrice de Paiement](/fr/calculatrices/calculatrice-de-paiement), [Calculatrice de Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet), [Calculatrice d'Intérêts](/fr/calculatrices/calculatrice-interets) et [Consolidation de Dettes](/fr/calculatrices/calculateur-de-consolidation-de-dettes).
+- **Taxes, Décote & Budget Foyer :** [Amortissement Comptable](/fr/calculatrices/calculateur-amortissement), [Taxe de Vente](/fr/calculatrices/calculatrice-taxe-de-vente), [Ratio d'Endettement](/fr/calculatrices/calculateur-ratio-endettement), [Calculateur de Budget](/fr/calculatrices/calculateur-budget), [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne), [Calculatrice Financière](/fr/calculatrices/calculatrice-financiere) et [Remboursement Cartes de Crédit](/fr/calculatrices/remboursement-cartes-de-credit).

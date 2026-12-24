@@ -1,96 +1,68 @@
 ---
 title: "Calculadora de Préstamos de Autos Usados"
-metaTitle: "Calculadora de Préstamos de Autos Usados: Cuota y TAE"
-description: "Calcula la cuota mensual, los intereses acumulados y el coste real de financiar un coche usado o seminuevo según plazo, entrada y valor de entrega."
-metaDescription: "Simula tu préstamo para auto usado en 36, 48, 60 o 72 meses. Calcula cuota mensual, enganche, intereses totales y evita quedar con patrimonio negativo."
-metaKeywords: "calculadora prestamos autos usados, financiar coche segunda mano, calcular cuota auto seminuevo, intereses prestamo automotriz, tabla amortizacion coche"
+metaTitle: "Préstamo Auto Usado 2026 — Cuota, TAE y Regla 20/4"
+description: "Calculadora de Préstamo Auto Usado 2026: cuota mensual, TAE efectiva, impuestos y trade-in, ratio LTV, regla 20/4/10, comparativa 36–72 meses y exportación CSV."
+metaDescription: "Calculadora de Préstamo Auto Usado 2026: cuota mensual, TAE efectiva, impuestos y trade-in, ratio LTV, regla 20/4/10, comparativa 36–72 meses y exportación CSV."
 faqs:
-  - question: "¿Por qué los préstamos para autos usados tienen una tasa de interés más alta que los de autos nuevos?"
-    answer: "Existen dos razones principales: en primer lugar, los vehículos usados no cuentan con las subvenciones financieras directas de los fabricantes (que absorben parte de los intereses para promover ventas de modelos nuevos); en segundo lugar, ante un eventual impago, el valor de reventa o recuperación de un coche con varios años de antigüedad es más incierto para el banco."
-  - question: "¿Qué antigüedad y kilometraje máximos aceptan los bancos para financiar un coche de segunda mano?"
-    answer: "La mayoría de las entidades bancarias y cooperativas de crédito exigen que el vehículo no supere entre 7 y 10 años de antigüedad en el momento de la compra, no exceda las 100.000 millas (unos 160.000 kilómetros) y que la suma de la edad actual del coche más el plazo del préstamo no rebase los 10 o 12 años al finalizar el contrato."
-  - question: "¿En qué consiste la regla 20/4/10 al financiar un vehículo seminuevo?"
-    answer: "Es la pauta de salud financiera recomendada por los analistas de consumo: aportar al menos un 20 % de pago inicial (enganche), financiar el vehículo a un plazo máximo de 4 años (48 meses) y asegurarse de que la suma de la cuota mensual, el seguro y el combustible no supere el 10 % de tus ingresos brutos mensuales."
-  - question: "¿Qué significa tener patrimonio negativo (estar 'upside-down') en el préstamo de un auto usado?"
-    answer: "Ocurre cuando el saldo pendiente de tu préstamo automotriz es superior al valor real de mercado del vehículo. Es muy frecuente cuando se financia un coche usado sin entrada a plazos largos (60 o 72 meses) con tasas superiores al 9 %, ya que el coche se deprecia más rápido de lo que baja la deuda en los primeros dos años."
-  - question: "¿Conviene más financiar en el concesionario de ocasión o llevar un préstamo preaprobado?"
-    answer: "Acudir con una preaprobación de tu banco o cooperativa de crédito (Credit Union) te fija un techo máximo de tasa de interés y te da poder de negociación como comprador al contado. Los concesionarios de autos usados suelen añadir un margen de intermediación de entre 1,5 y 2,5 puntos porcentuales sobre la tasa base si no presentas una oferta competidora."
+  - question: "¿Por qué los préstamos para autos usados tienen una tasa más alta que los de autos nuevos?"
+    answer: "Los coches de ocasión carecen de las subvenciones directas de las financieras de marca y presentan mayor incertidumbre de valor residual ante impago. En 2026, la diferencia suele situarse entre 1,8 y 3,0 puntos porcentuales por encima de un vehículo nuevo equivalente."
+  - question: "¿En qué consiste la regla 20/4/10 para financiar un coche usado?"
+    answer: "Consiste en aportar al menos un 20 % de entrada o enganche (efectivo más valor de entrega), limitar el plazo a un máximo de 4 años (48 meses) y asegurarse de que la cuota más el seguro y el combustible no superen el 10 % de tus ingresos mensuales brutos."
+  - question: "¿Qué límites de LTV, antigüedad y kilometraje imponen los bancos?"
+    answer: "La mayoría de bancos y cooperativas fijan un tope de préstamo-valor (LTV) del 110 % al 120 % de la tasación de mercado (Ganvam/Eurotax o KBB), limitan el kilometraje a 160.000 km (100.000 millas) y exigen que el vehículo no supere los 10–12 años al liquidar la última cuota."
+  - question: "¿Qué significa quedar 'bajo agua' (patrimonio negativo) en un préstamo de auto usado?"
+    answer: "Ocurre cuando el saldo vivo del crédito supera el valor real de reventa del coche. Es muy habitual al financiar sin enganche a 60 o 72 meses con tasas superiores al 9 %, ya que el vehículo se deprecia más deprisa que la amortización inicial del capital."
+  - question: "¿Cómo afecta entregar mi auto actual (trade-in) a los impuestos y al préstamo?"
+    answer: "El valor neto de entrega (tasación menos deuda pendiente) reduce directamente el capital a financiar, y en muchas jurisdicciones el impuesto de venta se aplica únicamente sobre la diferencia neta. Si la deuda del coche anterior supera su valor de tasación, ese patrimonio negativo se suma al nuevo préstamo."
+  - question: "¿Conviene financiar un seminuevo certificado (CPO) con tasa promocional o acudir al banco?"
+    answer: "Compare siempre el coste total de bolsillo en el Modo 3. Si un seminuevo CPO cuesta 2.000 € más que un vehículo equivalente no certificado, una tasa promocional del 4,99 % puede seguir saliendo más cara que un préstamo bancario al 7,49 % sobre el coche más económico."
+  - question: "¿Qué desventaja tiene la financiación con cuota final (globo / multiopción)?"
+    answer: "Aunque reduce la mensualidad aparente, el importe de la cuota final permanece sin amortizarse durante todo el contrato generando intereses cada mes, lo que encarece los intereses totales en varios cientos de euros frente a un préstamo estándar al mismo plazo."
+  - question: "¿Puedo amortizar anticipadamente mi préstamo de coche usado sin penalización?"
+    answer: "En la Unión Europea la comisión por amortización anticipada en préstamos al consumo está limitada por ley al 1 % (o 0,5 % si falta menos de un año), y en gran parte de EE. UU. y Canadá los préstamos automotrices estándar no tienen penalización por abono anticipado."
 ---
 
-## Particularidades Financieras al Comprar un Vehículo Usado o Seminuevo
+Comprar un vehículo seminuevo de entre dos y cuatro años evita el tramo más brusco de la depreciación (`30 % a 40 %` del precio de fábrica), pero la financiación en el mercado de ocasión exige mayor disciplina numérica: las tasas de interés son más altas, los topes bancarios de **LTV (`<= 120 %`)** más estrictos y los plazos largos (`60–72` meses) disparan el riesgo de patrimonio negativo.
 
-Adquirir un vehículo seminuevo de entre dos y cuatro años de antigüedad permite esquivar el tramo más agresivo de la curva de depreciación automotriz, durante el cual un automóvil recién salido de fábrica pierde entre el 30 % y el 40 % de su valor original. Sin embargo, lo que el comprador ahorra en el precio de etiqueta puede diluirse en la financiación si no evalúa con rigor la relación entre la **tasa de interés anual (TIN / TAE)**, el **plazo en meses** y el **capital neto financiado**.
+Esta **Calculadora de Préstamos de Autos Usados 2026** integra tres módulos especializados: el **Modo 1** obtiene cuota mensual o quincenal, impuestos y gastos de transferencia, valor neto de entrega (*trade-in* o patrimonio negativo), cuota final globo opcional, abonos extra, tabla comparativa `36/48/60/72` meses y exportación CSV; el **Modo 2** evalúa **LTV, edad/kilometraje, regla 20/4/10** y meses bajo agua; y el **Modo 3** enfrenta dos ofertas (seminuevo CPO vs. banco o préstamo estándar vs. cuota globo).
 
-En el mercado de ocasión, las entidades crediticias aplican tasas de interés entre 1,5 y 3,0 puntos porcentuales más elevadas que en los coches nuevos, además de imponer límites sobre la relación préstamo-valor (*Loan-to-Value*, LTV) según las tablas oficiales de tasación (Kelley Blue Book, NADA o Ganvam/Eurotax). Calcular tu cuota mensual exacta antes de acudir al concesionario es la mejor defensa frente a recargos y plazos excesivamente largos.
+## Fórmulas clave: cuota amortizable, cuota globo y LTV bancario
 
----
+La mensualidad de un préstamo automotriz (estándar con `B = 0` o con cuota final globo `B > 0`), el ratio préstamo-valor y la TAE efectiva responden a tres identidades directas:
 
-## Fórmula del Préstamo Automotriz con Entrega de Vehículo e Impuestos
+$$M = \frac{(P - B) \cdot r(1 + r)^n}{(1 + r)^n - 1} + B \cdot r \qquad\Big|\qquad \text{LTV} = \frac{P}{\text{Valor de Tasación}} \times 100 \qquad\Big|\qquad \text{TAE} = \left(1 + \frac{\text{TIN}}{12}\right)^{12} - 1$$
 
-Para conocer la cuota mensual real ($M$) de un préstamo para auto usado, primero debemos determinar con exactitud el **capital principal a financiar ($P$)** tras descontar el pago inicial, restar el valor de intercambio de tu coche actual (*trade-in*) y sumar los impuestos y gastos de transferencia:
+- **Capital principal financiado (`P`):** `(Precio del auto + Impuestos + Registro/Gestoría) − Enganche − (Valor entrega − Deuda anterior)`. Calcule impuestos locales en nuestra [Calculadora de Impuesto sobre Ventas](/es/calculadoras/calculadora-impuesto-ventas) y la curva de pérdida de valor en la [Calculadora de Depreciación](/es/calculadoras/calculadora-depreciacion).
+- **TAE efectiva vs. TIN nominal:** Incluso sin comisiones, la capitalización mensual eleva un `8,50 %` TIN a una **TAE efectiva del `8,84 %`** (compruebe comisiones de apertura en nuestra [Calculadora de TAE](/es/calculadoras/calculadora-tae)).
 
-$$P = (V_{\text{vehículo}} - V_{\text{intercambio}}) \cdot (1 + t_{\text{impuesto}}) + G_{\text{registro}} - E_{\text{enganche}}$$
+## Ejemplo práctico resuelto: SUV seminuevo de `22.000 €` a `48` meses
 
-Una vez obtenido el principal neto $P$, el pago periódico mensual se calcula mediante la ecuación de interés compuesto de amortización constante:
+Suponga que negocia un SUV seminuevo de 3 años por **`22.000 €`**, entrega su coche anterior valorado en **`3.000 €`** (sin deuda), abona **`7 %`** de impuesto sobre la diferencia (`1.330 €`), **`370 €`** de registro/gestoría y aporta **`2.700 €`** de entrada en efectivo:
 
-$$M = P \cdot \frac{r(1 + r)^n}{(1 + r)^n - 1}$$
+1. **Capital financiado (`P`):** `(22.000 − 3.000) + 1.330 + 370 − 2.700 =` **`18.000,00 €`** (`LTV = 83,7 %` sobre tasación de `21.500 €`).
+2. **Cuota a `48` meses (`8,50 %` TIN / `8,84 %` TAE):** **`443,67 €/mes`**, con **`3.296,13 €`** de intereses totales y un desembolso al banco de **`21.296,13 €`**.
+3. **Comparativa exacta de plazos (`36` a `72` meses sobre `18.000 €`):**
 
-Donde cada variable representa:
-* **$V_{\text{vehículo}}$**: Precio de venta negociado del automóvil usado.
-* **$V_{\text{intercambio}}$**: Valor neto reconocido por la entrega de tu vehículo anterior (en la mayoría de las jurisdicciones, el impuesto de venta solo se aplica sobre la diferencia neta).
-* **$t_{\text{impuesto}}$ y $G_{\text{registro}}$**: Tipo impositivo aplicable a la compraventa o transmisión patrimonial, más las tasas oficiales de matriculación y gestoría.
-* **$E_{\text{enganche}}$**: Pago inicial aportado en efectivo para reducir el importe del préstamo.
-* **$r$**: Tasa de interés mensual efectiva ($r = \text{TIN anual} / 12$).
-* **$n$**: Plazo total del préstamo expresado en meses (habitualmente 36, 48, 60 o 72 meses).
+| Plazo del Préstamo | Tasa Habitual (TIN) | TAE Efectiva | Cuota Mensual | Intereses Totales | Desembolso Total |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **36 Meses (3 años)** | `7,90 %` | `8,19 %` | **`563,22 €`** | **`2.276,08 €`** | `20.276,08 €` |
+| **48 Meses (4 años)** | `8,50 %` | `8,84 %` | **`443,67 €`** | **`3.296,13 €`** | `21.296,13 €` |
+| **60 Meses (5 años)** | `9,25 %` | `9,65 %` | **`375,84 €`** | **`4.550,29 €`** | `22.550,29 €` |
+| **72 Meses (6 años)** | `10,25 %` | `10,75 %` | **`335,74 €`** | **`6.173,19 €`** | `24.173,19 €` |
 
----
+Estirar de `48` a `72` meses rebaja la cuota `107,93 €/mes`, pero **incrementa los intereses en `+2.877,06 €`** (`+87 %`) mientras el coche alcanza los 9 años de antigüedad.
 
-## Ejemplo Práctico Resuelto: Compra de un Seminuevo de 22.000 $ / € a 48 Meses
+## Cuatro trampas que encarecen la financiación de coches usados
 
-Supongamos que deseas adquirir un SUV seminuevo certificado (*Certified Pre-Owned*, CPO) con tres años de uso bajo las siguientes condiciones:
-* **Precio negociado del auto usado**: 22.000 $ (o €)
-* **Valor de entrega de tu coche actual**: 3.000 $
-* **Impuesto sobre la venta (7 % sobre la diferencia de 19.000 $)**: 1.330 $
-* **Tasas de registro, título y documentación**: 370 $
-* **Pago inicial en efectivo (enganche)**: 2.700 $
-* **Plazo seleccionado**: 48 meses (4 años)
-* **Tasa de interés anual (TIN)**: 8,50 % ($r = 0,085 / 12 \approx 0,00708333$)
+1. **No llevar una oferta preaprobada del banco:** Los concesionarios suelen añadir entre `1,5` y `2,5` puntos de comisión de intermediación sobre la tasa base.
+2. **Financiar seguros o garantías extendidas dentro del capital:** Sumar `1.800 €` en coberturas opcionales al capital implica pagar intereses compuestos sobre servicios de bajo valor.
+3. **Alargar el plazo por encima de `48` meses sin entrada:** Conduce a meses "bajo agua" donde la deuda supera la tasación del vehículo.
+4. **Superar el umbral saludable de endeudamiento familiar:** Verifique que la nueva cuota encaja en su economía con nuestra [Calculadora de Ratio Deuda-Ingreso](/es/calculadoras/calculadora-ratio-deuda-ingreso) y la [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto).
 
-### 1. Determinación del capital principal financiado ($P$)
-Sumamos los costes de adquisición y restamos tanto el vehículo entregado como la entrada en efectivo:
+## Calculadoras automotrices y de préstamos relacionadas
 
-$$P = (22.000 - 3.000) + 1.330 + 370 - 2.700 = 18.000,00\text{ \$}$$
+Compare alternativas de compra, alquiler y financiación con nuestras herramientas verificadas:
 
-### 2. Cálculo de la cuota mensual y de los intereses totales
-Calculamos el factor de capitalización para los 48 meses del préstamo:
-
-$$(1 + 0,00708333)^{48} \approx 1,403265$$
-
-Sustituimos los valores en la fórmula de la cuota mensual:
-
-$$M = 18.000 \cdot \frac{0,00708333 \times 1,403265}{1,403265 - 1} = 18.000 \cdot 0,02464830 = 443,67\text{ \$/mes}$$
-
-Al cabo de los 48 meses habrás abonado un total de **$21.296,13\text{ \$}$**, compuestos por los $18.000,00\text{ \$}$ de capital del vehículo y **$3.296,13\text{ \$}$ de intereses acumulados**.
-
----
-
-## Comparativa de Plazos para un Préstamo de Auto Usado de 18.000 $ (36 a 72 Meses)
-
-En la financiación de vehículos usados, alargar el plazo no solo incrementa los meses que devengan intereses, sino que los bancos aplican una tasa nominal más alta cuando el contrato supera los 48 meses. Observa el impacto real sobre nuestro préstamo base de **18.000 $**:
-
-| Plazo del Préstamo | Tasa Habitual (TIN) | Cuota Mensual ($M$) | Total de Intereses Pagados | Desembolso Total del Crédito | Riesgo de Patrimonio Negativo |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **36 Meses (3 años)** | 7,90 % | **563,23 $** | **2.276,22 $** | 20.276,22 $ | **Nulo** (amortización rápida) |
-| **48 Meses (4 años)** | 8,50 % | **443,67 $** | **3.296,13 $** | 21.296,13 $ | **Bajo** (equilibrio óptimo) |
-| **60 Meses (5 años)** | 9,25 % | **375,84 $** | **4.550,32 $** | 22.550,32 $ | **Moderado** (primeros 24 meses) |
-| **72 Meses (6 años)** | 10,25 % | **335,74 $** | **6.173,13 $** | 24.173,13 $ | **Alto** (deuda supera valor del auto) |
-
-Elegir **72 meses** en lugar de **48 meses** rebaja la cuota mensual en solo 107,93 $, pero **casi duplica los intereses totales** (de 3.296,13 $ a 6.173,13 $) y te mantiene pagando cuotas cuando el vehículo usado ya tendrá entre 9 y 10 años de uso.
-
----
-
-## Errores Costosos al Financiar un Auto de Segunda Mano y Cómo Evitarlos
-
-1. **Negociar según la cuota mensual y no sobre el precio total del vehículo**: Estirar el préstamo de 48 a 72 meses permite al vendedor ocultar un sobreprecio de 2.500 $ en el coche bajo una cuota aparentemente baja. Cierra primero el precio final al contado del vehículo (*out-the-door price*), luego el valor de tu coche entregado y por último la financiación.
-2. **Financiar garantías extendidas y accesorios dentro del préstamo**: Incluir una garantía mecánica de 2.200 $ dentro de un crédito al 9,50 % a 60 meses encarece ese servicio hasta casi 2.800 $. Compara coberturas adicionales o el seguro GAP directamente con tu aseguradora o cooperativa de crédito.
-3. **Confirmar que el contrato aplique interés simple sin penalización por pago anticipado**: Verifica que los intereses se calculen sobre el saldo vivo real y sin comisiones por amortización anticipada, para que cualquier pago extra reduzca al 100 % el capital pendiente.
+- **Financiación de Vehículos:** [Calculadora de Préstamo de Auto](/es/calculadoras/calculadora-prestamo-auto), [Préstamos de Autos Nuevos](/es/calculadoras/calculadora-de-prestamos-de-autos-nuevos), [Calculadora de Arrendamiento (Leasing)](/es/calculadoras/calculadora-de-arrendamiento), [Reembolso vs. Bajo Interés](/es/calculadoras/calculadora-reembolso-vs-bajo-interes), [Préstamos de Motos](/es/calculadoras/calculadora-de-prestamos-de-motos), [Préstamos para Casas Rodantes](/es/calculadoras/calculadora-de-prestamos-para-casas-rodantes) y [Préstamo de Barco](/es/calculadoras/calculadora-prestamo-barco).
+- **Créditos, TAE y Amortización:** [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos), [Préstamos Personales](/es/calculadoras/calculadora-prestamos-personales), [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion), [Calculadora de TAE](/es/calculadoras/calculadora-tae), [Calculadora de Pagos](/es/calculadoras/calculadora-de-pagos), [Calculadora de Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes), [Calculadora de Interés](/es/calculadoras/calculadora-de-interes) y [Consolidación de Deuda](/es/calculadoras/calculadora-de-consolidacion-de-deuda).
+- **Impuestos, Depreciación y Presupuesto:** [Calculadora de Depreciación](/es/calculadoras/calculadora-depreciacion), [Impuesto sobre Ventas](/es/calculadoras/calculadora-impuesto-ventas), [Ratio Deuda-Ingreso](/es/calculadoras/calculadora-ratio-deuda-ingreso), [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto), [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros), [Calculadora Financiera](/es/calculadoras/calculadora-financiera) y [Pago de Tarjetas de Crédito](/es/calculadoras/pago-tarjetas-de-credito).

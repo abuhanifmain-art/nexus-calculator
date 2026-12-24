@@ -34,6 +34,7 @@ const registry: Record<string, ComponentType<CalcComponentProps>> = {
   // ─── Financial ─────────────────────────────────
   'loan-calculator': dynamic(() => import('@/app/components/LoanCalculatorView').then(m => ({ default: m.LoanCalculatorView as ComponentType<CalcComponentProps> }))),
   'auto-loan-calculator': dynamic(() => import('@/app/components/AutoLoanCalculatorView').then(m => ({ default: m.AutoLoanCalculatorView as ComponentType<CalcComponentProps> }))),
+  'used-car-loan-calculator': dynamic(() => import('@/app/components/UsedCarLoanCalculatorView').then(m => ({ default: m.UsedCarLoanCalculatorView as ComponentType<CalcComponentProps> }))),
   'interest-calculator': dynamic(() => import('@/app/components/InterestCalculatorView').then(m => ({ default: m.InterestCalculatorView as ComponentType<CalcComponentProps> }))),
   'payment-calculator': dynamic(() => import('@/app/components/PaymentCalculatorView').then(m => ({ default: m.PaymentCalculatorView as ComponentType<CalcComponentProps> }))),
   'retirement-calculator': dynamic(() => import('@/app/components/RetirementCalculatorView').then(m => ({ default: m.RetirementCalculatorView as ComponentType<CalcComponentProps> }))),
