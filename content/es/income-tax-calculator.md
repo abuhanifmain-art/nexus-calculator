@@ -1,77 +1,66 @@
 ---
 title: "Calculadora de Impuestos sobre la Renta"
-description: "Calcula tus impuestos sobre la renta, tu salario neto real y tu tasa de impuestos efectiva con nuestra calculadora de impuestos gratuita en línea."
-metaTitle: "Calculadora de Impuestos Gratis | Calculadora de Salario Neto"
-metaDescription: "Calcula rápida y precisamente tus deducciones, impuestos federales y tu salario neto mensual y anual con nuestra Calculadora de Impuestos. Evalúa diferentes escenarios financieros."
-metaKeywords: "calculadora de impuestos, calculadora de salario neto, impuestos sobre la renta, calcular impuestos en linea, salario despues de impuestos, calculadora de deducciones, tasa impositiva efectiva, cuanto pagare de impuestos, calculadora de sueldo neto"
+metaTitle: "Calculadora de Impuestos 2026 — IRPF y Neto"
+description: "Calcula el IRPF 2026 por tramos progresivos, Seguridad Social, sueldo neto mensual, impacto fiscal de bonus y comparativa de escenarios."
+metaDescription: "Calcula tu IRPF 2026 y sueldo neto real en España, EE. UU., Francia, Alemania o Reino Unido: tramos progresivos, tipo marginal, efectivo y Seguridad Social."
+metaKeywords: "calculadora de impuestos 2026, calculadora irpf 2026, salario neto, tramos irpf, tipo marginal efectivo, retencion nomina"
+faqs:
+  - question: "¿Cuáles son los tramos progresivos del IRPF en 2026?"
+    answer: "La escala general combinada de referencia (estatal + autonómica) se divide en seis tramos progresivos: 19 % hasta 12.450 €, 24 % de 12.450 € a 20.200 €, 30 % de 20.200 € a 35.200 €, 37 % de 35.200 € a 60.000 €, 45 % de 60.000 € a 300.000 € y 47 % por encima de 300.000 €."
+  - question: "Si me suben el sueldo y salto de tramo en el IRPF, ¿cobro menos dinero neto?"
+    answer: "Nunca. En un impuesto progresivo solo la parte del salario que entra en el tramo superior tributa al tipo más alto, jamás la totalidad de tu sueldo. Un aumento bruto siempre se traduce en más dinero neto en tu cuenta bancaria."
+  - question: "¿Cuál es la diferencia entre tipo marginal y tipo efectivo del IRPF?"
+    answer: "El tipo marginal es el porcentaje que se aplica a tu último euro ganado (por ejemplo, el 37 % en el tramo de 35.200 € a 60.000 €). El tipo efectivo es el IRPF total dividido entre tu salario bruto: con 45.000 € brutos (sin plan de pensiones), el IRPF es de 9.478,08 €, un tipo efectivo del 21,1 %."
+  - question: "¿Cuánto se descuenta por Seguridad Social a cuenta del trabajador en 2026?"
+    answer: "Las cotizaciones salariales estándar suman un 6,48 % sobre el salario bruto (4,70 % contingencias comunes, 1,55 % desempleo, 0,10 % formación profesional y 0,13 % MEI), con un tope máximo anual de base de cotización de 61.214 € (máximo 3.966,67 € al año)."
+  - question: "¿Cuánto sueldo neto queda con 45.000 € brutos anuales en España en 2026?"
+    answer: "Para un contribuyente individual con 45.000 € brutos (sin plan de pensiones), la Seguridad Social asciende a 2.916,00 € y el IRPF neto tras el mínimo personal (5.550 €) y los 2.000 € de gastos deducibles es de 9.478,08 €, dejando 32.605,92 € netos anuales (2.717,16 € en 12 pagas)."
+  - question: "¿Cuánto ahorra aportar 1.500 € a un plan de pensiones individual?"
+    answer: "El aporte reduce directamente tu base liquidable al tipo marginal. Con 45.000 € brutos (tramo marginal del 37 %), aportar 1.500 € recorta el IRPF en exactamente 555,00 € (de 9.478,08 € a 8.923,08 €), de modo que ahorrar 1.500 € solo cuesta 945,00 € de salario neto inmediato."
+  - question: "¿Cómo influye el mínimo personal y la tributación conjunta en el cálculo?"
+    answer: "El mínimo personal general de 5.550 € genera una minoración de cuota de 1.054,50 € (5.550 € × 19 %) que reduce directamente el impuesto resultante. Además, la tributación conjunta matrimonial aplica una reducción adicional de 3.400 € sobre la base imponible (2.150 € en unidad monoparental)."
+  - question: "¿Puedo comparar el sueldo neto de España con EE. UU., Francia, Alemania o Reino Unido?"
+    answer: "Sí. Nuestra herramienta incorpora los baremos oficiales 2026 de cinco países (España IRPF, EE. UU. IRS + FICA, Francia Barème + Quotient Familial, Alemania § 32a EStG + Soli y Reino Unido HMRC + NI) y una pestaña de comparativa lado a lado."
 ---
 
-## Guía Completa para Calcular tu Impuesto sobre la Renta y Salario Neto Real
+## Cómo Funciona el IRPF Progresivo en 2026 y por Qué Tu Tipo Efectivo Es Mucho Menor
 
-Comprender tus obligaciones de impuestos sobre la renta y calcular con precisión tu salario neto o "salario de bolsillo" es una pieza crítica para una planificación financiera personal efectiva. Para la mayoría de las personas trabajadoras, el impuesto sobre la renta representa el gasto anual más grande que enfrentan, sin embargo, muy pocas comprenden realmente cómo funcionan las escalas impositivas o qué es una tasa impositiva efectiva. Ya sea que estés considerando una nueva oferta de trabajo, intentando reestructurar tu presupuesto mensual, o mudándote a un estado o país con diferentes leyes fiscales, saber exactamente con cuánto dinero vas a contar al final del mes resulta indispensable.
+Al negociar una oferta laboral o planificar tu presupuesto familiar, el **salario bruto anual** suele generar una ilusión engañosa: lo que determina tu capacidad real de ahorro e hipoteca es tu **sueldo neto mensual** tras descontar el IRPF y las cotizaciones a la Seguridad Social. Gracias a la estructura **progresiva por tramos**, tu salario no tributa entero al porcentaje del último escalón, sino que cada fracción rellena un tramo diferente de menor a mayor tipo.
 
-Aquí es exactamente donde interviene nuestra potente **Calculadora de Impuestos sobre la Renta**. Hemos diseñado esta sofisticada herramienta en línea para eliminar los enredos matemáticos y la complicada jerga fiscal de tu recibo de sueldo. En esta guía, desglosaremos cómo funcionan dinámicamente los sistemas de impuestos, cómo nuestra herramienta procesa tu información financiera y las mejores estrategias legales para optimizar tus ingresos netos.
+Nuestro **Estudio Fiscal Progresivo 2026** calcula al instante los tramos oficiales de **España (IRPF + Seguridad Social)**, **EE. UU. (IRS + FICA)**, **Francia**, **Alemania** y **Reino Unido**, despliega una gráfica por tramos, y ofrece módulos dedicados para medir el **impacto neto de un bonus o subida**, el **escudo fiscal de aportes pre-impuestos** y la **comparativa lado a lado** entre regímenes o estados civiles.
 
-### ¿Qué es exactamente una Calculadora de Impuestos?
+## Fórmula del Impuesto Progresivo por Tramos y Tipo Efectivo
 
-En esencia, una calculadora de impuestos sobre la renta (o calculadora de sueldo neto) es una herramienta financiera digital que estima el ingreso neto de un individuo o de un hogar—es decir, el dinero real que se deposita en tu cuenta bancaria—después de contabilizar las deducciones de nómina obligatorias y voluntarias.
+Sobre la base liquidable `Y = max(0, Bruto - SS - AportesPreImpuestos - Deducciones)`, la cuota íntegra se suma tramo a tramo antes de restar la minoración del mínimo personal (`M_p`):
 
-Debido a que el salario bruto (el número más grande que aparece en un contrato de trabajo) puede ser altamente engañoso con respecto al poder adquisitivo real, una calculadora de impuestos funciona como un motor traductor necesario. Al introducir tus ganancias brutas, seleccionar tu estado civil o tipo de declaración al fisco y establecer las métricas impositivas de tu región, recibes un desglose instantáneo y transparente de hacia dónde se dirige realmente tu dinero.
+$$T(Y) = \max\!\left(0,\; \sum_{i=1}^{k} \max\!\bigl(0,\; \min(Y,\, b_i) - b_{i-1}\bigr) \cdot r_i - M_p \right)$$
 
-Nuestra calculadora es experta en analizar tu ingreso total y segmentarlo en componentes críticos:
-1.  **Impuestos Federales/Nacionales:** La carga fiscal de referencia requerida por tu gobierno central dependiendo de la escala en la que te encuentres.
-2.  **Impuestos Locales o Estatales:** Impuestos secundarios o provinciales que varían dependiendo de tu lugar exacto de residencia o donde trabajes físicamente.
-3.  **Seguridad Social:** Contribuciones obligatorias y cuotas obrero-patronales que van a las pensiones y jubilaciones en sistemas públicos de reparto.
-4.  **Medicare / Seguros de Salud Públicos:** Retenciones estipuladas para aportar a los fondos de la salud pública o servicios médicos nacionales dependientes del fisco.
+- **Deducciones automáticas 2026 (España):** El motor descuenta la Seguridad Social del trabajador (`6,48 %` hasta la base tope de `61.214 €`), los `2.000 €` de gastos deducibles generales por rendimientos del trabajo, la reducción por declaración conjunta (`3.400 €` matrimonio / `2.150 €` monoparental) y el crédito fiscal del mínimo personal (`5.550 € × 19 % = 1.054,50 €`).
+- **Tipo Marginal vs. Tipo Efectivo:** El tipo marginal determina cuánto tributa un bonus o cuánto ahorra un plan de pensiones; el tipo efectivo (`IRPF / Bruto`) refleja tu carga real promedio.
 
-### ¿Cómo funciona el Sistema Progresivo de Impuestos?
+## Caso Práctico Verificado 2026: Salario Bruto de 45.000 € en España
 
-Para aprovechar al máximo una **calculadora de deducciones**, primero hay que desmentir un falso mito generalizado sobre el cobro del impuesto sobre la renta: el mito del impuesto plano.
+Analicemos un trabajador individual con **45.000 € brutos anuales** en 2026, comparando sin aportación pre-impuestos frente a una aportación máxima de **1.500 € a un plan de pensiones**, así como un perfil de **65.000 € brutos** (donde la Seguridad Social alcanza su tope legal):
 
-Demasiada gente cree erróneamente que si reciben un aumento de sueldo y "saltan a una nueva escala impositiva de 25%", todo su dinero pasa a estar sujeto al impuesto del 25%, resultando en que supuestamente ganen menos dinero en total. Matemáticamente, eso es imposible en un sistema de **impuestos progresivos**, que es el modelo usado en los Estados Unidos, España, la mayoría de los países de América Latina y de Europa.
+| Indicador Fiscal 2026 (España) | 45.000 € (Sin Plan) | 45.000 € (+1.500 € Plan) | 65.000 € (Sin Plan) |
+| :--- | :---: | :---: | :---: |
+| **Cotización Seguridad Social (6,48 %)** | 2.916,00 € | 2.916,00 € | 3.966,67 € *(tope)* |
+| **Base Liquidable General** | 40.084,00 € | 38.584,00 € | 59.033,33 € |
+| **Cuota IRPF Neta (tras mínimo personal)** | **9.478,08 €** | **8.923,08 €** | **16.489,33 €** |
+| **Tipo Efectivo de IRPF** | 21,1 % | 19,8 % | 25,4 % |
+| **Carga Total (IRPF + Seguridad Social)** | 27,5 % | 26,3 % | 31,5 % |
+| **Salario Neto Anual** | **32.605,92 €** | **31.660,92 €** *(+1.500 € ahorrados)* | **44.544,00 €** |
+| **Salario Neto Mensual (12 pagas)** | **2.717,16 €** | **2.638,41 €** | **3.712,00 €** |
 
-#### El Sistema de Tramos Fiscales (Escalas Progresivas)
-Piensa en el sistema fiscal como en una serie secuencial de cajas, también conocidos como "tramos fiscales" o tramos del ISR. Cada caja tiene un límite de dinero que le puede caber, y este "tramo" paga una tasa de interés específica en impuestos.
+### Cómo Optimizar Tu Nómina con los 3 Modos del Simulador
 
-Supongamos, simplificando, que el modelo de un país es el siguiente:
-*   **Caja 1:** Ganas de $0 a $10,000. (Se aplica 10% de impuesto)
-*   **Caja 2:** El tramo entre $10,001 a $50,000. (Se aplica 20% de impuesto)
-*   **Caja 3:** A partir de $50,001 en adelante. (Se aplica 30% de impuesto)
+1. **Comprueba el Escudo Fiscal (Pestaña 2):** En el ejemplo de 45.000 €, el aporte de **1.500 €** rebaja la cuota de IRPF exactamente en **555,00 €** (`37 %` marginal), por lo que tu liquidez anual solo cae en **945,00 €** (un retorno fiscal instantáneo del **+58,7 %** sobre el desembolso neto).
+2. **Calcula el Neto Real de Tu Bonus:** Antes de comprometer un gasto con una paga variable o aumento anual, usa el simulador de bonus para verificar si parte del extra salta del tramo del `30 %` al `37 %` o `45 %` y cuánto conservarás realmente tras IRPF y Seguridad Social.
+3. **Compara Declaración Individual, Conjunta o Expatriación (Pestaña 3):** Contrasta instantáneamente cuánto cambia tu salario neto entre España, EE. UU. (por ejemplo, `$85.000` en un estado al `5 %` rinden `$60.802,50` netos), Francia (`50.000 €` con `2` partes ahorran `2.363,82 €` en IR) o Alemania (`60.000 €` con *Splitting* ahorran `4.972,39 €`).
 
-Si logras un gran aumento y ahora tu salario base es $60,000 anuales. ¿Esos $60,000 pagarán un 30%? ¡No! Así es cómo se distribuyen:
-1.  Tus primeros $10,000 llenan la primera caja. Y solo te cobran 10% de eso (Pagas $1,000).
-2.  Los siguientes $40,000 logran llenar la Caja 2. Pagarás 20% por esa porción del dinero ($8,000).
-3.  Finalmente, los $10,000 sobrantes de tu sueldo se acomodan en la Caja 3. Solo a esta porción superior se le aplicará el 30% más alto ($3,000).
+## Calculadoras Fiscales, de Nómina y Finanzas Relacionadas
 
-Tu carga tributaria total en este ejemplo terminaría siendo de tan solo $12,000 para todo el año, lo cual nos lleva a otro punto crucial de la educación financiera que muchas personas pasan por asalto al **calcular impuestos en linea**.
-
-#### Diferencia entre la Tasa Impositiva Marginal y Efectiva
-El análisis del cálculo en tramos ilustra por qué tienes dos métricas en nuestra calculadora:
-**1. La Tasa de Impuesto Marginal:** Se refiere al porcentaje que te toca pagar sobre tu *último dólar o moneda local generada*. Conforme vas ganando más dinero y subes por los tramos fiscales, este es el número más alto al que puedes someterte. En el ejemplo anterior de $60,000, la tasa impositiva marginal es de un contundente 30%. Si este individuo ganase un bono de $1,000 adicional de la empresa por buen desempeño este fin de mes, ya sabrá que esos 1,000 billetes en específico tributarán de inmediato el 30%.
-**2. Tasa de Impuesto Efectiva (Tu pago neto en relación a tus ingresos brutos):** Como tú no pagas tus impuestos sobre el esquema del impuesto mayor en absoluto de la riqueza generada, es tu tasa efectiva real. En el ejemplo de los $60,000 que abona una cuenta impositiva de $12,000, un rápido cálculo indica que pagaste en efectivo exactamente el 20%. Tu tasa impositiva la vez en el comprobante real y nuestra plataforma web evalúa rápidamente ambos indicativos en segundos para no generar dudas si tu aumento salarial va acompañado o no con subidas drásticas a los sistemas de protección o seguros médicos que te deprimen psicológicamente bajo la nómina general contable mensual.
-
-### Otros Factores Claves al Calcular el Salario Después de Impuestos
-
-#### Estado Civil / Método de Declaración Fiscal 
-¿Declaras como persona soltera o estás casado y presentas tus declaraciones en conjunto con un cónyuge? Las bandas de impuestos varían drásticamente con respecto a tu estado de soltería para beneficiar económicamente a hogares compartidos mediante umbrales progresivos notablemente extendidos a favor del grupo familiar.
-
-#### Deducciones Pre-impuestos vs Post-impuestos
-Nuestra **Calculadora de Impuestos sobre la renta** incorpora módulos dinámicos diseñados para separar montos brutos de tus posibles ahorros al fisco regulador oficial que aplique donde radicas si aplicas fondos indexados y bonos libres de cargas bajo deducciones legales laborales previas y posteriores:
-- Aportes del formato de plan pensional clásico deducen por delante que el contador general de porcentaje sume cargos antes que llegue si quiera a reflejar la cuenta bancaria. 
-- Contribuciones deducibles relacionadas con cuentas de la salud (como planes con participación sindical o patronal mutua) tampoco se mezclan y van limpios previo al recargo.
-Manejar el volumen pre-tributado empodera inteligentemente al empleado al rebajar voluntariamente su sueldo formal ante estado mediante aportes seguros de forma completamente legal para bajar su tasa marginal final. 
-
-### ¿Por Qué Resulta Indispensable Evaluar y Calcular los Impuestos Frecuentemente?
-
-No puedes vivir dejando a ciegas las cifras económicas vitales de tus ahorros confiando al 100% que el departamento de recursos humanos ejecutó todos tus bonos y retenciones legalmente perfectas de antemano y limitarte a usar lo depositado en automático.
-Si no usas nuestra herramienta y pasas la información antes, sufrirás problemas inmediatos:
-1.  Si calculas tus gastos e hipoteca usando los miles sumados del salario formal corporativo ofrecido, fracasarás matemáticamente frente la cuota hipotecaria final por que esta no te cubre frente a meses donde falte tu sueldo liquido. 
-2. Retenciones automáticas demasiado altas: Otorgarás todo el tiempo préstamos sin cobrar intereses al fisco local, devaluando el dinero a lo largo del año. Usar la aplicación sirve para re-ajustar inmediatamente las reglas impuestas desde la gerencia corporativa en planillas si tú quieres más dinero hoy versus mañana.
-
-Toma el timón con firmeza ante tus planes con tu vida patrimonial analizando diferentes salarios al vuelo con nosotros para redefinir el poder negociador financiero mensual.
-
-### Herramientas y Calculadoras Financieras Relacionadas
-Te invitamos a no dejar ni un solo eslabón económico personal en dudas tras tu evaluación libre previsional:
-* [Calculadora de Salario](/es/calculadoras/calculadora-de-salario) - Analiza con minuciosidad pagos equitativos por hora, día o periodos bimensuales precisos y ajustables a un calendario general.
-* [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion) - Combina esta guía proyectando todos tus fondos post-hacienda generados por décadas bajo márgenes estables de ahorros generacionales continuados seguros.
-* [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion) - Descubre, tras descontar tus deducciones, qué proporción de la cartera sirve con claridad sin sorpresas impuestas mes tras mes destinadas estrictamente para los prestamistas oficiales sobre propiedades personales del sector de la vivienda regular o refinanciado.
+- **Salario y Nómina:** [Calculadora de Salario](/es/calculadoras/calculadora-de-salario), [Salario Quincenal](/es/calculadoras/calculadora-de-salario-quincenal), [Salario por Hora a Anual](/es/calculadoras/calculadora-de-salario-por-hora-a-anual), [Salario Neto](/es/calculadoras/calculadora-de-salario-neto), [Horas Extras](/es/calculadoras/calculadora-de-horas-extras) y [Calculadora de Comisiones](/es/calculadoras/calculadora-de-comisiones).
+- **Otros Impuestos:** [Impuesto por Matrimonio](/es/calculadoras/calculadora-impuesto-matrimonio), [Impuestos Sucesorios](/es/calculadoras/calculadora-de-impuestos-sucesorios), [Impuesto sobre Ventas](/es/calculadoras/calculadora-impuesto-ventas) y [Calculadora de IVA](/es/calculadoras/calculadora-iva).
+- **Jubilación y Ahorro Pre-Impuestos:** [Calculadora 401(k)](/es/calculadoras/calculadora-401k), [Calculadora Roth IRA](/es/calculadoras/calculadora-roth-ira), [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion), [Seguro Social](/es/calculadoras/calculadora-de-seguro-social) y [Calculadora RMD](/es/calculadoras/calculadora-rmd).
+- **Presupuesto, Ahorro y Patrimonio:** [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto), [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros), [Cuenta de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento), [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones), [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion), [Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto) y [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas).

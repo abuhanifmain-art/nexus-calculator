@@ -633,14 +633,49 @@ const baseCalculators: CalculatorDef[] = [
     },
     title: "Income Tax Calculator",
     category: "Financial",
-    description: "Estimate your net take-home pay by factoring in gross income, deductions, and tax rates.",
+    description: "Calculate 2026 progressive income tax, FICA/social security, marginal vs. effective rates, bonus take-home pay, pre-tax shields, and state/country comparisons.",
     meta: {
-      title: "Free Online Income Tax Calculator | Accurate Tax Estimator",
-      description: "Calculate your income tax, net take-home pay, and effective tax rate with our free online Income Tax Calculator. Get accurate tax bracket estimations.",
-      keywords: "income tax calculator, free tax calculator, take home pay calculator, net pay estimator, calculate income tax, tax bracket calculator, salary after tax, paycheck calculator, how much tax will i pay, income tax calculation online",
-      lastUpdated: "2024-05-24"
+      title: "Income Tax Calculator 2026 — Brackets & Net Pay",
+      description: "Free 2026 income tax calculator for US IRS, Spain IRPF, France IR, Germany EStG & UK HMRC: progressive brackets, FICA/social security, bonus tax & net pay.",
+      keywords: "income tax calculator 2026, 2026 tax brackets, take home pay calculator, marginal vs effective tax rate, federal state fica calculator",
+      lastUpdated: "2026-12-24"
     },
-    fields: [], // Handled by custom view
+    translations: {
+      es: {
+        title: "Calculadora de Impuestos sobre la Renta",
+        description: "Calcula el IRPF 2026 por tramos progresivos, Seguridad Social, sueldo neto mensual, impacto fiscal de bonus y comparativa de escenarios.",
+        meta: {
+          title: "Calculadora de Impuestos 2026 — IRPF y Neto",
+          description: "Calcula tu IRPF 2026 y sueldo neto real en España, EE. UU., Francia, Alemania o Reino Unido: tramos progresivos, tipo marginal, efectivo y Seguridad Social.",
+          keywords: "calculadora de impuestos 2026, calculadora irpf 2026, salario neto, tramos irpf, tipo marginal efectivo, retencion nomina"
+        }
+      },
+      fr: {
+        title: "Calculatrice d'Impôt sur le Revenu",
+        description: "Simulez votre impôt sur le revenu 2026 par tranches progressives, quotient familial, cotisations sociales, prime nette et comparatif fiscal.",
+        meta: {
+          title: "Impôt sur le Revenu 2026 — Barème & Salaire Net",
+          description: "Calculatrice d'impôt sur le revenu 2026 : barème progressif, quotient familial, abattement 10%, cotisations sociales, taux marginal et salaire net.",
+          keywords: "impot sur le revenu 2026, bareme impot 2026, calculatrice impot revenu, quotient familial, salaire brut net, taux marginal"
+        }
+      },
+      de: {
+        title: "Einkommensteuer-Rechner",
+        description: "Berechnen Sie Ihre Einkommensteuer 2026 nach § 32a EStG, Ehegattensplitting, Solidaritätszuschlag, Kirchensteuer, Sozialabgaben und Netto-Gehalt.",
+        meta: {
+          title: "Einkommensteuer-Rechner 2026 – Brutto-Netto",
+          description: "Einkommensteuer-Rechner 2026 nach § 32a EStG (Grundfreibetrag 12.348 €): Grenzsteuersatz, Durchschnittssteuersatz, Soli, Kirchensteuer & Netto.",
+          keywords: "einkommensteuer rechner 2026, brutto netto rechner 2026, 32a estg, grundfreibetrag 2026, grenzsteuersatz, ehegattensplitting"
+        }
+      }
+    },
+    fields: [
+      { id: "grossIncome", label: "Gross Annual Income", type: "currency", defaultValue: 85000, min: 0, step: 1000 },
+      { id: "preTaxContributions", label: "Pre-Tax Deductions (401k / HSA)", type: "currency", defaultValue: 6000, min: 0, step: 500 },
+      { id: "stateLocalRatePct", label: "State / Local Tax Rate (%)", type: "percent", defaultValue: 5, min: 0, max: 25, step: 0.1 },
+      { id: "customDeduction", label: "Standard / Itemized Deduction", type: "currency", defaultValue: 16100, min: 0, step: 500 },
+      { id: "bonusOrRaiseAmount", label: "Bonus / Raise Amount", type: "currency", defaultValue: 10000, min: 0, step: 500 }
+    ],
     logicModule: "financial"
   },
   {
