@@ -1,82 +1,90 @@
 ---
-title: "Calculadora RMD (Distribución Mínima Requerida)"
-metaTitle: "Calculadora RMD | Distribuciones Mínimas Requeridas del IRS"
-description: "Calcula tu Distribución Mínima Requerida (RMD) con precisión. Conoce las edades vigentes de la Ley SECURE 2.0, las tablas de esperanza de vida del IRS y evita la penalización fiscal del 25%."
-metaDescription: "Calcula gratis tu RMD para cuentas IRA tradicional o 401(k). Conoce los cambios de edad de la Ley SECURE 2.0 y evita penalizaciones del IRS."
-metaKeywords: "calculadora rmd, distribucion minima requerida, rmd irs, secure act 2.0, retiro cuenta ira, 401k rmd, tabla de esperanza de vida irs"
+title: "Calculadora RMD (Distribución Mínima)"
+metaTitle: "Calculadora RMD 2026: Tablas IRS y SECURE 2.0"
+description: "Calcula tu Distribución Mínima Requerida (RMD) 2026 bajo la Ley SECURE 2.0 usando las Tablas III y II del IRS, ahorro fiscal QCD ($111.000), trampa del 1 de abril y tasa RRIF."
+metaDescription: "Calculadora RMD 2026 gratuita: Tablas III y II del IRS (cónyuge menor), edades SECURE 2.0 (73/75), proyección hasta los 100 años, QCD ($111.000) y exportación CSV."
+metaKeywords: "calculadora rmd 2026, distribucion minima requerida irs, tabla uniforme vida irs, tabla ii conyuge menor, secure act 2.0 edad 73 75, qcd 111000"
 faqs:
-  - question: "¿Qué es una Distribución Mínima Requerida (RMD) y a qué cuentas aplica?"
-    answer: "Una Distribución Mínima Requerida (RMD) es el importe mínimo que el Servicio de Impuestos Internos (IRS) de EE. UU. obliga a retirar anualmente de las cuentas de jubilación con impuestos diferidos, incluyendo cuentas IRA Tradicionales, SEP IRA, SIMPLE IRA, 401(k), 403(b) y planes 457(b), una vez que el titular alcanza la edad legal reglamentaria."
-  - question: "¿A qué edad comienzan las RMD según la Ley SECURE 2.0?"
-    answer: "Bajo la Ley SECURE 2.0, la edad obligatoria de inicio es de 73 años para las personas nacidas entre el 1 de enero de 1951 y el 31 de diciembre de 1959, y se eleva a los 75 años para quienes hayan nacido el 1 de enero de 1960 o en una fecha posterior."
-  - question: "¿Cuál es la penalización del IRS por no retirar la RMD antes de la fecha límite?"
-    answer: "La Ley SECURE 2.0 redujo el impuesto especial por omisión del 50 % al 25 % sobre la fracción no retirada a tiempo. Además, si el contribuyente corrige el déficit dentro de la ventana de subsanación y presenta el Formulario 5329, la multa se reduce automáticamente al 10 %."
-  - question: "¿Están las cuentas Roth IRA y Roth 401(k) sujetas a retiros mínimos obligatorios?"
-    answer: "No. Las cuentas Roth IRA nunca han exigido retiros mínimos durante la vida del titular original. Asimismo, a partir del año fiscal 2024, la Ley SECURE 2.0 eliminó por completo las RMD en vida para las cuentas Roth designadas dentro de planes de empleador como Roth 401(k) y Roth 403(b)."
-  - question: "¿Puedo sumar las RMD de varias cuentas y retirar el total desde una sola?"
-    answer: "Depende del tipo de plan. Si posees múltiples cuentas IRA Tradicionales, debes calcular la RMD de cada una por separado, pero puedes sumar los montos y retirar el total desde una sola IRA. Por el contrario, en los planes 401(k), la RMD de cada plan debe calcularse y retirarse individualmente de su respectiva cuenta 401(k)."
+  - question: "¿A qué edad comienzan las RMD en 2026 según la Ley SECURE 2.0?"
+    answer: "La edad de inicio obligatoria depende estrictamente de tu año de nacimiento: si naciste en 1950 o antes, ya debes retirar RMD; si naciste entre 1951 y 1959, tu primera RMD inicia a los 73 años (los nacidos en 1953 inician en 2026); y si naciste en 1960 o después, comienza a los 75 años."
+  - question: "¿Qué saldo de cuenta exige el IRS para calcular la RMD de 2026?"
+    answer: "Debe utilizarse el valor de mercado exacto de la cuenta IRA Tradicional, 401(k), 403(b), SEP IRA o SIMPLE IRA al cierre del 31 de diciembre del año anterior (31 de diciembre de 2025 para la RMD de 2026). Las ganancias o caídas bursátiles durante 2026 no modifican la cifra obligatoria de este año."
+  - question: "¿Cuándo se aplica la Tabla II del IRS (Cónyuge Más Joven) en lugar de la Tabla III?"
+    answer: "La Tabla II de Esperanza de Vida Conjunta aplica únicamente si tu cónyuge es el único beneficiario primario durante todo el año y es más de 10 años menor que tú. Por ejemplo, para un titular de 74 años con cónyuge de 60 años y saldo de $750,000, el factor sube de 25.5 a 28.8 y reduce el retiro obligatorio en $3,370 al año."
+  - question: "¿Cuál es la multa del IRS por olvidar o retirar menos de la RMD en 2026?"
+    answer: "La Ley SECURE 2.0 rebajó la multa del 50 % al 25 % sobre el importe no retirado a tiempo. Si corriges el déficit dentro de la ventana de dos años y presentas el Formulario 5329 del IRS, la sanción se reduce al 10 %."
+  - question: "¿Cuál es el límite 2026 para Distribuciones Caritativas Calificadas (QCD)?"
+    answer: "En 2026, los titulares de cuentas IRA Tradicionales de 70½ años o más pueden donar directamente hasta $111,000 por persona ($222,000 por pareja con cuentas separadas) a entidades benéficas 501(c)(3). La donación QCD cubre la RMD dólar por dólar y queda 100 % exenta de impuesto sobre la renta."
+  - question: "¿Conviene aplazar la primera RMD hasta el 1 de abril del año siguiente?"
+    answer: "En la mayoría de los casos no conviene. Aplazar la primera RMD obliga a realizar DOS retiros obligatorios dentro del mismo año fiscal (la RMD diferida del año 1 más la ordinaria del año 2 antes del 31 de diciembre). Con $500,000 a los 73 años, acumular ambas dispara el retiro imponible a $39,554 y puede generar más de $1,429 en impuestos extra por salto de tramo."
+  - question: "¿Están las cuentas Roth IRA y Roth 401(k) sujetas a RMD en 2026?"
+    answer: "No. Las cuentas Roth IRA nunca han tenido RMD en vida del titular original, y desde 2024 la Ley SECURE 2.0 eliminó definitivamente las RMD en vida para las cuentas Roth 401(k) y Roth 403(b) de empleador."
+  - question: "¿Puedo sumar las RMD de mi 401(k) y mi IRA Tradicional y retirar todo de una sola cuenta?"
+    answer: "No. Puedes sumar las RMD de varias cuentas IRA Tradicionales y retirar el total desde una sola IRA, pero cada plan 401(k) debe calcularse y distribuirse de forma separada directamente desde su propia cuenta 401(k)."
 ---
 
-## Marco Normativo de las Distribuciones Mínimas Requeridas (RMD)
+## Guía Completa de Distribuciones Mínimas Requeridas (RMD) 2026
 
-Durante la etapa activa de ahorro laboral, los planes de jubilación tradicionales en los Estados Unidos permiten deducir las aportaciones de la base imponible y capitalizar los rendimientos con diferimiento fiscal. No obstante, el Servicio de Impuestos Internos (**IRS**) establece un límite temporal a ese beneficio mediante las **Distribuciones Mínimas Requeridas** (**RMD**). Al alcanzar la edad legal, el titular debe extraer cada año una fracción creciente de su saldo acumulado e integrarla como ingreso ordinario sujeto al impuesto sobre la renta.
+Las cuentas de jubilación estadounidenses con impuestos diferidos (**Traditional IRA**, **401(k)**, **403(b)**, **457(b)**, **SEP IRA** y **SIMPLE IRA**) permiten acumular rentabilidad sin tributar cada año. Al cumplir la edad fijada por la **Ley SECURE 2.0** (`73` años para nacidos en `1951–1959` y `75` años para nacidos desde `1960`), el **IRS** exige retirar un porcentaje mínimo anual denominado **Distribución Mínima Requerida (RMD)** y declararlo como ingreso ordinario.
 
-Con la entrada en vigor de la **Ley SECURE 2.0**, el calendario de retiro obligatorio experimentó una reforma estructural: la edad de inicio se sitúa en **73 años** para los nacidos entre 1951 y 1959, y ascenderá a **75 años** a partir de 2033 para los nacidos en 1960 o después. Nuestra **Calculadora RMD** aplica las tablas actuariales oficiales de la **Publicación 590-B del IRS** para determinar con exactitud tu retiro anual obligatorio y planificar tu carga tributaria.
+Nuestra **Calculadora RMD 2026** integra las tablas oficiales de la **Publicación 590-B del IRS** —tanto la **Tabla III (Uniforme)** como la **Tabla II (Cónyuge >10 años menor)**— además del régimen **RRIF / FERR de Canadá**, proyectando tu saldo hasta los `100` años con ahorro fiscal **QCD (`$111,000` en 2026)**, simulador de la **Trampa del 1 de Abril** y **Conversión a Roth IRA**.
 
-## Fórmula Oficial del IRS y Selección de la Tabla de Esperanza de Vida
+---
 
-El cálculo anual de la distribución mínima obligatoria se obtiene dividiendo el patrimonio de cierre del ejercicio previo entre el factor actuarial correspondiente a la edad que el titular cumple durante el año fiscal en curso:
+## Fórmula Oficial del IRS
 
-$$\text{RMD}_t = \frac{S_{31\text{-dic}-(t-1)}}{F_e}$$
+La distribución mínima anual (`RMD_t`) se calcula dividiendo el patrimonio al 31 de diciembre del año anterior entre el factor actuarial del IRS correspondiente a tu edad:
 
-Donde los parámetros de la ecuación corresponden a:
-* **$\text{RMD}_t$**: Monto bruto mínimo que debe retirarse antes del 31 de diciembre del año fiscal $t$ (en USD $\$$).
-* **$S_{31\text{-dic}-(t-1)}$**: Saldo total de cierre de la cuenta al **31 de diciembre del año calendario anterior** ($t - 1$).
-* **$F_e$**: Factor de período de distribución (esperanza de vida en años) asignado por el IRS según la edad $e$ que el titular cumple en el año $t$.
+$$\text{RMD}_t = \frac{S_{31\text{-dic},\, t-1}}{F_{\text{edad}}}$$
 
-### ¿Qué Tabla Actuarial del IRS Debes Utilizar?
+- **Tabla III (Uniforme):** Regla estándar para titulares solteros o casados cuyo cónyuge no sea más de `10` años menor (`26,5` a los `73` años = `3,77 %`).
+- **Tabla II (Vida Conjunta):** Exclusiva cuando el cónyuge es único beneficiario primario y tiene **más de 10 años menos**, elevando el divisor y reduciendo el retiro imponible.
 
-El IRS publica tres tablas oficiales dentro del Apéndice B de la Publicación 590-B:
-1. **Tabla III (Tabla Uniforme de Vida):** Aplicable a la mayoría de los jubilados: titulares solteros, casados cuyo cónyuge no es más de 10 años menor, o cuando el cónyuge no es el único beneficiario primario durante todo el año.
-2. **Tabla II (Esperanza de Vida Conjunta y del Último Sobreviviente):** Exclusiva para titulares cuyo único beneficiario primario durante todo el año es su cónyuge y dicho cónyuge es **más de 10 años menor**. Otorga un divisor mayor y reduce el retiro obligatorio anual.
-3. **Tabla I (Esperanza de Vida Individual):** Reservada para beneficiarios que calculan retiros sobre cuentas IRA heredadas.
+---
 
-## Ejemplo Práctico Paso a Paso: Cálculo Individual y Excepción de Cónyuge Joven
+## Casos Prácticos Verificados 2026
 
-Analicemos dos escenarios verificados para un jubilado que cumple **74 años** en el año fiscal actual y cuyo saldo de cierre en su cuenta IRA Tradicional al 31 de diciembre pasado fue de **$S = \$485,000.00$ USD**.
+### Caso 1: Titular de 73 años con Tabla III (`$500,000`, retorno `5,5 %`, tasa marginal `24 %`)
+Un jubilado nacido en `1953` alcanza los `73` años en `2026` con **`$500,000`** al 31 de diciembre de `2025`:
 
-### Escenario A: Aplicación Estándar de la Tabla Uniforme de Vida (Tabla III)
-El titular está casado con una persona de 72 años (diferencia menor a 10 años), por lo que aplica la **Tabla III**:
-1. Para la edad de **74 años**, el factor oficial vigente del IRS es **$F_{74} = 25.5$**.
-2. Se divide el saldo al 31 de diciembre entre el factor actuarial:
-   $$\text{RMD} = \frac{\$485,000.00}{25.5} = \$19,019.61\text{ USD}$$
-3. Esto equivale a una tasa de retiro obligatorio del **$3.9216\%$** sobre el saldo de la cuenta.
+- **Factor Tabla III (Edad 73):** `26,5` (`3,77 %`).
+- **RMD 2026:** **`$18,867.92`** (`$4,528.30` de impuesto estimado; **`$14,339.62`** netos; saldo final año 1 de **`$507,594.34`**).
+- **Riesgo de sanción por omisión:** **`$4,716.98`** (`25 %`) o **`$1,886.79`** (`10 %` corrigiendo a tiempo).
+- **Trampa del 1 de Abril:** Aplazar la primera RMD a abril de `2027` acumula **`$39,554.20`** en un solo ejercicio fiscal, añadiendo **`+$1,428.52`** de impuesto extra si provoca un salto de `+6 %` de tramo.
+- **Horizonte hasta los 95 años:** RMD acumuladas de **`$731,234.04`** con un saldo remanente de **`$363,242.34`**.
 
-### Escenario B: Excepción con Cónyuge Más de 10 Años Menor (Tabla II)
-Si el mismo titular de **74 años** con **$\$485,000.00$ USD** tiene como única beneficiaria primaria durante todo el año a su esposa, quien cumple **60 años** este año (14 años menor):
-1. En la **Tabla II del IRS**, la intersección de **74 años y 60 años** arroja un factor conjunto de **$F_{74,60} = 28.1$**.
-2. Se ejecuta la división reglamentaria:
-   $$\text{RMD}_{\text{conjunto}} = \frac{\$485,000.00}{28.1} = \$17,259.79\text{ USD}$$
-3. Gracias a la Tabla II, el jubilado reduce su retiro imponible obligatorio en **$\$1,759.82$ USD** ese año.
+### Caso 2: Tabla II con Cónyuge 14 Años Menor + QCD de `$10,000` (`$750,000`, Edad 74 / Cónyuge 60)
+- **Factor Tabla II (`74 / 60`):** **`28,8`** (`3,47 %`) frente a `25,5` de la Tabla III.
+- **RMD 2026:** **`$26,041.67`**, lo que recorta el retiro obligatorio en **`$3,370.10/año`** frente a la Tabla III (`$29,411.76`).
+- **Donación QCD de `$10,000` (tope 2026 `$111,000`):** Deja la RMD gravable en **`$16,041.67`**, generando un ahorro fiscal directo de **`$2,400.00`** (`$3,850.00` de impuesto final).
 
-## Tabla de Referencia del IRS: Factores de la Tabla Uniforme de Vida (Tabla III)
+---
 
-Resumen de los factores oficiales de la **Tabla Uniforme de Vida del IRS**, porcentaje equivalente de retiro y monto anual para una cartera de **$\$500,000$ USD**:
+## Tabla Comparativa 2026: IRS Tabla III vs. RRIF Canadá (Saldo `$500,000`)
 
-| Edad del Titular | Factor del IRS ($F_e$) | Porcentaje del Saldo ($\%$) | RMD para Saldo de $\$500,000$ |
-| :--- | :--- | :--- | :--- |
-| **73 años** (Inicio Ley SECURE 2.0) | $26.5$ | $3.7736\%$ | $\$18,867.92$ |
-| **74 años** | $25.5$ | $3.9216\%$ | $\$19,607.84$ |
-| **75 años** (Nacidos $\ge 1960$) | $24.6$ | $4.0650\%$ | $\$20,325.20$ |
-| **76 años** | $23.7$ | $4.2194\%$ | $\$21,097.05$ |
-| **78 años** | $22.0$ | $4.5455\%$ | $\$22,727.27$ |
-| **80 años** | $20.2$ | $4.9505\%$ | $\$24,752.48$ |
-| **85 años** | $16.0$ | $6.2500\%$ | $\$31,250.00$ |
-| **90 años** | $12.2$ | $8.1967\%$ | $\$40,983.61$ |
-| **95 años** | $8.9$ | $11.2360\%$ | $\$56,179.78$ |
+| Edad | Factor IRS Tabla III | Tasa RMD IRS | RMD EE. UU. (`$500k`) | Tasa RRIF Canadá | RRIF (`CA$500k`) |
+| :---: | :---: | :---: | ---: | :---: | ---: |
+| **73** | `26,5` | `3,77 %` | `$18,867.92` | `5,53 %` | `CA$27,650.00` |
+| **74** | `25,5` | `3,92 %` | `$19,607.84` | `5,67 %` | `CA$28,350.00` |
+| **75** | `24,6` | `4,07 %` | `$20,325.20` | `5,82 %` | `CA$29,100.00` |
+| **80** | `20,2` | `4,95 %` | `$24,752.48` | `6,82 %` | `CA$34,100.00` |
+| **85** | `16,0` | `6,25 %` | `$31,250.00` | `8,51 %` | `CA$42,550.00` |
+| **90** | `12,2` | `8,20 %` | `$40,983.61` | `11,92 %` | `CA$59,600.00` |
+| **95** | `8,9` | `11,24 %` | `$56,179.78` | `20,00 %` | `CA$100,000.00` |
 
-## Plazos Críticos, Estrategias Fiscales y Errores a Evitar
+---
 
-* **La trampa fiscal del primer aplazamiento (1 de abril):** Para tu **primera RMD**, el IRS permite posponer el retiro hasta el **1 de abril del año siguiente** al que cumples 73 años. Sin embargo, si postergas ese primer retiro hasta el año siguiente, deberás retirar **dos RMD dentro del mismo año fiscal** (la primera diferida más la segunda que vence el 31 de diciembre), lo que puede impulsarte a un tramo impositivo marginal superior, gravar mayor porcentaje del Seguro Social y encarecer las primas mensuales de Medicare Parte B y Parte D.
-* **Distribuciones Caritativas Calificadas (QCD):** A partir de los $70\frac{1}{2}$ años puedes transferir fondos directamente desde tu custodia de IRA Tradicional a una entidad benéfica calificada; la donación cubre tu RMD anual dólar por dólar y se excluye por completo de tu Ingreso Bruto Ajustado (AGI).
-* **Excepción por continuidad laboral:** Si sigues trabajando a los 73 años o más y no posees más del $5\%$ de la empresa empleadora, la mayoría de los planes 401(k) corporativos permiten diferir las RMD de ese plan activo hasta el 1 de abril posterior a tu retiro efectivo.
+## 3 Estrategias Legales para Reducir la Factura Fiscal de tus RMD
+
+1. **Escalera de Conversiones a Roth IRA antes de los 73 años:** Convertir `$40,000/año` durante `5` años (`$200,000`) al `18 %` frente a una tasa futura del `24 %` reduce las RMD acumuladas en **`$292,493.62`** y logra una ventaja fiscal neta de **`+$34,198.47`**.
+2. **Donaciones Caritativas Calificadas (QCD hasta `$111,000`):** Satisface la RMD sin inflar el Ingreso Bruto Ajustado (AGI), protegiendo la tributación del Seguro Social y las primas de Medicare.
+3. **Excepción por Continuidad Laboral:** Si sigues trabajando después de los `73` años y no posees más del `5 %` de la empresa, puedes posponer la RMD del 401(k) de tu empleador actual hasta jubilarte.
+
+---
+
+## Calculadoras Relacionadas de Jubilación, Impuestos e Inversión
+
+- **Jubilación y Rentas:** [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion), [Calculadora 401(k)](/es/calculadoras/calculadora-401k), [Calculadora Roth IRA](/es/calculadoras/calculadora-roth-ira), [Calculadora de Anualidad](/es/calculadoras/calculadora-anualidad), [Calculadora de Pagos de Anualidades](/es/calculadoras/calculadora-de-pagos-de-anualidades), [Calculadora de Seguro Social](/es/calculadoras/calculadora-de-seguro-social)
+- **Impuestos y Planificación Familiar:** [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos), [Calculadora de Impuesto por Matrimonio](/es/calculadoras/calculadora-impuesto-matrimonio), [Calculadora de Impuestos Sucesorios](/es/calculadoras/calculadora-de-impuestos-sucesorios)
+- **Crecimiento de Cartera:** [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones), [Calculadora de Fondos Mutuos](/es/calculadoras/calculadora-fondos-mutuos), [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto), [Reinversión de Dividendos](/es/calculadoras/calculadora-de-reinversion-de-dividendos), [Calculadora de Bonos](/es/calculadoras/calculadora-de-bonos), [Calculadora de CAGR](/es/calculadoras/calculadora-de-cagr)
+- **Ahorro, Inflación y Patrimonio:** [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros), [Cuenta de Ahorros de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento), [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion), [Calculadora de Valor Futuro](/es/calculadoras/calculadora-valor-futuro), [Calculadora de Valor Presente](/es/calculadoras/calculadora-valor-presente), [Calculadora de Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto), [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto)

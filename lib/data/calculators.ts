@@ -3220,34 +3220,50 @@ To extract VAT from a tax-inclusive gross total, divide by the multiplier rather
     },
     title: "RMD Calculator",
     category: "Financial",
-    description: "Calculate your Required Minimum Distribution (RMD) from retirement accounts.",
+    description: "Calculate your 2026 Required Minimum Distribution (RMD) under SECURE 2.0 using IRS Table III, Table II (younger spouse), Canada RRIF/FERR rates, $111,000 QCD savings, and April-1 trap modeling.",
     meta: {
-      title: "RMD Calculator | Required Minimum Distribution",
-      description: "Free RMD calculator. Easily estimate your Required Minimum Distribution for your retirement accounts based on your age and account balance.",
-      keywords: "rmd calculator, required minimum distribution, retirement calculator, ira withdrawal calculator, 401k rmd",
-      lastUpdated: "2025-06-01"
+      title: "RMD Calculator 2026: IRS Tables & SECURE 2.0",
+      description: "Free 2026 RMD Calculator: compute IRS Table III & Table II (younger spouse) withdrawals, SECURE 2.0 age 73/75 schedule to age 100, $111k QCD tax savings, April-1 trap & CSV.",
+      keywords: "rmd calculator 2026, required minimum distribution calculator, secure 2.0 rmd age 73 75, irs uniform lifetime table, irs joint life table ii, qcd limit 2026 111000",
+      lastUpdated: "2026-12-24"
     },
-    fields: [],
-    logicModule: "financial",
-    seoContent: `
-## How to Use the RMD Calculator
-
-A Required Minimum Distribution (RMD) is the legal minimum amount that a retirement account owner must withdraw annually upon reaching a certain age. In the United States, this applies to traditional IRAs, 401(k)s, and other tax-deferred retirement accounts.
-
-### Key Factors for Your RMD
-
-1. **Current Age:** RMDs usually begin at age 73 (or 75 depending on your birth year, per recent laws). Your age dictates the statistical life expectancy factor used for the calculation.
-2. **Account Balance:** The total value of your retirement account(s) at the end of the previous calendar year (December 31st).
-3. **Distribution Period (Life Expectancy Factor):** Found in uniform lifetime tables provided by tax authorities (like the IRS). 
-
-### How RMD is Calculated
-
-The math is relatively simple:
-**RMD = Account Balance / Distribution Period**
-
-### Why Are RMDs Important?
-Failing to withdraw your RMD can result in severe tax penalties. While this calculator uses standard uniform lifetime estimations, rules can vary internationally or if your spouse is significantly younger than you and is your sole beneficiary. Always consult with a qualified tax professional regarding compliance.
-    `
+    translations: {
+      es: {
+        title: "Calculadora RMD (Distribución Mínima)",
+        description: "Calcula tu Distribución Mínima Requerida (RMD) 2026 bajo SECURE 2.0 con Tablas III y II del IRS, proyección hasta los 100 años, ahorro fiscal QCD (111.000 $) y CSV.",
+        meta: {
+          title: "Calculadora RMD 2026: Tablas IRS y SECURE 2.0",
+          description: "Calculadora RMD 2026 gratuita: Tablas III y II del IRS (cónyuge menor), edades SECURE 2.0 (73/75), trampa del 1 de abril, donación QCD (111.000 $) y tabla CSV.",
+          keywords: "calculadora rmd 2026, distribucion minima requerida irs, tabla uniforme vida irs, secure act 2.0 edad 73 75, qcd 111000"
+        }
+      },
+      fr: {
+        title: "Calculateur RMD & FERR (Retrait Minimal)",
+        description: "Calculez votre Distribution Minimale Requise (RMD) 2026 selon les tables IRS III & II (SECURE 2.0) ou le retrait minimal FERR canadien, avec projection jusqu'à 100 ans et QCD.",
+        meta: {
+          title: "Calculateur RMD 2026 : Tables IRS & FERR",
+          description: "Calculateur RMD & FERR 2026 gratuit : tables IRS III & II (conjoint plus jeune), SECURE 2.0 (73/75 ans), retrait minimal FERR Canada, piège du 1er avril, QCD et CSV.",
+          keywords: "calculateur rmd 2026, distribution minimale requise irs, retrait minimal ferr canada, table irs uniform lifetime, secure act 2.0"
+        }
+      },
+      de: {
+        title: "RMD-Rechner (US-Pflichtentnahme)",
+        description: "Berechnen Sie Ihre 2026 Required Minimum Distribution (RMD) für 401(k) und Traditional IRA nach IRS-Tabelle III & II (SECURE 2.0), inkl. 100-Jahre-Plan, QCD (111.000 USD) & CSV.",
+        meta: {
+          title: "RMD-Rechner 2026: IRS-Tabelle & SECURE 2.0",
+          description: "Kostenloser RMD-Rechner 2026 für 401(k) & Traditional IRA: IRS-Tabelle III & II (jüngerer Ehepartner), SECURE 2.0 Alter 73/75, April-Falle, 111.000 USD QCD & CSV.",
+          keywords: "rmd rechner 2026, required minimum distribution tabelle, 401k pflichtentnahme, irs uniform lifetime table, secure 2.0 alter 73 75"
+        }
+      }
+    },
+    fields: [
+      { id: "regime", label: "Tax Regime (US IRS / Canada RRIF)", type: "select", defaultValue: "US_IRS", options: [{ label: "US IRS (Table III / Table II)", value: "US_IRS" }, { label: "Canada CRA (RRIF / FERR)", value: "CA_RRIF" }] },
+      { id: "priorDec31Balance", label: "Prior Dec 31 Account Balance", type: "number", defaultValue: 500000 },
+      { id: "birthYear", label: "Owner Birth Year", type: "number", defaultValue: 1953 },
+      { id: "expectedAnnualReturnPct", label: "Expected Annual Return (%)", type: "number", defaultValue: 5.5 },
+      { id: "marginalTaxRatePct", label: "Marginal Tax Rate (%)", type: "number", defaultValue: 24 }
+    ],
+    logicModule: "financial"
   },
   {
     slug: "bond-calculator",

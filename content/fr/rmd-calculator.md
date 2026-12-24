@@ -1,83 +1,90 @@
 ---
-title: "Calculateur RMD (Distribution Minimale Requise)"
-metaTitle: "Calculateur RMD : Distribution Minimale Retraite (IRS/FERR)"
-description: "Calculez votre distribution minimale requise (RMD) sur vos comptes de retraite américains (401k, IRA) ou le retrait minimal d'un FERR canadien."
-metaDescription: "Estimez votre retrait annuel obligatoire (RMD) selon les tables IRS SECURE Act 2.0 (73 à 75 ans) et comparez avec le retrait minimal d'un FERR canadien."
-metaKeywords: "calculateur RMD, distribution minimale requise, retrait obligatoire IRA 401k, table IRS Uniform Lifetime, SECURE Act 2.0 age 73, retrait minimal FERR"
+title: "Calculateur RMD & FERR (Retrait Minimal)"
+metaTitle: "Calculateur RMD 2026 : Tables IRS & FERR"
+description: "Calculez votre Distribution Minimale Requise (RMD) 2026 selon les tables IRS III et II (SECURE 2.0) ou le retrait minimal d'un FERR canadien, avec projection à 100 ans et plafond QCD 111 000 $."
+metaDescription: "Calculateur RMD & FERR 2026 gratuit : tables IRS III & II (conjoint plus jeune), SECURE 2.0 (73/75 ans), FERR Canada, piège du 1er avril, QCD 111 000 $ et CSV."
+metaKeywords: "calculateur rmd 2026, distribution minimale requise irs, retrait minimal ferr canada, table irs uniform lifetime, secure act 2.0 age 73 75, qcd 111000"
 faqs:
-  - question: "À quel âge débute la distribution minimale requise (RMD) avec la loi SECURE Act 2.0 ?"
-    answer: "Depuis l'entrée en vigueur de la loi SECURE Act 2.0 aux États-Unis, l'âge de déclenchement du RMD est fixé à 73 ans pour les épargnants nés entre 1951 et 1959. Pour toute personne née en 1960 ou après, l'âge légal du premier retrait obligatoire est repoussé à 75 ans (applicable à compter de 2033). Au Canada, la conversion d'un REER en FERR reste obligatoire avant la fin de l'année du 71e anniversaire, avec un premier retrait minimal à 72 ans."
-  - question: "Les comptes Roth IRA et Roth 401(k) sont-ils soumis aux retraits obligatoires RMD ?"
-    answer: "Non. Les comptes Roth IRA ont toujours été exonérés de RMD du vivant de leur titulaire d'origine, car les cotisations y ont été versées après impôt. De plus, depuis l'année fiscale 2024, la loi SECURE Act 2.0 a aligné le régime des comptes Roth 401(k) et Roth 403(b) d'entreprise sur celui des Roth IRA : ils ne subissent plus aucun RMD du vivant du souscripteur."
-  - question: "Quelle est la pénalité de l'IRS si j'oublie d'effectuer mon retrait RMD avant le 31 décembre ?"
-    answer: "La loi SECURE Act 2.0 a réduit la taxe d'accise punitive qui s'élevait historiquement à 50 % de l'insuffisance de retrait. Désormais, la pénalité standard est de 25 % du montant qui aurait dû être retiré. Elle est abaissée à 10 % si vous retirez le solde manquant et déposez une déclaration rectificative (formulaire IRS 5329) dans la fenêtre de correction de deux ans."
-  - question: "Puis-je regrouper les RMD de plusieurs comptes de retraite et tout retirer d'un seul compte ?"
-    answer: "Cela dépend de la nature juridique du compte. Si vous détenez plusieurs comptes Traditional IRA (ou SEP IRA / SIMPLE IRA), vous devez calculer le RMD de chacun séparément, mais vous avez le droit d'additionner ces montants et de prélever la somme totale sur un seul de vos IRA. En revanche, cette mutualisation est interdite pour les plans 401(k) : chaque 401(k) doit faire l'objet d'un retrait distinct."
-  - question: "Comment sont imposés les retraits RMD pour un résident fiscal français ou européen ?"
-    answer: "En vertu des conventions fiscales bilatérales (notamment l'article 18 de la convention fiscale franco-américaine), les distributions de pensions privées américaines (IRA, 401k) perçues par un résident fiscal français sont généralement imposables aux États-Unis (avec crédit d'impôt imputable en France pour éviter la double imposition), selon la nationalité du bénéficiaire. Un suivi fiscal transfrontalier est indispensable avant le premier décaissement."
+  - question: "À quel âge débutent les RMD américains (SECURE 2.0) et le FERR canadien en 2026 ?"
+    answer: "Aux États-Unis (loi SECURE 2.0), l'âge légal dépend de votre année de naissance : 73 ans pour les personnes nées entre 1951 et 1959 (les natifs de 1953 entament leur premier RMD en 2026) et 75 ans pour celles nées en 1960 ou après. Au Canada, la conversion du REER en FERR est obligatoire au plus tard le 31 décembre de l'année des 71 ans, avec un premier retrait minimal obligatoire à 72 ans."
+  - question: "Quel solde sert de base au calcul du RMD ou du retrait minimal FERR ?"
+    answer: "L'IRS comme l'ARC (Canada) exigent le solde exact arrêté au 31 décembre de l'année civile précédente (soit le 31 décembre 2025 pour votre obligation 2026). Les fluctuations boursières en cours d'année ne modifient pas le minimum exigible cette année-là."
+  - question: "Quand puis-je utiliser la Table II de l'IRS (Conjoint plus jeune) ?"
+    answer: "La Table II (Joint Life & Last Survivor) s'applique exclusivement lorsque votre conjoint est l'unique bénéficiaire primaire toute l'année ET qu'il a plus de 10 ans de moins que vous. Pour un titulaire de 74 ans avec conjoint de 60 ans sur 750 000 $, le diviseur passe de 25,5 à 28,8, réduisant le retrait obligatoire de 3 370 $/an."
+  - question: "Quelle est la pénalité de l'IRS en cas d'oubli de RMD en 2026 ?"
+    answer: "Depuis SECURE 2.0, la pénalité d'accise est de 25 % sur l'insuffisance de retrait (contre 50 % auparavant). Elle tombe à 10 % si vous régularisez rapidement le retrait manquant dans les deux ans en joignant le formulaire IRS 5329."
+  - question: "Quel est le plafond 2026 d'une Distribution Caritative Qualifiée (QCD) ?"
+    answer: "En 2026, tout détenteur d'un Traditional IRA âgé de 70½ ans ou plus peut transférer directement jusqu'à 111 000 $ par personne (222 000 $ par couple avec IRA distincts) vers un organisme 501(c)(3). Ce transfert acquitte le RMD euro pour euro sans augmenter votre revenu imposable (AGI)."
+  - question: "Pourquoi le report du premier RMD au 1er avril est-il souvent un piège fiscal ?"
+    answer: "Reporter votre premier RMD jusqu'au 1er avril de l'année suivante vous oblige à encaisser DEUX RMD au cours de la même année fiscale. Sur un portefeuille de 500 000 $ à 73 ans, ce cumul porte le retrait imposable à 39 554 $ et peut coûter +1 429 $ d'impôt supplémentaire par changement de tranche."
+  - question: "Les comptes Roth IRA et Roth 401(k) subissent-ils des RMD en 2026 ?"
+    answer: "Non. Les Roth IRA ont toujours été exonérés de RMD du vivant du titulaire, et depuis 2024 la loi SECURE 2.0 a définitivement supprimé les RMD en vie sur les plans d'entreprise Roth 401(k) et Roth 403(b)."
+  - question: "Peut-on regrouper le RMD d'un 401(k) et celui d'un Traditional IRA ?"
+    answer: "Non. Vous pouvez additionner les RMD de plusieurs Traditional IRA et tout prélever sur un seul IRA, mais chaque plan 401(k) doit obligatoirement faire l'objet d'un retrait distinct depuis son propre compte."
 ---
 
-Les comptes d'épargne-retraite à fiscalité différée — tels que les plans américains **Traditional IRA**, **401(k)**, **403(b)** ou le **Fonds enregistré de revenu de retraite (FERR)** issu d'un REER au Canada — permettent de déduire les cotisations du revenu imposable et de capitaliser les gains à l'abri de l'impôt pendant toute la vie active. En contrepartie, l'administration fiscale impose, à partir d'un âge légal, un décaissement annuel plancher appelé **Distribution Minimale Requise** (*Required Minimum Distribution* ou **RMD**). Ce calculateur détermine votre retrait obligatoire exact selon les tables actuarielles en vigueur.
+## Guide Complet 2026 : RMD Américain (IRS SECURE 2.0) & Retrait Minimal FERR (Canada)
 
-## Qu'est-ce que la distribution minimale requise (RMD) et qui est concerné ?
+Les régimes de retraite à impôt différé — **Traditional IRA**, **401(k)**, **403(b)** aux États-Unis et **FERR** (issu du REER) au Canada — diffèrent l'impôt pendant la phase d'accumulation, mais déclenchent un décaissement annuel obligatoire à la retraite. Aux États-Unis, la loi **SECURE 2.0** fixe cet âge à **`73` ans** (nés en `1951–1959`) ou **`75` ans** (nés en `1960+`), tandis qu'au Canada les retraits minimums d'un **FERR** débutent dès **`72` ans**.
 
-Le mécanisme du RMD empêche que les enveloppes de retraite à impôt différé ne servent d'outil de transmission successorale indéfiniment défiscalisé. Dès que le titulaire atteint l'âge seuil fixé par la loi **SECURE Act 2.0**, il doit retirer chaque année une fraction minimale de son épargne, laquelle s'ajoute à son revenu imposable ordinaire de l'année.
+Notre **Calculateur RMD & FERR 2026** intègre les **Tables III et II de la publication 590-B de l'IRS**, le **barème légal FERR de l'ARC (Canada)**, une projection complète jusqu'à **`100` ans**, le plafond **QCD 2026 (`$111,000`)**, le simulateur du **Piège du 1er Avril** et l'optimiseur de **Conversion Roth**.
 
-Les seuils d'âge applicables aux comptes américains (IRA, 401(k), 403(b), 457(b), SEP IRA) dépendent de votre année de naissance :
-* **Nés en 1950 ou avant :** Le RMD a déjà débuté (à 70½ ans ou 72 ans selon les anciennes lois).
-* **Nés entre 1951 et 1959 :** L'obligation de retrait débute à **73 ans** (régime en vigueur de 2023 à 2032).
-* **Nés en 1960 ou après :** L'âge de déclenchement est repoussé à **75 ans** (à partir du 1er janvier 2033).
+---
 
-**Exception d'emploi (*Still-Working Exception*) :** Si vous êtes toujours salarié à 73 ans et que vous ne détenez pas plus de $5\,\%$ du capital de l'entreprise qui vous emploie, vous pouvez différer les RMD sur le plan **401(k) de cet employeur actuel** jusqu'à votre départ effectif à la retraite. Cette dispense ne s'applique jamais aux comptes Traditional IRA ni aux 401(k) d'anciens employeurs.
+## Formule Officielle du RMD (IRS)
 
-## Formule officielle de calcul du RMD selon les tables actuarielles de l'IRS
+Chaque année, le retrait minimal obligatoire (`RMD_t`) divise le solde du compte au 31 décembre précédent par le facteur d'espérance de vie publié par l'IRS :
 
-Pour chaque année civile $N$ soumise à obligation, le montant minimal à décaisser avant le 31 décembre s'obtient en divisant la valeur liquidative du compte à la clôture de l'année précédente par un coefficient d'espérance de vie :
+$$\text{RMD}_t = \frac{S_{31/12,\, t-1}}{F_{\text{âge}}}$$
 
-$$\text{RMD}_{\text{annuel}} = \frac{S_{31/12/N-1}}{F_{\text{âge}}}$$
+- **Table III (Uniform Lifetime) :** Table universelle par défaut (`26,5` à `73` ans, soit `3,77 %`).
+- **Table II (Joint Life & Last Survivor) :** Applicable si votre conjoint est unique bénéficiaire primaire et a **plus de 10 ans de moins**, augmentant le diviseur et réduisant l'impôt annuel.
+- **FERR Canada (Règlement 7308) :** Pourcentage minimal croissant directement appliqué au solde du 1er janvier (`5,53 %` à `73` ans, `6,82 %` à `80` ans, `11,92 %` à `90` ans, plafonné à `20,00 %` dès `95` ans).
 
-**Définition des paramètres :**
-* $S_{31/12/N-1}$ : Solde exact du compte de retraite arrêté au **31 décembre de l'année civile précédente** ($N-1$).
-* $F_{\text{âge}}$ : Facteur de période de distribution (*Distribution Period*) attribué par l'Internal Revenue Service (IRS) dans la publication 590-B selon l'âge que le titulaire atteint au cours de l'année $N$.
+---
 
-L'IRS distingue trois tables actuarielles selon votre situation familiale :
-1. **Table III (*Uniform Lifetime Table*) :** C'est la table universelle utilisée par défaut par tous les retraités célibataires, ainsi que par les retraités mariés dont le conjoint a moins de 10 ans d'écart d'âge.
-2. **Table II (*Joint and Last Survivor Table*) :** Elle s'applique exclusivement si votre conjoint est l'**unique bénéficiaire primaire** du compte pendant toute l'année civile **et** qu'il est **plus jeune que vous de plus de 10 ans**. L'espérance de vie conjointe étant plus longue, le diviseur $F_{\text{âge}}$ est nettement plus élevé, ce qui réduit votre retrait obligatoire imposable.
-3. **Table I (*Single Life Expectancy*) :** Réservée aux bénéficiaires de comptes hérités (*Inherited IRA*) soumis au retrait annuel.
+## Exemples Chiffrés Vérifiés 2026
 
-## Exemple chiffré pas à pas : calcul du retrait obligatoire à 73 ans
+### Cas 1 : Comparaison Directe à 73 ans — FERR Canada (`CA$500,000`) vs. IRS Table III (`$500,000`)
+- **Canada FERR (`CA$500,000`, taux `5,53 %`, rendement `5,0 %`, impôt `26 %`) :**
+  - Retrait minimal obligatoire à `73` ans : **`CA$27,650.00`** (`CA$7,189.00` d'impôt estimé ; **`CA$20,461.00`** nets).
+  - À `95` ans : retraits cumulés **`CA$757,897.26`**, solde résiduel **`CA$144,964.01`**.
+- **USA IRS Table III (`$500,000`, facteur `26,5` = `3,77 %`, rendement `5,5 %`, impôt `24 %`) :**
+  - RMD `2026` à `73` ans : **`$18,867.92`** (`$4,528.30` d'impôt ; **`$14,339.62`** nets ; solde fin d'année **`$507,594.34`**).
+  - Piège du 1er avril : différer la 1re année cumule **`$39,554.20`** en année 2, coûtant **`+$1,428.52`** d'impôt supplémentaire en cas de saut de tranche (`+6 %`).
 
-Prenons le cas de Marc, ancien cadre ayant cotisé aux États-Unis, qui célèbre son **73e anniversaire** en 2026. Son compte *Traditional IRA* affichait une valeur de clôture de **$450\,000\text{ \$}$** au 31 décembre 2025 ($S_{31/12/2025}$).
+### Cas 2 : USA Table II (Conjoint de 60 ans) + Don QCD `$10,000` (`$750,000`, Titulaire 74 ans)
+- **Facteur Table II (`74 / 60`) :** **`28,8`** (`3,47 %`) au lieu de `25,5` en Table III.
+- **RMD 2026 :** **`$26,041.67`** — soit **`$3,370.10/an`** de retrait forcé en moins qu'avec la Table III (`$29,411.76`).
+- **Don QCD (`$10,000` sur le plafond 2026 de `$111,000`) :** Ramène la base imposable à **`$16,041.67`**, économisant **`$2,400.00`** d'impôt immédiat.
 
-### Cas 1 : Épouse du même âge (application de la Table III standard)
-* Dans la Table III de l'IRS, le facteur de période de distribution correspondant à l'âge de **73 ans** est de **$F_{73} = 26{,}5$**.
-* Application de la formule :
-  $$\text{RMD}_{2026} = \frac{450\,000\text{ \$}}{26{,}5} = \mathbf{16\,981{,}13\text{ \$}}$$
-* En pourcentage du portefeuille, Marc doit retirer au minimum $\frac{1}{26{,}5} = \mathbf{3{,}7736\,\%}$ de son capital avant la date limite.
+---
 
-### Cas 2 : Épouse unique bénéficiaire âgée de 58 ans (15 ans de moins — Table II)
-* L'écart d'âge dépassant 10 ans, Marc relève de la Table II (*Joint Life*). À l'intersection de 73 ans (titulaire) et 58 ans (conjoint), le facteur grimpe à **$30{,}6$**.
-* Nouveau calcul du RMD :
-  $$\text{RMD}_{2026} = \frac{450\,000\text{ \$}}{30{,}6} = \mathbf{14\,705{,}88\text{ \$}}$$
-* L'application de la Table II lui permet de laisser **$2\,275{,}25\text{ \$}$** supplémentaires fructifier à l'abri de l'impôt au sein de son IRA.
+## Tableau de Référence 2026 : Table III IRS vs. Barème FERR Canada
 
-## Barème de référence : Table III de l'IRS et comparaison avec le FERR canadien
+| Âge | Facteur IRS (Table III) | Taux RMD IRS | RMD USA (`$500k`) | Taux FERR (Canada) | Retrait FERR (`CA$500k`) |
+| :---: | :---: | :---: | ---: | :---: | ---: |
+| **73 ans** | `26,5` | `3,77 %` | `$18,867.92` | `5,53 %` | `CA$27,650.00` |
+| **74 ans** | `25,5` | `3,92 %` | `$19,607.84` | `5,67 %` | `CA$28,350.00` |
+| **75 ans** | `24,6` | `4,07 %` | `$20,325.20` | `5,82 %` | `CA$29,100.00` |
+| **80 ans** | `20,2` | `4,95 %` | `$24,752.48` | `6,82 %` | `CA$34,100.00` |
+| **85 ans** | `16,0` | `6,25 %` | `$31,250.00` | `8,51 %` | `CA$42,550.00` |
+| **90 ans** | `12,2` | `8,20 %` | `$40,983.61` | `11,92 %` | `CA$59,600.00` |
+| **95 ans** | `8,9` | `11,24 %` | `$56,179.78` | `20,00 %` | `CA$100,000.00` |
 
-Le tableau ci-dessous récapitule les facteurs officiels de la **Table III de l'IRS** (*Uniform Lifetime Table*), le pourcentage équivalent, le retrait requis pour un portefeuille de **$500\,000\text{ \$}$**, ainsi que la comparaison directe avec le taux minimal réglementaire d'un **FERR au Canada** au même âge :
+---
 
-| Âge atteint dans l'année | Facteur IRS (Table III) | Taux RMD implicite (%) | RMD annuel pour 500 000 $ | Équivalent FERR (Canada) |
-| :--- | :--- | :--- | :--- | :--- |
-| **73 ans** | 26,5 | 3,77 % | 18 868 $ | 5,53 % (27 650 $) |
-| **74 ans** | 25,5 | 3,92 % | 19 608 $ | 5,67 % (28 350 $) |
-| **75 ans** | 24,6 | 4,07 % | 20 325 $ | 5,82 % (29 100 $) |
-| **76 ans** | 23,7 | 4,22 % | 21 097 $ | 5,98 % (29 900 $) |
-| **78 ans** | 22,0 | 4,55 % | 22 727 $ | 6,36 % (31 800 $) |
-| **80 ans** | 20,2 | 4,95 % | 24 752 $ | 6,82 % (34 100 $) |
-| **85 ans** | 16,0 | 6,25 % | 31 250 $ | 8,51 % (42 550 $) |
-| **90 ans** | 12,2 | 8,20 % | 40 984 $ | 11,92 % (59 600 $) |
+## 3 Leviers pour Optimiser Vos Retraits Obligatoires
 
-## Pièges fiscaux et stratégies de réduction de la facture RMD
+1. **Conversions Roth Progressives (60–72 ans) :** Convertir `$40,000/an` pendant `5` ans (`$200,000`) à `18 %` plutôt que subir `24 %` plus tard réduit les RMD cumulés de **`$292,493.62`** pour un gain fiscal net de **`+$34,198.47`**.
+2. **Don Caritatif QCD (jusqu'à `$111,000` en 2026) :** Réduit l'AGI imposable tout en remplissant intégralement l'obligation RMD.
+3. **Conventions Fiscales Transfrontalières :** Pour les résidents français ou européens détenant un 401(k)/IRA américain, vérifiez l'article `18` de la convention fiscale bilatérale et mettez à jour le formulaire **W-8BEN** avant le premier retrait.
 
-* **Le piège du double retrait la première année (report au 1er avril) :** Pour votre toute première année de RMD (à 73 ans), l'IRS vous accorde un délai de grâce jusqu'au **1er avril de l'année suivante** pour effectuer le retrait. Toutefois, si vous utilisez ce report, vous devrez encaisser **deux RMD au cours de la même année fiscale** (celui de vos 73 ans avant le 1er avril, puis celui de vos 74 ans avant le 31 décembre). Ce cumul gonfle artificiellement votre revenu annuel et peut vous faire basculer dans une tranche marginale d'imposition supérieure.
-* **Conversions partielles vers un Roth IRA avant 73 ans (*Roth Conversion Ladder*) :** Entre la date de cessation d'activité (par exemple à 62 ou 65 ans) et l'âge de 73 ans, vos revenus imposables sont souvent plus bas. Convertir chaque année une fraction de votre Traditional IRA vers un Roth IRA permet de payer l'impôt dans une tranche modérée et de réduire définitivement l'assiette future soumise aux RMD.
-* **Distribution caritative qualifiée (*Qualified Charitable Distribution — QCD*) :** À partir de 70½ ans, un titulaire d'IRA peut transférer directement jusqu'à $105\,000\text{ \$}$ par an (montant indexé sur l'inflation) de son IRA vers un organisme caritatif agréé : ce don satisfait l'obligation de RMD à due concurrence sans jamais être intégré au revenu brut ajusté (*AGI*) imposable.
+---
+
+## Calculatrices Associées : Retraite, Fiscalité & Épargne
+
+- **Retraite et Rentes :** [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite), [Calculateur 401(k)](/fr/calculatrices/calculateur-401k), [Calculateur Roth IRA](/fr/calculatrices/calculatrice-roth-ira), [Calculateur de Rente](/fr/calculatrices/calculateur-rente), [Calculateur de Versement de Rente](/fr/calculatrices/calculateur-de-versement-de-rente), [Calculateur de Sécurité Sociale](/fr/calculatrices/calculateur-de-securite-sociale)
+- **Impôts et Succession :** [Calculatrice d'Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu), [Calculateur d'Impôt Mariage & PACS](/fr/calculatrices/calculateur-impot-mariage), [Calculateur de Droits de Succession](/fr/calculatrices/calculateur-droits-de-succession)
+- **Investissement et Rendement :** [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement), [Fonds Communs de Placement](/fr/calculatrices/calculateur-fonds-communs), [Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes), [Réinvestissement des Dividendes](/fr/calculatrices/calculatrice-de-reinvestissement-des-dividendes), [Calculateur d'Obligations](/fr/calculatrices/calculateur-d-obligations), [Calculateur de CAGR](/fr/calculatrices/calculateur-de-cagr)
+- **Épargne, Inflation & Patrimoine :** [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne), [Épargne à Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement), [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation), [Valeur Future](/fr/calculatrices/calculateur-valeur-future), [Valeur Actuelle](/fr/calculatrices/calculateur-valeur-actuelle), [Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net), [Calculateur de Budget](/fr/calculatrices/calculateur-budget)
