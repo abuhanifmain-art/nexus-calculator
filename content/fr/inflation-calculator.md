@@ -1,70 +1,73 @@
 ---
 title: "Calculatrice d'Inflation"
-metaTitle: "Calculatrice d'Inflation : Pouvoir d'Achat et Coût Futur"
-description: "Estimez l'érosion de votre pouvoir d'achat, le coût futur d'une dépense et l'inflation cumulée sur l'horizon de votre choix selon un taux annuel composé."
-metaDescription: "Estimez l'impact de l'inflation composée sur votre épargne et vos prix futurs : pouvoir d'achat actualisé, coût futur, inflation cumulée et Fisher."
-metaKeywords: "calculatrice inflation, calcul inflation, pouvoir d'achat, coût futur, inflation cumulée, taux d'inflation annuel, IPC INSEE, relation de Fisher, érosion monétaire"
+metaTitle: "Calculatrice d'Inflation 2026 — IPC & Pouvoir"
+description: "Calculatrice d'Inflation 2026 : coût futur, perte de pouvoir d'achat, IPC historique 1970–2026 (Zone Euro/US/Suisse), taux réel Fisher après PFU et CSV."
+metaDescription: "Calculatrice d'Inflation 2026 : coût futur, perte de pouvoir d'achat, IPC historique 1970–2026 (Zone Euro/US/Suisse), taux réel Fisher après PFU et CSV."
 faqs:
-  - question: "Quelle est la différence entre le coût futur et le pouvoir d'achat équivalent ?"
-    answer: "Le coût futur projette le prix qu'un bien ou un budget actuel atteindra dans plusieurs années sous l'effet de la hausse composée des prix : un panier de 10 000 € soumis à 3 % d'inflation par an coûtera 18 061 € dans 20 ans (+80,6 %). Le pouvoir d'achat équivalent répond à la question inverse : une somme fixe de 10 000 € conservée sans rendement ne permettra plus d'acheter que l'équivalent de 5 537 € d'aujourd'hui dans 20 ans, soit une perte réelle de 44,6 %."
-  - question: "Comment calculer le rendement réel d'un placement avec la relation de Fisher ?"
-    answer: "Soustraire simplement l'inflation au taux nominal (r_nom - i) n'est qu'une approximation. La formule exacte de Fisher s'écrit r_réel = (1 + r_nom) / (1 + i) - 1. Par exemple, un livret ou contrat rapportant 4,0 % net face à une inflation de 2,5 % procure un rendement réel exact de (1,04 / 1,025) - 1 = 1,46 % par an, et non 1,50 %. L'écart s'élargit fortement dès que l'inflation dépasse 4 % à 5 %."
-  - question: "Quels indices officiels mesurent l'inflation en France, en Belgique, en Suisse et au Canada ?"
-    answer: "En France, l'INSEE publie l'Indice des Prix à la Consommation (IPC) ainsi que l'IPCH harmonisé au niveau d'Eurostat. En Belgique, Statbel calcule l'IPC et l'indice santé, qui sert de base légale à l'indexation automatique des salaires et des loyers. En Suisse, l'Office fédéral de la statistique (OFS) publie l'IPC national, tandis que Statistique Canada mesure l'IPC canadien. La BCE et la Banque du Canada visent une inflation cible de 2 % à moyen terme, et la BNS une fourchette de 0 % à 2 %."
-  - question: "Pourquoi mon inflation personnelle semble-t-elle supérieure au taux officiel de l'IPC ?"
-    answer: "L'IPC reflète la consommation moyenne de l'ensemble des ménages d'un pays selon des pondérations statistiques fixes révisées chaque année. Si votre budget accorde un poids supérieur à la moyenne à l'alimentation, à l'énergie, au logement ou aux frais de garde — postes dont les prix évoluent souvent plus vite que l'indice général — votre inflation ressentie dépasse mécaniquement le taux officiel. Par ailleurs, l'achat immobilier n'est pas pondéré comme les loyers dans l'IPC européen."
-  - question: "Comment fonctionne la règle de 72 pour estimer le doublement des prix ?"
-    answer: "La règle de 72 fournit une estimation mentale rapide du nombre d'années nécessaires pour que les prix doublent — et que le pouvoir d'achat d'une épargne non rémunérée soit divisé par deux : il suffit de diviser 72 par le taux d'inflation annuel en pourcentage. À 2 % par an, les prix doublent en environ 35 à 36 ans ; à 3 %, en 23 à 24 ans ; et à 5 %, en un peu plus de 14 ans."
+  - question: "Quelle différence existe entre le coût futur et le pouvoir d'achat équivalent ?"
+    answer: "Le coût futur projette le prix qu'un panier actuel atteindra demain sous l'effet de la hausse composée des prix. Le pouvoir d'achat répond à la question inverse : ce que vaudra réellement en euros d'aujourd'hui une somme laissée sans rendement."
+  - question: "Que valent 10 000 € de l'an 2000 en 2026 selon l'IPCH de la Zone Euro ?"
+    answer: "D'après l'indice harmonisé européen IPCH (76,2 en 2000 contre 131,6 estimé en 2026), 10 000 € de 2000 représentent un pouvoir d'achat équivalent à 17 270,34 € en 2026, soit +72,70 % d'inflation cumulée (2,12 % par an)."
+  - question: "Comment la relation de Fisher intègre-t-elle le PFU (30 %) sur les placements ?"
+    answer: "La fiscalité frappe les intérêts nominaux avant l'inflation. Avec un rendement brut de 4,00 % taxé au PFU de 30 %, le taux net tombe à 2,80 % : face à 2,80 % d'inflation, le rendement réel net après impôt est exactement nul (0,00 %)."
+  - question: "Quel taux brut faut-il pour préserver son pouvoir d'achat après impôts ?"
+    answer: "Divisez le taux d'inflation par (1 − taux fiscal). Avec 2,80 % d'inflation et 30 % de PFU, un placement imposable doit rapporter au moins 4,00 % brut pour préserver intégralement le pouvoir d'achat."
+  - question: "Comment la règle de 72 estime-t-elle la division par deux du pouvoir d'achat ?"
+    answer: "Divisez 72 par le taux d'inflation annuel en pourcentage : à 2 %, le pouvoir d'achat est divisé par deux en ~35–36 ans ; à 3 %, en ~23,4 ans ; et à 5 %, en ~14,2 ans."
+  - question: "Quels indices officiels sont intégrés dans le Mode 2 historique ?"
+    answer: "Le Mode 2 intègre l'IPCH Zone Euro (1996–2026), le CPI-U américain du BLS (1970–2026), le CPI britannique ONS (1988–2026) et l'IPC suisse OFS (1990–2026)."
+  - question: "Pourquoi mon inflation ressentie dépasse-t-elle souvent l'IPC officiel ?"
+    answer: "L'IPC reflète le panier moyen national. Si le logement, l'alimentation ou l'énergie pèsent plus lourd dans votre budget mensuel, votre inflation personnelle peut dépasser la moyenne INSEE ou Eurostat."
+  - question: "Faut-il additionner les taux d'inflation annuels successifs ?"
+    answer: "Non : l'inflation se compose géométriquement. Deux années à 5 % puis 2 % produisent (1,05 × 1,02) − 1 = 7,10 % d'inflation cumulée, et non 7,00 %."
 ---
 
-L'**inflation** mesure la hausse générale et durable des prix à la consommation via l'**Indice des Prix à la Consommation (IPC)**. Son caractère composé rogne discrètement les liquidités dormantes : même à $2\,\%$ ou $3\,\%$ par an, une épargne non rémunérée perd une fraction majeure de sa valeur réelle, tandis que le budget requis pour la retraite, les études ou l'immobilier s'alourdit rapidement.
+L'**inflation composée** rogne silencieusement toute liquidité dormante : même à `2,8 %` par an, un capital de `50 000 €` laissé sans rendement perd un tiers de son pouvoir d'achat en quinze ans. Distinguer capital nominal et pouvoir d'achat réel après impôts est indispensable pour arbitrer livrets, placements et revalorisations salariales.
 
-Notre **calculatrice d'inflation** projette simultanément le **coût futur** d'une dépense actuelle, le **pouvoir d'achat résiduel** d'un capital statique en monnaie constante d'aujourd'hui, l'**inflation cumulée** ainsi que les deux courbes d'évolution année après année.
+Cette **Calculatrice d'Inflation 2026** réunit trois modules spécialisés : le **Mode 1** projette coût futur et pouvoir d'achat (vers le futur ou le passé) avec temps exact de doublement et export CSV ; le **Mode 2** exploite les **Indices IPC Historiques (`1970–2026`)** pour la Zone Euro, les États-Unis, le Royaume-Uni et la Suisse ; et le **Mode 3** calcule le **rendement réel net de Fisher après PFU/impôt** ainsi que le **taux brut d'équilibre**.
 
-## Formules de l'Inflation Composée et du Pouvoir d'Achat
+## Formules de l'inflation composée, de l'IPC et de Fisher après impôt
 
-Soit $C_0$ le montant de départ (en euros `€`, dollars canadiens `$ CA` ou francs suisses `CHF`, la proportionnalité demeurant strictement identique), $i$ le taux d'inflation annuel moyen sous forme décimale ($0{,}03$ pour $3\,\%$) et $n$ l'horizon en années :
+Projection composée, conversion par indice officiel des prix et taux réel net fiscal s'appuient sur trois relations exactes :
 
-* **Coût futur (projection à la hausse)** et **pouvoir d'achat équivalent (érosion à la baisse)** :
-  $$C_f = C_0 \times (1 + i)^n \qquad \text{et} \qquad P_a = \frac{C_0}{(1 + i)^n}$$
-* **Inflation cumulée** et **perte relative de pouvoir d'achat** (en pourcentage) :
-  $$I_{\text{cum}} = \left[(1 + i)^n - 1\right] \times 100 \qquad \text{et} \qquad \Delta P = \left(1 - \frac{1}{(1 + i)^n}\right) \times 100$$
+$$C_f = C_0 \cdot (1 + i)^n \qquad\Big|\qquad V_{\text{aj}} = V_0 \cdot \frac{\text{IPC}_{\text{fin}}}{\text{IPC}_{\text{début}}} \qquad\Big|\qquad r_{\text{réel,net}} = \frac{1 + r_{\text{nom}}(1 - \tau)}{1 + i} - 1$$
 
-Pour juger si un placement au taux annuel net $r_{\text{nom}}$ protège votre épargne, la **relation de Fisher** calcule le rendement réel exact, et le logarithme donne le temps exact de doublement des prix $n_2$ :
+- **Pouvoir d'achat résiduel :** `C_0 ÷ (1 + i)^n` mesure la valeur en euros constants d'aujourd'hui.
+- **Taux brut d'équilibre :** `i ÷ (1 − τ)` indique le rendement brut minimal d'un placement fiscalisé (hors Livret A/PEA) pour neutraliser inflation et impôt (vérifiez vos rendements dans notre [Calculatrice d'Épargne à Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement) et la [Calculatrice d'Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu)).
 
-$$r_{\text{réel}} = \frac{1 + r_{\text{nom}}}{1 + i} - 1 \qquad \text{et} \qquad n_2 = \frac{\ln(2)}{\ln(1 + i)} \approx \frac{72}{100 \times i}$$
+## Exemples chiffrés vérifiés (2026)
 
-## Exemple Chiffré Pas à Pas : 50 000 € sur 15 Ans
+### Mode 1 : Capital de `50 000 €` face à `2,80 %` d'inflation sur `15` ans
+1. **Facteur composé (`1,028^15`):** `1,513201` (**`+51,32 %`** d'inflation cumulée).
+2. **Coût futur équivalent :** **`75 660,07 €`**.
+3. **Pouvoir d'achat conservé sans rendement :** **`33 042,53 €`** (perte réelle de **`16 957,47 €`**, soit **`−33,91 %`**).
 
-Supposons un capital ou un objectif budgétaire de **$C_0 = 50\,000\text{ €}$** (ou `50 000 $ CA` / `CHF`) face à une inflation moyenne de **$i = 2{,}8\,\%$** ($0{,}028$) sur **$n = 15\text{ ans}$**.
+### Mode 2 : IPCH Zone Euro (`10 000 €` de `2000` à `2026`)
+Entre `2000` (`76,2`) et `2026` (`131,6` est.), `10 000 €` de l'an 2000 équivalent à **`17 270,34 €`** en `2026` (**`+72,70 %`** cumulé ; **`2,12 %/an`**).
 
-1. **Facteur composé** :
-   $$(1 + 0{,}028)^{15} \approx 1{,}513201$$
-2. **Coût futur et inflation cumulée** :
-   $$C_f = 50\,000 \times 1{,}513201 = \mathbf{75\,660{,}07\text{ €}} \qquad \text{et} \qquad I_{\text{cum}} = \mathbf{+51{,}32\,\%}$$
-   Un panier ou projet de $50\,000\text{ €}$ aujourd'hui exigera donc environ **$75\,660\text{ €}$** dans quinze ans.
-3. **Pouvoir d'achat résiduel sans rendement** :
-   $$P_a = \frac{50\,000}{1{,}513201} = \mathbf{33\,042{,}53\text{ €}}$$
-   Conservés sur un compte courant non rémunéré, ces $50\,000\text{ €}$ perdent **$16\,957{,}47\text{ €}$** de pouvoir d'achat réel (**$-33{,}91\,\%$**).
-4. **Effet d'un placement à $4{,}0\,\%$ net d'impôts** :
-   Par la relation de Fisher, le rendement réel s'élève à $r_{\text{réel}} = \frac{1{,}04}{1{,}028} - 1 \approx \mathbf{1{,}17\,\%/\text{an}}$. Au bout de $15\text{ ans}$, le capital nominal atteint $50\,000 \times (1{,}04)^{15} = \mathbf{90\,047{,}18\text{ €}}$, équivalant en euros constants d'aujourd'hui à $\frac{90\,047{,}18}{1{,}513201} = \mathbf{59\,507{,}73\text{ €}}$ ($+9\,507{,}73\text{ €}$ de gain réel).
+### Mode 3 : Effet du PFU (`30 %`) à `4,00 %` brut face à `2,80 %` d'inflation
+- **Rendement réel brut (Fisher) :** `+1,17 %/an`.
+- **Taux net après PFU (`30 %`) :** `4,00 % × 0,70 = 2,80 %` → **Rendement réel net = `0,00 %`** (`50 000 €` constants inchangés sur 15 ans ; taux brut d'équilibre = **`4,00 %`**).
 
-## Tableau Comparatif : Érosion de 10 000 € selon le Régime d'Inflation
+## Barème comparatif : évolution de `10 000 €` selon l'inflation
 
-Pour une somme repère de **$10\,000\text{ €}$** (ou `$ CA` / `CHF`), voici l'écart entre coût futur et pouvoir d'achat à $10$ et $20\text{ ans}$ sous cinq régimes d'inflation :
+| Taux Annuel (`i`) | Doublement | `10` Ans (Coût / Pouvoir) | `20` Ans (Coût / Pouvoir) | `30` Ans (Coût / Pouvoir) |
+| :--- | :---: | :---: | :---: | :---: |
+| **`2,0 %` (Cible BCE)** | `35,00 ans` | `12 189,94 €` / `8 203,48 €` | `14 859,47 €` / `6 729,71 €` | `18 113,62 €` / `5 520,71 €` |
+| **`3,0 %` (Modéré)** | `23,45 ans` | `13 439,16 €` / `7 440,94 €` | `18 061,11 €` / `5 536,76 €` | `24 272,62 €` / `4 119,87 €` |
+| **`5,0 %` (Élevé)** | `14,21 ans` | `16 288,95 €` / `6 139,13 €` | `26 532,98 €` / `3 768,89 €` | `43 219,42 €` / `2 313,77 €` |
+| **`8,0 %` (Choc)** | `9,01 ans` | `21 589,25 €` / `4 631,93 €` | `46 609,57 €` / `2 145,48 €` | `100 626,57 €` / `993,77 €` |
 
-| Taux annuel ($i$) | Coût futur (10 ans) | Pouvoir d'achat (10 ans) | Coût futur (20 ans) | Pouvoir d'achat (20 ans) | Perte réelle (20 ans) | Doublement ($n_2$) |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1,0 %** (bas suisse) | 11 046 € | 9 053 € | 12 202 € | 8 195 € | -18,0 % | 69,7 ans |
-| **2,0 %** (cible BCE / BdC) | 12 190 € | 8 203 € | 14 859 € | 6 730 € | -32,7 % | 35,0 ans |
-| **3,0 %** (historique modéré) | 13 439 € | 7 441 € | 18 061 € | 5 537 € | -44,6 % | 23,4 ans |
-| **5,0 %** (poussée forte) | 16 289 € | 6 139 € | 26 533 € | 3 769 € | -62,3 % | 14,2 ans |
-| **8,0 %** (choc de prix) | 21 589 € | 4 632 € | 46 610 € | 2 145 € | -78,5 % | 9,0 ans |
+## Trois réflexes patrimoniaux face à l'inflation
 
-## Repères Francophones, Conseils Pratiques et Pièges Fréquents
+1. **Indexer vos revenus et votre épargne :** Comparez vos augmentations annuelles à l'IPC grâce à notre [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire) et [Salaire Horaire en Annuel](/fr/calculatrices/calculatrice-de-salaire-horaire-en-annuel).
+2. **Privilégier les enveloppes défiscalisées et actifs réels :** Simulez l'effet de la capitalisation sur le long terme avec la [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement) et les [Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes).
+3. **Protéger vos rentes de retraite :** Testez l'érosion d'une pension fixe dans notre [Calculateur de Versement de Rente](/fr/calculatrices/calculateur-de-versement-de-rente) et la [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite).
 
-* **Comprendre l'asymétrie entre hausse des prix et baisse de pouvoir d'achat** : À $3\,\%$ sur $20\text{ ans}$, les prix augmentent de **$+80{,}6\,\%$**, mais la perte de pouvoir d'achat vaut **$-44{,}6\,\%$** (et non $-80{,}6\,\%$), car $1 / 1{,}8061 = 0{,}5537$.
-* **Raisonner en rendement réel après impôts** : Les impôts sur le capital (PFU de $30\,\%$ en France hors Livret A/PEA, précompte mobilier de $30\,\%$ en Belgique, impôt sur les revenus mobiliers en Suisse ou fiscalité hors CELI/REER au Canada) taxent les gains *nominaux*. Un taux brut de $3{,}0\,\%$ taxé à $30\,\%$ ne laisse que $2{,}1\,\%$ net, donc un rendement réel négatif dès que l'inflation dépasse $2{,}1\,\%$.
-* **Ne pas additionner des taux annuels successifs** : Deux années à $5\,\%$ puis $2\,\%$ produisent $(1{,}05 \times 1{,}02) - 1 = \mathbf{7{,}10\,\%}$ d'inflation cumulée (moyenne géométrique de **$3{,}49\,\%/\text{an}$**), jamais une simple somme de $7{,}00\,\%$.
-* **Utiliser l'indice adapté à son pays** : Référez-vous à l'**IPC** de l'**INSEE** (ou **IPCH** Eurostat) en France, à l'**indice santé** de **Statbel** en Belgique (indexation des salaires et loyers), à l'**IPC** de l'**OFS** en Suisse et à l'**IPC** de **Statistique Canada**, en testant une marge de $\pm 1\text{ point}$ pour votre panier personnel.
-* **Indexer salaires et versements programmés** : Une augmentation inférieure à l'IPC équivaut à une baisse de revenu réel. Revalorisez chaque année vos versements d'épargne au moins au rythme de l'inflation pour tenir vos objectifs longs.
+## Calculatrices d'épargne, d'investissement et de pouvoir d'achat associées
+
+Approfondissez votre planification financière avec nos outils vérifiés :
+
+- **Épargne, Placements & Capitalisation :** [Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes), [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne), [Épargne à Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement), [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement), [Réinvestissement de Dividendes](/fr/calculatrices/calculatrice-de-reinvestissement-des-dividendes), [Calculateur d'Obligations](/fr/calculatrices/calculateur-d-obligations) et [Compte de Dépôt](/fr/calculatrices/calculateur-de-compte-de-depot).
+- **Valeur Temps, Devises & Rendements :** [Valeur Future](/fr/calculatrices/calculateur-valeur-future), [Valeur Actuelle](/fr/calculatrices/calculateur-valeur-actuelle), [Calculatrice Financière](/fr/calculatrices/calculatrice-financiere), [Calculatrice d'Intérêts](/fr/calculatrices/calculatrice-interets), [Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet), [Calculatrice TRI](/fr/calculatrices/calculatrice-tri) et [Convertisseur de Devises](/fr/calculatrices/convertisseur-de-devises).
+- **Retraite, Salaire, Budget & Impôts :** [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite), [Versement de Rente](/fr/calculatrices/calculateur-de-versement-de-rente), [Calculateur 401(k)](/fr/calculatrices/calculateur-401k), [Calculatrice Roth IRA](/fr/calculatrices/calculatrice-roth-ira), [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire), [Salaire Horaire en Annuel](/fr/calculatrices/calculatrice-de-salaire-horaire-en-annuel), [Calculateur de Budget](/fr/calculatrices/calculateur-budget) et [Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu).

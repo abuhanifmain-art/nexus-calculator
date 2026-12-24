@@ -1,83 +1,74 @@
 ---
-title: "Inflationsrechner"
-metaTitle: "Inflationsrechner: Kaufkraftverlust & Preisentwicklung"
-description: "Berechnen Sie den realen Kaufkraftverlust Ihrer Ersparnisse, zukünftige Lebenshaltungskosten und die kumulierte Teuerung über beliebige Zeiträume."
-metaDescription: "Inflationsrechner für Kaufkraftverlust, zukünftige Kosten und kumulierte Teuerung – mit Formel, Rechenbeispiel, Realzins und VPI-Werten im DACH-Raum."
-metaKeywords: "inflationsrechner, kaufkraftverlust berechnen, geldentwertung, zukünftige kosten, verbraucherpreisindex, realzins fisher gleichung, inflationsrate"
+title: "Euro-Inflationsrechner (Kaufkraft & VPI)"
+metaTitle: "Euro-Inflationsrechner 2026 – Kaufkraft & VPI"
+description: "Euro-Inflationsrechner 2026: Kaufkraftverlust berechnen, historischer HVPI/VPI (1996–2026), Realzins nach Abgeltungsteuer (Fisher-Gleichung), 72er-Regel & CSV."
+metaDescription: "Euro-Inflationsrechner 2026: Kaufkraftverlust berechnen, historischer HVPI/VPI (1996–2026), Realzins nach Abgeltungsteuer (Fisher-Gleichung), 72er-Regel & CSV."
 faqs:
-  - question: "Wie berechnet der Inflationsrechner die zukünftige Kaufkraft meines Geldes?"
-    answer: "Die künftige Kaufkraft ergibt sich durch Abzinsung des heutigen Geldbetrags mit dem jährlichen Teuerungsfaktor: K_real = K_0 ÷ (1 + r)^t. Steigen die Preise im Durchschnitt um 2,50 % pro Jahr, entsprechen 25.000,00 € auf einem unverzinsten Konto nach 15 Jahren real nur noch einer heutigen Kaufkraft von 17.261,64 €."
-  - question: "Worin liegt der Unterschied zwischen Kaufkraftverlust und zukünftigen Kosten?"
-    answer: "Beide Kennzahlen beschreiben denselben exponentiellen Zinseszinseffekt aus entgegengesetzten Blickwinkeln. Zukünftige Kosten zeigen, wie viel Euro Sie in einigen Jahren für denselben Warenkorb zahlen müssen (aufsteigende Kurve). Die Kaufkraft zeigt umgekehrt, wie viel von einem statischen Geldbetrag real übrig bleibt (abfallende Kurve)."
-  - question: "Welche offizielle Inflationsrate gilt in Deutschland, Österreich und der Schweiz?"
-    answer: "In Deutschland misst das Statistische Bundesamt (Destatis) die Teuerung über den Verbraucherpreisindex (VPI), in Österreich veröffentlicht Statistik Austria den österreichischen VPI, und in der Schweiz ermittelt das Bundesamt für Statistik (BFS) den Landesindex der Konsumentenpreise (LIK). Für den Euroraum insgesamt strebt die Europäische Zentralbank (EZB) mittelfristig eine Zielinflation von 2,0 % gemäß Harmonisiertem Verbraucherpreisindex (HVPI) an."
-  - question: "Wie berechne ich meinen tatsächlichen Realzins nach Inflation?"
-    answer: "Für eine genaue Berechnung nutzen Ökonomen die Fisher-Gleichung: r_real = (1 + i_nom) ÷ (1 + r_inf) − 1. Erwirtschaftet ein Festgeld 3,50 % Nominalzins bei 2,50 % Inflation, beträgt der reale Wertzuwachs vor Steuern nicht genau 1,00 %, sondern exakt 0,98 % pro Jahr – nach Abgeltungsteuer oder KESt schrumpft der Realgewinn nochmals spürbar."
+  - question: "Wie berechnet der Euro-Inflationsrechner meinen realen Kaufkraftverlust?"
+    answer: "Die zukünftige Kaufkraft ergibt sich durch Abzinsung mit dem jährlichen Teuerungsfaktor: K_real = K_0 ÷ (1 + r)^t. Bei 2,50 % Inflation entsprechen 25.000,00 € auf einem unverzinsten Konto nach 15 Jahren nur noch 17.261,64 € heutiger Kaufkraft (−30,95 % Verlust)."
+  - question: "Was sind 10.000 € aus dem Jahr 2000 im Jahr 2026 noch wert (HVPI/VPI)?"
+    answer: "Gemäß harmonisiertem Verbraucherpreisindex des Euroraums (HVPI 76,2 im Jahr 2000 gegenüber 131,6 geschätzt für 2026) entsprechen 10.000 € aus dem Jahr 2000 exakt 17.270,34 € im Jahr 2026 – eine kumulierte Teuerung von +72,70 % (2,12 % p. a.)."
+  - question: "Welchen Bruttozins brauche ich bei Abgeltungsteuer, um die Inflation auszugleichen?"
+    answer: "Teilen Sie die Inflationsrate durch (1 − Steuersatz). Bei 2,50 % Inflation und 26,375 % deutscher Abgeltungsteuer (inkl. SolZ) benötigen Sie mindestens 3,40 % Bruttozins auf Fest- oder Tagesgeld, um nach Steuern exakt 0,00 % Realverlust zu erleiden."
+  - question: "Wie funktioniert die Fisher-Gleichung für den Realzins nach Steuern?"
+    answer: "Zuerst wird die Steuer auf den Nominalzins abgezogen und anschließend durch (1 + Inflation) geteilt: r_real = (1 + i_nom × (1 − s)) ÷ (1 + r) − 1. Bei 3,50 % Festgeld, 2,50 % Inflation und 26,375 % Abgeltungsteuer bleiben netto 2,58 % nominal und nur +0,08 % real p. a."
   - question: "Was besagt die 72er-Regel bei der Geldentwertung?"
-    answer: "Die 72er-Regel liefert eine schnelle Überschlagsrechnung, nach wie vielen Jahren sich die Kaufkraft Ihres Geldes halbiert. Teilen Sie einfach 72 durch die jährliche Inflationsrate in Prozent: Bei 2,0 % Inflation halbiert sich die Kaufkraft nach rund 36 Jahren, bei 3,0 % nach etwa 24 Jahren und bei 6,0 % bereits nach 12 Jahren."
+    answer: "72 geteilt durch die jährliche Inflationsrate zeigt grob die Halbierungszeit Ihrer Kaufkraft: Bei 2,0 % Inflation halbiert sich die Kaufkraft in ca. 35–36 Jahren, bei 3,0 % in ca. 23,5 Jahren und bei 5,0 % in gut 14 Jahren."
+  - question: "Welche offiziellen Indizes deckt Modus 2 (Historischer VPI) ab?"
+    answer: "Modus 2 enthält historische Jahresindizes für den Euroraum (HVPI/Destatis-VPI-Basis 1996–2026), die Schweiz (BFS LIK 1990–2026), die USA (BLS CPI-U 1970–2026) sowie Großbritannien (ONS CPI 1988–2026)."
+  - question: "Worin liegt der Unterschied zwischen Kaufkraftverlust und zukünftigen Kosten?"
+    answer: "Zukünftige Kosten zeigen den höheren Euro-Betrag, den derselbe Warenkorb in Zukunft kostet (aufsteigende Kurve). Die reale Kaufkraft zeigt umgekehrt, was ein statischer Geldbetrag in heutiger Währung noch wert ist (abfallende Kurve)."
+  - question: "Warum liegt meine persönliche Inflation oft über dem offiziellen Destatis-VPI?"
+    answer: "Der amtliche Warenkorb bildet einen Durchschnittshaushalt ab. Wer überdurchschnittlich viel für Miete, Energie, Lebensmittel oder Dienstleistungen ausgibt, erfährt häufig eine spürbar höhere persönliche Teuerungsrate."
 ---
 
-## Die stille Entwertung des Geldes messbar machen
+Ob Bargeld, Girokonto oder niedrig verzinstes Tagesgeld: Schon eine moderate **Euro-Inflation** von `2,5 %` pro Jahr schmilzt über fünfzehn Jahre fast ein Drittel der realen Kaufkraft ab. Wer Rücklagen absichern, Gehaltsanpassungen prüfen oder den Altersvorsorgebedarf realistisch kalkulieren möchte, muss stets zwischen **Nominalbeträgen** und **echter Kaufkraft nach Steuern** unterscheiden.
 
-Inflation wirkt im Alltag unspektakulär, entfaltet aber über Jahrzehnte eine gewaltige mathematische Hebelwirkung. Während ein Preisanstieg von `2,5 %` innerhalb eines einzelnen Jahres kaum ins Gewicht fällt, schmilzt dieselbe Teuerungsrate ein unverzinstes Guthaben über zwei oder drei Jahrzehnte um ein Drittel bis mehr als die Hälfte seines realen Werts ab. Wer langfristig für die Altersvorsorge plant, Gehaltsverhandlungen vorbereitet oder Rücklagen auf Giro- und Tagesgeldkonten hält, muss daher stets zwischen **Nominalbeträgen** auf dem Kontoauszug und der tatsächlichen **Kaufkraft** unterscheiden.
+Unser **Euro-Inflationsrechner 2026** bündelt drei Werkzeuge in einer Oberfläche: **Modus 1** berechnet zukünftige Kosten und Kaufkraftverlust (vorwärts und rückwärts) inklusive exakter Halbierungszeit und CSV-Export; **Modus 2** vergleicht **historische Verbraucherpreisindizes (`1970–2026`)** für Euroraum (HVPI/VPI), Schweiz (LIK), USA (CPI-U) und UK; **Modus 3** ermittelt den **Realzins nach Abgeltungsteuer (Fisher-Gleichung)** samt genauem **Break-Even-Bruttozins**.
 
-Unser **Inflationsrechner** berechnet aus Ihrem Startbetrag, einer erwarteten durchschnittlichen jährlichen Inflationsrate und dem gewünschten Anlage- oder Planungszeitraum sofort drei zentrale Größen: die **zukünftigen Kosten** eines heutigen Warenkorbs, die **verbleibende reale Kaufkraft** eines statischen Geldbetrags sowie die **kumulierte Gesamtinflation** in Prozent – ergänzt durch den jährlichen Kurvenverlauf beider Größen.
+## Formeln für Kaufkraft, historischen VPI & Realzins nach Steuer
 
-## Formeln für Preissteigerung, Kaufkraft und Realzins
+Zukünftige Kosten, historische VPI-Umrechnung und exakter Nachsteuer-Realzins folgen drei geschlossenen finanzmathematischen Gleichungen:
 
-Da sich die jährliche Teuerung immer auf das bereits erhöhte Preisniveau des Vorjahres bezieht, folgt die Inflation keiner linearen Addition, sondern einem exponentiellen **Zinseszinseffekt** (dem sogenannten Kaufkraft-Verzinsungsgesetz).
+$$K_{\text{zuk}} = K_0 \cdot (1 + r)^t \qquad\Big|\qquad V_{\text{hist}} = V_0 \cdot \frac{\text{VPI}_{\text{Ziel}}}{\text{VPI}_{\text{Start}}} \qquad\Big|\qquad r_{\text{real,netto}} = \frac{1 + i_{\text{nom}}(1 - s)}{1 + r} - 1$$
 
-```text
-1. Zukünftige Kosten (Preissteigerung eines heutigen Warenkorbs):
-   K_zukunft = K_0 * (1 + r)^t
+- **Reale Kaufkraft:** `K_0 ÷ (1 + r)^t` zeigt den heutigen Gegenwert eines unverzinsten Betrags.
+- **Benötigter Bruttozins (`0 %` Realverlust):** `r ÷ (1 − s)` gibt exakt an, welchen Bruttozinssatz Tages- oder Festgeld liefern muss, um Inflation und Abgeltungsteuer (`26,375 %` in DE / `27,5 %` KESt in AT) auszugleichen — prüfen Sie aktuelle Anlagezinsen direkt im [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner) und [Festgeldrechner](/de/rechner/festgeldrechner).
 
-2. Verbleibende reale Kaufkraft (heutiger Geldwert eines zukünftigen Betrags):
-   K_real    = K_0 / (1 + r)^t
+## Durchgerechnete Praxisbeispiele (2026)
 
-3. Kumulierte Inflation über den gesamten Zeitraum:
-   I_kum (%) = [ (1 + r)^t - 1 ] * 100
+### Modus 1: `25.000,00 €` über `15` Jahre bei `2,50 %` Inflation
+1. **Teuerungsfaktor (`1,025^15`):** `1,448298` (**`+44,83 %`** kumulierte Inflation statt linearer `37,5 %`).
+2. **Zukünftige Kosten desselben Warenkorbs:** **`36.207,45 €`**.
+3. **Verbleibende reale Kaufkraft:** **`17.261,64 €`** — ein stiller Kaufkraftverlust von **`7.738,36 €`** (**`−30,95 %`**).
 
-4. Exakter Realzins nach der Fisher-Gleichung:
-   r_real    = [ (1 + i_nom) / (1 + r) ] - 1
-```
+### Modus 2: Historischer Euro-HVPI (`10.000 €` von `2000` bis `2026`)
+Mit dem harmonisierten Euro-Preisindex (`76,2` im Jahr `2000` → `131,6` geschätzt für `2026`) entsprechen `10.000 €` aus dem Jahr 2000 exakt **`17.270,34 €`** im Jahr `2026` (**`+72,70 %`** kumuliert, **`2,12 %`** p. a.).
 
-**Bedeutung der Variablen:**
-- **`K_0`** ist der heutige Ausgangsbetrag beziehungsweise aktuelle Preis in Euro (`€`) oder Schweizer Franken (`CHF`).
-- **`r`** steht für die durchschnittliche jährliche Inflationsrate als Dezimalzahl (etwa `0,025` für `2,50 %` pro Jahr).
-- **`t`** bezeichnet den Betrachtungszeitraum in Jahren.
-- **`K_zukunft`** gibt an, wie viel Euro nach `t` Jahren nötig sind, um denselben Lebensstandard wie heute mit `K_0` zu finanzieren.
-- **`K_real`** misst die verbleibende Kaufkraft von unverändert `K_0` nach `t` Jahren in heutiger Währung.
-- **`I_kum`** beziffert den gesamten prozentualen Preisanstieg über alle Jahre hinweg, und **`i_nom`** ist ein nominaler Anlagezinssatz für den Realzinsvergleich.
+### Modus 3: Realzins nach `26,375 %` Abgeltungsteuer (`3,50 %` Festgeld vs. `2,50 %` Inflation)
+- **Realzins vor Steuern (Fisher):** `+0,98 %/Jahr`.
+- **Netto-Nominalzins nach Steuer:** `3,50 % × (1 − 0,26375) = 2,58 %`.
+- **Realzins nach Steuern:** **`+0,08 %/Jahr`** — bei einem **Break-Even-Bruttozins von `3,40 %`** (jeder Zinssatz darunter vernichtet nach Steuern reale Kaufkraft!).
 
-## Schritt-für-Schritt-Rechenbeispiel: 25.000,00 € über 15 Jahre
+## Referenztabelle: Kaufkraftverlust & Kosten von `10.000 €`
 
-Angenommen, Sie legen **25.000,00 €** unverzinst als Bargeld oder auf einem zinslosen Girokonto zurück und kalkulieren für die kommenden **15 Jahre** mit einer moderaten durchschnittlichen Inflationsrate von **2,50 % pro Jahr** (`r = 0,025`):
+| Inflation p. a. (`r`) | Halbierungszeit | `10` Jahre (Kosten / Kaufkraft) | `20` Jahre (Kosten / Kaufkraft) | `30` Jahre (Kosten / Kaufkraft) |
+| :--- | :---: | :---: | :---: | :---: |
+| **`2,0 %` (EZB-Ziel)** | `35,00 J.` | `12.189,94 €` / `8.203,48 €` | `14.859,47 €` / `6.729,71 €` | `18.113,62 €` / `5.520,71 €` |
+| **`3,0 %` (Mittel)** | `23,45 J.` | `13.439,16 €` / `7.440,94 €` | `18.061,11 €` / `5.536,76 €` | `24.272,62 €` / `4.119,87 €` |
+| **`5,0 %` (Hoch)** | `14,21 J.` | `16.288,95 €` / `6.139,13 €` | `26.532,98 €` / `3.768,89 €` | `43.219,42 €` / `2.313,77 €` |
+| **`8,0 %` (Schock)** | `9,01 J.` | `21.589,25 €` / `4.631,93 €` | `46.609,57 €` / `2.145,48 €` | `100.626,57 €` / `993,77 €` |
 
-1. **Aufzinsungsfaktor berechnen:** Über fünfzehn Jahre kumuliert sich der Preisfaktor auf `(1 + 0,025)^15 = 1,448298`.
-2. **Kumulierte Inflation bestimmen:** `(1,448298 − 1) × 100 = 44,83 %`. Ein naives Multiplizieren von `15 × 2,5 % = 37,5 %` würde die tatsächliche Teuerung um über sieben Prozentpunkte unterschätzen.
-3. **Zukünftige Kosten kalkulieren:** Um in 15 Jahren Waren und Dienstleistungen im heutigen Wert von `25.000,00 €` zu bezahlen, benötigen Sie `25.000,00 € × 1,448298 = 36.207,45 €`.
-4. **Reale Kaufkraft ermitteln:** Die unveränderten `25.000,00 €` entsprechen nach 15 Jahren real nur noch `25.000,00 € / 1,448298 = 17.261,64 €` heutiger Kaufkraft.
-5. **Kaufkraftverlust beziffern:** Der stille Verlust beträgt **`7.738,36 €`** – das entspricht einem realen Wertverlust von **`30,95 %`**.
+## Drei bewährte Strategien gegen Kaufkraftverlust
 
-Möchten Sie diesem Kaufkraftschwund entgegenwirken und legen das Kapital zu **3,50 % Nominalzins** an, liefert die Fisher-Gleichung einen realen Zuwachs vor Steuern von `(1,035 / 1,025) − 1 = 0,98 %` pro Jahr. Berücksichtigt man in Deutschland zusätzlich die Abgeltungsteuer (`26,375 %` inklusive Solidaritätszuschlag oberhalb des Sparer-Pauschbetrags), verbleiben netto lediglich `2,58 %` Nominalrendite und damit fast exakt eine reale Nullrendite (`+0,08 %`).
+1. **Gehaltsanpassungen real bewerten:** Prüfen Sie, ob Ihre Gehaltserhöhung die Teuerung übersteigt, mit unserem [Gehaltsrechner](/de/rechner/gehaltsrechner) und [Stundenlohn-in-Jahresgehalt-Rechner](/de/rechner/stundenlohn-in-jahresgehalt-rechner).
+2. **Langfristige Mittel produktiv anlegen:** Vergleichen Sie reale Vermögensentwicklung in unserem [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner) und [Zinseszinsrechner](/de/rechner/zinseszinsrechner).
+3. **Rentenlücke kaufkraftbereinigt planen:** Rechnen Sie Ihre spätere Entnahme real im [Rentenauszahlungsrechner](/de/rechner/rentenauszahlungsrechner) und [Rentenrechner](/de/rechner/rentenrechner) durch.
 
-## Referenztabelle: Kaufkraft und zukünftige Kosten von 10.000,00 €
+## Verwandte Spar-, Zins- und Kaufkraftrechner
 
-Die folgende Matrix zeigt für einen Basisbetrag von **10.000,00 €**, wie stark sich bereits kleine Unterschiede in der durchschnittlichen Inflationsrate über lange Laufzeiten auswirken:
+Nutzen Sie unsere weiteren geprüften Finanzrechner für Ihre Vermögensplanung:
 
-| Zeitraum | 2,0 % p. a.: Kaufkraft / Kosten | 3,0 % p. a.: Kaufkraft / Kosten | 5,0 % p. a.: Kaufkraft / Kosten |
-| :--- | :--- | :--- | :--- |
-| **5 Jahre** | 9.057,31 € / 11.040,81 € | 8.626,09 € / 11.592,74 € | 7.835,26 € / 12.762,82 € |
-| **10 Jahre** | 8.203,48 € / 12.189,94 € | 7.440,94 € / 13.439,16 € | 6.139,13 € / 16.288,95 € |
-| **15 Jahre** | 7.430,15 € / 13.458,68 € | 6.418,62 € / 15.579,67 € | 4.810,17 € / 20.789,28 € |
-| **20 Jahre** | 6.729,71 € / 14.859,47 € | 5.536,76 € / 18.061,11 € | 3.768,89 € / 26.532,98 € |
-| **30 Jahre** | 5.520,71 € / 18.113,62 € | 4.119,87 € / 24.272,62 € | 2.313,77 € / 43.219,42 € |
-
-Bei `3,0 %` durchschnittlicher Teuerung sinkt die reale Kaufkraft von `10.000,00 €` binnen dreißig Jahren auf `4.119,87 €`, während derselbe Lebensstandard dann bereits `24.272,62 €` erfordert.
-
-## Praxistipps und häufige Denkfehler rund um Inflation
-
-- **Persönliche Inflationsrate vom offiziellen Warenkorb abgrenzen:** Der amtliche Verbraucherpreisindex (VPI bei Destatis und Statistik Austria, LIK beim Schweizer BFS) bildet einen Durchschnittshaushalt ab. Wer einen hohen Anteil seines Einkommens für Miete, Energie, Kinderbetreuung oder Pflege ausgibt, erlebt häufig eine spürbar höhere persönliche Teuerung als im Gesamtindex ausgewiesen.
-- **Steuerliche Belastung in die Realrendite einrechnen:** Kapitalerträge werden in Deutschland mit `25 %` Abgeltungsteuer plus Solidaritätszuschlag, in Österreich meist mit `25 %` (Sparbuch/Tagesgeld) beziehungsweise `27,5 %` Kapitalertragsteuer (KESt) und in der Schweiz über die Einkommenssteuer auf Zinsen und Dividenden besteuert. Da Steuern auf den Nominalertrag erhoben werden, muss die Bruttorendite deutlich oberhalb der Inflationsrate liegen, um die Kaufkraft real zu erhalten.
-- **Rentenlücke niemals nominal planen:** Eine gesetzliche oder private Rente von `2.500,00 €` in zwanzig Jahren deckt bei `2,5 %` Inflation lediglich den Lebensstandard von rund `1.526 €` heutiger Kaufkraft. Rechnen Sie Vorsorgeziele deshalb konsequent mit inflationsbereinigten Zielbeträgen durch.
-- **Unterschied zwischen Preisniveau und Inflationsrate beachten:** Sinkt die Inflationsrate von `6 %` auf `2 %`, werden Waren nicht wieder günstiger – sie verteuern sich lediglich langsamer (Disinflation). Tatsächlich fallende Preise treten erst bei einer negativen Rate (Deflation) auf.
+- **Sparen, Zinsen & Geldanlage:** [Zinseszinsrechner](/de/rechner/zinseszinsrechner), [Spar-Rechner](/de/rechner/spar-rechner), [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner), [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner), [Dividenden-Reinvestitionsrechner](/de/rechner/dividenden-reinvestitionsrechner), [Anleihenrechner](/de/rechner/anleihenrechner) und [Festgeldrechner](/de/rechner/festgeldrechner).
+- **Finanzmathematik, Währungen & Rendite:** [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner), [Barwertrechner](/de/rechner/barwertrechner), [Finanzrechner](/de/rechner/finanzrechner), [Zinsrechner](/de/rechner/zinsrechner), [Zinssatzrechner](/de/rechner/zinssatzrechner), [IRR-Rechner](/de/rechner/irr-rechner) und [Währungsrechner](/de/rechner/waehrungsrechner).
+- **Ruhestand, Gehalt, Budget & Steuern:** [Rentenrechner](/de/rechner/rentenrechner), [Rentenauszahlungsrechner](/de/rechner/rentenauszahlungsrechner), [401(k)-Rechner](/de/rechner/401k-rechner), [Roth-IRA-Rechner](/de/rechner/roth-ira-rechner), [Gehaltsrechner](/de/rechner/gehaltsrechner), [Stundenlohn-in-Jahresgehalt-Rechner](/de/rechner/stundenlohn-in-jahresgehalt-rechner), [Budgetrechner](/de/rechner/budgetrechner) und [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner).

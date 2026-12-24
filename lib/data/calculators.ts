@@ -489,14 +489,56 @@ const baseCalculators: CalculatorDef[] = [
     },
     title: "Inflation Calculator",
     category: "Financial",
-    description: "Calculate the impact of inflation on your purchasing power and future costs.",
+    description: "Project future costs and purchasing-power decay, compare 1970–2026 Historical CPI (US, Eurozone, UK, Switzerland), and calculate after-tax Fisher real yield.",
     meta: {
-      title: "Inflation Calculator | Forward Projection & Purchasing Power",
-      description: "Estimate how much inflation will impact your savings and calculate the true future cost of living with our free Inflation Calculator.",
-      keywords: "inflation calculator, purchasing power, future cost, inflation rate, value of money over time, CPI",
-      lastUpdated: "2025-03-01"
+      title: "Inflation Calculator 2026 — CPI & Purchasing Power",
+      description: "2026 Inflation Calculator: project future cost & purchasing power, check 1970–2026 Historical CPI (US, Eurozone, UK, CHF), compute after-tax Fisher real yield & CSV.",
+      keywords: "inflation calculator 2026, historical cpi calculator, purchasing power calculator, fisher real interest rate, euro inflation calculator, rule of 72 inflation",
+      lastUpdated: "2026-12-24"
     },
-    fields: [], // Handled by custom view
+    translations: {
+      es: {
+        title: "Calculadora de Inflación",
+        description: "Proyecta el costo futuro y la pérdida de poder adquisitivo, consulta el IPC histórico (1970–2026 EE.UU., Eurozona, Reino Unido, Suiza) y calcula la rentabilidad real neta.",
+        meta: {
+          title: "Calculadora de Inflación 2026 — IPC y Poder Real",
+          description: "Calculadora de Inflación 2026: costo futuro, pérdida de poder adquisitivo, IPC histórico 1970–2026 (EE.UU./Eurozona), ecuación de Fisher tras impuestos y CSV.",
+          keywords: "calculadora de inflacion 2026, poder adquisitivo, ipc historico eurozona, ecuacion de fisher rentabilidad real, costo futuro inflacion"
+        }
+      },
+      fr: {
+        title: "Calculatrice d'Inflation",
+        description: "Projetez coût futur et pouvoir d'achat, comparez l'IPC historique (1970–2026 US, Zone Euro, Royaume-Uni, Suisse) et calculez le rendement réel après impôt (PFU).",
+        meta: {
+          title: "Calculatrice d'Inflation 2026 — IPC & Pouvoir",
+          description: "Calculatrice d'Inflation 2026 : coût futur, perte de pouvoir d'achat, IPC historique 1970–2026 (Zone Euro/US/Suisse), taux réel Fisher après PFU et CSV.",
+          keywords: "calculatrice inflation 2026, pouvoir d achat euro, ipc historique insee eurostat, relation de fisher taux reel, regle de 72 inflation"
+        }
+      },
+      de: {
+        title: "Euro-Inflationsrechner (Kaufkraft & VPI)",
+        description: "Berechnen Sie Kaufkraftverlust und zukünftige Kosten in Euro, vergleichen Sie historische Verbraucherpreisindizes (1970–2026) und den Realzins nach Abgeltungsteuer.",
+        meta: {
+          title: "Euro-Inflationsrechner 2026 – Kaufkraft & VPI",
+          description: "Euro-Inflationsrechner 2026: Kaufkraftverlust berechnen, historischer HVPI/VPI (1996–2026), Realzins nach Abgeltungsteuer (Fisher-Gleichung), 72er-Regel & CSV.",
+          keywords: "euro inflationsrechner 2026, kaufkraft berechnen, inflationsrechner euro, kaufkraftverlust tabelle, vpi hvpi rechner, realzins nach steuer"
+        }
+      }
+    },
+    defaultValues: {
+      startingAmount: 30000,
+      annualInflationPct: 4.0,
+      years: 15,
+      nominalReturnPct: 5.0,
+      taxRatePct: 22
+    },
+    fields: [
+      { id: "startingAmount", label: "Starting Amount", type: "currency", defaultValue: 30000, min: 0 },
+      { id: "annualInflationPct", label: "Annual Inflation Rate (%)", type: "percent", defaultValue: 4.0, min: -10, max: 50, step: 0.1 },
+      { id: "years", label: "Time Horizon (Years)", type: "number", defaultValue: 15, min: 1, max: 60 },
+      { id: "nominalReturnPct", label: "Nominal Return / Raise (%)", type: "percent", defaultValue: 5.0, min: -50, max: 100, step: 0.1 },
+      { id: "taxRatePct", label: "Tax Rate (%)", type: "percent", defaultValue: 22, min: 0, max: 70, step: 1 }
+    ],
     logicModule: "financial"
   },
   {
