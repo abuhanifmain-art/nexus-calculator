@@ -1,9 +1,9 @@
 ---
 title: "Tip Calculator & Bill Splitter"
 description: "Calculate pre-tax or post-tax tips (15%, 18%, 20%), split bills evenly or unevenly by item, apply coupons & service charges, and round cleanly."
-metaTitle: "Tip Calculator & Bill Splitter — Pre-Tax, Uneven & Split"
-metaDescription: "Free Tip Calculator & Fair Bill Splitter: calculate pre-tax or post-tax tips (15%, 18%, 20%), split uneven group checks by item, add discounts & round up."
-metaKeywords: "tip calculator, bill splitter, uneven bill splitter, pre tax tip calculator, restaurant tip calculator, split check by item, gratuity calculator, international tipping"
+metaTitle: "Tip Calculator 2026 — Pre-Tax Tip & Bill Split"
+metaDescription: "Free 2026 Tip Calculator & Fair Bill Splitter: calculate pre-tax or post-tax tips (15%, 18%, 20%), split uneven group checks by item, add discounts & round up."
+metaKeywords: "tip calculator 2026, bill splitter, uneven bill splitter, pre tax tip calculator, restaurant tip calculator, split check by item, gratuity calculator"
 features:
   - "Two complete split modes: Quick Even Split (1–100 guests) and Fair Itemized / Uneven Bill Splitter with shared appetizers"
   - "True Pre-Tax vs. Post-Tax tip basis—automatically backs out included sales tax before tipping when Tax Included is active"
@@ -40,12 +40,12 @@ To estimate a tip mentally in seconds, move the decimal point one digit left to 
 
 | Pre-Tax Bill | 15% Tip (Total) | 18% Tip (Total) | 20% Tip (Total) | 25% Tip (Total) |
 | :--- | :--- | :--- | :--- | :--- |
-| **$20.00** | $3.00 ($23.00) | $3.60 ($23.60) | $4.00 ($24.00) | $5.00 ($25.00) |
-| **$35.00** | $5.25 ($40.25) | $6.30 ($41.30) | $7.00 ($42.00) | $8.75 ($43.75) |
-| **$50.00** | $7.50 ($57.50) | $9.00 ($59.00) | $10.00 ($60.00) | $12.50 ($62.50) |
-| **$75.00** | $11.25 ($86.25) | $13.50 ($88.50) | $15.00 ($90.00) | $18.75 ($93.75) |
-| **$100.00** | $15.00 ($115.00) | $18.00 ($118.00) | $20.00 ($120.00) | $25.00 ($125.00) |
-| **$150.00** | $22.50 ($172.50) | $27.00 ($177.00) | $30.00 ($180.00) | $37.50 ($187.50) |
+| **`$20.00`** | `$3.00` (`$23.00`) | `$3.60` (`$23.60`) | `$4.00` (`$24.00`) | `$5.00` (`$25.00`) |
+| **`$35.00`** | `$5.25` (`$40.25`) | `$6.30` (`$41.30`) | `$7.00` (`$42.00`) | `$8.75` (`$43.75`) |
+| **`$50.00`** | `$7.50` (`$57.50`) | `$9.00` (`$59.00`) | `$10.00` (`$60.00`) | `$12.50` (`$62.50`) |
+| **`$75.00`** | `$11.25` (`$86.25`) | `$13.50` (`$88.50`) | `$15.00` (`$90.00`) | `$18.75` (`$93.75`) |
+| **`$100.00`** | `$15.00` (`$115.00`) | `$18.00` (`$118.00`) | `$20.00` (`$120.00`) | `$25.00` (`$125.00`) |
+| **`$150.00`** | `$22.50` (`$172.50`) | `$27.00` (`$177.00`) | `$30.00` (`$180.00`) | `$37.50` (`$187.50`) |
 
 ## Even Split vs. Fair Itemized (Uneven) Bill Splitting
 
@@ -62,9 +62,9 @@ When a receipt combines sales tax, promotional vouchers, and mandatory service c
 
 $$\text{Pre-Tax Subtotal} = \begin{cases} \dfrac{\text{Receipt Total}}{1 + \text{Tax Rate}} & \text{if tax is already included} \\ \text{Bill Amount} & \text{if tax is added separately} \end{cases}$$
 
-* **Pre-Tax Tipping (Standard Etiquette):** On a `$128.00` dinner in New York (`8.875%` sales tax = `$11.36`), a `20%` **pre-tax** tip is `$25.60` (total `$164.96`), whereas tipping `20%` **post-tax** equals `$27.87` (an effective `21.78%` tip on food). Switch between **Pre-Tax Subtotal** and **Post-Tax Total** in one click.
-* **Coupons & Discounts:** Sales tax is calculated on the **net discounted price**, while tipping defaults to the **original pre-discount menu value** so servers are not penalized for restaurant promotions.
-* **Service Charge Double-Tip Guard:** Many restaurants add a `12.5%` UK service charge or `18%–20%` automatic gratuity for groups of 6+. Enter that fee under **Service Charge** and our calculator alerts you immediately if you also have a `10%+` tip selected.
+- **Pre-Tax Tipping (Standard Etiquette):** On a `$128.00` dinner in New York (`8.875%` sales tax = `$11.36`), a `20%` **pre-tax** tip is `$25.60` (total `$164.96`, or `$41.24` each for 4 guests), whereas tipping `20%` **post-tax** equals `$27.87` (total `$167.23`, an effective `21.78%` tip on food). Switch between **Pre-Tax Subtotal** and **Post-Tax Total** in one click.
+- **Coupons & Discounts:** Sales tax is calculated on the **net discounted price**, while tipping defaults to the **original pre-discount menu value** so servers are not penalized for restaurant promotions.
+- **Service Charge Double-Tip Guard:** Many restaurants add a `12.5%` UK service charge or `18%–20%` automatic gratuity for groups of 6+. Enter that fee under **Service Charge** and our calculator alerts you immediately if you also have a `10%+` tip selected.
 
 ## Global Tipping Etiquette Quick Guide
 
@@ -77,6 +77,10 @@ $$\text{Pre-Tax Subtotal} = \begin{cases} \dfrac{\text{Receipt Total}}{1 + \text
 | **France** | `5%–10%` (optional) | `15%` *service compris* is legally built into prices; leave a small *pourboire* for great service. |
 | **Spain** | `5%–10%` (optional) | Not mandatory; rounding up or leaving small cash is polite for table service. |
 | **Mexico** | `10%–15%` | Standard at restaurants; verify *propina* is not already added on group checks. |
-| **Australia** | `0%` (optional `10%`) | Staff receive living wages; tipping is strictly voluntary for standout fine dining. |
-| **Japan** | `0%` (do not tip) | Not customary and can cause confusion; exceptional hospitality is included. |
-| **India** | `7%–10%` | Standard unless a `10%` service charge already appears on the receipt. |
+| **Australia & Japan** | `0%` (AU `10%` opt.) | Living wages / service built in; in Japan tipping is not customary and may be declined. |
+
+## Explore Related Tax, Discount, Currency & Personal Finance Calculators
+
+- **Taxes, Discounts & Percentages:** [Sales Tax Calculator](/en/calculators/sales-tax-calculator), [VAT Calculator](/en/calculators/vat-calculator), [Percent Off Calculator](/en/calculators/percent-off-calculator), [Percentage Calculator](/en/calculators/percentage-calculator), [Percentage Increase Calculator](/en/calculators/percentage-increase-calculator), [Percentage Decrease Calculator](/en/calculators/percentage-decrease-calculator), and [Currency Calculator](/en/calculators/currency-calculator).
+- **Pay, Wages & Hospitality Income:** [Salary Calculator](/en/calculators/salary-calculator), [Hourly to Salary Calculator](/en/calculators/hourly-to-salary-calculator), [Biweekly Salary Calculator](/en/calculators/biweekly-salary-calculator), [Take-Home Pay Calculator](/en/calculators/take-home-pay-calculator), [Overtime Pay Calculator](/en/calculators/overtime-pay-calculator), [Commission Calculator](/en/calculators/commission-calculator), [Income Tax Calculator](/en/calculators/income-tax-calculator), and [Margin Calculator](/en/calculators/margin-calculator).
+- **Budgeting, Cards & Everyday Savings:** [Budget Calculator](/en/calculators/budget-calculator), [Savings Calculator](/en/calculators/savings-calculator), [High-Yield Savings Calculator](/en/calculators/high-yield-savings-calculator), [Credit Cards Payoff Calculator](/en/calculators/credit-cards-payoff), [Credit Card Minimum Payment Calculator](/en/calculators/credit-card-minimum-payment-calculator), [Inflation Calculator](/en/calculators/inflation-calculator), and [Loan Calculator](/en/calculators/loan-calculator).

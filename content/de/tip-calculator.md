@@ -1,91 +1,66 @@
 ---
 title: "Trinkgeldrechner"
-metaTitle: "Trinkgeldrechner — Netto, Servicegebühr & Fair Teilen"
+metaTitle: "Trinkgeldrechner 2026 – Netto & Fair Aufteilen"
 description: "Berechnen Sie Netto- oder Brutto-Trinkgeld, teilen Sie Rechnungen gleichmäßig oder fair nach Verzehr auf und runden Sie sauber auf."
-metaDescription: "Kostenloser Trinkgeldrechner & Rechnungsteiler: 10%, 15%, 20% Trinkgeld, faire Aufteilung nach Einzelbestellung, Rabatte & Länderregeln."
-metaKeywords: "Trinkgeldrechner, Trinkgeld berechnen, Rechnung aufteilen, Trinkgeld Deutschland, Trinkgeld USA Steuer, Servicegebühr Restaurant, Gruppenrechnung teilen, Trinkgeld Knigge"
+metaDescription: "Kostenloser Trinkgeldrechner 2026 & Rechnungsteiler: 10%, 15%, 20% Trinkgeld, faire Aufteilung nach Einzelbestellung, Rabatte & Länderregeln."
+metaKeywords: "trinkgeldrechner 2026, trinkgeld berechnen, rechnung fair teilen, restaurant trinkgeld, gruppenrechnung aufteilen"
 faqs:
   - question: "Wie viel Prozent Trinkgeld sind in Deutschland, Österreich und der Schweiz üblich?"
-    answer: "In Deutschland und Österreich gelten 5 % bis 10 % bei gutem Service als üblicher Richtwert, meist kombiniert mit dem Aufrunden auf einen glatten Betrag. In der Schweiz ist die Bedienung gesetzlich im Menüpreis enthalten, dennoch runden Gäste bei aufmerksamem Service häufig um 5 % bis 10 % oder den nächsten runden Frankenbetrag auf."
+    answer: "In Deutschland und Österreich gelten 5 % bis 10 % bei gutem Service als üblicher Richtwert, meist kombiniert mit dem Aufrunden auf einen glatten Betrag. In der Schweiz ist die Bedienung im Menüpreis enthalten, dennoch runden Gäste bei gutem Service oft um 5 %–10 % oder den nächsten runden Frankenbetrag auf."
+  - question: "Wie teile ich eine Gruppenrechnung fair auf, wenn alle unterschiedlich viel bestellt haben?"
+    answer: "Wechseln Sie in den Modus 'Nach Verzehr aufteilen', tragen Sie die Einzelbeträge je Gast sowie gemeinsame Vorspeisen oder Flaschen ein. Steuern, Rabatte, Servicegebühren und Trinkgeld werden anteilig und centgenau auf alle Gäste umgelegt."
   - question: "Berechnet man das Trinkgeld in den USA vor oder nach der Sales Tax?"
-    answer: "Nach nordamerikanischer Etikette richtet sich das Trinkgeld nach der Netto-Zwischensumme vor Steuern (Subtotal) und liegt im Bedienrestaurant bei 15 % bis 20 %. Wer versehentlich den Bruttobetrag inklusive 8 % bis 10 % Sales Tax als Basis nimmt, gibt effektiv rund 1,5 bis 2 Prozentpunkte mehr als geplant."
-  - question: "Worauf berechne ich das Trinkgeld, wenn ich einen Gutschein oder Rabatt einlöse?"
-    answer: "Verwenden Sie als Rechenbasis möglichst den ursprünglichen, unrabattierten Preis der Speisen und Getränke. Der Betreuungsaufwand des Servicepersonals bleibt identisch, unabhängig davon, ob ein Coupon, ein Treuerabatt oder ein Gutscheinbuch den Rechnungsbetrag senkt."
-  - question: "Muss ich zusätzlich Trinkgeld geben, wenn eine Servicegebühr oder Coperto berechnet wird?"
-    answer: "Steht bereits eine explizite Servicegebühr von 10 % bis 15 % auf der Rechnung – etwa die Discretionary Service Charge in Großbritannien oder Service compris in Frankreich –, ist kein reguläres Trinkgeld erforderlich. Italiens Coperto (meist 1,50 € bis 4,00 € pro Person) deckt dagegen nur Gedeck und Brot ab und ersetzt kein Trinkgeld."
+    answer: "Nach nordamerikanischer Etikette richtet sich das Trinkgeld nach der Netto-Zwischensumme vor Steuern (Subtotal) und liegt im Bedienrestaurant bei 15 % bis 20 %. Wer auf den Bruttobetrag inklusive 8 %–10 % Sales Tax tippt, zahlt effektiv 1,5 bis 2 Prozentpunkte mehr als geplant."
+  - question: "Worauf berechne ich das Trinkgeld bei einem Gutschein oder Rabatt?"
+    answer: "Als faire Basis gilt der ursprüngliche, unrabattierte Preis der Speisen und Getränke, da der Serviceaufwand unverändert bleibt. Unser Rechner berechnet Steuern auf den Rabattpreis und Trinkgeld standardmäßig auf den Originalwert – umschaltbar per Klick."
+  - question: "Muss ich zusätzlich Trinkgeld geben, wenn bereits eine Servicegebühr auf der Rechnung steht?"
+    answer: "Nein – steht bereits eine Servicegebühr von 10 % bis 15 % auf dem Beleg (z. B. 12,5 % Discretionary Service Charge in Großbritannien oder 18 % Auto-Gratuity in den USA), ist kein zweites volles Trinkgeld nötig. Unser Rechner warnt automatisch vor Doppel-Trinkgeld."
   - question: "Ist Trinkgeld in Deutschland auch bei Kartenzahlung steuerfrei?"
-    answer: "Nach § 3 Nr. 51 EStG bleiben freiwillige Trinkgelder für angestellte Servicekräfte in voller Höhe steuer- und sozialabgabenfrei, sofern sie zusätzlich zum geschuldeten Rechnungsbetrag gezahlt werden. Das gilt auch bei Kartenzahlung, wenn der Betrieb das Trinkgeld sauber verbucht und direkt an die Beschäftigten auszahlt. Für selbstständige Inhaber ist Trinkgeld hingegen steuerpflichtig."
+    answer: "Nach § 3 Nr. 51 EStG bleiben freiwillige Trinkgelder an angestellte Servicekräfte in voller Höhe steuer- und sozialabgabenfrei – auch bei Kartenzahlung, sofern sie sauber getrennt verbucht und direkt ausgezahlt werden. Für selbstständige Inhaber bleibt Trinkgeld hingegen steuerpflichtig."
+  - question: "Wie rechne ich 5 %, 10 %, 15 % oder 20 % Trinkgeld schnell im Kopf?"
+    answer: "Verschieben Sie das Komma um eine Stelle nach links für 10 % (68,00 € → 6,80 €). Halbieren ergibt 5 % (3,40 €), Verdoppeln 20 % (13,60 €), und 10 % plus 5 % ergeben exakt 15 % (10,20 €)."
+  - question: "Kann ich die aufgeteilte Gruppenrechnung direkt per WhatsApp oder PayPal teilen?"
+    answer: "Ja. Mit einem Klick auf 'Aufteilung kopieren' erhalten Sie eine übersichtliche Textzusammenfassung mit Zwischensumme, Steuer, Trinkgeld, Gesamtbetrag und genauem Anteil je Person."
 ---
 
-## Zwischen Tischrunde und Fernreise: Warum sauberes Trinkgeldrechnen zählt
+## Trinkgeld schnell berechnen: 10-%-Ankerregel & Referenztabelle
 
-Ein geselliger Abend mit Kollegen, eine Geburtstagsrunde mit zehn Gästen oder das erste Abendessen auf einer USA-Reise: Sobald die Rechnung auf dem Tisch liegt, treffen unterschiedliche Gepflogenheiten, Gutscheine, Servicegebühren und Steuersysteme aufeinander. Während im DACH-Raum die Mehrwertsteuer bereits im Speisekartenpreis enthalten ist und meist unkompliziert aufgerundet wird, fordern Kartenterminals im In- und Ausland zunehmend konkrete Prozentangaben. Der **Trinkgeldrechner** ermittelt binnen Sekunden den fairen Trinkgeldbetrag, berücksichtigt Rabatte, Steuern sowie Pauschalen und teilt den Endbetrag sauber auf beliebig viele Personen auf.
+Im DACH-Raum ist die Mehrwertsteuer bereits im Speisekartenpreis enthalten und Gäste nennen dem Personal beim Bezahlen einfach den aufgerundeten Zielbetrag. Für das schnelle Kopfrechnen genügt der **10-%-Anker** (`68,00 € → 6,80 €`):
 
-## Die Rechenlogik für Trinkgeld, Steuern und Gruppenaufteilung
+| Rechnungsbetrag | 5 % Trinkgeld (Gesamt) | 10 % Trinkgeld (Gesamt) | 15 % Trinkgeld (Gesamt) | 20 % Trinkgeld (Gesamt) |
+| :--- | :--- | :--- | :--- | :--- |
+| **35,00 €** | 1,75 € (36,75 €) | 3,50 € (38,50 €) | 5,25 € (40,25 €) | 7,00 € (42,00 €) |
+| **50,00 €** | 2,50 € (52,50 €) | 5,00 € (55,00 €) | 7,50 € (57,50 €) | 10,00 € (60,00 €) |
+| **100,00 €** | 5,00 € (105,00 €) | 10,00 € (110,00 €) | 15,00 € (115,00 €) | 20,00 € (120,00 €) |
+| **150,00 €** | 7,50 € (157,50 €) | 15,00 € (165,00 €) | 22,50 € (172,50 €) | 30,00 € (180,00 €) |
 
-Damit beim Aufteilen größerer Rechnungen weder Servicepersonal benachteiligt noch doppelte Aufschläge gezahlt werden, trennt eine genaue Berechnung strikt zwischen der **Trinkgeldbasis** und dem **zahlbaren Rechnungsbetrag**:
+## Die saubere Rechenformel für Netto-Trinkgeld, Rabatte & Pro-Kopf-Teilung
 
-```
-Trinkgeldbasis    = Ausgangsbetrag − (Rabatt, falls nach Abzug berechnet)
-                                   + (Steuer, falls auf Bruttobasis)
-Trinkgeld         = Trinkgeldbasis × (t ÷ 100)
-Gesamtbetrag      = (Ausgangsbetrag − Rabatt) + Steuer + Servicegebühr + Trinkgeld
-Anteil pro Person = Gesamtbetrag ÷ n
-```
+Damit Rabatte, ausländische Sales Tax und Servicegebühren korrekt getrennt bleiben, rechnet unser **Trinkgeldrechner** nach dieser exakten Formel:
 
-Dabei steht `t` für den gewählten Trinkgeldsatz in Prozent und `n` für die Anzahl der zahlenden Gäste. In Deutschland, Österreich und der Schweiz ist die Umsatzsteuer bereits im `Ausgangsbetrag` enthalten, sodass `Steuer = 0` gesetzt bleibt. Auf Reisen in die USA oder nach Kanada trennen Sie hingegen die auf dem Beleg als `Subtotal` ausgewiesene Netto-Zwischensumme von der regionalen Verbrauchssteuer (`Sales Tax`).
+$$\text{Gesamtbetrag} = (B - R) \cdot (1 + t_{\text{Steuer}}) + B_{\text{Basis}} \cdot \frac{p}{100} + S_{\text{Gebühr}} \qquad \Longrightarrow \qquad \text{Anteil} = \frac{\text{Gesamtbetrag}}{n}$$
 
-### Die 10-%-Ankerregel fürs schnelle Kopfrechnen
+- **Gleichmäßig oder fair nach Einzelbestellung:** Neben der schnellen Pro-Kopf-Teilung (`1–100` Gäste) rechnet der Einzelmodus gemeinsame Vorspeisen gleichmäßig und Steuern, Rabatte sowie Trinkgeld streng anteilig centgenau auf jede Person um.
+- **Intelligentes Aufrunden:** Beim Runden des Gesamt- oder Pro-Kopf-Betrags passt die Engine ausschließlich das Trinkgeld an und weist den exakten effektiven Trinkgeldsatz aus.
 
-Ist gerade kein Smartphone griffbereit, genügt der Zehner-Anker: Verschieben Sie das Komma des Rechnungsbetrags eine Stelle nach links für exakt `10 %` (aus `68,00 €` werden `6,80 €`). Halbieren liefert `5 %` (`3,40 €`), Verdoppeln `20 %` (`13,60 €`), und `10 %` plus `5 %` ergeben präzise `15 %` (`10,20 €`).
+## Zwei Verifizierte Praxisbeispiele: München vs. New York
 
-## Zwei Rechenbeispiele: Gruppenabend in München vs. Dinner in New York
+- **Teamessen in München (6 Personen, `216,00 €` regulär, `36,00 €` Gutschein → `180,00 €` Zahlbetrag):** `10 %` Trinkgeld auf den Originalwert (`216,00 €`) ergeben `21,60 €` → rechnerisch `201,60 €`. Mit Pro-Kopf-Aufrundung auf glatte **`34,00 €` pro Person** entstehen exakt **`204,00 €`** gesamt (`24,00 €` bzw. `11,11 %` effektives Trinkgeld ohne Kleingeldsuche).
+- **Dinner in New York (4 Gäste, `$128,00` Subtotal, `8,875 %` Sales Tax = `$11,36`):** `20 %` **Netto-Trinkgeld** auf `$128,00` betragen **`$25,60`** (Gesamt `$164,96` = **`$41,24`/Person**). Wer versehentlich auf den Bruttobetrag (`$139,36`) tippt, zahlt `$27,87` (`$167,23` gesamt = `21,78 %` effektiv auf Speisen).
 
-### Beispiel 1: Teamessen in Deutschland mit Gutschein und Aufrundung
+## Internationaler Trinkgeld-Kompass im Überblick
 
-Sechs Kolleginnen und Kollegen essen in München zu Abend. Der reguläre Bruttopreis beträgt `216,00 €` inklusive Mehrwertsteuer. Durch einen Gutschein werden `36,00 €` abgezogen, sodass laut Beleg `180,00 €` zu zahlen sind.
+| Land / Region | Übliches Restaurant-Trinkgeld | Besonderheit & Zahlungs-Etikette |
+| :--- | :---: | :--- |
+| **Deutschland & Österreich** | `5 % – 10 %` | Zielbetrag direkt beim Bezahlen nennen (inkl. MwSt.). |
+| **Schweiz** | `0 % – 10 %` | Bedienung enthalten; freiwillige Aufrundung auf glatte Franken. |
+| **USA & Kanada** | `15 % – 20 %` (`22 %+` top) | Auf Netto-Zwischensumme vor *Sales Tax*; ab 6 Gästen auf *Auto-Gratuity* achten. |
+| **Großbritannien** | `10 % – 12,5 %` | Prüfen, ob bereits `12,5 % Service Charge` auf dem Beleg steht. |
+| **Frankreich & Spanien** | `5 % – 10 %` (optional) | Frankreich `15 % Service compris`; Spanien kleines Trinkgeld bei gutem Service. |
+| **Japan & Australien** | `0 %` | In Japan unüblich; in Australien aufgrund hoher Tariflöhne freiwillig. |
 
-1. **Faires Trinkgeld auf den Originalwert (`10 %` auf `216,00 €`)**: `216,00 € × 0,10 = 21,60 €`.
-2. **Rechnerischer Gesamtbetrag**: `180,00 € + 21,60 € = 201,60 €`.
-3. **Glatte Pro-Kopf-Rundung für `6` Personen**: Aufgerundet auf `204,00 €` übernimmt jede Person exakt `34,00 €` (`6 × 34,00 € = 204,00 €`). Das Personal erhält `24,00 €` Trinkgeld – umgerechnet `11,11 %` des ursprünglichen Speisenwerts, ganz ohne Kleingeldsuche am Tisch.
+## Verwandte Steuer-, Rabatt-, Währungs- und Finanzrechner
 
-### Beispiel 2: Restaurantbesuch in New York – Netto- vs. Brutto-Trinkgeld
-
-Vier Reisende bestellen in Manhattan Speisen und Getränke für `160,00 $` netto (`Subtotal`). Hinzu kommt die New Yorker `Sales Tax` von `8,875 %` (`160,00 $ × 0,08875 = 14,20 $`), was eine Bruttorechnung von `174,20 $` ergibt.
-
-- **Übliches Trinkgeld (`18 %` auf Netto-Zwischensumme)**: `160,00 $ × 0,18 = 28,80 $`. Gesamtbetrag: `174,20 $ + 28,80 $ = 203,00 $` → exakt `50,75 $` pro Person.
-- **Trinkgeld auf Brutto inkl. Steuer (`18 %` auf `174,20 $`)**: `174,20 $ × 0,18 = 31,36 $`. Gesamtbetrag: `174,20 $ + 31,36 $ = 205,56 $` → `51,39 $` pro Person.
-
-Allein die Bezugsbasis macht auf einer Rechnung `2,56 $` aus – über eine zweiwöchige Rundreise summiert sich dieser Unterschied leicht auf einen zweistelligen Betrag.
-
-## Internationaler Trinkgeld-Kompass: Sätze und Gepflogenheiten im Vergleich
-
-Was in einem Land als respektvolle Anerkennung gilt, wirkt anderswo geizig oder sogar irritierend. Die Tabelle fasst zentrale Zielregionen zusammen:
-
-| Land / Region | Übliches Restaurant-Trinkgeld | Bezugsbasis & Besonderheit | Typische Zahlungs-Etikette |
-| :--- | :--- | :--- | :--- |
-| Deutschland & Österreich | `5 % – 10 %` | Bruttobetrag (inkl. MwSt.) | Zielbetrag direkt beim Bezahlen nennen, nicht auf dem Tisch liegen lassen |
-| Schweiz | `0 % – 10 %` | Bedienung gesetzlich enthalten | Freiwillige Aufrundung bei gutem Service auf runden Frankenbetrag |
-| USA & Kanada | `15 % – 20 %` (`22 %+` top) | Netto-Zwischensumme vor Steuer | Zentraler Lohnbestandteil; ab `6` Gästen oft automatische Gebühr |
-| Großbritannien | `10 % – 12,5 %` | Auf `Service Charge` prüfen | Bei ausgewiesener Servicegebühr kein zusätzliches Trinkgeld nötig |
-| Frankreich | `5 % – 10 %` optional | `15 % Service compris` enthalten | Kleines Bargeld (`Pourboire`) nur bei besonders gutem Service |
-| Italien | `0 % – 10 %` optional | `Coperto` (`1,50–4,00 €`) ist Gedeck | Rundung oder einige Euro bar für aufmerksame Bedienung |
-| Japan & Südkorea | `0 %` | Service vollständig einkalkuliert | Trinkgeld ist unüblich und wird meist höflich zurückgegeben |
-
-## Praktische Hinweise gegen typische Kosten- und Etikette-Fallen
-
-### Vorsicht vor US-Standardmasken auf deutschen Kartenterminals
-
-Immer mehr Cafés, Bäckereien und Restaurants im deutschsprachigen Raum setzen Kassenterminals ein, die beim kontaktlosen Bezahlen automatisch `15 %`, `20 %` oder `25 %` vorschlagen – teilweise sogar an der Selbstbedienungstheke. Anders als in den USA gilt im DACH-Raum ein gesetzlicher Mindestlohn ohne abgesenkten Trinkgeld-Grundlohn. Lassen Sie sich vom Display nicht unter Druck setzen: Über „Eigener Betrag“ oder „Kein Trinkgeld“ passen Sie die Summe jederzeit angemessen an.
-
-### Zielbetrag statt „Stimmt so“ nennen – auch bei Lieferdienst und Hotel
-
-In Deutschland und Österreich führt ein vorschnelles „Stimmt so“ bei größeren Geldscheinen rasch zu Missverständnissen. Nennen Sie stattdessen klar die gewünschte Endsumme, etwa „Machen Sie bitte 65 Euro“ bei einer Rechnung von `59,40 €`. Bei Essenslieferdiensten gelten im DACH-Raum `2,00 €` bis `4,00 €` bar an der Tür (oder rund `10 %` bei größeren Bestellungen) als faire Anerkennung; im Hotel sind `1,00 €` bis `2,00 €` pro Nacht für das Zimmerpersonal üblich.
-
-### Automatische Gruppenaufschläge auf dem Beleg prüfen
-
-In touristischen Metropolen und bei Gruppen ab sechs oder acht Personen drucken Lokale häufig eine `Service Charge` oder `Auto-Gratuity` von `12,5 %` bis `18 %` direkt auf die Rechnung. Prüfen Sie vor der Eingabe am Kartengerät stets die letzte Zeile, um doppeltes Trinkgeld zu vermeiden.
-
-### Gruppenaufteilung fair halten
-
-Teilen Sie die Gesamtsumme nur dann gleichmäßig durch `n`, wenn alle Gäste in einer ähnlichen Größenordnung bestellt haben. Haben einzelne Personen teure Weine oder mehrgängige Menüs gewählt, empfiehlt sich eine getrennte Abrechnung der Hauptposten bei gleichem Trinkgeldsatz.
+- **Steuern, Rabatte & Prozente:** [Umsatzsteuerrechner](/de/rechner/umsatzsteuerrechner), [Mehrwertsteuer-Rechner](/de/rechner/mehrwertsteuer-rechner), [Prozentsatz-Rabatt-Rechner](/de/rechner/prozentsatz-rabatt-rechner), [Prozentrechner](/de/rechner/prozentrechner), [Prozentuale Steigerung](/de/rechner/prozentuale-steigerung-rechner), [Prozentuale Abnahme](/de/rechner/prozentuale-abnahme-rechner) und [Währungsrechner](/de/rechner/waehrungsrechner).
+- **Gehalt, Stundenlohn & Steuern:** [Gehaltsrechner](/de/rechner/gehaltsrechner), [Stundenlohn in Jahresgehalt](/de/rechner/stundenlohn-in-jahresgehalt-rechner), [Zweiwöchentliches Gehalt](/de/rechner/zweiwochentliches-gehalt-rechner), [Brutto-Netto-Rechner](/de/rechner/brutto-netto-rechner), [Überstunden-Rechner](/de/rechner/ueberstunden-rechner), [Provisionsrechner](/de/rechner/provisionsrechner), [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner) und [Margenrechner](/de/rechner/margenrechner).
+- **Budget, Karten & Sparen:** [Budgetrechner](/de/rechner/budgetrechner), [Spar-Rechner](/de/rechner/spar-rechner), [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner), [Kreditkarten abbezahlen](/de/rechner/kreditkarten-abbezahlen), [Kreditkarten-Mindestzahlung](/de/rechner/kreditkarten-mindestzahlungsrechner), [Inflationsrechner](/de/rechner/inflationsrechner) und [Kreditrechner](/de/rechner/kreditrechner).

@@ -3968,40 +3968,40 @@ Lenders use specific criteria to determine the maximum loan they will offer you.
     category: "Financial",
     description: "Calculate pre-tax or post-tax tips (15%, 18%, 20%), split bills evenly or unevenly by item, apply coupons & service charges, and round cleanly.",
     meta: {
-      title: "Tip Calculator & Bill Splitter — Pre-Tax, Uneven & Split",
-      description: "Free Tip Calculator & Fair Bill Splitter: calculate pre-tax or post-tax tips (15%, 18%, 20%), split uneven group checks by item, add discounts & round up.",
-      keywords: "tip calculator, bill splitter, uneven bill splitter, pre tax tip calculator, restaurant tip calculator, split check by item, gratuity calculator",
-      lastUpdated: "2026-12-13"
+      title: "Tip Calculator 2026 — Pre-Tax Tip & Bill Split",
+      description: "Free 2026 Tip Calculator & Fair Bill Splitter: calculate pre-tax or post-tax tips (15%, 18%, 20%), split uneven group checks by item, add discounts & round up.",
+      keywords: "tip calculator 2026, bill splitter, uneven bill splitter, pre tax tip calculator, restaurant tip calculator, split check by item, gratuity calculator",
+      lastUpdated: "2026-12-24"
     },
     translations: {
       es: {
         title: "Calculadora de Propinas",
         description: "Calcule propinas antes o después de impuestos, divida cuentas iguales o por consumo individual, aplique descuentos y redondee al instante.",
         meta: {
-          title: "Calculadora de Propinas — Impuestos y División por Persona",
-          description: "Calcule propinas antes o después de impuestos (10%, 15%, 20%), divida cuentas iguales o por consumo individual y exporte el resumen al instante.",
-          keywords: "calculadora de propinas, dividir cuenta restaurante, propina antes de impuestos, dividir cuenta por persona, porcentaje propina",
-          lastUpdated: "2026-12-13"
+          title: "Calculadora de Propinas 2026 — Cuenta y Reparto",
+          description: "Calcule propinas 2026 antes o después de impuestos (10%, 15%, 20%), divida cuentas iguales o por consumo individual y exporte el resumen al instante.",
+          keywords: "calculadora de propinas 2026, dividir cuenta restaurante, propina antes de impuestos, dividir cuenta por persona, porcentaje propina",
+          lastUpdated: "2026-12-24"
         }
       },
       fr: {
         title: "Calculateur de Pourboire",
         description: "Calculez le pourboire hors taxes ou TTC, partagez l'addition à parts égales ou par consommation individuelle, avec arrondi exact.",
         meta: {
-          title: "Calculateur de Pourboire — Hors Taxes & Partage Équitable",
-          description: "Calculez un pourboire avant ou après taxes (10%, 15%, 18%, 20%), partagez l'addition par convive selon sa commande et copiez le récapitulatif.",
-          keywords: "calculateur de pourboire, partager addition restaurant, pourboire hors taxes, partage équitable addition",
-          lastUpdated: "2026-12-13"
+          title: "Calculateur de Pourboire 2026 — Taxes & Partage",
+          description: "Calculez un pourboire 2026 avant ou après taxes (10%, 15%, 18%, 20%), partagez l'addition par convive selon sa commande et copiez le récapitulatif.",
+          keywords: "calculateur de pourboire 2026, partager addition restaurant, pourboire hors taxes, partage équitable addition",
+          lastUpdated: "2026-12-24"
         }
       },
       de: {
         title: "Trinkgeldrechner",
         description: "Berechnen Sie Netto- oder Brutto-Trinkgeld, teilen Sie Rechnungen gleichmäßig oder fair nach Verzehr auf und runden Sie sauber auf.",
         meta: {
-          title: "Trinkgeldrechner — Netto, Servicegebühr & Fair Teilen",
-          description: "Kostenloser Trinkgeldrechner & Rechnungsteiler: 10%, 15%, 20% Trinkgeld, faire Aufteilung nach Einzelbestellung, Rabatte & Länderregeln.",
-          keywords: "trinkgeldrechner, trinkgeld berechnen, rechnung fair teilen, restaurant trinkgeld, gruppenrechnung aufteilen",
-          lastUpdated: "2026-12-13"
+          title: "Trinkgeldrechner 2026 – Netto & Fair Aufteilen",
+          description: "Kostenloser Trinkgeldrechner 2026 & Rechnungsteiler: 10%, 15%, 20% Trinkgeld, faire Aufteilung nach Einzelbestellung, Rabatte & Länderregeln.",
+          keywords: "trinkgeldrechner 2026, trinkgeld berechnen, rechnung fair teilen, restaurant trinkgeld, gruppenrechnung aufteilen",
+          lastUpdated: "2026-12-24"
         }
       }
     },

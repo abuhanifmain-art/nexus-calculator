@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect, useMemo, useCallback } from "react";
 import { CalculatorDef } from "@/lib/types";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import {
   Users,
   Share2,
@@ -22,7 +22,6 @@ import {
   ChevronDown,
   ChevronUp,
 } from "lucide-react";
-import { PieChart, Pie, Cell, ResponsiveContainer, Tooltip } from "recharts";
 import {
   calculateTipSplit,
   parseTipQueryParams,
@@ -74,7 +73,9 @@ const INITIAL_DINERS: DinerDraft[] = [
   { id: "d3", name: "Jordan", amountStr: "54" },
 ];
 
-export function TipCalculatorView({ locale = "en" }: TipCalculatorViewProps) {
+export function TipCalculatorView({ locale: propLocale }: TipCalculatorViewProps) {
+  const hookLocale = useLocale();
+  const locale = hookLocale || propLocale || "en";
   const t = useTranslations("TipCalculator");
   const defaults = useMemo(() => getLocaleDefaults(locale), [locale]);
 
@@ -302,12 +303,23 @@ export function TipCalculatorView({ locale = "en" }: TipCalculatorViewProps) {
   };
 
   const chartData = useMemo(() => {
-    return [
+    const raw = [
       { name: t("chartBase"), value: Number(calc.netPreTaxSubtotal.toFixed(2)), color: CHART_COLORS[0] },
       { name: t("chartTax"), value: Number(calc.taxAmt.toFixed(2)), color: CHART_COLORS[1] },
       { name: t("chartService"), value: Number(calc.serviceChargeAmt.toFixed(2)), color: CHART_COLORS[2] },
       { name: t("chartTip"), value: Number(calc.tipAmt.toFixed(2)), color: CHART_COLORS[3] },
     ].filter((d) => d.value > 0);
+    const total = raw.reduce((sum, d) => sum + d.value, 0) || 1;
+    const radius = 54;
+    const circ = 2 * Math.PI * radius;
+    let offset = 0;
+    return raw.map((d) => {
+      const pct = (d.value / total) * 100;
+      const dash = (d.value / total) * circ;
+      const item = { ...d, pct, dash, offset, circ, radius };
+      offset += dash;
+      return item;
+    });
   }, [calc, t]);
 
   return (
@@ -1108,42 +1120,71 @@ export function TipCalculatorView({ locale = "en" }: TipCalculatorViewProps) {
             </div>
           </div>
 
-          {/* Composition Donut Chart */}
+          {/* Pure SVG Composition Donut Chart (Zero Recharts) */}
           {isClient && chartData.length > 0 && (
             <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-5 shadow-sm">
               <h4 className="text-xs font-extrabold text-slate-600 dark:text-slate-300 uppercase tracking-wider mb-3">
                 {t("chartTitle")}
               </h4>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 items-center">
-                <div className="w-full h-[175px]">
-                  <ResponsiveContainer width="100%" height="100%">
-                    <PieChart>
-                      <Pie
-                        data={chartData}
-                        cx="50%"
-                        cy="50%"
-                        innerRadius={45}
-                        outerRadius={72}
-                        paddingAngle={3}
-                        dataKey="value"
-                      >
-                        {chartData.map((entry, idx) => (
-                          <Cell key={idx} fill={entry.color} />
-                        ))}
-                      </Pie>
-                      <Tooltip formatter={(value: unknown) => formatMoney(Number(value), currentCurrencySymbol)} />
-                    </PieChart>
-                  </ResponsiveContainer>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 items-center">
+                <div className="flex items-center justify-center">
+                  <svg
+                    viewBox="0 0 150 150"
+                    className="w-40 h-40 shrink-0"
+                    role="img"
+                    aria-label={t("chartTitle")}
+                  >
+                    <circle
+                      cx="75"
+                      cy="75"
+                      r={54}
+                      fill="none"
+                      stroke="currentColor"
+                      className="text-slate-100 dark:text-slate-800"
+                      strokeWidth="22"
+                    />
+                    {chartData.map((entry) => (
+                      <circle
+                        key={entry.name}
+                        cx="75"
+                        cy="75"
+                        r={entry.radius}
+                        fill="none"
+                        stroke={entry.color}
+                        strokeWidth="22"
+                        strokeDasharray={`${entry.dash} ${entry.circ}`}
+                        strokeDashoffset={-entry.offset}
+                        transform="rotate(-90 75 75)"
+                      />
+                    ))}
+                    <text
+                      x="75"
+                      y="73"
+                      textAnchor="middle"
+                      className="fill-slate-900 dark:fill-white text-[12px] font-black tabular-nums"
+                    >
+                      {formatMoney(calc.totalWithTip, currentCurrencySymbol)}
+                    </text>
+                    <text
+                      x="75"
+                      y="88"
+                      textAnchor="middle"
+                      className="fill-slate-500 dark:fill-slate-400 text-[9px] font-bold"
+                    >
+                      {calc.effectiveTipPct.toFixed(1)}%
+                    </text>
+                  </svg>
                 </div>
                 <div className="space-y-2">
                   {chartData.map((item) => (
-                    <div key={item.name} className="flex items-center justify-between text-xs">
+                    <div key={item.name} className="flex items-center justify-between text-xs gap-2">
                       <span className="flex items-center gap-2 text-slate-600 dark:text-slate-300 font-semibold">
                         <span className="w-2.5 h-2.5 rounded-full shrink-0" style={{ backgroundColor: item.color }} />
                         {item.name}
                       </span>
                       <span className="font-bold text-slate-900 dark:text-white tabular-nums">
-                        {formatMoney(item.value, currentCurrencySymbol)}
+                        {formatMoney(item.value, currentCurrencySymbol)}{" "}
+                        <span className="text-[10px] font-medium text-slate-400">({item.pct.toFixed(0)}%)</span>
                       </span>
                     </div>
                   ))}
