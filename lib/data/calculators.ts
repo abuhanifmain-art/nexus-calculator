@@ -3604,14 +3604,56 @@ Lenders use specific criteria to determine the maximum loan they will offer you.
     },
     title: "Savings Calculator",
     category: "Financial",
-    description: "Calculate your savings growth over time with compound interest, recurring deposits, and inflation adjustments.",
+    description: "Calculate compound savings growth, inflation-adjusted purchasing power, after-tax yield with allowances, reverse savings goals, and side-by-side plan comparisons.",
     meta: {
-      title: "Savings Calculator | Calculate Compound Growth & Savings Plan",
-      description: "Estimate your savings growth with compound interest, regular contributions, inflation adjustments, and visual charts. Plan your financial goals.",
-      keywords: "savings calculator, savings growth, compound interest savings, savings goal planner, recurring deposits, personal finance planning",
-      lastUpdated: "2026-05-27"
+      title: "Savings Calculator 2026 — Compound Growth & Goal",
+      description: "2026 Savings Calculator: project compound growth, inflation-adjusted real value, interest tax & allowances, reverse goal planner, A vs. B scenarios & CSV.",
+      keywords: "savings calculator 2026, compound savings calculator, savings goal planner, inflation adjusted savings, recurring deposits calculator, after tax savings",
+      lastUpdated: "2026-12-24"
     },
-    fields: [],
+    translations: {
+      es: {
+        title: "Calculadora de Ahorros",
+        description: "Proyecta el crecimiento de tus ahorros con interés compuesto, aportaciones periódicas, poder adquisitivo real tras inflación, impuestos y planificador de metas.",
+        meta: {
+          title: "Calculadora de Ahorros 2026 — Interés Compuesto",
+          description: "Calculadora de ahorros 2026: simula interés compuesto, TAE efectiva, poder adquisitivo real tras inflación, retención IRPF, metas de ahorro y tabla CSV.",
+          keywords: "calculadora de ahorros 2026, interes compuesto ahorros, TAE y TIN, planificador de metas ahorro, ahorro con inflacion, depositos periodicos"
+        }
+      },
+      fr: {
+        title: "Calculatrice d'Épargne",
+        description: "Simulez la croissance de votre épargne avec intérêts composés, versements programmés, pouvoir d'achat réel net d'inflation, fiscalité et objectif financier.",
+        meta: {
+          title: "Calculatrice d'Épargne 2026 — Intérêts & Objectif",
+          description: "Calculatrice d'épargne 2026 : intérêts composés, versements réguliers, pouvoir d'achat réel net d'inflation, PFU ou Livret A, objectif et export CSV.",
+          keywords: "calculatrice epargne 2026, simulateur epargne, interets composes, versements programmes, pouvoir achat inflation, objectif financier"
+        }
+      },
+      de: {
+        title: "Sparrechner",
+        description: "Berechnen Sie Endkapital, Zinseszins, reale Kaufkraft nach Inflation, Abgeltungssteuer mit Sparer-Pauschbetrag, Sparziel-Planer und Szenariovergleich.",
+        meta: {
+          title: "Sparrechner 2026 – Zinseszins, Sparplan & Ziel",
+          description: "Sparrechner 2026: Endkapital, Effektivzins, reale Kaufkraft nach Inflation, 26,375 % Abgeltungssteuer mit 1.000 € Freibetrag, Sparziel-Planer & CSV.",
+          keywords: "sparrechner 2026, sparplan berechnen, zinseszinsrechner, sparziel planer, inflationsbereinigte kaufkraft, abgeltungssteuer sparer pauschbetrag"
+        }
+      }
+    },
+    defaultValues: {
+      initialDeposit: 5000,
+      contributionAmount: 200,
+      interestRate: 6.0,
+      years: 10,
+      inflationRate: 2.5
+    },
+    fields: [
+      { id: "initialDeposit", label: "Initial Deposit", type: "currency", defaultValue: 5000, min: 0 },
+      { id: "contributionAmount", label: "Monthly Contribution", type: "currency", defaultValue: 200, min: 0 },
+      { id: "interestRate", label: "Annual Interest Rate (%)", type: "percent", defaultValue: 6.0, min: 0, max: 100, step: 0.1 },
+      { id: "years", label: "Savings Horizon (Years)", type: "years", defaultValue: 10, min: 1, max: 80, step: 1 },
+      { id: "inflationRate", label: "Annual Inflation Rate (%)", type: "percent", defaultValue: 2.5, min: 0, max: 30, step: 0.1 }
+    ],
     logicModule: "financial"
   },
   {
