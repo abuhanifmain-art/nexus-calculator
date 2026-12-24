@@ -1,91 +1,74 @@
 ---
-title: "Calculadora de Pagos de Anualidades: Optimice su Ingreso de Jubilación"
-metaTitle: "Calculadora de Pagos de Anualidades | Renta de Jubilación"
-description: "Planifique sus retiros de jubilación con nuestra Calculadora de Pagos de Anualidades. Determine sus rentas periódicas, los intereses generados y la duración de su capital."
-metaDescription: "Calcule la renta periódica de su anualidad, los intereses generados y cuántos años durará su capital de jubilación con precisión financiera."
-metaKeywords: "calculadora de pagos de anualidades, ingresos de jubilación, renta vitalicia, desacumulación de capital, anualidad plazo fijo, retiro de jubilación"
+title: "Calculadora de Pagos de Anualidades"
+metaTitle: "Pagos de Anualidades 2026 — Renta y Duración"
+description: "Calculadora de Pagos de Anualidades 2026: renta mensual a plazo fijo, duración del fondo y renta perpetua, inflación, fiscalidad, legado residual y CSV."
+metaDescription: "Calculadora de Pagos de Anualidades 2026: renta mensual a plazo fijo, duración del fondo y renta perpetua, inflación, fiscalidad, legado residual y CSV."
 faqs:
-  - question: "¿Qué diferencia existe entre una anualidad de plazo fijo y una de monto fijo?"
-    answer: "En una anualidad de plazo fijo usted define cuántos años deben durar los pagos (por ejemplo, 20 años) y la fórmula determina la cuota máxima periódica hasta agotar el saldo. En una anualidad de monto fijo usted elige la cantidad que desea retirar cada mes y la calculadora determina cuántos meses y años tardará en agotarse el capital."
-  - question: "¿Qué ocurre si el retiro mensual elegido es inferior a los intereses que genera la cuenta?"
-    answer: "Si la cuota periódica solicitada es menor o igual que el interés devengado en ese mismo periodo (R ≤ P × i), el capital principal nunca disminuye. En ese escenario se configura una renta perpetua y su patrimonio continuará creciendo indefinidamente mientras se mantenga la tasa de rentabilidad."
-  - question: "¿Cómo puedo tener en cuenta la inflación al calcular mi renta de jubilación?"
-    answer: "Para estimar pagos con poder adquisitivo constante en moneda de hoy, introduzca la tasa de rentabilidad real en lugar de la nominal. Si su cartera rinde un 6 % anual y prevé una inflación media del 2.5 % anual, aplique una tasa real aproximada del 3.41 % para que las cuotas reflejen su capacidad de compra real."
-  - question: "¿En qué se diferencia una anualidad pospagable de una anualidad prepagable?"
-    answer: "En una anualidad pospagable (o vencida), el retiro se efectúa al final de cada periodo, permitiendo que todo el saldo acumule intereses durante el primer mes. En una anualidad prepagable (o anticipada), el primer pago se retira el mismo día en que comienza el contrato, por lo que cada cuota resulta ligeramente inferior al dividirse por (1 + i)."
-  - question: "¿Los pagos calculados incluyen impuestos sobre la renta o retenciones?"
-    answer: "Los importes mostrados corresponden a pagos financieros brutos antes de impuestos. La tributación efectiva depende de la legislación fiscal de su país y del vehículo financiero utilizado: en las rentas temporales o vitalicias aseguradas suele tributar únicamente un porcentaje reducido del rendimiento, mientras que en planes de pensiones el retiro suele integrarse como rendimiento del trabajo."
+  - question: "¿Qué diferencia hay entre anualidad de plazo fijo y de monto fijo?"
+    answer: "En plazo fijo usted define los años de retiro (p. ej., 20 años) y la calculadora obtiene la renta periódica máxima hasta agotar el saldo o conservar un legado objetivo. En monto fijo usted elige cuánto retirar cada mes y el motor calcula años y meses exactos de duración o detecta una renta perpetua."
+  - question: "¿Cuándo se convierte el retiro en una renta perpetua sin agotar el capital?"
+    answer: "Siempre que la retirada periódica sea menor o igual que los intereses generados en cada periodo (R <= Capital × tasa periódica). Con 250.000 € al 5,40 % anual (0,45 % mensual), el umbral perpetuo es exactamente 1.125,00 € al mes: retirar esa cifra o menos mantiene intacto el capital inicial."
+  - question: "¿Cómo afecta la inflación al poder adquisitivo de una renta fija?"
+    answer: "Con un 2,5 % de inflación anual, una cuota nominal fija pierde cerca del 39 % de su poder adquisitivo al cabo de 20 años. Nuestra herramienta muestra tanto el poder de compra real en el último año como la cuota inicial necesaria si decide indexar sus retiros a la inflación."
+  - question: "¿En qué se diferencia una anualidad vencida (pospagable) de una anticipada (prepagable)?"
+    answer: "En una anualidad vencida el cobro se realiza al final de cada mes, dejando que todo el capital genere intereses durante el primer periodo. En una anticipada el primer cobro se produce el día uno, reduciendo ligeramente cada cuota al dividirse entre (1 + r)."
+  - question: "¿Cómo tributan las rentas de anualidades frente a planes de pensiones?"
+    answer: "En rentas aseguradas constituidas con ahorro ya tributado (capital no cualificado), suele tributar únicamente la parte de intereses o un porcentaje reducido según la edad, mientras que en planes de pensiones con aportaciones deducibles tributa el 100 % del rescate como rendimiento."
+  - question: "¿Puedo diseñar un plan de retiros que conserve un legado para herederos?"
+    answer: "Sí. Introduzca el importe que desea preservar en el campo Capital Residual / Legado del Modo 1: la fórmula ajustará automáticamente la cuota mensual para que, al final del plazo, quede exactamente ese patrimonio intacto."
+  - question: "¿Qué capital necesito acumular para recibir 2.000 € mensuales durante 20 años?"
+    answer: "Use el Modo 3 (Capital Necesario): al 5,40 % anual durante 20 años necesita aproximadamente 293.147 € para agotar el capital al final del plazo, o 444.444 € para generar 2.000 €/mes de forma perpetua sin tocar el principal."
+  - question: "¿Por qué conviene diversificar el riesgo de secuencia en los primeros años de retiro?"
+    answer: "Sufrir fuertes caídas bursátiles durante los primeros 3 a 5 años de desacumulación obliga a vender participaciones a precios bajos y acorta la vida del fondo. Mantener 2 o 3 años de gastos en liquidez o depósitos protege su plan."
 ---
 
-La transición desde la etapa de ahorro activo hacia la **fase de desacumulación o distribución patrimonial** constituye uno de los desafíos matemáticos más importantes de la planificación financiera. Al alcanzar la jubilación, el objetivo principal pasa a ser transformar un capital acumulado en un flujo de ingresos periódico, predecible y sostenible.
+Pasar del ahorro activo a la **desacumulación patrimonial en la jubilación** exige responder con exactitud matemática a tres preguntas: qué renta mensual sostenible produce su capital, cuántos años durará antes de agotarse y cuánto poder adquisitivo erosionará la inflación.
 
-Nuestra **Calculadora de Pagos de Anualidades** modela con exactitud actuarial el comportamiento de su patrimonio mientras realiza retiros regulares (mensuales, trimestrales o anuales). Dado que el saldo remanente continúa invertido y devengando intereses compuestos tras cada disposición, la suma total de las rentas percibidas supera ampliamente el capital inicial aportado.
+Esta **Calculadora de Pagos de Anualidades 2026** reúne tres módulos profesionales: el **Modo 1** calcula rentas periódicas a **plazo fijo** (vencidas o anticipadas) con **capital residual objetivo (legado)**, deterioro real por **inflación**, **fiscalidad** sobre intereses o sobre el 100 % y exportación CSV; el **Modo 2** mide la **duración exacta del fondo** con detección real de **renta perpetua**; y el **Modo 3** resuelve el **capital inicial necesario** para un ingreso objetivo con tabla de sensibilidad del `3 % al 7 %`.
 
-## Fórmulas financieras para el cálculo de pagos y duración de una anualidad
+## Fórmulas de renta periódica, duración y capital inicial necesario
 
-El cálculo se fundamenta en las ecuaciones de actualización de rentas financieras a interés compuesto, operando en dos modalidades: **plazo fijo** (calcular la cuota periódica para un horizonte temporal definido) y **monto fijo** (determinar cuántos periodos durará el capital ante un retiro constante).
+La cuota periódica (`R`) con capital residual opcional (`L`), los periodos hasta el agotamiento (`n`) y el valor actual necesario (`PV`) se vinculan mediante tres ecuaciones financieras exactas:
 
-### 1. Renta periódica para un plazo determinado (Modalidad de Plazo Fijo)
+$$R = \frac{\left(P - L(1 + r)^{-n}\right) \cdot r}{1 - (1 + r)^{-n}} \qquad\Big|\qquad n = -\frac{\ln\!\left(1 - \frac{P \cdot r}{R}\right)}{\ln(1 + r)} \qquad\Big|\qquad PV = R \cdot \frac{1 - (1 + r)^{-n}}{r} + L(1 + r)^{-n}$$
 
-Cuando se desea distribuir un capital inicial hasta agotarlo exactamente al cabo de $n$ periodos mediante pagos al final de cada intervalo (anualidad ordinaria o pospagable), la cuota periódica ($R$) se calcula mediante:
+- **Anualidad anticipada (prepagable):** Divida `R` entre `(1 + r)` si cobra al inicio de cada periodo.
+- **Umbral de perpetuidad:** Si `R <= P × r`, los intereses cubren íntegramente el retiro y el capital jamás se agota.
+- **Control fiscal e inflacionario:** Compare su carga tributaria en nuestra [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos) y verifique la pérdida de poder adquisitivo en la [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion).
 
-$$R = P \times \frac{i}{1 - (1 + i)^{-n}} = P \times \frac{i \cdot (1 + i)^n}{(1 + i)^n - 1}$$
+## Ejemplo práctico resuelto: capital de `250.000 €` al `5,40 %` anual
 
-Si los retiros se efectúan al inicio de cada periodo (anualidad anticipada o prepagable), la cuota se ajusta dividiendo entre $(1 + i)$:
+Suponga que inicia su jubilación con **`250.000,00 €`** invertidos al **`5,40 %` anual** (`r = 0,0045` mensual) con pagos mensuales vencidos:
 
-$$R_{\text{anticipada}} = \frac{R}{1 + i}$$
+### Escenario A (Modo 1): Renta garantizada durante `20` años (`240` meses)
+1. **Renta mensual bruta exacta:** **`1.705,63 €/mes`** (`20.467,55 €/año`).
+2. **Total cobrado e intereses compuestos:** Percibe **`409.350,95 €`** en 20 años, de los cuales **`159.350,95 €`** son intereses generados durante la fase de retiro (`61,1 %` devolución de capital exento).
+3. **Umbral de renta perpetua:** Retirar **`1.125,00 €/mes`** o menos preserva intactos los `250.000 €`.
 
-### 2. Horizonte de agotamiento del fondo (Modalidad de Monto Fijo)
+### Escenario B (Modo 2): Duración del fondo retirando `2.000 €/mes`
+Al superar los `1.125,00 €` de intereses mensuales, el capital se amortiza progresivamente y sostiene exactamente **`15 años y 4 meses`** (`184,12` mensualidades).
 
-Cuando el ahorrador fija el ingreso periódico que necesita ($R$) y desea averiguar durante cuántos periodos ($n$) podrá sostener dicho retiro, se despeja el exponente temporal mediante logaritmos naturales ($\ln$):
+## Comparativa de renta mensual sobre `250.000 €` por plazo y rentabilidad
 
-$$n = -\frac{\ln\left(1 - \frac{P \cdot i}{R}\right)}{\ln(1 + i)}$$
+| Plazo de Desacumulación | Pagos (`n`) | Cuota al `3,0 %` | Cuota al `4,5 %` | Cuota al `6,0 %` | Intereses al `4,5 %` |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **10 años** | `120` | `2.414,02 €` | `2.590,96 €` | `2.775,51 €` | `60.915 €` |
+| **15 años** | `180` | `1.726,45 €` | `1.912,48 €` | `2.109,64 €` | `94.246 €` |
+| **20 años** | `240` | `1.386,49 €` | `1.581,62 €` | `1.791,08 €` | `129.590 €` |
+| **25 años** | `300` | `1.185,53 €` | `1.389,58 €` | `1.610,75 €` | `166.874 €` |
+| **30 años** | `360` | `1.054,01 €` | `1.266,71 €` | `1.498,88 €` | `206.016 €` |
+| **Renta Perpetua (`∞`)** | `∞` | `625,00 €` | `937,50 €` | `1.250,00 €` | Capital intacto |
 
-**Definición de variables:**
-* $P$: Capital principal inicial o suma global depositada (en $\text{€}$ o $\text{\$}$).
-* $R$: Importe del pago o retiro periódico bruto.
-* $r$: Tasa de interés nominal anual en tanto por uno (p. ej., $0.054$ para un $5.40\text{ \%}$).
-* $m$: Frecuencia de pagos y capitalización por año ($12$ mensual, $4$ trimestral, $1$ anual).
-* $i$: Tasa de interés efectiva por periodo ($i = \frac{r}{m}$).
-* $n$: Número total de pagos a lo largo de la anualidad ($n = t \times m$, donde $t$ son los años).
+## Tres consejos clave para proteger su pensión privada
 
-> **Condición de perpetuidad:** En la ecuación de duración ($n$), debe cumplirse que $R > P \cdot i$. Si el retiro solicitado es igual o inferior al interés generado en el primer periodo ($P \cdot i$), el capital principal jamás se agota.
+1. **Compare renta fija frente a cartera indexada + liquidez:** Combine una reserva en [Cuentas de Ahorro de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento) o [CDs](/es/calculadoras/calculadora-de-cd) con activos productivos para mitigar el riesgo de secuencia.
+2. **Planifique el impuesto sucesorio si deja legado:** Modele el impacto fiscal de transmitir un capital residual en nuestra [Calculadora de Impuestos Sucesorios](/es/calculadoras/calculadora-de-impuestos-sucesorios).
+3. **Integre pensiones públicas y ahorro privado:** Coordine el retiro de sus anualidades con la [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion) y la [Calculadora de Seguro Social](/es/calculadoras/calculadora-de-seguro-social).
 
-## Ejemplo práctico paso a paso: planificación de retiros de jubilación
+## Calculadoras de jubilación, anualidades e inversión relacionadas
 
-Imaginemos a un inversor que inicia su jubilación con un capital de **$P = 250\,000\text{ €}$** en una cartera conservadora que rinde un **$r = 5.40\text{ \%}$** anual ($0.054$) con capitalización y pagos mensuales vencidos ($m = 12$).
+Explore todo nuestro ecosistema verificado de planificación patrimonial:
 
-### Escenario A: Pago mensual garantizado durante 20 años
-1. **Tasa mensual ($i$) y número de pagos ($n$):**
-   $$i = \frac{0.054}{12} = 0.0045 \quad (0.45\text{ \% mensual}), \quad n = 20 \times 12 = 240\text{ meses}$$
-2. **Factor de descuento compuesto y cuota mensual ($R$):**
-   $$(1.0045)^{-240} \approx 0.340428 \implies R = 250\,000 \times \frac{0.0045}{1 - 0.340428} = \frac{1125}{0.659572} \approx 1705.65\text{ € al mes}$$
-3. **Intereses totales generados:**
-   En $240\text{ meses}$ percibirá $1705.65\text{ €} \times 240 = 409\,356.00\text{ €}$, lo que supone **$159\,356.00\text{ €}$ en intereses compuestos** ganados durante la fase de retiro.
-
-### Escenario B: Duración del capital retirando 2.000 € al mes
-Si decide retirar una cuota fija de **$R = 2000\text{ €}$** mensuales sobre los mismos $250\,000\text{ €}$ al $5.40\text{ \%}$ anual ($i = 0.0045$):
-
-1. **Proporción de intereses iniciales sobre la cuota:**
-   $$\frac{P \cdot i}{R} = \frac{250\,000 \times 0.0045}{2000} = 0.5625$$
-2. **Cálculo del número de meses ($n$):**
-   $$n = -\frac{\ln(1 - 0.5625)}{\ln(1.0045)} = -\frac{-0.8266786}{0.0044899} \approx 184.12\text{ meses}$$
-   Al dividir entre $12$, el fondo sostendrá exactamente **$15\text{ años y } 4\text{ meses}$** de retiros.
-
-## Tabla comparativa de pagos mensuales por plazo y tasa de rentabilidad
-
-La siguiente tabla detalla la renta mensual pospagable producida por un capital de **$250\,000\text{ €}$** según el horizonte temporal y la tasa anual capitalizada mensualmente.
-
-| Plazo Total | Pagos ($n$) | Cuota al $3.0\text{ \%}$ | Cuota al $4.5\text{ \%}$ | Cuota al $6.0\text{ \%}$ | Total Cobrado ($4.5\text{ \%}$) | Intereses ($4.5\text{ \%}$) |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **10 años** | 120 | 2.414,02 € | 2.590,96 € | 2.775,51 € | 310.915 € | 60.915 € |
-| **15 años** | 180 | 1.726,45 € | 1.912,48 € | 2.109,64 € | 344.246 € | 94.246 € |
-| **20 años** | 240 | 1.386,49 € | 1.581,62 € | 1.791,08 € | 379.589 € | 129.589 € |
-| **25 años** | 300 | 1.185,53 € | 1.389,58 € | 1.610,75 € | 416.874 € | 166.874 € |
-| **30 años** | 360 | 1.054,01 € | 1.266,71 € | 1.498,88 € | 456.016 € | 206.016 € |
-
-## Factores críticos y errores frecuentes al estructurar una anualidad
-
-* **Erosión por inflación en rentas nominales fijas:** Una cuota fija de $1581.62\text{ €}$ pierde cerca del $39\text{ \%}$ de su poder adquisitivo tras 20 años con una inflación anual del $2.5\text{ \%}$. Para proyectar pagos con capacidad de compra constante, utilice la **tasa de interés real de Fisher**: $r_{\text{real}} = \frac{1 + r_{\text{nominal}}}{1 + \text{inflación}} - 1$.
-* **Riesgo de secuencia de retornos:** Si su capital permanece en activos de renta variable con volatilidad, sufrir caídas de mercado en los primeros tres años de jubilación mientras retira una cuota fija consume más participaciones en mínimos y acorta la duración proyectada del fondo.
-* **Comisiones anuales de gestión:** En rentas contratadas con aseguradoras o fondos, reste siempre las comisiones anuales de administración ($0.40\text{ \%}$ al $1.20\text{ \%}$) de la rentabilidad bruta antes de estimar su retiro mensual disponible.
+- **Jubilación y Desacumulación:** [Calculadora de Anualidades](/es/calculadoras/calculadora-anualidad), [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion), [Calculadora 401(k)](/es/calculadoras/calculadora-401k), [Calculadora Roth IRA](/es/calculadoras/calculadora-roth-ira), [Seguro Social](/es/calculadoras/calculadora-de-seguro-social), [Calculadora RMD](/es/calculadoras/calculadora-rmd) y [Retiro Anticipado FIRE](/es/calculadoras/calculadora-fire-retiro-anticipado).
+- **Inversión, Bonos y Ahorro:** [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones), [Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto), [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros), [Cuenta de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento), [Reinversión de Dividendos](/es/calculadoras/calculadora-de-reinversion-de-dividendos), [Calculadora de Bonos](/es/calculadoras/calculadora-de-bonos) y [Calculadora de CD](/es/calculadoras/calculadora-de-cd).
+- **Valor Temporal, Inflación e Impuestos:** [Valor Presente](/es/calculadoras/calculadora-valor-presente), [Valor Futuro](/es/calculadoras/calculadora-valor-futuro), [Calculadora Financiera](/es/calculadoras/calculadora-financiera), [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion), [Calculadora de Interés](/es/calculadoras/calculadora-de-interes), [Calculadora de TIR](/es/calculadoras/calculadora-tir), [Impuesto sobre la Renta](/es/calculadoras/calculadora-de-impuestos) e [Impuestos Sucesorios](/es/calculadoras/calculadora-de-impuestos-sucesorios).

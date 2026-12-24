@@ -754,19 +754,40 @@ export const calculatorRelationships: Record<string, string[]> = {
     "compound-interest-calculator",
   ],
   'projectile-motion-calculator': [
-    'velocity-calculator', 'acceleration-calculator', 'force-calculator',
-    'momentum-calculator', 'kinetic-energy-calculator', 'potential-energy-calculator',
-    'free-fall-calculator', 'work-calculator', 'power-calculator'
+    "velocity-calculator",
+    "acceleration-calculator",
+    "force-calculator",
+    "momentum-calculator",
+    "kinetic-energy-calculator",
+    "potential-energy-calculator",
+    "free-fall-calculator",
+    "annuity-payout-calculator",
+    "power-calculator",
+    "work-calculator",
   ],
   'velocity-calculator': [
-    'acceleration-calculator', 'pace-calculator', 'time-calculator',
-    'projectile-motion-calculator', 'force-calculator', 'momentum-calculator',
-    'kinetic-energy-calculator', 'free-fall-calculator'
+    "acceleration-calculator",
+    "pace-calculator",
+    "time-calculator",
+    "projectile-motion-calculator",
+    "force-calculator",
+    "momentum-calculator",
+    "kinetic-energy-calculator",
+    "annuity-payout-calculator",
+    "free-fall-calculator",
   ],
   'acceleration-calculator': [
-    'velocity-calculator', 'time-calculator', 'projectile-motion-calculator', 'force-calculator',
-    'momentum-calculator', 'kinetic-energy-calculator', 'potential-energy-calculator',
-    'free-fall-calculator', 'work-calculator', 'power-calculator'
+    "velocity-calculator",
+    "time-calculator",
+    "projectile-motion-calculator",
+    "force-calculator",
+    "momentum-calculator",
+    "kinetic-energy-calculator",
+    "potential-energy-calculator",
+    "annuity-payout-calculator",
+    "work-calculator",
+    "power-calculator",
+    "free-fall-calculator",
   ],
   'force-calculator': [
     'acceleration-calculator', 'velocity-calculator', 'momentum-calculator',
@@ -1130,6 +1151,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "buffer-calculator",
     "henderson-hasselbalch-equation-calculator",
     "business-loan-calculator",
+    "annuity-payout-calculator",
   ],
   'equilibrium-constant-calculator': [
     "ksp-calculator",
@@ -1139,6 +1161,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "buffer-calculator",
     "henderson-hasselbalch-equation-calculator",
     "business-loan-calculator",
+    "annuity-payout-calculator",
   ],
   'ksp-calculator': [
     "solubility-calculator",
@@ -1148,6 +1171,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "acid-base-calculator",
     "buffer-calculator",
     "business-loan-calculator",
+    "annuity-payout-calculator",
   ],
   'solubility-calculator': [
     "nernst-equation-calculator",
@@ -1157,6 +1181,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "kb-calculator",
     "acid-base-calculator",
     "business-loan-calculator",
+    "annuity-payout-calculator",
   ],
   'nernst-equation-calculator': [
     "electrochemical-cell-calculator",
@@ -1166,6 +1191,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "ka-calculator",
     "kb-calculator",
     "business-loan-calculator",
+    "annuity-payout-calculator",
   ],
   'electrochemical-cell-calculator': [
     "cell-potential-calculator",
@@ -1175,6 +1201,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "solubility-calculator",
     "ka-calculator",
     "business-loan-calculator",
+    "annuity-payout-calculator",
   ],
   'cell-potential-calculator': [
     "faradays-law-calculator",
@@ -1184,6 +1211,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "ksp-calculator",
     "solubility-calculator",
     "business-loan-calculator",
+    "annuity-payout-calculator",
   ],
   'faradays-law-calculator': [
     "electrolysis-calculator",
@@ -1193,6 +1221,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "ksp-calculator",
     "stoichiometry-calculator",
     "business-loan-calculator",
+    "annuity-payout-calculator",
   ],
   'electrolysis-calculator': [
     "gibbs-free-energy-calculator",
@@ -1202,6 +1231,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "nernst-equation-calculator",
     "ksp-calculator",
     "business-loan-calculator",
+    "annuity-payout-calculator",
   ],
   'gibbs-free-energy-calculator': [
     "enthalpy-calculator",
@@ -1211,6 +1241,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "electrochemical-cell-calculator",
     "electrolysis-calculator",
     "business-loan-calculator",
+    "annuity-payout-calculator",
   ],
   'enthalpy-calculator': [
     "heat-of-reaction-calculator",
@@ -1220,6 +1251,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "cell-potential-calculator",
     "electrochemical-cell-calculator",
     "business-loan-calculator",
+    "annuity-payout-calculator",
   ],
   'heat-of-reaction-calculator': [
     "hess-law-calculator",
@@ -1229,6 +1261,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "stoichiometry-calculator",
     "mole-calculator",
     "business-loan-calculator",
+    "annuity-payout-calculator",
   ],
   'hess-law-calculator': [
     "calorimetry-calculator",
@@ -1238,6 +1271,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "equilibrium-constant-calculator",
     "stoichiometry-calculator",
     "business-loan-calculator",
+    "annuity-payout-calculator",
   ],
   'calorimetry-calculator': [
     "specific-heat-calculator",
@@ -1247,6 +1281,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "gibbs-free-energy-calculator",
     "stoichiometry-calculator",
     "business-loan-calculator",
+    "annuity-payout-calculator",
   ],
   'specific-heat-calculator': [
     "ideal-gas-law-calculator",
@@ -1256,6 +1291,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "enthalpy-calculator",
     "gibbs-free-energy-calculator",
     "business-loan-calculator",
+    "annuity-payout-calculator",
   ],
   'ideal-gas-law-calculator': [
     "combined-gas-law-calculator",
@@ -1285,6 +1321,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "calorimetry-calculator",
     "stoichiometry-calculator",
     "used-car-loan-calculator",
+    "annuity-payout-calculator",
   ],
   'charles-law-calculator': [
     "boyles-law-calculator",
@@ -1294,6 +1331,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "calorimetry-calculator",
     "mole-calculator",
     "used-car-loan-calculator",
+    "annuity-payout-calculator",
   ],
 
   // ─── Health & Fitness ────────────────────────────
@@ -1329,10 +1367,17 @@ export const calculatorRelationships: Record<string, string[]> = {
     "bmr-calculator",
     "macro-calculator",
     "used-car-loan-calculator",
+    "annuity-payout-calculator",
   ],
   'pace-calculator': [
-    'time-calculator', 'calorie-calculator', 'bmi-calculator', 'bmr-calculator',
-    'body-fat-calculator', 'ideal-weight-calculator', 'macro-calculator'
+    "time-calculator",
+    "calorie-calculator",
+    "bmi-calculator",
+    "bmr-calculator",
+    "body-fat-calculator",
+    "ideal-weight-calculator",
+    "macro-calculator",
+    "annuity-payout-calculator",
   ],
   'height-calculator': [
     'bmi-calculator', 'ideal-weight-calculator', 'body-fat-calculator',
@@ -1509,7 +1554,14 @@ export const calculatorRelationships: Record<string, string[]> = {
     "mb-to-gb",
   ],
   'z-score-calculator': [
-    'standard-deviation-calculator', 'statistics-calculator', 'probability-calculator', 'p-value-calculator', 't-test-calculator', 'variance-calculator', 'confidence-interval-calculator'
+    "standard-deviation-calculator",
+    "statistics-calculator",
+    "probability-calculator",
+    "p-value-calculator",
+    "t-test-calculator",
+    "variance-calculator",
+    "confidence-interval-calculator",
+    "annuity-payout-calculator",
   ],
   'variance-calculator': [
     "standard-deviation-calculator",
@@ -1519,9 +1571,17 @@ export const calculatorRelationships: Record<string, string[]> = {
     "mean-calculator",
     "confidence-interval-calculator",
     "used-car-loan-calculator",
+    "annuity-payout-calculator",
   ],
   'mean-calculator': [
-    'median-calculator', 'mode-calculator', 'standard-deviation-calculator', 'variance-calculator', 'statistics-calculator', 'z-score-calculator', 'confidence-interval-calculator'
+    "median-calculator",
+    "mode-calculator",
+    "standard-deviation-calculator",
+    "variance-calculator",
+    "statistics-calculator",
+    "z-score-calculator",
+    "confidence-interval-calculator",
+    "annuity-payout-calculator",
   ],
   'median-calculator': [
     "mean-calculator",
@@ -1531,6 +1591,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "statistics-calculator",
     "cap-rate-calculator",
     "used-car-loan-calculator",
+    "annuity-payout-calculator",
   ],
   'mode-calculator': [
     "mean-calculator",
@@ -1540,6 +1601,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "statistics-calculator",
     "cap-rate-calculator",
     "used-car-loan-calculator",
+    "annuity-payout-calculator",
   ],
   't-test-calculator': [
     "p-value-calculator",
@@ -1549,6 +1611,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "confidence-interval-calculator",
     "cap-rate-calculator",
     "used-car-loan-calculator",
+    "annuity-payout-calculator",
   ],
 
   'confidence-interval-calculator': [
@@ -1640,12 +1703,13 @@ export const calculatorRelationships: Record<string, string[]> = {
     "currency-calculator",
     "margin-calculator",
     "binary-calculator",
-    "concrete-calculator",
+    "annuity-payout-calculator",
     "used-car-loan-calculator",
     "height-calculator",
     "ip-subnet-calculator",
     "time-calculator",
     "volume-calculator",
+    "concrete-calculator",
   ],
   'currency-calculator': [
     "vat-calculator",
@@ -1670,6 +1734,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "scientific-calculator",
     "percentage-calculator",
     "finance-calculator",
+    "annuity-payout-calculator",
   ],
   'ip-subnet-calculator': [
     "binary-calculator",
@@ -1679,6 +1744,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "cap-rate-calculator",
     "business-loan-calculator",
     "used-car-loan-calculator",
+    "annuity-payout-calculator",
   ],
   'cd-calculator': [
     "high-yield-savings-calculator",
@@ -1915,6 +1981,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "mph-to-kmh",
     "conversion-calculator",
     "used-car-loan-calculator",
+    "annuity-payout-calculator",
   ],
   // ─── Automotive & Mileage Converters ─────────────
   'km-to-miles': [

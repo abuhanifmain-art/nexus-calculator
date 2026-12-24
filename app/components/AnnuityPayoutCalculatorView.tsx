@@ -1,393 +1,950 @@
-'use client';
+"use client";
 
-import React, { useState, useEffect } from 'react';
-import { 
-  CircleDollarSign, 
-  TrendingUp, 
-  Calendar, 
-  BarChart3, 
-  PieChart as PieChartIcon, 
-  HelpCircle,
-  Clock,
-  ArrowRight
-} from 'lucide-react';
-import { motion, AnimatePresence } from 'motion/react';
-import { 
-  AreaChart, 
-  Area, 
-  XAxis, 
-  YAxis, 
-  CartesianGrid, 
-  Tooltip as RechartsTooltip, 
-  ResponsiveContainer,
-  PieChart,
-  Pie,
-  Cell,
-  Legend
-} from 'recharts';
-import { useTranslations } from 'next-intl';
+import React, { useState, useMemo, useEffect } from "react";
+import { useLocale, useTranslations } from "next-intl";
+import { CalculatorDef } from "../../lib/types";
+import {
+  calculateFixedTermPayout,
+  calculateFixedAmountDuration,
+  solveRequiredLumpSum,
+  buildAnnuityPayoutCsv,
+  PayoutFrequency,
+  PayoutTiming,
+  AnnuityTaxRegime,
+} from "../../lib/utils/annuityPayoutEngine";
 
-interface LocalResultProps {
-  label: string;
-  value: number | string;
-  type?: 'currency' | 'number' | 'text';
-  primary?: boolean;
+type CurrencyCode = "USD" | "EUR" | "GBP" | "CAD" | "CHF";
+type ActiveTab = "fixedTerm" | "fixedAmount" | "reversePv";
+
+const CURRENCY_META: Record<CurrencyCode, { symbol: string }> = {
+  USD: { symbol: "$" },
+  EUR: { symbol: "€" },
+  GBP: { symbol: "£" },
+  CAD: { symbol: "CA$" },
+  CHF: { symbol: "CHF" },
+};
+
+const INTL_LOCALES: Record<string, string> = {
+  en: "en-US",
+  es: "es-ES",
+  fr: "fr-FR",
+  de: "de-DE",
+};
+
+interface Props {
+  calcDef?: CalculatorDef;
 }
 
-const LocalResultDisplay = ({ label, value, type = 'currency', primary = false }: LocalResultProps) => (
-  <div className={`p-4 rounded-xl border ${primary ? 'bg-blue-600 border-blue-700 text-white shadow-lg shadow-blue-200' : 'bg-slate-50 border-slate-200 text-slate-900'} transition-all hover:scale-[1.02]`}>
-    <p className={`text-[10px] uppercase font-bold mb-1 ${primary ? 'text-blue-100' : 'text-slate-400'}`}>
-      {label}
-    </p>
-    <p className={`text-2xl font-black ${primary ? 'text-white' : 'text-slate-900'}`}>
-      {type === 'currency' ? `$${Number(value).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}` : value}
-    </p>
-  </div>
-);
+export const AnnuityPayoutCalculatorView: React.FC<Props> = () => {
+  const locale = useLocale();
+  const t = useTranslations("AnnuityPayoutCalculator");
+  const intlLocale = INTL_LOCALES[locale] || "en-US";
 
-interface LocalInputProps {
-  label: string;
-  value: number;
-  onChange: (val: number) => void;
-  prefix?: string;
-  suffix?: string;
-  tooltip?: string;
-}
+  const [currency, setCurrency] = useState<CurrencyCode>(locale === "en" ? "USD" : "EUR");
+  const [activeTab, setActiveTab] = useState<ActiveTab>("fixedTerm");
+  const [copiedLink, setCopiedLink] = useState(false);
 
-const LocalInputGroup = ({ label, value, onChange, prefix, suffix, tooltip }: LocalInputProps) => (
-  <div className="space-y-2">
-    <label className="text-sm font-bold text-slate-700 flex items-center gap-2">
-      {label}
-      {tooltip && (
-        <div className="group relative">
-          <HelpCircle size={14} className="text-slate-400 cursor-help" />
-          <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-48 p-2 bg-slate-900 text-white text-[10px] rounded-lg opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none z-50">
-            {tooltip}
-          </div>
-        </div>
-      )}
-    </label>
-    <div className="relative">
-      {prefix && <span className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 font-bold">{prefix}</span>}
-      <input 
-        type="number" 
-        value={value} 
-        onChange={(e) => onChange(Number(e.target.value))}
-        className={`w-full h-11 border border-slate-200 rounded-xl focus:ring-2 focus:ring-blue-500 px-4 font-semibold text-slate-700 ${prefix ? 'pl-7' : ''} ${suffix ? 'pr-8' : ''}`}
-      />
-      {suffix && <span className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 font-bold">{suffix}</span>}
-    </div>
-  </div>
-);
+  // Shared core inputs
+  const [principal, setPrincipal] = useState<number>(locale === "en" ? 300000 : 250000);
+  const [annualReturnPct, setAnnualReturnPct] = useState<number>(locale === "en" ? 5.0 : 4.5);
+  const [payoutYears, setPayoutYears] = useState<number>(20);
+  const [frequency, setFrequency] = useState<PayoutFrequency>("monthly");
+  const [timing, setTiming] = useState<PayoutTiming>("end");
+  const [targetLegacyBalance, setTargetLegacyBalance] = useState<number>(0);
+  const [inflationPct, setInflationPct] = useState<number>(2.5);
+  const [taxRatePct, setTaxRatePct] = useState<number>(locale === "en" ? 22 : 20);
+  const [taxRegime, setTaxRegime] = useState<AnnuityTaxRegime>("non_qualified");
 
-export function AnnuityPayoutCalculatorView() {
-  const t = useTranslations('AnnuityPayoutCalculator');
-  
-  const [mode, setMode] = useState<'fixedTerm' | 'fixedAmount'>('fixedTerm');
-  const [principal, setPrincipal] = useState(100000);
-  const [annualRate, setAnnualRate] = useState(5);
-  const [years, setYears] = useState(20);
-  const [payoutAmount, setPayoutAmount] = useState(660);
-  const [frequency, setFrequency] = useState<'monthly' | 'quarterly' | 'annually'>('monthly');
+  // Mode 2 input
+  const [desiredPeriodicPayout, setDesiredPeriodicPayout] = useState<number>(locale === "en" ? 2200 : 1800);
 
-  const [results, setResults] = useState({
-    calculatedPayout: 0,
-    totalWithdrawn: 0,
-    totalInterest: 0,
-    durationYears: 0,
-    durationMonths: 0,
-    chartData: [] as any[],
-  });
+  // Mode 3 input
+  const [desiredIncomeTarget, setDesiredIncomeTarget] = useState<number>(locale === "en" ? 2500 : 2000);
 
-  function calculateResults() {
-    const freqFactor = frequency === 'monthly' ? 12 : frequency === 'quarterly' ? 4 : 1;
-    const r = (annualRate / 100) / freqFactor;
-    
-    if (mode === 'fixedTerm') {
-      const n = years * freqFactor;
-      let calculatedP = 0;
-      if (r === 0) {
-        calculatedP = principal / n;
-      } else {
-        calculatedP = (principal * r) / (1 - Math.pow(1 + r, -n));
-      }
-
-      const totalWithdrawn = calculatedP * n;
-      const totalInterest = totalWithdrawn - principal;
-
-      // Chart Data
-      let currentBalance = principal;
-      const chartData = [];
-      for (let y = 0; y <= years; y++) {
-        chartData.push({
-          year: y,
-          balance: Math.max(0, currentBalance),
-        });
-        
-        // Simple yearly interest and payout subtraction for chart
-        for (let f = 0; f < freqFactor; f++) {
-          currentBalance = currentBalance * (1 + r) - calculatedP;
-        }
-      }
-
-      setResults({
-        calculatedPayout: calculatedP,
-        totalWithdrawn,
-        totalInterest,
-        durationYears: years,
-        durationMonths: 0,
-        chartData,
-      });
-    } else {
-      // Fixed Amount Mode
-      const p = payoutAmount;
-      let n = 0;
-      
-      if (r === 0) {
-        n = principal / p;
-      } else if (p <= principal * r) {
-        // Infinite duration if interest > payout
-        n = 999; 
-      } else {
-        n = -Math.log(1 - (principal * r) / p) / Math.log(1 + r);
-      }
-
-      const totalMonths = n;
-      const yearsVal = Math.floor(totalMonths / freqFactor);
-      const monthsVal = Math.round((totalMonths % freqFactor) * (12 / freqFactor));
-
-      const totalWithdrawn = p * totalMonths;
-      const totalInterest = totalWithdrawn - principal;
-
-      // Chart Data
-      let currentBalance = principal;
-      const chartData = [];
-      const maxYears = Math.min(100, Math.ceil(n / freqFactor));
-      for (let y = 0; y <= maxYears; y++) {
-        chartData.push({
-          year: y,
-          balance: Math.max(0, currentBalance),
-        });
-        for (let f = 0; f < freqFactor; f++) {
-          currentBalance = currentBalance * (1 + r) - p;
-        }
-        if (currentBalance <= 0) break;
-      }
-
-      setResults({
-        calculatedPayout: p,
-        totalWithdrawn,
-        totalInterest,
-        durationYears: yearsVal,
-        durationMonths: monthsVal,
-        chartData,
-      });
-    }
-  }
-
+  // Hydrate URL query params on mount
   useEffect(() => {
-    calculateResults();
-  }, [principal, annualRate, years, payoutAmount, frequency, mode]);
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    const num = (k: string): number | null => {
+      const v = params.get(k);
+      if (v === null || v === "") return null;
+      const n = Number(v);
+      return Number.isFinite(n) ? n : null;
+    };
+    const cur = params.get("cur")?.toUpperCase() as CurrencyCode | undefined;
+    if (cur && cur in CURRENCY_META) setCurrency(cur);
+    const tab = params.get("tab") as ActiveTab | null;
+    if (tab === "fixedTerm" || tab === "fixedAmount" || tab === "reversePv") setActiveTab(tab);
+    const p = num("principal");
+    if (p !== null && p > 0) setPrincipal(p);
+    const r = num("rate");
+    if (r !== null && r >= 0) setAnnualReturnPct(r);
+    const y = num("years");
+    if (y !== null && y >= 1 && y <= 60) setPayoutYears(y);
+    const freq = params.get("freq") as PayoutFrequency | null;
+    if (freq === "monthly" || freq === "quarterly" || freq === "semiannually" || freq === "annually") {
+      setFrequency(freq);
+    }
+    const tim = params.get("timing") as PayoutTiming | null;
+    if (tim === "end" || tim === "beginning") setTiming(tim);
+    const leg = num("legacy");
+    if (leg !== null && leg >= 0) setTargetLegacyBalance(leg);
+    const inf = num("inf");
+    if (inf !== null && inf >= 0) setInflationPct(inf);
+    const pmt = num("payout");
+    if (pmt !== null && pmt > 0) setDesiredPeriodicPayout(pmt);
+  }, []);
 
-  const COLORS = ['#3b82f6', '#10b981'];
+  const fmtMoney = (val: number, decimals = 2) => {
+    try {
+      return new Intl.NumberFormat(intlLocale, {
+        style: "currency",
+        currency,
+        minimumFractionDigits: decimals,
+        maximumFractionDigits: decimals,
+      }).format(Number.isFinite(val) ? val : 0);
+    } catch {
+      return `${CURRENCY_META[currency].symbol}${(Number.isFinite(val) ? val : 0).toFixed(decimals)}`;
+    }
+  };
+  const fmtPct = (val: number, digits = 2) => `${(Number.isFinite(val) ? val : 0).toFixed(digits)}%`;
+  const cSym = CURRENCY_META[currency].symbol;
+
+  const fixedTermResult = useMemo(
+    () =>
+      calculateFixedTermPayout({
+        principal,
+        annualReturnPct,
+        payoutYears,
+        frequency,
+        timing,
+        targetLegacyBalance,
+        inflationPct,
+        taxRatePct,
+        taxRegime,
+      }),
+    [principal, annualReturnPct, payoutYears, frequency, timing, targetLegacyBalance, inflationPct, taxRatePct, taxRegime]
+  );
+
+  const fixedAmountResult = useMemo(
+    () =>
+      calculateFixedAmountDuration({
+        principal,
+        annualReturnPct,
+        desiredPeriodicPayout,
+        frequency,
+        timing,
+        inflationPct,
+        taxRatePct,
+        taxRegime,
+      }),
+    [principal, annualReturnPct, desiredPeriodicPayout, frequency, timing, inflationPct, taxRatePct, taxRegime]
+  );
+
+  const reverseResult = useMemo(
+    () =>
+      solveRequiredLumpSum({
+        desiredPeriodicIncome: desiredIncomeTarget,
+        annualReturnPct,
+        payoutYears,
+        frequency,
+        timing,
+        targetLegacyBalance,
+      }),
+    [desiredIncomeTarget, annualReturnPct, payoutYears, frequency, timing, targetLegacyBalance]
+  );
+
+  const activeSchedule =
+    activeTab === "fixedAmount"
+      ? fixedAmountResult.yearlySchedule
+      : fixedTermResult.yearlySchedule;
+
+  const applyPreset = (preset: "us" | "es" | "fr" | "de") => {
+    if (preset === "us") {
+      setCurrency("USD");
+      setPrincipal(300000);
+      setAnnualReturnPct(5.0);
+      setPayoutYears(20);
+      setFrequency("monthly");
+      setTiming("end");
+      setTargetLegacyBalance(0);
+      setInflationPct(2.5);
+      setTaxRatePct(22);
+      setTaxRegime("non_qualified");
+      setDesiredPeriodicPayout(2200);
+      setDesiredIncomeTarget(2500);
+    } else if (preset === "es") {
+      setCurrency("EUR");
+      setPrincipal(250000);
+      setAnnualReturnPct(5.4);
+      setPayoutYears(20);
+      setFrequency("monthly");
+      setTiming("end");
+      setTargetLegacyBalance(0);
+      setInflationPct(2.5);
+      setTaxRatePct(19);
+      setTaxRegime("non_qualified");
+      setDesiredPeriodicPayout(2000);
+      setDesiredIncomeTarget(2000);
+    } else if (preset === "fr") {
+      setCurrency("EUR");
+      setPrincipal(250000);
+      setAnnualReturnPct(4.5);
+      setPayoutYears(20);
+      setFrequency("monthly");
+      setTiming("end");
+      setTargetLegacyBalance(0);
+      setInflationPct(2.5);
+      setTaxRatePct(15);
+      setTaxRegime("non_qualified");
+      setDesiredPeriodicPayout(1800);
+      setDesiredIncomeTarget(1800);
+    } else {
+      setCurrency("EUR");
+      setPrincipal(250000);
+      setAnnualReturnPct(4.5);
+      setPayoutYears(20);
+      setFrequency("monthly");
+      setTiming("end");
+      setTargetLegacyBalance(100000);
+      setInflationPct(2.0);
+      setTaxRatePct(26.375);
+      setTaxRegime("non_qualified");
+      setDesiredPeriodicPayout(1800);
+      setDesiredIncomeTarget(2000);
+    }
+  };
+
+  const handleCopyShareLink = () => {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams({
+      cur: currency,
+      tab: activeTab,
+      principal: String(principal),
+      rate: String(annualReturnPct),
+      years: String(payoutYears),
+      freq: frequency,
+      timing,
+      legacy: String(targetLegacyBalance),
+      inf: String(inflationPct),
+      payout: String(desiredPeriodicPayout),
+    });
+    const url = `${window.location.origin}${window.location.pathname}?${params.toString()}`;
+    navigator.clipboard?.writeText(url).catch(() => {});
+    setCopiedLink(true);
+    setTimeout(() => setCopiedLink(false), 2000);
+  };
+
+  const handleDownloadCsv = () => {
+    const csv = buildAnnuityPayoutCsv(activeSchedule, {
+      year: t("yearCol"),
+      startingBalance: t("startBalCol"),
+      annualWithdrawal: t("grossWithdrawalCol"),
+      annualInterest: t("interestCol"),
+      annualTax: t("taxCol"),
+      netWithdrawal: t("netWithdrawalCol"),
+      realWithdrawal: t("realWithdrawalCol"),
+      endingBalance: t("endBalCol"),
+    });
+    const blob = new Blob(["\uFEFF" + csv], { type: "text/csv;charset=utf-8;" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = `annuity-payout-schedule-${currency.toLowerCase()}.csv`;
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    URL.revokeObjectURL(url);
+  };
+
+  // Inline SVG Donut geometry (Principal vs Interest Earned)
+  const activePrincipal = activeTab === "reversePv" ? reverseResult.requiredPrincipal : principal;
+  const activeInterest =
+    activeTab === "fixedAmount"
+      ? fixedAmountResult.totalInterestEarned
+      : activeTab === "reversePv"
+      ? reverseResult.impliedInterestEarned
+      : fixedTermResult.totalInterestEarned;
+  const donutTotal = Math.max(1, activePrincipal + activeInterest);
+  const rDonut = 44;
+  const circ = 2 * Math.PI * rDonut;
+  const pLen = (activePrincipal / donutTotal) * circ;
+  const iLen = (activeInterest / donutTotal) * circ;
+
+  // Inline SVG Balance Trajectory Chart
+  const maxBal = Math.max(
+    1,
+    principal,
+    ...activeSchedule.map((r) => Math.max(r.startingBalance, r.endingBalance))
+  );
+  const svgW = 460;
+  const svgH = 176;
+  const padL = 12;
+  const padR = 12;
+  const padT = 16;
+  const padB = 26;
+  const plotW = svgW - padL - padR;
+  const plotH = svgH - padT - padB;
+
+  const balPath = useMemo(() => {
+    const pts: Array<[number, number]> = [[padL, padT + plotH * (1 - principal / maxBal)]];
+    const count = Math.max(1, activeSchedule.length);
+    activeSchedule.forEach((row, idx) => {
+      const x = padL + ((idx + 1) / count) * plotW;
+      const y = padT + plotH * (1 - row.endingBalance / maxBal);
+      pts.push([x, y]);
+    });
+    return pts.map(([x, y], i) => `${i === 0 ? "M" : "L"}${x.toFixed(1)},${y.toFixed(1)}`).join(" ");
+  }, [activeSchedule, principal, maxBal, plotW, plotH]);
+
+  const balAreaPath = useMemo(() => {
+    if (!balPath) return "";
+    return `${balPath} L${(svgW - padR).toFixed(1)},${(padT + plotH).toFixed(1)} L${padL},${(padT + plotH).toFixed(1)} Z`;
+  }, [balPath, svgW, padR, padT, plotH]);
 
   return (
-    <div className="max-w-6xl mx-auto px-4 py-8">
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
-        
-        {/* Input Section */}
-        <div className="lg:col-span-5 space-y-6">
-          <div className="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
-            <h2 className="text-xl font-black text-slate-900 mb-6 flex items-center gap-2">
-              <CircleDollarSign className="text-blue-600" />
-              {t('title')}
-            </h2>
-
-            <div className="space-y-6">
-              {/* Mode Toggle */}
-              <div className="flex bg-slate-100 p-1 rounded-xl">
-                <button
-                  onClick={() => setMode('fixedTerm')}
-                  className={`flex-1 py-2 px-4 rounded-lg text-xs font-bold transition-all ${mode === 'fixedTerm' ? 'bg-white text-blue-600 shadow-sm' : 'text-slate-500 hover:text-slate-700'}`}
-                >
-                  {t('fixedTerm')}
-                </button>
-                <button
-                  onClick={() => setMode('fixedAmount')}
-                  className={`flex-1 py-2 px-4 rounded-lg text-xs font-bold transition-all ${mode === 'fixedAmount' ? 'bg-white text-blue-600 shadow-sm' : 'text-slate-500 hover:text-slate-700'}`}
-                >
-                  {t('fixedAmount')}
-                </button>
+    <div className="flex flex-col gap-6 pb-8">
+      <div className="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+        {/* Studio Header */}
+        <div className="bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 px-5 sm:px-6 py-5 text-white">
+          <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+            <div>
+              <h2 className="text-xl sm:text-2xl font-bold tracking-tight">{t("title")}</h2>
+              <p className="text-sm text-slate-300 mt-1">{t("desc")}</p>
+            </div>
+            <div className="flex flex-wrap items-center gap-2">
+              <div className="inline-flex rounded-lg bg-slate-800/90 p-1 border border-slate-700">
+                {(Object.keys(CURRENCY_META) as CurrencyCode[]).map((code) => (
+                  <button
+                    key={code}
+                    type="button"
+                    onClick={() => setCurrency(code)}
+                    className={`px-2.5 py-1 text-xs font-semibold rounded-md transition-colors ${
+                      currency === code ? "bg-blue-500 text-white shadow-sm" : "text-slate-300 hover:text-white"
+                    }`}
+                  >
+                    {code}
+                  </button>
+                ))}
               </div>
-
-              <LocalInputGroup
-                label={t('startingPrincipal')}
-                value={principal}
-                onChange={setPrincipal}
-                prefix="$"
-                tooltip="The initial lump sum amount available for the annuity."
-              />
-
-              <LocalInputGroup
-                label={t('annualReturn')}
-                value={annualRate}
-                onChange={setAnnualRate}
-                suffix="%"
-                tooltip="Expected annual return on the remaining balance."
-              />
-
-              {mode === 'fixedTerm' ? (
-                <LocalInputGroup
-                  label={t('payoutTerm')}
-                  value={years}
-                  onChange={setYears}
-                  suffix="yrs"
-                  tooltip="How many years you want to receive payments."
-                />
-              ) : (
-                <LocalInputGroup
-                  label={t('desiredPayout')}
-                  value={payoutAmount}
-                  onChange={setPayoutAmount}
-                  prefix="$"
-                  tooltip="The amount you wish to withdraw in each period."
-                />
-              )}
-
-              <div className="space-y-2">
-                <label className="text-sm font-bold text-slate-700">{t('payoutFrequency')}</label>
-                <div className="grid grid-cols-3 gap-2">
-                  {(['monthly', 'quarterly', 'annually'] as const).map((f) => (
-                    <button
-                      key={f}
-                      onClick={() => setFrequency(f)}
-                      className={`py-2 px-4 rounded-xl border text-xs font-bold transition-all ${frequency === f ? 'bg-blue-50 border-blue-200 text-blue-600' : 'bg-white border-slate-200 text-slate-500 hover:border-slate-300'}`}
-                    >
-                      {t(f)}
-                    </button>
-                  ))}
-                </div>
-              </div>
+              <button
+                type="button"
+                onClick={handleCopyShareLink}
+                className="px-3 py-1.5 text-xs font-semibold rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-600 text-slate-100"
+              >
+                {copiedLink ? t("copied") : t("shareLink")}
+              </button>
             </div>
           </div>
 
-          {/* Quick Summary Cards */}
-          <div className="grid grid-cols-1 gap-4">
-            <LocalResultDisplay 
-              label={mode === 'fixedTerm' ? t('payoutAmount') : t('estimatedDuration')}
-              value={mode === 'fixedTerm' ? results.calculatedPayout : `${results.durationYears} ${t('yearsSuffix')} ${results.durationMonths} ${t('monthsSuffix')}`}
-              type={mode === 'fixedTerm' ? 'currency' : 'text'}
-              primary 
-            />
-            <div className="grid grid-cols-2 gap-4">
-              <LocalResultDisplay label={t('totalInterest')} value={results.totalInterest} />
-              <LocalResultDisplay label={t('totalPayout')} value={results.totalWithdrawn} />
-            </div>
+          {/* 4 Regional Quick-Start Presets */}
+          <div className="mt-4 pt-3 border-t border-slate-700/70 flex flex-wrap items-center gap-2">
+            <span className="text-xs font-medium text-slate-400 uppercase tracking-wider mr-1">
+              {t("presetsLabel")}:
+            </span>
+            <button
+              type="button"
+              onClick={() => applyPreset("us")}
+              className="px-2.5 py-1 text-xs font-medium rounded-full bg-slate-800/90 hover:bg-blue-600/80 border border-slate-700 text-slate-200"
+            >
+              {t("presetUs")}
+            </button>
+            <button
+              type="button"
+              onClick={() => applyPreset("es")}
+              className="px-2.5 py-1 text-xs font-medium rounded-full bg-slate-800/90 hover:bg-blue-600/80 border border-slate-700 text-slate-200"
+            >
+              {t("presetEs")}
+            </button>
+            <button
+              type="button"
+              onClick={() => applyPreset("fr")}
+              className="px-2.5 py-1 text-xs font-medium rounded-full bg-slate-800/90 hover:bg-blue-600/80 border border-slate-700 text-slate-200"
+            >
+              {t("presetFr")}
+            </button>
+            <button
+              type="button"
+              onClick={() => applyPreset("de")}
+              className="px-2.5 py-1 text-xs font-medium rounded-full bg-slate-800/90 hover:bg-blue-600/80 border border-slate-700 text-slate-200"
+            >
+              {t("presetDe")}
+            </button>
           </div>
         </div>
 
-        {/* Results Section */}
-        <div className="lg:col-span-7 space-y-6">
-          <div className="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm h-full">
-            <div className="flex items-center justify-between mb-8">
-              <h3 className="text-lg font-black text-slate-900 flex items-center gap-2">
-                <BarChart3 className="text-blue-600" />
-                {t('chartTitle')}
-              </h3>
-            </div>
+        {/* 3-Mode Tabs */}
+        <div className="bg-slate-50 border-b border-slate-200 px-4 sm:px-6 pt-3 flex gap-2 overflow-x-auto">
+          {(
+            [
+              ["fixedTerm", t("tabFixedTerm")],
+              ["fixedAmount", t("tabFixedAmount")],
+              ["reversePv", t("tabReversePv")],
+            ] as Array<[ActiveTab, string]>
+          ).map(([id, label]) => (
+            <button
+              key={id}
+              type="button"
+              onClick={() => setActiveTab(id)}
+              className={`px-4 py-2.5 text-sm font-semibold rounded-t-lg border-b-2 whitespace-nowrap transition-colors ${
+                activeTab === id
+                  ? "border-blue-600 text-blue-700 bg-white"
+                  : "border-transparent text-slate-600 hover:text-slate-900"
+              }`}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
 
-            <div className="h-[400px] w-full">
-              <ResponsiveContainer width="100%" height="100%">
-                <AreaChart data={results.chartData}>
-                  <defs>
-                    <linearGradient id="colorBalance" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="5%" stopColor="#3b82f6" stopOpacity={0.3}/>
-                      <stop offset="95%" stopColor="#3b82f6" stopOpacity={0}/>
-                    </linearGradient>
-                  </defs>
-                  <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="#e2e8f0" />
-                  <XAxis 
-                    dataKey="year" 
-                    axisLine={false} 
-                    tickLine={false} 
-                    tick={{fill: '#64748b', fontSize: 12}}
-                    label={{ value: t('yearLabel'), position: 'insideBottom', offset: -5, fontSize: 12, fill: '#64748b' }}
-                  />
-                  <YAxis 
-                    axisLine={false} 
-                    tickLine={false} 
-                    tick={{fill: '#64748b', fontSize: 12}}
-                    tickFormatter={(val) => `$${val / 1000}k`}
-                  />
-                  <RechartsTooltip 
-                    contentStyle={{ borderRadius: '12px', border: 'none', boxShadow: '0 10px 15px -3px rgb(0 0 0 / 0.1)' }}
-                    formatter={(value: any) => [`$${value.toLocaleString()}`, t('remainingBalance')]}
-                  />
-                  <Area 
-                    type="monotone" 
-                    dataKey="balance" 
-                    stroke="#3b82f6" 
-                    strokeWidth={3}
-                    fillOpacity={1} 
-                    fill="url(#colorBalance)" 
-                  />
-                </AreaChart>
-              </ResponsiveContainer>
-            </div>
-
-            {/* Breakdown */}
-            <div className="mt-8 p-6 bg-slate-50 rounded-2xl border border-slate-200">
-              <h4 className="font-bold text-slate-900 mb-4 flex items-center gap-2">
-                <PieChartIcon size={18} className="text-blue-600" />
-                {t('summaryTitle')}
-              </h4>
-              <div className="flex flex-col md:flex-row items-center gap-8">
-                <div className="w-full md:w-1/2 h-[200px]">
-                  <ResponsiveContainer width="100%" height="100%">
-                    <PieChart>
-                      <Pie
-                        data={[
-                          { name: 'Principal', value: principal },
-                          { name: 'Interest', value: Math.max(0, results.totalInterest) }
-                        ]}
-                        innerRadius={60}
-                        outerRadius={80}
-                        paddingAngle={5}
-                        dataKey="value"
-                      >
-                        {COLORS.map((entry, index) => (
-                          <Cell key={`cell-${index}`} fill={COLORS[index % COLORS.length]} />
-                        ))}
-                      </Pie>
-                      <RechartsTooltip formatter={(value: any) => `$${value.toLocaleString()}`} />
-                    </PieChart>
-                  </ResponsiveContainer>
+        <div className="p-5 sm:p-6 grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
+          {/* Left Inputs Panel */}
+          <div className="xl:col-span-5 space-y-4">
+            {activeTab !== "reversePv" ? (
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label className="block text-xs font-semibold text-slate-700 mb-1">
+                    {t("startingPrincipal")}
+                  </label>
+                  <div className="relative">
+                    <span className="absolute start-3 top-2.5 text-slate-500 text-sm">{cSym}</span>
+                    <input
+                      type="number"
+                      min={0}
+                      step={10000}
+                      value={principal}
+                      onChange={(e) => setPrincipal(Math.max(0, Number(e.target.value)))}
+                      className="w-full ps-9 pe-3 py-2 text-sm border border-slate-300 rounded-lg font-semibold"
+                    />
+                  </div>
                 </div>
-                <div className="w-full md:w-1/2 space-y-3">
-                  <div className="flex justify-between items-center text-sm">
-                    <span className="flex items-center gap-2 text-slate-500">
-                      <div className="w-3 h-3 rounded-full bg-blue-500" />
-                      Principal
-                    </span>
-                    <span className="font-bold text-slate-900">${principal.toLocaleString()}</span>
-                  </div>
-                  <div className="flex justify-between items-center text-sm">
-                    <span className="flex items-center gap-2 text-slate-500">
-                      <div className="w-3 h-3 rounded-full bg-emerald-500" />
-                      {t('totalInterest')}
-                    </span>
-                    <span className="font-bold text-slate-900">${results.totalInterest.toLocaleString()}</span>
-                  </div>
-                  <div className="pt-2 border-t border-slate-200 flex justify-between items-center text-base">
-                    <span className="font-bold text-slate-900">{t('totalPayout')}</span>
-                    <span className="font-black text-blue-600">${results.totalWithdrawn.toLocaleString()}</span>
+                <div>
+                  <label className="block text-xs font-semibold text-slate-700 mb-1">
+                    {t("annualReturn")}
+                  </label>
+                  <div className="relative">
+                    <input
+                      type="number"
+                      min={0}
+                      max={40}
+                      step={0.1}
+                      value={annualReturnPct}
+                      onChange={(e) => setAnnualReturnPct(Math.max(0, Number(e.target.value)))}
+                      className="w-full ps-3 pe-8 py-2 text-sm border border-slate-300 rounded-lg font-semibold"
+                    />
+                    <span className="absolute end-3 top-2.5 text-slate-500 text-sm">%</span>
                   </div>
                 </div>
               </div>
+            ) : (
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label className="block text-xs font-semibold text-slate-700 mb-1">
+                    {t("targetIncomeLabel")}
+                  </label>
+                  <div className="relative">
+                    <span className="absolute start-3 top-2.5 text-slate-500 text-sm">{cSym}</span>
+                    <input
+                      type="number"
+                      min={0}
+                      step={100}
+                      value={desiredIncomeTarget}
+                      onChange={(e) => setDesiredIncomeTarget(Math.max(0, Number(e.target.value)))}
+                      className="w-full ps-9 pe-3 py-2 text-sm border border-slate-300 rounded-lg font-semibold"
+                    />
+                  </div>
+                </div>
+                <div>
+                  <label className="block text-xs font-semibold text-slate-700 mb-1">
+                    {t("annualReturn")}
+                  </label>
+                  <div className="relative">
+                    <input
+                      type="number"
+                      min={0}
+                      max={40}
+                      step={0.1}
+                      value={annualReturnPct}
+                      onChange={(e) => setAnnualReturnPct(Math.max(0, Number(e.target.value)))}
+                      className="w-full ps-3 pe-8 py-2 text-sm border border-slate-300 rounded-lg font-semibold"
+                    />
+                    <span className="absolute end-3 top-2.5 text-slate-500 text-sm">%</span>
+                  </div>
+                </div>
+              </div>
+            )}
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {activeTab === "fixedAmount" ? (
+                <div>
+                  <label className="block text-xs font-semibold text-slate-700 mb-1">
+                    {t("desiredPayout")}
+                  </label>
+                  <div className="relative">
+                    <span className="absolute start-3 top-2.5 text-slate-500 text-sm">{cSym}</span>
+                    <input
+                      type="number"
+                      min={0}
+                      step={100}
+                      value={desiredPeriodicPayout}
+                      onChange={(e) => setDesiredPeriodicPayout(Math.max(0, Number(e.target.value)))}
+                      className="w-full ps-9 pe-3 py-2 text-sm border border-slate-300 rounded-lg font-semibold"
+                    />
+                  </div>
+                </div>
+              ) : (
+                <div>
+                  <label className="block text-xs font-semibold text-slate-700 mb-1">
+                    {t("payoutTerm")}
+                  </label>
+                  <div className="relative">
+                    <input
+                      type="number"
+                      min={1}
+                      max={60}
+                      value={payoutYears}
+                      onChange={(e) => setPayoutYears(Math.max(1, Number(e.target.value)))}
+                      className="w-full ps-3 pe-12 py-2 text-sm border border-slate-300 rounded-lg font-semibold"
+                    />
+                    <span className="absolute end-3 top-2.5 text-slate-500 text-xs">{t("yearsSuffix")}</span>
+                  </div>
+                </div>
+              )}
+
+              <div>
+                <label className="block text-xs font-semibold text-slate-700 mb-1">
+                  {t("payoutFrequency")}
+                </label>
+                <select
+                  value={frequency}
+                  onChange={(e) => setFrequency(e.target.value as PayoutFrequency)}
+                  className="w-full px-3 py-2 text-sm border border-slate-300 rounded-lg bg-white font-medium"
+                >
+                  <option value="monthly">{t("monthly")}</option>
+                  <option value="quarterly">{t("quarterly")}</option>
+                  <option value="semiannually">{t("semiannually")}</option>
+                  <option value="annually">{t("annually")}</option>
+                </select>
+              </div>
             </div>
+
+            {/* Timing & Residual Legacy Section */}
+            <div className="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-3">
+              <div className="flex items-center justify-between gap-2">
+                <span className="text-xs font-bold uppercase tracking-wider text-slate-700">
+                  {t("timingLabel")}
+                </span>
+                <div className="inline-flex rounded-md bg-slate-200/80 p-0.5 text-[11px] font-semibold">
+                  <button
+                    type="button"
+                    onClick={() => setTiming("end")}
+                    className={`px-2 py-0.5 rounded ${
+                      timing === "end" ? "bg-white text-slate-900 shadow-sm" : "text-slate-600"
+                    }`}
+                  >
+                    {t("timingEnd")}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setTiming("beginning")}
+                    className={`px-2 py-0.5 rounded ${
+                      timing === "beginning" ? "bg-white text-slate-900 shadow-sm" : "text-slate-600"
+                    }`}
+                  >
+                    {t("timingBeginning")}
+                  </button>
+                </div>
+              </div>
+
+              {activeTab !== "fixedAmount" && (
+                <div>
+                  <label className="block text-xs font-medium text-slate-600 mb-1">
+                    {t("legacyTargetLabel")}
+                  </label>
+                  <div className="relative">
+                    <span className="absolute start-2.5 top-2 text-xs text-slate-500">{cSym}</span>
+                    <input
+                      type="number"
+                      min={0}
+                      step={5000}
+                      value={targetLegacyBalance}
+                      onChange={(e) => setTargetLegacyBalance(Math.max(0, Number(e.target.value)))}
+                      className="w-full ps-8 pe-3 py-1.5 text-sm border border-slate-300 rounded-lg bg-white font-medium"
+                    />
+                  </div>
+                </div>
+              )}
+            </div>
+
+            {/* Inflation & Tax Section (Modes 1 & 2) */}
+            {activeTab !== "reversePv" && (
+              <div className="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-3">
+                <div className="flex items-center justify-between gap-2">
+                  <span className="text-xs font-bold uppercase tracking-wider text-slate-700">
+                    {t("inflationTaxTitle")}
+                  </span>
+                  <div className="inline-flex rounded-md bg-slate-200/80 p-0.5 text-[11px] font-semibold">
+                    <button
+                      type="button"
+                      onClick={() => setTaxRegime("non_qualified")}
+                      className={`px-2 py-0.5 rounded ${
+                        taxRegime === "non_qualified" ? "bg-white text-slate-900 shadow-sm" : "text-slate-600"
+                      }`}
+                    >
+                      {t("taxNonQualified")}
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setTaxRegime("qualified")}
+                      className={`px-2 py-0.5 rounded ${
+                        taxRegime === "qualified" ? "bg-white text-slate-900 shadow-sm" : "text-slate-600"
+                      }`}
+                    >
+                      {t("taxQualified")}
+                    </button>
+                  </div>
+                </div>
+                <div className="grid grid-cols-2 gap-3">
+                  <div>
+                    <label className="block text-xs font-medium text-slate-600 mb-1">
+                      {t("inflationLabel")}
+                    </label>
+                    <input
+                      type="number"
+                      min={0}
+                      max={20}
+                      step={0.25}
+                      value={inflationPct}
+                      onChange={(e) => setInflationPct(Math.max(0, Number(e.target.value)))}
+                      className="w-full px-2.5 py-1.5 text-sm border border-slate-300 rounded-lg bg-white font-medium"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-xs font-medium text-slate-600 mb-1">
+                      {t("taxRateLabel")}
+                    </label>
+                    <input
+                      type="number"
+                      min={0}
+                      max={60}
+                      step={1}
+                      value={taxRatePct}
+                      onChange={(e) => setTaxRatePct(Math.max(0, Number(e.target.value)))}
+                      className="w-full px-2.5 py-1.5 text-sm border border-slate-300 rounded-lg bg-white font-medium"
+                    />
+                  </div>
+                </div>
+              </div>
+            )}
+          </div>
+
+          {/* Right Results & SVG Charts Panel */}
+          <div className="xl:col-span-7 space-y-5">
+            {activeTab === "fixedTerm" && (
+              <>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div className="bg-blue-50/80 border border-blue-200 rounded-xl p-4">
+                    <span className="text-xs font-semibold uppercase tracking-wider text-blue-800">
+                      {t("payoutAmount")}
+                    </span>
+                    <div className="text-3xl font-extrabold text-blue-950 mt-1">
+                      {fmtMoney(fixedTermResult.periodicPayout)}
+                    </div>
+                    <div className="text-xs text-blue-800 mt-1.5 flex flex-wrap gap-x-3">
+                      <span>
+                        {t("afterTaxPayoutLabel")}: <strong>{fmtMoney(fixedTermResult.afterTaxPeriodicPayout)}</strong>
+                      </span>
+                      <span>
+                        {t("perpetuityFloorLabel")}: <strong>{fmtMoney(fixedTermResult.perpetuityPeriodicPayout)}</strong>
+                      </span>
+                    </div>
+                  </div>
+
+                  <div className="bg-emerald-50/80 border border-emerald-200 rounded-xl p-4">
+                    <span className="text-xs font-semibold uppercase tracking-wider text-emerald-800">
+                      {t("totalPayout")}
+                    </span>
+                    <div className="text-3xl font-extrabold text-emerald-950 mt-1">
+                      {fmtMoney(fixedTermResult.totalGrossWithdrawn, 0)}
+                    </div>
+                    <div className="text-xs text-emerald-800 mt-1.5">
+                      {t("totalInterest")}: <strong>{fmtMoney(fixedTermResult.totalInterestEarned, 0)}</strong>
+                      {" · "}
+                      {t("exclusionRatioLabel")}: <strong>{fmtPct(fixedTermResult.exclusionRatioPct, 1)}</strong>
+                    </div>
+                  </div>
+
+                  <div className="bg-white border border-slate-200 rounded-xl p-4">
+                    <span className="text-xs font-semibold uppercase tracking-wider text-slate-500">
+                      {t("realFinalPayoutLabel")}
+                    </span>
+                    <div className="text-2xl font-bold text-slate-900 mt-1">
+                      {fmtMoney(fixedTermResult.finalYearRealPeriodicPayout)}
+                    </div>
+                    <div className="text-xs text-slate-600 mt-1">
+                      {t("purchasingPowerLabel")}: <strong>{fmtPct(fixedTermResult.purchasingPowerRetainedPct, 1)}</strong>
+                    </div>
+                  </div>
+
+                  <div className="bg-white border border-slate-200 rounded-xl p-4">
+                    <span className="text-xs font-semibold uppercase tracking-wider text-slate-500">
+                      {t("indexedStartLabel")}
+                    </span>
+                    <div className="text-2xl font-bold text-slate-900 mt-1">
+                      {fmtMoney(fixedTermResult.inflationIndexedStartPayout)}
+                    </div>
+                    <div className="text-xs text-slate-600 mt-1">
+                      {t("realReturnLabel")}: <strong>{fmtPct(fixedTermResult.realReturnRatePct, 2)}</strong>
+                    </div>
+                  </div>
+                </div>
+              </>
+            )}
+
+            {activeTab === "fixedAmount" && (
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div
+                  className={`rounded-xl p-4 border ${
+                    fixedAmountResult.isPerpetual
+                      ? "bg-emerald-50 border-emerald-200"
+                      : "bg-blue-50/80 border-blue-200"
+                  }`}
+                >
+                  <span className="text-xs font-semibold uppercase tracking-wider text-slate-700">
+                    {t("estimatedDuration")}
+                  </span>
+                  <div className="text-3xl font-extrabold text-slate-950 mt-1">
+                    {fixedAmountResult.isPerpetual
+                      ? t("perpetualBadge")
+                      : `${fixedAmountResult.durationYears} ${t("yearsSuffix")} ${fixedAmountResult.durationMonths} ${t("monthsSuffix")}`}
+                  </div>
+                  <div className="text-xs text-slate-700 mt-1.5">
+                    {t("perpetuityFloorLabel")}: <strong>{fmtMoney(fixedAmountResult.perpetuityPeriodicPayout)}</strong>
+                  </div>
+                </div>
+
+                <div className="bg-white border border-slate-200 rounded-xl p-4">
+                  <span className="text-xs font-semibold uppercase tracking-wider text-slate-500">
+                    {fixedAmountResult.isPerpetual ? t("thirtyYrWithdrawnLabel") : t("totalPayout")}
+                  </span>
+                  <div className="text-3xl font-extrabold text-slate-900 mt-1">
+                    {fmtMoney(fixedAmountResult.totalGrossWithdrawn, 0)}
+                  </div>
+                  <div className="text-xs text-slate-600 mt-1.5">
+                    {t("totalInterest")}: <strong>{fmtMoney(fixedAmountResult.totalInterestEarned, 0)}</strong>
+                    {" · "}
+                    {t("afterTaxPayoutLabel")}: <strong>{fmtMoney(fixedAmountResult.afterTaxPeriodicPayout)}</strong>
+                  </div>
+                </div>
+              </div>
+            )}
+
+            {activeTab === "reversePv" && (
+              <div className="space-y-4">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div className="bg-blue-50/80 border border-blue-200 rounded-xl p-4">
+                    <span className="text-xs font-semibold uppercase tracking-wider text-blue-800">
+                      {t("requiredPrincipalLabel")}
+                    </span>
+                    <div className="text-3xl font-extrabold text-blue-950 mt-1">
+                      {fmtMoney(reverseResult.requiredPrincipal, 0)}
+                    </div>
+                    <div className="text-xs text-blue-800 mt-1.5">
+                      {t("totalPayout")}: <strong>{fmtMoney(reverseResult.totalGrossPayouts, 0)}</strong>
+                    </div>
+                  </div>
+                  <div className="bg-emerald-50/80 border border-emerald-200 rounded-xl p-4">
+                    <span className="text-xs font-semibold uppercase tracking-wider text-emerald-800">
+                      {t("perpetualNestEggLabel")}
+                    </span>
+                    <div className="text-3xl font-extrabold text-emerald-950 mt-1">
+                      {fmtMoney(reverseResult.perpetualPrincipal, 0)}
+                    </div>
+                    <div className="text-xs text-emerald-800 mt-1.5">
+                      {t("annualIncomeLabel")}: <strong>{fmtMoney(reverseResult.desiredAnnualIncome, 0)}</strong>
+                    </div>
+                  </div>
+                </div>
+
+                {/* 3%–7% Return Sensitivity Table */}
+                <div className="bg-white border border-slate-200 rounded-xl overflow-hidden">
+                  <div className="bg-slate-50 px-4 py-2.5 border-b border-slate-200 text-xs font-bold uppercase text-slate-600">
+                    {t("rateSensitivityTitle")}
+                  </div>
+                  <table className="w-full text-xs text-left">
+                    <thead className="bg-slate-50/70 text-slate-500 border-b border-slate-200">
+                      <tr>
+                        <th className="px-4 py-2">{t("annualReturn")}</th>
+                        <th className="px-4 py-2 text-right">{t("requiredPrincipalLabel")}</th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-slate-100">
+                      {reverseResult.rateSensitivity.map((row) => (
+                        <tr
+                          key={row.annualReturnPct}
+                          className={Math.abs(row.annualReturnPct - annualReturnPct) < 0.05 ? "bg-blue-50/70 font-semibold" : ""}
+                        >
+                          <td className="px-4 py-2 text-slate-900">{fmtPct(row.annualReturnPct, 1)}</td>
+                          <td className="px-4 py-2 text-right text-blue-900 font-semibold">
+                            {fmtMoney(row.requiredPrincipal, 0)}
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            )}
+
+            {/* Inline SVG Charts (Zero Recharts / Zero Motion) */}
+            {activeTab !== "reversePv" && (
+              <div className="grid grid-cols-1 md:grid-cols-12 gap-4">
+                <div className="md:col-span-5 bg-white border border-slate-200 rounded-xl p-4 flex flex-col items-center">
+                  <h3 className="text-xs font-bold uppercase tracking-wider text-slate-600 mb-2 self-start">
+                    {t("summaryTitle")}
+                  </h3>
+                  <svg viewBox="0 0 120 120" className="w-36 h-36" role="img" aria-label={t("summaryTitle")}>
+                    <circle cx="60" cy="60" r={rDonut} fill="none" stroke="#e2e8f0" strokeWidth="14" />
+                    <circle
+                      cx="60"
+                      cy="60"
+                      r={rDonut}
+                      fill="none"
+                      stroke="#2563eb"
+                      strokeWidth="14"
+                      strokeDasharray={`${pLen} ${circ - pLen}`}
+                      transform="rotate(-90 60 60)"
+                    />
+                    <circle
+                      cx="60"
+                      cy="60"
+                      r={rDonut}
+                      fill="none"
+                      stroke="#10b981"
+                      strokeWidth="14"
+                      strokeDasharray={`${iLen} ${circ - iLen}`}
+                      strokeDashoffset={-pLen}
+                      transform="rotate(-90 60 60)"
+                    />
+                    <text x="60" y="57" textAnchor="middle" className="fill-slate-900 text-[11px] font-bold">
+                      {fmtPct((activeInterest / donutTotal) * 100, 1)}
+                    </text>
+                    <text x="60" y="70" textAnchor="middle" className="fill-slate-500 text-[8px]">
+                      {t("interestCol")}
+                    </text>
+                  </svg>
+                  <div className="w-full mt-2 space-y-1 text-xs">
+                    <div className="flex justify-between">
+                      <span className="flex items-center gap-1.5 text-slate-600">
+                        <span className="w-2.5 h-2.5 rounded-full bg-blue-600 inline-block" />
+                        {t("principalLabel")}
+                      </span>
+                      <span className="font-semibold">{fmtMoney(activePrincipal, 0)}</span>
+                    </div>
+                    <div className="flex justify-between">
+                      <span className="flex items-center gap-1.5 text-slate-600">
+                        <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 inline-block" />
+                        {t("totalInterest")}
+                      </span>
+                      <span className="font-semibold text-emerald-700">{fmtMoney(activeInterest, 0)}</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="md:col-span-7 bg-white border border-slate-200 rounded-xl p-4 flex flex-col justify-between">
+                  <div className="flex items-center justify-between mb-2">
+                    <h3 className="text-xs font-bold uppercase tracking-wider text-slate-600">
+                      {t("chartTitle")}
+                    </h3>
+                    <span className="text-[11px] font-medium text-blue-700">{t("remainingBalance")}</span>
+                  </div>
+                  <svg viewBox={`0 0 ${svgW} ${svgH}`} className="w-full h-44" role="img" aria-label={t("chartTitle")}>
+                    {[0, 0.25, 0.5, 0.75, 1].map((f) => (
+                      <line
+                        key={f}
+                        x1={padL}
+                        x2={svgW - padR}
+                        y1={padT + plotH * f}
+                        y2={padT + plotH * f}
+                        stroke="#e2e8f0"
+                        strokeDasharray="3 3"
+                      />
+                    ))}
+                    <path d={balAreaPath} fill="#3b82f6" fillOpacity="0.14" />
+                    <path d={balPath} fill="none" stroke="#2563eb" strokeWidth="2.5" strokeLinecap="round" />
+                    <text x={padL} y={svgH - 6} className="fill-slate-400 text-[10px]">
+                      {t("yearCol")} 0
+                    </text>
+                    <text x={svgW - padR} y={svgH - 6} textAnchor="end" className="fill-slate-400 text-[10px]">
+                      {t("yearCol")} {activeSchedule.length}
+                    </text>
+                  </svg>
+                  <div className="flex justify-between text-xs text-slate-600 border-t border-slate-100 pt-2">
+                    <span>
+                      {t("startBalCol")}: <strong>{fmtMoney(principal, 0)}</strong>
+                    </span>
+                    <span>
+                      {t("endBalCol")}:{" "}
+                      <strong>
+                        {fmtMoney(
+                          activeSchedule.length > 0
+                            ? activeSchedule[activeSchedule.length - 1].endingBalance
+                            : 0,
+                          0
+                        )}
+                      </strong>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            )}
           </div>
         </div>
       </div>
+
+      {/* Annual Drawdown Schedule & RFC-4180 CSV Export */}
+      {activeSchedule.length > 0 && (
+        <div className="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+          <div className="bg-slate-50 border-b border-slate-200 px-5 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-3">
+            <h3 className="text-lg font-bold text-slate-900">{t("scheduleTitle")}</h3>
+            <button
+              type="button"
+              onClick={handleDownloadCsv}
+              className="px-3.5 py-1.5 text-xs font-semibold rounded-lg bg-slate-900 hover:bg-slate-800 text-white"
+            >
+              {t("downloadCsv")}
+            </button>
+          </div>
+          <div className="overflow-x-auto max-h-[440px] overflow-y-auto">
+            <table className="w-full text-sm text-left">
+              <thead className="text-xs text-slate-500 uppercase bg-slate-50 border-b border-slate-200 sticky top-0">
+                <tr>
+                  <th className="px-4 py-3 font-semibold">{t("yearCol")}</th>
+                  <th className="px-4 py-3 font-semibold text-right">{t("startBalCol")}</th>
+                  <th className="px-4 py-3 font-semibold text-right">{t("grossWithdrawalCol")}</th>
+                  <th className="px-4 py-3 font-semibold text-right">{t("interestCol")}</th>
+                  <th className="px-4 py-3 font-semibold text-right">{t("netWithdrawalCol")}</th>
+                  <th className="px-4 py-3 font-semibold text-right">{t("realWithdrawalCol")}</th>
+                  <th className="px-4 py-3 font-semibold text-right">{t("endBalCol")}</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100">
+                {activeSchedule.map((row) => (
+                  <tr key={row.year} className="hover:bg-slate-50/70">
+                    <td className="px-4 py-2.5 font-semibold text-slate-900">{row.year}</td>
+                    <td className="px-4 py-2.5 text-right text-slate-600">{fmtMoney(row.startingBalance, 0)}</td>
+                    <td className="px-4 py-2.5 text-right font-medium text-blue-700">{fmtMoney(row.annualWithdrawal, 0)}</td>
+                    <td className="px-4 py-2.5 text-right text-emerald-700">{fmtMoney(row.annualInterest, 0)}</td>
+                    <td className="px-4 py-2.5 text-right text-slate-800">{fmtMoney(row.netAnnualWithdrawal, 0)}</td>
+                    <td className="px-4 py-2.5 text-right text-amber-700">{fmtMoney(row.realAnnualWithdrawal, 0)}</td>
+                    <td className="px-4 py-2.5 text-right font-semibold text-slate-900">{fmtMoney(row.endingBalance, 0)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      )}
     </div>
   );
-}
+};

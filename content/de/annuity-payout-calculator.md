@@ -1,88 +1,72 @@
 ---
-title: "Rentenauszahlungsrechner: Maximieren Sie Ihr Renteneinkommen"
-metaTitle: "Rentenauszahlungsrechner | Entnahmeplan & Laufzeit planen"
-description: "Planen Sie Ihre Rentenentnahmen mit unserem Rentenauszahlungsrechner: Berechnen Sie regelmäßige Auszahlungen aus einem Startkapital oder die exakte Laufzeit Ihres Entnahmeplans."
-metaDescription: "Berechnen Sie Ihre monatliche Rentenauszahlung oder wie lange Ihr Startkapital reicht – mit exakten Formeln, Rechenbeispiel und DACH-Steuertipps."
-metaKeywords: "rentenauszahlungsrechner, entnahmeplan rechner, kapitalverzehr berechnen, auszahlplan altersvorsorge, rentenauszahlung formel, laufzeit startkapital"
+title: "Rentenauszahlungsrechner (Entnahmeplan)"
+metaTitle: "Rentenauszahlung 2026 – Entnahmeplan & Laufzeit"
+description: "Rentenauszahlungsrechner 2026: monatlicher Entnahmeplan, ewige Rente (Kapitalerhalt), Restkapital, Kaufkraft nach Inflation, Steueranteil, Kapitalbedarf & CSV."
+metaDescription: "Rentenauszahlungsrechner 2026: monatlicher Entnahmeplan, ewige Rente (Kapitalerhalt), Restkapital, Kaufkraft nach Inflation, Steueranteil, Kapitalbedarf & CSV."
 faqs:
-  - question: "Wann reicht mein Startkapital rechnerisch unendlich lange (ewige Rente)?"
-    answer: "Sobald Ihre periodische Entnahme kleiner oder gleich dem laufenden Zinsertrag der ersten Periode ist (R <= K_0 mal r), greifen Sie den Kapitalstock nicht an. Bei 250.000 € Startkapital und 4,5 % Jahresrendite (0,375 % pro Monat) liegt diese Kapitalerhaltsgrenze exakt bei 937,50 € pro Monat – das Ursprungskapital bleibt nominal dauerhaft erhalten."
-  - question: "Wie stark beeinflusst das Auszahlungsintervall die gesamte Zinsgutschrift?"
-    answer: "Bei gleicher Nominalrendite und Laufzeit bleibt das Restkapital bei vierteljährlicher oder jährlicher nachschüssiger Auszahlung jeweils länger vollständig investiert als bei monatlicher Entnahme. Bei 250.000 € zu 4,5 % über 20 Jahre steigt die Gesamtauszahlung von 379.589,63 € (monatlich) auf 380.464,58 € (vierteljährlich) und 384.380,72 € (jährlich)."
-  - question: "Wie berücksichtige ich die Inflation im Rentenauszahlungsrechner realistisch?"
-    answer: "Um eine kaufkraftstabile Monatsrente statt einer nominal festen Summe zu modellieren, tragen Sie anstelle der Nominalrendite Ihre erwartete Realrendite nach Inflation ein (näherungsweise Nominalrendite minus Inflationsrate). Bei 4,5 % Nominalrendite und 2,0 % Inflation rechnen Sie mit rund 2,5 % p. a., sodass die berechnete Startrate heutiger Kaufkraft entspricht."
-  - question: "Was ist das Rendite-Reihenfolgerisiko bei einem Depot-Entnahmeplan?"
-    answer: "Wenn Aktienmärkte in den ersten drei bis fünf Jahren nach Rentenbeginn stark einbrechen und Sie dennoch feste Beträge entnehmen, müssen Sie unverhältnismäßig viele Fondsanteile zu Tiefstkursen verkaufen. Das Kapital schrumpft dauerhaft schneller als bei konstanter Durchschnittsrendite. Ein Tages- oder Festgeldpuffer für zwei bis drei Jahresausgaben dämpft dieses Risiko deutlich."
+  - question: "Wann reicht mein Startkapital unendlich lange (ewige Rente / Kapitalerhalt)?"
+    answer: "Sobald Ihre periodische Entnahme kleiner oder gleich dem laufenden Zinsertrag je Periode ist (R <= K_0 × r), greifen Sie den Kapitalstock nicht an. Bei 250.000 € zu 4,5 % p. a. (0,375 % pro Monat) liegt diese Kapitalerhaltsgrenze exakt bei 937,50 € monatlich."
+  - question: "Wie wirkt sich ein geplantes Restkapital (Vererbung) auf meine Monatsrente aus?"
+    answer: "Wenn Sie bei 250.000 € Startkapital (4,5 %, 20 Jahre) exakt 100.000 € Restkapital für Erben erhalten möchten, sinkt die monatliche Entnahme von 1.581,62 € (Vollverzehr) auf 1.323,97 € – deutlich mehr als bei vollständigem Kapitalerhalt (937,50 €)."
+  - question: "Wie stark verändert das Auszahlungsintervall die Gesamtauszahlung?"
+    answer: "Bei vierteljährlicher oder jährlicher nachschüssiger Entnahme bleibt das Kapital länger voll investiert: Auf 250.000 € zu 4,5 % über 20 Jahre steigt die Gesamtauszahlung von 379.589,63 € (monatlich) auf 380.464,58 € (vierteljährlich) und 384.380,72 € (jährlich)."
+  - question: "Was unterscheidet nachschüssige von vorschüssiger Rentenzahlung?"
+    answer: "Bei nachschüssiger Zahlung erfolgt die Entnahme am Monatsende, sodass der volle Betrag im ersten Monat Zinsen trägt. Bei vorschüssiger Zahlung am Monatsersten fällt die einzelne Rate um den Faktor 1 / (1 + r) leicht geringer aus."
+  - question: "Wie berücksichtige ich die Inflation im Entnahmeplan?"
+    answer: "Bei 2,0 % Inflation verliert eine starre Monatsrate über 20 Jahre fast ein Drittel ihrer Kaufkraft. Unser Rechner weist direkt die reale Kaufkraft im letzten Jahr sowie die niedrigere Startrate für einen inflationsindexierten (dynamischen) Entnahmeplan aus."
   - question: "Wie werden private Rentenauszahlungen in Deutschland, Österreich und der Schweiz besteuert?"
-    answer: "In Deutschland unterliegen lebenslange private Leibrenten der günstigen Ertragsanteilsbesteuerung nach § 22 EStG (17 % Ertragsanteil bei Rentenbeginn mit 67), während eigene ETF-Entnahmepläne auf den Gewinnanteil der Abgeltungsteuer (26,375 % inkl. SolZ, abzüglich 30 % Teilfreistellung bei Aktienfonds) unterliegen. In Österreich gilt für Wertpapiererträge die KESt von 27,5 %, in der Schweiz werden lebenslange Renten voll als Einkommen besteuert, während ein Kapitalbezug einer reduzierten einmaligen Kapitalauszahlungssteuer und anschließend der Vermögenssteuer unterliegt."
+    answer: "In Deutschland gilt für lebenslange private Leibrenten die günstige Ertragsanteilsbesteuerung nach § 22 EStG (17 % ab 67 Jahren), für ETF-Entnahmepläne die Abgeltungsteuer (26,375 % inkl. SolZ auf Gewinne, abzüglich 30 % Teilfreistellung bei Aktienfonds). In Österreich greift die KESt (27,5 %), in der Schweiz die Einkommens- bzw. Kapitalauszahlungssteuer."
+  - question: "Was ist das Rendite-Reihenfolgerisiko (Sequence-of-Returns-Risk)?"
+    answer: "Fallen die Börsen in den ersten 3 bis 5 Jahren nach Rentenbeginn stark ab, müssen für feste Entnahmen überproportional viele Anteile zu Tiefstkursen verkauft werden. Ein Liquiditätspuffer für 2 bis 3 Jahresausgaben im Tages- oder Festgeld entschärft dieses Risiko."
+  - question: "Wie viel Startkapital brauche ich für 2.000 € monatliche Zusatzrente?"
+    answer: "Im Modus 3 (Benötigtes Kapital) zeigt sich: Bei 4,5 % Rendite über 20 Jahre benötigen Sie 316.131 € bei vollständigem Kapitalverzehr oder 533.333 € für eine ewige Rente aus laufenden Erträgen."
 ---
 
-In der Ansparphase zählt ein möglichst stetiger Vermögensaufbau – mit dem Eintritt in den Ruhestand wechselt jedoch die entscheidende finanzielle Aufgabe. Aus einem angesparten Vermögen, einer Abfindung, einer Erbschaft oder einem Pensionskassen-Kapitalbezug soll ein verlässlicher, planbarer Zahlungsstrom entstehen. Der **Rentenauszahlungsrechner** modelliert genau diesen geordneten **Kapitalverzehr**: Während Sie regelmäßig Geld für Ihre Lebenshaltungskosten entnehmen, arbeitet das jeweils verbleibende Restkapital verzinst weiter und verlängert die Reichweite Ihrer Rücklagen spürbar.
+Mit dem Eintritt in den Ruhestand wechselt die zentrale finanzielle Aufgabe vom Vermögensaufbau zum geordneten **Kapitalverzehr (Entnahmeplan)**. Ob Depotvermögen, Abfindung, Erbschaft oder Pensionskassen-Kapitalbezug: Entscheidend sind die exakte Balance aus Auszahlungshöhe, Kapitalreichweite, Kaufkraft nach Inflation und steuerlicher Netto-Wirkung.
 
-## Zwei Rechenmodi: Feste Laufzeit oder fester Auszahlungsbetrag
+Unser **Rentenauszahlungsrechner 2026** kombiniert drei Module für die Ruhestandsplanung im DACH-Raum: **Modus 1** berechnet die monatliche, vierteljährliche oder jährliche Auszahlung bei **fester Laufzeit** (nach- oder vorschüssig) inklusive **Restkapital-Ziel**, **Inflations-Kaufkraft**, **Steueranteil** und CSV-Export; **Modus 2** ermittelt die **exakte Kapitalreichweite** inklusive automatischer **Kapitalerhalts-Erkennung (ewige Rente)**; **Modus 3** löst rückwärts das **benötigte Startkapital** für Ihre Wunschrente über ein `3 %–7 %`-Renditeraster.
 
-Je nach persönlicher Lebensplanung beantwortet der Rentenauszahlungsrechner zwei spiegelbildliche Kernfragen der Ruhestandsfinanzierung, die sich ideal für die Gegenüberstellung von privatem Depot-Entnahmeplan und befristeter Sofortrente eignen:
+## Exakte Formeln für Entnahmeplan, Laufzeit & Kapitalbedarf
 
-- **Modus „Feste Laufzeit“:** Sie legen Ihr verfügbares Startkapital, die erwartete jährliche Nettorendite, das gewünschte Auszahlungsintervall (monatlich, vierteljährlich oder jährlich) sowie die geplante Entnahmedauer in Jahren fest. Der Rechner ermittelt die exakte gleichbleibende Rate, bei der Ihr Kapital inklusive laufender Erträge am Ende der Laufzeit planmäßig auf genau `0,00 €` abgeschmolzen ist.
-- **Modus „Fester Betrag“:** Sie geben vor, wie viel Zusatzrente Sie pro Auszahlungsperiode benötigen, um Ihre persönliche Versorgungslücke verlässlich zu schließen. Der Rechner bestimmt daraufhin auf den Monat genau, wie lange Ihr Kapital ausreicht – oder zeigt an, dass Sie sich im Bereich des dauerhaften **Kapitalerhalts** bewegen.
+Periodische Auszahlung (`R`) mit optionalem Restkapital (`L`), exakte Kapitalreichweite (`n`) und erforderliches Startkapital (`PV`) folgen drei geschlossenen finanzmathematischen Gleichungen:
 
-## Exakte Formeln für Rentenauszahlung und Kapitalreichweite
+$$R = \frac{\left(K_0 - L(1 + r)^{-n}\right) \cdot r}{1 - (1 + r)^{-n}} \qquad\Big|\qquad n = -\frac{\ln\!\left(1 - \frac{K_0 \cdot r}{R}\right)}{\ln(1 + r)} \qquad\Big|\qquad PV = R \cdot \frac{1 - (1 + r)^{-n}}{r} + L(1 + r)^{-n}$$
 
-Der Rechner basiert auf der finanzmathematischen Formel der nachschüssigen Zeitrente. Dabei bezeichnet `K_0` das Startkapital in Euro (`€`), `i` die jährliche Verzinsung als Dezimalzahl (etwa `0,045` für `4,5 % p. a.`), `m` die Anzahl der Auszahlungen pro Jahr (`12` monatlich, `4` vierteljährlich, `1` jährlich) und `T` die Entnahmedauer in Jahren.
+- **Vorschüssige Entnahme:** Bei Auszahlung zu Periodenbeginn wird `R` durch `(1 + r)` geteilt.
+- **Kapitalerhaltsgrenze (ewige Rente):** Gilt `R <= K_0 × r`, reichen die laufenden Zinsen vollständig aus — das Startkapital bleibt dauerhaft unberührt.
+- **Inflation & Steuern:** Prüfen Sie Kaufkraftverlust zusätzlich im [Inflationsrechner](/de/rechner/inflationsrechner) sowie Steuerlasten im [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner) und [Erbschaftssteuerrechner](/de/rechner/erbschaftssteuerrechner).
 
-Daraus ergeben sich der Periodenzinssatz `r = i / m` und die gesamte Periodenzahl `n = T × m`:
+## Durchgerechnete Praxisbeispiele: `250.000 €` zu `4,50 %` p. a.
 
-```text
-Feste Laufzeit (gesucht: periodische Auszahlung R):
-R = K_0 × [ r / (1 − (1 + r)^(−n)) ]        (Sonderfall r = 0: R = K_0 / n)
+### Fall 1 (Modus 1): Feste Laufzeit von `20` Jahren (`240` Monate) — mit & ohne Restkapital
+1. **Vollständiger Kapitalverzehr (monatlich):** **`1.581,62 €/Monat`** → **`379.589,63 €`** Gesamtauszahlung, davon **`129.589,63 €`** Zinsertrag (`65,9 %` steuerfreier Kapitalrückfluss).
+2. **Intervallvergleich:** Vierteljährlich **`4.755,81 €`** (`380.464,58 €` gesamt), jährlich **`19.219,04 €`** (`384.380,72 €` gesamt).
+3. **Mit `100.000 €` Ziel-Restkapital (Vererbung):** Monatliche Rate **`1.323,97 €/Monat`**, wobei nach 20 Jahren exakt `100.000 €` erhalten bleiben.
+4. **Kapitalerhaltsgrenze (`100 %` Erhalt):** **`937,50 €/Monat`** auf unbegrenzte Zeit.
 
-Fester Betrag (gesucht: Anzahl der Auszahlungsperioden n):
-n = −ln(1 − (K_0 × r) / R) / ln(1 + r)      (für R > K_0 × r; bei r = 0: n = K_0 / R)
+### Fall 2 (Modus 2): Feste Wunschentnahme von `1.800,00 €/Monat`
+Da `1.800,00 €` oberhalb der Kapitalerhaltsgrenze (`937,50 €`) liegt, trägt das Kapital die Wunschrente exakt **`16 Jahre und 5 Monate`** (`196,56` Monate) und schüttet **`353.800,98 €`** aus (**`103.800,98 €`** Zinserträge).
 
-Gesamtauszahlung und Zinsertrag:
-G = R × n        und        Z = G − K_0
-```
+## Vergleichstabelle: Monatliche Auszahlung aus `250.000 €` Startkapital
 
-Ein entscheidender mathematischer Grenzfall tritt im Modus „Fester Betrag“ auf, sobald `R ≤ K_0 × r` gilt: Dann ist der Ausdruck `1 − (K_0 × r) / R` kleiner oder gleich null, der Logarithmus ist nicht mehr reell definiert und das Kapital wird rechnerisch **nie aufgebraucht**. Sie entnehmen höchstens die laufend erwirtschafteten Zinsen (**ewige Rente**), sodass der volle Kapitalstock für spätere Lebensphasen oder Erben erhalten bleibt.
-
-## Durchgerechnete Beispiele: Auszahlungshöhe und Kapitalreichweite
-
-Betrachten wir ein praxisnahes Ruhestandsvermögen von **`K_0 = 250.000,00 €`** bei einer durchschnittlichen Jahresrendite von **`i = 4,5 % p. a.`** und monatlicher Auszahlung (`m = 12`, also Periodenzinssatz `r = 0,045 / 12 = 0,00375`).
-
-### Fall 1: Feste Laufzeit von 20 Jahren (`n = 240 Monate`)
-
-1. **Abzinsungsfaktor bestimmen:** `(1 + 0,00375)^(−240) = 0,407255`.
-2. **Nenner bilden:** `1 − 0,407255 = 0,592745`.
-3. **Monatliche Auszahlung berechnen:** `R = 250.000,00 € × (0,00375 / 0,592745) = 1.581,62 €` (ungerundet `1.581,6234 €`).
-4. **Gesamtauszahlung und Zinsanteil:** Über 20 Jahre fließen insgesamt **`379.589,63 €`** an Sie zurück. Obwohl Sie nur `250.000,00 €` eingebracht haben, erwirtschaftet das weiterarbeitende Restkapital zusätzliche **`129.589,63 €`** an Zinsen.
-
-Wählen Sie statt monatlicher Auszahlung ein längeres Intervall, verzinst sich der Bestand jeweils länger: Bei vierteljährlicher Entnahme erhalten Sie **`4.755,81 €`** je Quartal (`380.464,58 €` gesamt), bei jährlicher Auszahlung **`19.219,04 €`** pro Jahr (`384.380,72 €` gesamt).
-
-### Fall 2: Fester Auszahlungsbetrag von 1.800,00 € pro Monat
-
-Zunächst prüfen wir die Kapitalerhaltsgrenze: `K_0 × r = 250.000,00 € × 0,00375 = 937,50 €`. Da die gewünschte Monatsrate von **`1.800,00 €`** deutlich darüber liegt, findet ein echter Kapitalverzehr statt:
-
-1. **Verhältnis aus Zinsgrenze und Rate:** `937,50 € / 1.800,00 € = 0,520833`.
-2. **Laufzeit in Monaten:** `n = −ln(1 − 0,520833) / ln(1,00375) = 0,735707 / 0,003743 = 196,56 Monate`.
-3. **Kapitalreichweite:** Das Vermögen trägt die Wunschrente exakt **16 Jahre und 5 Monate** lang. Insgesamt werden **`353.800,98 €`** ausgezahlt, wovon **`103.800,98 €`** aus laufenden Zinserträgen stammen.
-
-## Vergleichstabelle: Monatliche Auszahlung aus 250.000 € Startkapital
-
-Wie stark Rendite und gewählte Entnahmedauer das monatliche Rentenbudget verändern, zeigt die folgende Übersicht für eine monatliche nachschüssige Auszahlung (alle Beträge in Euro):
-
-| Entnahmedauer | Rate bei 2,0 % (€) | Rate bei 4,0 % (€) | Rate bei 5,5 % (€) | Zinsertrag bei 4,0 % (€) |
+| Entnahmedauer | Rate bei `2,0 %` | Rate bei `4,0 %` | Rate bei `5,5 %` | Zinsertrag bei `4,0 %` |
 | :--- | :---: | :---: | :---: | :---: |
-| **15 Jahre (180 Monate)** | 1.608,77 | 1.849,22 | 2.042,71 | 82.860 |
-| **20 Jahre (240 Monate)** | 1.264,71 | 1.514,95 | 1.719,72 | 113.588 |
-| **25 Jahre (300 Monate)** | 1.059,64 | 1.319,59 | 1.535,22 | 145.878 |
-| **30 Jahre (360 Monate)** | 924,05 | 1.193,54 | 1.419,47 | 179.674 |
-| **Ewige Rente (Kapitalerhalt)** | 416,67 | 833,33 | 1.145,83 | unbegrenzt |
+| **15 Jahre (`180` Mon.)** | `1.608,77 €` | `1.849,22 €` | `2.042,71 €` | `82.860 €` |
+| **20 Jahre (`240` Mon.)** | `1.264,71 €` | `1.514,95 €` | `1.719,72 €` | `113.588 €` |
+| **25 Jahre (`300` Mon.)** | `1.059,64 €` | `1.319,59 €` | `1.535,22 €` | `145.878 €` |
+| **30 Jahre (`360` Mon.)** | `924,05 €` | `1.193,54 €` | `1.419,47 €` | `179.674 €` |
+| **Ewige Rente (`∞`)** | `416,67 €` | `833,33 €` | `1.145,83 €` | Kapital bleibt erhalten |
 
-Die Tabelle macht zwei zentrale Hebel sichtbar: Schon zwei Prozentpunkte mehr Nettorendite (`4,0 %` statt `2,0 %`) erhöhen die 25-Jahres-Rente um knapp **260 Euro monatlich**. Gleichzeitig schmilzt der monatliche Spielraum spürbar, sobald das Kapital für 30 statt 15 Jahre reichen oder vollständig für Hinterbliebene erhalten bleiben soll.
+## Drei Praxistipps für Ihren Ruhestands-Entnahmeplan
 
-## Praxistipps und häufige Fehler bei der Entnahmeplanung
+1. **Liquiditätspuffer gegen Börsencrashs einbauen:** Halten Sie 2 bis 3 Jahresausgaben im [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner) oder [Festgeldrechner](/de/rechner/festgeldrechner), um Kurseinbrüche zu Beginn des Ruhestands auszusitzen.
+2. **Realrendite nach Steuern & Kosten kalkulieren:** Planen Sie konservativ mit der Nettorendite nach Fondsgebühren (TER) und Steuern.
+3. **Gesetzliche Rente und Depot kombinieren:** Stimmen Sie Ihren privaten Entnahmeplan eng mit unserem [Rentenrechner](/de/rechner/rentenrechner) und [Sozialversicherungsrechner](/de/rechner/sozialversicherungsrechner) ab.
 
-- **Mit Realrendite statt Nominalrendite planen:** Eine starre Auszahlung von `1.500 €` verliert bei `2,0 %` jährlicher Teuerung binnen 20 Jahren rund ein Drittel ihrer Kaufkraft. Rechnen Sie für konstante Kaufkraft konservativ mit Ihrer erwarteten Nettorendite abzüglich Inflation.
-- **Langlebigkeitsrisiko realistisch abdecken:** Wer mit 65 in den Ruhestand geht, sollte eine befristete Entnahme selten auf nur 15 oder 20 Jahre auslegen. Ein Planungshorizont bis mindestens zum 90. oder 95. Lebensjahr schützt davor, im hohen Alter bei steigenden Pflege- oder Gesundheitskosten auf das Ersparte verzichten zu müssen.
-- **Rendite-Reihenfolgerisiko abfedern:** Bei Wertpapierdepots schwanken Jahresrenditen stark. Halten Sie zwei bis drei Jahresausgaben in sicheren Tages- oder Festgeldern vor, um Börsenrückgänge ohne schmerzhafte Notverkäufe zu überbrücken.
-- **Steuern im DACH-Raum vorab einpreisen:** Bruttoauszahlungen entsprechen nicht dem Netto auf dem Girokonto. Kalkulieren Sie in Deutschland je nach Anlageform Abgeltungsteuer (mit Teilfreistellung bei Aktien-ETFs) oder Ertragsanteilsbesteuerung (§ 22 EStG), in Österreich die `27,5 %` Kapitalertragsteuer und in der Schweiz kantonale Einkommens- sowie Vermögenssteuern realistisch über eine entsprechend reduzierte Nettorendite ein.
+## Verwandte Renten-, Entnahme- und Geldanlage-Rechner
+
+Planen Sie Vermögensaufbau und Auszahlphase ganzheitlich mit unseren geprüften Rechnern:
+
+- **Ruhestand & Entnahme:** [Annuitätenrechner](/de/rechner/annuitaetenrechner), [Rentenrechner](/de/rechner/rentenrechner), [401(k)-Rechner](/de/rechner/401k-rechner), [Roth-IRA-Rechner](/de/rechner/roth-ira-rechner), [Sozialversicherungsrechner](/de/rechner/sozialversicherungsrechner), [RMD-Rechner](/de/rechner/rmd-rechner) und [FIRE-Rechner Frühe Rente](/de/rechner/fire-rechner-fruhe-rente).
+- **Geldanlage, Anleihen & Sparen:** [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner), [Zinseszinsrechner](/de/rechner/zinseszinsrechner), [Spar-Rechner](/de/rechner/spar-rechner), [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner), [Dividenden-Reinvestitionsrechner](/de/rechner/dividenden-reinvestitionsrechner), [Anleihenrechner](/de/rechner/anleihenrechner) und [Festgeldrechner](/de/rechner/festgeldrechner).
+- **Finanzmathematik, Inflation & Steuern:** [Barwertrechner](/de/rechner/barwertrechner), [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner), [Finanzrechner](/de/rechner/finanzrechner), [Inflationsrechner](/de/rechner/inflationsrechner), [Zinsrechner](/de/rechner/zinsrechner), [IRR-Rechner](/de/rechner/irr-rechner), [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner) und [Erbschaftssteuerrechner](/de/rechner/erbschaftssteuerrechner).
