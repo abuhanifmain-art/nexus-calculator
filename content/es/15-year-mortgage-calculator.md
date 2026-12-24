@@ -1,92 +1,68 @@
 ---
 title: "Calculadora de Hipoteca a 15 Años"
-metaTitle: "Calculadora de Hipoteca a 15 Años: Cuota y Ahorro Total"
-description: "Calcula la cuota mensual de una hipoteca fija a 15 años, analiza el cuadro de amortización acelerada y compara el ahorro total en intereses frente a 30 años."
-metaDescription: "Simula tu hipoteca a 15 años con desglose de capital, intereses, impuestos y seguro. Descubre cuánto ahorras frente a un préstamo hipotecario a 30 años."
-metaKeywords: "calculadora hipoteca 15 anos, cuota hipoteca fija 15 anos, hipoteca 15 vs 30 anos, cuadro de amortizacion 15 anos, ahorro intereses hipotecarios"
+metaTitle: "Hipoteca a 15 Años 2026 — Cuota y Ahorro vs 30"
+description: "Calcula cuota mensual, seguro PMI, comparativa 15 vs. 30 años vs. estrategia híbrida, punto de equilibrio de refinanciación y ratio DTI."
+metaDescription: "Simula tu hipoteca fija a 15 años en 2026: cuota PITI, ahorro frente a 30 años, amortización extra, refinanciación y límite DTI 28/36/43%."
+metaKeywords: "calculadora hipoteca 15 anos, hipoteca 15 anos, hipoteca 15 vs 30 anos, cuota hipoteca fija 15 anos, amortizacion 15 anos"
 faqs:
-  - question: "¿Por qué los bancos ofrecen un tipo de interés más bajo en las hipotecas a 15 años que en las de 30 años?"
-    answer: "Al reducir a la mitad el horizonte temporal del préstamo, la entidad financiera asume menor riesgo de inflación, menor exposición a fluctuaciones de tipos de interés a largo plazo y una recuperación mucho más rápida del capital prestado. Como resultado, el diferencial a favor del plazo de 15 años suele situarse entre 0,50 % y 0,75 % (50 a 75 puntos básicos) por debajo del tipo fijo a 30 años."
-  - question: "¿Qué porcentaje de la primera cuota mensual amortiza capital real en una hipoteca a 15 años?"
-    answer: "Con un tipo de interés del 5,75 %, más del 42 % de la primera cuota de capital e intereses se destina directamente a reducir la deuda principal. En cambio, en una hipoteca a 30 años con una tasa del 6,50 %, apenas el 14 % del primer recibo reduce el capital pendiente y el 86 % restante se consume en intereses."
-  - question: "¿Es mejor firmar una hipoteca a 15 años o contratar una a 30 años y hacer amortizaciones anticipadas?"
-    answer: "Depende de tu estabilidad de ingresos. La hipoteca a 15 años garantiza contractualmente una tasa de interés inferior y fuerza la disciplina de ahorro, maximizando el beneficio neto. Sin embargo, una hipoteca a 30 años sin comisión por amortización anticipada ofrece flexibilidad para pagar como si fuera de 15 años en meses de bonanza y volver a la cuota mínima si surge una caída imprevista de ingresos."
-  - question: "¿Qué nivel de ingresos necesito para que el banco apruebe la cuota de una hipoteca a 15 años?"
-    answer: "Al concentrar la devolución del capital en 180 meses, la cuota mensual suele ser entre un 30 % y un 40 % superior a la de un préstamo de 30 años. Los departamentos de riesgos exigen que la suma de la cuota hipotecaria total (incluyendo impuestos y seguros) no supere entre el 28 % y el 35 % de tus ingresos brutos mensuales demostrables."
-  - question: "¿Cuándo compensa refinanciar una hipoteca actual de 30 años para pasarla a un plazo de 15 años?"
-    answer: "Resulta altamente rentable cuando llevas entre 5 y 10 años pagando tu hipoteca original, tus ingresos familiares han crecido y puedes conseguir una reducción de al menos 0,75 a 1,00 punto porcentual en la tasa nominal sin incrementar de forma desproporcionada tu esfuerzo mensual."
+  - question: "¿Por qué los bancos ofrecen un tipo de interés más bajo en las hipotecas a 15 años que a 30 años?"
+    answer: "Al reducir a la mitad el horizonte temporal (180 frente a 360 cuotas), el banco asume menor riesgo de inflación y recupera su capital dos veces más rápido. Por ello, el diferencial a favor del plazo de 15 años suele situarse entre 0,50 % y 0,85 % por debajo del tipo fijo a 30 años."
+  - question: "¿Cuánto más alta es la cuota mensual de una hipoteca a 15 años frente a una de 30 años?"
+    answer: "Aunque el tipo de interés sea 0,75 puntos menor, la cuota de capital e intereses suele ser entre un 30 % y un 35 % más elevada. En un préstamo de 320.000 $, 15 años al 5,75 % exigen 2.657,31 $/mes frente a 2.022,62 $/mes a 30 años al 6,50 % (+634,69 $/mes)."
+  - question: "¿Qué porcentaje de la primera cuota amortiza capital real en una hipoteca a 15 años?"
+    answer: "A 15 años al 5,75 %, el 42,3 % de la primera cuota (1.123,98 $ sobre 2.657,31 $) reduce directamente la deuda principal. En un préstamo europeo al 3,45 %, el capital del primer mes alcanza casi el 59,6 % (1.359,77 € de 2.279,77 €), frente a solo el 14,3 % en una hipoteca estadounidense de 30 años al 6,50 %."
+  - question: "¿Es mejor firmar a 15 años o contratar 30 años y amortizar anticipadamente como si fuera de 15?"
+    answer: "Amortizar anticipadamente una hipoteca a 30 años ofrece un colchón de seguridad si caen tus ingresos, pero implica una prima de flexibilidad medible: en 320.000 $ al 6,50 % frente al 5,75 %, igualar el plazo de 15 años cuesta 130,23 $ extra al mes y 23.441,63 $ más en intereses totales."
+  - question: "¿Cuánto capital se amortiza realmente tras 5 y 10 años en una hipoteca fija a 15 años?"
+    answer: "En un capital de 320.000 $ al 5,75 %, al completar el Año 5 (mes 60) habrás amortizado exactamente 77.918,27 $ (24,35 % de la deuda, saldo 242.081,73 $) y al Año 10 exactamente 181.719,09 $ (56,79 %, saldo 138.280,91 $). El 50 % del principal se alcanza en el mes 109."
+  - question: "¿Cuándo se elimina automáticamente el seguro PMI en una hipoteca a 15 años con 10 % de entrada?"
+    answer: "Gracias a la rápida reducción del principal, el PMI dura menos de la mitad que en un préstamo a 30 años. En una vivienda de 400.000 $ con 10 % de entrada (360.000 $ al 5,85 % y PMI del 0,65 %), la cuota de PMI es de 195,00 $/mes y se cancela automáticamente en el mes 30 al bajar al 80 % LTV (5.850 $ en total)."
+  - question: "¿Cuándo compensa refinanciar una hipoteca vigente de 30 años hacia una fija a 15 años?"
+    answer: "Refinanciar un saldo pendiente de 280.000 $ con 24 años restantes al 6,75 % hacia 15 años al 5,75 % (con 4.500 $ de gastos) aumenta la cuota en 359,35 $/mes, elimina 9 años de deuda, recupera los costes en ahorro de intereses en el mes 18 y genera 143.123,42 $ de ahorro neto."
+  - question: "¿Qué ratio de endeudamiento (DTI) e ingresos exige el banco para aprobar una hipoteca a 15 años?"
+    answer: "Los departamentos de riesgos aplican la regla 28/36/43 % (máximo 28 % en vivienda y 36 %–43 % en deudas totales sobre ingresos brutos). Para una cuota PITI de 3.157,31 $ más 500 $ de otras deudas, el umbral ideal del 36 % requiere unos ingresos brutos anuales de 121.910 $; frente a 30 años, el capital máximo financiable se reduce cerca de un 23,9 %."
 ---
 
-## Ventajas Financieras de Financiarse a 15 Años: Amortización Acelerada y Menor Tasa
+## Por Qué Acortar la Hipoteca a 15 Años Recorta Más del 61 % de los Intereses
 
-Optar por una **hipoteca de tasa fija a 15 años** es una de las decisiones patrimoniales más eficaces para construir capital inmobiliario neto (*equity*) a gran velocidad y recortar más del 60 % del coste financiero total de una vivienda. Cuando un comprador reduce el plazo de amortización de los 360 meses tradicionales a **180 pagos mensuales**, activa dos motores de ahorro: el capital devenga intereses durante la mitad de tiempo y los bancos premian el menor riesgo temporal concediendo un tipo de interés nominal (TIN) sensiblemente más bajo.
+Elegir una **hipoteca fija a 15 años** comprime el coste financiero desde dos frentes a la vez. Primero, reducir la amortización de **360 a 180 cuotas mensuales** impide que los intereses se capitalicen durante décadas. Segundo, los bancos bonifican el menor riesgo de duración con un tipo nominal entre **0,50 % y 0,85 % más bajo** que el de una hipoteca equivalente a 30 años.
 
-El contrapunto reside en la exigencia de flujo de caja mensual. Al comprimir el reembolso del principal en quince años, la cuota periódica sube de forma notable, por lo que resulta indispensable calcular tanto la partida bancaria como los gastos fijos asociados a la propiedad —impuestos inmobiliarios anuales, seguro del hogar y cuotas de comunidad— antes de comprometer la liquidez familiar.
+La combinación de ambos efectos recorta más del **61 % de los intereses totales** y multiplica casi por cuatro la creación de patrimonio inmobiliario neto durante los primeros cinco años. A cambio, exige una cuota mensual obligatoria más alta. Utiliza nuestra calculadora interactiva de 3 modos arriba para simular **cuota PITI + cancelación automática de PMI**, comparar **15 vs. 30 años vs. estrategia híbrida** y analizar **refinanciación y ratio DTI 28/36/43 %**.
 
----
+## Fórmula del Sistema de Amortización Francés a 15 Años
 
-## Formulación Matemática de la Cuota Fija y Velocidad de Amortización del Capital
+La cuota mensual constante de capital e intereses (`M`) sobre un plazo exacto de `180` meses se calcula con la fórmula actuaria estándar:
 
-El importe del recibo mensual en una hipoteca fija a 15 años se rige por el sistema de amortización francés de cuotas constantes. En cada periodo mensual $k$ (desde el mes $1$ hasta el mes $180$), la cuota total se obtiene mediante la siguiente expresión:
+$$M = P \cdot \frac{r(1 + r)^{180}}{(1 + r)^{180} - 1}$$
 
-$$M_{\text{total}} = P \cdot \frac{r(1 + r)^{180}}{(1 + r)^{180} - 1} + \frac{T_{\text{anual}}}{12} + \frac{S_{\text{anual}}}{12} + C_{\text{comunidad}}$$
+- **P (Capital financiado):** Precio de la vivienda menos la entrada inicial. Aportar al menos un `20%` evita el seguro hipotecario privado (PMI); si la financiación supera el `80%` LTV, el motor aplica el PMI automáticamente y lo cancela el mes exacto en que el saldo vivo alcanza el `80%` del valor inicial.
+- **r (Tipo mensual efectivo):** Tipo de interés nominal anual dividido entre `12` (`5,75% / 12 = 0,00479167` en el escenario USD; `3,45% / 12 = 0,002875` en el escenario UE).
+- **Cuota total (PITI):** Suma la doceava parte del IBI o impuesto predial anual, el seguro del hogar, los gastos de comunidad (HOA) y cualquier amortización anticipada mensual o quincenal (`+1/12` de cuota).
 
-Dentro de cada cuota bancaria, la distribución exacta entre intereses devengados ($I_k$) y amortización real de deuda ($A_k$) evoluciona según el saldo vivo del mes anterior ($B_{k-1}$):
+## Comparativa Exacta: 15 Años vs. 30 Años vs. 30 Años Amortizada en 15
 
-$$I_k = B_{k-1} \cdot r \qquad \text{y} \qquad A_k = M_{\text{capital+intereses}} - I_k$$
+Comparemos un préstamo verificado de **`$320.000`** (vivienda de `$400.000` con `20%` de entrada, más `$400/mes` de impuestos y `$100/mes` de seguro) bajo tres estrategias: fija a 15 años (`5,75%`), fija a 30 años (`6,50%`) y el modelo **híbrido** (firmar a 30 años al `6,50%` pero aportar capital extra voluntario cada mes para liquidarla exactamente en `180` meses):
 
-Definición de los parámetros del modelo:
-* **$P$ (Capital financiado)**: Resultado de restar el **pago inicial** aportado al **precio de la vivienda**.
-* **$r$ (Tasa mensual efectiva)**: La **tasa de interés anual** dividida entre 12 periodos ($r = \text{TIN} / 12$).
-* **$n = 180$ meses**: Equivalente a un **plazo del préstamo** de 15 años.
-* **$T_{\text{anual}}$, $S_{\text{anual}}$ y $C_{\text{comunidad}}$**: El **impuesto anual sobre la propiedad**, el **seguro anual del hogar** y las **cuotas mensuales de comunidad (HOA)**.
-
----
-
-## Caso Práctico Detallado: Vivienda de 400.000 $ / € con 20 % de Entrada al 5,75 %
-
-Analicemos paso a paso la compra de una residencia con relación préstamo-valor (LTV) del 80 %, exenta de seguro hipotecario privado:
-* **Precio de la vivienda**: 400.000 $ (o €)
-* **Pago inicial (20 %)**: 80.000 $ $\implies$ **Capital principal ($P$)**: 320.000 $
-* **Plazo del préstamo**: 15 años ($n = 180$ meses)
-* **Tasa de interés anual**: 5,75 % ($r = 0,0575 / 12 \approx 0,00479167$)
-* **Impuesto anual sobre la propiedad**: 4.800 $ (400,00 $ al mes)
-* **Seguro anual del hogar**: 1.200 $ (100,00 $ al mes)
-* **Cuotas mensuales de HOA / comunidad**: 0 $
-
-### 1. Determinación de la cuota mensual de capital e intereses
-Calculamos primero el factor de capitalización compuesto a 180 meses:
-
-$$(1 + 0,00479167)^{180} \approx 2,364213$$
-
-Sustituimos en la ecuación de amortización:
-
-$$M_{\text{capital+intereses}} = 320.000 \cdot \frac{0,00479167 \times 2,364213}{2,364213 - 1} = 320.000 \cdot 0,00830410 = 2.657,31\text{ \$/mes}$$
-
-### 2. Desglose del primer mes y pago total con impuestos y seguro
-En el **mes 1**, el interés sobre los 320.000 $ iniciales asciende a $320.000 \times 0,00479167 = 1.533,33\text{ \$}$. Por tanto, desde el primer recibo amortizas **$1.123,98\text{ \$}$ de capital puro** (el 42,3 % de la cuota bancaria). Al sumar los $400,00\text{ \$}$ de impuestos prediales y los $100,00\text{ \$}$ del seguro de vivienda, el desembolso total queda en **$3.157,31\text{ \$}$ al mes**.
-
----
-
-## Comparativa Directa: Hipoteca a 15 Años frente a Hipoteca a 30 Años
-
-Comparemos este préstamo de **320.000 $** frente a dos escenarios a 30 años (uno manteniendo la misma tasa del 5,75 % y otro aplicando la tasa habitual de mercado a 30 años del 6,50 %, que refleja el diferencial bancario de +75 puntos básicos):
-
-| Indicador Financiero | Hipoteca a 15 Años (al 5,75 %) | Hipoteca a 30 Años (igual tasa: 5,75 %) | Hipoteca a 30 Años (tasa mercado: 6,50 %) |
+| Indicador (`$320.000` Financiados) | Fija 15 Años (5,75 %) | Fija 30 Años (6,50 %) | 30 Años (6,50 %) Pagada en 15 |
 | :--- | :--- | :--- | :--- |
-| **Capital Principal Financiado** | 320.000,00 $ | 320.000,00 $ | 320.000,00 $ |
-| **Cuota Mensual (Capital + Intereses)** | **2.657,31 $** | 1.867,43 $ | 2.022,62 $ |
-| **Cuota Total con Impuestos y Seguro** | **3.157,31 $** | 2.367,43 $ | 2.522,62 $ |
-| **Capital Amortizado en el Año 5 (Mes 60)** | **83.145,20 $ (26,0 %)** | 24.716,40 $ (7,7 %) | 21.188,90 $ (6,6 %) |
-| **Total de Intereses Pagados al Vencimiento** | **158.315,80 $** | 352.275,88 $ | 408.142,36 $ |
-| **Ahorro Neto en Intereses con 15 Años** | *Referencia base* | **+193.960,08 $ ahorrados** | **+249.826,56 $ ahorrados** |
+| **Cuota Mensual Obligatoria (C+I)** | **`$2.657,31`** | `$2.022,62` | `$2.022,62` (`+$764,93` extra) |
+| **Desembolso Mensual Total (PITI)** | **`$3.157,31`** | **`$2.522,62`** | **`$3.287,54`** |
+| **Capital Amortizado Mes 1** | **`$1.123,98` (42,3 %)** | `$289,28` (14,3 %) | `$1.054,21` (37,8 %) |
+| **Capital Amortizado Año 5 (Mes 60)** | **`$77.918,27` (24,4 %)** | `$20.444,87` (6,4 %) | `$74.505,22` (23,3 %) |
+| **Capital Amortizado Año 10 (Mes 120)** | **`$181.719,09` (56,8 %)** | `$48.716,40` (15,2 %) | `$177.532,33` (55,5 %) |
+| **Intereses Totales al Vencimiento** | **`$158.316,21`** | `$408.142,36` | `$181.757,84` |
+| **Ahorro en Intereses vs. 30 Años** | **`$249.826,15` (61,2 %)** | Referencia | **`$226.384,52` (55,5 %)** |
 
-Asumir un esfuerzo adicional de **634,69 $ al mes** respecto al préstamo estándar a 30 años al 6,50 % permite cancelar la hipoteca quince años antes y **ahorrar casi 250.000 $ en intereses bancarios**. Además, al cumplir el quinto año ya habrás devuelto más de una cuarta parte de la deuda total, frente al 6,6 % en la modalidad de treinta años.
+*(En el escenario hipotecario europeo de **320.000 €** al **3,45 % a 15 años** frente al **4,05 % a 30 años**, la cuota base pasa de **1.536,97 €** a **2.279,77 €** —`+742,81 €/mes`—, pero los intereses totales caen de **233.308,31 €** a solo **90.359,50 €**, ahorrando **142.948,81 €** o un **61,3 %**; la prima de flexibilidad del modelo híbrido es de **95,25 €/mes** o **17.145,42 €**).*
 
----
+### Claves Prácticas de Liquidez, Refinanciación y DTI
 
-## Criterios de Decisión y Errores de Liquidez que Conviene Evitar
+- **Prima de Flexibilidad Medible:** La hipoteca de 15 años ahorra **`$249.826,15`** frente a la de 30 años por un esfuerzo mensual de `$634,69`. Si optas por firmar a 30 años y amortizar al ritmo de 15, mantener el derecho a volver a la cuota mínima cuesta exactamente **`$130,23/mes`** (`$23.441,63` en intereses extra).
+- **Pago Quincenal Acelerado y PMI:** Activar el modo quincenal (`+$221,44/mes`) liquida el préstamo en **160 meses** (`20` meses antes) y ahorra **`$20.235,12`** adicionales. Con solo `10%` de entrada (`$360.000` al `5,85%`), el PMI (`$195,00/mes`) desaparece automáticamente en el **Mes #30**.
+- **Refinanciación y Límite DTI:** Pasar un saldo vivo de `$280.000` (24 años al `6,75%`) a 15 años al `5,75%` con `$4.500` de costes ahorra **`$143.123,42` netos** con punto de equilibrio de intereses en el **Mes #18**. Comprueba en la pestaña DTI que tu cuota total más otras deudas no supere el `36%` ideal (`43%` máximo) sin vaciar tu fondo de emergencia de 6 meses.
 
-* **No agotar el fondo de emergencia**: Comprometerse a pagar 3.157 $ mensuales exige conservar una reserva líquida equivalente a entre 6 y 9 meses de gastos fijos tras el cierre.
-* **Evaluar el coste de oportunidad**: Amortizar deuda hipotecaria al 5,75 % equivale a obtener una **rentabilidad garantizada y libre de impuestos del 5,75 % anual compuesto**.
-* **Alternativa flexible para ingresos variables**: Quienes perciben ingresos variables pueden contratar una hipoteca a 30 años sin comisión por amortización anticipada e inyectar pagos extra mensuales equivalentes al ritmo de 15 años sin atarse por contrato a la cuota más alta.
+## Calculadoras Hipotecarias y Financieras Relacionadas
+
+- **Hipotecas y Plazos:** [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas), [Hipoteca a 30 Años](/es/calculadoras/calculadora-de-hipoteca-a-30-anos), [Amortización de Hipoteca](/es/calculadoras/calculadora-amortizacion-hipoteca), [Pago Anticipado de Hipoteca](/es/calculadoras/calculadora-pago-hipoteca), [Refinanciamiento Hipotecario](/es/calculadoras/calculadora-de-refinanciamiento-hipotecario), [Pago Inicial](/es/calculadoras/calculadora-pago-inicial), [Hipotecas VA](/es/calculadoras/calculadora-de-hipotecas-va) e [Hipoteca Canadiense](/es/calculadoras/calculadora-de-hipotecas-canadiense).
+- **Vivienda e Inversión Inmobiliaria:** [Calculadora HELOC](/es/calculadoras/calculadora-heloc), [Alquilar vs. Comprar](/es/calculadoras/calculadora-alquilar-vs-comprar), [Calculadora de Alquiler](/es/calculadoras/calculadora-de-alquiler), [Bienes Raíces](/es/calculadoras/calculadora-bienes-raices) y [Cap Rate](/es/calculadoras/calculadora-de-cap-rate).
+- **Préstamos, Tasas, Presupuesto e Impuestos:** [Amortización](/es/calculadoras/calculadora-de-amortizacion), [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos), [Calculadora de Pagos](/es/calculadoras/calculadora-de-pagos), [Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes), [Calculadora TAE](/es/calculadoras/calculadora-tae), [Presupuesto](/es/calculadoras/calculadora-presupuesto), [Impuesto sobre la Renta](/es/calculadoras/calculadora-de-impuestos), [Inflación](/es/calculadoras/calculadora-de-inflacion) e [Inversiones](/es/calculadoras/calculadora-de-inversiones).
