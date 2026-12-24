@@ -262,14 +262,49 @@ const baseCalculators: CalculatorDef[] = [
     },
     title: "Real Estate Calculator",
     category: "Financial",
-    description: "Calculate mortgage, cap rate, ROI, and total returns for real estate investments.",
+    description: "Underwrite rental properties with NOI, Cap Rate, true Cash-on-Cash Return (incl. closing costs & rehab), DSCR 1.25x, 1% Rule, 10-year IRR, and leveraged vs. index fund comparison.",
     meta: {
-      title: "Real Estate Calculator | Calculate Cap Rate & ROI",
-      description: "Free online real estate calculator to evaluate investment properties, cash on cash return, cap rate, and mortgage payments.",
-      keywords: "real estate calculator, cap rate calculator, roi calculator real estate, cash on cash return, mortgage calculator",
-      lastUpdated: "2025-03-01"
+      title: "Real Estate Calculator 2026 — Cash Flow & IRR",
+      description: "Free 2026 real estate investment calculator: NOI, Cap Rate, Cash-on-Cash, DSCR 1.25x, 1% Rule, closing costs, 10-year appreciation & exit IRR.",
+      keywords: "real estate calculator 2026, rental property calculator, cap rate calculator, cash on cash return, real estate irr calculator, dscr 1 percent rule",
+      lastUpdated: "2026-12-24"
     },
-    fields: [],
+    translations: {
+      es: {
+        title: "Calculadora de Bienes Raíces",
+        description: "Analiza pisos e inmuebles en alquiler con NOI, Cap Rate, Cash-on-Cash real (con ITP y reforma), DSCR 1,25x, regla del 1%, TIR a 10 años y comparativa con bolsa.",
+        meta: {
+          title: "Calculadora Inmobiliaria 2026 — ROI y Cash Flow",
+          description: "Calcula flujo de caja, Cap Rate, Cash-on-Cash real con gastos ITP/notaría, DSCR, TIR a 10 años y compara apalancamiento frente a fondos indexados.",
+          keywords: "calculadora bienes raices 2026, calculadora inversion inmobiliaria, rentabilidad alquiler, cap rate, cash on cash, tir inmobiliaria"
+        }
+      },
+      fr: {
+        title: "Calculatrice Immobilier",
+        description: "Évaluez vos investissements locatifs : cash flow net, taux de capitalisation, rendement Cash-on-Cash (avec frais de notaire & travaux), DSCR et TRI sur 10 ans.",
+        meta: {
+          title: "Calculatrice Immobilier 2026 — Cash Flow & TRI",
+          description: "Simulez votre investissement locatif 2026 : cash flow mensuel, NOI, Cap Rate, Cash-on-Cash frais de notaire inclus, DSCR, TRI à 10 ans et effet de levier.",
+          keywords: "calculatrice immobilier 2026, rentabilite locative, cash flow immobilier, tri immobilier, frais de notaire, effet de levier"
+        }
+      },
+      de: {
+        title: "Immobilienrechner",
+        description: "Prüfen Sie Kapitalanlagen mit Kaufnebenkosten, NOI, Cap Rate, Eigenkapitalrendite (Cash-on-Cash), DSCR 1,25x, 10-Jahres-IRR und ETF-Vergleich.",
+        meta: {
+          title: "Immobilienrechner 2026 – Rendite & Cashflow",
+          description: "Immobilien-Renditerechner 2026: Cashflow, Kaufnebenkosten, Cap Rate, Eigenkapitalrendite, DSCR, 10-Jahres-IRR & Hebelwirkung vs. ETF-Anlage.",
+          keywords: "immobilienrechner 2026, renditerechner immobilien, cashflow immobilien, eigenkapitalrendite, kaufnebenkosten, irr immobilien"
+        }
+      }
+    },
+    fields: [
+      { id: "purchasePrice", label: "Purchase Price", type: "currency", defaultValue: 400000, min: 0, step: 5000 },
+      { id: "downPaymentPercent", label: "Down Payment (%)", type: "percent", defaultValue: 25, min: 0, max: 100, step: 1 },
+      { id: "closingCostsPct", label: "Closing Costs (%)", type: "percent", defaultValue: 3, min: 0, max: 25, step: 0.5 },
+      { id: "interestRate", label: "Interest Rate (%)", type: "percent", defaultValue: 6.5, min: 0, max: 20, step: 0.1 },
+      { id: "grossMonthlyRent", label: "Gross Monthly Rent", type: "currency", defaultValue: 3800, min: 0, step: 50 }
+    ],
     logicModule: "financial"
   },
   {
