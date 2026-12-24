@@ -3107,30 +3107,50 @@ Education costs generally rise faster than standard economic inflation. If a stu
     },
     title: "Mutual Fund Calculator",
     category: "Financial",
-    description: "Calculate the future value of your mutual fund investments with SIP (Systematic Investment Plan) or Lumpsum options.",
+    description: "Calculate combined Lump Sum + SIP mutual fund returns, expense ratio (TER) & front-end load fee drag, Active vs. Index ETF alpha gap, real inflation-adjusted value, and target-corpus SIP.",
     meta: {
-      title: "Mutual Fund Calculator | SIP & Lumpsum Returns Matrix",
-      description: "Free Mutual Fund Calculator. Estimate your investment returns over time with regular SIP contributions or a one-time Lumpsum investment to achieve your financial goals.",
-      keywords: "mutual fund calculator, SIP calculator, lumpsum calculator, investment returns, compounding returns, systematic investment plan",
-      lastUpdated: "2025-06-01"
+      title: "Mutual Fund Calculator 2026 — SIP & Expense Ratio",
+      description: "Free 2026 mutual fund & SIP calculator: model Lump Sum + monthly SIP, expense ratio (TER) & load fee drag, active vs index ETF comparison, real value & goal SIP.",
+      keywords: "mutual fund calculator 2026, sip calculator, expense ratio calculator, active vs index fund, ter fee drag, lumpsum mutual fund",
+      lastUpdated: "2026-12-24"
     },
-    fields: [],
-    logicModule: "financial",
-    seoContent: `
-## How Mutual Funds Work
-
-Mutual funds pool money from many investors to purchase a diversified portfolio of stocks, bonds, or other securities. For international investors, this provides an easy way to achieve diversification without managing individual assets.
-
-### SIP (Systematic Investment Plan) vs Lumpsum
-
-When investing in mutual funds, you generally have two main approaches:
-*   **SIP (Systematic Investment Plan):** You invest a fixed amount regularly (e.g., monthly). This leverages "rupee/dollar-cost averaging" because you buy more units when prices are low and fewer when prices are high, smoothing out market volatility over time.
-*   **Lumpsum:** You invest a large amount of money all at once. This strategy aims to maximize the time your money is in the market to benefit from long-term compound growth.
-
-### The Power of Compounding
-
-The secret ingredient of mutual fund investing is compound interest—earning interest on your interest. The longer you stay invested, the more pronounced the compounding effect becomes. Use this mutual fund calculator to simulate how different expected rates of return and investment timeframes can snowball your wealth into a substantial corpus for retirement, buying a house, or other financial goals.
-    `
+    translations: {
+      es: {
+        title: "Calculadora de Fondos Mutuos",
+        description: "Calcula aportaciones iniciales y SIP mensuales, impacto del ratio de gastos (TER) y comisión de suscripción, comparativa activo vs. indexado y objetivo de patrimonio.",
+        meta: {
+          title: "Calculadora de Fondos Mutuos 2026 — SIP y Gastos",
+          description: "Simula fondos mutuos e indexados en 2026: capital inicial + aportación mensual, drenaje de comisiones TER, activo vs. indexado, valor real y cuota objetivo.",
+          keywords: "calculadora fondos mutuos 2026, fondos indexados, ratio de gastos ter, aportacion mensual sip, comisiones fondos inversion"
+        }
+      },
+      fr: {
+        title: "Calculateur de Fonds Communs de Placement",
+        description: "Simulez vos placements en OPCVM, FCP ou ETF (versement initial + programmé DCA), l'impact des frais de gestion (TER) et d'entrée, et le capital cible.",
+        meta: {
+          title: "Calculateur Fonds Communs 2026 — OPCVM & TER",
+          description: "Calculateur OPCVM, FCP et ETF 2026 : versement unique + programmé DCA, érosion des frais TER & d'entrée, fonds actif vs ETF indiciel et épargne cible.",
+          keywords: "calculateur fonds communs 2026, simulateur opcvm fcp etf, frais de gestion ter, versements programmes dca, rendement fonds"
+        }
+      },
+      de: {
+        title: "Investmentfonds-Rechner",
+        description: "Berechnen Sie Fondssparplan (SIP) + Einmalanlage mit Ausgabeaufschlag (Agio), laufender TER, 30% Teilfreistellung, Aktiv-vs.-ETF-Kostenvergleich und Sparziel.",
+        meta: {
+          title: "Investmentfonds-Rechner 2026 – Sparplan & TER",
+          description: "Investmentfonds-Rechner 2026: Fondssparplan & Einmalanlage, Agio + TER-Kostenverlust, Aktivfonds vs. Welt-ETF, 30% Teilfreistellung & Ziel-Sparrate.",
+          keywords: "investmentfonds rechner 2026, fondssparplan rechner, ausgabeaufschlag ter, aktivfonds vs etf, teilfreistellung 30 prozent"
+        }
+      }
+    },
+    fields: [
+      { id: "initialInvestment", label: "Initial Lump Sum", type: "currency", defaultValue: 10000, min: 0, step: 1000 },
+      { id: "monthlySip", label: "Monthly SIP", type: "currency", defaultValue: 500, min: 0, step: 50 },
+      { id: "grossAnnualReturnPct", label: "Expected Annual Return (%)", type: "percent", defaultValue: 8.5, min: -15, max: 35, step: 0.25 },
+      { id: "expenseRatioPct", label: "Expense Ratio / TER (%)", type: "percent", defaultValue: 0.05, min: 0, max: 10, step: 0.05 },
+      { id: "years", label: "Investment Horizon (Years)", type: "number", defaultValue: 25, min: 1, max: 50, step: 1 }
+    ],
+    logicModule: "financial"
   },
   {
     slug: "vat-calculator",

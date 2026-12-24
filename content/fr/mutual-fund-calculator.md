@@ -1,82 +1,65 @@
 ---
 title: "Calculateur de Fonds Communs de Placement"
-metaTitle: "Calculateur de Fonds Communs de Placement (OPCVM / FCP)"
-description: "Simulez le rendement de vos investissements en fonds communs (OPCVM, SICAV, FCP, ETF) en versement unique ou programmé après déduction des frais."
-metaDescription: "Calculez la valeur future de vos placements en OPCVM, FCP ou ETF : comparez versement unique et versements programmés (DCA) et mesurez l'impact des frais."
-metaKeywords: "calculateur fonds communs de placement, simulateur OPCVM, rendement SICAV FCP, versements programmes DCA, impact frais de gestion fonds, calcul plus-value fonds"
+metaTitle: "Calculateur Fonds Communs 2026 — OPCVM & TER"
+description: "Simulez vos placements en OPCVM, FCP ou ETF (versement initial + programmé DCA), l'impact des frais de gestion (TER) et d'entrée, et le capital cible."
+metaDescription: "Calculateur OPCVM, FCP et ETF 2026 : versement unique + programmé DCA, érosion des frais TER & d'entrée, fonds actif vs ETF indiciel et épargne cible."
+metaKeywords: "calculateur fonds communs 2026, simulateur opcvm fcp etf, frais de gestion ter, versements programmes dca, rendement fonds"
 faqs:
   - question: "Quelle est la différence entre un FCP, une SICAV et un ETF ?"
-    answer: "Un Fonds Commun de Placement (FCP) et une Société d'Investissement à Capital Variable (SICAV) sont les deux formes juridiques d'OPCVM en Europe : l'investisseur en SICAV est actionnaire tandis que le porteur de FCP est copropriétaire d'actifs. Un ETF (fonds indiciel coté) est un OPCVM coté en continu en Bourse qui réplique passivement un indice (comme le CAC 40, le MSCI World ou le S&P 500) avec des frais de gestion cinq à dix fois inférieurs à ceux d'un fonds actif."
-  - question: "Comment les frais courants d'un fonds commun sont-ils prélevés sur mon épargne ?"
-    answer: "Les frais de gestion annuels (ou ratio des frais de gestion — RFG au Canada) ne font pas l'objet d'un prélèvement visible sur votre compte espèces : ils sont déduits quotidiennement, au prorata temporis (1/365e par jour), directement de la valeur liquidative (VL) de la part du fonds. La performance affichée par la valeur liquidative est donc toujours nette des frais internes du fonds."
-  - question: "Faut-il privilégier un versement unique (Lump Sum) ou des versements programmés (DCA) ?"
-    answer: "Statistiquement, sur des marchés haussiers à long terme, investir une somme disponible en une seule fois (versement unique) surperforme l'étalement dans deux tiers des cas car le capital travaille immédiatement à 100 %. En revanche, les versements programmés mensuels (Dollar-Cost Averaging) lissent le prix de revient unitaire de vos parts, éliminent le risque d'investir au plus haut la veille d'un krach et s'adaptent parfaitement à l'épargne salariale mensuelle."
-  - question: "Pourquoi choisir des parts de capitalisation (Part C) plutôt que de distribution (Part D) ?"
-    answer: "Un fonds à part de capitalisation (C) réinvestit automatiquement et intégralement les dividendes ou coupons perçus à l'intérieur même du portefeuille, sans passer par votre compte espèces. Sur un compte-titres ordinaire, cela évite de déclencher une imposition annuelle (comme la flat tax de 30 % en France) sur les revenus distribués et maximise l'effet boule de neige des intérêts composés."
-  - question: "Les frais de gestion de mon assurance-vie s'ajoutent-ils à ceux de l'OPCVM ?"
-    answer: "Oui. Lorsque vous logez un OPCVM ou un ETF en unités de compte au sein d'un contrat d'assurance-vie ou d'un PER, vous supportez deux couches de frais annuels : les frais internes du fonds (prélevés sur la valeur liquidative, par exemple 1,60 %) ET les frais de gestion de l'enveloppe d'assurance (prélevés par diminution du nombre de parts détenues, souvent entre 0,50 % et 0,90 % par an)."
+    answer: "Un FCP et une SICAV sont les deux structures d'OPCVM traditionnels. Un ETF (fonds indiciel coté) est un fonds négocié en continu en Bourse qui réplique passivement un indice (MSCI World, S&P 500, CAC 40) avec des frais annuels (0,10 %–0,25 %) cinq à dix fois inférieurs à ceux d'un fonds actif bancaire."
+  - question: "Combien coûtent réellement 2 % de frais de gestion et 2 % de frais d'entrée sur 20 ans ?"
+    answer: "Avec 20 000 € de capital initial plus 300 €/mois pendant 20 ans (92 000 € versés) à 8,0 % brut, un ETF à 0,20 % sans frais d'entrée atteint 268 196 €, contre seulement 201 399 € pour un OPCVM à 2 % de TER et 2 % d'entrée : une perte nette de 66 796 € (24,9 % du capital final)."
+  - question: "Quelle surperformance (alpha) un fonds actif doit-il délivrer pour égaler un ETF ?"
+    answer: "Dans cet exemple sur 20 ans, le fonds actif à 2 % de frais courants + 2 % de droits d'entrée doit battre le marché de +1,93 % brut chaque année sans exception juste pour égaler l'ETF à 0,20 %."
+  - question: "Comment les frais courants (TER) sont-ils prélevés sur mon portefeuille ?"
+    answer: "Les frais de gestion annuels ne sont pas débités sur votre compte courant : ils sont déduits quotidiennement (1/365e par jour) directement de la valeur liquidative du fonds. En assurance-vie, les frais d'enveloppe (0,50 %–0,90 %) s'additionnent à ceux du fonds."
+  - question: "Vaut-il mieux investir en versement unique (Lump Sum) ou en versements programmés (DCA) ?"
+    answer: "Statistiquement, investir une somme disponible immédiatement surperforme l'étalement dans deux tiers des cas sur les marchés haussiers. En pratique, le DCA mensuel lisse le prix de revient et correspond naturellement à l'épargne salariale : notre outil combine les deux."
+  - question: "Combien verser par mois pour constituer 500 000 € en 20 ans ?"
+    answer: "Avec 20 000 € de départ à 8,0 % brut et 0,20 % de frais, atteindre 500 000 € nominaux en 20 ans exige 700,82 €/mois (ou 105 600 € investis aujourd'hui). Pour préserver 500 000 € en pouvoir d'achat réel à 2,5 % d'inflation, comptez 1 252,94 €/mois."
+  - question: "Pourquoi privilégier les parts de capitalisation (Part C) plutôt que de distribution ?"
+    answer: "Les parts capitalisantes réinvestissent automatiquement 100 % des dividendes sans déclencher chaque année la flat tax (30 % PFU en France sur compte-titres), maximisant l'effet boule de neige des intérêts composés."
+  - question: "Comment la fiscalité française (PFU 30 % vs PEA) modifie-t-elle le capital net ?"
+    answer: "Sur un compte-titres ordinaire, les plus-values subissent le PFU de 30 % (ramenant 268 196 € à 215 337 € nets sur notre exemple). Au sein d'un PEA de plus de 5 ans, seuls les prélèvements sociaux (17,2 %) s'appliquent."
 ---
 
-## Évaluer la performance nette d'un portefeuille de fonds (OPCVM, SICAV, FCP et ETF)
+## Mesurer la Performance Nette d'un OPCVM, FCP ou ETF Après Frais de Gestion
 
-L'investissement collectif à travers des **Organismes de Placement Collectif en Valeurs Mobilières (OPCVM)** — qu'il s'agisse de Fonds Communs de Placement (FCP), de SICAV en Europe, de fonds communs de placement au Canada ou de fonds indiciels cotés (ETF) — permet d'accéder à un portefeuille diversifié d'actions ou d'obligations avec une mise de départ accessible.
+Placer son épargne sur des **OPCVM, FCP, SICAV ou ETF** permet de diversifier instantanément son patrimoine sur les marchés mondiaux. Pourtant, deux paramètres souvent sous-estimés — les **droits d'entrée** et les **frais courants annuels (`TER`)** — peuvent amputer de **20 % à 30 %** le capital accumulé sur 20 à 25 ans.
 
-Toutefois, la projection réaliste d'un patrimoine investi en fonds ne peut se limiter au rendement brut des marchés financiers. Deux paramètres structurels déterminent la valeur finale réellement perçue par l'épargnant : la **cadence d'alimentation** (versement initial unique combiné ou non à des versements programmés mensuels) et la **structure des frais** (droits d'entrée sur versement et frais de gestion annuels récurrents consignés dans le Document d'Informations Clés — DIC).
+Notre **Studio OPCVM, FCP & ETF 2026** combine **versement initial + DCA mensuel (avec hausse annuelle optionnelle)**, trace visuellement l'**érosion cumulée des frais**, compare **ETF vs OPCVM actif** en chiffrant l'**alpha brut requis pour égaler l'indice**, et calcule la **mensualité cible** pour atteindre votre objectif patrimonial.
 
-## Équations de capitalisation : versement unique, versements programmés et impact des frais
+## Équation de Capitalisation Nette (Versement Initial + DCA)
 
-Pour modéliser la valeur liquidative totale acquise au terme de $N$ années ($n = 12N$ mois), il convient d'abord d'isoler le rendement annuel net de frais courants :
+À partir du taux mensuel net `i = (r_brut - TER) / 12` et du facteur net de droits d'entrée `L` (`1 - f_e` ou `1 / (1 + f_e)` en mode *Agio*) sur `n = 12t` mois :
 
-$$r_{\text{net}} = r_{\text{brut}} - f_g$$
+$$VF_{\text{net}} = L \cdot C_0 (1 + i)^n + L \cdot V_m \cdot \frac{(1 + i)^n - 1}{i} \cdot (1 + i)$$
 
-où $r_{\text{brut}}$ désigne la performance annuelle brute des actifs du fonds et $f_g$ le taux annuel total des frais de gestion (frais internes du fonds majorés, le cas échéant, des frais de tenue d'enveloppe). En présence de frais d'entrée sur versement $f_e$, seule la fraction $(1 - f_e)$ de chaque apport achète effectivement des parts.
+- **Coût Composé des Frais :** Égal à `VF(0 % frais) - VF_net`, il additionne les droits d'entrée directs, les frais annuels prélevés sur la valeur liquidative et l'ensemble des intérêts composés perdus.
+- **Pouvoir d'Achat Réel & Flat Tax :** Affiche en parallèle le capital ajusté de l'inflation (`2,5 %`) et le net après impôt sur les plus-values (`30 %` PFU ou `17,2 %` en PEA).
 
-### 1. Valeur acquise par le versement initial unique ($VF_{\text{unique}}$)
-Pour un capital initial $C_0$ investi dès le premier jour avec capitalisation mensuelle au taux périodique $i_m = \frac{r_{\text{net}}}{12}$ :
+## Étude de Cas Vérifiée 2026 : ETF Indiciel vs OPCVM Bancaire sur 20 Ans
 
-$$VF_{\text{unique}} = C_0 \times (1 - f_e) \times (1 + i_m)^n$$
+Capital initial de **20 000 €** + **300 €/mois** (**92 000 € versés**) sur **20 ans** à **8,00 % brut annuel** (`2,5 %` d'inflation, `30 %` PFU) :
 
-### 2. Valeur acquise par les versements programmés mensuels ($VF_{\text{prog}}$)
-Pour un versement mensuel constant $V_m$ exécuté en début de mois pendant $n$ mois :
+| Indicateur (20 Ans, 92 000 € Versés) | Référence Sans Frais | ETF Indiciel (0,20 % / 0 %) | OPCVM Bancaire (2,00 % / 2 %) |
+| :--- | :---: | :---: | :---: |
+| **Rendement Annuel Net (Après TER)** | 8,00 % | **7,80 %** | 6,00 % |
+| **Droits d'Entrée Directs Prélevés** | 0 € | **0 €** | 1 840 € |
+| **Capital Final (Avant Impôt)** | 276 420 € | **268 196 €** | 201 399 € |
+| **Érosion Totale par les Frais** | 0 € | **8 225 € (3,0 %)** | **75 021 € (27,1 %)** |
+| **Valeur Réelle (Inflation 2,5 %)** | 168 691 € | **163 672 €** | 122 908 € |
+| **Capital Net Après PFU (30 %)** | 221 094 € | **215 337 €** | 168 579 € |
+| **Manque à Gagner face à l'ETF** | — | Référence | **-66 796 € (-24,9 %)** |
 
-$$VF_{\text{prog}} = V_m \times (1 - f_e) \times \frac{(1 + i_m)^n - 1}{i_m} \times (1 + i_m)$$
+### Trois Réflexes pour Protéger Votre Capital
 
-Le patrimoine final total correspond à la somme des deux poches : $VF_{\text{totale}} = VF_{\text{unique}} + VF_{\text{prog}}$.
+1. **L'Exigence d'Alpha (+1,93 %/an) :** L'OPCVM à `2 %` de TER et `2 %` d'entrée doit surperformer le marché de **`+1,93 %` par an pendant 20 ans** rien que pour compenser ses frais — une performance que la grande majorité des fonds actifs n'atteint pas durablement.
+2. **Dimensionnez Votre Objectif (Onglet 3) :** Pour viser **500 000 €** en 20 ans (avec `20 000 €` de départ à `8 %` brut et `0,20 %` TER), il faut épargner **700,82 €/mois** nominaux (**1 252,94 €/mois** en euros constants).
+3. **Attention aux Frais d'Enveloppe :** En assurance-vie, ajoutez les frais annuels du contrat (ex. `0,60 %`) au TER du support dans le champ *Frais Courants* pour obtenir une projection parfaitement réaliste.
 
-## Étude de cas chiffrée : fonds actif chargé en frais contre fonds indiciel (ETF) sur 20 ans
+## Calculatrices Placement, Retraite et Fiscalité Associées
 
-Imaginons un investisseur qui place un capital initial de **$20\,000\text{ €}$** ($C_0$) et programme un achat mensuel automatique de **$300\text{ €}$ par mois** ($V_m$) pendant **20 ans** ($n = 240\text{ mois}$). Le total des sommes versées de sa poche s'élève à $20\,000 + (300 \times 240) = \mathbf{92\,000\text{ €}}$. Le marché actions mondial sous-jacent délivre un rendement brut annuel de **$8{,}00\,\%$** ($r_{\text{brut}}$). Comparons deux supports investis sur ce même marché :
-
-### Option A : Fonds indiciel (ETF) sans frais d'entrée ($f_e = 0\,\%$) et à $0{,}20\,\%$ de frais annuels
-* Rendement annuel net : $r_{\text{net}} = 8{,}00\,\% - 0{,}20\,\% = 7{,}80\,\%$, soit un taux mensuel $i_m = \frac{0{,}078}{12} = 0{,}0065$ ($0{,}65\,\%$).
-* Croissance du capital initial de $20\,000\text{ €}$ :
-  $$VF_{\text{unique}} = 20\,000 \times (1{,}0065)^{240} = 20\,000 \times 4{,}734886 = 94\,697{,}72\text{ €}$$
-* Croissance des 240 mensualités de $300\text{ €}$ :
-  $$VF_{\text{prog}} = 300 \times \frac{4{,}734886 - 1}{0{,}0065} \times 1{,}0065 = 300 \times 578{,}3327 = 173\,499{,}80\text{ €}$$
-* **Capital final acquis (Option A) :** $94\,697{,}72 + 173\,499{,}80 = \mathbf{268\,197{,}52\text{ €}}$ (soit $176\,197{,}52\text{ €}$ de gains nets).
-
-### Option B : OPCVM bancaire classique avec $2{,}00\,\%$ de frais d'entrée et $2{,}00\,\%$ de frais de gestion annuels
-* Rendement annuel net : $r_{\text{net}} = 8{,}00\,\% - 2{,}00\,\% = 6{,}00\,\%$, soit $i_m = \frac{0{,}06}{12} = 0{,}005$ ($0{,}50\,\%$).
-* Après $2\,\%$ de droits d'entrée, le capital initial investi n'est plus que de $19\,600\text{ €}$ et chaque mensualité nette tombe à $294\text{ €}$.
-* Croissance du capital initial : $19\,600 \times (1{,}005)^{240} = 19\,600 \times 3{,}310204 = 64\,880{,}01\text{ €}$.
-* Croissance des mensualités : $294 \times \frac{3{,}310204 - 1}{0{,}005} \times 1{,}005 = 294 \times 464{,}3511 = 136\,519{,}22\text{ €}$.
-* **Capital final acquis (Option B) :** $64\,880{,}01 + 136\,519{,}22 = \mathbf{201\,399{,}23\text{ €}}$.
-
-**Conclusion mathématique :** Une différence apparemment mineure de $1{,}80\,\%$ sur les frais de gestion annuels et de $2\,\%$ à l'entrée ampute le patrimoine final de **$66\,798{,}29\text{ €}$**, soit plus des deux tiers de la totalité des sommes versées par l'épargnant.
-
-## Tableau comparatif : évolution d'un versement programmé de 400 € par mois
-
-Ce tableau indique le capital accumulé (en euros, sans frais d'entrée) pour un investissement programmé de **$400\text{ €}$ par mois** selon la durée de détention et la classe d'actifs du fonds :
-
-| Horizon de placement | Cumul des versements | Fonds Obligataire (3,60 % net/an) | Fonds Équilibré (6,00 % net/an) | Fonds Actions (8,40 % net/an) |
-| :--- | :--- | :--- | :--- | :--- |
-| **10 ans (120 mois)** | 48 000 € | 57 863 € | 65 879 € | 75 343 € |
-| **15 ans (180 mois)** | 72 000 € | 95 525 € | 116 909 € | 144 586 € |
-| **20 ans (240 mois)** | 96 000 € | 140 614 € | 185 740 € | 248 655 € |
-| **25 ans (300 mois)** | 120 000 € | 194 597 € | 278 584 € | 405 153 € |
-
-## Points de vigilance pour sélectionner et loger vos fonds
-
-* **Traquer les commissions de surperformance :** Outre les frais de gestion fixes, certains OPCVM actifs prélèvent une commission de surperformance (souvent $15\,\%$ à $20\,\%$ de la performance excédant leur indice de référence). Vérifiez dans le DIC que le fonds applique une clause de *High-Water Mark*, interdisant de facturer une surperformance tant que les pertes des années précédentes n'ont pas été intégralement effacées.
-* **Optimiser l'enveloppe fiscale de détention :** En France, loger des fonds actions éligibles ou des ETF au sein d'un Plan d'Épargne en Actions (PEA) permet d'être exonéré d'impôt sur le revenu sur les plus-values après 5 ans (seuls les prélèvements sociaux de $17{,}2\,\%$ restent dus), contre une *flat tax* (PFU) de $30\,\%$ sur un compte-titres ordinaire. Au Canada, priorisez systématiquement le CELI et le REER avant tout compte non enregistré.
-* **Éviter la fausse diversification :** Détenir cinq fonds communs commercialisés par la même banque qui investissent tous dans les grandes capitalisations européennes ou américaines ne réduit pas votre risque : comparez l'exposition géographique réelle et les dix premières lignes de chaque fonds avant de souscrire.
+- **Croissance & Rendements :** [Calculatrice Investissement](/fr/calculatrices/calculatrice-investissement), [Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes), [Réinvestissement Dividendes](/fr/calculatrices/calculatrice-de-reinvestissement-des-dividendes), [Calculateur de ROI](/fr/calculatrices/calculateur-de-roi), [Calculateur CAGR](/fr/calculatrices/calculateur-de-cagr), [Calculatrice TRI](/fr/calculatrices/calculatrice-tri), [Valeur Future](/fr/calculatrices/calculateur-valeur-future), [Valeur Actuelle](/fr/calculatrices/calculateur-valeur-actuelle) et [Règle des 72](/fr/calculatrices/calculateur-regle-des-72).
+- **Retraite & Rentes :** [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite), [Calculateur 401(k)](/fr/calculatrices/calculateur-401k), [Calculatrice Roth IRA](/fr/calculatrices/calculatrice-roth-ira), [Calculateur de Rente](/fr/calculatrices/calculateur-rente), [Versement de Rente](/fr/calculatrices/calculateur-de-versement-de-rente) et [Calculateur RMD](/fr/calculatrices/calculateur-rmd).
+- **Obligations, Impôts & Budget :** [Calculateur d'Obligations](/fr/calculatrices/calculateur-d-obligations), [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne), [Épargne Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement), [Calculatrice Inflation](/fr/calculatrices/calculatrice-inflation), [Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu), [Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net) et [Calculateur Budget](/fr/calculatrices/calculateur-budget).

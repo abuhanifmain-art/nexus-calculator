@@ -1,87 +1,65 @@
 ---
 title: "Investmentfonds-Rechner"
-metaTitle: "Investmentfonds-Rechner: Sparplan, Einmalanlage & TER"
-description: "Berechnen Sie das langfristige Wachstum von Fondssparplänen (SIP) und Einmalanlagen inklusive Ausgabeaufschlag, laufender Fondskosten (TER) und Zinseszins."
-metaDescription: "Berechnen Sie Renditen von Fondssparplänen und Einmalanlagen inklusive Ausgabeaufschlag, TER-Kostenvergleich, Zinseszins und DACH-Steuerregeln."
-metaKeywords: "investmentfonds rechner, fondssparplan rechner, einmalanlage fonds berechnen, ausgabeaufschlag ter vergleich, sip rechner deutsch, aktive fonds vs etf rendite"
+metaTitle: "Investmentfonds-Rechner 2026 – Sparplan & TER"
+description: "Berechnen Sie Fondssparplan (SIP) + Einmalanlage mit Ausgabeaufschlag (Agio), laufender TER, 30% Teilfreistellung, Aktiv-vs.-ETF-Kostenvergleich und Sparziel."
+metaDescription: "Investmentfonds-Rechner 2026: Fondssparplan & Einmalanlage, Agio + TER-Kostenverlust, Aktivfonds vs. Welt-ETF, 30% Teilfreistellung & Ziel-Sparrate."
+metaKeywords: "investmentfonds rechner 2026, fondssparplan rechner, ausgabeaufschlag ter, aktivfonds vs etf, teilfreistellung 30 prozent"
 faqs:
+  - question: "Wie wirkt sich ein deutscher Ausgabeaufschlag (Agio) von 5 % rechnerisch aus?"
+    answer: "Nach deutscher Fondspraxis wird das Agio auf den Rücknahmepreis aufgeschlagen: Von 100 € Einzahlung fließen 100 € / 1,05 = 95,24 € ins Fondsvermögen und 4,76 € als Vertriebsgebühr an die Bank. Bei 80.000 € Einzahlung über 25 Jahre fallen allein 3.809,52 € direktes Agio an."
+  - question: "Wie viel Endkapital kostet ein aktiver Bankfonds gegenüber einem günstigen Welt-ETF?"
+    answer: "Bei 5.000 € Startkapital plus 250 €/Monat über 25 Jahre (80.000 € eingezahlt) und 7,50 % Bruttorendite erreicht ein ETF (0,20 % TER, 0 % Agio) 244.543 €, während ein aktiver Fonds (1,75 % TER, 5 % Agio) bei 179.535 € landet – ein Vermögensverlust von 65.009 € (26,6 %)."
+  - question: "Welches jährliche Brutto-Alpha braucht ein Aktivfonds, um Gebühren aufzuholen?"
+    answer: "Um 5 % Ausgabeaufschlag und 1,75 % TER gegenüber einem 0,20-%-ETF über 25 Jahre auszugleichen, muss der Fondsmanager jedes einzelne Jahr exakt +1,83 % mehr Bruttorendite als der Vergleichsindex erzielen."
+  - question: "Wie funktioniert die 30-%-Aktienfonds-Teilfreistellung (§ 20 InvStG) in Deutschland?"
+    answer: "Bei Aktienfonds mit mindestens 51 % Aktienquote bleiben 30 % aller Gewinne und Ausschüttungen steuerfrei. Auf die übrigen 70 % greifen 26,375 % Abgeltungsteuer inkl. Soli (effektiv 18,46 % statt 26,375 %). In unserem Beispiel steigen dadurch die Netto-Auszahlungen deutlich auf 214.164 €."
+  - question: "Sind Investmentfonds bei Insolvenz der Bank oder Fondsgesellschaft geschützt?"
+    answer: "Ja. Regulierte OGAW/UCITS-Fonds und ETFs gelten rechtlich als Sondervermögen und werden strikt getrennt vom Betriebsvermögen der Bank oder KVG verwahrt."
   - question: "Was unterscheidet einen Fondssparplan (SIP) von einer Einmalanlage?"
-    answer: "Bei einer Einmalanlage investieren Sie einen größeren Geldbetrag sofort vollständig, sodass das gesamte Kapital vom ersten Tag an am Markt arbeitet. Ein Fondssparplan – international oft als SIP (Systematic Investment Plan) bezeichnet – investiert dagegen regelmäßig feste Monatsraten aus laufendem Einkommen und glättet durch den Durchschnittskosteneffekt schwankende Einstiegskurse."
-  - question: "Wie wirkt sich ein Ausgabeaufschlag von 5 % tatsächlich auf mein Anlagekapital aus?"
-    answer: "In Deutschland wird der Ausgabeaufschlag (Agio) auf den Rücknahmepreis aufgeschlagen: Bei 5 % Agio teilen sich 100 € Einzahlung in 95,24 € echtes Anlagekapital und 4,76 € Vertriebsgebühr auf. Ihr Fonds muss danach zunächst über 5 % Kursgewinn erzielen, nur um die Einzahlung wieder auszugleichen – bei Direktbanken, Fondsvermittlern oder börsengehandelten Indexfonds (ETFs) lässt sich das Agio meist vollständig vermeiden."
-  - question: "Warum fällt die laufende Gesamtkostenquote (TER) langfristig stärker ins Gewicht als das Agio?"
-    answer: "Der Ausgabeaufschlag fällt nur einmal beim Kauf an, während die laufende Gesamtkostenquote (TER) Jahr für Jahr automatisch aus dem gesamten Fondsvermögen entnommen wird – unabhängig davon, ob der Fonds Gewinne oder Verluste erzielt. Über 25 oder 30 Jahre frisst eine TER von 1,75 % statt 0,20 % durch den entgangenen Zinseszinseffekt leicht ein Viertel bis ein Drittel des gesamten Endkapitals auf."
-  - question: "Sind Investmentfonds im Falle einer Bank- oder Fondsgesellschafts-Insolvenz geschützt?"
-    answer: "Ja. Regulierte Investmentfonds (OGAW/UCITS) gelten rechtlich als Sondervermögen. Ihre Anteile werden getrennt vom Betriebsvermögen der Fondsgesellschaft und der Depotbank verwahrt und fallen im Insolvenzfall nicht in die Insolvenzmasse. Ihr Risiko beschränkt sich auf die Marktschwankungen der im Fonds enthaltenen Wertpapiere."
-  - question: "Wie werden Investmentfonds in Deutschland, Österreich und der Schweiz besteuert?"
-    answer: "In Deutschland profitieren Aktienfonds ab 51 % Aktienquote von 30 % Teilfreistellung (Mischfonds ab 25 % erhalten 15 %); auf den steuerpflichtigen Teil greifen 25 % Abgeltungsteuer plus Solidaritätszuschlag sowie bei Thesaurierern die jährliche Vorabpauschale. In Österreich fallen 27,5 % KESt an (Meldefonds wählen!), während in der Schweiz private Kursgewinne steuerfrei bleiben und nur Ausschüttungen beziehungsweise thesaurierte Erträge als Einkommen versteuert werden."
+    answer: "Bei der Einmalanlage arbeitet das gesamte Kapital vom ersten Tag an voll im Markt; der monatliche Sparplan baut systematisch aus laufendem Einkommen Vermögen auf und nutzt den Durchschnittskosteneffekt. Unser Rechner kombiniert beide Bausteine nahtlos."
+  - question: "Wie viel muss ich monatlich sparen, um in 25 Jahren 500.000 € aufzubauen?"
+    answer: "Mit 5.000 € Startkapital, 7,5 % Bruttorendite und 0,20 % ETF-TER benötigen Sie 548,85 €/Monat für 500.000 € nominal (oder 81.056 € als heutige Einmalanlage). Kaufkraftbereinigt bei 2,5 % Inflation steigt die Ziel-Sparrate auf 1.048,35 €/Monat."
+  - question: "Wie wird die Inflation im Investmentfonds-Rechner berücksichtigt?"
+    answer: "Der Rechner weist neben dem nominalen Endvermögen (244.543 €) direkt die reale Kaufkraft in heutigen Euro aus (131.904 € bei 2,5 % Inflation p. a.), damit Sie realistische Altersvorsorge-Ziele planen."
 ---
 
-Investmentfonds bündeln das Kapital tausender Anleger in einem breit gestreuten Wertpapierkorb aus Aktien, Anleihen oder Immobilien und genießen als rechtlich geschütztes **Sondervermögen** hohen Insolvenzschutz. Wie stark Ihr Depot über ein, zwei oder drei Jahrzehnte tatsächlich wächst, entscheidet jedoch nicht allein die Börsenentwicklung. Gerade zwischen klassischen aktiv verwalteten Bankfonds und kostengünstigen Indexfonds (ETFs) klafft über lange Laufzeiten eine gewaltige Renditelücke. Der **Investmentfonds-Rechner** macht sichtbar, wie Einmalanlage, regelmäßiger Fondssparplan, Ausgabeaufschlag und laufende Verwaltungskosten (TER) zusammenwirken.
+## Ausgabeaufschlag (Agio) und TER: Warum Gebühren über ein Viertel Ihres Depots kosten
 
-## Fondssparplan (SIP) oder Einmalanlage: Mechanik hinter Investmentfonds
+Regulierte Investmentfonds und ETFs bieten als rechtlich geschütztes **Sondervermögen** einfachen Zugang zu weltweiter Aktien- und Anleihenstreuung. Entscheidend für Ihr Endvermögen nach 20 bis 30 Jahren ist neben der Marktrendite vor allem die **Kostenstruktur**: Laufende Gebühren (**`TER`**) und **Ausgabeaufschläge (`Agio`)** vernichten nicht nur direkte Euro, sondern den gesamten künftigen Zinseszinseffekt darauf.
 
-In der Vermögensplanung kommen zwei Investitionswege zum Einsatz, die sich im Rechner einzeln oder kombiniert simulieren lassen:
+Unser **Investmentfonds- & TER-Studio 2026** vereint **Einmalanlage + monatlichen (oder dynamischen) Sparplan**, die **deutsche Agio-Formel `1/(1+a)`**, **30-%-Aktienfonds-Teilfreistellung (§ 20 InvStG)**, einen **Aktivfonds-vs.-ETF-Vergleich mit exaktem Break-Even-Alpha** sowie einen **Zielkapital-Rechner** inklusive CSV-Export.
 
-- **Einmalanlage**: Ein vorhandener Kapitalbetrag (etwa aus einer Erbschaft, Abfindung oder fälligem Festgeld) wird sofort investiert. Historische Daten globaler Aktienmärkte zeigen, dass die sofortige Einmalanlage den zeitlich gestreckten Einstieg in rund zwei Dritteln aller Zeiträume übertrifft – schlicht weil das Kapital länger am Marktwachstum teilnimmt.
-- **Fondssparplan (SIP – Systematic Investment Plan)**: Jeden Monat fließt ein fester Betrag (z. B. 100 € oder 250 €) in den Fonds. Bei niedrigen Kursen kaufen Sie automatisch mehr Anteile, bei hohen Kursen entsprechend weniger. Dieser **Durchschnittskosteneffekt (Cost-Average-Effekt)** ersetzt zwar keine höhere Rendite, verhindert aber emotionales Zögern in schwachen Börsenphasen und passt ideal zum monatlichen Gehaltseingang.
+## Die exakte Fondsformel mit deutschem Agio (`a`) und laufender TER
 
-Ein oft übersehener Unterschied besteht bei der Preisbildung: Klassische Investmentfonds werden einmal täglich über die Kapitalverwaltungsgesellschaft zum **Nettoinventarwert (NAV / Rücknahmepreis)** abgerechnet – oft zuzüglich eines **Ausgabeaufschlags (Agio)** von 3 % bis 5 %. Börsengehandelte Indexfonds (ETFs) werden dagegen fortlaufend gehandelt, verursachen keinen Ausgabeaufschlag und begnügen sich mit minimalen Handelskosten (Spread).
+Nach Abzug der laufenden Gesamtkostenquote `TER` (`i = (r_brutto - TER) / 12`) und Anwendung des deutschen Agio-Faktors `L = 1 / (1 + a)` über `n = 12t` Sparmonate (vorschüssig) ergibt sich:
 
-## Renditeformel unter realen Bedingungen: Ausgabeaufschlag und TER
+$$K_{\text{netto}} = L \cdot K_0 (1 + i)^n + L \cdot S \cdot \frac{(1 + i)^n - 1}{i} \cdot (1 + i)$$
 
-Wer Fondsrenditen realistisch kalkulieren möchte, muss Gebühren direkt in die Zinseszinsformel einbauen. Zieht man die jährliche **Gesamtkostenquote (`TER`)** von der erwarteten Brutto-Marktrendite (`r_brutto`) ab, ergibt sich näherungsweise die effektive Nettorendite `r_netto = r_brutto − TER` und der monatliche Renditefaktor `i = r_netto / 12` über `n = 12 · t` Monate.
+- **Zinseszins-Gebührenverlust:** `K(0 % TER, 0 % Agio) - K_netto` macht sichtbar, wie hoch die tatsächliche Gebührenbelastung inklusive entgangener Rendite ausfällt.
+- **Nachsteuer- und Realwert:** Kalkuliert gleichzeitig die Abgeltungsteuer (`26,375 %` inkl. Soli) mit **30 % Teilfreistellung** (`18,46 %` effektiv) sowie die reale Kaufkraft nach Inflation.
 
-Der **Ausgabeaufschlag (`a`)** wird nach deutscher Fondspraxis auf den Anteilswert aufgeschlagen, sodass je Einzahlung effektiv nur der Bruch `1 / (1 + a)` angelegt wird:
+## Verifizierter 2026-Vergleich: Welt-ETF gegen aktiven Bankfonds (25 Jahre)
 
-```
-Einmalanlage:       K_einmal   = [ K₀ / (1 + a) ] · (1 + i)^n
-Fondssparplan:      K_sparplan = [ S  / (1 + a) ] · [ ((1 + i)^n − 1) / i ]
-Gesamtendkapital:   K_gesamt   = K_einmal + K_sparplan
-```
+**5.000 € Einmalanlage + 250 €/Monat** (**80.000 € eigene Einzahlungen**) über **25 Jahre** bei **7,50 % Brutto-Marktrendite** (`2,5 %` Inflation, `26,375 %` Abgeltungsteuer mit `30 %` Teilfreistellung):
 
-Die Variablen im Überblick:
+| Kennzahl (25 Jahre, 80.000 € eingezahlt) | Ohne Gebühren | Welt-ETF (0,20 % TER / 0 % Agio) | Aktiver Bankfonds (1,75 % TER / 5 % Agio) |
+| :--- | :---: | :---: | :---: |
+| **Effektive Nettorendite p. a.** | 7,50 % | **7,30 %** | 5,75 % |
+| **Direkt gezahltes Agio (5 %)** | 0 € | **0 €** | 3.810 € |
+| **Endkapital vor Steuern** | 253.100 € | **244.543 €** | 179.535 € |
+| **Gesamter Gebührenverlust** | 0 € | **8.557 € (3,4 %)** | **73.566 € (29,1 %)** |
+| **Kaufkraftbereinigt (2,5 % Infl.)** | 136.520 € | **131.904 €** | 96.839 € |
+| **Netto nach Steuer (30 % Teilfr.)** | 221.141 € | **214.164 €** | 161.158 € |
+| **Vermögensverlust ggü. Welt-ETF** | — | Referenz | **-65.009 € (-26,6 %)** |
 
-- **`K₀`**: Einmalige Anfangsinvestition vor Ausgabeaufschlag.
-- **`S`**: Monatliche Sparplanrate vor Ausgabeaufschlag (nachschüssig gerechnet).
-- **`a`**: Ausgabeaufschlag als Dezimalzahl (z. B. `0,05` bei 5 % Agio; `0` bei ETFs oder rabattierten Fonds).
-- **`i`**: Monatlicher Nettorenditesatz nach Abzug der laufenden Fondskosten (`TER`).
-- **`n`**: Gesamtzahl der Anlagemonate (`12 · Laufzeit in Jahren`).
+### Drei Kernregeln für Ihren Fondssparplan
 
-## Kostenfalle im Langfristtest: Aktiver Bankfonds gegen Indexfonds
+1. **Das `+1,83-%`-Alpha-Hindernis:** Der klassische Bankfonds (`5 %` Agio + `1,75 %` TER) müsste den Markt 25 Jahre lang um **`+1,83 %` pro Jahr** schlagen, um allein die Gebühren aufzuholen – sonst verbrennt er **65.009 €** (mehr als 81 % Ihrer gesamten Einzahlungen!).
+2. **Sparrate für Ihr Zielkapital ermitteln (Tab 3):** Für **500.000 €** in 25 Jahren (bei 5.000 € Start und `7,5 %` Brutto / `0,20 %` TER) sind **548,85 €/Monat** nötig – oder **1.048,35 €/Monat**, wenn die 500.000 € heutiger Kaufkraft entsprechen sollen.
+3. **Steuern & Dynamik optimieren:** Nutzen Sie den jährlichen Sparer-Pauschbetrag (`1.000 €` / `2.000 €`), prüfen Sie die **30 % Teilfreistellung** bei Aktienfonds und testen Sie eine jährliche **Sparplan-Dynamik** von `3 %` bis `5 %` zum Inflationsausgleich.
 
-Vergleichen wir zwei Anleger mit exakt identischem Budget und exakt derselben Marktrendite vor Kosten: Beide investieren **5.000 € als Einmalanlage** und richten zusätzlich einen **monatlichen Fondssparplan über 250 €** für **25 Jahre (`n = 300 Monate`)** ein. Die gesamten eigenen Einzahlungen betragen jeweils **80.000 €**; der zugrunde liegende Aktienmarkt erwirtschaftet im Mittel **7,50 % p. a.** vor Kosten.
+## Verwandte Anlage-, Altersvorsorge- und Steuerrechner
 
-**Variante A: Klassischer aktiver Aktienfonds (5,0 % Agio, 1,75 % TER)**
-1. **Netto-Anlagebeträge nach Agio**: Von 5.000 € Startkapital werden `5.000 € / 1,05 = 4.761,90 €` investiert; von jeder 250-€-Rate arbeiten nur `250 € / 1,05 = 238,10 €` im Fonds.
-2. **Nettorendite nach TER**: `7,50 % − 1,75 % = 5,75 % p. a.` (`i = 0,00479167`).
-3. **Wachstum über 300 Monate**: Die Einmalanlage wächst auf **19.979,66 €**, der Sparplan auf **158.793,96 €**.
-4. **Endkapital Variante A**: **178.773,61 €**.
-
-**Variante B: Passiver globaler Indexfonds / ETF (0 % Agio, 0,20 % TER)**
-1. **Netto-Anlagebeträge**: Volle **5.000,00 €** Startkapital und **250,00 €** Sparrate fließen ohne Abzug ins Depot.
-2. **Nettorendite nach TER**: `7,50 % − 0,20 % = 7,30 % p. a.` (`i = 0,00608333`).
-3. **Wachstum über 300 Monate**: Die Einmalanlage erreicht **30.842,98 €**, der Sparplan **212.408,08 €**.
-4. **Endkapital Variante B**: **243.251,07 €**.
-
-Die Differenz beträgt atemberaubende **64.477,46 €** – mehr als 80 % der eigenen Gesamteinzahlung gehen allein durch Gebühren und die darauf verlorenen Zinseszinsen verloren.
-
-## Gebühren-Matrix über 10 bis 30 Jahre bei 250 € Monatsrate
-
-Die Tabelle zeigt das Endkapital eines reinen monatlichen Sparplans über **250 €** (ohne Startkapital, bei `7,5 %` Bruttorendite p. a., vor Steuern):
-
-| Fonds-Kategorie | Agio / TER | Nach 10 Jahren (30 T€ Einz.) | Nach 20 Jahren (60 T€ Einz.) | Nach 30 Jahren (90 T€ Einz.) | Gebührenverlust (30 J.) |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Günstiger Welt-ETF** | 0 % / 0,15 % | **44.115 €** | **135.909 €** | **326.917 €** | Referenz |
-| **Indexfonds (Standard)** | 0 % / 0,60 % | 43.034 € | 128.662 € | 299.043 € | −27.874 € |
-| **Aktiver Misch-/Aktienfonds** | 3 % / 1,50 % | 39.777 € | 112.146 € | 243.814 € | −83.103 € |
-| **Teurer Bank-Aktivfonds** | 5 % / 2,00 % | 37.978 € | 103.721 € | 217.527 € | **−109.390 €** |
-
-## Strategische Entscheidungen: Cost-Average, Depotkosten und DACH-Steuern
-
-Damit Ihre berechnete Fondsrendite tatsächlich im eigenen Depot ankommt, sollten Sie vier Stellschrauben aktiv prüfen:
-
-- **Aktive Performance-Versprechen kritisch hinterfragen**: Langfristige Erhebungen (wie die SPIVA-Auswertungen) belegen konstant, dass nach Kosten über 15 Jahre mehr als 85 % der aktiv gemanagten Aktienfonds hinter ihrem einfachen Vergleichsindex zurückbleiben. Hohe Gebühren sind gewiss, Überrenditen hingegen ungewiss.
-- **Agio und versteckte Kosten eliminieren**: Prüfen Sie das Basisinformationsblatt (PRIIP-KID) neben der TER auch auf **Transaktionskosten** und **erfolgsabhängige Vergütungen (Performance Fees)**. Müssen Sie einen bestimmten aktiven Fonds kaufen, umgehen Sie den Ausgabeaufschlag über rabattierte Fondsvermittler oder den direkten Börsenkauf.
-- **Wiederanlage automatisieren**: Nutzen Sie für die Ansparphase **thesaurierende Anteilsklassen** oder richten Sie bei ausschüttenden Fonds die kostenlose automatische Wiederanlage ein, damit Dividenden lückenlos weiterverzinst werden.
-- **Steuerliche Teilfreistellung nutzen**: Achten Sie in Deutschland darauf, dass Ihr Aktienfonds in den Anlagebedingungen dauerhaft mindestens **51 % Aktienquote** festschreibt – nur dann greift die **30-prozentige Teilfreistellung**, die den effektiven Steuersatz (inkl. SolZ, ohne Kirchensteuer) von 26,375 % auf rund **18,46 %** drückt. In Österreich ist zwingend auf den Status als **Meldefonds** bei der OeKB zu achten, um pauschale Strafbesteuerungen zu vermeiden.
+- **Zinseszins & Rendite:** [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner), [Zinseszinsrechner](/de/rechner/zinseszinsrechner), [Dividenden-Reinvestition](/de/rechner/dividenden-reinvestitionsrechner), [ROI-Rechner](/de/rechner/roi-rechner), [CAGR-Rechner](/de/rechner/cagr-rechner), [IRR-Rechner](/de/rechner/irr-rechner), [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner), [Barwertrechner](/de/rechner/barwertrechner) und [72er-Regel-Rechner](/de/rechner/72er-regel-rechner).
+- **Altersvorsorge & Entnahme:** [Rentenrechner](/de/rechner/rentenrechner), [401(k)-Rechner](/de/rechner/401k-rechner), [Roth-IRA-Rechner](/de/rechner/roth-ira-rechner), [Annuitätenrechner](/de/rechner/annuitaetenrechner), [Rentenauszahlungsrechner](/de/rechner/rentenauszahlungsrechner) und [RMD-Rechner](/de/rechner/rmd-rechner).
+- **Anleihen, Steuern & Kaufkraft:** [Anleihenrechner](/de/rechner/anleihenrechner), [Spar-Rechner](/de/rechner/spar-rechner), [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner), [Inflationsrechner](/de/rechner/inflationsrechner), [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner), [Nettovermögen-Rechner](/de/rechner/nettovermoegen-rechner) und [Budgetrechner](/de/rechner/budgetrechner).
