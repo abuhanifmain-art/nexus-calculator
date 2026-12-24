@@ -1,82 +1,62 @@
 ---
 title: "Calculadora Financiera"
-metaTitle: "Calculadora Financiera — TVM (FV, PV, PMT, I/Y, N)"
-description: "Calcule el valor futuro (FV), valor presente (PV), cuota periódica (PMT), tasa de interés (I/Y) y número de períodos (N) con tablas de amortización y exportación CSV."
-metaDescription: "Calculadora financiera TVM gratuita: resuelva Valor Futuro (FV), Valor Presente (PV), Pago (PMT), Tasa (I/Y) y Períodos (N) con gráficos y tabla CSV."
-metaKeywords: "calculadora financiera, valor del dinero en el tiempo, valor futuro, valor presente, cuota periodica, interes compuesto, tae, planificacion financiera"
+metaTitle: "Calculadora Financiera 2026 — TVM (FV, PV, PMT)"
+description: "Resuelva las 5 variables del Valor del Dinero en el Tiempo (TVM): Valor Futuro (FV), Valor Presente (PV), Cuota (PMT), Tasa (I/Y) y Períodos (N) con tablas y CSV."
+metaDescription: "Calculadora financiera TVM 2026: calcule Valor Futuro (FV), Valor Presente (PV), Pago (PMT), Tasa (I/Y) y Períodos (N) con TAE, inflación y tabla CSV."
+metaKeywords: "calculadora financiera 2026, valor del dinero en el tiempo, tvm calculadora, valor futuro, valor presente, cuota periodica, tasa interes"
 faqs:
-  - question: "¿Por qué la calculadora utiliza signos positivos y negativos para el capital y los pagos?"
-    answer: "En matemática financiera rige la convención de signo de flujo de caja: las salidas de efectivo o desembolsos (dinero que sale de su bolsillo para invertir o pagar una cuota) se representan con signo negativo (-), mientras que las entradas de efectivo o cobros (recibir el capital de un préstamo o retirar un fondo al vencimiento) llevan signo positivo (+)."
-  - question: "¿Qué diferencia hay entre el TIN y la TAE al introducir la tasa de interés?"
-    answer: "El Tipo de Interés Nominal (TIN) es el porcentaje anual pactado sin considerar la frecuencia de capitalización intraanual. La Tasa Anual Equivalente (TAE) incorpora el efecto de la capitalización compuesta (mensual, trimestral o diaria) y las comisiones, reflejando el rendimiento o coste efectivo real al año."
-  - question: "¿Cuándo debo elegir pagos al final del período (pospagables) o al inicio (prepagables)?"
-    answer: "Las rentas pospagables o vencidas (al final del período) son el estándar en préstamos hipotecarios, créditos personales y nóminas, donde la primera cuota vence un mes después de la firma. Las rentas prepagables o anticipadas (al inicio del período) se aplican en alquileres, primas de seguros y planes de ahorro donde el ingreso se realiza el primer día de cada mes o año."
+  - question: "¿Qué cinco variables resuelve esta Calculadora Financiera TVM?"
+    answer: "Permite despejar cualquiera de las cinco variables del Valor del Dinero en el Tiempo: Valor Futuro (FV), Cuota Periódica (PMT), Tasa Nominal Anual (I/Y), Número de Períodos (N) y Valor Presente (PV). Introduzca cuatro valores conocidos y cambie de pestaña para obtener el quinto con doble precisión."
+  - question: "¿Por qué los depósitos y cuotas se introducen con signo negativo (−)?"
+    answer: "Las calculadoras financieras profesionales (TI BA II Plus, HP 12C y Excel) usan la convención de signos de flujo de caja: toda salida de dinero (inversión inicial o cuota mensual pagada) es negativa (−), mientras que toda entrada (principal recibido de un préstamo o capital rescatado) es positiva (+)."
+  - question: "¿Qué diferencia existe entre pagos al final (END) y al inicio del período (BGN)?"
+    answer: "En modalidad vencida (END), las cuotas se abonan al cierre del período (estándar en hipotecas y préstamos). En modalidad anticipada (BGN), se ingresan al principio (alquileres, leasing o planes de ahorro día 1), generando un período extra de capitalización: en 10.000 € + 200 €/mes al 6 % durante 15 años, BGN sube el saldo de 82.704,68 € a 82.995,50 € (+290,82 €)."
+  - question: "¿Cómo gestiona la calculadora frecuencias distintas de pago (P/Y) y capitalización (C/Y)?"
+    answer: "Cuando P/Y difiere de C/Y —por ejemplo, una hipoteca con pagos mensuales (P/Y = 12) y capitalización semestral (C/Y = 2)— el motor calcula la tasa periódica equivalente exacta r = (1 + I/Y / C/Y)^(C/Y / P/Y) − 1 y muestra automáticamente la TAE efectiva."
+  - question: "¿Cómo calcula el motor la tasa de interés (I/Y) cuando existen pagos periódicos?"
+    answer: "Con PMT = 0 existe raíz algebraica exacta; con cuotas periódicas no nulas, la ecuación TVM forma un polinomio de grado N que nuestro motor resuelve mediante Newton-Raphson analítico respaldado por bisección acotada con más de 12 decimales de precisión."
   - question: "¿Cómo afecta la inflación al Valor Futuro calculado?"
-    answer: "La ecuación estándar proyecta el Valor Futuro en términos nominales (euros o dólares corrientes de esa fecha futura). Para conocer el poder adquisitivo real en moneda actual, debe emplear la tasa de interés real según la fórmula de Fisher: dividir (1 + tasa nominal) entre (1 + tasa de inflación) y restar 1."
-  - question: "¿Puedo usar esta calculadora para calcular la cuota de un préstamo o hipoteca?"
-    answer: "Sí. Basta con introducir el importe del préstamo como Valor Presente positivo (+VP), fijar el Valor Futuro en cero (VF = 0), indicar el número total de meses (n) y la tasa mensual (TIN dividido entre 12). Al despejar la cuota periódica (C), obtendrá la mensualidad constante del cuadro de amortización francés."
+    answer: "Al activar el campo opcional de inflación anual, la calculadora descuenta el saldo futuro por (1 + inflación)^años para mostrar el poder adquisitivo real actual. Un ahorro de 82.704,68 € a 15 años con 2,0 % de inflación equivale a 61.450,79 € en euros de hoy."
+  - question: "¿Sirve esta calculadora para préstamos personales, hipotecas y financiación de vehículos?"
+    answer: "Sí. Introduzca el importe del préstamo como PV positivo, fije FV = 0, indique N meses y la tasa nominal anual I/Y, y seleccione la pestaña PMT. Para 35.000 € en 60 meses al 5,9 % TIN, la cuota exacta resulta −675,02 €/mes (5.501,31 € de intereses)."
+  - question: "¿Cuál es la diferencia entre capitalización mensual, anual y continua?"
+    answer: "Cuanto más frecuente es la capitalización (C/Y), mayor es la TAE efectiva. Un 7,20 % nominal equivale a 7,200 % TAE anual, 7,442 % TAE mensual y 7,466 % TAE en capitalización continua (e^rt)."
 ---
 
-La **Calculadora Financiera** es un motor de cálculo basado en el principio fundamental de la economía moderna: el **Valor del Dinero en el Tiempo (VDT)**. Este postulado establece que una unidad monetaria disponible hoy posee un valor intrínseco superior a esa misma unidad prometida en el futuro, debido a su capacidad inmediata de generar rendimientos mediante la capitalización compuesta, al coste de oportunidad del capital y a la erosión del poder adquisitivo causada por la inflación.
+Toda decisión en finanzas personales, banca, inversión inmobiliaria o jubilación descansa sobre el **Valor del Dinero en el Tiempo (TVM)**. Esta **Calculadora Financiera (Estudio TVM)** replica la precisión de una **TI BA II Plus, HP 12C o Excel (`VF`, `VA`, `PAGO`, `NPER`, `TASA`)** directamente en el navegador: resuelve las cinco variables maestras (**`FV`**, **`PMT`**, **`I/Y`**, **`N`**, **`PV`**), pagos **vencidos (`END`)** o **anticipados (`BGN`)**, frecuencias independientes **`P/Y` y `C/Y`** (incluida capitalización continua), ajuste real por **inflación** y tablas descargables en **CSV**.
 
-Al integrar en una sola ecuación de equilibrio las cinco variables maestras de las finanzas —**Valor Presente ($VP$)**, **Valor Futuro ($VF$)**, **Cuota o Pago Periódico ($C$)**, **Tasa de Interés por período ($i$)** y **Número de períodos ($n$)**—, esta herramienta permite resolver desde planes de jubilación y valoración de bonos hasta el cuadro de amortización de un préstamo hipotecario.
+## Ecuación Maestra del Valor del Dinero en el Tiempo
 
-## Ecuación fundamental del Valor del Dinero en el Tiempo
+Los cinco modos parten de una única ecuación de equilibrio financiero con tasa periódica efectiva $r$ y parámetro de vencimiento $t \in \{0\ (\text{END}), 1\ (\text{BGN})\}$:
 
-En un régimen de capitalización compuesta con flujos periódicos constantes, la ecuación general de equilibrio financiero (bajo la convención estándar de signos de tesorería) se expresa como:
+$$PV(1 + r)^N + \text{PMT}(1 + r \cdot t)\frac{(1 + r)^N - 1}{r} + FV = 0, \qquad r = \left(1 + \frac{I/Y}{C/Y}\right)^{C/Y / P/Y} - 1$$
 
-$$VP \cdot (1 + i)^n + C \cdot \left[ \frac{(1 + i)^n - 1}{i} \right] \cdot (1 + i \cdot t) + VF = 0$$
+En capitalización continua se aplica $r = e^{(I/Y)/(P/Y)} - 1$, y con tipo de interés cero ($r = 0$) la ecuación se simplifica exactamente a $PV + \text{PMT} \cdot N + FV = 0$.
 
-De esta identidad se despeja cualquiera de las cinco incógnitas. Para proyectar la acumulación de un fondo de ahorro (**Valor Futuro** en magnitud positiva):
+## Ejemplos Verificados en los 5 Modos TVM
 
-$$VF = VP \cdot (1 + i)^n + C \cdot \left[ \frac{(1 + i)^n - 1}{i} \right] \cdot (1 + i \cdot t)$$
+| Escenario (Modo) | Datos Principales (`P/Y = 12`) | Resultado Resuelto | Intereses Totales | TAE Efectiva |
+| :--- | :--- | ---: | ---: | :---: |
+| **Ahorro 15 Años (`FV`, `END`)** | `N=180`, `6,0%`, `PV=-10.000 €`, `PMT=-200 €`, `2%` infl | **+82.704,68 €** *(Real: 61.450,79 €)* | 36.704,68 € | 6,168 % |
+| **Ahorro 15 Años (`FV`, `BGN`)** | `N=180`, `6,0%`, `PV=-10.000 €`, `PMT=-200 €`, inicio mes | **+82.995,50 €** *(+290,82 €)* | 36.995,50 € | 6,168 % |
+| **Plan Jubilación (`FV`)** | `N=240`, `7,2%`, `PV=-25.000 €`, `PMT=-1.000 €`, `2,5%` infl | **+638.826,69 €** *(Real: 389.857,37 €)* | 373.826,69 € | 7,442 % |
+| **Hipoteca 30 Años (`PMT`)** | `N=360`, `6,5%`, `PV=+400.000 €`, `FV=0 €` | **−2.528,27 € / mes** | 510.177,95 € | 6,697 % |
+| **Financiación Auto (`PMT`)** | `N=60`, `5,9%`, `PV=+35.000 €`, `FV=0 €` | **−675,02 € / mes** | 5.501,31 € | 6,062 % |
+| **Rentabilidad Exigida (`I/Y`)** | `N=180`, `PV=-50.000 €`, `PMT=-500 €`, `FV=+500.000 €` | **11,2353 % TIN** | 360.000,00 € | 11,832 % |
+| **Plazo a 1 Millón (`N`)** | `8,0%`, `PV=-50.000 €`, `PMT=-1.500 €`, `FV=+1.000.000 €` | **224,83 meses (18,74 años)** | 612.747,67 € | 8,300 % |
+| **Descuento de Flujos (`PV`)** | `N=120`, `8,0%`, `PMT=+500 €`, `FV=+100.000 €` | **−86.263,09 €** | 73.736,91 € | 8,300 % |
 
-Cuando la capitalización ocurre $m$ veces al año a partir de un **Tipo de Interés Nominal ($TIN$)** anual, la tasa periódica efectiva ($i$) y la **Tasa Anual Equivalente ($TAE$)** se calculan mediante:
+## Consejos Prácticos de Modelización TVM
 
-$$i = \frac{TIN}{m} \qquad \text{y} \qquad TAE = \left(1 + \frac{TIN}{m}\right)^m - 1$$
+- **Mantenga coherencia en los signos de caja:** Para despejar `I/Y` o `N`, las salidas (aportaciones o cuotas) y entradas (préstamo recibido o capital final) deben tener signos opuestos; utilice el botón **+/−** o la corrección automática ante cualquier conflicto.
+- **Compare siempre por TAE efectiva:** La frecuencia `C/Y` modifica el rendimiento real; compare ofertas bancarias por TAE y ajuste la inflación para proyectar poder adquisitivo real.
+- **Combine con calculadoras especializadas:** Para flujos irregulares use la [Calculadora TIR](/es/calculadoras/calculadora-tir), para préstamos con amortización anticipada la [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion) y para ahorros con retención fiscal la [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros).
 
-### Definición de variables
+## Calculadoras Financieras, TVM y Préstamos Relacionadas
 
-* **$VP$ (Valor Presente)**: Capital inicial en el momento $n = 0$ (desembolso en una inversión o principal recibido en un préstamo).
-* **$VF$ (Valor Futuro)**: Montante acumulado o saldo pendiente al concluir el período $n$ ($VF = 0$ en un préstamo amortizado por completo).
-* **$C$ (Cuota o Pago Periódico)**: Flujo constante aportado o abonado en cada uno de los $n$ períodos.
-* **$i$ (Tasa de Interés por período)**: Tipo de rendimiento o coste aplicado en cada intervalo en tanto por uno (ej. $6\,\% = 0,06$), en la misma unidad temporal de $n$.
-* **$n$ (Número total de períodos)**: Cantidad total de intervalos de capitalización ($15\text{ años}$ mensuales equivalen a $n = 180$).
-* **$t$ (Modalidad de vencimiento)**: Vale $t = 0$ para rentas **pospagables o vencidas** (al final del período) y $t = 1$ para rentas **prepagables o anticipadas** (al inicio del período).
+Explore nuestras herramientas especializadas conectadas al análisis del Valor del Dinero en el Tiempo:
 
-## Ejemplos financieros resueltos paso a paso
-
-### Ejemplo 1: Proyección del Valor Futuro ($VF$) de un plan de inversión
-
-Un ahorrador invierte un capital inicial de **$10.000\text{ €}$** ($VP$) y añade **$2.400\text{ €}$** al final de cada año ($C = 2.400\text{ €}$, $t = 0$) durante **$10\text{ años}$** ($n = 10$) al **$6,00\,\%$** efectivo anual ($i = 0,06$).
-
-1. **Factor de capitalización**: $(1 + 0,06)^{10} = 1,79084770$.
-2. **Crecimiento del capital inicial**: $VF_{\text{capital}} = 10.000 \times 1,79084770 = 17.908,48\text{ €}$.
-3. **Capitalización de las cuotas anuales**:
-   $$VF_{\text{rentas}} = 2.400 \times \left[ \frac{1,79084770 - 1}{0,06} \right] = 2.400 \times 13,18079494 = 31.633,91\text{ €}$$
-4. **Valor Futuro Total**: $VF = 17.908,48 + 31.633,91 = 49.542,39\text{ €}$. De este importe, $34.000,00\text{ €}$ son aportaciones directas y **$15.542,39\text{ €}$** corresponden a intereses compuestos. Con aportaciones prepagables ($t = 1$), el montante ascendería a **$51.440,42\text{ €}$**.
-
-### Ejemplo 2: Cálculo de la cuota mensual ($C$) de un préstamo
-
-Se solicita un préstamo de **$25.000\text{ €}$** ($VP = 25.000$) a **$4\text{ años}$** con pagos mensuales vencidos ($n = 48$, $t = 0$, $VF = 0$) a un $TIN$ anual del **$6,00\,\%$**.
-
-1. **Tasa mensual y TAE**: $i = 0,06 \div 12 = 0,005$ ($0,50\,\%$ mensual), lo que arroja una $TAE = (1,005)^{12} - 1 = 6,17\,\%$.
-2. **Cálculo de la cuota mensual** con $(1,005)^{48} = 1,27048916$:
-   $$C = 25.000 \times \frac{0,005 \times 1,27048916}{1,27048916 - 1} = 25.000 \times 0,02348503 = 587,13\text{ € al mes}$$
-   El desembolso total en 48 meses será de $28.182,24\text{ €}$ ($25.000,00\text{ €}$ de principal y **$3.182,24\text{ €}$** de intereses).
-
-## Tabla de referencia de las cinco funciones financieras
-
-| Variable a despejar | Aplicación práctica | Variables de entrada | Convención de signo |
-| :--- | :--- | :--- | :--- |
-| **Valor Futuro ($VF$)** | Fondos de jubilación e interés compuesto. | $VP, C, i, n$ | $VP \le 0, C \le 0 \rightarrow VF > 0$ (cobro). |
-| **Valor Presente ($VP$)** | Valoración de bonos y descuento de flujos. | $VF, C, i, n$ | $C < 0, VF = 0 \rightarrow VP > 0$ (capital hoy). |
-| **Cuota Periódica ($C$)** | Mensualidad de hipoteca o ahorro periódico. | $VP, VF, i, n$ | Préstamo: $VP > 0, VF = 0 \rightarrow C < 0$. |
-| **Número de Períodos ($n$)** | Plazo para saldar deuda o lograr una meta. | $VP, VF, C, i$ | $VP$ y $C$ con signo opuesto al cobro $VF$. |
-| **Tasa de Interés ($i$)** | Rentabilidad efectiva o coste implícito. | $VP, VF, C, n$ | Al menos un flujo negativo y otro positivo. |
-
-## Errores frecuentes y recomendaciones en la planificación financiera
-
-1. **Asimetría temporal entre la tasa ($i$) y los períodos ($n$)**: Si trabaja con pagos mensuales ($n = 60\text{ meses}$), debe introducir la tasa mensual ($TIN \div 12$) y no el porcentaje anual completo. De lo contrario, el cálculo aplicará el interés anual cada mes.
-2. **Incoherencia en los signos de flujo de caja**: Para calcular cuántos meses ($n$) tardará en amortizar una deuda de $15.000\text{ €}$ pagando $350\text{ €}$ al mes, introduzca el principal como entrada positiva ($+15.000$) y la cuota como salida negativa ($-350$). Si ambos tienen el mismo signo, la ecuación logarítmica no tiene solución real.
-3. **Ajuste por inflación (Ecuación de Fisher)**: En horizontes largos, calcule la rentabilidad real descontando la inflación anual esperada ($\pi$) mediante $i_{\text{real}} = \frac{1 + i_{\text{nominal}}}{1 + \pi} - 1$ para evaluar su ganancia en poder adquisitivo actual.
+- **TVM e Interés Compuesto:** [Valor Futuro](/es/calculadoras/calculadora-valor-futuro) · [Valor Presente](/es/calculadoras/calculadora-valor-presente) · [Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto) · [Calculadora de Interés](/es/calculadoras/calculadora-de-interes) · [Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes) · [Calculadora de Anualidad](/es/calculadoras/calculadora-anualidad)
+- **Préstamos y Amortización:** [Calculadora de Pagos](/es/calculadoras/calculadora-de-pagos) · [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion) · [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos) · [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas) · [Préstamo de Auto](/es/calculadoras/calculadora-prestamo-auto) · [Préstamos Personales](/es/calculadoras/calculadora-prestamos-personales)
+- **Inversión, Bonos y Ahorro:** [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones) · [Calculadora TIR](/es/calculadoras/calculadora-tir) · [Calculadora de Bonos](/es/calculadoras/calculadora-de-bonos) · [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion) · [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros) · [Cuenta de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento)
+- **Inflación, Divisas y Deudas:** [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion) · [Conversor de Divisas](/es/calculadoras/calculadora-de-divisas) · [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto) · [Pago de Tarjetas de Crédito](/es/calculadoras/pago-tarjetas-de-credito)

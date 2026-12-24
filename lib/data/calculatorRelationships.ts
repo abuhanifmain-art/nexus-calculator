@@ -232,14 +232,14 @@ export const calculatorRelationships: Record<string, string[]> = {
     "bond-calculator",
     "investment-calculator",
     "future-value-calculator",
-    "irr-calculator",
+    "finance-calculator",
     "credit-cards-payoff",
     "simple-interest-calculator",
     "savings-calculator",
     "cd-calculator",
     "zakat-calculator",
-    "finance-calculator",
     "currency-calculator",
+    "irr-calculator",
   ],
   'simple-interest-calculator': [
     "interest-calculator",
@@ -459,12 +459,13 @@ export const calculatorRelationships: Record<string, string[]> = {
     "dividend-reinvestment-calculator",
     "irr-calculator",
     "future-value-calculator",
-    "high-yield-savings-calculator",
+    "finance-calculator",
     "credit-cards-payoff",
     "present-value-calculator",
     "compound-interest-calculator",
     "cd-calculator",
     "currency-calculator",
+    "high-yield-savings-calculator",
   ],
   'average-return-calculator': [
     "investment-calculator",
@@ -818,9 +819,17 @@ export const calculatorRelationships: Record<string, string[]> = {
     'kinetic-energy-calculator', 'momentum-calculator', 'velocity-calculator'
   ],
   'voltage-calculator': [
-    'ohms-law-calculator', 'power-supply-calculator', 'power-calculator', 'force-calculator',
-    'density-calculator', 'weight-calculator', 'work-calculator',
-    'potential-energy-calculator', 'kinetic-energy-calculator', 'momentum-calculator'
+    "ohms-law-calculator",
+    "power-supply-calculator",
+    "power-calculator",
+    "force-calculator",
+    "density-calculator",
+    "weight-calculator",
+    "work-calculator",
+    "finance-calculator",
+    "kinetic-energy-calculator",
+    "momentum-calculator",
+    "potential-energy-calculator",
   ],
   'current-calculator': [
     'voltage-calculator', 'ohms-law-calculator', 'power-supply-calculator', 'power-calculator',
@@ -843,9 +852,17 @@ export const calculatorRelationships: Record<string, string[]> = {
     'force-calculator', 'density-calculator', 'weight-calculator'
   ],
   'voltage-drop-calculator': [
-    'electrical-energy-calculator', 'electrical-power-calculator', 'power-supply-calculator', 'resistance-calculator',
-    'current-calculator', 'voltage-calculator', 'ohms-law-calculator',
-    'power-calculator', 'force-calculator', 'density-calculator'
+    "electrical-energy-calculator",
+    "electrical-power-calculator",
+    "power-supply-calculator",
+    "resistance-calculator",
+    "current-calculator",
+    "voltage-calculator",
+    "ohms-law-calculator",
+    "finance-calculator",
+    "force-calculator",
+    "density-calculator",
+    "power-calculator",
   ],
   'wire-resistance-calculator': [
     'voltage-drop-calculator', 'electrical-energy-calculator', 'electrical-power-calculator', 'power-supply-calculator',
@@ -853,9 +870,17 @@ export const calculatorRelationships: Record<string, string[]> = {
     'ohms-law-calculator', 'power-calculator', 'force-calculator'
   ],
   'electricity-cost-calculator': [
-    'electrical-energy-calculator', 'electrical-power-calculator', 'power-supply-calculator', 'voltage-drop-calculator',
-    'wire-resistance-calculator', 'resistance-calculator', 'current-calculator',
-    'voltage-calculator', 'ohms-law-calculator', 'power-calculator'
+    "electrical-energy-calculator",
+    "electrical-power-calculator",
+    "power-supply-calculator",
+    "voltage-drop-calculator",
+    "wire-resistance-calculator",
+    "resistance-calculator",
+    "current-calculator",
+    "finance-calculator",
+    "ohms-law-calculator",
+    "power-calculator",
+    "voltage-calculator",
   ],
   'led-resistor-calculator': [
     'ohms-law-calculator', 'power-supply-calculator', 'voltage-calculator', 'current-calculator',
@@ -873,9 +898,19 @@ export const calculatorRelationships: Record<string, string[]> = {
     'resistance-calculator', 'voltage-drop-calculator', 'wire-resistance-calculator', 'electricity-cost-calculator'
   ],
   'battery-runtime-calculator': [
-    'power-supply-calculator', 'power-factor-calculator', 'electrical-power-calculator',
-    'electrical-energy-calculator', 'ohms-law-calculator', 'voltage-calculator',
-    'current-calculator', 'resistance-calculator', 'voltage-drop-calculator', 'wire-resistance-calculator', 'electricity-cost-calculator', 'time-calculator'
+    "power-supply-calculator",
+    "power-factor-calculator",
+    "electrical-power-calculator",
+    "electrical-energy-calculator",
+    "ohms-law-calculator",
+    "voltage-calculator",
+    "current-calculator",
+    "finance-calculator",
+    "voltage-drop-calculator",
+    "wire-resistance-calculator",
+    "electricity-cost-calculator",
+    "time-calculator",
+    "resistance-calculator",
   ],
   'ups-calculator': [
     'battery-runtime-calculator', 'power-supply-calculator', 'power-factor-calculator',
@@ -889,11 +924,21 @@ export const calculatorRelationships: Record<string, string[]> = {
     'resistance-calculator', 'voltage-drop-calculator', 'wire-resistance-calculator', 'electricity-cost-calculator'
   ],
   'solar-panel-calculator': [
-    'inverter-calculator', 'ups-calculator', 'battery-runtime-calculator',
-    'electricity-cost-calculator', 'power-supply-calculator', 'power-factor-calculator',
-    'electrical-power-calculator', 'electrical-energy-calculator', 'ohms-law-calculator',
-    'voltage-calculator', 'current-calculator', 'resistance-calculator',
-    'voltage-drop-calculator', 'wire-resistance-calculator'
+    "inverter-calculator",
+    "ups-calculator",
+    "battery-runtime-calculator",
+    "electricity-cost-calculator",
+    "power-supply-calculator",
+    "power-factor-calculator",
+    "electrical-power-calculator",
+    "finance-calculator",
+    "ohms-law-calculator",
+    "voltage-calculator",
+    "current-calculator",
+    "resistance-calculator",
+    "voltage-drop-calculator",
+    "wire-resistance-calculator",
+    "electrical-energy-calculator",
   ],
   'molarity-calculator': [
     'mole-calculator', 'molality-calculator', 'solar-panel-calculator',
@@ -912,8 +957,13 @@ export const calculatorRelationships: Record<string, string[]> = {
     'molality-calculator', 'solar-panel-calculator', 'inverter-calculator'
   ],
   'percent-composition-calculator': [
-    'molarity-dilution-calculator', 'molar-mass-calculator', 'mole-calculator',
-    'molarity-calculator', 'molality-calculator', 'solar-panel-calculator'
+    "molarity-dilution-calculator",
+    "molar-mass-calculator",
+    "mole-calculator",
+    "molarity-calculator",
+    "molality-calculator",
+    "solar-panel-calculator",
+    "finance-calculator",
   ],
   'molarity-dilution-calculator': [
     'dilution-calculator', 'molarity-calculator', 'molality-calculator',
@@ -1103,23 +1153,42 @@ export const calculatorRelationships: Record<string, string[]> = {
     'bmi-calculator', 'calorie-calculator'
   ],
   'due-date-calculator': [
-    'pregnancy-calculator', 'pregnancy-conception-calculator', 'ovulation-calculator',
-    'age-calculator', 'date-calculator'
+    "pregnancy-calculator",
+    "pregnancy-conception-calculator",
+    "ovulation-calculator",
+    "age-calculator",
+    "date-calculator",
+    "finance-calculator",
   ],
 
   // ─── Math & Science ──────────────────────────────
   'scientific-calculator': [
-    'graphing-calculator', 'fraction-calculator', 'percentage-calculator',
-    'scientific-notation-calculator', 'statistics-calculator', 'binary-calculator',
-    'half-life-calculator', 'percent-error-calculator'
+    "graphing-calculator",
+    "fraction-calculator",
+    "percentage-calculator",
+    "scientific-notation-calculator",
+    "statistics-calculator",
+    "binary-calculator",
+    "half-life-calculator",
+    "finance-calculator",
+    "percent-error-calculator",
   ],
   'graphing-calculator': [
-    'scientific-calculator', 'statistics-calculator', 'standard-deviation-calculator',
-    'fraction-calculator', 'p-value-calculator'
+    "scientific-calculator",
+    "statistics-calculator",
+    "standard-deviation-calculator",
+    "fraction-calculator",
+    "p-value-calculator",
+    "finance-calculator",
   ],
   'fraction-calculator': [
-    'percentage-calculator', 'scientific-calculator', 'conversion-calculator',
-    'graphing-calculator', 'scientific-notation-calculator', 'margin-calculator'
+    "percentage-calculator",
+    "scientific-calculator",
+    "conversion-calculator",
+    "graphing-calculator",
+    "scientific-notation-calculator",
+    "margin-calculator",
+    "finance-calculator",
   ],
   'percentage-calculator': [
     "fraction-calculator",
@@ -1145,34 +1214,72 @@ export const calculatorRelationships: Record<string, string[]> = {
     'graphing-calculator', 'variance-calculator', 'percent-error-calculator', 'z-score-calculator', 't-test-calculator'
   ],
   'p-value-calculator': [
-    'statistics-calculator', 'standard-deviation-calculator', 'scientific-calculator',
-    'graphing-calculator', 'confidence-interval-calculator', 'z-score-calculator', 't-test-calculator'
+    "statistics-calculator",
+    "standard-deviation-calculator",
+    "scientific-calculator",
+    "graphing-calculator",
+    "confidence-interval-calculator",
+    "z-score-calculator",
+    "t-test-calculator",
+    "finance-calculator",
   ],
   'triangle-calculator': [
-    'scientific-calculator', 'conversion-calculator', 'fraction-calculator',
-    'percentage-calculator', 'graphing-calculator', 'volume-calculator'
+    "scientific-calculator",
+    "conversion-calculator",
+    "fraction-calculator",
+    "percentage-calculator",
+    "graphing-calculator",
+    "volume-calculator",
+    "finance-calculator",
   ],
   'scientific-notation-calculator': [
-    'scientific-calculator', 'fraction-calculator', 'percentage-calculator',
-    'graphing-calculator', 'conversion-calculator', 'half-life-calculator',
-    'percent-error-calculator'
+    "scientific-calculator",
+    "fraction-calculator",
+    "percentage-calculator",
+    "graphing-calculator",
+    "conversion-calculator",
+    "half-life-calculator",
+    "percent-error-calculator",
+    "finance-calculator",
   ],
   'half-life-calculator': [
-    'scientific-calculator', 'scientific-notation-calculator', 'statistics-calculator',
-    'triangle-calculator', 'date-calculator', 'percent-error-calculator'
+    "scientific-calculator",
+    "scientific-notation-calculator",
+    "statistics-calculator",
+    "triangle-calculator",
+    "date-calculator",
+    "percent-error-calculator",
+    "finance-calculator",
   ],
   'volume-calculator': [
-    'density-calculator', 'liters-to-gallons', 'cups-to-ml',
-    'acres-to-square-feet', 'conversion-calculator',
-    'triangle-calculator', 'concrete-calculator'
+    "density-calculator",
+    "liters-to-gallons",
+    "cups-to-ml",
+    "acres-to-square-feet",
+    "conversion-calculator",
+    "triangle-calculator",
+    "concrete-calculator",
+    "finance-calculator",
   ],
   'percent-error-calculator': [
-    'scientific-calculator', 'percentage-calculator', 'margin-calculator', 'standard-deviation-calculator',
-    'statistics-calculator', 'half-life-calculator', 'scientific-notation-calculator'
+    "scientific-calculator",
+    "percentage-calculator",
+    "margin-calculator",
+    "standard-deviation-calculator",
+    "statistics-calculator",
+    "half-life-calculator",
+    "scientific-notation-calculator",
+    "finance-calculator",
   ],
   'binary-calculator': [
-    'scientific-calculator', 'scientific-notation-calculator', 'percentage-calculator',
-    'subnet-calculator', 'ip-subnet-calculator', 'conversion-calculator', 'mb-to-gb'
+    "scientific-calculator",
+    "scientific-notation-calculator",
+    "percentage-calculator",
+    "subnet-calculator",
+    "ip-subnet-calculator",
+    "conversion-calculator",
+    "mb-to-gb",
+    "finance-calculator",
   ],
   'z-score-calculator': [
     'standard-deviation-calculator', 'statistics-calculator', 'probability-calculator', 'p-value-calculator', 't-test-calculator', 'variance-calculator', 'confidence-interval-calculator'
@@ -1201,12 +1308,23 @@ export const calculatorRelationships: Record<string, string[]> = {
 
   // ─── Other / Utility ─────────────────────────────
   'age-calculator': [
-    'date-calculator', 'time-calculator', 'due-date-calculator',
-    'hours-calculator', 'bmi-calculator', 'height-calculator'
+    "date-calculator",
+    "time-calculator",
+    "due-date-calculator",
+    "hours-calculator",
+    "bmi-calculator",
+    "height-calculator",
+    "finance-calculator",
   ],
   'date-calculator': [
-    'age-calculator', 'time-calculator', 'hours-calculator',
-    'due-date-calculator', 'hourly-to-salary-calculator', 'biweekly-salary-calculator', 'pregnancy-calculator'
+    "age-calculator",
+    "time-calculator",
+    "hours-calculator",
+    "due-date-calculator",
+    "hourly-to-salary-calculator",
+    "biweekly-salary-calculator",
+    "pregnancy-calculator",
+    "finance-calculator",
   ],
   'time-calculator': [
     'hours-calculator', 'date-calculator', 'age-calculator', 'biweekly-salary-calculator',
@@ -1218,16 +1336,29 @@ export const calculatorRelationships: Record<string, string[]> = {
     'hourly-to-salary-calculator', 'biweekly-salary-calculator', 'currency-calculator', 'age-calculator', 'pace-calculator'
   ],
   'gpa-calculator': [
-    'grade-calculator', 'percentage-calculator', 'college-cost-calculator',
-    'statistics-calculator', 'student-loan-calculator'
+    "grade-calculator",
+    "percentage-calculator",
+    "college-cost-calculator",
+    "statistics-calculator",
+    "student-loan-calculator",
+    "finance-calculator",
   ],
   'grade-calculator': [
-    'gpa-calculator', 'percentage-calculator', 'statistics-calculator',
-    'college-cost-calculator', 'fraction-calculator'
+    "gpa-calculator",
+    "percentage-calculator",
+    "statistics-calculator",
+    "college-cost-calculator",
+    "fraction-calculator",
+    "finance-calculator",
   ],
   'concrete-calculator': [
-    'conversion-calculator', 'percentage-calculator', 'triangle-calculator',
-    'scientific-calculator', 'fraction-calculator', 'volume-calculator'
+    "conversion-calculator",
+    "percentage-calculator",
+    "triangle-calculator",
+    "scientific-calculator",
+    "fraction-calculator",
+    "volume-calculator",
+    "finance-calculator",
   ],
   'conversion-calculator': [
     'scientific-calculator', 'fraction-calculator', 'percentage-calculator',
@@ -1250,11 +1381,19 @@ export const calculatorRelationships: Record<string, string[]> = {
     "inflation-calculator",
   ],
   'subnet-calculator': [
-    'ip-subnet-calculator', 'binary-calculator', 'mb-to-gb',
-    'conversion-calculator', 'scientific-calculator', 'percentage-calculator'
+    "ip-subnet-calculator",
+    "binary-calculator",
+    "mb-to-gb",
+    "conversion-calculator",
+    "scientific-calculator",
+    "percentage-calculator",
+    "finance-calculator",
   ],
   'ip-subnet-calculator': [
-    'binary-calculator', 'subnet-calculator', 'conversion-calculator'
+    "binary-calculator",
+    "subnet-calculator",
+    "conversion-calculator",
+    "finance-calculator",
   ],
   'cd-calculator': [
     "high-yield-savings-calculator",
@@ -1263,7 +1402,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "dividend-reinvestment-calculator",
     "investment-calculator",
     "interest-rate-calculator",
-    "future-value-calculator",
+    "finance-calculator",
     "credit-cards-payoff",
     "irr-calculator",
     "savings-calculator",
@@ -1272,6 +1411,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "loan-calculator",
     "bond-calculator",
     "budget-calculator",
+    "future-value-calculator",
   ],
   // ─── Financial: High-RPM & Programmatic Finance Hubs ───
   's-and-p-500-calculator': [
@@ -1321,10 +1461,11 @@ export const calculatorRelationships: Record<string, string[]> = {
     "margin-calculator",
     "currency-calculator",
     "vat-calculator",
-    "bond-calculator",
+    "finance-calculator",
     "credit-cards-payoff",
     "compound-interest-calculator",
     "investment-calculator",
+    "bond-calculator",
   ],
   'cagr-calculator': [
     "high-yield-savings-calculator",
@@ -1359,10 +1500,11 @@ export const calculatorRelationships: Record<string, string[]> = {
     "future-value-calculator",
     "investment-calculator",
     "interest-rate-calculator",
-    "compound-interest-calculator",
+    "finance-calculator",
     "savings-calculator",
     "cd-calculator",
     "inflation-calculator",
+    "compound-interest-calculator",
   ],
   'take-home-pay-calculator': [
     'high-yield-savings-calculator', 'rent-calculator', 'biweekly-salary-calculator', 'hourly-to-salary-calculator',
@@ -1412,12 +1554,13 @@ export const calculatorRelationships: Record<string, string[]> = {
     "irr-calculator",
     "margin-calculator",
     "bond-calculator",
-    "interest-rate-calculator",
+    "finance-calculator",
     "savings-calculator",
     "investment-calculator",
     "real-estate-calculator",
     "mortgage-calculator",
     "rental-property-calculator",
+    "interest-rate-calculator",
   ],
   'mortgage-refinance-calculator': [
     'mortgage-amortization-calculator', 'rent-calculator', 'interest-rate-calculator', 'amortization-calculator',
@@ -1439,9 +1582,18 @@ export const calculatorRelationships: Record<string, string[]> = {
     "high-yield-savings-calculator",
   ],
   '30-year-mortgage-calculator': [
-    'mortgage-calculator', 'mortgage-amortization-calculator', 'rent-calculator', 'amortization-calculator',
-    'interest-calculator', 'budget-calculator', 'payment-calculator', 'high-yield-savings-calculator',
-    '15-year-mortgage-calculator', 'down-payment-calculator', 'house-affordability-calculator'
+    "mortgage-calculator",
+    "mortgage-amortization-calculator",
+    "rent-calculator",
+    "amortization-calculator",
+    "interest-calculator",
+    "budget-calculator",
+    "payment-calculator",
+    "finance-calculator",
+    "15-year-mortgage-calculator",
+    "down-payment-calculator",
+    "house-affordability-calculator",
+    "high-yield-savings-calculator",
   ],
   'jumbo-mortgage-calculator': [
     "mortgage-calculator",

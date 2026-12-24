@@ -1,72 +1,62 @@
 ---
 title: "Finanzrechner"
-metaTitle: "Finanzrechner — TVM-Rechner (FV, PV, PMT, I/Y, N)"
-description: "Berechnen Sie Endwert (FV), Barwert (PV), Rate (PMT), Zinssatz (I/Y) und Laufzeit (N) nach dem Zeitwert des Geldes – mit vorschüssig/nachschüssig, Plan und CSV-Export."
-metaDescription: "Kostenloser TVM-Finanzrechner: Endwert (FV), Barwert (PV), Rate (PMT), Zinssatz (I/Y) & Laufzeit (N) berechnen – inkl. Diagramm, Jahresplan & CSV."
-metaKeywords: "finanzrechner, tvm rechner, zeitwert des geldes, endkapital berechnen, barwert formel, ratenrechner, zinseszins sparplan, realrendite"
+metaTitle: "Finanzrechner 2026 – TVM (FV, PV, PMT, I/Y, N)"
+description: "Berechnen Sie alle 5 TVM-Größen: Endwert (FV), Barwert (PV), Rate (PMT), Zinssatz (I/Y) und Laufzeit (N) mit vorschüssig/nachschüssig, Inflation und CSV-Plan."
+metaDescription: "Finanzrechner 2026 (TVM): Endwert (FV), Barwert (PV), Rate (PMT), Zinssatz (I/Y) & Laufzeit (N) mit P/Y, C/Y, Effektivzins, Inflation und CSV-Export."
+metaKeywords: "finanzrechner 2026, tvm rechner, zeitwert des geldes, endwert berechnen, barwert formel, ratenrechner, zinssatz berechnen"
 faqs:
-  - question: "Was bedeutet der Zeitwert des Geldes in der Praxis?"
-    answer: "Der Zeitwert des Geldes besagt, dass ein heute verfügbarer Euro mehr wert ist als derselbe Euro in der Zukunft. Wer Kapital sofort anlegt, erzielt Zinsen oder Renditen – und verliert bei aufgeschobenen Zahlungen sowohl diesen Zinseszins als auch reale Kaufkraft durch Inflation."
-  - question: "Wie wirkt sich die Verzinsungshäufigkeit auf mein Endkapital aus?"
-    answer: "Je häufiger Zinsen gutgeschrieben und wiederverzinst werden, desto höher fällt der effektive Jahreszins (EAR) aus. Bei 6,00 % Nominalzins liegt die Effektivverzinsung bei jährlicher Gutschrift bei exakt 6,00 %, bei quartalsweiser Gutschrift bei 6,14 % und bei monatlicher Verzinsung bei 6,17 %."
-  - question: "Rechnet der Finanzrechner mit vorschüssigen oder nachschüssigen Einzahlungen?"
-    answer: "Der Finanzrechner unterstützt beide Modi direkt per Umschalter: nachschüssige Zahlungen am Periodenende (END, Standard für Kredite und Baufinanzierungen) sowie vorschüssige Zahlungen am Periodenbeginn (BGN, üblich für Mieten, Leasing und Sparpläne zum Monatsersten)."
-  - question: "Berücksichtigt der Rechner Inflation und reale Kaufkraft?"
-    answer: "Ja. Über das optionale Feld für die jährliche Inflationsrate berechnet der TVM-Finanzrechner neben dem nominalen Endkapital automatisch den inflationsbereinigten Realwert in heutiger Kaufkraft sowie eine separate Kurve im Verlaufsdiagramm."
-  - question: "Kann ich den Finanzrechner auch in Euro oder Schweizer Franken verwenden?"
-    answer: "Ja, die Zinseszins- und Rentenformel ist vollständig währungsunabhängig. Solange Startkapital und jährliche Zuzahlung in derselben Währung eingegeben werden – etwa in Euro (€) oder Schweizer Franken (CHF) –, gilt das berechnete Endkapital eins zu eins in genau dieser Währung."
+  - question: "Welche fünf finanzmathematischen Größen löst dieser TVM-Finanzrechner?"
+    answer: "Sie können jede der fünf Kernvariablen des Zeitwerts des Geldes (TVM) berechnen: Endwert (FV), periodische Rate (PMT), jährlicher Nominalzins (I/Y), Laufzeit in Perioden (N) und Barwert (PV). Geben Sie vier bekannte Werte ein und wählen Sie den Tab der gesuchten fünften Größe."
+  - question: "Warum werden Einlagen und Kreditraten mit negativem Vorzeichen (−) eingegeben?"
+    answer: "Nach der internationalen Cashflow-Konvention (TI BA II Plus, HP 12C, Excel) sind Zahlungsabflüsse aus Ihrer Sicht negativ (−), während Zuflüsse (Kreditauszahlung oder Auszahlung eines Endkapitals) positiv (+) eingegeben werden."
+  - question: "Welchen Unterschied macht nachschüssige (END) gegenüber vorschüssiger (BGN) Zahlung?"
+    answer: "Nachschüssige Zahlungen (END) erfolgen am Periodenende (Standard für Kredite und Baufinanzierungen). Vorschüssige Zahlungen (BGN) erfolgen am Periodenbeginn (Miete, Leasing, Sparpläne zum 1.) und bringen eine volle Zinsperiode extra: Bei 10.000 € Start + 200 €/Monat zu 6 % über 15 Jahre steigt der Endwert von 82.704,68 € auf 82.995,50 € (+290,82 €)."
+  - question: "Wie berücksichtigt der Rechner abweichende Zahlungs- (P/Y) und Zinsperioden (C/Y)?"
+    answer: "Weichen Zahlungsfrequenz (P/Y) und Verzinsungsintervall (C/Y) voneinander ab, rechnet die Engine automatisch den exakten Periodenzins r = (1 + I/Y / C/Y)^(C/Y / P/Y) − 1 sowie den effektiven Jahreszins (EAR) aus."
+  - question: "Wie ermittelt der Finanzrechner den Zinssatz (I/Y) bei laufenden Raten?"
+    answer: "Bei PMT = 0 liefert die Wurzelformel eine geschlossene Lösung. Bei laufenden Raten entsteht ein Polynom N-ten Grades, das unsere Engine per analytischem Newton-Raphson-Verfahren kombiniert mit eingegrenzter Bisektion auf über 12 Nachkommastellen löst."
+  - question: "Zeigt der Finanzrechner auch die reale Kaufkraft nach Inflation an?"
+    answer: "Ja. Tragen Sie eine jährliche Inflationsrate ein, um das nominale Endkapital auf heutige Euro abzuzinsen. Bei 82.704,68 € nach 15 Jahren und 2,0 % Inflation beträgt die reale Kaufkraft 61.450,79 €."
+  - question: "Kann ich damit auch Baufinanzierungen und Autokredite kalkulieren?"
+    answer: "Ja. Geben Sie den Kreditbetrag als positiven Barwert (PV), FV = 0, die Laufzeit in Monaten (N) und den Sollzins (I/Y) ein und wählen Sie den Tab PMT. Für 35.000 € über 60 Monate zu 5,9 % ergibt sich exakt −675,02 €/Monat (5.501,31 € Gesamtzinsen)."
+  - question: "Welche Steuerregeln gelten im DACH-Raum für langfristige Kapitalerträge?"
+    answer: "In Deutschland gilt oberhalb des Sparer-Pauschbetrags (1.000 € / 2.000 € gemeinsam) die Abgeltungssteuer von 26,375 % inkl. SolZ; in Österreich 25 % bzw. 27,5 % KESt; in der Schweiz werden Zinsen als Einkommen besteuert, während private Kursgewinne in der Regel steuerfrei bleiben."
 ---
 
-Ein Euro heute ist mehr wert als ein Euro in zehn Jahren – diese Grundregel bildet das Fundament jeder seriösen Vermögensplanung. Wer für die Altersvorsorge spart, eine Immobilienanzahlung aufbaut, ein Ausbildungskonto für Kinder anlegt oder eine Abfindung investiert, muss das Zusammenspiel aus Startkapital, laufenden Einzahlungen, Zinssatz, Verzinsungsintervall und Anlagehorizont präzise beziffern können. Genau dieses Prinzip des **Zeitwerts des Geldes** macht unser **Finanzrechner** greifbar: Er projiziert das Endkapital (Zukunftswert), trennt eigene Einzahlungen sauber vom erzielten Zinseszins und visualisiert den exponentiellen Vermögensverlauf Jahr für Jahr.
+Ein Euro heute ist mehr wert als ein Euro in zehn Jahren — genau dieses Prinzip des **Zeitwerts des Geldes (TVM)** verbindet jede Kredit-, Sparplan-, Anleihen- und Vorsorgerechnung über fünf Größen: **`FV`**, **`PV`**, **`PMT`**, **`I/Y`** und **`N`**. Unser **Finanzrechner (TVM-Studio)** arbeitet mit **TI BA II Plus / HP 12C / Excel-Präzision** über alle fünf Modi, **nachschüssige (`END`)** und **vorschüssige (`BGN`)** Zahlungen, unabhängige **`P/Y` & `C/Y`**-Frequenzen (inklusive stetiger Verzinsung), **Inflationsbereinigung** sowie Jahres- und Periodenpläne als **CSV** (`€`, `CHF`, `$`).
 
-## Die maßgeblichen Formeln: Endkapital, Barwert und Effektivzins
+## Einheitliche TVM-Gleichung für alle fünf Berechnungsmodi
 
-Der Rechner kombiniert zwei klassische Bausteine der Finanzmathematik: die Aufzinsung eines einmaligen Startkapitals und den Endwert einer nachschüssigen, gleichmäßigen Zahlungsreihe. Die angegebene jährliche Zuzahlung wird dazu gleichmäßig auf die gewählten Zinsperioden pro Jahr aufgeteilt (`m = 1` für jährlich, `m = 4` für vierteljährlich, `m = 12` für monatlich):
+Alle fünf Tabs lösen dieselbe exakte finanzmathematische Gleichgewichtsformel mit effektivem Periodenzins $r$ und Zahlungsfaktor $t \in \{0\ (\text{END}), 1\ (\text{BGN})\}$:
 
-```text
-Periodenzinssatz:      i = r / m        und   Gesamtperioden: n = m × t
-Periodische Rate:      R = Z_jahr / m
-Endkapital (i > 0):    EW = BW × (1 + i)^n + R × [((1 + i)^n − 1) / i]
-Endkapital (i = 0):    EW = BW + Z_jahr × t
-Zinsertrag gesamt:     Z_ges = EW − (BW + Z_jahr × t)
-Barwert (Abzinsung):   BW = EW / (1 + i)^n
-Effektiver Jahreszins: i_eff = (1 + r / m)^m − 1
-Realrendite (Fisher):  r_real = (1 + r_nom) / (1 + π) − 1
-```
+$$PV(1 + r)^N + \text{PMT}(1 + r \cdot t)\frac{(1 + r)^N - 1}{r} + FV = 0, \qquad r = \left(1 + \frac{I/Y}{C/Y}\right)^{C/Y / P/Y} - 1$$
 
-Dabei stehen **BW** für den Barwert beziehungsweise das Startkapital in Euro (`€`, international oft `PV`), **Z_jahr** für die jährliche Zuzahlung (`PMT`), **r** für den nominalen Jahreszinssatz als Dezimalzahl (etwa `0,06` für `6,0 %`), **m** für die Anzahl der Zinsgutschriften pro Jahr, **t** für den Anlagehorizont in Jahren, **EW** für den Zukunftswert (`FV`) und **π** für die jährliche Inflationsrate.
+Bei stetiger Verzinsung gilt $r = e^{(I/Y)/(P/Y)} - 1$; bei Nullzins ($r = 0$) vereinfacht sich die Formel exakt zu $PV + \text{PMT} \cdot N + FV = 0$.
 
-Mit der umgekehrten **Barwertformel** lässt sich zudem prüfen, welchen heutigen Gegenwert eine künftige Auszahlung besitzt: Benötigen Sie in **10 Jahren** exakt **50.000,00 €** und kalkulieren mit **6,00 %** jährlicher Rendite (`m = 1`), müssen Sie heute `50.000 / 1,06^10 = 27.919,74 €` anlegen. Zur raschen Überschlagsrechnung im Kopf hilft außerdem die bewährte **72er-Regel**: Teilen Sie die Zahl 72 durch den jährlichen Zinssatz in Prozent, erhalten Sie die ungefähre Verdopplungszeit einer Einmalanlage – bei **6,0 %** also rund **12 Jahre** (exakt `11,90 Jahre`).
+## Geprüfte Praxisbeispiele über alle 5 TVM-Modi
 
-## Rechenbeispiel: 10.000 € Startkapital plus 200 € Sparplan über 15 Jahre
+| Szenario (Modus) | Eingaben (`P/Y = 12`) | Berechnetes Ergebnis | Gesamtzinsen | Effektivzins |
+| :--- | :--- | ---: | ---: | :---: |
+| **Sparplan 15 J. (`FV`, `END`)** | `N=180`, `6,0%`, `PV=-10.000 €`, `PMT=-200 €`, `2%` Infl. | **+82.704,68 €** *(Real: 61.450,79 €)* | 36.704,68 € | 6,168 % |
+| **Sparplan 15 J. (`FV`, `BGN`)** | `N=180`, `6,0%`, `PV=-10.000 €`, `PMT=-200 €`, Monatsanfang | **+82.995,50 €** *(+290,82 €)* | 36.995,50 € | 6,168 % |
+| **Altersvorsorge (`FV`)** | `N=240`, `7,2%`, `PV=-25.000 €`, `PMT=-1.000 €`, `2,5%` Infl. | **+638.826,69 €** *(Real: 389.857,37 €)* | 373.826,69 € | 7,442 % |
+| **30-J.-Hypothek (`PMT`)** | `N=360`, `6,5%`, `PV=+400.000 €`, `FV=0 €` | **−2.528,27 € / Mon.** | 510.177,95 € | 6,697 % |
+| **Autokredit (`PMT`)** | `N=60`, `5,9%`, `PV=+35.000 €`, `FV=0 €` | **−675,02 € / Mon.** | 5.501,31 € | 6,062 % |
+| **Zielrendite (`I/Y`)** | `N=180`, `PV=-50.000 €`, `PMT=-500 €`, `FV=+500.000 €` | **11,2353 % p. a.** | 360.000,00 € | 11,832 % |
+| **Zeit bis 1 Mio. (`N`)** | `8,0%`, `PV=-50.000 €`, `PMT=-1.500 €`, `FV=+1 Mio. €` | **224,83 Mon. (18,74 J.)** | 612.747,67 € | 8,300 % |
+| **Barwert-Abzinsung (`PV`)** | `N=120`, `8,0%`, `PMT=+500 €`, `FV=+100.000 €` | **−86.263,09 €** | 73.736,91 € | 8,300 % |
 
-Angenommen, Sie investieren **10.000,00 €** als Einmalanlage und sparen zusätzlich **2.400,00 € pro Jahr** (entspricht **200,00 € monatlich**) in ein breit gestreutes Depot mit einer angenommenen nominalen Rendite von **6,00 % p. a.** bei **monatlicher Verzinsung** (`m = 12`) über **15 Jahre** (`t = 15`).
+## Praxistipps für die Finanzplanung im DACH-Raum
 
-1. **Periodenwerte bestimmen:** Der monatliche Zinssatz beträgt `i = 0,06 / 12 = 0,005` (`0,5 %`), die Laufzeit umfasst `n = 12 × 15 = 180` Zinsperioden, und die Monatsrate liegt bei `R = 2.400 / 12 = 200,00 €`.
-2. **Aufzinsungsfaktor berechnen:** `(1 + 0,005)^180 = 2,454094`. Durch die monatliche Wiederanlage steigt der effektive Jahreszins von 6,00 % nominal auf `1,005^12 − 1 = 6,17 %`.
-3. **Wachstum des Startkapitals:** `10.000,00 € × 2,454094 = 24.540,94 €`.
-4. **Wachstum der laufenden Einzahlungen:** `200,00 € × [(2,454094 − 1) / 0,005] = 200,00 € × 290,818712 = 58.163,74 €`.
-5. **Gesamtergebnis zusammenführen:** Das Endkapital erreicht **82.704,68 €** (auf volle Euro gerundet `82.705 €`). Davon stammen **46.000,00 €** aus eigenen Einzahlungen (`10.000 € + 15 × 2.400 €`) und **36.704,68 €** aus reinem Zinseszins – das entspricht bereits **44,4 %** des gesamten Endvermögens.
+- **Vorzeichen konsequent setzen:** Für die Suche nach `I/Y` oder `N` müssen Abflüsse (`−`) und Zuflüsse (`+`) entgegengesetzte Vorzeichen tragen; ein Klick auf **+/−** korrigiert Vorzeichen sofort.
+- **Immer nach Effektivzins (`EAR`) vergleichen:** `7,20 %` Nominalzins entsprechen jährlich `7,200 %`, quartalsweise `7,397 %`, monatlich `7,442 %` und stetig `7,466 %` Effektivzins.
+- **Steuern & Kosten direkt berücksichtigen:** Für Sparpläne inkl. `26,375 %` Abgeltungssteuer und `1.000 €` Freibetrag nutzen Sie unseren [Sparrechner](/de/rechner/spar-rechner), für unregelmäßige Cashflows den [IRR-Rechner](/de/rechner/irr-rechner).
 
-Zum Vergleich: Bei rein **jährlicher** Verzinsung (`m = 1`, nachschüssige Jahresrate am Jahresende) kämen bei identischen Einzahlungen nur **79.827,91 €** zusammen – ein Unterschied von **2.876,77 €**, weil monatliche Raten im Durchschnitt rund ein halbes Jahr früher im Markt arbeiten. Bei quartalsweiser Verzinsung (`m = 4`) liegt das Ergebnis mit **82.160,99 €** knapp unter der monatlichen Variante.
+## Verwandte Finanz-, TVM- und Kreditrechner
 
-## Vergleichstabelle: Zinseszinseffekt über verschiedene Laufzeiten und Renditen
+Vertiefen Sie Ihre Planung mit unseren spezialisierten Finanzwerkzeugen:
 
-Die folgende Übersicht zeigt für **10.000 € Startkapital** und **2.400 € jährliche Einzahlung** bei monatlicher Verzinsung, wie stark Anlagehorizont und Zinssatz das Endvermögen hebeln (alle Beträge in €):
-
-| Laufzeit | Einzahlungen (in €) | 4,0 % p. a. (in €) | 6,0 % p. a. (in € / Zinsanteil) | 8,0 % p. a. (in €) |
-| :--- | :--- | :--- | :--- | :--- |
-| **5 Jahre** | 22.000,00 | 25.469,76 | 27.442,51 (19,8 %) | 29.593,83 |
-| **10 Jahre** | 34.000,00 | 44.358,29 | 50.969,84 (33,3 %) | 58.785,61 |
-| **15 Jahre** | 46.000,00 | 67.421,11 | 82.704,68 (44,4 %) | 102.276,86 |
-| **20 Jahre** | 58.000,00 | 95.580,75 | 125.510,22 (53,8 %) | 167.072,11 |
-| **30 Jahre** | 82.000,00 | 171.944,86 | 261.128,76 (68,6 %) | 407.429,19 |
-
-Zwischen Jahr 20 und Jahr 30 mehr als verdoppelt sich das Endkapital bei 6,0 % p. a., obwohl lediglich weitere **24.000 €** eingezahlt werden: Über zwei Drittel des gesamten Vermögens (**68,6 %**) speisen sich dann allein aus dem Zinseszinseffekt. Ein früher Sparbeginn wiegt langfristig deutlich schwerer als eine spät erhöhte Sparrate, weil frühe Beiträge mehr Zinsperioden durchlaufen.
-
-## Praxistipps und Steuerregeln für die Finanzplanung im DACH-Raum
-
-- **Kapitalertragsteuern realistisch einkalkulieren:** In **Deutschland** unterliegen Zinsen, Dividenden und realisierte Kursgewinne oberhalb des Sparer-Pauschbetrags (**1.000 €** je Einzelperson, **2.000 €** bei Zusammenveranlagung) der Abgeltungsteuer von **26,375 %** inklusive Solidaritätszuschlag (zzgl. eventueller Kirchensteuer; bei Aktien-ETFs greifen 30 % Teilfreistellung sowie die jährliche Vorabpauschale). In **Österreich** werden **27,5 % KESt** einbehalten; in der **Schweiz** zählen Zinsen und Dividenden zum regulären Einkommen, während private Kapitalgewinne grundsätzlich steuerfrei bleiben.
-- **Inflation nicht mit Nominalzinsen verwechseln:** Eine Anlage mit **6,0 %** Nominalrendite erzielt bei **2,5 %** Teuerung nach der Fisher-Gleichung nur eine reale Kaufkraftsteigerung von `(1,06 / 1,025) − 1 = 3,41 % p. a.`. Prüfen Sie langfristige Vorsorgeziele deshalb immer einmal nominal und einmal mit konservativer Realrendite.
-- **Laufende Produktkosten direkt vom Zinssatz abziehen:** Eine jährliche Verwaltungsgebühr (TER) von **1,50 %** gegenüber einem günstigen Indexfonds mit **0,20 %** drückt Ihre Nettorendite dauerhaft um **1,30 Prozentpunkte** – über 25 Jahre schmälert allein diese Kostendifferenz das Endvermögen um zehntausende Euro.
-- **Renditeschwankungen und Entnahmephase bedenken:** Der Finanzrechner unterstellt eine geglättete Durchschnittsrendite. An den Kapitalmärkten schwanken Jahreserträge erheblich; besonders kurz vor dem geplanten Auszahlungszeitpunkt entscheidet die zeitliche Reihenfolge guter und schwacher Börsenjahre (Renditereihenfolgerisiko) über das tatsächliche Endresultat.
+- **TVM & Zinseszins:** [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner) · [Barwertrechner](/de/rechner/barwertrechner) · [Zinseszinsrechner](/de/rechner/zinseszinsrechner) · [Zinsrechner](/de/rechner/zinsrechner) · [Zinssatzrechner](/de/rechner/zinssatzrechner) · [Annuitätenrechner](/de/rechner/annuitaetenrechner)
+- **Kredite & Tilgung:** [Zahlungsrechner](/de/rechner/zahlungsrechner) · [Tilgungsrechner](/de/rechner/tilgungsrechner) · [Kreditrechner](/de/rechner/kreditrechner) · [Hypothekenrechner](/de/rechner/hypothekenrechner) · [Autokreditrechner](/de/rechner/autokreditrechner) · [Privatkredit-Rechner](/de/rechner/privatkredit-rechner)
+- **Geldanlage & Vorsorge:** [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner) · [IRR-Rechner](/de/rechner/irr-rechner) · [Anleihenrechner](/de/rechner/anleihenrechner) · [Rentenrechner](/de/rechner/rentenrechner) · [Sparrechner](/de/rechner/spar-rechner) · [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner)
+- **Inflation, Währung & Budget:** [Inflationsrechner](/de/rechner/inflationsrechner) · [Währungsrechner](/de/rechner/waehrungsrechner) · [Budgetrechner](/de/rechner/budgetrechner) · [Kreditkarten-Abzahlungsrechner](/de/rechner/kreditkarten-abbezahlen)

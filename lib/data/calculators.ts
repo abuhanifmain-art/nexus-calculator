@@ -511,10 +511,46 @@ const baseCalculators: CalculatorDef[] = [
     category: "Financial",
     description: "Solve Time Value of Money (TVM) equations for Future Value (FV), Present Value (PV), Periodic Payment (PMT), Interest Rate (I/Y), and Periods (N) with full schedules.",
     meta: {
-      title: "Finance Calculator — TVM Solver (FV, PV, PMT, I/Y, N)",
-      description: "Free TVM Finance Calculator to solve Future Value (FV), Present Value (PV), Payment (PMT), Interest Rate (I/Y) & Periods (N) with schedules & CSV.",
-      keywords: "finance calculator, financial calculator, tvm calculator, time value of money, future value calculator, present value calculator, pmt calculator, interest rate solver",
-      lastUpdated: "2026-12-13"
+      title: "Finance Calculator 2026 — TVM (FV, PV, PMT, I/Y, N)",
+      description: "2026 TVM Finance Calculator: solve Future Value (FV), Present Value (PV), Payment (PMT), Interest Rate (I/Y) & Periods (N) with P/Y, C/Y, END/BGN & CSV.",
+      keywords: "finance calculator 2026, financial calculator, tvm calculator, time value of money, future value calculator, present value calculator, pmt calculator, interest rate solver",
+      lastUpdated: "2026-12-24"
+    },
+    translations: {
+      es: {
+        title: "Calculadora Financiera",
+        description: "Resuelva las 5 variables del Valor del Dinero en el Tiempo (TVM): Valor Futuro (FV), Valor Presente (PV), Cuota (PMT), Tasa (I/Y) y Períodos (N) con tablas y CSV.",
+        meta: {
+          title: "Calculadora Financiera 2026 — TVM (FV, PV, PMT)",
+          description: "Calculadora financiera TVM 2026: calcule Valor Futuro (FV), Valor Presente (PV), Pago (PMT), Tasa (I/Y) y Períodos (N) con TAE, inflación y tabla CSV.",
+          keywords: "calculadora financiera 2026, valor del dinero en el tiempo, tvm calculadora, valor futuro, valor presente, cuota periodica, tasa interes"
+        }
+      },
+      fr: {
+        title: "Calculatrice Financière",
+        description: "Résolvez les 5 variables TVM : Valeur Future (FV), Valeur Actuelle (PV), Mensualité (PMT), Taux (I/Y) et Périodes (N) avec capitalisation P/Y, C/Y et export CSV.",
+        meta: {
+          title: "Calculatrice Financière 2026 — TVM (FV, PV, PMT)",
+          description: "Calculatrice financière TVM 2026 : Valeur Future (FV), Valeur Actuelle (PV), Mensualité (PMT), Taux (I/Y), Périodes (N), capitalisation continue, inflation et CSV.",
+          keywords: "calculatrice financiere 2026, valeur temporelle argent, tvm calculateur, valeur future, valeur actuelle, mensualite pmt, taux effectif"
+        }
+      },
+      de: {
+        title: "Finanzrechner",
+        description: "Berechnen Sie alle 5 TVM-Größen: Endwert (FV), Barwert (PV), Rate (PMT), Zinssatz (I/Y) und Laufzeit (N) mit vorschüssig/nachschüssig, Inflation und CSV-Plan.",
+        meta: {
+          title: "Finanzrechner 2026 – TVM (FV, PV, PMT, I/Y, N)",
+          description: "Finanzrechner 2026 (TVM): Endwert (FV), Barwert (PV), Rate (PMT), Zinssatz (I/Y) & Laufzeit (N) mit P/Y, C/Y, Effektivzins, Inflation und CSV-Export.",
+          keywords: "finanzrechner 2026, tvm rechner, zeitwert des geldes, endwert berechnen, barwert formel, ratenrechner, zinssatz berechnen"
+        }
+      }
+    },
+    defaultValues: {
+      n: 240,
+      iy: 7.2,
+      pv: -25000,
+      pmt: -1000,
+      fv: 0
     },
     fields: [
       { id: "n", label: "Number of Periods (N)", type: "number", defaultValue: 240, min: 1, max: 1200, unit: "periods" },

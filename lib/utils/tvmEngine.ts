@@ -852,20 +852,69 @@ export function solveTvm(inputs: TvmInputs): TvmResult {
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
-// CSV SCHEDULE EXPORTER
+// CSV SCHEDULE EXPORTER (RFC-4180 + Formula-Injection Guard + Optional i18n)
 // ─────────────────────────────────────────────────────────────────────────────
+
+export interface TvmCsvLabels {
+  title: string;
+  solvedVariable: string;
+  year: string;
+  period: string;
+  startBalance: string;
+  annualPayment: string;
+  payment: string;
+  annualInterest: string;
+  interest: string;
+  endBalance: string;
+  cumInterest: string;
+  realEndBalance: string;
+}
+
+const DEFAULT_CSV_LABELS: TvmCsvLabels = {
+  title: 'Nexus Finance Calculator (TVM) Schedule',
+  solvedVariable: 'Solved Variable',
+  year: 'Year',
+  period: 'Period',
+  startBalance: 'Starting Balance',
+  annualPayment: 'Annual Payments',
+  payment: 'Payment',
+  annualInterest: 'Annual Interest',
+  interest: 'Interest',
+  endBalance: 'Ending Balance',
+  cumInterest: 'Cumulative Interest',
+  realEndBalance: 'Real Ending Balance',
+};
+
+function escapeCsvCell(value: string | number): string {
+  const s = String(value);
+  const isNumeric = /^-?\d+(?:\.\d+)?$/.test(s);
+  const safe = !isNumeric && /^[=+\-@\t\r]/.test(s) ? `'${s}` : s;
+  return `"${safe.replace(/"/g, '""')}"`;
+}
 
 export function generateTvmScheduleCsv(
   result: TvmSolveSuccess,
   view: 'annual' | 'periodic',
-  currencySymbol = '$'
+  currencySymbol = '$',
+  customLabels?: Partial<TvmCsvLabels>
 ): string {
-  const esc = (v: string | number) => `"${String(v).replace(/"/g, '""')}"`;
+  const L: TvmCsvLabels = { ...DEFAULT_CSV_LABELS, ...customLabels };
+  const esc = escapeCsvCell;
   const fmt = (v: number) => v.toFixed(2);
   const metaHeader = [
-    `"Nexus Finance Calculator (TVM) Schedule"`,
-    `"Solved Variable",${esc(result.solveFor)},${esc(result.solveFor === 'N' ? result.n.toFixed(4) : result.solveFor === 'IY' ? `${result.iy.toFixed(4)}%` : `${currencySymbol}${result.solvedValue.toFixed(2)}`)}`,
-    `"N (Periods)",${fmt(result.n)},"I/Y (%)",${result.iy.toFixed(4)},"EAR/APY (%)",${result.earPercent.toFixed(4)}`,
+    esc(L.title),
+    [
+      esc(L.solvedVariable),
+      esc(result.solveFor),
+      esc(
+        result.solveFor === 'N'
+          ? result.n.toFixed(4)
+          : result.solveFor === 'IY'
+          ? `${result.iy.toFixed(4)}%`
+          : `${currencySymbol}${result.solvedValue.toFixed(2)}`
+      ),
+    ].join(','),
+    `"N",${fmt(result.n)},"I/Y (%)",${result.iy.toFixed(4)},"EAR/APY (%)",${result.earPercent.toFixed(4)}`,
     `"PV",${fmt(result.pv)},"PMT",${fmt(result.pmt)},"FV",${fmt(result.fv)}`,
     `"P/Y",${result.py},"C/Y",${esc(result.cy)},"Timing",${esc(result.timing)}`,
     ``,
@@ -873,13 +922,13 @@ export function generateTvmScheduleCsv(
 
   if (view === 'annual') {
     const headers = [
-      'Year',
-      `Starting Balance (${currencySymbol})`,
-      `Annual Payments (${currencySymbol})`,
-      `Annual Interest (${currencySymbol})`,
-      `Ending Balance (${currencySymbol})`,
-      `Cumulative Interest (${currencySymbol})`,
-      ...(result.inflationRate > 0 ? [`Real Ending Balance (${currencySymbol})`] : []),
+      L.year,
+      `${L.startBalance} (${currencySymbol})`,
+      `${L.annualPayment} (${currencySymbol})`,
+      `${L.annualInterest} (${currencySymbol})`,
+      `${L.endBalance} (${currencySymbol})`,
+      `${L.cumInterest} (${currencySymbol})`,
+      ...(result.inflationRate > 0 ? [`${L.realEndBalance} (${currencySymbol})`] : []),
     ];
     const rows = result.annualSchedule.map((r) =>
       [
@@ -894,18 +943,18 @@ export function generateTvmScheduleCsv(
         .map(esc)
         .join(',')
     );
-    return [...metaHeader, headers.map(esc).join(','), ...rows].join('\n');
+    return [...metaHeader, headers.map(esc).join(','), ...rows].join('\r\n');
   }
 
   const headers = [
-    'Period',
-    'Year',
-    `Starting Balance (${currencySymbol})`,
-    `Payment (${currencySymbol})`,
-    `Interest (${currencySymbol})`,
-    `Ending Balance (${currencySymbol})`,
-    `Cumulative Interest (${currencySymbol})`,
-    ...(result.inflationRate > 0 ? [`Real Ending Balance (${currencySymbol})`] : []),
+    L.period,
+    L.year,
+    `${L.startBalance} (${currencySymbol})`,
+    `${L.payment} (${currencySymbol})`,
+    `${L.interest} (${currencySymbol})`,
+    `${L.endBalance} (${currencySymbol})`,
+    `${L.cumInterest} (${currencySymbol})`,
+    ...(result.inflationRate > 0 ? [`${L.realEndBalance} (${currencySymbol})`] : []),
   ];
   const rows = result.periodicSchedule.map((r) =>
     [
@@ -921,5 +970,5 @@ export function generateTvmScheduleCsv(
       .map(esc)
       .join(',')
   );
-  return [...metaHeader, headers.map(esc).join(','), ...rows].join('\n');
+  return [...metaHeader, headers.map(esc).join(','), ...rows].join('\r\n');
 }
