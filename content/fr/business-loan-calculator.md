@@ -1,86 +1,92 @@
 ---
-title: "Calculateur de Prêt Professionnel : Tableau d'Amortissement"
-metaTitle: "Calculateur de Prêt Professionnel : Mensualité et TAEG"
-description: "Calculez les mensualités constantes, le coût total des intérêts et le tableau d'amortissement complet d'un crédit professionnel ou d'un financement d'équipement."
-metaDescription: "Simulez votre prêt professionnel en ligne : mensualité constante, tableau d'amortissement détaillé, coût total des intérêts et effet fiscal de l'IS."
-metaKeywords: "calculateur prêt professionnel, simulation crédit entreprise, tableau amortissement emprunt pro, mensualité financement entreprise, TAEG professionnel, capacité de remboursement, RCSD"
+title: "Calculateur de Prêt Professionnel"
+metaTitle: "Prêt Professionnel 2026 — Mensualité, TAEG & RCSD"
+description: "Calculateur de Prêt Professionnel 2026 : mensualité fixe ou capital constant, TAEG réel frais inclus, différé, RCSD (1,25x), économie d'IS, comparateur MCA et CSV."
+metaDescription: "Calculateur de Prêt Professionnel 2026 : mensualité fixe ou capital constant, TAEG réel frais inclus, différé, RCSD (1,25x), économie d'IS, comparateur MCA et CSV."
 faqs:
-  - question: "Comment une banque évalue-t-elle la capacité de remboursement d'une entreprise ?"
-    answer: "L'analyste bancaire compare les annuités totales d'emprunt (capital plus intérêts) à la capacité d'autofinancement (CAF) et à l'excédent brut d'exploitation (EBE) de la société. Le critère central est le ratio de couverture du service de la dette (RCSD) : la plupart des banques en France, en Belgique, en Suisse et au Canada exigent un RCSD compris entre 1,20 et 1,35, signifiant que les flux d'exploitation disponibles dépassent de 20 % à 35 % les échéances annuelles."
-  - question: "Les intérêts d'un prêt professionnel sont-ils fiscalement déductibles ?"
-    answer: "Oui. Lorsque l'emprunt est contracté dans l'intérêt direct de l'exploitation, les intérêts, les frais de dossier et les primes d'assurance emprunteur constituent des charges financières déductibles du résultat imposable. Pour une société soumise à l'impôt sur les sociétés à 25 %, un taux nominal de 4,80 % revient ainsi à un coût net d'impôt de 3,60 %. En revanche, la fraction de la mensualité qui rembourse le capital n'est jamais une charge déductible."
-  - question: "Quelle différence existe-t-il entre échéances constantes et amortissement constant du capital ?"
-    answer: "Dans un prêt à échéances constantes (le format standard des banques), la mensualité globale reste identique du premier au dernier mois : la part d'intérêts est élevée au démarrage puis décroît au profit du capital. En amortissement constant, l'entreprise rembourse chaque mois la même fraction de capital plus des intérêts dégressifs ; les premières échéances sont donc plus lourdes pour la trésorerie, mais le coût total des intérêts sur la durée est légèrement plus bas."
+  - question: "Comment la banque calcule-t-elle la capacité de remboursement d'une entreprise (RCSD) ?"
+    answer: "L'analyste compare les flux de trésorerie disponibles après impôts et investissements de maintien (CFADS / CAF nette) au total annuel des annuités d'emprunts. La majorité des banques en France, en Belgique, en Suisse et au Canada exigent un ratio de couverture du service de la dette (RCSD / DSCR) compris entre 1,20x et 1,35x."
   - question: "Pourquoi le TAEG d'un crédit professionnel est-il supérieur au taux nominal ?"
-    answer: "Le taux nominal mesure uniquement la rémunération du capital prêté. Le Taux Annuel Effectif Global (TAEG) intègre en plus tous les frais obligatoires liés à l'octroi du financement : frais de dossier bancaire, commission de garantie (caution mutuelle, garantie Bpifrance ou BDC, nantissement de fonds de commerce) et assurance décès-invalidité ou homme-clé exigée par l'établissement prêteur."
+    answer: "Le taux nominal ne reflète que les intérêts purs. Le TAEG intègre la capitalisation mensuelle ainsi que l'ensemble des frais obligatoires prélevés à l'octroi : frais de dossier bancaire, commission de garantie (Bpifrance, caution mutuelle, BDC) et frais d'acte. Sur 3 à 5 ans, 1 % de frais de dossier ajoute environ 0,43 point de TAEG."
+  - question: "Échéances constantes ou amortissement constant du capital : que choisir ?"
+    answer: "Les échéances constantes (annuités fixes) offrent une visibilité budgétaire stable chaque mois. L'amortissement constant rembourse une part fixe de capital dès le premier mois, avec des mensualités plus élevées au départ mais dégressives ensuite et un coût total d'intérêts inférieur."
+  - question: "Les intérêts et frais de dossier d'un prêt pro sont-ils déductibles de l'IS ?"
+    answer: "Oui. Pour un emprunt contracté dans l'intérêt de l'exploitation, les intérêts et frais de dossier sont des charges financières déductibles du résultat imposable. Avec un impôt sur les sociétés (IS) à 25 %, un taux nominal de 4,80 % revient à un coût net d'impôt de 3,60 %. Le remboursement du capital reste non déductible."
+  - question: "Quel est l'impact d'un différé d'amortissement sur un prêt professionnel ?"
+    answer: "Un différé partiel de 3 à 12 mois (fréquent lors de travaux ou d'une reprise) permet de ne payer que les intérêts au démarrage afin de protéger la trésorerie. En contrepartie, le capital est amorti sur une durée résiduelle plus courte, ce qui augmente les mensualités suivantes et le coût total des intérêts."
+  - question: "Comment convertir un taux factor (financement court terme / MCA) en TAEG ?"
+    answer: "Un financement court terme au coefficient factor 1,28 sur 12 mois avec 2 % de frais et prélèvements quotidiens (252 jours ouvrés) fait rembourser 128 000 € pour 98 000 € reçus nets : comme le capital baisse chaque jour, le taux annualisé réel atteint 55,84 % nominal et 74,68 % TAEG effectif."
+  - question: "Crédit professionnel amortissable ou crédit-bail (leasing) : comment arbitrer ?"
+    answer: "L'emprunt amortissable revient généralement moins cher au total et vous rend propriétaire du matériel dès l'acquisition. Le crédit-bail mobilier évite d'immobiliser un apport initial, passe intégralement en loyers déductibles et facilite le renouvellement de flottes ou d'équipements technologiques."
   - question: "Peut-on rembourser un prêt professionnel par anticipation sans pénalité ?"
-    answer: "Contrairement aux crédits immobiliers des particuliers dont les pénalités sont plafonnées par la loi, les indemnités de remboursement anticipé (IRA) d'un crédit professionnel sont fixées librement dans le contrat. Elles s'élèvent souvent entre 3 % et 5 % du capital restant dû, voire incluent une indemnité actuarielle si les taux du marché ont baissé. Il est donc indispensable de négocier leur plafonnement ou leur suppression avant la signature."
+    answer: "Contrairement au crédit immobilier des particuliers, les indemnités de remboursement anticipé (IRA) d'un crédit professionnel sont librement négociées dans le contrat (souvent 3 % à 5 % du capital restant dû ou indemnité actuarielle). Négociez toujours une clause de plafonnement ou d'exonération avant signature."
 ---
 
-L'acquisition d'un parc matériel, la reprise d'un fonds de commerce, l'aménagement de locaux ou le financement de la croissance reposent souvent sur le crédit professionnel à moyen ou long terme. Bien calibré, l'emprunt active un **effet de levier financier** tout en préservant les liquidités. Mal dimensionné, il crée une charge fixe susceptible de tendre le besoin en fonds de roulement dès le moindre ralentissement commercial.
+L'achat de matériel industriel, le financement de travaux, la reprise d'un fonds de commerce ou la structuration de la croissance reposent sur le **prêt professionnel**. Bien dimensionné, l'emprunt crée un effet de levier tout en préservant la trésorerie ; mal calibré, ses frais de dossier, son différé ou des annuités trop lourdes fragilisent le besoin en fonds de roulement.
 
-Notre calculateur de prêt professionnel détermine la mensualité constante, la ventilation mensuelle entre principal amorti et intérêts financiers, ainsi que le coût global du crédit en euros (`€`), francs suisses (`CHF`) ou dollars canadiens (`CAD`).
+Ce **Calculateur de Prêt Professionnel 2026** réunit trois modules d'analyse bancaire : le **Mode 1** simule l'emprunt en **échéances fixes ou capital constant**, intègre les frais de dossier (déduits ou financés) pour livrer le **TAEG réel**, gère le différé d'amortissement, les versements anticipés, l'**économie d'impôt sur les sociétés (IS)** et l'export CSV ; le **Mode 2** vérifie le **RCSD bancaire (`1,25x`)** et l'enveloppe empruntable maximale ; et le **Mode 3** compare deux offres ou dévoile le **TAEG caché d'un financement au taux factor (MCA)**.
 
-## Équation d'amortissement d'un crédit professionnel
+## Équations clés : mensualité, RCSD bancaire et taux net après IS
 
-La majorité des emprunts bancaires d'entreprise suivent un **amortissement progressif à mensualités constantes**. La mensualité fixe ($M$), hors assurance facultative, suit la relation actuarielle suivante :
+L'amortissement bancaire, la couverture du service de la dette et l'impact du bouclier fiscal s'expriment par trois formules directement reliées :
 
-$$M = C \times \frac{r(1 + r)^n}{(1 + r)^n - 1}$$
+$$M = C \cdot \frac{r(1 + r)^n}{(1 + r)^n - 1} \qquad\Big|\qquad \text{RCSD} = \frac{\text{Flux Disponible (CFADS)}}{\text{Annuité Totale de Dette}} \qquad\Big|\qquad T_{\text{net}} = T_{\text{nom}} \cdot (1 - \tau_{\text{IS}})$$
 
-* **$C$ (Capital emprunté)** : montant net financé par l'établissement prêteur (`€`, `CHF` ou `CAD`).
-* **$r$ (Taux périodique mensuel)** : taux nominal annuel divisé par 12 ($r = \frac{T_{\text{annuel}}}{12}$). Un taux annuel de 4,80 % donne 0,004 par mois.
-* **$n$ (Nombre total d'échéances)** : durée du prêt en mois (années multipliées par 12).
-* **$M$ (Mensualité constante)** : versement identique prélevé chaque mois jusqu'au solde complet.
+- **Échéance constante (`M`) vs. capital constant :** Pour un capital `C`, un taux mensuel `r = T_nom ÷ 12` et `n` mensualités amortissables, l'annuité fixe reste stable ; en amortissement constant, le capital remboursé vaut `C ÷ n` chaque mois et la mensualité décroît régulièrement.
+- **TAEG réel frais inclus :** En présence de frais de dossier ou de garantie déduits du déblocage (`C_net = C − Frais`), le moteur résout le taux actuariel mensuel exact afin de calculer le taux nominal frais inclus et le **TAEG effectif annuel** (approfondissez le calcul du TAEG via notre [Calculateur TAEG](/fr/calculatrices/calculateur-taeg)).
+- **Bouclier fiscal (IS) et amortissement comptable :** Les intérêts et frais réduisent l'impôt à hauteur de `Taux IS × Coût financier total`. Complétez le plan financier avec l'amortissement comptable de l'équipement via notre [Calculateur d'Amortissement Comptable](/fr/calculatrices/calculateur-amortissement).
 
-### Ventilation mensuelle et bouclier fiscal
+## Étude de cas chiffrée : crédit matériel de `120 000 €` sur 5 ans
 
-À chaque mois $k$ (de 1 à $n$), les intérêts sont calculés sur le capital restant dû précédent ($CRD_{k-1}$), et le solde amortit le capital :
+Une PME emprunte **`120 000 €`** sur **`5` ans (`60` mois)** au taux nominal fixe de **`4,80 %`**, avec un taux d'impôt sur les sociétés (IS) de **`25 %`**.
 
-$$I_k = CRD_{k-1} \times r \qquad A_k = M - I_k \qquad CRD_k = CRD_{k-1} - A_k$$
+### Mode 1 : Mensualité, frais de dossier (`1 %`), capital constant et économie d'IS
 
-Le coût brut des intérêts vaut $I_{\text{total}} = (M \times n) - C$. Les intérêts étant fiscalement déductibles du résultat imposable, le **taux d'intérêt net après impôt sur les sociétés (IS)** s'établit à :
+1. **Mensualité constante (hors frais) :** **`2 253,57 €/mois`** (`27 042,83 €/an`).
+2. **Coût des intérêts bruts (échéances fixes) :** Total versé `135 214,14 €`, dont **`15 214,14 €`** d'intérêts bruts (`TAEG 0 frais = 4,91 %`).
+3. **Effet de `1,00 %` de frais de dossier (`1 200 €` déduits) :** La société reçoit **`118 800,00 €`** nets ; le coût total passe à **`16 414,14 €`**, portant le taux nominal frais inclus à **`5,21 %`** et le **TAEG effectif à `5,34 %`** (`+43 pb`).
+4. **Économie d'IS (`25 %`) :** Sur la base hors frais, le bouclier fiscal économise **`3 803,54 €`**, ramenant le coût net après impôt à **`11 410,61 €`** (`3,60 %` de taux nominal net d'IS). Avec `1 200 €` de frais déductibles, le coût net après IS ressort à `12 310,61 €` (`4 103,54 €` d'économie d'IS).
+5. **Gain en amortissement constant du capital :** En remboursant `2 000 €/mois` de capital fixe, les intérêts bruts tombent à **`14 640,00 €`**, soit **`574,14 €`** d'économie par rapport aux échéances fixes.
 
-$$T_{\text{net}} = T_{\text{annuel}} \times (1 - \tau_{\text{IS}})$$
+### Mode 2 : Contrôle bancaire du RCSD (`1,25x`)
 
-où $\tau_{\text{IS}}$ désigne le taux marginal d'imposition sur les bénéfices de l'entreprise.
+Si l'entreprise dégage `62 000 €` d'EBE annuel, `14 000 €` d'impôts et investissements de maintien (`CFADS = 48 000 €`) et supporte déjà `6 000 €/an` d'anciennes annuités :
 
-## Étude de cas chiffrée : financement matériel de 120 000 € sur 5 ans
+- **Annuités totales de dette :** `6 000,00 €` existantes + `27 042,83 €` nouveau crédit = **`33 042,83 €`**.
+- **Ratio RCSD :** `48 000 ÷ 33 042,83 =` **`1,45x`** — dossier **finançable** au-dessus du seuil bancaire de `1,25x` (`14 957 €` de marge annuelle).
 
-Une PME industrielle emprunte **120 000 €** pour financer une ligne de production sur **5 ans (60 mois)** au taux nominal fixe de **4,80 %**, avec un impôt sur les sociétés de **25 %**.
+### Mode 3 : Crédit bancaire vs. financement court terme au taux factor (`1,28x`)
 
-### Étape 1 : Calcul de la mensualité constante
+Comparez un prêt bancaire de `100 000 €` sur `12` mois (`9,50 %`, `2 %` de dossier) à une avance court terme au coefficient `1,28x` (`2 %` de frais, `252` prélèvements ouvrés) :
 
-* **Taux mensuel** : $r = \frac{0,048}{12} = 0,004$ (soit 0,40 % par mois).
-* **Facteur sur 60 mois** : $(1 + 0,004)^{60} \approx 1,270641$.
-* **Mensualité fixe** :
-  $$M = 120\,000 \times \frac{0,004 \times 1,270641}{1,270641 - 1} = 2\,253,57\text{ €}$$
+| Critère Comparatif | Offre A : Banque (`9,50 %`) | Offre B : Factor MCA (`1,28x`) | Écart (`B − A`) |
+| :--- | :---: | :---: | :---: |
+| Trésorerie nette débloquée | `98 000,00 €` | `98 000,00 €` | `0,00 €` |
+| Échéance contractuelle | `8 768,35 € / mois` | `507,94 € / jour ouvré` | Tension quotidienne |
+| Total remboursé | `105 220,21 €` | `128 000,00 €` | `+22 779,79 €` |
+| Coût total du financement | `7 220,21 €` | `30 000,00 €` | **`+22 779,79 €`** |
+| **Taux annualisé équivalent** | **`13,33 %`** | **`55,84 %`** | **`+42,51 pts`** |
+| **TAEG effectif annuel** | `14,18 %` | **`74,68 %`** | `+60,50 pts` |
 
-### Étape 2 : Lecture du tableau d'amortissement
+## Repères de financement professionnel par maturité en 2026
 
-* **Mois 1** : intérêts de **480,00 €** ($120\,000 \times 0,004$), capital amorti de **1 773,57 €**, capital restant dû de **118 226,43 €**.
-* **Mois 2** : intérêts de **472,91 €** ($118\,226,43 \times 0,004$), capital amorti de **1 780,66 €**, capital restant dû de **116 445,77 €**.
-* **Mois 60 (dernière échéance)** : intérêts de **8,98 €**, capital amorti de **2 244,59 €**, solde final ramené à **0,00 €**.
+| Durée du Crédit Pro | Usage Typique | Taux Indicatif 2026 | Annuité par `100 000 €` |
+| :--- | :--- | :---: | :---: |
+| **3 ans (`36` mois)** | Informatique, trésorerie | `4,20 % – 5,80 %` | `35 536 € – 36 398 €` |
+| **5 ans (`60` mois)** | Outillage, véhicules pro | `4,60 % – 6,20 %` | `22 426 € – 23 319 €` |
+| **7 ans (`84` mois)** | Fonds de commerce, travaux | `5,10 % – 6,80 %` | `17 014 € – 17 999 €` |
+| **10 – 15 ans** | Murs commerciaux, ateliers | `5,40 % – 6,90 %` | `12 964 € – 13 869 €` (10 ans) |
 
-### Étape 3 : Coût financier brut et net après impôt
+## Trois règles d'or avant de signer votre offre bancaire
 
-Sur 60 mois, la société verse **135 214,14 €** au total, dont **15 214,14 €** d'intérêts bruts. Avec un IS à **25 %**, la déductibilité génère **3 803,54 €** d'économie fiscale, ramenant le coût financier net à **11 410,61 €** (taux net effectif de **3,60 %**).
+1. **Adosser la durée du prêt à la durée de vie du bien :** Évitez de financer du matériel informatique sur 7 ans afin de ne pas cumuler deux crédits lors du renouvellement.
+2. **Comparer sur la base du TAEG complet et des garanties :** Mobilisez les garanties publiques ou mutualistes (Bpifrance, BDC, sociétés de cautionnement) pour limiter la caution personnelle du dirigeant.
+3. **Valider la rentabilité économique de l'investissement :** Un emprunt n'est créateur de valeur que si le rendement du projet dépasse le taux net après IS — vérifiez votre TRI dans notre [Calculatrice TRI](/fr/calculatrices/calculatrice-tri) et votre marge dans le [Calculateur de ROI](/fr/calculatrices/calculateur-de-roi).
 
-## Tableau de sensibilité : durée, coût global et EBE minimal requis
+## Calculatrices financières et professionnelles associées
 
-Pour un même besoin de **120 000 €**, comparons quatre maturités usuelles, leurs taux indicatifs et l'excédent brut d'exploitation (EBE) minimal requis pour un ratio de couverture du service de la dette (RCSD) prudent de **1,25** :
+Complétez votre plan de financement avec nos outils spécialisés vérifiés :
 
-| Durée du Prêt | Usage Type | Taux Nominal | Mensualité | Intérêts Totaux | Poids Intérêts | EBE Minimal (RCSD 1,25) |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **3 ans (36 mois)** | Trésorerie, informatique | 4,20 % | 3 553,56 € | 7 928,32 € | 6,61 % | 53 303 € |
-| **5 ans (60 mois)** | Outillage, véhicules | 4,80 % | 2 253,57 € | 15 214,14 € | 12,68 % | 33 804 € |
-| **7 ans (84 mois)** | Fonds de commerce | 5,40 % | 1 718,72 € | 24 372,06 € | 20,31 % | 25 781 € |
-| **10 ans (120 mois)** | Murs commerciaux | 5,90 % | 1 326,23 € | 39 147,35 € | 32,62 % | 19 893 € |
-
-Allonger la maturité de 5 à 7 ans abaisse la mensualité de **534,85 €** et préserve **6 418 €** de trésorerie annuelle, pour un surcoût brut de **9 157,92 €** d'intérêts. Lorsque le projet porte sur des véhicules utilitaires ou des équipements à renouvellement rapide, il convient également de comparer l'emprunt amortissable classique au crédit-bail mobilier, dont les loyers sont intégralement passés en charges d'exploitation et qui évite d'immobiliser un apport initial important, même si son coût global demeure généralement supérieur à celui du prêt bancaire.
-
-## Règles de gestion et erreurs fréquentes à éviter
-
-* **Adosser la durée du crédit à celle de l'actif** : Un financement doit être remboursé avant l'obsolescence économique du bien. Financer du matériel informatique sur 7 ans dégrade durablement l'équilibre du bilan.
-* **Arbitrer sur la base du TAEG réel** : Sur 24 ou 36 mois, des frais de dossier de 1 500 €, une commission de garantie et une assurance homme-clé majorent le taux annuel effectif de **1,20 à 2,00 points**. Saisissez le TAEG complet dans le calculateur pour comparer deux banques.
-* **Distinguer résultat comptable et trésorerie** : Seuls les intérêts et amortissements comptables réduisent l'impôt, mais l'intégralité de la mensualité quitte le compte bancaire. Validez la tenue de votre plan de trésorerie durant les mois creux.
-* **Encadrer caution personnelle et pénalités** : Mobilisez les garanties publiques ou mutualistes (Bpifrance en France, Banque de développement du Canada, Wallonie Entreprendre en Belgique, coopératives de cautionnement en Suisse), négociez un différé de 3 à 6 mois en phase de travaux et plafonnez les indemnités de remboursement anticipé.
+- **Crédit, Mensualités & Amortissement :** [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret), [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement), [Calculateur TAEG](/fr/calculatrices/calculateur-taeg), [Prêt Personnel](/fr/calculatrices/calculateur-pret-personnel), [Calculatrice de Paiement](/fr/calculatrices/calculatrice-de-paiement), [Calculatrice de Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet), [Calculatrice d'Intérêts](/fr/calculatrices/calculatrice-interets) et [Consolidation de Dettes](/fr/calculatrices/calculateur-de-consolidation-de-dettes).
+- **Gestion d'Entreprise, Marges & Fiscalité :** [Calculatrice Financière](/fr/calculatrices/calculatrice-financiere), [Calculatrice TRI](/fr/calculatrices/calculatrice-tri), [Calculateur de ROI](/fr/calculatrices/calculateur-de-roi), [Calculatrice de Marge](/fr/calculatrices/calculatrice-de-marge), [Calculateur de TVA](/fr/calculatrices/calculateur-tva), [Calculateur d'Amortissement Comptable](/fr/calculatrices/calculateur-amortissement), [Calculateur de Budget](/fr/calculatrices/calculateur-budget) et [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire).
+- **Immobilier Pro, Flottes & Capital :** [Taux de Capitalisation (Cap Rate)](/fr/calculatrices/calculateur-de-taux-de-capitalisation), [Calculatrice de Location / Leasing](/fr/calculatrices/calculatrice-de-location), [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire), [Prêt Auto](/fr/calculatrices/calculatrice-pret-auto), [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement) et [Calculateur de Valeur Future](/fr/calculatrices/calculateur-valeur-future).

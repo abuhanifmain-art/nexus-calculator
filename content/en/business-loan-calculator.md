@@ -1,142 +1,99 @@
 ---
 title: "Business Loan Calculator"
-description: "Calculate your monthly business loan payments, view your complete amortization schedule, and determine the exact cost of commercial financing."
-metaTitle: "Business Loan Calculator | Commercial Loan Amortization"
-metaDescription: "Free online business loan calculator. Estimate monthly payments, total interest costs, and generate a complete amortization schedule for SBA and commercial loans."
-metaKeywords: "business loan calculator, commercial loan calculator, sba loan calculator, business financing, calculate business loan payments, commercial amortization"
+metaTitle: "Business Loan Calculator 2026 — SBA, APR & DSCR"
+description: "2026 Business Loan Calculator: model SBA & commercial payments, True APR after fees, annuity vs. linear schedules, DSCR (1.25x), tax shield, MCA factor-rate APR & CSV."
+metaDescription: "2026 Business Loan Calculator: model SBA & commercial payments, True APR after fees, annuity vs. linear schedules, DSCR (1.25x), tax shield, MCA factor-rate APR & CSV."
 faqs:
-  - question: "What is a good interest rate for a business loan?"
-    answer: "Interest rates on business loans vary wildly based on the type of loan and the borrower's creditworthiness. SBA loans and traditional bank loans offer the lowest rates, typically ranging from 6% to 11% APR. Online alternative lenders and short-term working capital loans can charge anywhere from 10% to over 40% APR, while Merchant Cash Advances can carry equivalent APRs exceeding 80%."
-  - question: "How does an SBA loan differ from a traditional commercial loan?"
-    answer: "SBA (Small Business Administration) loans are partially guaranteed by the federal government, which drastically reduces the risk for the lending bank. Because of this guarantee, SBA loans typically offer longer repayment terms, lower down payment requirements, and highly competitive interest rates compared to traditional, unbacked commercial bank loans."
-  - question: "Does this calculator account for origination fees?"
-    answer: "This specific calculator focuses on standard amortization math based on the principal balance. If your lender charges an upfront origination fee (e.g., a 3% fee on a $100,000 loan), they will often deduct that $3,000 before disbursing the funds. To find the true cost, you must calculate your APR taking that fee into account, or simply add the capitalized fee to your principal balance in the calculator if it is being rolled into the loan."
-  - question: "Should I choose a short-term or long-term business loan?"
-    answer: "Your loan term should match the lifespan and purpose of the asset being financed. If you are buying heavy machinery that will last 10 years, a 7-to-10 year term is appropriate. If you are borrowing to cover a temporary cash flow gap or to purchase quick-turnaround inventory, a short-term loan (6 to 18 months) is much safer to prevent paying long-term interest on short-term needs."
-  - question: "Can I pay off my business loan early to save on interest?"
-    answer: "Unlike personal mortgages or student loans, many commercial business loans include severe 'prepayment penalties.' Lenders do this to guarantee they receive a certain yield on their capital. Always review your loan contract carefully to see if a prepayment penalty exists before attempting to aggressively pay down the principal balance."
+  - question: "What is a competitive business loan interest rate in 2026?"
+    answer: "Rates depend on collateral, cash-flow coverage, and lender tier. Traditional bank term loans and SBA 7(a)/504 loans typically price between 6.5% and 11.5% APR, equipment loans run 7% to 14% APR, online term lenders range from 12% to 35% APR, and short-term Merchant Cash Advances (MCAs) quoted via factor rates often exceed 50% to 120% equivalent APR."
+  - question: "Why is True APR higher than the quoted nominal interest rate?"
+    answer: "When a lender charges a 2% to 3.5% origination or SBA guarantee fee deducted from proceeds, you receive less net cash upfront while still repaying principal and interest on the full face balance. True APR solves the exact internal rate of return on your actual net cash received, exposing the hidden fee drag—especially on shorter 1-to-3 year terms."
+  - question: "What is the difference between Annuity and Linear Principal amortization?"
+    answer: "Annuity (fixed-payment) loans keep your monthly payment constant while shifting gradually from interest toward principal. Linear (fixed-principal) loans repay the exact same principal slice every month plus declining interest, producing higher early payments but meaningfully lower total interest over the life of the loan."
+  - question: "What DSCR do SBA and commercial banks require for approval?"
+    answer: "Most commercial banks and SBA 7(a) underwriters require a global Debt Service Coverage Ratio (Cash Flow Available for Debt Service divided by Total Annual Debt Service) of at least 1.25x—meaning your business generates at least $1.25 of operating cash flow for every $1.00 of combined existing and proposed annual loan payments."
+  - question: "How do I convert an MCA factor rate like 1.28 into an annual APR?"
+    answer: "Multiply the advance by the factor rate to get total payback ($100,000 × 1.28 = $128,000), deduct any upfront fee to find net proceeds, and solve for the periodic internal rate of return across every daily or weekly debit. A 1.28 factor rate with a 2% fee paid over 12 months via 252 daily business debits equals a steep 55.84% APR (74.68% EAR)."
+  - question: "How does an interest-only grace period affect commercial loan cost?"
+    answer: "An interest-only period (often 3 to 12 months during equipment installation or store build-out) lowers initial cash outflow because you pay zero principal. However, because the balance never drops during grace months and amortizes over fewer remaining months afterward, both your subsequent amortizing payment and total lifetime interest increase."
+  - question: "Are business loan payments tax-deductible?"
+    answer: "Only the interest portion and deductible origination/closing fees reduce taxable business income (subject to IRC Section 163(j) limits for larger firms). At a 21% federal corporate tax rate, an 8.50% nominal loan carries an effective after-tax nominal cost of 6.71%. Principal repayments reduce balance-sheet liabilities and are never tax-deductible."
+  - question: "Can I pay off a commercial business loan early without penalties?"
+    answer: "Many commercial loans include prepayment penalties (such as SBA 7(a) 5%/3%/1% subsidies on 15+ year loans, yield-maintenance clauses, or fixed-payback MCA contracts that waive zero fees on early payoff). Always check for prepayment clauses before applying extra monthly principal."
 ---
 
-## Comprehensive Guide to Business Loans and Commercial Financing
+External capital accelerates growth—funding equipment purchases, commercial real estate, acquisitions, or inventory cycles—but opaque origination fees, factor rates, and restrictive debt covenants can quietly erode operating margins. A disciplined underwriting check requires looking beyond the headline monthly installment to verify **True APR**, **Cash-Flow Coverage (DSCR)**, and **After-Tax Cost of Debt**.
 
-Capital is the lifeblood of any growing enterprise. Whether you are expanding to a second retail location, purchasing high-tech manufacturing equipment, acquiring a competitor, or simply trying to bridge a seasonal cash flow gap, external financing is often the catalyst that propels a business to the next level. 
+This 2026 **Business Loan Calculator** unites three institutional underwriting studios in one interface: **Mode 1** models SBA and commercial term loans with **Annuity vs. Linear Principal** schedules, deducted or financed origination fees, interest-only grace periods, extra principal prepayments, corporate tax-shield savings, and RFC-4180 CSV export; **Mode 2** checks **DSCR bankability** (`1.25x` floor) and solves your **Max Bankable Loan**; and **Mode 3** exposes the hidden annualized **APR of Merchant Cash Advance (MCA) factor rates** side-by-side against bank financing.
 
-However, commercial debt is a double-edged sword. While it provides immediate leverage, the cost of that capital (interest) eats directly into your operating margins. Signing a loan agreement without a profound mathematical understanding of the repayment terms can suffocate your cash flow and lead to bankruptcy.
+## Core Commercial Loan, DSCR & Tax-Shield Formulas
 
-Our **Business Loan Calculator** is engineered to eliminate uncertainty. By providing instant access to complex commercial amortization mathematics, this tool allows founders, CFOs, and small business owners to see exactly how much cash will exit the business each month. 
+Standard commercial amortization, lender debt coverage, and after-tax cost of debt connect through three core identities:
 
-This definitive guide will explain exactly how to use the calculator, break down the different classes of commercial debt, explain the criteria banks use to evaluate your business, and provide strategic insights on how to optimize your capital structure.
+$$M = P \cdot \frac{r(1 + r)^n}{(1 + r)^n - 1} \qquad\Big|\qquad \text{DSCR} = \frac{\text{CFADS}}{\text{Annual Debt Service}} \qquad\Big|\qquad r_{\text{after-tax}} = r_{\text{nom}} \cdot (1 - \tau)$$
 
----
+- **Contract Payment (`M`):** Fixed monthly payment on financed principal `P` at monthly nominal rate `r = APR ÷ 12` over `n` amortizing months. Under **Linear Principal** amortization, fixed monthly principal equals `P ÷ n` and total payment declines each month (`P ÷ n + Balance × r`).
+- **True APR vs. Effective Annual Rate (EAR):** When upfront origination or SBA guarantee fees are deducted from disbursement (`Net Proceeds = P − Fees`), the calculator solves the exact monthly internal rate of return `r_irr` equating discounted payments to net cash received: `True APR = 12 × r_irr` and `EAR = (1 + r_irr)^12 − 1`. Verify consumer or standalone fee APRs in our [APR Calculator](/en/calculators/apr-calculator).
+- **Cash Flow Available for Debt Service (`CFADS`):** `Annual EBITDA − Cash Taxes − Maintenance CapEx`. Lenders divide `CFADS` by total annual principal and interest (existing + proposed debt) to confirm a minimum `1.25x` safety cushion.
+- **Corporate Tax Shield:** Deductible interest and financing fees reduce corporate tax liability by `Tax Rate × (Total Interest + Fees)`—pair with asset write-off modeling in our [Depreciation Calculator](/en/calculators/depreciation-calculator).
 
-## How to Use the Business Loan Calculator
+## Step-by-Step Worked Examples (Engine-Verified 2026 Scenarios)
 
-To model your financing scenario accurately, you need to input precise data regarding the loan you have been offered or are seeking. Here is a detailed breakdown of the inputs:
+### Mode 1: SBA 7(a) Equipment & Expansion Loan (`$250,000` @ `8.50%` / `10` Years)
 
-### 1. Loan Amount (Principal)
-This is the total amount of capital you are borrowing from the lender. When entering this number, it is critical to consider whether your lender will deduct an origination fee from the disbursement, or if they will roll that fee into the principal. If a lender approves you for $500,000 but rolls a 2% ($10,000) origination fee into the loan, your actual principal balance generating interest will be $510,000. 
+Suppose an established LLC borrows `$250,000` via an SBA 7(a) term loan at `8.50%` nominal APR over `10` years (`120` months), with a `2.50%` upfront SBA guarantee/origination fee (`$6,250.00` deducted from proceeds) and a `21%` corporate tax rate:
 
-### 2. Interest Rate (Annual)
-Enter the annual interest rate quoted by your lender. Business loan rates are generally categorized into two structures:
-*   **Fixed Rates:** The interest rate remains exactly the same for the entire life of the loan. This makes your monthly payments 100% predictable, which is ideal for long-term financial forecasting.
-*   **Variable Rates:** The interest rate fluctuates based on a benchmark index, usually the Prime Rate or the Secured Overnight Financing Rate (SOFR), plus a margin (e.g., Prime + 2%). If macro-economic rates rise, your monthly payment will increase.
+1. **Net Cash Disbursed:** `$250,000 − $6,250 = $243,750.00`.
+2. **Fixed Monthly Payment (Annuity):** **`$3,099.64/month`** (`$37,195.71/year` stabilized annual debt service).
+3. **Total Interest & Financing Cost:** `$121,957.07` in lifetime interest + `$6,250.00` upfront fee = **`$128,207.07`** total pre-tax cost.
+4. **True Reg-Z APR & EAR:** Deducting `$6,250` upfront lifts True APR from `8.50%` nominal to **`9.09%`** (**`9.48%`** Effective Annual Rate).
+5. **Corporate Tax Shield (`21%`):** Deducting `$128,207.07` in financing costs saves **`$26,923.48`** in taxes, cutting net after-tax financing cost to **`$101,283.58`** (`6.71%` after-tax nominal rate).
+6. **Annuity vs. Linear Savings:** Structuring the identical loan with constant monthly principal (`$2,083.33/mo` principal + declining interest) cuts total interest to `$107,135.42` — saving **`$14,821.65`** in pre-tax interest.
 
-### 3. Loan Term
-This is the duration over which the loan must be fully repaid. 
-*   **Short-Term Loans:** Typically range from 6 to 24 months. These are used for working capital or inventory purchases.
-*   **Medium-Term Loans:** Typically range from 2 to 5 years. Often used for equipment financing or technology upgrades.
-*   **Long-Term Commercial Loans:** Can range from 10 to 25 years. These are almost exclusively used for purchasing commercial real estate or large-scale business acquisitions.
+### Mode 2: Commercial Bank DSCR Stress Test (`1.25x` Floor)
 
-Once you input these metrics, the calculator will generate a complete amortization schedule. You will see your exact monthly payment, the total amount of interest you will pay over the life of the loan, and a month-by-month breakdown of how your payments are split between principal and interest.
+Suppose the same business generates `$115,000` in annual EBITDA, pays `$25,000` in cash taxes and maintenance CapEx (`CFADS = $90,000`), and already services `$18,000/year` in existing equipment debt:
 
----
+- **Combined Annual Debt Service:** `$18,000.00` existing + `$37,195.71` proposed SBA loan = **`$55,195.71`**.
+- **Global DSCR:** `$90,000 ÷ $55,195.71 = 1.63x` — comfortably **Bankable** above the `1.25x` underwriting floor, leaving a `$34,804` annual cash cushion.
+- **Max Bankable Loan Capacity (`1.25x` Floor):** At `8.50%` over `10` years, this cash flow supports up to `$54,000/year` in new debt service (`$90,000 ÷ 1.25 − $18,000`), equivalent to a **`$362,945.11`** maximum bankable loan.
 
-## The Mathematics of Commercial Amortization
+### Mode 3: Bank Term Loan vs. MCA Factor-Rate Reality Check (`1.28x`)
 
-Commercial loans, much like residential mortgages, are typically amortized. This means that your monthly payment is mathematically calculated so that the loan balance reaches exactly zero at the end of the term, assuming the interest rate remains constant.
+Short-term Merchant Cash Advances quote seemingly harmless "factor rates" (such as `1.28`) instead of APRs. Compare a `$100,000` 12-month bank loan (`9.50%` APR, `2%` fee) against a `$100,000` 12-month MCA (`1.28` factor rate, `2%` fee, `252` daily business-day debits):
 
-### The Amortization Formula
-The formula used by banking institutions to determine your fixed monthly payment ($M$) is:
+| Commercial Financing Metric | Offer A: Bank Term Loan (`9.50%`) | Offer B: MCA (`1.28x` Daily) | Difference (`B − A`) |
+| :--- | :---: | :---: | :---: |
+| Net Cash Disbursed (`2%` fee) | `$98,000.00` | `$98,000.00` | `$0.00` |
+| Contractual Payment | `$8,768.35 / month` | `$507.94 / business day` | Daily cash drain |
+| Total Payback | `$105,220.21` | `$128,000.00` | `+$22,779.79` |
+| Total Financing Cost | `$7,220.21` | `$30,000.00` | **`+$22,779.79`** |
+| **True Equivalent APR** | **`13.33%`** | **`55.84%`** | **`+42.51 pts`** |
+| Effective Annual Rate (EAR) | `14.18%` | **`74.68%`** | `+60.50 pts` |
 
-$M = P \times \frac{r(1 + r)^n}{(1 + r)^n - 1}$
+Even though "28 cents on the dollar" sounds like `28%`, repaying principal every single business day cuts your average outstanding balance roughly in half—more than **doubling** the true annualized borrowing cost to **`55.84%` APR** (`74.68%` EAR).
 
-Where:
-*   **$P$** = Principal loan amount
-*   **$r$** = Monthly interest rate (Annual rate divided by 12)
-*   **$n$** = Total number of monthly payments (Years multiplied by 12)
+## 2026 Commercial Financing Benchmarks by Product
 
-### The Principal-Interest Shift
-When you look at the amortization table generated by our calculator, you will notice a distinct pattern. In the early years of the loan, a massive percentage of your monthly payment goes toward paying interest, and very little goes toward reducing the principal balance. 
+| Commercial Financing Type | Typical 2026 APR Range | Standard Term | Typical Fee / Collateral |
+| :--- | :---: | :---: | :--- |
+| **SBA 7(a) / 504 Term Loans** | `6.50% – 11.50%` | `7 – 25 years` | `2% – 3.5%` guarantee fee + blanket lien |
+| **Bank Commercial Term Loan** | `6.75% – 10.50%` | `3 – 10 years` | `0.5% – 1.5%` origination + `1.25x` DSCR |
+| **Equipment Financing / Lease** | `7.00% – 14.00%` | `3 – 7 years` | Financed asset acts as primary collateral |
+| **Business Line of Credit** | `8.50% – 18.00%` | `12 mos` revolving | Interest charged strictly on drawn funds |
+| **Online / FinTech Term Loan** | `14.00% – 35.00%` | `1 – 5 years` | `2% – 5%` origination, faster approval |
+| **Merchant Cash Advance (MCA)** | `45.00% – 120.00%+` | `4 – 18 months` | Factor rate `1.18 – 1.48`, daily/weekly ACH |
 
-As the years pass and the principal balance slowly decreases, the interest generated on that balance also decreases. Therefore, in the final years of the loan, almost your entire monthly payment is applied directly to the principal. This mathematical reality highlights why long-term loans are so expensive; you are paying interest on a massive balance for years before making a significant dent in the principal.
+## Three Commercial Borrowing Traps to Avoid
 
----
+1. **Matching Short-Term Debt to Long-Term Assets:** Funding 10-year machinery or build-outs with an 18-month working-capital loan crushes DSCR below `1.0x`. Match loan maturity closely to the financed asset's productive life.
+2. **Ignoring Interest-Only Payment Shock:** During a 12-month interest-only grace period, monthly outflow looks deceptively light, but Year-2 principal amortization spikes immediately. Always stress-test DSCR using the **stabilized amortizing debt service** (automatically synced in Mode 2).
+3. **Borrowing Above Project ROI / IRR:** Debt only creates shareholder value when your expansion project's return exceeds your after-tax cost of capital. Validate capital-budgeting returns first in our [IRR Calculator](/en/calculators/irr-calculator) and [ROI Calculator](/en/calculators/roi-calculator).
 
-## Different Types of Business Loans
+## Related Business, Loan & Financial Calculators
 
-"Business loan" is a blanket term that covers a wide variety of financial products. Choosing the wrong type of loan for your specific use case is a common and fatal mistake.
+Build a complete commercial finance toolkit with our verified sibling calculators:
 
-### 1. Traditional Bank Term Loans
-These are standard loans issued by commercial banks. You receive a lump sum of cash upfront and repay it with fixed monthly payments over a set term.
-*   **Best For:** Established businesses with strong credit, predictable revenue, and a specific use for the funds (e.g., expanding to a new location).
-*   **Pros:** Very low interest rates and long repayment terms.
-*   **Cons:** Notoriously difficult to qualify for. The underwriting process can take months, and banks usually demand significant collateral and personal guarantees.
-
-### 2. SBA Loans (7(a) and 504)
-The U.S. Small Business Administration (SBA) does not lend money directly. Instead, they guarantee a portion of loans made by approved partner banks.
-*   **SBA 7(a):** The most popular program. Can be used for almost anything, including working capital, refinancing debt, or buying a business. Terms go up to 10 years (or 25 for real estate).
-*   **SBA 504:** Specifically designed for purchasing major fixed assets, like commercial real estate or heavy machinery.
-*   **Pros:** Incredible interest rates, long terms, and lower down payments (often 10%).
-*   **Cons:** The application process is agonizingly slow and requires a mountain of paperwork.
-
-### 3. Business Lines of Credit
-Instead of a lump sum, a line of credit gives you a maximum borrowing limit (e.g., $100,000). You can draw funds as you need them, pay them back, and draw them again.
-*   **Best For:** Managing cash flow gaps, dealing with seasonal revenue fluctuations, or handling unexpected emergencies.
-*   **Pros:** You only pay interest on the exact amount of money you have drawn, not the entire limit.
-*   **Cons:** Interest rates are generally higher than term loans, and they often carry variable rates and annual maintenance fees.
-
-### 4. Equipment Financing
-If you need to buy a specific piece of equipment (an MRI machine, a fleet of trucks, or a commercial pizza oven), the equipment itself serves as the collateral for the loan.
-*   **Best For:** Purchasing physical assets.
-*   **Pros:** Much easier to qualify for because the loan is self-collateralized. If you default, the bank simply repossesses the equipment.
-*   **Cons:** You generally cannot borrow more than the cost of the equipment, and the loan term is strictly tied to the projected useful life of the asset.
-
-### 5. Merchant Cash Advances (MCA)
-An MCA is not technically a loan; it is the sale of your future revenue. A company gives you an upfront sum of cash, and in exchange, they automatically deduct a percentage of your daily credit card sales until the advance (plus a massive fee) is repaid.
-*   **Best For:** Businesses with terrible credit that need cash in 24 hours to survive an emergency.
-*   **Pros:** Incredibly fast funding with almost no credit requirements.
-*   **Cons:** The fees are astronomical. When converted to an Annual Percentage Rate (APR), MCAs routinely charge the equivalent of 60% to 150% interest. They can trap businesses in a devastating debt cycle.
-
----
-
-## What Lenders Look For: The 5 C's of Credit
-
-When you apply for commercial financing, underwriters evaluate your application based on a framework known in the banking industry as the "5 C's of Credit."
-
-1.  **Character:** Your personal and business track record. Lenders will pull your personal FICO score, your business credit score (like Paydex), and look for any past bankruptcies, tax liens, or lawsuits. 
-2.  **Capacity:** Can your business's cash flow support the new monthly loan payment? Lenders calculate your Debt Service Coverage Ratio (DSCR). A DSCR of 1.25x means your business generates $1.25 in operating income for every $1.00 of debt obligations. Most banks require a minimum DSCR of 1.2x to 1.35x.
-3.  **Capital:** How much skin do you have in the game? If you are buying a business or commercial real estate, lenders want to see you putting down a significant down payment (usually 10% to 20%). 
-4.  **Collateral:** What assets can the bank seize and liquidate if you stop paying? This includes real estate, heavy equipment, inventory, and accounts receivable.
-5.  **Conditions:** What is the macro-economic environment? If you operate a luxury travel agency during an economic recession, banks will be highly hesitant to lend, regardless of your personal credit score.
-
----
-
-## The True Cost of Borrowing: APR vs. Interest Rate
-
-One of the most dangerous mistakes business owners make is confusing the "Interest Rate" with the "Annual Percentage Rate" (APR). 
-
-The Interest Rate is simply the baseline percentage charged on the principal. However, commercial loans are infamous for stacking fees. You might be charged a 3% origination fee, a $500 document processing fee, and a $1,000 underwriting fee. 
-
-**The APR** takes the base interest rate and blends in all of those upfront fees to give you the *true, annualized cost* of the capital. 
-
-If an online lender offers you a 6-month loan at an "8% interest rate" but charges a 4% origination fee, your effective APR is actually closer to 30%. Because the term is so short, that 4% fee heavily skews the annualized cost. Always demand that a lender disclose the APR, not just the interest rate or a "factor rate."
-
----
-
-## Conclusion: Borrowing with Strategic Intent
-
-Taking on commercial debt should never be an emotional decision; it is a purely mathematical calculation. 
-
-Before signing a loan agreement, you must calculate the projected Return on Investment (ROI) of the capital. If you borrow $100,000 at 9% interest to launch a new marketing campaign, that campaign must generate a net profit margin significantly higher than 9% just to break even on the cost of the capital. 
-
-By utilizing our Business Loan Calculator, you can map out exact amortization schedules, stress-test your cash flow against different monthly payments, and approach lenders with the confidence of a seasoned financial executive. Borrow strategically, understand the math, and use leverage to build a lasting enterprise.
+- **Core Lending & Amortization:** [Loan Calculator](/en/calculators/loan-calculator), [Amortization Calculator](/en/calculators/amortization-calculator), [APR Calculator](/en/calculators/apr-calculator), [Personal Loan Calculator](/en/calculators/personal-loan-calculator), [Payment Calculator](/en/calculators/payment-calculator), [Interest Rate Calculator](/en/calculators/interest-rate-calculator), [Interest Calculator](/en/calculators/interest-calculator), and [Debt Consolidation Calculator](/en/calculators/debt-consolidation-calculator).
+- **Corporate Finance, Margins & Taxes:** [Finance Calculator](/en/calculators/finance-calculator), [IRR Calculator](/en/calculators/irr-calculator), [ROI Calculator](/en/calculators/roi-calculator), [Margin Calculator](/en/calculators/margin-calculator), [VAT Calculator](/en/calculators/vat-calculator), [Depreciation Calculator](/en/calculators/depreciation-calculator), [Budget Calculator](/en/calculators/budget-calculator), and [Salary Calculator](/en/calculators/salary-calculator).
+- **Commercial Real Estate, Equipment & Capital:** [Cap Rate Calculator](/en/calculators/cap-rate-calculator), [Lease Calculator](/en/calculators/lease-calculator), [Mortgage Calculator](/en/calculators/mortgage-calculator), [Auto Loan Calculator](/en/calculators/auto-loan-calculator), [Investment Calculator](/en/calculators/investment-calculator), and [Future Value Calculator](/en/calculators/future-value-calculator).

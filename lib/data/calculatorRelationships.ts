@@ -943,8 +943,13 @@ export const calculatorRelationships: Record<string, string[]> = {
     "electrical-power-calculator",
   ],
   'molarity-calculator': [
-    'mole-calculator', 'molality-calculator', 'solar-panel-calculator',
-    'inverter-calculator', 'battery-runtime-calculator', 'electricity-cost-calculator'
+    "mole-calculator",
+    "molality-calculator",
+    "solar-panel-calculator",
+    "inverter-calculator",
+    "battery-runtime-calculator",
+    "electricity-cost-calculator",
+    "business-loan-calculator",
   ],
   'molality-calculator': [
     "mole-calculator",
@@ -981,10 +986,16 @@ export const calculatorRelationships: Record<string, string[]> = {
     "molality-calculator",
     "solar-panel-calculator",
     "finance-calculator",
+    "business-loan-calculator",
   ],
   'molarity-dilution-calculator': [
-    'dilution-calculator', 'molarity-calculator', 'molality-calculator',
-    'mole-calculator', 'molar-mass-calculator', 'percent-composition-calculator'
+    "dilution-calculator",
+    "molarity-calculator",
+    "molality-calculator",
+    "mole-calculator",
+    "molar-mass-calculator",
+    "percent-composition-calculator",
+    "business-loan-calculator",
   ],
   'dilution-calculator': [
     "stoichiometry-calculator",
@@ -1023,96 +1034,206 @@ export const calculatorRelationships: Record<string, string[]> = {
     "cap-rate-calculator",
   ],
   'balancing-chemical-equations-calculator': [
-    'ph-calculator', 'stoichiometry-calculator', 'molecular-formula-calculator',
-    'empirical-formula-calculator', 'molar-mass-calculator', 'molarity-calculator'
+    "ph-calculator",
+    "stoichiometry-calculator",
+    "molecular-formula-calculator",
+    "empirical-formula-calculator",
+    "molar-mass-calculator",
+    "molarity-calculator",
+    "business-loan-calculator",
   ],
   'ph-calculator': [
-    'poh-calculator', 'molarity-calculator', 'dilution-calculator',
-    'molarity-dilution-calculator', 'stoichiometry-calculator', 'balancing-chemical-equations-calculator'
+    "poh-calculator",
+    "molarity-calculator",
+    "dilution-calculator",
+    "molarity-dilution-calculator",
+    "stoichiometry-calculator",
+    "balancing-chemical-equations-calculator",
+    "business-loan-calculator",
   ],
   'poh-calculator': [
-    'pka-calculator', 'ph-calculator', 'molarity-calculator',
-    'dilution-calculator', 'molarity-dilution-calculator', 'stoichiometry-calculator'
+    "pka-calculator",
+    "ph-calculator",
+    "molarity-calculator",
+    "dilution-calculator",
+    "molarity-dilution-calculator",
+    "stoichiometry-calculator",
+    "business-loan-calculator",
   ],
   'pka-calculator': [
-    'henderson-hasselbalch-equation-calculator', 'ph-calculator', 'poh-calculator',
-    'molarity-calculator', 'dilution-calculator', 'stoichiometry-calculator'
+    "henderson-hasselbalch-equation-calculator",
+    "ph-calculator",
+    "poh-calculator",
+    "molarity-calculator",
+    "dilution-calculator",
+    "stoichiometry-calculator",
+    "business-loan-calculator",
   ],
   'henderson-hasselbalch-equation-calculator': [
-    'buffer-calculator', 'pka-calculator', 'ph-calculator',
-    'poh-calculator', 'molarity-calculator', 'dilution-calculator'
+    "buffer-calculator",
+    "pka-calculator",
+    "ph-calculator",
+    "poh-calculator",
+    "molarity-calculator",
+    "dilution-calculator",
+    "business-loan-calculator",
   ],
   'buffer-calculator': [
-    'acid-base-calculator', 'henderson-hasselbalch-equation-calculator', 'pka-calculator',
-    'ph-calculator', 'poh-calculator', 'molarity-calculator'
+    "acid-base-calculator",
+    "henderson-hasselbalch-equation-calculator",
+    "pka-calculator",
+    "ph-calculator",
+    "poh-calculator",
+    "molarity-calculator",
+    "business-loan-calculator",
   ],
   'acid-base-calculator': [
-    'ka-calculator', 'buffer-calculator', 'henderson-hasselbalch-equation-calculator',
-    'pka-calculator', 'ph-calculator', 'poh-calculator'
+    "ka-calculator",
+    "buffer-calculator",
+    "henderson-hasselbalch-equation-calculator",
+    "pka-calculator",
+    "ph-calculator",
+    "poh-calculator",
+    "business-loan-calculator",
   ],
   'ka-calculator': [
     'kb-calculator', 'pka-calculator', 'acid-base-calculator', 'buffer-calculator',
     'henderson-hasselbalch-equation-calculator', 'ph-calculator', 'poh-calculator'
   ],
   'kb-calculator': [
-    'equilibrium-constant-calculator', 'ka-calculator', 'pka-calculator', 'acid-base-calculator',
-    'buffer-calculator', 'henderson-hasselbalch-equation-calculator'
+    "equilibrium-constant-calculator",
+    "ka-calculator",
+    "pka-calculator",
+    "acid-base-calculator",
+    "buffer-calculator",
+    "henderson-hasselbalch-equation-calculator",
+    "business-loan-calculator",
   ],
   'equilibrium-constant-calculator': [
-    'ksp-calculator', 'ka-calculator', 'kb-calculator', 'acid-base-calculator',
-    'buffer-calculator', 'henderson-hasselbalch-equation-calculator'
+    "ksp-calculator",
+    "ka-calculator",
+    "kb-calculator",
+    "acid-base-calculator",
+    "buffer-calculator",
+    "henderson-hasselbalch-equation-calculator",
+    "business-loan-calculator",
   ],
   'ksp-calculator': [
-    'solubility-calculator', 'equilibrium-constant-calculator', 'ka-calculator', 'kb-calculator',
-    'acid-base-calculator', 'buffer-calculator'
+    "solubility-calculator",
+    "equilibrium-constant-calculator",
+    "ka-calculator",
+    "kb-calculator",
+    "acid-base-calculator",
+    "buffer-calculator",
+    "business-loan-calculator",
   ],
   'solubility-calculator': [
-    'nernst-equation-calculator', 'ksp-calculator', 'equilibrium-constant-calculator', 'ka-calculator',
-    'kb-calculator', 'acid-base-calculator'
+    "nernst-equation-calculator",
+    "ksp-calculator",
+    "equilibrium-constant-calculator",
+    "ka-calculator",
+    "kb-calculator",
+    "acid-base-calculator",
+    "business-loan-calculator",
   ],
   'nernst-equation-calculator': [
-    'electrochemical-cell-calculator', 'equilibrium-constant-calculator', 'ksp-calculator', 'solubility-calculator',
-    'ka-calculator', 'kb-calculator'
+    "electrochemical-cell-calculator",
+    "equilibrium-constant-calculator",
+    "ksp-calculator",
+    "solubility-calculator",
+    "ka-calculator",
+    "kb-calculator",
+    "business-loan-calculator",
   ],
   'electrochemical-cell-calculator': [
-    'cell-potential-calculator', 'nernst-equation-calculator', 'equilibrium-constant-calculator', 'ksp-calculator',
-    'solubility-calculator', 'ka-calculator'
+    "cell-potential-calculator",
+    "nernst-equation-calculator",
+    "equilibrium-constant-calculator",
+    "ksp-calculator",
+    "solubility-calculator",
+    "ka-calculator",
+    "business-loan-calculator",
   ],
   'cell-potential-calculator': [
-    'faradays-law-calculator', 'electrochemical-cell-calculator', 'nernst-equation-calculator', 'equilibrium-constant-calculator',
-    'ksp-calculator', 'solubility-calculator'
+    "faradays-law-calculator",
+    "electrochemical-cell-calculator",
+    "nernst-equation-calculator",
+    "equilibrium-constant-calculator",
+    "ksp-calculator",
+    "solubility-calculator",
+    "business-loan-calculator",
   ],
   'faradays-law-calculator': [
-    'electrolysis-calculator', 'cell-potential-calculator', 'electrochemical-cell-calculator', 'nernst-equation-calculator',
-    'ksp-calculator', 'stoichiometry-calculator'
+    "electrolysis-calculator",
+    "cell-potential-calculator",
+    "electrochemical-cell-calculator",
+    "nernst-equation-calculator",
+    "ksp-calculator",
+    "stoichiometry-calculator",
+    "business-loan-calculator",
   ],
   'electrolysis-calculator': [
-    'gibbs-free-energy-calculator', 'faradays-law-calculator', 'cell-potential-calculator', 'electrochemical-cell-calculator',
-    'nernst-equation-calculator', 'ksp-calculator'
+    "gibbs-free-energy-calculator",
+    "faradays-law-calculator",
+    "cell-potential-calculator",
+    "electrochemical-cell-calculator",
+    "nernst-equation-calculator",
+    "ksp-calculator",
+    "business-loan-calculator",
   ],
   'gibbs-free-energy-calculator': [
-    'enthalpy-calculator', 'equilibrium-constant-calculator', 'cell-potential-calculator', 'nernst-equation-calculator',
-    'electrochemical-cell-calculator', 'electrolysis-calculator'
+    "enthalpy-calculator",
+    "equilibrium-constant-calculator",
+    "cell-potential-calculator",
+    "nernst-equation-calculator",
+    "electrochemical-cell-calculator",
+    "electrolysis-calculator",
+    "business-loan-calculator",
   ],
   'enthalpy-calculator': [
-    'heat-of-reaction-calculator', 'gibbs-free-energy-calculator', 'equilibrium-constant-calculator', 'stoichiometry-calculator',
-    'cell-potential-calculator', 'electrochemical-cell-calculator'
+    "heat-of-reaction-calculator",
+    "gibbs-free-energy-calculator",
+    "equilibrium-constant-calculator",
+    "stoichiometry-calculator",
+    "cell-potential-calculator",
+    "electrochemical-cell-calculator",
+    "business-loan-calculator",
   ],
   'heat-of-reaction-calculator': [
-    'hess-law-calculator', 'enthalpy-calculator', 'gibbs-free-energy-calculator', 'equilibrium-constant-calculator',
-    'stoichiometry-calculator', 'mole-calculator'
+    "hess-law-calculator",
+    "enthalpy-calculator",
+    "gibbs-free-energy-calculator",
+    "equilibrium-constant-calculator",
+    "stoichiometry-calculator",
+    "mole-calculator",
+    "business-loan-calculator",
   ],
   'hess-law-calculator': [
-    'calorimetry-calculator', 'heat-of-reaction-calculator', 'enthalpy-calculator', 'gibbs-free-energy-calculator',
-    'equilibrium-constant-calculator', 'stoichiometry-calculator'
+    "calorimetry-calculator",
+    "heat-of-reaction-calculator",
+    "enthalpy-calculator",
+    "gibbs-free-energy-calculator",
+    "equilibrium-constant-calculator",
+    "stoichiometry-calculator",
+    "business-loan-calculator",
   ],
   'calorimetry-calculator': [
-    'specific-heat-calculator', 'hess-law-calculator', 'heat-of-reaction-calculator', 'enthalpy-calculator',
-    'gibbs-free-energy-calculator', 'stoichiometry-calculator'
+    "specific-heat-calculator",
+    "hess-law-calculator",
+    "heat-of-reaction-calculator",
+    "enthalpy-calculator",
+    "gibbs-free-energy-calculator",
+    "stoichiometry-calculator",
+    "business-loan-calculator",
   ],
   'specific-heat-calculator': [
-    'ideal-gas-law-calculator', 'calorimetry-calculator', 'hess-law-calculator', 'heat-of-reaction-calculator',
-    'enthalpy-calculator', 'gibbs-free-energy-calculator'
+    "ideal-gas-law-calculator",
+    "calorimetry-calculator",
+    "hess-law-calculator",
+    "heat-of-reaction-calculator",
+    "enthalpy-calculator",
+    "gibbs-free-energy-calculator",
+    "business-loan-calculator",
   ],
   'ideal-gas-law-calculator': [
     "combined-gas-law-calculator",
@@ -1229,6 +1350,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "p-value-calculator",
     "finance-calculator",
     "cap-rate-calculator",
+    "business-loan-calculator",
   ],
   'fraction-calculator': [
     "percentage-calculator",
@@ -1262,10 +1384,11 @@ export const calculatorRelationships: Record<string, string[]> = {
     "scientific-calculator",
     "probability-calculator",
     "half-life-calculator",
-    "percent-error-calculator",
+    "business-loan-calculator",
     "cap-rate-calculator",
     "t-test-calculator",
     "z-score-calculator",
+    "percent-error-calculator",
   ],
   'standard-deviation-calculator': [
     'statistics-calculator', 'p-value-calculator', 'scientific-calculator',
@@ -1311,6 +1434,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "date-calculator",
     "percent-error-calculator",
     "finance-calculator",
+    "business-loan-calculator",
   ],
   'volume-calculator': [
     "density-calculator",
@@ -1425,9 +1549,10 @@ export const calculatorRelationships: Record<string, string[]> = {
     "hourly-to-salary-calculator",
     "biweekly-salary-calculator",
     "currency-calculator",
-    "age-calculator",
+    "business-loan-calculator",
     "cap-rate-calculator",
     "pace-calculator",
+    "age-calculator",
   ],
   'gpa-calculator': [
     "grade-calculator",
@@ -1437,6 +1562,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "student-loan-calculator",
     "finance-calculator",
     "cap-rate-calculator",
+    "business-loan-calculator",
   ],
   'grade-calculator': [
     "gpa-calculator",
@@ -1446,6 +1572,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "fraction-calculator",
     "finance-calculator",
     "cap-rate-calculator",
+    "business-loan-calculator",
   ],
   'concrete-calculator': [
     "conversion-calculator",
@@ -1492,6 +1619,7 @@ export const calculatorRelationships: Record<string, string[]> = {
     "conversion-calculator",
     "finance-calculator",
     "cap-rate-calculator",
+    "business-loan-calculator",
   ],
   'cd-calculator': [
     "high-yield-savings-calculator",

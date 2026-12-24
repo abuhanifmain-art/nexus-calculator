@@ -2346,34 +2346,69 @@ By using this calculator, you can effectively plan for tax deductions, manage ca
     },
     title: "Business Loan Calculator",
     category: "Financial",
-    description: "Calculate your monthly business loan payments, total interest, and amortization schedule.",
+    description: "Calculate SBA and commercial business loan payments, True APR after origination fees, annuity vs. linear amortization, DSCR bankability, corporate tax shield, and MCA factor-rate APR.",
     meta: {
-      title: "Business Loan Calculator | Estimate Payments & Interest",
-      description: "Free business loan calculator. Estimate monthly payments, view your amortization schedule, and calculate total interest for small business loans, SBA loans, and commercial financing.",
-      keywords: "business loan calculator, commercial loan calculator, SBA loan calculator, small business financing, amortization schedule, business debt",
-      lastUpdated: "2025-03-01"
+      title: "Business Loan Calculator 2026 — SBA, APR & DSCR",
+      description: "2026 Business Loan Calculator: model SBA & commercial payments, True APR after fees, annuity vs. linear schedules, DSCR (1.25x), tax shield, MCA factor-rate APR & CSV.",
+      keywords: "business loan calculator 2026, sba 7a loan calculator, commercial loan calculator, business loan dscr calculator, factor rate to apr converter, small business financing",
+      lastUpdated: "2026-12-24"
     },
-    fields: [],
+    translations: {
+      es: {
+        title: "Calculadora de Préstamos Comerciales",
+        description: "Calcula cuotas de préstamos para empresas y pymes, TAE real con comisiones, amortización francesa o lineal, DSCR (1,25x), ahorro fiscal del IS y factor MCA.",
+        meta: {
+          title: "Préstamos Comerciales 2026 — Cuota, TAE y DSCR",
+          description: "Calculadora de Préstamos Comerciales 2026: cuota mensual, TAE real tras comisiones de apertura, sistema francés vs. lineal, DSCR bancario, escudo fiscal IS y CSV.",
+          keywords: "calculadora prestamos comerciales 2026, prestamo empresas pymes, cuota tin tae prestamo negocio, dscr bancario, tabla amortizacion prestamo empresarial"
+        }
+      },
+      fr: {
+        title: "Calculateur de Prêt Professionnel",
+        description: "Calculez mensualités de crédit professionnel, TAEG réel frais de dossier inclus, amortissement constant ou progressif, RCSD bancaire, bouclier fiscal IS et taux factor.",
+        meta: {
+          title: "Prêt Professionnel 2026 — Mensualité, TAEG & RCSD",
+          description: "Calculateur de Prêt Professionnel 2026 : mensualité fixe ou capital constant, TAEG réel frais inclus, différé, RCSD (1,25x), économie d'IS, comparateur MCA et CSV.",
+          keywords: "calculateur pret professionnel 2026, simulation credit entreprise, taeg pret pro, tableau amortissement emprunt professionnel, rcsd dscr banque"
+        }
+      },
+      de: {
+        title: "Firmenkredit-Rechner (Gewerbe & KfW)",
+        description: "Berechnen Sie Raten, Effektivzins inkl. Gebühren, Annuitäten- vs. Tilgungsdarlehen, tilgungsfreie Anlaufzeit, DSCR-Bankfähigkeit, Steuervorteil und Factor-Rate-APR.",
+        meta: {
+          title: "Firmenkredit-Rechner 2026 – Rate, Zins & Tilgung",
+          description: "Firmenkredit-Rechner 2026: Monatsrate, Effektivzins inkl. Disagio, Annuität vs. KfW-Tilgungsdarlehen, DSCR (1,25x), Steuerersparnis, Factor-Rate-APR & CSV.",
+          keywords: "firmenkredit rechner 2026, gewerbedarlehen rechner, kfw tilgungsdarlehen berechnen, unternehmenskredit zinsen, dscr berechnen, effektivzins firmenkredit"
+        }
+      }
+    },
+    defaultValues: {
+      loanAmount: 250000,
+      nominalAprPct: 8.5,
+      termValue: 10,
+      originationFeePct: 2.5,
+      corporateTaxRatePct: 21
+    },
+    fields: [
+      { id: "loanAmount", label: "Business Loan Amount", type: "currency", defaultValue: 250000, min: 1000 },
+      { id: "nominalAprPct", label: "Nominal Interest Rate (%)", type: "percent", defaultValue: 8.5, min: 0, max: 100, step: 0.1 },
+      { id: "termValue", label: "Loan Term (Years)", type: "number", defaultValue: 10, min: 1, max: 30 },
+      { id: "originationFeePct", label: "Origination / SBA Guarantee Fee (%)", type: "percent", defaultValue: 2.5, min: 0, max: 25, step: 0.25 },
+      { id: "corporateTaxRatePct", label: "Corporate Tax Rate (%)", type: "percent", defaultValue: 21, min: 0, max: 60, step: 1 }
+    ],
     logicModule: "financial",
     seoContent: `
 ## How to Use the Business Loan Calculator
 
-Whether you're expanding operations, purchasing new equipment, or managing cash flow, understanding your financing costs is crucial. This business loan calculator helps business owners estimate their monthly monthly payments and total interest costs.
+Whether you're expanding operations, purchasing new equipment, or refinancing commercial debt, understanding your true cost of capital is essential. This business loan calculator helps founders and CFOs estimate monthly payments, True APR after origination fees, DSCR bankability, corporate tax-shield savings, and hidden MCA factor-rate APRs.
 
 ### Essential Inputs
 
-1. **Loan Amount (Principal):** The total amount of money you are borrowing.
-2. **Interest Rate:** The annual percentage rate (APR) charged by the lender. Business loans can have fixed or variable rates depending on the lender and loan type (e.g., SBA loans vs. alternative lenders).
-3. **Loan Term:** The amount of time you have to repay the loan. Short-term loans might last 6-24 months, while commercial real estate loans or SBA 504 loans can extend up to 25 years.
+1. **Loan Amount (Principal):** The contract borrowing amount before deducting or rolling in origination or SBA guarantee fees.
+2. **Interest Rate & Fees:** Nominal annual interest rate plus upfront origination percentage or flat closing fees to compute True APR and Effective Annual Rate (EAR/TAE/TAEG).
+3. **Loan Term & Structure:** Choose 1–30 years (or 1–360 months), fixed Annuity vs. Linear Principal amortization, optional interest-only grace period, and extra monthly prepayment.
 
-### Business Loan Types
-
-- **Term Loans:** A lump sum of capital repaid over a set period with fixed payments.
-- **SBA Loans:** Backed by the Small Business Administration, offering favorable terms but strict qualification requirements.
-- **Equipment Financing:** Loans specifically used to purchase business equipment, where the equipment serves as collateral.
-- **Business Lines of Credit:** Flexible financing where you only pay interest on the funds you draw down. (Note: standard amortization calculators approximate term loans better than revolving lines of credit).
-
-Use this calculator to compare financing offers, plan your monthly budget, and ensure that the cost of capital aligns with your business's projected return on investment (ROI).
+Use Mode 2 to verify your business meets the 1.25x lender DSCR threshold and Mode 3 to expose the true annualized APR of short-term factor-rate offers before signing.
     `
   },
   {
