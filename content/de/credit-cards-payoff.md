@@ -1,87 +1,75 @@
 ---
 title: "Kreditkarten-Abzahlungsrechner"
-metaTitle: "Kreditkarten-Rechner | Planen Sie Ihre Schuldenfreiheit"
-description: "Berechnen Sie, wie lange es dauert, Ihre Kreditkartenschulden abzubezahlen, und entdecken Sie, wie zusätzliche Zahlungen Zinsen sparen."
-metaDescription: "Kostenloser Online-Kreditkartenrechner: Berechnen Sie Tilgungsdauer, Gesamtzinsen und Monatsraten für den schnellen Abbau Ihrer Kreditkartenschulden."
-metaKeywords: "kreditkarten rechner, schulden abbauen, zinsen berechnen, kreditkarte abbezahlen, tilgungsrechner, finanzrechner, teilzahlung zinsen"
+metaTitle: "Kreditkarten-Abzahlungsrechner 2026 – Tilgung"
+description: "Berechnen Sie Tilgungsdauer, feste Wunschrate, Lawinen- vs. Schneeball-Methode für mehrere Kreditkarten, Umschuldungs-Ersparnis und Tilgungsplan als CSV."
+metaDescription: "Kreditkarten-Abzahlungsrechner 2026: Schuldenfrei-Datum, feste Monatsrate, Lawinen- vs. Schneeball-Methode, Ratenkredit-Umschuldung & CSV-Tilgungsplan."
+metaKeywords: "kreditkarten abzahlungsrechner 2026, kreditkarte abbezahlen, teilzahlung zinsen rechner, lawinen methode schneeball, kreditkarte umschulden"
 faqs:
-  - question: "Warum dauert die Rückzahlung bei der voreingestellten Mindestrate oft über zehn Jahre?"
-    answer: "Viele Herausgeber von Kreditkarten mit Teilzahlungsfunktion setzen die monatliche Mindestrate auf 2 % bis 5 % des aktuellen Saldos (mindestens 25 € bis 50 €). Da diese prozentuale Rate mit sinkendem Schuldenstand jeden Monat kleiner wird, schrumpft auch der Tilgungsanteil kontinuierlich. Dadurch zieht sich die Entschuldung selbst bei mittleren Beträgen über ein Jahrzehnt hin, sofern Sie nicht auf eine feste monatliche Euro-Rate umstellen."
-  - question: "Was ist der Unterschied zwischen Sollzinssatz und effektivem Jahreszins bei Kreditkarten?"
-    answer: "Der nominale Sollzinssatz gibt die reine Jahresverzinsung ohne Zinseszinseffekt an und wird zur Berechnung des Monatszinses durch zwölf geteilt. Da Kreditkartenabrechnungen jedoch monatlich erfolgen und nicht gezahlte Zinsen dem Saldo zugeschlagen werden, entsteht ein unterjähriger Zinseszinseffekt. Ein nominaler Sollzins von 18,00 % p.a. entspricht dadurch einem effektiven Jahreszins von rund 19,56 % p.a."
-  - question: "Was passiert mit dem zinsfreien Zahlungsziel, wenn ich die Teilzahlungsfunktion nutze?"
-    answer: "Das beworbene zinsfreie Zahlungsziel von bis zu 30 oder 50 Tagen gilt bei fast allen Banken im DACH-Raum ausschließlich dann, wenn die Monatsabrechnung zu 100 % ausgeglichen wird. Sobald Sie die Teilzahlungsfunktion aktivieren oder auch nur einen Teilbetrag offenlassen, entfällt die Zinsfreiheit rückwirkend ab dem Buchungstag jedes einzelnen Einkaufs."
-  - question: "Sollte ich mehrere Kreditkarten nach der Lawinen- oder der Schneeball-Methode abbezahlen?"
-    answer: "Mathematisch ist die Lawinen-Methode immer überlegen: Sie leisten auf allen Karten die Mindestzahlung und lenken jeden verfügbaren Zusatzbetrag in die Karte mit dem höchsten Zinssatz. Die Schneeball-Methode tilgt hingegen zuerst den kleinsten offenen Saldo; das kostet zwar etwas mehr Zinsen, sorgt aber durch schnelle Erfolgserlebnisse oft für eine höhere Durchhaltequote."
-  - question: "Wann lohnt sich die Umschuldung einer Kreditkarte in einen klassischen Ratenkredit?"
-    answer: "Wenn die vollständige Rückzahlung Ihres Kreditkartensaldos länger als sechs bis neun Monate dauert, ist eine Umschuldung fast immer wirtschaftlich sinnvoll. Während Kreditkarten mit Teilzahlung in Deutschland und Österreich oft 15 % bis 22 % p.a. (in der Schweiz gesetzlich begrenzt auf maximal 14 % für Konsumkredite) kosten, liegen klassische Ratenkredite meist zwischen 6 % und 9 % p.a. und geben einen festen Tilgungsplan vor."
+  - question: "Warum dauert die Rückzahlung bei einer prozentualen Mindestrate oft über zehn Jahre?"
+    answer: "Bei Teilzahlungskarten sinkt eine prozentuale Mindestrate (2 % bis 5 % des Saldos) jeden Monat zusammen mit der Restschuld, wodurch auch der Tilgungsanteil schrumpft. Erst eine feste Euro-Monatsrate sorgt für einen schnellen, planbaren Schuldenabbau."
+  - question: "Was ist der Unterschied zwischen nominalem Sollzins und effektivem Jahreszins?"
+    answer: "Der nominale Sollzins wird durch 12 geteilt, um den Monatszins zu ermitteln. Durch die monatliche Zinsbelastung entsteht ein Zinseszinseffekt: 18,00 % p. a. Sollzins entsprechen 19,56 % effektivem Jahreszins."
+  - question: "Was passiert, wenn die Monatsrate die Zinsen im ersten Monat nicht deckt?"
+    answer: "Ist Ihre Rate kleiner oder gleich Anfangssaldo × Monatszins, wächst oder stagniert der Saldo dauerhaft (negative Tilgung). Bei 4.500 € und 18,00 % p. a. fallen im 1. Monat 67,50 € Zinsen an — Ihre Rate muss diesen Wert deutlich übersteigen."
+  - question: "Lawinen- oder Schneeball-Methode: Welche Strategie ist bei mehreren Karten günstiger?"
+    answer: "Die Lawinen-Methode tilgt zuerst die Karte mit dem höchsten Zinssatz und minimiert immer die Gesamtzinsen; die Schneeball-Methode löscht zuerst den kleinsten Saldo für schnelle Motivation. Bei 8.400 € auf drei Karten (24,99 %, 19,99 %, 15,99 %) mit 380 € Monatsbudget spart die Lawine 334,09 € Zinsen und 1 Monat."
+  - question: "Wann lohnt sich die Umschuldung einer Kreditkarte in einen Ratenkredit?"
+    answer: "Fast immer, sobald die Rückzahlung länger als sechs Monate dauert. Bei 4.500 € zu 18,00 % p. a. und 250 € Monatsrate senkt ein Ratenkredit zu 7,50 % p. a. die Gesamtzinsen von 784,64 € auf 288,88 € (495,77 € Ersparnis) und verkürzt die Laufzeit von 22 auf 20 Monate."
+  - question: "Bleibt das zinsfreie Zahlungsziel bei aktivierter Teilzahlung bestehen?"
+    answer: "Nein. Bei fast allen Banken im DACH-Raum gilt das zinsfreie Zahlungsziel ausschließlich bei 100 % Vollabrechnung. Sobald ein Restsaldo bestehen bleibt, werden auch neue Einkäufe ab dem Buchungstag verzinst."
+  - question: "Wie rechnet der Abzahlungsrechner bei 0 % Aktionszins?"
+    answer: "Bei 0 % Zins schaltet die Berechnungs-Engine exakt auf lineare Teilung um, vermeidet jede Division durch null und ermittelt beim 0 %-Saldentransfer zusätzlich den Break-even-Monat gegenüber der Transfergebühr."
+  - question: "Welcher gesetzliche Höchstzins gilt für Kreditkarten im DACH-Raum?"
+    answer: "In der Schweiz begrenzt das Konsumkreditgesetz (KKG) Kreditkartenzinsen gesetzlich auf maximal 14 % p. a. In Deutschland und Österreich gibt es keinen starren Deckel — dort liegen Teilzahlungszinsen häufig zwischen 15 % und 22 % p. a."
 ---
 
-Während klassische Kreditkarten mit monatlicher Vollabrechnung im deutschsprachigen Raum am Monatsende vollständig per Lastschrift über das Girokonto ausgeglichen werden, setzen immer mehr Banken auf Kreditkarten mit voreingestellter Teilzahlungsfunktion. Wer den offenen Rechnungssaldo nicht zu 100 % begleicht, nimmt automatisch einen hochverzinsten Abrufkredit in Anspruch. Unser **Kreditkarten-Abzahlungsrechner** analysiert Ihre aktuelle Restschuld, den geltenden Jahreszinssatz und Ihre monatliche Wunschrate, um den exakten Zeitpunkt Ihrer Schuldenfreiheit sowie die gesamte Zinsbelastung transparent zu ermitteln.
+Kreditkarten mit aktivierter **Teilzahlungsfunktion** zählen im DACH-Raum zu den teuersten Verbraucherkrediten: In Deutschland und Österreich liegen die Sollzinsen häufig zwischen **15 % und 22 % p. a.** (in der Schweiz gesetzlich gedeckelt auf **14 %**). Unser **Kreditkarten-Abzahlungsrechner** kombiniert drei Werkzeuge: **(1) Einzelkarten-Tilgung & Wunschrate** (mit Zusatzraten-Vergleich und CSV-Tilgungsplan), **(2) Mehrkarten-Planer Lawinen- vs. Schneeball-Methode** (bis zu 8 Karten) und **(3) 0 %-Transfer & Ratenkredit-Umschuldungsrechner**.
 
 ## Mathematische Grundlagen der Kreditkartentilgung
 
-Bei einer Kreditkarte mit Teilzahlungsfunktion werden die Zinsen am Ende jedes monatlichen Abrechnungszeitraums dem offenen Kartensaldo belastet. Für die finanzmathematische Tilgungsplanung wird zunächst aus dem nominalen Jahreszinssatz ($p_{\text{nom}}$ in Prozent) der periodische Monatszinssatz $i$ abgeleitet:
+Aus dem nominalen Sollzins $p_{\text{nom}}$ folgt der periodische Monatszins $i = p_{\text{nom}} / (12 \cdot 100)$. Für eine feste Monatsrate $R$ (mit $R > S_0 \cdot i$) gilt für die Tilgungsdauer $n$, und umgekehrt für die Wunschrate $R_{\text{req}}$ bei fester Laufzeit $n$:
 
-$$i = \frac{p_{\text{nom}}}{12 \cdot 100}$$
+$$n = \left\lceil -\frac{\ln\left(1 - \frac{S_0 \cdot i}{R}\right)}{\ln(1 + i)} \right\rceil, \qquad R_{\text{req}} = S_0 \cdot \frac{i (1 + i)^n}{(1 + i)^n - 1}$$
 
-Damit sich der Schuldenstand verringert, muss die gewählte monatliche Rate $R$ zwingend größer sein als die im ersten Monat anfallenden Kreditzinsen ($R > S_0 \cdot i$). Ist diese Bedingung erfüllt, berechnet sich die erforderliche Tilgungsdauer $n$ (in Monaten) für einen Anfangssaldo $S_0$ nach der logarithmischen Annuitätenformel:
+Bei **0 % Aktionszins** ($i = 0$) gelten exakt $n = \lceil S_0 / R \rceil$ und $R_{\text{req}} = S_0 / n$. Jeder Monat $k$ teilt sich in Zins $Z_k = S_{k-1} \cdot i$, Tilgung $T_k = R - Z_k$ und neue Restschuld $S_k = S_{k-1} - T_k$.
 
-$$n = -\frac{\ln\left(1 - \frac{S_0 \cdot i}{R}\right)}{\ln(1 + i)}$$
+## Rechenbeispiel: 4.500,00 € Kartensaldo bei 18,00 % p. a. (19,56 % effektiv)
 
-Möchten Sie umgekehrt berechnen, welche feste monatliche Rate $R$ notwendig ist, um Ihren Saldo $S_0$ innerhalb einer gewünschten Laufzeit von $n$ Monaten vollständig auf null zu bringen, gilt:
+Bei **$S_0 = 4.500{,}00\text{ €}$** und **$18{,}00\,\%$ Sollzins** ($i = 0{,}015$ pro Monat) entstehen im 1. Monat **`67,50 €`** Zinsen:
 
-$$R = S_0 \cdot \frac{i \cdot (1 + i)^n}{(1 + i)^n - 1}$$
+1. **Feste Rate `150,00 €/Monat`:** Tilgung in **`41 Monaten` (`3 J. 5 Mon.`)**, Gesamtzinsen **`1.523,24 €`**, Gesamtaufwand **`6.023,24 €`**.
+2. **Beschleunigte Rate `250,00 €/Monat` (`+100 €`):** Tilgung in **`22 Monaten` (`1 J. 10 Mon.`)**, Gesamtzinsen **`784,64 €`** — **`19 Monate`** schneller schuldenfrei und **`738,60 €`** Zinsen gespart.
+3. **Umschuldung in Ratenkredit zu `7,50 % p. a.` bei `250,00 €/Monat`:** Schuldenfrei in **`20 Monaten`** mit lediglich **`288,88 €`** Gesamtzinsen — eine **Netto-Ersparnis von `495,77 €`** gegenüber der Kreditkarte.
 
-### Definition der Berechnungsvariablen
-* **$S_0$ (Aktueller Kartensaldo):** Offener Schuldenbetrag auf dem Kreditkartenkonto zu Beginn der Tilgung in Euro (`€`) bzw. Schweizer Franken (`CHF`).
-* **$p_{\text{nom}}$ (Nominaler Sollzinssatz p.a.):** Vertraglich vereinbarter jährlicher Sollzinssatz der Kreditkarte ohne unterjährige Zinseszinsen.
-* **$i$ (Relativer Monatszinssatz):** Auf einen Abrechnungsmonat entfallender Zinsfaktor in Dezimalschreibweise.
-* **$R$ (Monatliche Tilgungsrate):** Fester Betrag in `€`, den Sie monatlich zur Begleichung von Zinsen und Tilgung überweisen.
-* **$n$ (Tilgungsdauer):** Gesamtzahl der benötigten Monatsraten bis zur vollständigen Entschuldung.
-* **$Z_{\text{ges}}$ (Gesamte Zinskosten):** Summe aller über die Laufzeit gezahlten Zinsen ($Z_{\text{ges}} = \text{Gesamtzahlungen} - S_0$).
+### Vergleichstabelle für `4.500,00 €` bei `18,00 % p. a.`
 
-## Schritt-für-Schritt-Rechenbeispiel aus der Praxis
+| Tilgungsstrategie | Monatsrate | Tilgungsdauer | Gesamte Zinskosten | Gesamtaufwand |
+| :--- | ---: | :---: | ---: | ---: |
+| **Feste niedrige Rate** | 100,00 € | 76 Monate (6 J. 4 Mon.) | 3.049,11 € | 7.549,11 € |
+| **Standardrate (Szenario A)** | 150,00 € | 41 Monate (3 J. 5 Mon.) | 1.523,24 € | 6.023,24 € |
+| **Beschleunigt (Szenario B)** | 250,00 € | 22 Monate (1 J. 10 Mon.) | 784,64 € | 5.284,64 € |
+| **Aggressiv** | 400,00 € | 13 Monate (1 J. 1 Mon.) | 466,25 € | 4.966,25 € |
+| **Ratenkredit (7,50 % p. a.)** | 250,00 € | 20 Monate (1 J. 8 Mon.) | 288,88 € | 4.788,88 € |
 
-Angenommen, Ihre Kreditkarte weist nach mehreren Anschaffungen einen offenen Saldo von **$S_0 = 4.500,00\text{ €}$** auf. Die Bank berechnet einen nominalen Sollzinssatz von **$18,00\text{ \% p.a.}$** (effektiver Jahreszins $19,56\text{ \%}$). Sie tätigen keine neuen Umsätze mehr mit der Karte und vergleichen zwei feste Rückzahlungsraten.
+## Mehrere Karten: Lawine vs. Schneeball (`8.400 €` / `380 €` Budget)
 
-### Szenario A: Feste Monatsrate von 150,00 €
-1. **Bestimmung des Monatszinses:**
-   $$i = \frac{18,00}{12 \cdot 100} = 0,015 \quad (1,50\text{ \% pro Monat})$$
-2. **Aufschlüsselung des ersten Monats:** Im ersten Monat fallen Zinsen in Höhe von $4.500,00\text{ €} \times 0,015 = 67,50\text{ €}$ an. Von Ihrer Rate ($150,00\text{ €}$) fließen $67,50\text{ €}$ in die Zinsen und lediglich **$82,50\text{ €}$** in die Tilgung. Der Restsaldo sinkt auf $4.417,50\text{ €}$.
-3. **Berechnung der Gesamtlaufzeit $n$:**
-   $$\frac{S_0 \cdot i}{R} = \frac{4.500,00 \cdot 0,015}{150,00} = \frac{67,50}{150,00} = 0,45$$
-   $$n = -\frac{\ln(1 - 0,45)}{\ln(1,015)} = -\frac{\ln(0,55)}{\ln(1,015)} \approx -\frac{-0,597837}{0,014889} \approx 40,15\text{ Monate}$$
-4. **Ergebnis Szenario A:** Nach 40 vollen Monatsraten zu je $150,00\text{ €}$ und einer Restrate von $22,89\text{ €}$ im 41. Monat haben Sie insgesamt **$6.022,89\text{ €}$** gezahlt — davon sind **$1.522,89\text{ €}$ reine Zinskosten**.
+Bei drei offenen Karten (`4.200 €` zu `24,99 %`, `1.400 €` zu `19,99 %`, `2.800 €` zu `15,99 %`, `230 €` Mindestsatz + `150 €` Extra):
 
-### Szenario B: Erhöhung der Monatsrate um 100,00 € auf 250,00 €
-Erhöhen Sie Ihre monatliche Zahlung auf **$R = 250,00\text{ €}$**, sinkt das Verhältnis von Anfangszins zu Rate auf $\frac{67,50}{250,00} = 0,27$:
+- **Lawinen-Methode (höchster Zins zuerst):** Schuldenfrei nach **`28 Monaten`** bei **`2.180,48 €`** Zinsen.
+- **Schneeball-Methode (kleinster Saldo zuerst):** Schuldenfrei nach **`29 Monaten`** bei **`2.514,57 €`** Zinsen.
+- **Vorteil:** Die Lawinen-Methode spart **`334,09 €`** und **1 Monat**.
 
-$$n = -\frac{\ln(1 - 0,27)}{\ln(1,015)} = -\frac{\ln(0,73)}{\ln(1,015)} \approx -\frac{-0,314711}{0,014889} \approx 21,14\text{ Monate}$$
+## Praxis-Tipps für den schnellen Schuldenabbau
 
-Mit 21 vollen Raten und einer kleinen Schlussrate im 22. Monat reduzieren sich die gesamten Zinskosten auf **$784,50\text{ €}$**. Durch den Aufschlag von $100,00\text{ €}$ pro Monat sind Sie **19 Monate früher schuldenfrei** und sparen exakt **$738,39\text{ €}$** an Kreditzinsen.
+- **Prozentuale Mindestrate sofort abschalten:** Prüfen Sie die Zinsfalle der Mindestrate im [Kreditkarten-Mindestzahlungsrechner](/de/rechner/kreditkarten-mindestzahlungsrechner) und stellen Sie auf eine feste Euro-Rate um.
+- **Umschuldung realistisch durchrechnen:** Vergleichen Sie ab `2.000 €` Restschuld einen Festzins-Ratenkredit mit dem [Privatkredit-Rechner](/de/rechner/privatkredit-rechner) oder [Schuldenkonsolidierungsrechner](/de/rechner/schuldenkonsolidierungsrechner).
+- **Keine neuen Einkäufe auf Teilzahlungskarten:** Nutzen Sie während der Abzahlung konsequent eine Debitkarte, damit keine Tageszinsen auf laufende Ausgaben anfallen.
 
-## Vergleichstabelle: Tilgungsstrategien für 4.500,00 € Kartensaldo
+## Verwandte Kredit-, Tilgungs- und Finanzrechner
 
-Die folgende Übersicht zeigt anhand des Beispielsaldos von **$4.500,00\text{ €}$ bei $18,00\text{ \% p.a.}$ Sollzins**, wie stark sich die Rückzahlungsmodalität auf Laufzeit und Gesamtkosten auswirkt:
+Nutzen Sie unsere ergänzenden Finanzwerkzeuge für Umschuldung, Zinsvergleich und Budgetplanung:
 
-| Gewählte Tilgungsstrategie | Monatsrate zu Beginn | Tilgungsdauer | Gesamte Zinskosten | Gesamtaufwand |
-| :--- | :--- | :--- | :--- | :--- |
-| **Prozentuale Mindestrate (3 %, mind. 30,00 €)** | 135,00 € (fallend) | 146 Monate (12,2 Jahre) | 3.748,15 € | 8.248,15 € |
-| **Feste niedrige Rate** | 100,00 € (konstant) | 79 Monate (6,6 Jahre) | 3.311,40 € | 7.811,40 € |
-| **Feste Standardrate (Szenario A)** | 150,00 € (konstant) | 41 Monate (3,4 Jahre) | 1.522,89 € | 6.022,89 € |
-| **Beschleunigte Tilgung (Szenario B)** | 250,00 € (konstant) | 22 Monate (1,8 Jahre) | 784,50 € | 5.284,50 € |
-| **Aggressive Entschuldung** | 400,00 € (konstant) | 13 Monate (1,1 Jahre) | 462,18 € | 4.962,18 € |
-| **Umschuldung Ratenkredit (7,50 % p.a.)** | 250,00 € (konstant) | 20 Monate (1,7 Jahre) | 296,80 € | 4.796,80 € |
-
-## Strategien bei mehreren Karten und typische Kostenfallen
-
-Besitzen Sie mehrere Kreditkarten mit offenen Salden oder nutzen Sie parallel den Dispositionskredit Ihres Girokontos, helfen zwei bewährte Strategien:
-
-* **Die Lawinen-Methode (Zinsoptimum):** Bedienen Sie auf allen Karten die Mindestrate und lenken Sie jeden freien Euro auf die Karte mit dem **höchsten Zinssatz**. Sobald diese getilgt ist, fließt deren Rate zusätzlich in die nächstteurere Verbindlichkeit. Dies spart nachweislich das meiste Geld.
-* **Die Schneeball-Methode (Motivationsfokus):** Tilgen Sie unabhängig vom Zinssatz zuerst den **kleinsten offenen Saldo**, um rasch erste Kartenkonten komplett abzuschließen und die Anzahl der Gläubiger zu senken.
-
-### Wichtige Praxistipps für Deutschland, Österreich und die Schweiz
-1. **Prozentuale Abbuchung sofort durch Festbetrag ersetzen:** Viele Direktbanken stellen standardmäßig eine Rückzahlung von 3 % oder 5 % des Rechnungssaldos ein. Ändern Sie diese Vorgabe im Online-Banking auf einen festen Euro-Betrag oder richten Sie einen monatlichen Dauerauftrag vom Girokonto auf das Kreditkartenkonto ein.
-2. **Keine neuen Einkäufe auf Karten im Teilzahlungsmodus:** Solange ein unbezahlter Restsaldo aus dem Vormonat besteht, entfällt auch für neue Kartenzahlungen das zinsfreie Zahlungsziel. Jeder Einkauf wird ab dem Buchungstag mit 15 % bis 22 % p.a. verzinst. Nutzen Sie während der Abzahlungsphase für laufende Ausgaben konsequent eine Debitkarte.
-3. **Bargeldabhebungen vermeiden und Umschuldung prüfen:** Bargeldverfügungen am Automaten werden bei Teilzahlungskarten meist ab dem ersten Tag hoch verzinst. Während das Schweizer Konsumkreditgesetz (KKG) den Höchstzins für Kreditkarten gesetzlich deckelt (aktuell 14 % p.a.), liegen die Sätze in Deutschland und Österreich oft über 20 % p.a. Prüfen Sie ab einem Saldo von $2.000,00\text{ €}$ stets die Ablösung durch einen zinsgünstigen Ratenkredit.
+- **Kreditkarten & Entschuldung:** [Kreditkarten-Mindestzahlungsrechner](/de/rechner/kreditkarten-mindestzahlungsrechner) · [Schuldenkonsolidierungsrechner](/de/rechner/schuldenkonsolidierungsrechner) · [Schulden-Tilgungs-Rechner](/de/rechner/schulden-tilgungs-rechner) · [Privatkredit-Rechner](/de/rechner/privatkredit-rechner) · [Zahlungsrechner](/de/rechner/zahlungsrechner) · [Effektivzins-Rechner](/de/rechner/effektivzins-rechner)
+- **Zinsen & Tilgungspläne:** [Zinsrechner](/de/rechner/zinsrechner) · [Zinssatzrechner](/de/rechner/zinssatzrechner) · [Kreditrechner](/de/rechner/kreditrechner) · [Tilgungsrechner](/de/rechner/tilgungsrechner) · [Zinseszinsrechner](/de/rechner/zinseszinsrechner) · [Einfacher Zinsrechner](/de/rechner/einfacher-zinsrechner)
+- **Auto, Studium & Immobilien:** [Autokreditrechner](/de/rechner/autokreditrechner) · [Studienkredit-Rechner](/de/rechner/studienkredit-rechner) · [Hypothekenrechner](/de/rechner/hypothekenrechner) · [HELOC-Rechner](/de/rechner/heloc-rechner) · [Cashback vs. Niedriger Zinssatz](/de/rechner/cashback-oder-niedriger-zinssatz-rechner)
+- **Budget, Einkommen & Sparen:** [Budgetrechner](/de/rechner/budgetrechner) · [Sparrechner](/de/rechner/spar-rechner) · [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner) · [Gehaltsrechner](/de/rechner/gehaltsrechner) · [Zweiwöchentliches Gehalt](/de/rechner/zweiwochentliches-gehalt-rechner)

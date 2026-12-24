@@ -1,501 +1,1536 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import { CalculatorDef } from "@/lib/types";
-import { useTranslations } from "next-intl";
-import { CreditCard, CalendarDays, PieChart, Info, Layers, TrendingDown, Clock, ShieldCheck } from "lucide-react";
-import { ResponsiveContainer, AreaChart, Area, CartesianGrid, XAxis, YAxis, Tooltip as RechartsTooltip, Legend } from "recharts";
+import { useLocale, useTranslations } from "next-intl";
+import {
+  CreditCardItem,
+  SingleCardMode,
+  analyzeBalanceTransfer,
+  buildPayoffScheduleCsv,
+  solveMultiCardPayoff,
+  solveSingleCardPayoff,
+} from "@/lib/utils/creditCardsPayoffEngine";
 
 interface CreditCardsPayoffViewProps {
-  calcDef: CalculatorDef;
+  calcDef?: CalculatorDef;
 }
 
-export function CreditCardsPayoffView({ calcDef }: CreditCardsPayoffViewProps) {
+type PayoffTab = "single" | "multi" | "transfer";
+type CurrencyCode = "USD" | "EUR" | "GBP" | "CAD" | "CHF";
+
+const CURRENCY_META: Record<CurrencyCode, { symbol: string }> = {
+  USD: { symbol: "$" },
+  EUR: { symbol: "€" },
+  GBP: { symbol: "£" },
+  CAD: { symbol: "C$" },
+  CHF: { symbol: "CHF " },
+};
+
+function defaultPresetForLocale(locale: string) {
+  if (locale === "es") {
+    return {
+      currency: "EUR" as CurrencyCode,
+      balance: 5000,
+      aprPct: 21.6,
+      monthlyPayment: 150,
+      targetMonths: 24,
+    };
+  }
+  if (locale === "fr") {
+    return {
+      currency: "EUR" as CurrencyCode,
+      balance: 4500,
+      aprPct: 19.8,
+      monthlyPayment: 150,
+      targetMonths: 24,
+    };
+  }
+  if (locale === "de") {
+    return {
+      currency: "EUR" as CurrencyCode,
+      balance: 4500,
+      aprPct: 18.0,
+      monthlyPayment: 150,
+      targetMonths: 24,
+    };
+  }
+  return {
+    currency: "USD" as CurrencyCode,
+    balance: 5000,
+    aprPct: 21.99,
+    monthlyPayment: 175,
+    targetMonths: 24,
+  };
+}
+
+function defaultCardsForLocale(locale: string): CreditCardItem[] {
+  const prefix = locale === "es" ? "Tarjeta" : locale === "fr" ? "Carte" : locale === "de" ? "Karte" : "Card";
+  return [
+    { id: "c1", name: `${prefix} A`, balance: 4200, aprPct: 24.99, minPayment: 110 },
+    { id: "c2", name: `${prefix} B`, balance: 1400, aprPct: 19.99, minPayment: 45 },
+    { id: "c3", name: `${prefix} C`, balance: 2800, aprPct: 15.99, minPayment: 75 },
+  ];
+}
+
+function formatMoney(val: number, symbol: string, decimals = 2): string {
+  if (!Number.isFinite(val)) return `${symbol}0.00`;
+  const abs = Math.abs(val);
+  const formatted = abs.toLocaleString(undefined, {
+    minimumFractionDigits: decimals,
+    maximumFractionDigits: decimals,
+  });
+  return val < 0 ? `-${symbol}${formatted}` : `${symbol}${formatted}`;
+}
+
+function formatCompactMoney(val: number, symbol: string): string {
+  if (!Number.isFinite(val)) return `${symbol}0`;
+  const abs = Math.abs(val);
+  const sign = val < 0 ? "-" : "";
+  if (abs >= 1_000_000) return `${sign}${symbol}${(abs / 1_000_000).toFixed(1)}M`;
+  if (abs >= 1_000) return `${sign}${symbol}${(abs / 1_000).toFixed(1)}k`;
+  return `${sign}${symbol}${Math.round(abs)}`;
+}
+
+export function CreditCardsPayoffView(_props: CreditCardsPayoffViewProps) {
   const t = useTranslations("CreditCardsPayoff");
+  const locale = useLocale();
+  const defaults = useMemo(() => defaultPresetForLocale(locale), [locale]);
 
-  const [balance, setBalance] = useState<string>("5000");
-  const [interestRate, setInterestRate] = useState<string>("19.9");
-  const [calcMode, setCalcMode] = useState<"paymo" | "paytime">("paymo");
-  const [currencySymbol, setCurrencySymbol] = useState<string>("$");
-  
-  // For paymo mode
-  const [monthlyPayment, setMonthlyPayment] = useState<string>("150");
-  // For paytime mode
-  const [monthsToPayoff, setMonthsToPayoff] = useState<string>("24");
+  const [tab, setTab] = useState<PayoffTab>("single");
+  const [currency, setCurrency] = useState<CurrencyCode>(defaults.currency);
 
-  const [resultMonths, setResultMonths] = useState<number>(0);
-  const [resultPayment, setResultPayment] = useState<number>(0);
-  const [totalInterest, setTotalInterest] = useState<number>(0);
-  const [totalPaid, setTotalPaid] = useState<number>(0);
-  const [errorMsg, setErrorMsg] = useState<string>("");
-  const [schedule, setSchedule] = useState<any[]>([]);
+  // Mode 1: Single Card
+  const [balance, setBalance] = useState<number>(defaults.balance);
+  const [aprPct, setAprPct] = useState<number>(defaults.aprPct);
+  const [singleMode, setSingleMode] = useState<SingleCardMode>("fixedPayment");
+  const [monthlyPayment, setMonthlyPayment] = useState<number>(defaults.monthlyPayment);
+  const [extraMonthly, setExtraMonthly] = useState<number>(0);
+  const [targetMonths, setTargetMonths] = useState<number>(defaults.targetMonths);
+  const [showAllMonths, setShowAllMonths] = useState<boolean>(false);
 
+  // Mode 2: Multi-Card Avalanche vs. Snowball
+  const [cards, setCards] = useState<CreditCardItem[]>(() => defaultCardsForLocale(locale));
+  const [extraBudget, setExtraBudget] = useState<number>(150);
+
+  // Mode 3: 0% Balance Transfer & Refi
+  const [transferFeePct, setTransferFeePct] = useState<number>(3.0);
+  const [promoMonths, setPromoMonths] = useState<number>(18);
+  const [promoAprPct, setPromoAprPct] = useState<number>(0);
+  const [postPromoAprPct, setPostPromoAprPct] = useState<number>(22.99);
+  const [refiAprPct, setRefiAprPct] = useState<number>(9.5);
+  const [refiFeePct, setRefiFeePct] = useState<number>(0);
+
+  const [copiedLink, setCopiedLink] = useState<boolean>(false);
+
+  // URL Query Hydration
   useEffect(() => {
-    const bal = parseFloat(balance) || 0;
-    const rate = parseFloat(interestRate) || 0;
-    setErrorMsg("");
-
-    if (bal <= 0) {
-      setResultMonths(0);
-      setResultPayment(0);
-      setTotalInterest(0);
-      setTotalPaid(0);
-      setSchedule([]);
-      return;
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    const qMode = params.get("mode");
+    if (qMode === "single" || qMode === "multi" || qMode === "transfer") setTab(qMode);
+    const qCur = params.get("currency")?.toUpperCase();
+    if (qCur === "USD" || qCur === "EUR" || qCur === "GBP" || qCur === "CAD" || qCur === "CHF") {
+      setCurrency(qCur);
     }
+    const num = (key: string) => {
+      const raw = params.get(key);
+      if (raw === null || raw.trim() === "") return null;
+      const parsed = Number(raw);
+      return Number.isFinite(parsed) ? parsed : null;
+    };
+    const qBal = num("balance");
+    if (qBal !== null && qBal >= 0) setBalance(qBal);
+    const qApr = num("apr");
+    if (qApr !== null && qApr >= 0 && qApr <= 100) setAprPct(qApr);
+    const qPay = num("payment");
+    if (qPay !== null && qPay >= 0) setMonthlyPayment(qPay);
+    const qExtra = num("extra");
+    if (qExtra !== null && qExtra >= 0) setExtraMonthly(qExtra);
+    const qMonths = num("months");
+    if (qMonths !== null && qMonths >= 1 && qMonths <= 600) {
+      setTargetMonths(Math.round(qMonths));
+    }
+    const qGoal = params.get("goal");
+    if (qGoal === "fixedPayment" || qGoal === "targetMonths") setSingleMode(qGoal);
+  }, []);
 
-    const unroundedRateMonthly = rate / 100 / 12;
-    let actualPayment = 0;
-    let totalMonths = 0;
+  const symbol = CURRENCY_META[currency].symbol;
 
-    if (calcMode === "paymo") {
-      actualPayment = parseFloat(monthlyPayment) || 0;
-      
-      if (actualPayment <= bal * unroundedRateMonthly && rate > 0) {
-        // Fallback message if translation is missing
-        setErrorMsg(t("errorPaymentTooLow") === "CreditCardsPayoff.errorPaymentTooLow" 
-          ? "Your monthly payment is too low. It doesn't even cover the monthly interest charges!" 
-          : t("errorPaymentTooLow"));
-        setResultMonths(0);
-        setTotalInterest(0);
-        setTotalPaid(0);
-        setSchedule([]);
-        return;
-      }
-      
-      if (rate === 0) {
-        totalMonths = Math.ceil(bal / actualPayment);
-      } else {
-        totalMonths = Math.ceil(-Math.log(1 - (unroundedRateMonthly * bal) / actualPayment) / Math.log(1 + unroundedRateMonthly));
-      }
+  const singleResult = useMemo(
+    () =>
+      solveSingleCardPayoff({
+        balance,
+        aprPct,
+        mode: singleMode,
+        monthlyPayment,
+        targetMonths,
+        extraMonthly,
+      }),
+    [balance, aprPct, singleMode, monthlyPayment, targetMonths, extraMonthly]
+  );
+
+  const multiResult = useMemo(
+    () => solveMultiCardPayoff(cards, extraBudget),
+    [cards, extraBudget]
+  );
+
+  const transferResult = useMemo(
+    () =>
+      analyzeBalanceTransfer({
+        balance,
+        currentAprPct: aprPct,
+        monthlyPayment: monthlyPayment + extraMonthly,
+        transferFeePct,
+        promoMonths,
+        promoAprPct,
+        postPromoAprPct,
+        refiAprPct,
+        refiFeePct,
+      }),
+    [
+      balance,
+      aprPct,
+      monthlyPayment,
+      extraMonthly,
+      transferFeePct,
+      promoMonths,
+      promoAprPct,
+      postPromoAprPct,
+      refiAprPct,
+      refiFeePct,
+    ]
+  );
+
+  const applyPreset = (region: "us" | "es" | "fr" | "de") => {
+    setExtraMonthly(0);
+    setSingleMode("fixedPayment");
+    if (region === "us") {
+      setCurrency("USD");
+      setBalance(5000);
+      setAprPct(21.99);
+      setMonthlyPayment(175);
+      setTargetMonths(24);
+    } else if (region === "es") {
+      setCurrency("EUR");
+      setBalance(5000);
+      setAprPct(21.6);
+      setMonthlyPayment(150);
+      setTargetMonths(24);
+    } else if (region === "fr") {
+      setCurrency("EUR");
+      setBalance(4500);
+      setAprPct(19.8);
+      setMonthlyPayment(150);
+      setTargetMonths(24);
     } else {
-      totalMonths = parseInt(monthsToPayoff) || 1;
-      
-      if (rate === 0) {
-        actualPayment = bal / totalMonths;
-      } else {
-        actualPayment = bal * (unroundedRateMonthly * Math.pow(1 + unroundedRateMonthly, totalMonths)) / (Math.pow(1 + unroundedRateMonthly, totalMonths) - 1);
-      }
+      setCurrency("EUR");
+      setBalance(4500);
+      setAprPct(18.0);
+      setMonthlyPayment(150);
+      setTargetMonths(24);
     }
-
-    setResultMonths(totalMonths);
-    setResultPayment(actualPayment);
-    
-    // Generate Schedule
-    let currentBalance = bal;
-    let cumInterest = 0;
-    let cumPrincipal = 0;
-    const newSchedule = [];
-    
-    const maxMonths = 1200; // Safeguard against infinite loops (100 years max)
-    let m = 0;
-
-    if (rate === 0) {
-      for (let i = 1; i <= totalMonths && m < maxMonths; i++) {
-         m++;
-         let pmt = actualPayment;
-         if (currentBalance < actualPayment) pmt = currentBalance;
-         currentBalance -= pmt;
-         cumPrincipal += pmt;
-         newSchedule.push({
-            month: i,
-            payment: pmt,
-            principal: pmt,
-            interest: 0,
-            totalInterest: 0,
-            balance: Math.max(0, currentBalance),
-            yearMarker: i % 12 === 0 ? i / 12 : null
-         });
-         if (currentBalance <= 0) break;
-      }
-    } else {
-       for (let i = 1; i <= totalMonths && m < maxMonths; i++) {
-         m++;
-         let interestForMonth = currentBalance * unroundedRateMonthly;
-         let principalForMonth = actualPayment - interestForMonth;
-         
-         if (currentBalance < principalForMonth || i === totalMonths) {
-           principalForMonth = currentBalance;
-           actualPayment = principalForMonth + interestForMonth;
-         }
-         
-         currentBalance -= principalForMonth;
-         if (currentBalance < 0.01) currentBalance = 0; 
-         
-         cumInterest += interestForMonth;
-         cumPrincipal += principalForMonth;
-         
-         newSchedule.push({
-            month: i,
-            payment: actualPayment,
-            principal: principalForMonth,
-            interest: interestForMonth,
-            totalInterest: cumInterest,
-            balance: currentBalance,
-            yearMarker: i % 12 === 0 ? i / 12 : null
-         });
-         if (currentBalance <= 0) break;
-       }
-    }
-
-    setTotalInterest(cumInterest);
-    setTotalPaid(cumPrincipal + cumInterest);
-    setSchedule(newSchedule);
-
-  }, [balance, interestRate, calcMode, monthlyPayment, monthsToPayoff, t]);
-
-  const years = Math.floor(resultMonths / 12);
-  const remainingMonths = resultMonths % 12;
-
-  // Fallbacks for translations if next-intl keys are not found
-  const getTrans = (key: string, fallback: string) => {
-      const translated = t(key);
-      return translated === `CreditCardsPayoff.${key}` ? fallback : translated;
   };
 
+  const handleCopyLink = () => {
+    if (typeof window === "undefined") return;
+    const url = new URL(window.location.href);
+    url.searchParams.set("mode", tab);
+    url.searchParams.set("currency", currency);
+    url.searchParams.set("balance", String(balance));
+    url.searchParams.set("apr", String(aprPct));
+    url.searchParams.set("goal", singleMode);
+    url.searchParams.set("payment", String(monthlyPayment));
+    if (extraMonthly > 0) url.searchParams.set("extra", String(extraMonthly));
+    else url.searchParams.delete("extra");
+    url.searchParams.set("months", String(targetMonths));
+    navigator.clipboard?.writeText(url.toString()).catch(() => {});
+    setCopiedLink(true);
+    setTimeout(() => setCopiedLink(false), 2200);
+  };
+
+  const handleExportCsv = () => {
+    if (singleResult.schedule.length === 0) return;
+    const csv = buildPayoffScheduleCsv(singleResult.schedule, {
+      month: t("colMonth"),
+      payment: t("colPayment"),
+      principal: t("colPrincipal"),
+      interest: t("colInterest"),
+      cumulativeInterest: t("colCumInterest"),
+      remainingBalance: t("colBalance"),
+    });
+    const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(blob);
+    link.setAttribute("download", "credit-card-payoff-schedule.csv");
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    URL.revokeObjectURL(link.href);
+  };
+
+  const handleReset = () => {
+    const def = defaultPresetForLocale(locale);
+    setCurrency(def.currency);
+    setBalance(def.balance);
+    setAprPct(def.aprPct);
+    setSingleMode("fixedPayment");
+    setMonthlyPayment(def.monthlyPayment);
+    setExtraMonthly(0);
+    setTargetMonths(def.targetMonths);
+    setCards(defaultCardsForLocale(locale));
+    setExtraBudget(150);
+    setTransferFeePct(3.0);
+    setPromoMonths(18);
+    setPromoAprPct(0);
+    setPostPromoAprPct(22.99);
+    setRefiAprPct(9.5);
+    setRefiFeePct(0);
+  };
+
+  const updateCard = (id: string, patch: Partial<CreditCardItem>) => {
+    setCards((prev) => prev.map((c) => (c.id === id ? { ...c, ...patch } : c)));
+  };
+
+  const addCard = () => {
+    if (cards.length >= 8) return;
+    const prefix = locale === "es" ? "Tarjeta" : locale === "fr" ? "Carte" : locale === "de" ? "Karte" : "Card";
+    setCards((prev) => [
+      ...prev,
+      {
+        id: `c-${Date.now()}`,
+        name: `${prefix} ${prev.length + 1}`,
+        balance: 2000,
+        aprPct: 21.99,
+        minPayment: 60,
+      },
+    ]);
+  };
+
+  const removeCard = (id: string) => {
+    if (cards.length <= 1) return;
+    setCards((prev) => prev.filter((c) => c.id !== id));
+  };
+
+  // --- SVG Single-Card Balance & Cumulative Interest Chart ---
+  const singleChartSvg = useMemo(() => {
+    const rows = singleResult.schedule;
+    const W = 560;
+    const H = 220;
+    const padL = 58;
+    const padR = 16;
+    const padT = 16;
+    const padB = 28;
+    const plotW = W - padL - padR;
+    const plotH = H - padT - padB;
+
+    const points = [
+      { month: 0, balance: singleResult.balance, cumInterest: 0 },
+      ...rows.map((r) => ({
+        month: r.month,
+        balance: r.remainingBalance,
+        cumInterest: r.cumulativeInterest,
+      })),
+    ];
+
+    const maxMonth = Math.max(1, points[points.length - 1]?.month ?? 1);
+    const maxY = Math.max(
+      1,
+      ...points.map((p) => Math.max(p.balance, p.cumInterest))
+    );
+
+    const xFor = (m: number) => padL + (m / maxMonth) * plotW;
+    const yFor = (val: number) => padT + plotH - (val / maxY) * plotH;
+
+    const balPts = points.map((p) => `${xFor(p.month).toFixed(1)},${yFor(p.balance).toFixed(1)}`).join(" ");
+    const intPts = points.map((p) => `${xFor(p.month).toFixed(1)},${yFor(p.cumInterest).toFixed(1)}`).join(" ");
+    const balArea = `${padL},${padT + plotH} ${balPts} ${xFor(maxMonth).toFixed(1)},${padT + plotH}`;
+
+    const yTicks = [0, 0.25, 0.5, 0.75, 1].map((f) => ({
+      y: padT + plotH - f * plotH,
+      label: formatCompactMoney(maxY * f, symbol),
+    }));
+
+    const xStep = maxMonth <= 12 ? 3 : maxMonth <= 36 ? 6 : maxMonth <= 84 ? 12 : 24;
+    const xTicks: number[] = [];
+    for (let m = 0; m <= maxMonth; m += xStep) xTicks.push(m);
+    if (xTicks[xTicks.length - 1] !== maxMonth) xTicks.push(maxMonth);
+
+    return { W, H, padL, padR, padT, padB, balPts, intPts, balArea, yTicks, xTicks, xFor };
+  }, [singleResult.balance, singleResult.schedule, symbol]);
+
+  // --- SVG Multi-Card Avalanche vs. Snowball Trajectory ---
+  const multiChartSvg = useMemo(() => {
+    const aPts = multiResult.avalanche.timeline;
+    const sPts = multiResult.snowball.timeline;
+    const W = 560;
+    const H = 210;
+    const padL = 58;
+    const padR = 16;
+    const padT = 16;
+    const padB = 28;
+    const plotW = W - padL - padR;
+    const plotH = H - padT - padB;
+
+    const maxMonth = Math.max(
+      1,
+      aPts[aPts.length - 1]?.month ?? 1,
+      sPts[sPts.length - 1]?.month ?? 1
+    );
+    const maxY = Math.max(1, multiResult.totalStartingBalance);
+    const xFor = (m: number) => padL + (m / maxMonth) * plotW;
+    const yFor = (val: number) => padT + plotH - (val / maxY) * plotH;
+
+    const lineA = aPts.map((p) => `${xFor(p.month).toFixed(1)},${yFor(p.totalBalance).toFixed(1)}`).join(" ");
+    const lineS = sPts.map((p) => `${xFor(p.month).toFixed(1)},${yFor(p.totalBalance).toFixed(1)}`).join(" ");
+
+    const yTicks = [0, 0.25, 0.5, 0.75, 1].map((f) => ({
+      y: padT + plotH - f * plotH,
+      label: formatCompactMoney(maxY * f, symbol),
+    }));
+    const xStep = maxMonth <= 12 ? 3 : maxMonth <= 36 ? 6 : maxMonth <= 84 ? 12 : 24;
+    const xTicks: number[] = [];
+    for (let m = 0; m <= maxMonth; m += xStep) xTicks.push(m);
+    if (xTicks[xTicks.length - 1] !== maxMonth) xTicks.push(maxMonth);
+
+    return { W, H, padL, padR, lineA, lineS, yTicks, xTicks, xFor };
+  }, [multiResult, symbol]);
+
+  const visibleSchedule = showAllMonths
+    ? singleResult.schedule
+    : singleResult.schedule.slice(0, 12);
+
   return (
-    <div className="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden max-w-4xl mx-auto flex flex-col">
-      <div className="p-6 md:p-8 border-b border-slate-100 bg-rose-50 flex flex-col md:flex-row md:items-center justify-between gap-4">
-        <div className="flex items-center gap-4">
-            <div className="w-12 h-12 bg-rose-100 text-rose-600 rounded-xl flex items-center justify-center shadow-inner shrink-0">
-               <CreditCard size={24} strokeWidth={2.5} />
-            </div>
-            <div>
-               <h2 className="text-2xl font-bold text-slate-800">{calcDef.title}</h2>
-               <p className="text-sm text-slate-500 font-medium">
-                   {getTrans("subtitle", "See how long it will take to become debt-free.")}
-               </p>
-            </div>
-        </div>
-      </div>
-
-      <div className="p-6 md:p-10 space-y-10">
-
-        {/* Inputs */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 bg-slate-50 p-6 md:p-8 rounded-3xl border border-slate-200">
-           
-           <div className="flex flex-col space-y-2">
-              <label className="text-sm font-bold text-slate-500 uppercase px-2" htmlFor="cc-balance">
-                  {getTrans("balance", "Current Balance")}
-              </label>
-              <div className="relative flex rounded-2xl border-2 border-slate-200 overflow-hidden focus-within:border-rose-500 focus-within:ring-4 focus-within:ring-rose-500/20 transition-all bg-white">
-                 <div className="absolute inset-y-0 start-0 flex items-center bg-slate-50 border-r border-slate-200">
-                    <select
-                        className="h-full py-0 pl-3 pr-7 bg-transparent text-slate-600 font-bold text-lg focus:ring-rose-500 outline-none cursor-pointer appearance-none"
-                        value={currencySymbol}
-                        onChange={(e) => setCurrencySymbol(e.target.value)}
-                        aria-label="Select Currency"
-                    >
-                        <option value="$">US$</option>
-                        <option value="€">€</option>
-                        <option value="£">£</option>
-                        <option value="¥">¥</option>
-                        <option value="₹">₹</option>
-                        <option value="A$">A$</option>
-                        <option value="C$">C$</option>
-                        <option value="₱">₱</option>
-                    </select>
-                 </div>
-                 <input 
-                    id="cc-balance"
-                    type="number"
-                    value={balance}
-                    onChange={(e) => setBalance(e.target.value)}
-                    className="flex-1 text-2xl font-bold text-slate-800 p-4 pl-20 outline-none w-full"
-                    placeholder="5000"
-                 />
-              </div>
-           </div>
-
-           <div className="flex flex-col space-y-2">
-              <label className="text-sm font-bold text-slate-500 uppercase px-2" htmlFor="cc-interest">
-                  {getTrans("interestRate", "Interest Rate (APR)")}
-              </label>
-              <div className="relative flex rounded-2xl border-2 border-slate-200 overflow-hidden focus-within:border-rose-500 focus-within:ring-4 focus-within:ring-rose-500/20 transition-all bg-white">
-                 <input 
-                    id="cc-interest"
-                    type="number"
-                    value={interestRate}
-                    onChange={(e) => setInterestRate(e.target.value)}
-                    className="flex-1 text-2xl font-bold text-slate-800 p-4 pl-5 outline-none w-full"
-                    placeholder="19.9"
-                 />
-                 <div className="pr-5 flex items-center text-slate-400 font-bold text-xl">%</div>
-              </div>
-           </div>
-
-           <div className="col-span-1 md:col-span-2 pt-4 border-t border-slate-200 mt-2">
-              <label className="text-sm font-bold text-slate-500 uppercase px-2 mb-3 block">
-                  {getTrans("calcGoal", "Calculation Goal")}
-              </label>
-              <div className="flex flex-col md:flex-row gap-4">
-                 
-                 <div 
-                    role="button"
-                    tabIndex={0}
-                    className={`flex-1 flex flex-col p-4 rounded-2xl border-2 transition-all cursor-pointer select-none ${calcMode === 'paymo' ? 'border-rose-500 bg-rose-50/50 shadow-md ring-rose-500/20 ring-4' : 'border-slate-200 bg-white hover:border-slate-300 hover:bg-slate-50'}`} 
-                    onClick={() => setCalcMode("paymo")}
-                    onKeyDown={(e) => e.key === 'Enter' && setCalcMode("paymo")}
-                 >
-                    <div className="flex items-center gap-2 mb-3">
-                       <input type="radio" checked={calcMode === "paymo"} readOnly className="w-4 h-4 text-rose-600 focus:ring-rose-500 pointer-events-none" />
-                       <span className={`font-bold ${calcMode === 'paymo' ? 'text-rose-800' : 'text-slate-700'}`}>
-                           {getTrans("goalFixedPayment", "I want to pay a fixed amount each month")}
-                       </span>
-                    </div>
-                    {calcMode === 'paymo' && (
-                       <div className="relative flex rounded-xl border border-rose-300 overflow-hidden bg-white mt-1 shadow-inner">
-                          <div className="pl-3 flex items-center text-rose-500 font-bold">
-                             {currencySymbol}
-                          </div>
-                          <input 
-                             type="number"
-                             value={monthlyPayment}
-                             onChange={(e) => setMonthlyPayment(e.target.value)}
-                             className="flex-1 text-lg font-bold text-slate-800 p-2 outline-none w-full"
-                             onClick={(e) => e.stopPropagation()}
-                             aria-label="Monthly Payment"
-                          />
-                       </div>
-                    )}
-                 </div>
-
-                 <div 
-                    role="button"
-                    tabIndex={0}
-                    className={`flex-1 flex flex-col p-4 rounded-2xl border-2 transition-all cursor-pointer select-none ${calcMode === 'paytime' ? 'border-rose-500 bg-rose-50/50 shadow-md ring-rose-500/20 ring-4' : 'border-slate-200 bg-white hover:border-slate-300 hover:bg-slate-50'}`} 
-                    onClick={() => setCalcMode("paytime")}
-                    onKeyDown={(e) => e.key === 'Enter' && setCalcMode("paytime")}
-                 >
-                    <div className="flex items-center gap-2 mb-3">
-                       <input type="radio" checked={calcMode === "paytime"} readOnly className="w-4 h-4 text-rose-600 focus:ring-rose-500 pointer-events-none" />
-                       <span className={`font-bold ${calcMode === 'paytime' ? 'text-rose-800' : 'text-slate-700'}`}>
-                           {getTrans("goalFixedTime", "I want to pay it off in a specific time")}
-                       </span>
-                    </div>
-                    {calcMode === 'paytime' && (
-                       <div className="relative flex rounded-xl border border-rose-300 overflow-hidden bg-white mt-1 group shadow-inner">
-                          <input 
-                             type="number"
-                             value={monthsToPayoff}
-                             onChange={(e) => setMonthsToPayoff(e.target.value)}
-                             className="flex-1 text-lg font-bold text-slate-800 p-2 pl-4 outline-none w-full"
-                             onClick={(e) => e.stopPropagation()}
-                             aria-label="Months to Payoff"
-                          />
-                          <div className="pr-4 flex items-center text-rose-500 font-bold text-xs uppercase bg-rose-50 px-3 border-l border-rose-200">
-                              {getTrans("monthsShort", "months")}
-                          </div>
-                       </div>
-                    )}
-                 </div>
-
-              </div>
-           </div>
-
-        </div>
-
-        {/* Results */}
-        {errorMsg ? (
-           <div className="p-6 bg-red-50 border border-red-200 text-red-700 rounded-2xl flex items-start gap-3 shadow-sm animate-in fade-in slide-in-from-bottom-2">
-              <Info size={24} className="shrink-0 mt-0.5" />
-              <div>
-                 <h4 className="font-bold mb-1">Calculation Error</h4>
-                 <p>{errorMsg}</p>
-                 <p className="mt-2 text-sm opacity-80">Increase your monthly payment to see your payoff schedule.</p>
-              </div>
-           </div>
-        ) : (
-          <div className="space-y-8 animate-in fade-in">
-            <div className="relative overflow-hidden bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 rounded-3xl p-8 md:p-10 text-white shadow-2xl border border-slate-700">
-               <div className="absolute top-0 right-0 -mt-10 -mr-10 text-slate-700/30 pointer-events-none">
-                  <PieChart size={300} strokeWidth={0.5} />
-               </div>
-               
-               <div className="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-10">
-                  <div>
-                     <p className="text-rose-300 font-bold uppercase tracking-wider text-sm mb-2 flex items-center gap-2">
-                        {calcMode === 'paymo' ? <CalendarDays size={16}/> : <TrendingDown size={16}/>}
-                        {calcMode === 'paymo' ? getTrans("timeToPayoff", "Time to Payoff") : getTrans("requiredPayment", "Required Monthly Payment")}
-                     </p>
-                     
-                     {calcMode === 'paymo' ? (
-                        <div className="flex items-baseline gap-2 mb-4 drop-shadow-md">
-                           {years > 0 && (
-                              <>
-                                 <span className="text-5xl md:text-6xl font-black tracking-tight">{years}</span>
-                                 <span className="text-xl font-medium text-slate-400">{getTrans("years", "yrs")}</span>
-                              </>
-                           )}
-                           <span className="text-5xl md:text-6xl font-black tracking-tight">{remainingMonths}</span>
-                           <span className="text-xl font-medium text-slate-400">{getTrans("months", "mos")}</span>
-                        </div>
-                     ) : (
-                        <div className="flex items-baseline gap-1 mb-4 drop-shadow-md">
-                           <span className="text-3xl font-medium text-rose-300">{currencySymbol}</span>
-                           <span className="text-5xl md:text-6xl font-black tracking-tight">{resultPayment.toLocaleString(undefined, {minimumFractionDigits:2, maximumFractionDigits:2})}</span>
-                           <span className="text-xl font-medium text-slate-400 ml-2">/ {getTrans("mo", "mo")}</span>
-                        </div>
-                     )}
-
-                     <div className="h-2 w-full bg-slate-800 rounded-full mt-8 mb-6 overflow-hidden flex shadow-inner border border-slate-700/50">
-                        <div className="bg-rose-500 h-full transition-all duration-1000 ease-out" style={{ width: `${(parseFloat(balance) / totalPaid) * 100}%` }}></div>
-                        <div className="bg-orange-400 h-full transition-all duration-1000 ease-out" style={{ width: `${(totalInterest / totalPaid) * 100}%` }}></div>
-                     </div>
-
-                  </div>
-
-                  <div className="space-y-4">
-                     <div className="bg-slate-800/80 backdrop-blur-sm border border-slate-700 p-4 rounded-2xl flex items-center justify-between shadow-sm">
-                        <div className="flex items-center gap-2 text-slate-400 font-bold uppercase text-xs tracking-wider">
-                           <div className="w-3 h-3 rounded-full bg-rose-500 shadow-sm shadow-rose-500/50"></div> 
-                           {getTrans("principal", "Principal")}
-                        </div>
-                        <span className="text-xl font-bold text-white tracking-tight">{currencySymbol}{parseFloat(balance || "0").toLocaleString(undefined, {minimumFractionDigits:2, maximumFractionDigits:2})}</span>
-                     </div>
-                     <div className="bg-slate-800/80 backdrop-blur-sm border border-slate-700 p-4 rounded-2xl flex items-center justify-between shadow-sm">
-                        <div className="flex items-center gap-2 text-slate-400 font-bold uppercase text-xs tracking-wider">
-                           <div className="w-3 h-3 rounded-full bg-orange-400 shadow-sm shadow-orange-400/50"></div> 
-                           {getTrans("totalInterest", "Total Interest")}
-                        </div>
-                        <span className="text-xl font-bold text-white tracking-tight">{currencySymbol}{totalInterest.toLocaleString(undefined, {minimumFractionDigits:2, maximumFractionDigits:2})}</span>
-                     </div>
-                     <div className="bg-slate-800/80 backdrop-blur-sm border border-slate-700 p-4 rounded-2xl flex items-center justify-between mt-2 border-t-4 border-t-slate-900 shadow-sm relative overflow-hidden">
-                        <div className="absolute inset-0 bg-rose-500/10"></div>
-                        <div className="flex items-center gap-2 text-slate-200 font-bold uppercase text-xs tracking-wider relative z-10">
-                            {getTrans("totalPaid", "Total Amount Paid")}
-                        </div>
-                        <span className="text-xl font-black text-rose-300 tracking-tight relative z-10">{currencySymbol}{totalPaid.toLocaleString(undefined, {minimumFractionDigits:2, maximumFractionDigits:2})}</span>
-                     </div>
-                  </div>
-               </div>
-            </div>
-
-            {/* CHART */}
-            {schedule.length > 0 && (
-                <div className="mt-8 bg-slate-50 border border-slate-200 rounded-3xl p-6 md:p-8">
-                    <h3 className="font-bold text-slate-800 mb-6 flex items-center gap-2 text-lg">
-                        <TrendingDown className="text-rose-500" /> Payoff Progress Over Time
-                    </h3>
-                    <div className="h-64 md:h-80 w-full">
-                        <ResponsiveContainer width="100%" height="100%">
-                            <AreaChart data={schedule} margin={{ top: 10, right: 10, left: -20, bottom: 0 }}>
-                                <defs>
-                                    <linearGradient id="colorBalance" x1="0" y1="0" x2="0" y2="1">
-                                    <stop offset="5%" stopColor="#f43f5e" stopOpacity={0.3}/>
-                                    <stop offset="95%" stopColor="#f43f5e" stopOpacity={0}/>
-                                    </linearGradient>
-                                    <linearGradient id="colorInterest" x1="0" y1="0" x2="0" y2="1">
-                                    <stop offset="5%" stopColor="#f97316" stopOpacity={0.3}/>
-                                    <stop offset="95%" stopColor="#f97316" stopOpacity={0}/>
-                                    </linearGradient>
-                                </defs>
-                                <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="#e2e8f0" />
-                                <XAxis 
-                                    dataKey="month" 
-                                    tickFormatter={(v) => `Mo ${v}`} 
-                                    minTickGap={30}
-                                    stroke="#94a3b8" 
-                                    fontSize={12} 
-                                    tickLine={false}
-                                />
-                                <YAxis 
-                                    tickFormatter={(v) => `${currencySymbol}${v >= 1000 ? (v/1000).toFixed(0) + 'k' : v}`} 
-                                    stroke="#94a3b8" 
-                                    fontSize={12}
-                                    tickLine={false}
-                                    axisLine={false}
-                                />
-                                <RechartsTooltip 
-                                    formatter={(value: any, name: any) => [`${currencySymbol}${Number(value).toFixed(2)}`, name === 'balance' ? 'Remaining Balance' : 'Cumulative Interest']}
-                                    labelFormatter={(label) => `Month ${label}`}
-                                    contentStyle={{ borderRadius: '12px', border: 'none', boxShadow: '0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)' }}
-                                    itemStyle={{ fontWeight: 'bold' }}
-                                />
-                                <Legend verticalAlign="top" height={36} wrapperStyle={{ fontSize: '14px', fontWeight: 500 }} />
-                                <Area type="monotone" dataKey="balance" name="Remaining Balance" stroke="#f43f5e" fillOpacity={1} fill="url(#colorBalance)" strokeWidth={3} />
-                                <Area type="monotone" dataKey="totalInterest" name="Total Interest Paid" stroke="#f97316" fillOpacity={1} fill="url(#colorInterest)" strokeWidth={3} />
-                            </AreaChart>
-                        </ResponsiveContainer>
-                    </div>
-                </div>
-            )}
-
-            {/* AMORTIZATION SCHEDULE TABLE */}
-            {schedule.length > 0 && (
-                <div className="mt-8 overflow-hidden border border-slate-200 rounded-3xl bg-white shadow-sm">
-                    <div className="bg-slate-50 p-6 border-b border-slate-200 flex flex-col md:flex-row md:items-center justify-between gap-4">
-                        <h3 className="font-bold text-slate-800 flex items-center gap-2 text-lg">
-                            <Layers className="text-blue-500" />
-                            Amortization Schedule
-                        </h3>
-                        <p className="text-sm text-slate-500 font-medium max-w-sm">
-                            A month-by-month breakdown of how your payments are applied to principal and interest.
-                        </p>
-                    </div>
-                    <div className="overflow-x-auto max-h-[600px] overflow-y-auto custom-scrollbar">
-                        <table className="w-full text-sm text-left whitespace-nowrap">
-                            <thead className="text-xs text-slate-500 uppercase bg-slate-50 sticky top-0 z-10 shadow-sm border-b border-slate-200">
-                                <tr>
-                                <th className="px-6 py-4 font-bold tracking-wider">Month</th>
-                                <th className="px-6 py-4 font-bold tracking-wider text-right">Payment</th>
-                                <th className="px-6 py-4 font-bold tracking-wider text-right">Principal</th>
-                                <th className="px-6 py-4 font-bold tracking-wider text-right">Interest</th>
-                                <th className="px-6 py-4 font-bold tracking-wider text-right">Total Interest</th>
-                                <th className="px-6 py-4 font-bold tracking-wider text-right">Remaining Balance</th>
-                                </tr>
-                            </thead>
-                            <tbody className="divide-y divide-slate-100">
-                                {schedule.map((row, i) => (
-                                <React.Fragment key={i}>
-                                    <tr className="hover:bg-slate-50/80 transition-colors">
-                                        <td className="px-6 py-3 text-slate-600 font-medium">Month {row.month}</td>
-                                        <td className="px-6 py-3 font-semibold text-slate-900 text-right bg-slate-50/30">{currencySymbol}{row.payment.toFixed(2)}</td>
-                                        <td className="px-6 py-3 text-emerald-600 font-medium text-right">{currencySymbol}{row.principal.toFixed(2)}</td>
-                                        <td className="px-6 py-3 text-orange-600 font-medium text-right bg-orange-50/20">{currencySymbol}{row.interest.toFixed(2)}</td>
-                                        <td className="px-6 py-3 text-slate-500 text-right">{currencySymbol}{row.totalInterest.toFixed(2)}</td>
-                                        <td className="px-6 py-3 font-bold text-slate-800 text-right bg-slate-50/50">{currencySymbol}{row.balance.toFixed(2)}</td>
-                                    </tr>
-                                    {row.yearMarker && row.balance > 0 && (
-                                        <tr className="bg-slate-100/50 border-y-2 border-y-slate-200">
-                                            <td colSpan={6} className="px-6 py-3 text-xs font-bold text-slate-500 uppercase tracking-widest text-center shadow-inner">
-                                            End of Year {row.yearMarker}
-                                            </td>
-                                        </tr>
-                                    )}
-                                </React.Fragment>
-                                ))}
-                            </tbody>
-                        </table>
-                    </div>
-                </div>
-            )}
-            
-            {/* Added Value SEO Content */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-12 pt-8 border-t border-slate-100">
-                <div className="bg-blue-50 border border-blue-100 rounded-2xl p-6">
-                    <h4 className="flex items-center gap-2 font-bold text-blue-900 mb-3">
-                        <Clock size={20} className="text-blue-600" /> Increase Payments, Save Money
-                    </h4>
-                    <p className="text-blue-800/80 text-sm leading-relaxed">
-                        Credit cards use compound interest, which means you pay interest on your interest. Adding just $50 to your regular monthly payment can shave months (or years) off your timeline and save you hundreds in interest over the lifespan of the debt.
-                    </p>
-                </div>
-                <div className="bg-emerald-50 border border-emerald-100 rounded-2xl p-6">
-                    <h4 className="flex items-center gap-2 font-bold text-emerald-900 mb-3">
-                        <ShieldCheck size={20} className="text-emerald-600" /> Private & Secure
-                    </h4>
-                    <p className="text-emerald-800/80 text-sm leading-relaxed">
-                        Your financial privacy is guaranteed. All figures and values you enter into this credit card payoff calculator are processed directly in your web browser. No personal data is stored, sent, or saved to our servers.
-                    </p>
-                </div>
-            </div>
-
+    <div className="w-full max-w-6xl mx-auto space-y-6" aria-label={t("title")}>
+      {/* Top Toolbar */}
+      <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-sm space-y-4">
+        <p className="text-xs text-slate-500 dark:text-slate-400">{t("subtitle")}</p>
+        <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+          {/* 3 Mode Tabs */}
+          <div className="inline-flex flex-wrap rounded-xl bg-slate-100 dark:bg-slate-800 p-1 gap-1">
+            {(
+              [
+                { id: "single", label: t("modeSingle") },
+                { id: "multi", label: t("modeMulti") },
+                { id: "transfer", label: t("modeTransfer") },
+              ] as const
+            ).map((item) => (
+              <button
+                key={item.id}
+                type="button"
+                onClick={() => setTab(item.id)}
+                className={`px-3.5 py-2 text-xs sm:text-sm font-semibold rounded-lg transition-colors ${
+                  tab === item.id
+                    ? "bg-rose-600 text-white shadow-sm"
+                    : "text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white"
+                }`}
+              >
+                {item.label}
+              </button>
+            ))}
           </div>
-        )}
 
+          {/* Currency & Actions */}
+          <div className="flex flex-wrap items-center gap-2">
+            <label className="sr-only" htmlFor="cc-currency-select">
+              {t("currencyLabel")}
+            </label>
+            <select
+              id="cc-currency-select"
+              value={currency}
+              onChange={(e) => setCurrency(e.target.value as CurrencyCode)}
+              className="rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-2.5 py-1.5 text-xs font-semibold text-slate-800 dark:text-slate-100"
+            >
+              <option value="USD">USD ($)</option>
+              <option value="EUR">EUR (€)</option>
+              <option value="GBP">GBP (£)</option>
+              <option value="CAD">CAD (C$)</option>
+              <option value="CHF">CHF</option>
+            </select>
+
+            <button
+              type="button"
+              onClick={handleCopyLink}
+              className="rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-rose-500 transition-colors"
+            >
+              {copiedLink ? t("linkCopied") : t("copyShareLink")}
+            </button>
+
+            {tab === "single" && singleResult.schedule.length > 0 && (
+              <button
+                type="button"
+                onClick={handleExportCsv}
+                className="rounded-lg bg-emerald-600 hover:bg-emerald-700 px-3 py-1.5 text-xs font-semibold text-white transition-colors"
+              >
+                {t("exportCsv")}
+              </button>
+            )}
+
+            <button
+              type="button"
+              onClick={handleReset}
+              className="rounded-lg border border-slate-200 dark:border-slate-700 px-2.5 py-1.5 text-xs font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+            >
+              {t("resetDefaults")}
+            </button>
+          </div>
+        </div>
+
+        {/* Regional Presets Row */}
+        <div className="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-100 dark:border-slate-800">
+          <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+            {t("presetsLabel")}:
+          </span>
+          {(
+            [
+              { id: "us", label: t("presetUS") },
+              { id: "es", label: t("presetES") },
+              { id: "fr", label: t("presetFR") },
+              { id: "de", label: t("presetDE") },
+            ] as const
+          ).map((preset) => (
+            <button
+              key={preset.id}
+              type="button"
+              onClick={() => applyPreset(preset.id)}
+              className="rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 px-3 py-1 text-xs font-medium text-slate-700 dark:text-slate-200 hover:border-rose-500 hover:text-rose-600 dark:hover:text-rose-400 transition-colors"
+            >
+              {preset.label}
+            </button>
+          ))}
+        </div>
       </div>
+
+      {/* Main 12-Column Grid */}
+      <div className="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
+        {/* LEFT COLUMN */}
+        <div className="xl:col-span-5 min-w-0 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-sm space-y-5">
+          {tab === "single" && (
+            <>
+              <h2 className="text-base font-bold text-slate-900 dark:text-white">
+                {t("singleHeading")}
+              </h2>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div className="min-w-0">
+                  <label className="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">
+                    {t("balanceLabel")} ({symbol.trim()})
+                  </label>
+                  <input
+                    type="number"
+                    min={0}
+                    step={100}
+                    value={balance}
+                    onChange={(e) => setBalance(Math.max(0, Number(e.target.value) || 0))}
+                    className="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-sm font-semibold text-slate-900 dark:text-white"
+                  />
+                </div>
+
+                <div className="min-w-0">
+                  <label className="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">
+                    {t("aprLabel")} (%)
+                  </label>
+                  <input
+                    type="number"
+                    min={0}
+                    max={100}
+                    step={0.1}
+                    value={aprPct}
+                    onChange={(e) =>
+                      setAprPct(Math.max(0, Math.min(100, Number(e.target.value) || 0)))
+                    }
+                    className="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-sm font-semibold text-slate-900 dark:text-white"
+                  />
+                </div>
+              </div>
+
+              {/* Calculation Goal Toggle */}
+              <div className="space-y-2">
+                <span className="block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                  {t("calcGoalLabel")}
+                </span>
+                <div className="grid grid-cols-2 gap-2">
+                  <button
+                    type="button"
+                    onClick={() => setSingleMode("fixedPayment")}
+                    className={`rounded-xl px-3 py-2 text-xs font-semibold border transition-colors ${
+                      singleMode === "fixedPayment"
+                        ? "bg-rose-600 text-white border-rose-600"
+                        : "bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700"
+                    }`}
+                  >
+                    {t("goalFixedPayment")}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setSingleMode("targetMonths")}
+                    className={`rounded-xl px-3 py-2 text-xs font-semibold border transition-colors ${
+                      singleMode === "targetMonths"
+                        ? "bg-rose-600 text-white border-rose-600"
+                        : "bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700"
+                    }`}
+                  >
+                    {t("goalTargetMonths")}
+                  </button>
+                </div>
+              </div>
+
+              {singleMode === "fixedPayment" ? (
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div className="min-w-0">
+                    <label className="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">
+                      {t("monthlyPaymentLabel")} ({symbol.trim()})
+                    </label>
+                    <input
+                      type="number"
+                      min={0}
+                      step={10}
+                      value={monthlyPayment}
+                      onChange={(e) => setMonthlyPayment(Math.max(0, Number(e.target.value) || 0))}
+                      className="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-sm font-semibold text-slate-900 dark:text-white"
+                    />
+                  </div>
+                  <div className="min-w-0">
+                    <label className="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">
+                      {t("extraMonthlyLabel")} ({symbol.trim()})
+                    </label>
+                    <input
+                      type="number"
+                      min={0}
+                      step={25}
+                      value={extraMonthly}
+                      onChange={(e) => setExtraMonthly(Math.max(0, Number(e.target.value) || 0))}
+                      className="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-sm font-semibold text-slate-900 dark:text-white"
+                    />
+                  </div>
+                </div>
+              ) : (
+                <div className="min-w-0">
+                  <label className="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">
+                    {t("targetMonthsLabel")} ({targetMonths} {t("monthsUnit")})
+                  </label>
+                  <input
+                    type="number"
+                    min={1}
+                    max={600}
+                    step={1}
+                    value={targetMonths}
+                    onChange={(e) =>
+                      setTargetMonths(
+                        Math.max(1, Math.min(600, Math.round(Number(e.target.value) || 1)))
+                      )
+                    }
+                    className="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-sm font-semibold text-slate-900 dark:text-white"
+                  />
+                  <input
+                    type="range"
+                    min={3}
+                    max={84}
+                    value={Math.min(84, Math.max(3, targetMonths))}
+                    onChange={(e) => setTargetMonths(Number(e.target.value))}
+                    aria-label={t("targetMonthsLabel")}
+                    className="w-full mt-2 accent-rose-600"
+                  />
+                </div>
+              )}
+
+              {/* Live Rate & Month-1 Diagnostics */}
+              <div className="rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70 p-3.5 space-y-1.5 text-xs text-slate-600 dark:text-slate-300">
+                <div className="flex justify-between">
+                  <span>{t("firstMonthInterestNote")}</span>
+                  <span className="font-bold text-rose-600 dark:text-rose-400">
+                    {formatMoney(singleResult.firstMonthInterest, symbol)}
+                  </span>
+                </div>
+                <div className="flex justify-between">
+                  <span>{t("dailyInterestBadge")}</span>
+                  <span className="font-semibold text-slate-800 dark:text-slate-200">
+                    {formatMoney(singleResult.dailyInterestDay1, symbol)}
+                  </span>
+                </div>
+                <div className="flex justify-between">
+                  <span>{t("earBadge")}</span>
+                  <span className="font-semibold text-slate-800 dark:text-slate-200">
+                    {singleResult.earPct.toFixed(2)}%
+                  </span>
+                </div>
+              </div>
+            </>
+          )}
+
+          {tab === "multi" && (
+            <>
+              <div className="flex items-center justify-between gap-2">
+                <h2 className="text-base font-bold text-slate-900 dark:text-white">
+                  {t("multiHeading")}
+                </h2>
+                <button
+                  type="button"
+                  onClick={addCard}
+                  disabled={cards.length >= 8}
+                  className="rounded-lg bg-rose-600 hover:bg-rose-700 disabled:opacity-40 px-3 py-1.5 text-xs font-semibold text-white transition-colors"
+                >
+                  {t("addCardBtn")}
+                </button>
+              </div>
+
+              <div className="min-w-0">
+                <label className="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">
+                  {t("extraBudgetLabel")} ({symbol.trim()})
+                </label>
+                <input
+                  type="number"
+                  min={0}
+                  step={25}
+                  value={extraBudget}
+                  onChange={(e) => setExtraBudget(Math.max(0, Number(e.target.value) || 0))}
+                  className="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-sm font-semibold text-slate-900 dark:text-white"
+                />
+              </div>
+
+              <div className="space-y-3">
+                {cards.map((card) => (
+                  <div
+                    key={card.id}
+                    className="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/50 p-3 space-y-2.5"
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <input
+                        type="text"
+                        value={card.name}
+                        onChange={(e) => updateCard(card.id, { name: e.target.value })}
+                        aria-label={t("cardNameLabel")}
+                        className="font-bold text-xs sm:text-sm bg-transparent border-b border-transparent focus:border-rose-500 outline-none text-slate-900 dark:text-white w-full"
+                      />
+                      {cards.length > 1 && (
+                        <button
+                          type="button"
+                          onClick={() => removeCard(card.id)}
+                          aria-label={t("removeCardAria")}
+                          className="text-rose-600 dark:text-rose-400 text-sm font-bold px-1.5 hover:bg-rose-50 dark:hover:bg-rose-950/40 rounded"
+                        >
+                          ×
+                        </button>
+                      )}
+                    </div>
+                    <div className="grid grid-cols-3 gap-2">
+                      <div className="min-w-0">
+                        <label className="block text-[10px] font-semibold text-slate-500 dark:text-slate-400 mb-0.5">
+                          {t("balanceLabel")}
+                        </label>
+                        <input
+                          type="number"
+                          min={0}
+                          value={card.balance}
+                          onChange={(e) =>
+                            updateCard(card.id, { balance: Math.max(0, Number(e.target.value) || 0) })
+                          }
+                          className="w-full rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2 py-1 text-xs font-semibold text-slate-900 dark:text-white"
+                        />
+                      </div>
+                      <div className="min-w-0">
+                        <label className="block text-[10px] font-semibold text-slate-500 dark:text-slate-400 mb-0.5">
+                          {t("aprLabel")} (%)
+                        </label>
+                        <input
+                          type="number"
+                          min={0}
+                          max={100}
+                          step={0.1}
+                          value={card.aprPct}
+                          onChange={(e) =>
+                            updateCard(card.id, {
+                              aprPct: Math.max(0, Math.min(100, Number(e.target.value) || 0)),
+                            })
+                          }
+                          className="w-full rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2 py-1 text-xs font-semibold text-slate-900 dark:text-white"
+                        />
+                      </div>
+                      <div className="min-w-0">
+                        <label className="block text-[10px] font-semibold text-slate-500 dark:text-slate-400 mb-0.5">
+                          {t("minPaymentLabel")}
+                        </label>
+                        <input
+                          type="number"
+                          min={0}
+                          value={card.minPayment}
+                          onChange={(e) =>
+                            updateCard(card.id, {
+                              minPayment: Math.max(0, Number(e.target.value) || 0),
+                            })
+                          }
+                          className="w-full rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2 py-1 text-xs font-semibold text-slate-900 dark:text-white"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </>
+          )}
+
+          {tab === "transfer" && (
+            <>
+              <h2 className="text-base font-bold text-slate-900 dark:text-white">
+                {t("transferHeading")}
+              </h2>
+
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <div className="min-w-0">
+                  <label className="block text-[11px] font-semibold text-slate-600 dark:text-slate-300 mb-1">
+                    {t("balanceLabel")}
+                  </label>
+                  <input
+                    type="number"
+                    min={0}
+                    value={balance}
+                    onChange={(e) => setBalance(Math.max(0, Number(e.target.value) || 0))}
+                    className="w-full rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-2.5 py-1.5 text-sm font-semibold text-slate-900 dark:text-white"
+                  />
+                </div>
+                <div className="min-w-0">
+                  <label className="block text-[11px] font-semibold text-slate-600 dark:text-slate-300 mb-1">
+                    {t("aprLabel")} (%)
+                  </label>
+                  <input
+                    type="number"
+                    min={0}
+                    max={100}
+                    step={0.1}
+                    value={aprPct}
+                    onChange={(e) =>
+                      setAprPct(Math.max(0, Math.min(100, Number(e.target.value) || 0)))
+                    }
+                    className="w-full rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-2.5 py-1.5 text-sm font-semibold text-slate-900 dark:text-white"
+                  />
+                </div>
+                <div className="min-w-0">
+                  <label className="block text-[11px] font-semibold text-slate-600 dark:text-slate-300 mb-1">
+                    {t("monthlyPaymentLabel")}
+                  </label>
+                  <input
+                    type="number"
+                    min={0}
+                    value={monthlyPayment}
+                    onChange={(e) => setMonthlyPayment(Math.max(0, Number(e.target.value) || 0))}
+                    className="w-full rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-2.5 py-1.5 text-sm font-semibold text-slate-900 dark:text-white"
+                  />
+                </div>
+              </div>
+
+              {/* Balance Transfer Card Settings */}
+              <div className="rounded-xl border border-blue-200 dark:border-blue-900/60 bg-blue-50/50 dark:bg-blue-950/20 p-3.5 space-y-3">
+                <div className="text-xs font-bold uppercase tracking-wider text-blue-700 dark:text-blue-400">
+                  {t("transferOfferTitle")}
+                </div>
+                <div className="grid grid-cols-2 gap-3">
+                  <div className="min-w-0">
+                    <label className="block text-[11px] font-semibold text-slate-600 dark:text-slate-300 mb-1">
+                      {t("transferFeeLabel")} (%)
+                    </label>
+                    <input
+                      type="number"
+                      min={0}
+                      max={20}
+                      step={0.5}
+                      value={transferFeePct}
+                      onChange={(e) => setTransferFeePct(Math.max(0, Math.min(20, Number(e.target.value) || 0)))}
+                      className="w-full rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1.5 text-sm font-semibold text-slate-900 dark:text-white"
+                    />
+                  </div>
+                  <div className="min-w-0">
+                    <label className="block text-[11px] font-semibold text-slate-600 dark:text-slate-300 mb-1">
+                      {t("promoMonthsLabel")}
+                    </label>
+                    <input
+                      type="number"
+                      min={1}
+                      max={60}
+                      value={promoMonths}
+                      onChange={(e) => setPromoMonths(Math.max(1, Math.min(60, Math.round(Number(e.target.value) || 1))))}
+                      className="w-full rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1.5 text-sm font-semibold text-slate-900 dark:text-white"
+                    />
+                  </div>
+                  <div className="min-w-0">
+                    <label className="block text-[11px] font-semibold text-slate-600 dark:text-slate-300 mb-1">
+                      {t("promoAprLabel")} (%)
+                    </label>
+                    <input
+                      type="number"
+                      min={0}
+                      max={100}
+                      step={0.1}
+                      value={promoAprPct}
+                      onChange={(e) => setPromoAprPct(Math.max(0, Math.min(100, Number(e.target.value) || 0)))}
+                      className="w-full rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1.5 text-sm font-semibold text-slate-900 dark:text-white"
+                    />
+                  </div>
+                  <div className="min-w-0">
+                    <label className="block text-[11px] font-semibold text-slate-600 dark:text-slate-300 mb-1">
+                      {t("postPromoAprLabel")} (%)
+                    </label>
+                    <input
+                      type="number"
+                      min={0}
+                      max={100}
+                      step={0.1}
+                      value={postPromoAprPct}
+                      onChange={(e) => setPostPromoAprPct(Math.max(0, Math.min(100, Number(e.target.value) || 0)))}
+                      className="w-full rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1.5 text-sm font-semibold text-slate-900 dark:text-white"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              {/* Personal Loan Refi Settings */}
+              <div className="rounded-xl border border-emerald-200 dark:border-emerald-900/60 bg-emerald-50/50 dark:bg-emerald-950/20 p-3.5 space-y-3">
+                <div className="text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
+                  {t("refiOfferTitle")}
+                </div>
+                <div className="grid grid-cols-2 gap-3">
+                  <div className="min-w-0">
+                    <label className="block text-[11px] font-semibold text-slate-600 dark:text-slate-300 mb-1">
+                      {t("refiAprLabel")} (%)
+                    </label>
+                    <input
+                      type="number"
+                      min={0}
+                      max={100}
+                      step={0.1}
+                      value={refiAprPct}
+                      onChange={(e) => setRefiAprPct(Math.max(0, Math.min(100, Number(e.target.value) || 0)))}
+                      className="w-full rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1.5 text-sm font-semibold text-slate-900 dark:text-white"
+                    />
+                  </div>
+                  <div className="min-w-0">
+                    <label className="block text-[11px] font-semibold text-slate-600 dark:text-slate-300 mb-1">
+                      {t("refiFeeLabel")} (%)
+                    </label>
+                    <input
+                      type="number"
+                      min={0}
+                      max={20}
+                      step={0.5}
+                      value={refiFeePct}
+                      onChange={(e) => setRefiFeePct(Math.max(0, Math.min(20, Number(e.target.value) || 0)))}
+                      className="w-full rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1.5 text-sm font-semibold text-slate-900 dark:text-white"
+                    />
+                  </div>
+                </div>
+              </div>
+            </>
+          )}
+        </div>
+
+        {/* RIGHT COLUMN */}
+        <div className="xl:col-span-7 min-w-0 space-y-5">
+          {tab === "single" && (
+            <>
+              {singleResult.status === "payment_too_low" ? (
+                <div className="rounded-2xl border border-rose-300 dark:border-rose-800 bg-rose-50 dark:bg-rose-950/30 p-5 space-y-2">
+                  <h3 className="text-sm font-bold text-rose-800 dark:text-rose-300">
+                    {t("errorTitle")}
+                  </h3>
+                  <p className="text-sm text-rose-700 dark:text-rose-200">
+                    {t("errorPaymentTooLow", {
+                      minPayment: formatMoney(singleResult.firstMonthInterest + 1, symbol),
+                    })}
+                  </p>
+                </div>
+              ) : (
+                <>
+                  {singleResult.status === "exceeds_cap" && (
+                    <div className="rounded-xl border border-amber-300 dark:border-amber-800 bg-amber-50 dark:bg-amber-950/30 p-3.5 text-xs font-semibold text-amber-800 dark:text-amber-300">
+                      {t("errorExceedsCap", {
+                        remaining: formatMoney(singleResult.remainingBalanceAtCap, symbol),
+                      })}
+                    </div>
+                  )}
+
+                  {/* 2x2 Hero KPIs */}
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div className="rounded-2xl border border-rose-200 dark:border-rose-900/60 bg-gradient-to-br from-rose-50 to-white dark:from-rose-950/30 dark:to-slate-900 p-4 shadow-sm">
+                      <div className="text-xs font-bold uppercase tracking-wider text-rose-700 dark:text-rose-400">
+                        {singleMode === "fixedPayment"
+                          ? t("kpiPayoffTime")
+                          : t("kpiRequiredPayment")}
+                      </div>
+                      <div className="mt-1 text-2xl sm:text-3xl font-black text-slate-900 dark:text-white break-words">
+                        {singleMode === "fixedPayment"
+                          ? t("timeFormat", {
+                              years: singleResult.yearsWhole,
+                              months: singleResult.monthsRemainder,
+                            })
+                          : formatMoney(singleResult.monthlyPaymentUsed, symbol)}
+                      </div>
+                      <div className="mt-1.5 text-xs font-medium text-slate-600 dark:text-slate-400">
+                        {t("kpiTotalMonthsNote", { months: singleResult.months })}
+                      </div>
+                    </div>
+
+                    <div className="rounded-2xl border border-amber-200 dark:border-amber-900/60 bg-gradient-to-br from-amber-50 to-white dark:from-amber-950/20 dark:to-slate-900 p-4 shadow-sm">
+                      <div className="text-xs font-bold uppercase tracking-wider text-amber-700 dark:text-amber-400">
+                        {t("kpiTotalInterest")}
+                      </div>
+                      <div className="mt-1 text-2xl sm:text-3xl font-black text-slate-900 dark:text-white break-words">
+                        {formatMoney(singleResult.totalInterest, symbol)}
+                      </div>
+                      <div className="mt-1.5 text-xs font-medium text-slate-600 dark:text-slate-400">
+                        {t("kpiInterestRatioNote", {
+                          pct: singleResult.interestToPrincipalPct.toFixed(1),
+                        })}
+                      </div>
+                    </div>
+
+                    <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-sm">
+                      <div className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                        {t("kpiTotalPaid")}
+                      </div>
+                      <div className="mt-1 text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white break-words">
+                        {formatMoney(singleResult.totalPaid, symbol)}
+                      </div>
+                      <div className="mt-1 text-xs text-slate-500 dark:text-slate-400">
+                        {t("kpiPrincipalNote", {
+                          principal: formatMoney(singleResult.balance, symbol),
+                        })}
+                      </div>
+                    </div>
+
+                    <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-sm space-y-2">
+                      <div className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                        {t("kpiFirstMonthSplit")}
+                      </div>
+                      <div className="w-full h-3 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden flex">
+                        <div
+                          className="h-full bg-emerald-500"
+                          style={{ width: `${Math.min(100, Math.max(0, singleResult.principalSharePct))}%` }}
+                        />
+                        <div
+                          className="h-full bg-rose-500"
+                          style={{ width: `${Math.min(100, Math.max(0, singleResult.interestSharePct))}%` }}
+                        />
+                      </div>
+                      <div className="flex justify-between text-[11px] font-semibold">
+                        <span className="text-emerald-700 dark:text-emerald-400">
+                          {t("colPrincipal")}: {singleResult.principalSharePct.toFixed(1)}%
+                        </span>
+                        <span className="text-rose-600 dark:text-rose-400">
+                          {t("colInterest")}: {singleResult.interestSharePct.toFixed(1)}%
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Inline SVG Payoff Trajectory */}
+                  {singleResult.schedule.length > 0 && (
+                    <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 sm:p-5 shadow-sm space-y-3">
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <h3 className="text-sm font-bold text-slate-900 dark:text-white">
+                          {t("chartPayoffTitle")}
+                        </h3>
+                        <div className="flex items-center gap-3 text-[11px] font-semibold">
+                          <span className="inline-flex items-center gap-1.5 text-rose-600 dark:text-rose-400">
+                            <span className="w-2.5 h-2.5 rounded-full bg-rose-600" />
+                            {t("legendBalance")}
+                          </span>
+                          <span className="inline-flex items-center gap-1.5 text-amber-600 dark:text-amber-400">
+                            <span className="w-2.5 h-2.5 rounded-full bg-amber-500" />
+                            {t("legendCumInterest")}
+                          </span>
+                        </div>
+                      </div>
+                      <div className="w-full overflow-x-auto">
+                        <svg
+                          viewBox={`0 0 ${singleChartSvg.W} ${singleChartSvg.H}`}
+                          className="w-full h-auto min-w-[320px]"
+                          role="img"
+                          aria-label={t("chartPayoffTitle")}
+                        >
+                          <defs>
+                            <linearGradient id="ccBalGrad" x1="0" y1="0" x2="0" y2="1">
+                              <stop offset="0%" stopColor="#e11d48" stopOpacity="0.22" />
+                              <stop offset="100%" stopColor="#e11d48" stopOpacity="0.02" />
+                            </linearGradient>
+                          </defs>
+                          {singleChartSvg.yTicks.map((tick, idx) => (
+                            <g key={idx}>
+                              <line
+                                x1={singleChartSvg.padL}
+                                y1={tick.y}
+                                x2={singleChartSvg.W - singleChartSvg.padR}
+                                y2={tick.y}
+                                stroke="currentColor"
+                                className="text-slate-200 dark:text-slate-800"
+                                strokeDasharray="3 3"
+                              />
+                              <text
+                                x={singleChartSvg.padL - 8}
+                                y={tick.y + 3}
+                                textAnchor="end"
+                                className="fill-slate-500 dark:fill-slate-400 text-[10px]"
+                              >
+                                {tick.label}
+                              </text>
+                            </g>
+                          ))}
+                          <polygon points={singleChartSvg.balArea} fill="url(#ccBalGrad)" />
+                          <polyline
+                            fill="none"
+                            stroke="#e11d48"
+                            strokeWidth="2.6"
+                            points={singleChartSvg.balPts}
+                          />
+                          <polyline
+                            fill="none"
+                            stroke="#f59e0b"
+                            strokeWidth="2.2"
+                            strokeDasharray="5 3"
+                            points={singleChartSvg.intPts}
+                          />
+                          {singleChartSvg.xTicks.map((m) => (
+                            <text
+                              key={m}
+                              x={singleChartSvg.xFor(m)}
+                              y={singleChartSvg.H - 8}
+                              textAnchor="middle"
+                              className="fill-slate-500 dark:fill-slate-400 text-[10px]"
+                            >
+                              {t("axisMonth", { month: m })}
+                            </text>
+                          ))}
+                        </svg>
+                      </div>
+                    </div>
+                  )}
+
+                  {/* Extra Payment Boost Sensitivity Table */}
+                  {singleResult.boostComparisons.length > 0 && (
+                    <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-sm space-y-2.5">
+                      <div>
+                        <h3 className="text-sm font-bold text-slate-900 dark:text-white">
+                          {t("boostTitle")}
+                        </h3>
+                        <p className="text-xs text-slate-500 dark:text-slate-400">
+                          {t("boostSubtitle")}
+                        </p>
+                      </div>
+                      <div className="overflow-x-auto">
+                        <table className="w-full text-xs">
+                          <thead>
+                            <tr className="border-b border-slate-100 dark:border-slate-800 text-slate-500 dark:text-slate-400">
+                              <th className="py-1.5 text-left font-semibold">{t("colExtra")}</th>
+                              <th className="py-1.5 text-right font-semibold">{t("colNewPayment")}</th>
+                              <th className="py-1.5 text-right font-semibold">{t("colNewTime")}</th>
+                              <th className="py-1.5 text-right font-semibold">{t("colInterestSaved")}</th>
+                              <th className="py-1.5 text-right font-semibold">{t("colMonthsSaved")}</th>
+                            </tr>
+                          </thead>
+                          <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
+                            {singleResult.boostComparisons.map((row) => (
+                              <tr key={row.extraMonthly}>
+                                <td className="py-1.5 font-bold text-slate-800 dark:text-slate-200">
+                                  +{formatMoney(row.extraMonthly, symbol, 0)}
+                                </td>
+                                <td className="py-1.5 text-right text-slate-700 dark:text-slate-300">
+                                  {formatMoney(row.totalMonthlyPayment, symbol, 0)}
+                                </td>
+                                <td className="py-1.5 text-right font-semibold text-slate-800 dark:text-slate-200">
+                                  {row.months} {t("monthsUnit")}
+                                </td>
+                                <td className="py-1.5 text-right font-bold text-emerald-700 dark:text-emerald-400">
+                                  {formatMoney(row.interestSaved, symbol)}
+                                </td>
+                                <td className="py-1.5 text-right font-semibold text-blue-700 dark:text-blue-400">
+                                  -{row.monthsSaved} {t("monthsUnit")}
+                                </td>
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  )}
+                </>
+              )}
+            </>
+          )}
+
+          {tab === "multi" && (
+            <div className="space-y-4">
+              {/* Portfolio Summary Bar */}
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <div className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-3.5">
+                  <div className="text-[11px] font-bold uppercase text-slate-500 dark:text-slate-400">
+                    {t("multiTotalDebt")}
+                  </div>
+                  <div className="mt-1 text-lg font-black text-slate-900 dark:text-white">
+                    {formatMoney(multiResult.totalStartingBalance, symbol)}
+                  </div>
+                </div>
+                <div className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-3.5">
+                  <div className="text-[11px] font-bold uppercase text-slate-500 dark:text-slate-400">
+                    {t("multiWeightedApr")}
+                  </div>
+                  <div className="mt-1 text-lg font-black text-rose-600 dark:text-rose-400">
+                    {multiResult.weightedAvgAprPct.toFixed(2)}%
+                  </div>
+                </div>
+                <div className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-3.5">
+                  <div className="text-[11px] font-bold uppercase text-slate-500 dark:text-slate-400">
+                    {t("multiMonthlyBudget")}
+                  </div>
+                  <div className="mt-1 text-lg font-black text-emerald-700 dark:text-emerald-400">
+                    {formatMoney(multiResult.totalMonthlyBudget, symbol)}
+                  </div>
+                </div>
+              </div>
+
+              {!multiResult.avalanche.isPossible ? (
+                <div className="rounded-2xl border border-rose-300 dark:border-rose-800 bg-rose-50 dark:bg-rose-950/30 p-5 text-sm font-semibold text-rose-700 dark:text-rose-200">
+                  {t("multiBudgetTooLow", {
+                    minInterest: formatMoney(multiResult.initialMonthlyInterest + 1, symbol),
+                  })}
+                </div>
+              ) : (
+                <>
+                  {/* Avalanche vs. Snowball Cards */}
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div className="rounded-2xl border border-emerald-200 dark:border-emerald-900/60 bg-emerald-50/50 dark:bg-emerald-950/20 p-4 space-y-1.5">
+                      <div className="text-xs font-bold uppercase text-emerald-700 dark:text-emerald-400">
+                        {t("avalancheTitle")}
+                      </div>
+                      <p className="text-[11px] text-slate-600 dark:text-slate-400">
+                        {t("avalancheDesc")}
+                      </p>
+                      <div className="text-2xl font-black text-slate-900 dark:text-white">
+                        {t("timeFormat", {
+                          years: multiResult.avalanche.yearsWhole,
+                          months: multiResult.avalanche.monthsRemainder,
+                        })}
+                      </div>
+                      <div className="text-xs font-semibold text-emerald-700 dark:text-emerald-400">
+                        {t("kpiTotalInterest")}: {formatMoney(multiResult.avalanche.totalInterest, symbol)}
+                      </div>
+                    </div>
+
+                    <div className="rounded-2xl border border-blue-200 dark:border-blue-900/60 bg-blue-50/50 dark:bg-blue-950/20 p-4 space-y-1.5">
+                      <div className="text-xs font-bold uppercase text-blue-700 dark:text-blue-400">
+                        {t("snowballTitle")}
+                      </div>
+                      <p className="text-[11px] text-slate-600 dark:text-slate-400">
+                        {t("snowballDesc")}
+                      </p>
+                      <div className="text-2xl font-black text-slate-900 dark:text-white">
+                        {t("timeFormat", {
+                          years: multiResult.snowball.yearsWhole,
+                          months: multiResult.snowball.monthsRemainder,
+                        })}
+                      </div>
+                      <div className="text-xs font-semibold text-blue-700 dark:text-blue-400">
+                        {t("kpiTotalInterest")}: {formatMoney(multiResult.snowball.totalInterest, symbol)}
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Advantage Banner */}
+                  <div className="rounded-xl border border-emerald-200 dark:border-emerald-800 bg-white dark:bg-slate-900 p-3.5 text-xs sm:text-sm font-bold text-emerald-700 dark:text-emerald-400">
+                    {t("avalancheSavingsBanner", {
+                      saved: formatMoney(Math.max(0, multiResult.interestSavedByAvalanche), symbol),
+                      months: Math.max(0, multiResult.monthsSavedByAvalanche),
+                    })}
+                  </div>
+
+                  {/* Dual Strategy SVG Chart */}
+                  <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-sm space-y-2">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <h3 className="text-sm font-bold text-slate-900 dark:text-white">
+                        {t("multiChartTitle")}
+                      </h3>
+                      <div className="flex items-center gap-3 text-[11px] font-semibold">
+                        <span className="inline-flex items-center gap-1.5 text-emerald-600 dark:text-emerald-400">
+                          <span className="w-2.5 h-2.5 rounded-full bg-emerald-500" />
+                          {t("avalancheTitle")}
+                        </span>
+                        <span className="inline-flex items-center gap-1.5 text-blue-600 dark:text-blue-400">
+                          <span className="w-2.5 h-2.5 rounded-full bg-blue-600" />
+                          {t("snowballTitle")}
+                        </span>
+                      </div>
+                    </div>
+                    <div className="w-full overflow-x-auto">
+                      <svg
+                        viewBox={`0 0 ${multiChartSvg.W} ${multiChartSvg.H}`}
+                        className="w-full h-auto min-w-[320px]"
+                        role="img"
+                        aria-label={t("multiChartTitle")}
+                      >
+                        {multiChartSvg.yTicks.map((tick, idx) => (
+                          <g key={idx}>
+                            <line
+                              x1={multiChartSvg.padL}
+                              y1={tick.y}
+                              x2={multiChartSvg.W - multiChartSvg.padR}
+                              y2={tick.y}
+                              stroke="currentColor"
+                              className="text-slate-200 dark:text-slate-800"
+                              strokeDasharray="3 3"
+                            />
+                            <text
+                              x={multiChartSvg.padL - 8}
+                              y={tick.y + 3}
+                              textAnchor="end"
+                              className="fill-slate-500 dark:fill-slate-400 text-[10px]"
+                            >
+                              {tick.label}
+                            </text>
+                          </g>
+                        ))}
+                        <polyline
+                          fill="none"
+                          stroke="#2563eb"
+                          strokeWidth="2.4"
+                          strokeDasharray="5 3"
+                          points={multiChartSvg.lineS}
+                        />
+                        <polyline
+                          fill="none"
+                          stroke="#10b981"
+                          strokeWidth="2.6"
+                          points={multiChartSvg.lineA}
+                        />
+                        {multiChartSvg.xTicks.map((m) => (
+                          <text
+                            key={m}
+                            x={multiChartSvg.xFor(m)}
+                            y={multiChartSvg.H - 8}
+                            textAnchor="middle"
+                            className="fill-slate-500 dark:fill-slate-400 text-[10px]"
+                          >
+                            {t("axisMonth", { month: m })}
+                          </text>
+                        ))}
+                      </svg>
+                    </div>
+                  </div>
+
+                  {/* Avalanche Payoff Milestones */}
+                  <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-sm space-y-2.5">
+                    <h3 className="text-sm font-bold text-slate-900 dark:text-white">
+                      {t("milestonesTitle")}
+                    </h3>
+                    <div className="overflow-x-auto">
+                      <table className="w-full text-xs">
+                        <thead>
+                          <tr className="border-b border-slate-100 dark:border-slate-800 text-slate-500 dark:text-slate-400">
+                            <th className="py-1.5 text-left font-semibold">{t("colCard")}</th>
+                            <th className="py-1.5 text-right font-semibold">{t("colApr")}</th>
+                            <th className="py-1.5 text-right font-semibold">{t("colPayoffMonth")}</th>
+                            <th className="py-1.5 text-right font-semibold">{t("colCardInterest")}</th>
+                          </tr>
+                        </thead>
+                        <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
+                          {multiResult.avalanche.milestones.map((m) => (
+                            <tr key={m.id}>
+                              <td className="py-1.5 font-bold text-slate-800 dark:text-slate-200">
+                                {m.name}
+                              </td>
+                              <td className="py-1.5 text-right text-rose-600 dark:text-rose-400 font-semibold">
+                                {m.aprPct.toFixed(2)}%
+                              </td>
+                              <td className="py-1.5 text-right font-semibold text-slate-800 dark:text-slate-200">
+                                {t("axisMonth", { month: m.payoffMonth })}
+                              </td>
+                              <td className="py-1.5 text-right text-slate-700 dark:text-slate-300">
+                                {formatMoney(m.interestPaid, symbol)}
+                              </td>
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+                </>
+              )}
+            </div>
+          )}
+
+          {tab === "transfer" && (
+            <div className="space-y-4">
+              {/* 3-Way Comparison Grid */}
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+                <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 space-y-1.5">
+                  <div className="text-xs font-bold uppercase text-slate-500 dark:text-slate-400">
+                    {t("optionCurrentCard")}
+                  </div>
+                  <div className="text-xl font-black text-slate-900 dark:text-white">
+                    {transferResult.currentCard.status === "ok"
+                      ? formatMoney(transferResult.currentCard.totalInterest, symbol)
+                      : "—"}
+                  </div>
+                  <div className="text-xs text-slate-500 dark:text-slate-400">
+                    {transferResult.currentCard.status === "ok"
+                      ? `${transferResult.currentCard.months} ${t("monthsUnit")}`
+                      : t("errorTitle")}
+                  </div>
+                </div>
+
+                <div className="rounded-2xl border border-blue-200 dark:border-blue-900/60 bg-blue-50/50 dark:bg-blue-950/20 p-4 space-y-1.5">
+                  <div className="text-xs font-bold uppercase text-blue-700 dark:text-blue-400">
+                    {t("optionBalanceTransfer")}
+                  </div>
+                  <div className="text-xl font-black text-slate-900 dark:text-white">
+                    {transferResult.transferOption.isPossible
+                      ? formatMoney(transferResult.transferOption.totalCost, symbol)
+                      : "—"}
+                  </div>
+                  <div className="text-xs font-semibold text-emerald-700 dark:text-emerald-400">
+                    {transferResult.transferOption.isPossible
+                      ? `${t("btNetSavingsLabel")}: ${formatMoney(
+                          transferResult.transferOption.netSavingsVsCurrent,
+                          symbol
+                        )}`
+                      : t("errorTitle")}
+                  </div>
+                  <div className="text-[11px] text-slate-600 dark:text-slate-400">
+                    {transferResult.transferOption.months} {t("monthsUnit")}
+                  </div>
+                </div>
+
+                <div className="rounded-2xl border border-emerald-200 dark:border-emerald-900/60 bg-emerald-50/50 dark:bg-emerald-950/20 p-4 space-y-1.5">
+                  <div className="text-xs font-bold uppercase text-emerald-700 dark:text-emerald-400">
+                    {t("optionPersonalLoan")}
+                  </div>
+                  <div className="text-xl font-black text-slate-900 dark:text-white">
+                    {transferResult.refiOption.isPossible
+                      ? formatMoney(transferResult.refiOption.totalCost, symbol)
+                      : "—"}
+                  </div>
+                  <div className="text-xs font-semibold text-emerald-700 dark:text-emerald-400">
+                    {transferResult.refiOption.isPossible
+                      ? `${t("btNetSavingsLabel")}: ${formatMoney(
+                          transferResult.refiOption.netSavingsVsCurrent,
+                          symbol
+                        )}`
+                      : t("errorTitle")}
+                  </div>
+                  <div className="text-[11px] text-slate-600 dark:text-slate-400">
+                    {transferResult.refiOption.months} {t("monthsUnit")}
+                  </div>
+                </div>
+              </div>
+
+              {/* Balance Transfer Deep Breakdown */}
+              <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-sm space-y-3">
+                <h3 className="text-sm font-bold text-slate-900 dark:text-white">
+                  {t("btBreakdownTitle")}
+                </h3>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                  <div className="flex justify-between p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60">
+                    <span className="text-slate-600 dark:text-slate-300">{t("btFeeCostLabel")}</span>
+                    <span className="font-bold text-slate-900 dark:text-white">
+                      {formatMoney(transferResult.transferOption.transferFeeCost, symbol)}
+                    </span>
+                  </div>
+                  <div className="flex justify-between p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60">
+                    <span className="text-slate-600 dark:text-slate-300">
+                      {t("btPromoEndBalanceLabel")}
+                    </span>
+                    <span className="font-bold text-slate-900 dark:text-white">
+                      {formatMoney(transferResult.transferOption.balanceAtPromoEnd, symbol)}
+                    </span>
+                  </div>
+                  <div className="flex justify-between p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60">
+                    <span className="text-slate-600 dark:text-slate-300">{t("btBreakevenLabel")}</span>
+                    <span className="font-bold text-blue-700 dark:text-blue-400">
+                      {transferResult.transferOption.breakevenMonth !== null
+                        ? t("axisMonth", { month: transferResult.transferOption.breakevenMonth })
+                        : t("btNoBreakeven")}
+                    </span>
+                  </div>
+                  <div className="flex justify-between p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60">
+                    <span className="text-slate-600 dark:text-slate-300">{t("btPromoStatusLabel")}</span>
+                    <span
+                      className={`font-bold ${
+                        transferResult.transferOption.paidOffWithinPromo
+                          ? "text-emerald-700 dark:text-emerald-400"
+                          : "text-amber-700 dark:text-amber-400"
+                      }`}
+                    >
+                      {transferResult.transferOption.paidOffWithinPromo
+                        ? t("btPaidInPromoYes")
+                        : t("btPaidInPromoNo")}
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          )}
+        </div>
+      </div>
+
+      {/* Full Monthly Amortization Table (Mode 1) */}
+      {tab === "single" && singleResult.schedule.length > 0 && (
+        <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 sm:p-5 shadow-sm space-y-3">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h3 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white">
+              {t("scheduleTitle")}
+            </h3>
+            {singleResult.schedule.length > 12 && (
+              <button
+                type="button"
+                onClick={() => setShowAllMonths((v) => !v)}
+                className="text-xs font-semibold text-rose-600 dark:text-rose-400 hover:underline"
+              >
+                {showAllMonths
+                  ? t("showLessMonths")
+                  : t("showAllMonths", { count: singleResult.schedule.length })}
+              </button>
+            )}
+          </div>
+
+          <div className="overflow-x-auto">
+            <table className="w-full text-xs sm:text-sm text-left">
+              <thead>
+                <tr className="border-b border-slate-200 dark:border-slate-800 text-slate-500 dark:text-slate-400">
+                  <th className="py-2 pr-3 font-semibold">{t("colMonth")}</th>
+                  <th className="py-2 px-3 text-right font-semibold">{t("colPayment")}</th>
+                  <th className="py-2 px-3 text-right font-semibold">{t("colPrincipal")}</th>
+                  <th className="py-2 px-3 text-right font-semibold">{t("colInterest")}</th>
+                  <th className="py-2 px-3 text-right font-semibold">{t("colCumInterest")}</th>
+                  <th className="py-2 pl-3 text-right font-semibold">{t("colBalance")}</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
+                {visibleSchedule.map((row) => (
+                  <tr
+                    key={row.month}
+                    className="hover:bg-slate-50/70 dark:hover:bg-slate-800/40 transition-colors"
+                  >
+                    <td className="py-2 pr-3 font-bold text-slate-800 dark:text-slate-200">
+                      {row.month}
+                    </td>
+                    <td className="py-2 px-3 text-right text-slate-700 dark:text-slate-200">
+                      {formatMoney(row.payment, symbol)}
+                    </td>
+                    <td className="py-2 px-3 text-right font-semibold text-emerald-700 dark:text-emerald-400">
+                      {formatMoney(row.principal, symbol)}
+                    </td>
+                    <td className="py-2 px-3 text-right text-rose-600 dark:text-rose-400">
+                      {formatMoney(row.interest, symbol)}
+                    </td>
+                    <td className="py-2 px-3 text-right text-slate-600 dark:text-slate-300">
+                      {formatMoney(row.cumulativeInterest, symbol)}
+                    </td>
+                    <td className="py-2 pl-3 text-right font-bold text-slate-900 dark:text-white">
+                      {formatMoney(row.remainingBalance, symbol)}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
-

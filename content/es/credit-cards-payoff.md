@@ -1,96 +1,78 @@
 ---
-title: "Calculadora de Pago de Tarjeta de Crédito"
-metaTitle: "Calculadora de Pago de Tarjeta de Crédito | Plazo y Cuotas"
-description: "Calcula el plazo exacto para liquidar la deuda de tu tarjeta de crédito o la cuota mensual necesaria para saldarla antes, con desglose completo de intereses."
-metaDescription: "Calcula gratis cuándo liquidarás tu tarjeta de crédito, qué cuota mensual necesitas y cuántos intereses ahorras frente al pago mínimo revolving."
-metaKeywords: "calculadora pago tarjeta de crédito, liquidar deuda tarjeta, intereses tarjeta revolving, TAE tarjeta de crédito, cuadro de amortización, método avalancha"
+title: "Calculadora de Pago de Tarjetas de Crédito"
+metaTitle: "Calculadora Pago Tarjeta Crédito 2026 — Cuotas"
+description: "Calcula el plazo exacto para liquidar tu tarjeta de crédito, cuota fija objetivo, método avalancha vs. bola de nieve para varias tarjetas y ahorro al refinanciar."
+metaDescription: "Calculadora de pago de tarjetas de crédito 2026: plazo exacto sin deuda, cuota objetivo, avalancha vs. bola de nieve, transferencia 0% y tabla CSV."
+metaKeywords: "calculadora pago tarjeta de credito 2026, liquidar tarjeta revolving, cuota tarjeta credito, metodo avalancha bola de nieve, intereses TAE tarjeta"
 faqs:
-  - question: "¿Qué ocurre si mi pago mensual es igual o inferior a los intereses del primer mes?"
-    answer: "Cuando tu cuota mensual no supera los intereses devengados en el primer ciclo, el saldo vivo nunca desciende y se produce amortización negativa o deuda perpetua. Para comenzar a reducir el capital insoluto, el pago mensual debe ser estrictamente mayor que el producto del saldo inicial por la tasa periódica mensual."
+  - question: "¿Qué ocurre si mi cuota mensual es igual o inferior a los intereses del primer mes?"
+    answer: "Cuando tu pago mensual no supera los intereses del primer ciclo (Saldo × TIN / 12), el capital pendiente nunca desciende y la deuda entra en amortización negativa. Con 5.000 € al 21,60 % TIN, el primer mes devenga 90,00 € de intereses: cualquier cuota inferior perpetúa la deuda."
   - question: "¿Cuál es la diferencia entre el TIN, la TAE y el CAT en una tarjeta de crédito?"
-    answer: "El TIN (Tipo de Interés Nominal) refleja el interés puro anual y se divide entre doce para calcular el interés mensual sobre el saldo pendiente. La TAE en España y el CAT en Latinoamérica expresan el coste efectivo anual e incorporan la capitalización periódica y comisiones obligatorias. Para modelar el recibo mensual exacto conviene introducir el TIN contractual y contrastar el coste global con la TAE o el CAT."
+    answer: "El TIN (Tipo de Interés Nominal) se divide entre 12 para calcular el interés mensual sobre el saldo vivo. La TAE en España y el CAT en Latinoamérica reflejan el coste efectivo anual incorporando capitalización y comisiones: un 21,60 % TIN mensual equivale al 23,87 % TAE sin comisiones."
   - question: "¿Por qué el pago mínimo de una tarjeta revolving alarga tanto la deuda?"
-    answer: "Las tarjetas de pago aplazado o revolving fijan cuotas mínimas muy reducidas, habitualmente entre el 1 % y el 3 % del saldo dispuesto. En esos niveles, casi todo el recibo se destina a cubrir los intereses del mes y apenas unos euros amortizan capital, lo que puede prolongar la deuda más de diez años y duplicar o triplicar el importe original."
-  - question: "¿Cómo puedo reducir más rápido los intereses si acumulo saldo en varias tarjetas?"
-    answer: "Existen dos métodos probados: el método avalancha consiste en pagar el mínimo en todas las tarjetas y volcar cada euro adicional a la que tenga la TAE más alta, logrando el menor coste financiero posible; el método bola de nieve prioriza liquidar primero el saldo más pequeño para ganar impulso psicológico y liberar cuotas progresivamente."
-  - question: "¿Conviene cancelar la tarjeta de crédito justo después de dejar el saldo a cero?"
-    answer: "Si la tarjeta no cobra comisión anual de mantenimiento y mantienes disciplina de gasto, dejarla abierta con saldo cero suele beneficiar tu perfil crediticio porque conserva la antigüedad del historial y reduce tu porcentaje de utilización del crédito disponible. En cambio, conviene cancelarla si implica cuotas anuales elevadas o riesgo de recaer en financiación aplazada."
+    answer: "Las tarjetas revolving fijan pagos mínimos porcentuales (1 % a 3 % del saldo), de modo que la cuota se reduce cada mes conforme baja el saldo y apenas amortiza capital. Cambiar a una cuota mensual fija alta recorta años de deuda y miles de euros en intereses."
+  - question: "¿Qué método ahorra más en varias tarjetas: avalancha o bola de nieve?"
+    answer: "El método avalancha destina cada euro extra a la tarjeta con el TIN más alto y siempre minimiza los intereses totales. El método bola de nieve liquida primero el saldo más pequeño para ganar impulso psicológico. Sobre 8.400 € repartidos en tres tarjetas (24,99 %, 19,99 % y 15,99 %) con 380 €/mes, avalancha ahorra 334,09 € y 1 mes frente a bola de nieve."
+  - question: "¿Cuándo compensa refinanciar una tarjeta revolving con un préstamo personal?"
+    answer: "Cuando necesitas más de 6 meses para saldar el capital y puedes acceder a un préstamo fijo al 7 %–10 % TIN. Sobre 5.000 € al 21,60 % TIN pagando 150 €/mes, pasar a un préstamo al 8,50 % reduce el coste en intereses de 2.704,58 € a 723,77 € (1.980,82 € de ahorro) y acorta el plazo de 52 a 39 meses."
+  - question: "¿Cómo funciona la calculadora cuando el interés promocional es del 0 %?"
+    answer: "Al introducir 0 % de interés promocional, el motor cambia automáticamente a división lineal exacta sin errores de división por cero, validando siempre que la cuota mensual sea mayor que cero."
+  - question: "¿Por qué debo dejar de hacer compras en una tarjeta con saldo aplazado?"
+    answer: "Al mantener deuda revolving suele perderse el periodo de gracia sin intereses, por lo que cada compra nueva genera intereses diarios desde el primer día y dificulta la amortización del saldo."
+  - question: "¿Conviene cancelar la tarjeta justo al llegar a saldo cero?"
+    answer: "Si no tiene comisión anual y mantienes control de gastos, conservarla abierta con saldo cero protege la antigüedad de tu historial crediticio; cancélala si cobra cuotas de mantenimiento o implica riesgo de volver al pago aplazado."
 ---
 
-Liquidar una tarjeta de crédito exige entender cómo interactúan el saldo aplazado, el interés compuesto mensual y el importe de cada cuota. A diferencia de un préstamo con vencimiento cerrado, las tarjetas de crédito operan como líneas de pago aplazado (*revolving*): mientras subsista capital pendiente, los intereses se acumulan ciclo tras ciclo. Nuestra herramienta resuelve dos escenarios clave: calcular cuántos meses tardarás en alcanzar el saldo cero con una cuota mensual fija, o determinar la cuota exacta necesaria para extinguir la deuda en un plazo objetivo, mostrando el cuadro de amortización y el coste total en intereses.
+Liquidar una tarjeta de crédito o línea *revolving* exige dominar el impacto combinado del **TIN mensual**, el **importe de tu cuota fija** y las alternativas de refinanciación. Esta **Calculadora de Pago de Tarjetas de Crédito** reúne tres simuladores en un solo espacio: **(1) Liquidación de una Tarjeta** (por cuota fija o plazo objetivo, con acelerador de pago extra y tabla CSV), **(2) Plan Multi-Tarjeta Avalancha vs. Bola de Nieve** (hasta 8 tarjetas con efecto arrastre automático) y **(3) Transferencia al 0 % y Refinanciación con Préstamo Personal**.
 
-## Fórmulas para Calcular la Liquidación de una Tarjeta
+## Fórmulas de Liquidación y Cuota Fija
 
-Primero convertimos el Tipo de Interés Nominal anual ($\text{TIN}$) en la tasa periódica mensual ($r$) y la vinculamos con la Tasa Anual Equivalente ($\text{TAE}$) sin comisiones:
+Convirtiendo el Tipo de Interés Nominal anual ($\text{TIN}$) en tasa periódica mensual $r = \text{TIN} / (12 \times 100)$, el plazo exacto $n$ para una cuota constante $M$ (con $M > S_0 \cdot r$) y la cuota necesaria $M_{\text{req}}$ para extinguir el saldo $S_0$ en exactamente $n$ meses son:
 
-$$r = \frac{\text{TIN}}{12 \times 100}, \qquad \text{TAE} = (1 + r)^{12} - 1$$
+$$n = \left\lceil -\frac{\ln\left(1 - \frac{r \cdot S_0}{M}\right)}{\ln(1 + r)} \right\rceil, \qquad M_{\text{req}} = S_0 \cdot \frac{r(1 + r)^n}{(1 + r)^n - 1}$$
 
-### 1. Plazo de liquidación con pago mensual fijo ($n$)
+En promociones al **0 % TIN** ($r = 0$), ambas expresiones pasan a cálculo lineal exacto ($n = \lceil S_0 / M \rceil$ y $M_{\text{req}} = S_0 / n$). Cada mes $k$ se desglosa en interés $I_k = S_{k-1} \cdot r$, capital amortizado $A_k = M - I_k$ y saldo vivo $S_k = S_{k-1} - A_k$.
 
-Si abonas una cuota constante $M$ sin nuevos cargos, el número de meses para cancelar el saldo inicial $S_0$ sigue la fórmula logarítmica:
+## Ejemplo Paso a Paso: 5.000 € al 21,60 % TIN (23,87 % TAE)
 
-$$n = \left\lceil -\frac{\ln\left(1 - \frac{r \cdot S_0}{M}\right)}{\ln(1 + r)} \right\rceil$$
+Con **$S_0 = 5.000{,}00\text{ €}$** y **$\text{TIN} = 21{,}60\,\%$** ($r = 0{,}018$, es decir `1,80 %`/mes), el primer mes genera **`90,00 €`** de intereses:
 
-Esta ecuación exige cumplir la condición de amortización $M > S_0 \cdot r$. Si el pago mensual no supera los intereses del primer ciclo, el saldo jamás decrece.
+1. **Cuota fija de `150,00 €/mes`:** Liquidas la deuda en **`52 meses` (`4 años y 4 meses`)**, con **`2.704,58 €`** de intereses y **`7.704,58 €`** desembolsados en total.
+2. **Objetivo a `24 meses`:** La cuota requerida asciende a **`258,40 €/mes`**, rebajando los intereses a **`1.201,70 €`** (**`1.502,88 €`** de ahorro frente a `150 €/mes`).
+3. **Refinanciación con préstamo personal al `8,50 % TIN` (`150 €/mes`):** Bajas de `52` a **`39 meses`** y reduces los intereses a **`723,77 €`** — un **ahorro neto de `1.980,82 €`**.
 
-### 2. Cuota fija para un plazo objetivo ($M$) y cuadro de amortización
+### Comparativa por Cuota Mensual (`5.000,00 €` al `21,60 % TIN`)
 
-Cuando prefieres saldar la tarjeta en exactamente $n$ meses, la cuota constante responde al sistema francés:
+| Cuota Mensual Fija | Plazo de Liquidación | Intereses Totales | Desembolso Total | Intereses / Capital |
+| :--- | :---: | ---: | ---: | ---: |
+| **100,00 € / mes** | 130 meses (10 años 10 m) | 7.906,98 € | 12.906,98 € | 158,1 % |
+| **125,00 € / mes** | 72 meses (6 años) | 3.919,62 € | 8.919,62 € | 78,4 % |
+| **150,00 € / mes** | 52 meses (4 años 4 m) | 2.704,58 € | 7.704,58 € | 54,1 % |
+| **200,00 € / mes** | 34 meses (2 años 10 m) | 1.702,69 € | 6.702,69 € | 34,1 % |
+| **250,00 € / mes** | 26 meses (2 años 2 m) | 1.254,09 € | 6.254,09 € | 25,1 % |
+| **500,00 € / mes** | 12 meses (1 año) | 562,48 € | 5.562,48 € | 11,2 % |
 
-$$M = S_0 \times \frac{r(1 + r)^n}{(1 + r)^n - 1}$$
+Subir la cuota de `100 €` a `200 €` recorta **96 meses** de deuda y ahorra **`6.204,29 €`** en intereses.
 
-En ambos casos, el cuadro de amortización mensual avanza de forma recursiva a partir del saldo del mes anterior ($S_{k-1}$):
+## Ejemplo Multi-Tarjeta: Método Avalancha vs. Bola de Nieve
 
-$$I_k = S_{k-1} \times r, \qquad A_k = M - I_k, \qquad S_k = S_{k-1} - A_k$$
+Con **`8.400 €`** repartidos en tres tarjetas (`4.200 €` al `24,99 %`, `1.400 €` al `19,99 %` y `2.800 €` al `15,99 %`, `230 €` en mínimos + `150 €` extra = **`380 €/mes`**):
 
-Definición de variables:
+- **Método Avalancha (mayor TIN primero):** Liquidación en **`28 meses`** con **`2.180,48 €`** de intereses.
+- **Método Bola de Nieve (menor saldo primero):** Liquidación en **`29 meses`** con **`2.514,57 €`** de intereses.
+- **Ventaja:** El método Avalancha ahorra **`334,09 €`** y **1 mes** de pagos.
 
-*   **$S_0$ (Saldo inicial):** Capital total pendiente al iniciar el plan.
-*   **$\text{TIN}$ y $\text{TAE}$:** Interés nominal anual del contrato y coste efectivo anual por capitalización mensual.
-*   **$r$ (Tasa periódica mensual):** Interés mensual en formato decimal aplicado sobre el saldo vivo.
-*   **$M$ (Cuota mensual fija):** Importe constante destinado a intereses y reducción de capital.
-*   **$n$ (Plazo en meses):** Mensualidades totales hasta dejar la deuda en cero (con ajuste final de céntimos).
-*   **$I_k$, $A_k$ y $S_k$:** Interés del mes $k$, principal amortizado y saldo insoluto restante.
+## Consejos Clave para Eliminar Deuda Revolving
 
-## Ejemplo Numérico Paso a Paso
+- **Sustituye el mínimo porcentual por cuota fija:** Comprueba el coste oculto del mínimo con nuestra [Calculadora de Pago Mínimo de Tarjeta](/es/calculadoras/calculadora-de-pago-minimo-de-tarjeta-de-credito).
+- **Evalúa consolidar tus saldos:** Si acumulas varias tarjetas al 20 %, contrasta una cuota unificada en nuestra [Calculadora de Consolidación de Deuda](/es/calculadoras/calculadora-de-consolidacion-de-deuda) o [Préstamos Personales](/es/calculadoras/calculadora-prestamos-personales).
+- **Congela nuevas compras y efectivo en cajero:** Cada retirada en efectivo añade comisiones del `3 %–5 %` y devenga intereses desde el primer día.
 
-Analicemos un saldo de **$S_0 = 5.000,00\text{ €}$** con un **$\text{TIN} = 21,60\%$** (**$\text{TAE} = 23,87\%$** sin comisiones).
+## Calculadoras Financieras y de Deuda Relacionadas
 
-1.  **Tasa mensual y umbral de intereses:**
-    $$r = \frac{21,60}{12 \times 100} = 0,018\text{ mensual }(1,80\%)$$
-    En el primer mes se devengan $I_1 = 5.000,00 \times 0,018 = 90,00\text{ €}$ de intereses. Cualquier cuota igual o inferior a $90,00\text{ €}$ perpetúa la deuda.
+Complementa tu plan para salir de deudas y recuperar tu capacidad de ahorro:
 
-2.  **Plazo con cuota fija de $M = 150,00\text{ €}$:**
-    $$n = \left\lceil -\frac{\ln\left(1 - \frac{90,00}{150,00}\right)}{\ln(1,018)} \right\rceil = \left\lceil -\frac{\ln(0,40)}{\ln(1,018)} \right\rceil = \lceil 51,36 \rceil = 52\text{ meses}$$
-    Liquidarás la tarjeta en **4 años y 4 meses** (51 cuotas de $150,00\text{ €}$ y una última de $54,58\text{ €}$). Los tres primeros ciclos evolucionan así:
-    *   **Mes 1:** Interés $90,00\text{ €}$, capital $60,00\text{ €}$, saldo vivo $4.940,00\text{ €}$.
-    *   **Mes 2:** Interés $88,92\text{ €}$, capital $61,08\text{ €}$, saldo vivo $4.878,92\text{ €}$.
-    *   **Mes 3:** Interés $87,82\text{ €}$, capital $62,18\text{ €}$, saldo vivo $4.816,74\text{ €}$.
-
-    El desembolso acumulado suma **$7.704,58\text{ €}$**, de los cuales **$2.704,58\text{ €}$** son intereses.
-
-3.  **Cuota para liquidar en $n = 24\text{ meses}$:**
-    $$(1,018)^{24} \approx 1,534429 \implies M = 5.000,00 \times \frac{0,018 \times 1,534429}{1,534429 - 1} = 258,40\text{ €}$$
-    Abonando **$258,40\text{ €}$ al mes**, los intereses bajan a **$1.201,70\text{ €}$** (total pagado: $6.201,70\text{ €}$), logrando un **ahorro de $1.502,88\text{ €}$** frente a la cuota de $150,00\text{ €}$.
-
-## Impacto de la Cuota Mensual en el Plazo y los Intereses
-
-Comparativa para una deuda de **$5.000,00\text{ €}$ al $21,60\%$ TIN ($23,87\%$ TAE)** sin nuevos cargos:
-
-| Cuota Mensual ($M$) | Plazo de Liquidación | Intereses Totales | Desembolso Total | Intereses / Capital |
-| :--- | :--- | :--- | :--- | :--- |
-| **$100,00\text{ €}$** | 130 meses (10 años y 10 meses) | $7.906,98\text{ €}$ | $12.906,98\text{ €}$ | $158,14\%$ |
-| **$125,00\text{ €}$** | 72 meses (6 años) | $3.919,62\text{ €}$ | $8.919,62\text{ €}$ | $78,39\%$ |
-| **$150,00\text{ €}$** | 52 meses (4 años y 4 meses) | $2.704,58\text{ €}$ | $7.704,58\text{ €}$ | $54,09\%$ |
-| **$200,00\text{ €}$** | 34 meses (2 años y 10 meses) | $1.702,69\text{ €}$ | $6.702,69\text{ €}$ | $34,05\%$ |
-| **$250,00\text{ €}$** | 26 meses (2 años y 2 meses) | $1.254,09\text{ €}$ | $6.254,09\text{ €}$ | $25,08\%$ |
-| **$500,00\text{ €}$** | 12 meses (1 año) | $562,48\text{ €}$ | $5.562,48\text{ €}$ | $11,25\%$ |
-
-El ahorro es fuertemente no lineal: elevar la cuota de $100,00\text{ €}$ a $200,00\text{ €}$ suprime **96 meses** de deuda y ahorra **$6.204,29\text{ €}$ en intereses**, reduciendo el sobrecoste del $158,14\%$ al $34,05\%$.
-
-## Estrategias Eficaces y Errores Frecuentes
-
-*   **Sustituye el pago mínimo porcentual por una cuota fija alta:** El mínimo *revolving* (habitualmente entre el $1\%$ y el $3\%$ del saldo) desciende cada mes conforme baja la deuda, prolongando los pagos durante más de una década. Fijar un recibo constante muy superior a $S_0 \cdot r$ acelera exponencialmente la amortización.
-*   **Congela nuevas compras y evita retirar efectivo:** Al financiar un saldo aplazado suele perderse el período de gracia sin intereses, por lo que cada compra adicional genera interés diario inmediato sobre el saldo medio diario. Las disposiciones en cajero añaden además comisiones del $3\%$ al $5\%$ y tipos más altos.
-*   **Prioriza entre método avalancha y bola de nieve:** Con varias tarjetas, el **método avalancha** (destinar todo excedente a la TAE más elevada) minimiza el coste financiero total, mientras que el **método bola de nieve** (liquidar primero el saldo menor) aporta victorias rápidas para mantener la disciplina.
-*   **Verifica comisiones antes de refinanciar:** Una transferencia de saldo al $0\%$ promocional o un préstamo personal de consolidación solo compensan cuando la comisión de apertura y el tipo posterior al tramo promocional mantienen el coste total por debajo de tu calendario actual.
+- **Tarjetas y Gestión de Deudas:** [Pago Mínimo de Tarjeta](/es/calculadoras/calculadora-de-pago-minimo-de-tarjeta-de-credito) · [Consolidación de Deuda](/es/calculadoras/calculadora-de-consolidacion-de-deuda) · [Calculadora de Pago de Deudas](/es/calculadoras/calculadora-pago-deudas) · [Préstamos Personales](/es/calculadoras/calculadora-prestamos-personales) · [Calculadora de Pagos](/es/calculadoras/calculadora-de-pagos) · [Calculadora TAE](/es/calculadoras/calculadora-tae)
+- **Intereses y Préstamos:** [Calculadora de Interés](/es/calculadoras/calculadora-de-interes) · [Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes) · [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos) · [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion) · [Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto) · [Interés Simple](/es/calculadoras/calculadora-de-interes-simple)
+- **Auto, Estudios e Hipoteca:** [Préstamo de Auto](/es/calculadoras/calculadora-prestamo-auto) · [Préstamos Estudiantiles](/es/calculadoras/calculadora-prestamos-estudiantiles) · [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas) · [Calculadora HELOC](/es/calculadoras/calculadora-heloc) · [Reembolso vs. Bajo Interés](/es/calculadoras/calculadora-reembolso-vs-bajo-interes)
+- **Presupuesto, Salario y Ahorro:** [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto) · [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros) · [Cuenta de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento) · [Calculadora de Salario](/es/calculadoras/calculadora-de-salario) · [Salario Quincenal](/es/calculadoras/calculadora-de-salario-quincenal)

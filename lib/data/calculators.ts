@@ -1481,14 +1481,56 @@ const baseCalculators: CalculatorDef[] = [
     },
     title: "Credit Cards Payoff",
     category: "Financial",
-    description: "Calculate how long it will take to pay off your credit card debt, and discover how extra payments can save you thousands in interest.",
+    description: "Calculate your debt-free date, target monthly payoff payment, multi-card Debt Avalanche vs. Snowball savings, and 0% balance transfer breakeven.",
     meta: {
-       title: "Credit Card Payoff Calculator | Calculate Debt Freedom Date",
-       description: "Free online credit card payoff calculator. Find out exactly when you will be debt-free and see how much interest you will pay over time.",
-       keywords: "credit card payoff calculator, debt payoff, credit card calculator, pay off debt, compound interest, financial calculator",
-       lastUpdated: "2024-05-18"
+      title: "Credit Card Payoff Calculator 2026 — Debt-Free Date",
+      description: "2026 Credit Card Payoff Calculator: find exact debt-free date, target monthly payment, multi-card Avalanche vs. Snowball savings, 0% transfer breakeven & CSV.",
+      keywords: "credit card payoff calculator 2026, debt free date calculator, avalanche vs snowball credit cards, 0% balance transfer calculator, credit card interest",
+      lastUpdated: "2026-12-24"
     },
-    fields: [],
+    translations: {
+      es: {
+        title: "Calculadora de Pago de Tarjetas de Crédito",
+        description: "Calcula el plazo exacto para liquidar tu tarjeta de crédito, cuota fija objetivo, método avalancha vs. bola de nieve para varias tarjetas y ahorro al refinanciar.",
+        meta: {
+          title: "Calculadora Pago Tarjeta Crédito 2026 — Cuotas",
+          description: "Calculadora de pago de tarjetas de crédito 2026: plazo exacto sin deuda, cuota objetivo, avalancha vs. bola de nieve, transferencia 0% y tabla CSV.",
+          keywords: "calculadora pago tarjeta de credito 2026, liquidar tarjeta revolving, cuota tarjeta credito, metodo avalancha bola de nieve, intereses TAE tarjeta"
+        }
+      },
+      fr: {
+        title: "Calculateur de Remboursement de Cartes de Crédit",
+        description: "Simulez la durée exacte de remboursement, la mensualité cible, la méthode avalanche vs boule de neige multi-cartes, le transfert à 0% et l'export CSV.",
+        meta: {
+          title: "Remboursement Carte de Crédit 2026 — Calculateur",
+          description: "Calculateur de remboursement carte de crédit 2026 : date sans dette, mensualité cible, avalanche vs boule de neige, transfert 0% TAEG et tableau CSV.",
+          keywords: "remboursement carte de credit 2026, calculateur credit renouvelable, methode avalanche boule de neige, calcul interets TAEG, solder carte credit"
+        }
+      },
+      de: {
+        title: "Kreditkarten-Abzahlungsrechner",
+        description: "Berechnen Sie Tilgungsdauer, feste Wunschrate, Lawinen- vs. Schneeball-Methode für mehrere Kreditkarten, Umschuldungs-Ersparnis und Tilgungsplan als CSV.",
+        meta: {
+          title: "Kreditkarten-Abzahlungsrechner 2026 – Tilgung",
+          description: "Kreditkarten-Abzahlungsrechner 2026: Schuldenfrei-Datum, feste Monatsrate, Lawinen- vs. Schneeball-Methode, Ratenkredit-Umschuldung & CSV-Tilgungsplan.",
+          keywords: "kreditkarten abzahlungsrechner 2026, kreditkarte abbezahlen, teilzahlung zinsen rechner, lawinen methode schneeball, kreditkarte umschulden"
+        }
+      }
+    },
+    defaultValues: {
+      balance: 5000,
+      aprPct: 21.99,
+      monthlyPayment: 175,
+      targetMonths: 24,
+      extraMonthly: 0
+    },
+    fields: [
+      { id: "balance", label: "Current Card Balance", type: "currency", defaultValue: 5000, min: 0 },
+      { id: "aprPct", label: "Annual Interest Rate (APR %)", type: "percent", defaultValue: 21.99, min: 0, max: 100, step: 0.1 },
+      { id: "monthlyPayment", label: "Fixed Monthly Payment", type: "currency", defaultValue: 175, min: 0 },
+      { id: "targetMonths", label: "Target Payoff Timeline (Months)", type: "number", defaultValue: 24, min: 1, max: 600, step: 1 },
+      { id: "extraMonthly", label: "Extra Monthly Payment", type: "currency", defaultValue: 0, min: 0 }
+    ],
     logicModule: "financial"
   },
   {
