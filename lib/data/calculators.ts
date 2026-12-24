@@ -1698,14 +1698,56 @@ To engineer a flawless cross-border data transfer:
     },
     title: "Payment Calculator",
     category: "Financial",
-    description: "Calculate your monthly payments for any fixed-term loan.",
+    description: "Calculate fixed monthly loan payments, inverse payoff duration from a target budget, biweekly acceleration savings, Canadian semi-annual compounding, and CSV amortization schedules.",
     meta: {
-      title: "Payment Calculator | Estimate Monthly Loan Payments",
-      description: "Quickly calculate monthly loan payments for auto, personal, or business loans. See exactly how much interest you will pay over time.",
-      keywords: "payment calculator, loan payment calculator, calculate monthly payment, amortization",
-      lastUpdated: "2025-03-01"
+      title: "Payment Calculator 2026 — Monthly Loan & Payoff",
+      description: "2026 Payment Calculator: compute exact monthly loan payments, fixed-payment payoff time, biweekly acceleration savings, Canadian semi-annual compounding & CSV.",
+      keywords: "payment calculator 2026, monthly payment calculator, loan payment calculator, fixed payment payoff, biweekly payment calculator, amortization schedule",
+      lastUpdated: "2026-12-24"
     },
-    fields: [],
+    translations: {
+      es: {
+        title: "Calculadora de Pagos",
+        description: "Calcula cuotas mensuales fijas, el plazo exacto para una cuota objetivo, el ahorro de pagos quincenales, amortización anticipada y cuadro de amortización CSV.",
+        meta: {
+          title: "Calculadora de Pagos 2026 — Cuota y Amortización",
+          description: "Calculadora de pagos 2026: cuota mensual fija, cálculo inverso de plazo por presupuesto, pagos quincenales acelerados, abonos a capital y cuadro CSV.",
+          keywords: "calculadora de pagos 2026, calcular cuota mensual, pago mensual prestamo, plazo por cuota fija, pagos quincenales, cuadro amortizacion",
+        },
+      },
+      fr: {
+        title: "Calculatrice de Paiement",
+        description: "Estimez votre mensualité fixe, la durée exacte pour un budget mensuel cible, le gain du paiement bi-hebdomadaire, la capitalisation canadienne et l'export CSV.",
+        meta: {
+          title: "Calculatrice de Paiement 2026 — Mensualité Prêt",
+          description: "Calculatrice de paiement 2026 : mensualité fixe ou taux 0% (PTZ), durée pour budget fixe, paiement accéléré 2 semaines, capitalisation canadienne et CSV.",
+          keywords: "calculatrice de paiement 2026, calcul mensualite pret, paiement mensuel fixe, paiement bihebdomadaire, capitalisation semestrielle canada, tableau amortissement",
+        },
+      },
+      de: {
+        title: "Zahlungsrechner",
+        description: "Berechnen Sie konstante Monatsraten, exakte Tilgungsdauer bei Wunschrate, Zinsersparnis durch Sondertilgung oder 14-tägige Zahlung sowie den CSV-Tilgungsplan.",
+        meta: {
+          title: "Zahlungsrechner 2026 – Kreditrate & Zinskosten",
+          description: "Zahlungsrechner 2026: exakte Monatsrate, Laufzeit bei Wunschrate, Sondertilgung (§ 502 BGB), 14-Tage-Beschleuniger, Laufzeitvergleich & CSV-Tilgungsplan.",
+          keywords: "zahlungsrechner 2026, kreditrate berechnen, annuitaetenrechner, wunschrate laufzeit, sondertilgung rechner, tilgungsplan csv",
+        },
+      },
+    },
+    defaultValues: {
+      loanAmount: 20000,
+      downPayment: 0,
+      annualRatePct: 6.5,
+      termMonths: 60,
+      extraMonthlyPayment: 0,
+    },
+    fields: [
+      { id: "loanAmount", label: "Loan or Purchase Amount", type: "currency", defaultValue: 20000, min: 100 },
+      { id: "downPayment", label: "Down Payment", type: "currency", defaultValue: 0, min: 0 },
+      { id: "annualRatePct", label: "Annual Interest Rate (%)", type: "percent", defaultValue: 6.5, min: 0, max: 60 },
+      { id: "termMonths", label: "Loan Term (Months)", type: "number", defaultValue: 60, min: 1, max: 480 },
+      { id: "extraMonthlyPayment", label: "Extra Monthly Principal", type: "currency", defaultValue: 0, min: 0 },
+    ],
     logicModule: "financial"
   },
   {
