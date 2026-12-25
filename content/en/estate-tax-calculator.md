@@ -1,123 +1,99 @@
 ---
 title: "Estate Tax Calculator"
-metaTitle: "Estate Tax Calculator | Calculate Inheritance & Death Taxes"
-metaDescription: "Estimate your federal and state estate tax liability. Free calculator for inheritance planning, spousal portability, and the so-called 'death tax'."
-metaKeywords: "estate tax calculator, inheritance tax, death tax, spousal portability, estate planning, federal estate tax limit, gift tax"
+description: "Calculate 2026 US Federal (15M/30M portability) & State estate taxes, annual 19k/38k gifting shields, plus Germany ErbStG, France CGI, and Spain ISD taxes."
+metaTitle: "Estate Tax Calculator 2026 — 15M Cap & Gifting"
+metaDescription: "Free 2026 Estate Tax Calculator: IRS Rev. Proc. 2025-32 15M/30M federal exemption, state estate tax, 19k/38k gifting shield, plus DE/FR/ES inheritance tax."
+metaKeywords: "estate tax calculator 2026, 2026 federal estate tax exemption 15 million, irs rev proc 2025-32, 2026 annual gift exclusion 19000, state estate tax oregon ny, inheritance tax calculator"
 faqs:
-  - question: "What is the difference between an Estate Tax and an Inheritance Tax?"
-    answer: "An Estate Tax is calculated based on the total net value of the deceased person's estate and is paid out of the estate BEFORE the money is distributed to heirs. An Inheritance Tax is levied directly on the heirs after they receive the assets. The federal government only levies an Estate Tax, but some individual states levy Inheritance Taxes (or both)."
-  - question: "Who has to pay the federal estate tax?"
-    answer: "Very few people. The federal estate tax exclusion limit is extremely high (often exceeding $13 million per individual). Only estates whose net value exceeds this massive threshold are required to pay the federal estate tax. However, you must still file an estate tax return (Form 706) if you wish to claim 'portability' for a surviving spouse."
-  - question: "What is Spousal Portability?"
-    answer: "Portability allows a surviving spouse to inherit any unused portion of their deceased spouse's federal estate tax exclusion. For example, if the limit is $13 million and the first spouse dies leaving a $3 million estate, the surviving spouse can 'port' the remaining $10 million, giving the surviving spouse a massive $23 million total exclusion when they die."
-  - question: "Are life insurance payouts subject to the estate tax?"
-    answer: "Yes, in many cases. If you own the life insurance policy on your own life, the death benefit payout is generally included in the gross calculation of your estate. This can inadvertently push a wealthy family over the exclusion limit. High-net-worth individuals often use Irrevocable Life Insurance Trusts (ILITs) to prevent this."
-  - question: "What is the 'Step-Up in Basis'?"
-    answer: "A step-up in basis is a massive tax loophole. When you die and pass an appreciated asset (like a house or stock) to your heirs, the IRS 'steps up' the cost basis of the asset to its current fair market value on the day you die. This effectively wipes out all capital gains taxes that accrued during your lifetime."
+  - question: "What is the official 2026 US Federal Estate Tax exemption and top tax rate?"
+    answer: "Under 2026 federal tax law and IRS Revenue Procedure 2025-32, the federal estate and gift tax basic exclusion amount is USD 15,000,000 per individual—or USD 30,000,000 for a married couple utilizing spousal portability (DSUE). Taxable estates exceeding the exemption face a 40% top federal estate tax rate."
+  - question: "How much estate tax is owed on an USD 18,000,000 estate in 2026?"
+    answer: "On an USD 18,000,000 gross estate with USD 400,000 in debts, USD 100,000 in probate/funeral costs, and USD 500,000 in charitable bequests, the net taxable estate is USD 17,000,000. For a single filer with the USD 15,000,000 2026 exemption, the USD 2,000,000 excess triggers USD 800,000 in federal estate tax (4.44% effective rate), leaving USD 16,200,000 net to heirs. A married couple with USD 30,000,000 portability owes USD 0."
+  - question: "What is the 2026 annual gift tax exclusion and how much estate tax can it save?"
+    answer: "For 2026, the IRS annual gift tax exclusion is USD 19,000 per recipient per year (USD 38,000 per recipient for married couples electing gift-splitting) without touching your USD 15,000,000 lifetime exemption. Gifting USD 19,000 annually to 4 heirs over 10 years moves USD 760,000 tax-free and cuts federal estate tax on an USD 18M estate from USD 800,000 to USD 496,000—saving USD 304,000."
+  - question: "Which US states impose separate state estate taxes with much lower exemptions in 2026?"
+    answer: "Twelve US states plus Washington, D.C. levy separate state estate taxes—often far below the USD 15M federal cap. Notable exemptions include Oregon (USD 1,000,000), Massachusetts (USD 2,000,000), Washington (USD 3,000,000), Illinois (USD 4,000,000), and New York (USD 7,160,000 with an estate tax cliff above 105% of the threshold). State estate taxes are deductible from the federal taxable estate under IRC Section 2058."
+  - question: "How does spousal portability work for married couples?"
+    answer: "Portability allows a surviving spouse to elect on a timely filed IRS Form 706 to carry over any Deceased Spousal Unused Exclusion (DSUE), effectively doubling a couple's combined 2026 federal exemption to USD 30,000,000—in addition to the unlimited marital deduction for assets passing outright to a US-citizen spouse."
+  - question: "How do European inheritance taxes compare to the US federal estate tax?"
+    answer: "Unlike the US federal tax levied on the estate as a whole, Germany, France, and Spain tax each heir individually with much lower allowances: Germany grants 500,000 EUR to spouses and 400,000 EUR to children every 10 years (7%–30% Class I); France exempts spouses 100% (Loi TEPA) and grants 100,000 EUR per child every 15 years (5%–45%); Spain uses a 7.65%–34% state scale often reduced by 99% regional reliefs in Madrid and Andalucía."
+  - question: "What deductions reduce my gross estate before calculating estate tax?"
+    answer: "Under IRC Sections 2053–2058, your gross estate is reduced by valid mortgages and personal debts, funeral and estate administration/probate expenses, qualified charitable bequests (unlimited deduction), transfers to a US-citizen spouse (unlimited marital deduction), and state death taxes."
+  - question: "What is the step-up in cost basis for inherited investments and real estate?"
+    answer: "Under IRC Section 1014, appreciated assets such as stocks or real estate transferred at death generally receive a step-up in tax basis to fair market value on the date of death—erasing decades of unrealized capital gains tax for heirs, whereas lifetime gifts carry over the donor's original cost basis."
 ---
 
-## What is the Estate Tax Calculator?
+Whether you are protecting a multi-million-dollar US family legacy or estimating an inheritance in Europe, **2026** brings a pivotal reset in estate taxation. Under **IRS Revenue Procedure 2025-32** and current federal law, the **2026 US Federal Estate Tax Exemption** stands at **`$15,000,000` per individual (`$30,000,000` married portability)**—avoiding the old TCJA sunset—while the **2026 Annual Gift Exclusion** stands at **`$19,000` per recipient (`$38,000` married)**.
 
-Often politically branded as the "Death Tax," the Federal Estate Tax is a tax on the right to transfer property at your death. While it is one of the highest tax brackets in the United States (topping out at 40%), it is also one of the most easily avoided with proper legal and financial planning. 
+Our **2026 Estate Tax Calculator** integrates three deterministic planning engines—**2026 US Federal & State Estate Tax**, **European Inheritance Tax (Germany `ErbStG`, France `CGI`, Spain `ISD`)**, and **Multi-Year Annual Gifting Tax Shield**—with an exact 100%-partition SVG donut chart and RFC-4180 CSV export.
 
-Our Advanced Estate Tax Calculator is an essential tool for high-net-worth individuals, financial planners, and estate attorneys. It is designed to quickly estimate your potential estate tax liability by calculating your Gross Estate, subtracting allowable deductions, and applying the current federal exclusion limits and tax rates.
+---
 
-Crucially, our calculator features a highly requested **Marital Status (Portability)** toggle. Because federal law allows married couples to pool their exclusion limits, this tool instantly demonstrates how the tax liability of an estate changes dramatically based on marital status.
+## Official 2026 US Federal, State & European Thresholds
 
-## How to Use This Calculator
+| Jurisdiction (2026) | Statutory Exemption / Allowance | Top Marginal Rate | Key Planning Lever |
+| :--- | :---: | :---: | :--- |
+| **US Federal (Single / Married)** | **`$15,000,000` / `$30,000,000`** | `40%` | `$19,000` (`$38,000`) annual gift exclusion + DSUE portability |
+| **US State Examples (OR / MA / WA / NY)** | `$1M` / `$2M` / `$3M` / `$7.16M` | `16%`–`20%` | Deductible from federal base under IRC § 2058 |
+| **Germany (`§ 16/19 ErbStG`)** | `500.000 €` Spouse / `400.000 €` Child | `30%` (Class I) / `50%` (III) | Allowances renew every **10 years** via lifetime gifts |
+| **France (`Art. 777/779 CGI`)** | `100%` Exempt Spouse / `100 000 €` Child | `45%` (Child) / `60%` (Other) | Allowances renew every **15 years** via *donations* |
+| **Spain (`Ley 29/1987 ISD`)** | `15.956,87 €` state base + Regional | `34%` state base | Up to **`99%` regional relief** (Madrid, Andalucía) for Group I/II |
 
-Estate planning is a complex legal field, but our calculator simplifies the initial modeling process into a few easy steps.
+Audit your total asset base before modeling estate taxes using our [Net Worth Calculator](/calculators/net-worth-calculator), [Real Estate Calculator](/calculators/real-estate-calculator), [Rental Property Calculator](/calculators/rental-property-calculator), and [Cap Rate Calculator](/calculators/cap-rate-calculator).
 
-1. **Add Your Assets:** Use the dynamic input fields to add the current market value of all your assets. This includes real estate (your primary home and investment properties), liquid cash accounts, investment portfolios, business interests, and life insurance policies where you are the owner.
-2. **Select Marital Status:** Toggle between "Single" and "Married." If you select Married, the calculator automatically applies the IRS Portability rule, instantly doubling your effective exclusion limit.
-3. **Input Deductions:** Enter the total amount of outstanding debt you owe (mortgages, car loans, credit cards). You can also deduct estimated funeral expenses and any money you are leaving to a registered qualifying charity.
-4. **Set the Exclusion Limit:** The calculator defaults to the current IRS federal limit (e.g., $13.61 million for 2024). You can adjust this if you are planning for future years, or if you want to run a calculation for a specific State-level estate tax (which usually has much lower limits).
+---
 
-### Interpreting the Results
-The dashboard instantly calculates your **Total Gross Estate** and subtracts your deductions to find your **Taxable Estate**. 
+## The 2026 US Federal & IRC § 2058 Deduction Formula
 
-If your Taxable Estate is lower than the Effective Exemption Applied, your Estimated Tax will be $0. If you are over the limit, the tool calculates the 40% tax on the overage. The interactive Pie Chart visually breaks down exactly where your life's work is going: to your heirs, to charity/debt, or to the government.
+Let `G` be total gross estate, `D` deductible debts, probate/funeral expenses, and charitable bequests, `T_{\text{state}}` any state estate tax, `E_{2026}` the applicable federal exemption (`$15M` or `$30M`), and `P_{\text{gifts}}` prior lifetime taxable gifts. Federal estate tax `T_{\text{fed}}` and exact net inheritance `N_{\text{heirs}}` are:
 
-## What is the Federal Estate Tax?
+$$
+E_{\text{rem}} = \max(0, E_{2026} - P_{\text{gifts}}), \qquad T_{\text{fed}} = 0.40 \cdot \max\!\bigl(0, (G - D - T_{\text{state}}) - E_{\text{rem}}\bigr)
+$$
 
-The federal estate tax is essentially a wealth transfer tax. When you pass away, the IRS wants a cut of the assets you pass to your children or non-spouse heirs. However, the IRS also provides a massive "Exclusion Limit" (also known as the exemption amount).
+Verify your income and filing brackets alongside legacy transfers with our [Income Tax Calculator](/calculators/income-tax-calculator), [Marriage Tax Calculator](/calculators/marriage-tax-calculator), and [Zakat Calculator](/calculators/zakat-calculator).
 
-You only pay taxes on the dollar amount that *exceeds* the exclusion limit.
+---
 
-### Historical Context of the Exemption
-The estate tax has been a political football for decades. 
-* In the year 2000, the exemption was a mere $675,000, and the top tax rate was 55%.
-* By 2010, the tax was briefly repealed entirely for one year.
-* In 2017, the Tax Cuts and Jobs Act (TCJA) doubled the exemption, pushing it over $11 million per person (indexed for inflation).
+## Worked 2026 Benchmarks: US `$18M` Estate, State Impact & Gifting Shield
 
-Because of these massive, multi-million dollar limits, less than 0.1% of Americans who die each year are actually subjected to the federal estate tax. However, unless Congress acts, the TCJA provisions are scheduled to "sunset" (expire) at the end of 2025, which would cut the current exemption limits exactly in half. This makes current estate planning modeling incredibly urgent for wealthy families.
+Consider a single individual with an **`$18,000,000` gross estate** (`$4.5M` real estate, `$8.5M` investments, `$2.0M` cash/retirement, `$3.0M` business) and **`$1,000,000` in deductions** (`$400k` debt, `$100k` probate, `$500k` charitable bequest → **`$17,000,000` net taxable estate**):
 
-## The Power of Spousal Portability
+| 2026 Estate Planning Scenario | State Estate Tax | Federal Estate Tax (`40%`) | Total Tax Due | Net Passed to Heirs |
+| :--- | :---: | :---: | :---: | :---: |
+| **Single — Federal Only (`$15M` Cap)** | `$0` | **`$800,000`** | `$800,000` (`4.44%`) | **`$16,200,000`** |
+| **Married Portability (`$30M` Cap)** | `$0` | **`$0`** | **`$0`** (`0.00%`) | **`$17,000,000`** |
+| **Single — Oregon Domicile (`$1M` Cap)** | **`$2,222,500`** | `$0` *(§ 2058 deduction!)* | `$2,222,500` | `$14,777,500` |
+| **Single + 10-Yr Gifting (`4` heirs × `$19k`)** | `$0` | **`$496,000`** | **`$496,000`** (`-$304,000`!) | **`$16,504,000`** *(incl. gifts)* |
 
-If you play with the "Marital Status" toggle on our calculator, you will notice something incredible happen. A $20 million estate might owe millions of dollars in taxes if the user is Single, but drops to $0 in taxes if the user is Married. Why?
+Notice how **IRC § 2058** operates in high-tax states like Oregon: paying `$2,222,500` in state estate tax drops the federal taxable base to `$14,777,500` (below `$15M`), wiping out the `$800,000` federal bill—yet still leaving `$1,422,500` more tax than living in a no-estate-tax state. Meanwhile, systematic annual gifting (`$76,000/year` across `4` heirs for `10` years = `$760,000` tax-free) cuts federal estate tax by **`$304,000`** with zero Form 709 lifetime exemption used.
 
-The IRS offers an Unlimited Marital Deduction. You can leave an infinite amount of money to your surviving spouse tax-free. But the real magic happens when the *second* spouse dies, thanks to a rule called **Portability**.
+Project long-term retirement drawdowns, Roth conversions, and generational compounding with our [Retirement Calculator](/calculators/retirement-calculator), [401(k) Calculator](/calculators/401k-calculator), [Roth IRA Calculator](/calculators/roth-ira-calculator), [RMD Calculator](/calculators/rmd-calculator), [Social Security Calculator](/calculators/social-security-calculator), [Annuity Calculator](/calculators/annuity-calculator), [Annuity Payout Calculator](/calculators/annuity-payout-calculator), [Investment Calculator](/calculators/investment-calculator), [Compound Interest Calculator](/calculators/compound-interest-calculator), [Mutual Fund Calculator](/calculators/mutual-fund-calculator), [Dividend Reinvestment Calculator](/calculators/dividend-reinvestment-calculator), [S&P 500 Calculator](/calculators/s-and-p-500-calculator), [Bond Calculator](/calculators/bond-calculator), [Future Value Calculator](/calculators/future-value-calculator), and [Inflation Calculator](/calculators/inflation-calculator).
 
-Portability allows a surviving spouse to inherit the unused portion of their deceased spouse's exclusion limit. 
+---
 
-### A Real-World Portability Example
-Let's assume the federal exclusion limit is exactly $13 million per person. 
-John and Mary are married and have a combined net worth of $20 million.
-* John dies first. He leaves his entire $10 million share of the estate to Mary. Because of the unlimited marital deduction, there is no tax. 
-* John also didn't use any of his $13 million exclusion limit.
-* Under the portability rule, Mary files an estate tax return to "port" John's unused $13 million limit to herself.
-* Mary now has her own $13 million limit PLUS John's $13 million limit, giving her a massive **$26 million exclusion**. 
-* When Mary eventually dies and leaves the $20 million estate to their children, the entire amount passes completely tax-free, because it is under her new $26 million limit.
+## Frequently Asked Questions
 
-*Note: Portability is not automatic. The surviving spouse MUST file an IRS Form 706 (Estate Tax Return) when the first spouse dies, even if no tax is owed, just to establish and lock in the portable amount.*
+### What is the official 2026 US Federal Estate Tax exemption and top tax rate?
+Under **IRS Revenue Procedure 2025-32**, the 2026 federal exemption is **`$15,000,000`** per person (**`$30,000,000`** married with portability), and the top federal rate above the cap is **`40%`**.
 
-## State Estate vs. Inheritance Taxes
+### How much estate tax is owed on an USD 18,000,000 estate in 2026?
+With `$1,000,000` in debts, probate, and charitable deductions (`$17,000,000` net taxable), a single filer owes **`$800,000`** federal tax (`4.44%` effective rate) and passes **`$16,200,000`** to heirs; a married couple with `$30,000,000` portability owes **`$0`**.
 
-While you might easily dodge the federal estate tax, you must also model for state-level taxes. The United States has a fractured system where individual states levy their own wealth transfer taxes.
+### What is the 2026 annual gift tax exclusion and how much estate tax can it save?
+In 2026 you can gift **`$19,000`** per recipient (`$38,000` married gift-splitting) annually tax-free. Gifting to `4` heirs for `10` years shifts `$760,000` out of an `$18M` estate and saves **`$304,000`** in `40%` estate tax.
 
-### 1. State Estate Taxes
-Several states (such as New York, Massachusetts, Washington, and Oregon) levy their own estate taxes. The critical difference is that their exclusion limits are often vastly lower than the federal limit. 
-For example, Massachusetts taxes estates valued over $2 million. You could have a $5 million estate and owe zero federal taxes, but owe a hefty sum to the state of Massachusetts. You can use our calculator to model this by simply changing the "Base Exclusion Limit" to $2,000,000 and the tax rate to the state's rate.
+### Which US states impose separate state estate taxes with much lower exemptions in 2026?
+Twelve states plus D.C. tax estates below `$15M`, including **Oregon (`$1M`)**, **Massachusetts (`$2M`)**, **Washington (`$3M`)**, **Illinois (`$4M`)**, and **New York (`$7.16M` cliff)**.
 
-### 2. State Inheritance Taxes
-An inheritance tax is entirely different. An estate tax is paid by the estate *before* the money is distributed. An inheritance tax is a bill sent directly to the heir *after* they receive the money.
-Currently, a handful of states (including Pennsylvania and New Jersey) levy an inheritance tax. The rate usually depends on the heir's relationship to the deceased. Spouses and children often pay 0% or very low rates, while distant relatives or friends might pay 15% or more on what they receive.
+### How does spousal portability work for married couples?
+Filing Form 706 after the first spouse's death transfers their unused exemption (DSUE) to the surviving spouse, protecting up to **`$30,000,000`** combined in 2026.
 
-## Advanced Estate Planning Strategies
+### How do European inheritance taxes compare to the US federal estate tax?
+Germany (`500.000 €` spouse / `400.000 €` child), France (`0%` spouse / `100 000 €` child), and Spain (`7.65%–34%` minus regional *bonificaciones*) tax each heir's individual share at much lower thresholds.
 
-If our calculator reveals that your estate will be subject to heavy taxation, there are several legal strategies used by estate attorneys to reduce the size of your taxable estate before you die.
+### What deductions reduce my gross estate before calculating estate tax?
+Mortgages, debts, funeral and administration expenses, unlimited charitable bequests, unlimited US-citizen marital transfers, and state estate taxes (§ 2058).
 
-### 1. The Annual Gift Tax Exclusion
-The IRS allows you to give away a certain amount of money per year, per person, completely tax-free. (For example, $18,000 per person in 2024). 
-If a married couple has three children, the husband can give $18k to each child, and the wife can give $18k to each child. They can effectively move $108,000 out of their taxable estate every single year without touching their lifetime exclusion limit.
-
-### 2. Irrevocable Life Insurance Trusts (ILIT)
-Many wealthy families buy massive life insurance policies to pay for their future estate taxes so their children don't have to sell the family business to pay the IRS. The problem? If you own the policy, the death benefit is added to your estate, driving your taxes even higher. By placing the policy inside an ILIT, the trust owns the policy, entirely removing the multi-million dollar payout from your taxable estate.
-
-### 3. Charitable Remainder Trusts (CRT)
-As shown in our calculator, money given to a registered 501(c)(3) charity is fully deductible from your gross estate. A CRT allows you to move an appreciated asset (like stock or real estate) into a trust, receive an immediate tax deduction, receive an income stream from the trust for the rest of your life, and then whatever is left over goes to the charity when you die.
-
-## The Ultimate Loophole: The Step-Up in Basis
-
-While the estate tax is feared, the current tax code provides an incredibly generous loophole for heirs known as the "Step-Up in Basis." 
-
-If you buy a stock for $100,000 (your "basis") and it grows to $1,000,000 during your life, you have $900,000 in capital gains. If you sell it while you are alive, you owe massive capital gains taxes.
-
-However, if you hold the stock until you die, and leave it to your children, the IRS "steps up" the basis to the Fair Market Value on the day of your death. Your children's new basis is $1,000,000. If they sell the stock the very next day for $1,000,000, they owe **$0 in capital gains taxes**. This rule applies to real estate as well, making "Buy, Borrow, Die" a highly favored wealth strategy.
-
-## Frequently Asked Questions (FAQ)
-
-**1. What is the difference between an Estate Tax and an Inheritance Tax?**
-An Estate Tax is calculated based on the total net value of the deceased person's estate and is paid out of the estate BEFORE the money is distributed to heirs. An Inheritance Tax is levied directly on the heirs after they receive the assets. The federal government only levies an Estate Tax, but some individual states levy Inheritance Taxes (or both).
-
-**2. Who has to pay the federal estate tax?**
-Very few people. The federal estate tax exclusion limit is extremely high (often exceeding $13 million per individual). Only estates whose net value exceeds this massive threshold are required to pay the federal estate tax. However, you must still file an estate tax return (Form 706) if you wish to claim "portability" for a surviving spouse.
-
-**3. What is Spousal Portability?**
-Portability allows a surviving spouse to inherit any unused portion of their deceased spouse's federal estate tax exclusion. For example, if the limit is $13 million and the first spouse dies leaving a $3 million estate, the surviving spouse can 'port' the remaining $10 million, giving the surviving spouse a massive $23 million total exclusion when they die.
-
-**4. Are life insurance payouts subject to the estate tax?**
-Yes, in many cases. If you own the life insurance policy on your own life, the death benefit payout is generally included in the gross calculation of your estate. This can inadvertently push a wealthy family over the exclusion limit. High-net-worth individuals often use Irrevocable Life Insurance Trusts (ILITs) to prevent this.
-
-**5. What is the 'Step-Up in Basis'?**
-A step-up in basis is a massive tax loophole. When you die and pass an appreciated asset (like a house or stock) to your heirs, the IRS 'steps up' the cost basis of the asset to its current fair market value on the day you die. This effectively wipes out all capital gains taxes that accrued during your lifetime.
+### What is the step-up in cost basis for inherited investments and real estate?
+Under IRC § 1014, assets inherited at death reset their cost basis to fair market value on the date of death, wiping out prior unrealized capital gains tax for heirs.

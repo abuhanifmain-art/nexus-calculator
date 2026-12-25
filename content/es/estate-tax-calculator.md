@@ -1,102 +1,82 @@
 ---
-title: "Calculadora de Impuestos Sucesorios: Planificación Patrimonial y de Herencias"
-metaTitle: "Calculadora de Impuestos Sucesorios | Herencias y Legados"
-description: "Estime la carga fiscal sobre su patrimonio y herencia con nuestra Calculadora de Impuestos Sucesorios. Analice activos, deudas, exenciones y deducciones legales."
-metaDescription: "Calcule el impuesto sucesorio estimado sobre su patrimonio neto. Evalúe activos, pasivos deducibles, exenciones fiscales y estrategias para sus herederos."
-metaKeywords: "calculadora de impuestos sucesorios, impuesto de sucesiones y donaciones, impuesto a la herencia, planificacion patrimonial, masa hereditaria neta, caudal relicto"
+title: "Calculadora de Impuesto de Sucesiones"
+description: "Calcula el Impuesto de Sucesiones en España (escala 7,65%–34% y bonificación 99% Madrid/Andalucía), EE. UU. 2026 (15M USD), Francia y Alemania con CSV."
+metaTitle: "Impuesto de Sucesiones 2026 — Herencia y Tramos"
+metaDescription: "Calcula gratis el Impuesto de Sucesiones en 2026: herencias en España (tarifa estatal y bonificación 99%), EE. UU. (15M USD), Francia y Alemania con donaciones."
+metaKeywords: "calculadora impuesto de sucesiones 2026, impuesto herencias espana madrid andalucia, tarifa estatal sucesiones 7.65 34, bonificacion 99 sucesiones, estate tax 2026 15 millones"
 faqs:
-  - question: "¿Cuál es la diferencia entre el impuesto sobre el caudal relicto y el impuesto sobre sucesiones?"
-    answer: "El impuesto sobre el caudal relicto (como el gravamen federal en EE. UU.) se calcula sobre el patrimonio neto global del causante antes de repartirlo. En cambio, el impuesto sobre sucesiones (aplicado en España y varios países latinoamericanos) grava individualmente a cada heredero según la cuota recibida, su parentesco y su patrimonio preexistente."
-  - question: "¿Las pólizas de seguro de vida se incluyen en el cálculo del impuesto sucesorio?"
-    answer: "Sí, en la mayoría de las jurisdicciones el capital asegurado se suma a la masa hereditaria si el fallecido era el titular de la póliza o conservaba facultades para cambiar beneficiarios, o tributa en manos del beneficiario salvo que se haya estructurado mediante un fideicomiso irrevocable."
-  - question: "¿Qué deudas y gastos se pueden restar del patrimonio bruto?"
-    answer: "Son deducibles los saldos pendientes de hipotecas, préstamos personales, impuestos adeudados hasta el fallecimiento, gastos médicos de última enfermedad no reembolsados, costos de funeral y sepelio, y los honorarios legales de albaceas, notaría y administración testamentaria."
-  - question: "¿Cómo afectan las donaciones realizadas en vida al cálculo del impuesto sucesorio?"
-    answer: "Los sistemas fiscales unificados acumulan las donaciones en vida que hayan superado el límite anual exento junto con el caudal hereditario final. Así, las donaciones previas consumen parte de la exención vitalicia disponible o se suman a la base para fijar el tipo marginal."
-  - question: "¿De cuánto tiempo disponen los herederos para pagar el impuesto sucesorio?"
-    answer: "En España el plazo es de 6 meses desde el fallecimiento (prorrogable por otros 6 meses si se solicita en los primeros 5), mientras que en Estados Unidos la declaración federal vence a los 9 meses del deceso. Planificar la liquidez evita malvender inmuebles para cumplir con el fisco."
+  - question: "¿Cuánto se paga de Impuesto de Sucesiones por heredar 500.000 € en España en 2026?"
+    answer: "Depende decisivamente de la Comunidad Autónoma del fallecido. Sobre una herencia bruta de 500.000 € con 15.000 € de gastos/deudas deducibles (485.000 € netos) para un hijo (Grupo II, reducción estatal de 15.956,87 €), la cuota por tarifa estatal (0% bonificación) asciende a 101.559,09 € (20,94% efectivo), pero en comunidades con bonificación del 99% como Madrid o Andalucía se reduce en 100.543,50 € hasta apenas 1.015,59 €."
+  - question: "¿Cuáles son los tramos estatales del Impuesto de Sucesiones y Donaciones (Ley 29/1987)?"
+    answer: "La tarifa estatal progresiva parte del 7,65% para los primeros 7.993,46 € de base liquidable y sube escalonadamente hasta el 34% para el exceso sobre 797.555,08 €, multiplicándose después por un coeficiente según grupo de parentesco (1,0 para cónyuge/hijos; 1,5882 para hermanos; 2,0 para extraños)."
+  - question: "¿Qué comunidades autónomas aplican bonificaciones del 99% en herencias de padres a hijos?"
+    answer: "Comunidades como Madrid, Andalucía, Murcia, Galicia, Comunidad Valenciana, Baleares y Canarias aplican reducciones elevadas o bonificaciones del 99% (o incluso 100% en ciertos tramos) para herederos de Grupo I y II (cónyuges, hijos y padres), mientras otras mantienen cuotas efectivas superiores."
+  - question: "¿Cuál es la exención del Estate Tax federal en Estados Unidos en 2026?"
+    answer: "Según IRS Revenue Procedure 2025-32, la exención federal estadounidense en 2026 sube a 15.000.000 USD por individuo (30.000.000 USD para matrimonios con portabilidad), con un tipo máximo del 40% sobre el exceso y donaciones anuales exentas de 19.000 USD por beneficiario (38.000 USD en matrimonio)."
+  - question: "¿Cuánto impuesto sucesorio paga un hijo por heredar en Alemania o Francia en 2026?"
+    answer: "En Alemania (§ 16/19 ErbStG), cada hijo tiene 400.000 € exentos cada 10 años (cónyuge 500.000 €): sobre 900.000 € brutos (880.000 € netos) paga 72.000 € (15% sobre 480.000 €). En Francia (Art. 777 CGI), el cónyuge paga 0% (Ley TEPA) y cada hijo tiene 100.000 € exentos cada 15 años: sobre 450.000 € (440.000 € netos) paga 66.194,35 €."
+  - question: "¿Qué gastos y deudas reducen la masa hereditaria antes de liquidar el impuesto?"
+    answer: "Se deducen las hipotecas y deudas acreditadas del causante, gastos de última enfermedad, entierro y funeral justificados, cargas perpetuas sobre inmuebles y, en EE. UU., los legados benéficos sin límite."
+  - question: "¿Cómo reduce las cargas fiscales planificar donaciones en vida?"
+    answer: "Tanto las donaciones anuales exentas en EE. UU. (19.000 USD/beneficiario — ahorrando 304.000 USD en un patrimonio de 18M USD en 10 años a 4 herederos) como los periodos renovables en Alemania (cada 10 años) y Francia (cada 15 años) permiten transferir patrimonio de forma legal y progresiva."
+  - question: "¿Cuál es el plazo legal para presentar el Impuesto de Sucesiones en España?"
+    answer: "El plazo general es de 6 meses desde el fallecimiento del causante, prorrogables otros 6 meses si se solicita dentro de los primeros 5 meses (con intereses de demora en la prórroga)."
 ---
 
-La transmisión intergeneracional de un patrimonio exige proyectar con rigor el impacto fiscal sobre los bienes acumulados a lo largo de la vida. Cuando un patrimonio combina inmuebles, carteras financieras, empresas familiares y pólizas de seguro de vida, un **impuesto sucesorio** imprevisto puede forzar a los herederos a malvender activos estratégicos para cubrir las obligaciones tributarias dentro de los estrictos plazos legales.
+El **Impuesto de Sucesiones y Donaciones (ISD)** en España y las legislaciones sucesorias de **EE. UU., Francia y Alemania** presentan diferencias enormes en **2026**. Mientras un hijo que hereda `500.000 €` en España puede pagar **`101.559,09 €`** bajo la tarifa estatal o solo **`1.015,59 €`** con bonificación autonómica del `99%` (Madrid/Andalucía), en **Estados Unidos** el **IRS Revenue Procedure 2025-32** fija la exención federal de **2026** en **`$15,000,000`** (`$30,000,000` matrimonio).
 
-Nuestra calculadora permite inventariar el patrimonio bruto, deducir pasivos, gastos de testamentaría y legados exentos, y contrastar la masa hereditaria neta frente a los umbrales de exención vigentes para estimar tanto la cuota tributaria como el patrimonio neto que recibirán los beneficiarios.
+Nuestra **Calculadora de Impuesto de Sucesiones 2026** integra tres simuladores en tiempo real—**Europa (España ISD, Francia CGI y Alemania ErbStG)**, **EE. UU. Federal y Estatal 2026** y **Plan de Donaciones Exentas**—con gráficos SVG exactos y exportación CSV.
 
-## Diferencia entre Impuesto sobre el Caudal Relicto e Impuesto sobre Sucesiones
+---
 
-En la fiscalidad comparada coexisten dos modelos principales para gravar las transmisiones por causa de muerte:
+## Comparativa Internacional de Sucesiones 2026 (España, EE. UU., Francia y Alemania)
 
-1. **Impuesto sobre el Caudal Relicto:** Aplicado a nivel federal en Estados Unidos, grava el **acervo patrimonial global** del causante antes de su adjudicación. Otorga una exención vitalicia unificada (que abarca donaciones imponibles en vida y patrimonio al fallecer), además de deducciones ilimitadas por transferencias al cónyuge ciudadano y a entidades benéficas registradas.
-2. **Impuesto sobre Sucesiones y Donaciones:** Vigente en España (cedido a las Comunidades Autónomas) y países como Chile. El sujeto pasivo es **cada heredero o legatario individualmente**. La masa neta se reparte según las cuotas hereditarias y sobre cada porción se aplican reducciones por parentesco (Grupos I a IV), tarifa progresiva y bonificaciones autonómicas.
+| Jurisdicción (2026) | Mínimo Exento / Reducción | Tipo Marginal Máximo | Ejemplo Real Verificado |
+| :--- | :---: | :---: | :--- |
+| **España (Tarifa Estatal `0%`)** | `15.956,87 €` (Grupo II Hijo) | `34%` (× coef. `1,0–2,0`) | `500.000 €` bruto (`485k €` neto) → **`101.559,09 €`** (`20,94%`) |
+| **España (Madrid/Andalucía `99%`)** | `15.956,87 €` + **`99%` bonif.** | `~0,34%` efectivo | `500.000 €` bruto → **`1.015,59 €`** *(ahorro `100.543,50 €`)* |
+| **Francia (`Art. 777/779 CGI`)** | `100%` Cónyuge / `100 000 €` Hijo | `45%` (Hijo) / `60%` (Tiers) | `450.000 €` (`440k €` neto) → **`66.194,35 €`** (Hijo) / **`0 €`** (Cónyuge) |
+| **Alemania (`§ 16/19 ErbStG`)** | `500.000 €` Cónyuge / `400.000 €` Hijo | `30%` (Kl. I) / `50%` (Kl. III) | `900.000 €` (`880k €` neto) → **`72.000 €`** (Hijo) / **`57.000 €`** (Cónyuge) |
+| **EE. UU. Federal 2026** | **`$15,000,000` / `$30,000,000`** | `40%` | `$18M` bruto (`$17M` neto, soltero) → **`$800,000`** (`4,44%`) |
 
-## Fórmulas para Determinar la Base Liquidable y la Cuota Tributaria
+Valora todo tu patrimonio inmobiliario y financiero antes de calcular la herencia con nuestra [Calculadora de Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto), [Bienes Raíces](/es/calculadoras/calculadora-bienes-raices), [Propiedad en Alquiler](/es/calculadoras/calculadora-propiedad-alquiler) y [Cap Rate](/es/calculadoras/calculadora-de-cap-rate).
 
-Para cuantificar la carga fiscal bajo un esquema de patrimonio neto global con mínimo exento, se aplican cuatro ecuaciones sucesivas:
+---
 
-### 1. Masa Hereditaria Bruta ($P_{bruto}$) y Caudal Relicto Neto ($P_{neto}$)
+## Fórmula de Base Liquidable, Cuota Tributaria y Bonificación Regional
 
-$$P_{bruto} = A_{inmuebles} + A_{financieros} + A_{empresariales} + S_{vida}$$
+Restando deudas y gastos deducibles `D` de la masa bruta `M` y aplicando la reducción legal por parentesco `R`, la base liquidable `B_L` determina la cuota íntegra `C_I` (progresiva × coeficiente multiplicador `k`) y la cuota final `C_F` tras la bonificación regional `b`:
 
-$$P_{neto} = P_{bruto} - \left( D_{hipotecas} + D_{acreedores} + G_{sepelio\_legal} \right)$$
+$$
+B_L = \max(0, M - D - R), \qquad C_F = C_I(B_L) \cdot k \cdot (1 - b)
+$$
 
-### 2. Base Liquidable ($B_{liquidable}$) y Cuota Tributaria ($T_{sucesorio}$)
+Planifica tu fiscalidad familiar, jubilación y patrimonio a largo plazo con nuestras calculadoras enlazadas: [Impuestos](/es/calculadoras/calculadora-de-impuestos), [Impuesto Matrimonio](/es/calculadoras/calculadora-impuesto-matrimonio), [Jubilación](/es/calculadoras/calculadora-de-jubilacion), [Calculadora 401(k)](/es/calculadoras/calculadora-401k), [Roth IRA](/es/calculadoras/calculadora-roth-ira), [Calculadora RMD](/es/calculadoras/calculadora-rmd), [Seguro Social](/es/calculadoras/calculadora-de-seguro-social), [Anualidad](/es/calculadoras/calculadora-anualidad), [Pagos de Anualidades](/es/calculadoras/calculadora-de-pagos-de-anualidades), [Inversiones](/es/calculadoras/calculadora-de-inversiones), [Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto), [Fondos Mutuos](/es/calculadoras/calculadora-fondos-mutuos), [Reinversión de Dividendos](/es/calculadoras/calculadora-de-reinversion-de-dividendos), [S&P 500](/es/calculadoras/calculadora-de-rendimiento-sp500), [Bonos](/es/calculadoras/calculadora-de-bonos), [Valor Futuro](/es/calculadoras/calculadora-valor-futuro), [Inflación](/es/calculadoras/calculadora-de-inflacion) y [Calculadora de Zakat](/es/calculadoras/calculadora-de-zakat).
 
-$$B_{liquidable} = \max\left(0,\; (P_{neto} - D_{conyugal} - D_{caritativa}) + D_{vida\_acumuladas} - E_{exencion}\right)$$
+---
 
-$$T_{sucesorio} = \left( B_{liquidable} \times t_{impositivo} \right) - C_{bonificaciones}$$
+## Preguntas Frecuentes
 
-Donde las variables representan:
-* **$A_{inmuebles}, A_{financieros}, A_{empresariales}$**: Valor de mercado o valor de referencia fiscal en la fecha del deceso de propiedades, inversiones y empresas.
-* **$S_{vida}$**: Capital de pólizas de seguro de vida cuya titularidad pertenecía al causante o que integran el caudal hereditario.
-* **$D_{hipotecas}, D_{acreedores}$ y $G_{sepelio\_legal}$**: Deudas documentadas, impuestos devengados, gastos funerarios y costas notariales o judiciales.
-* **$D_{conyugal}$ y $D_{caritativa}$**: Bienes legados libres de gravamen al cónyuge supérstite o a fundaciones sin fines de lucro.
-* **$D_{vida\_acumuladas}$**: Donaciones imponibles realizadas en vida que consumen parte de la exención vitalicia.
-* **$E_{exencion}$, $t_{impositivo}$ y $C_{bonificaciones}$**: Umbral exento legal vigente, tasa marginal sobre el excedente y bonificaciones en la cuota.
+### ¿Cuánto se paga de Impuesto de Sucesiones por heredar 500.000 € en España en 2026?
+Con `15.000 €` de gastos deducibles (`485.000 €` netos, base `469.043,13 €`), un hijo paga **`101.559,09 €`** por tarifa estatal (`0%` bonificación) frente a solo **`1.015,59 €`** con bonificación autonómica del `99%` (Madrid/Andalucía).
 
-## Ejemplo Práctico Paso a Paso: Liquidación de un Patrimonio Sucesorio
+### ¿Cuáles son los tramos estatales del Impuesto de Sucesiones y Donaciones (Ley 29/1987)?
+Escala progresiva del **`7,65%`** hasta el **`34%`** sobre el exceso de `797.555,08 €`, multiplicada por coeficiente de parentesco (`1,0` hijos/cónyuge, `1,5882` hermanos, `2,0` extraños).
 
-Examinemos la sucesión de un titular cuyo patrimonio se liquida bajo una exención legal de **$\$13.610.000$** y una tasa marginal del **$40\%$** sobre la base gravable.
+### ¿Qué comunidades autónomas aplican bonificaciones del 99% en herencias de padres a hijos?
+Madrid, Andalucía, Murcia, Galicia, Comunidad Valenciana, Baleares y Canarias aplican amplias bonificaciones del `99%` para Grupo I y II.
 
-### Paso 1: Inventario del patrimonio bruto ($P_{bruto}$) y deducción de pasivos ($P_{neto}$)
+### ¿Cuál es la exención del Estate Tax federal en Estados Unidos en 2026?
+**`$15,000,000`** individual (`$30,000,000` matrimonio con portabilidad) bajo IRS Rev. Proc. 2025-32, tipo máximo **`40%`**, y donaciones anuales exentas de **`$19,000`** (`$38,000` matrimonio).
 
-Activos valorados a fecha del fallecimiento:
-* Bienes inmuebles (residencia habitual y dos locales comerciales): $\$8.400.000$
-* Cartera financiera (fondos indexados, bonos y acciones): $\$4.200.000$
-* Participaciones en empresa familiar y liquidez bancaria: $\$2.600.000$
-* Póliza de seguro de vida individual cuyo titular era el causante: $\$1.300.000$
+### ¿Cuánto impuesto sucesorio paga un hijo por heredar en Alemania o Francia en 2026?
+En Alemania (`900.000 €` brutos / `400.000 €` exentos) paga **`72.000 €`** (`15%`); en Francia (`450.000 €` / `100 000 €` exentos) paga **`66.194,35 €`** (cónyuge **`0 €`**).
 
-$$P_{bruto} = 8.400.000 + 4.200.000 + 2.600.000 + 1.300.000 = \$16.500.000$$
+### ¿Qué gastos y deudas reducen la masa hereditaria antes de liquidar el impuesto?
+Hipotecas, deudas acreditadas, gastos de funeral/entierro y, en EE. UU., donaciones benéficas e impuestos estatales (§ 2058).
 
-Restando pasivos hipotecarios y bancarios ($\$750.000$) más gastos de sepelio y testamentaría ($\$150.000$):
+### ¿Cómo reduce las cargas fiscales planificar donaciones en vida?
+En EE. UU., donar `$19,000`/año a `4` herederos durante `10` años mueve `$760,000` libres de impuestos y ahorra **`$304,000`** en un patrimonio de `$18M`; en Alemania y Francia los mínimos exentos se renuevan cada `10` y `15` años.
 
-$$P_{neto} = 16.500.000 - (750.000 + 150.000) = \$15.600.000$$
-
-### Paso 2: Deducciones específicas, donaciones previas y exención
-
-El testamento asigna $\$1.600.000$ al cónyuge supérstite y $\$400.000$ a una fundación benéfica. Además, el causante había efectuado en vida donaciones acumulables por $\$1.200.000$:
-* **Patrimonio tras deducción conyugal y benéfica:** $\$15.600.000 - \$1.600.000 - \$400.000 = \$13.600.000$
-* **Base acumulada computable (con donaciones en vida):** $\$13.600.000 + \$1.200.000 = \$14.800.000$
-* **Base liquidable sujeta a gravamen ($B_{liquidable}$):**
-
-$$B_{liquidable} = 14.800.000 - 13.610.000 = \$1.190.000$$
-
-### Paso 3: Cálculo del impuesto y patrimonio neto familiar
-
-$$T_{sucesorio} = 1.190.000 \times 0,40 = \$476.000$$
-
-* **Tasa efectiva sobre el caudal relicto neto:** $\frac{476.000}{15.600.000} \times 100\% = 3,05\%$.
-* **Patrimonio neto recibido por la familia:** $\$15.600.000 - \$400.000\text{ (fundación)} - \$476.000\text{ (impuesto)} = \$14.724.000$.
-
-## Tabla Comparativa de Activos y Estrategias de Planificación Sucesoria
-
-| Componente Patrimonial | Cómputo en la Masa Hereditaria | Riesgo Fiscal o de Liquidez | Estrategia de Optimización Legal |
-| :--- | :--- | :--- | :--- |
-| **Vivienda e Inmuebles** | 100 % del valor de mercado o referencia (50 % si es ganancial). | Alta iliquidez; riesgo de venta forzosa para pagar impuestos. | Reducción por vivienda habitual (hasta 95 % en España) o fideicomiso. |
-| **Seguro de Vida** | 100 % si el fallecido mantenía la titularidad de la póliza. | Eleva el caudal por encima del mínimo exento de forma imprevista. | Constituir un fideicomiso irrevocable de seguro de vida. |
-| **Empresa Familiar** | Valor contable ajustado o tasación pericial del negocio. | Fragmentación societaria o descapitalización por carga fiscal. | Pacto de continuidad empresarial (exención del 95 % – 99 %). |
-| **Cartera Financiera** | Cotización oficial y saldo en la fecha exacta del deceso. | Tributación directa al tipo marginal máximo sobre el excedente. | Programa plurianual de donaciones bajo el límite anual exento. |
-
-## Estrategias de Planificación Patrimonial y Errores Comunes
-
-* **Active la portabilidad de la exención conyugal:** En sistemas con exención unificada, si el primer cónyuge fallece sin agotar su cupo vitalicio, el viudo puede incorporar el tramo no utilizado, duplicando el escudo fiscal familiar si presenta la declaración a tiempo.
-* **Prevea liquidez para el pago del tributo:** Cuando más del 70 % del patrimonio está en inmuebles o empresas no cotizadas, un seguro de vida estructurado fuera del caudal gravable aporta liquidez inmediata libre de impuestos para pagar dentro del plazo de 6 a 9 meses.
-* **Verifique la residencia fiscal aplicable:** En jurisdicciones descentralizadas como España o Estados Unidos, cambiar de Comunidad Autónoma o estado poco antes del deceso sin cumplir los plazos mínimos de permanencia invalida las bonificaciones locales del 99 %.
+### ¿Cuál es el plazo legal para presentar el Impuesto de Sucesiones en España?
+**6 meses** desde el fallecimiento, prorrogables otros 6 meses si se solicita dentro de los 5 primeros meses.

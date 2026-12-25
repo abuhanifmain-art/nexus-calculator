@@ -687,14 +687,53 @@ const baseCalculators: CalculatorDef[] = [
     },
     title: "Estate Tax Calculator",
     category: "Financial",
-    description: "Estimate potential estate tax liability and plan your legacy distribution.",
+    description: "Calculate 2026 US Federal ($15M/$30M portability) & State estate taxes, annual $19k/$38k gifting shields, plus Germany ErbStG, France CGI, and Spain ISD inheritance taxes.",
     meta: {
-      title: "Estate Tax Calculator | Estimate Inheritance Tax Liability",
-      description: "Calculate your estimated estate tax liability based on assets, deductions, and exemptions. Expert tools for inheritance planning and wealth preservation.",
-      keywords: "estate tax calculator, inheritance tax, death tax, estate planning, wealth tax, probate costs",
-      lastUpdated: "2025-03-01"
+      title: "Estate Tax Calculator 2026 — 15M Cap & Gifting",
+      description: "Free 2026 Estate Tax Calculator: IRS Rev. Proc. 2025-32 15M/30M federal exemption, state estate tax, 19k/38k gifting shield, plus DE/FR/ES inheritance tax.",
+      keywords: "estate tax calculator 2026, 2026 federal estate tax exemption 15 million, 2026 annual gift exclusion 19000, state estate tax calculator, inheritance tax germany france spain",
+      lastUpdated: "2026-12-25"
     },
-    fields: [], // Handled by custom view
+    translations: {
+      es: {
+        title: "Calculadora de Impuesto de Sucesiones",
+        description: "Calcula el Impuesto de Sucesiones en España (escala 7,65%–34% y bonificación 99% Madrid/Andalucía), EE. UU. 2026 (15M USD), Francia y Alemania con CSV.",
+        meta: {
+          title: "Impuesto de Sucesiones 2026 — Herencia y Tramos",
+          description: "Calcula gratis el Impuesto de Sucesiones en 2026: herencias en España (tarifa estatal y bonificación 99%), EE. UU. (15M USD), Francia y Alemania con donaciones.",
+          keywords: "calculadora impuesto de sucesiones 2026, impuesto herencias espana madrid andalucia, tramos sucesiones 7.65 34, donaciones herencia, estate tax 2026 15 millones",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculateur de Droits de Succession",
+        description: "Calculez vos droits de succession en 2026 : abattement enfant 100 000 €, conjoint exonéré (TEPA), barème 5%–45%, plus Allemagne, Espagne et USA (15M USD).",
+        meta: {
+          title: "Droits de Succession 2026 — Abattement & Barème",
+          description: "Calculez gratuitement les droits de succession en 2026 : abattement 100 000 € par enfant, conjoint 0%, barème progressif CGI, donations et succession USA 15M.",
+          keywords: "calculateur droits de succession 2026, abattement 100000 euros enfant, bareme succession 5 45 pourcent, loi tepa conjoint exonere, donation 15 ans",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Erbschaftsteuer Rechner (§ 16/19 ErbStG)",
+        description: "Berechne 2026 deine Erbschaftsteuer in Deutschland (Freibetrag 500k/400k €, Steuerklassen I–III, Härteausgleich) sowie US Estate Tax 2026 (15M USD), FR & ES.",
+        meta: {
+          title: "Erbschaftsteuer Rechner 2026 — Freibetrag & Satz",
+          description: "Berechne 2026 gratis Erbschaftsteuer nach § 16/19 ErbStG: 500.000 €/400.000 € Freibeträge, Steuerklassen I–III, Härteausgleich, Schenkung & US 15M Estate Tax.",
+          keywords: "erbschaftssteuerrechner 2026, freibetrag erbschaftsteuer 400000 500000, steuerklasse 1 2 3 erbstg, haerteausgleich 19 erbstg, schenkungsteuer 10 jahre",
+          lastUpdated: "2026-12-25"
+        }
+      }
+    },
+    fields: [
+      { id: "realEstateValue", label: "Real Estate Value", type: "number", defaultValue: 4500000 },
+      { id: "investmentsValue", label: "Investments & Stocks", type: "number", defaultValue: 8500000 },
+      { id: "cashAndRetirementValue", label: "Cash & Retirement Accounts", type: "number", defaultValue: 2000000 },
+      { id: "debtsAndMortgages", label: "Debts & Mortgages", type: "number", defaultValue: 400000 },
+      { id: "charitableBequests", label: "Charitable Bequests", type: "number", defaultValue: 500000 },
+      { id: "euGrossShare", label: "EU Inherited Share (€)", type: "number", defaultValue: 500000 }
+    ],
     logicModule: "financial"
   },
   {
