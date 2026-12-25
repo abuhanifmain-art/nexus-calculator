@@ -2854,31 +2854,54 @@ Understanding the final cost helps you budget effectively and compare different 
     },
     title: "401(k) Calculator",
     category: "Financial",
-    description: "Estimate your 401(k) or employer-sponsored retirement plan balance at retirement based on your contributions and company match.",
+    description: "Model 2026 401(k) retirement growth with official IRS Notice 2025-67 limits ($24,500 deferral, $8,000 catch-up, $11,250 ages 60-63 Super Catch-Up), employer match, Traditional vs. Roth tax optimizer, and fee drag.",
     meta: {
-      title: "401(k) Calculator | Retirement Savings Planner",
-      description: "Free 401(k) calculator. Estimate your retirement savings, factor in company match, salary increases, and investment returns to plan for your future.",
-      keywords: "401k calculator, retirement calculator, company match, retirement savings plan, investment growth, retirement planning",
-      lastUpdated: "2025-03-01"
+      title: "401(k) Calculator 2026 — Match, Roth & Catch-Up",
+      description: "Free 2026 401(k) calculator with IRS Notice 2025-67 caps (24,500 deferral, 35,750 ages 60-63 Super Catch-Up, 72,000 total), employer match, Roth optimizer & CSV.",
+      keywords: "401k calculator 2026, 2026 401k contribution limit 24500, super catch up 60 63 11250, 401k employer match calculator, traditional vs roth 401k, 401k fee drag",
+      lastUpdated: "2026-12-25"
     },
-    fields: [],
-    logicModule: "financial",
-    seoContent: `
-## What is a 401(k) Plan?
-
-A 401(k) is a popular employer-sponsored retirement savings plan in the United States, allowing workers to save and invest a piece of their paycheck before taxes are taken out. For international visitors, the math in this calculator applies to any defined-contribution pension plan or employer-matched retirement saving scheme.
-
-### How to Maximize Your Retirement Savings
-
-1. **Start Early:** The earlier you start saving, the more time your investments have to grow through compound interest.
-2. **Get the Employer Match:** If your employer offers a matching contribution (e.g., matching 100% of your contributions up to 5% of your salary), make sure you contribute at least enough to get the full match. It's essentially free money added to your retirement account!
-3. **Increase Contributions Over Time:** As your salary increases, try to increase your contribution percentage. Our calculator assumes an annual salary increase to help you model this growth.
-4. **Understand Your Rate of Return:** Your expected rate of return depends on what you invest in (stocks, bonds, mutual funds). A balanced portfolio typically aims for an average annual return around 6% to 8% before inflation.
-
-### Using the 401(k) Calculator
-
-Input your current age, planned retirement age, current salary, and contribution rates. The calculator projects your salary growth each year, calculates your contribution and your employer's match, and applies your anticipated rate of return to project the estimated balance of your retirement account when you reach your retirement age.
-    `
+    translations: {
+      es: {
+        title: "Calculadora 401(k) y Plan de Jubilación",
+        description: "Simula tu 401(k) en 2026 con límites IRS Notice 2025-67 (24.500 USD, Super Catch-Up 60–63), match patronal, comparador Tradicional vs. Roth y comisiones.",
+        meta: {
+          title: "Calculadora 401(k) 2026 — Match, Límites y Roth",
+          description: "Calcula gratis tu 401(k) en 2026 con límites oficiales del IRS (24.500 USD y Super Catch-Up 60-63), contrapartida patronal, Tradicional vs. Roth y exportación CSV.",
+          keywords: "calculadora 401k 2026, limite 401k 2026 24500, employer match patronal, tradicional vs roth 401k, plan de pensiones de empleo, jubilacion interes compuesto",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculateur 401(k) & PER Collectif",
+        description: "Simulez votre capital retraite 401(k) ou PER en 2026 : plafonds IRS 2026 (24 500 USD), abondement employeur, comparateur fiscal, impact des frais et export CSV.",
+        meta: {
+          title: "Calculateur 401(k) & PER 2026 — Abondement",
+          description: "Simulez gratuitement votre 401(k) ou PER collectif en 2026 : abondement employeur, plafonds IRS 2026, pouvoir d'achat réel, impact des frais de gestion et CSV.",
+          keywords: "calculateur 401k 2026, simulateur PER collectif abondement, plafond 401k 2026 24500, capitalisation retraite, frais de gestion retraite, regle des 4 pourcent",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "401(k) & bAV Vorsorgerechner",
+        description: "Berechne 2026 dein 401(k)- oder bAV-Endkapital mit IRS-Grenzen 2026 (24.500 USD), Arbeitgeberzuschuss, Traditional vs. Roth, TER-Kostenvergleich & CSV.",
+        meta: {
+          title: "401(k) & bAV Rechner 2026 — Zuschuss & Zinseszins",
+          description: "Berechne 2026 dein 401(k)- oder bAV-Kapital: Arbeitgeberzuschuss, IRS-Limits 2026, reale Kaufkraft, TER-Gebührendrag, 4%-Rente und Tilgungs-/Sparplan als CSV.",
+          keywords: "401k rechner 2026, betriebliche altersvorsorge bAV rechner, arbeitgeberzuschuss 15 prozent, traditional vs roth 401k, TER gebuehren altersvorsorge, rentensparen",
+          lastUpdated: "2026-12-25"
+        }
+      }
+    },
+    fields: [
+      { id: "currentAge", label: "Current Age", type: "number", defaultValue: 32 },
+      { id: "retirementAge", label: "Retirement Age", type: "number", defaultValue: 65 },
+      { id: "annualSalary", label: "Annual Gross Salary", type: "number", defaultValue: 85000 },
+      { id: "employeeContribPct", label: "Employee Contribution (%)", type: "number", defaultValue: 10 },
+      { id: "employerMatchPct", label: "Employer Match (%)", type: "number", defaultValue: 50 },
+      { id: "annualReturnPct", label: "Expected Annual Return (%)", type: "number", defaultValue: 7.5 }
+    ],
+    logicModule: "financial"
   },
   {
     slug: "marriage-tax-calculator",

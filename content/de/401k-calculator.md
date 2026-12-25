@@ -1,79 +1,103 @@
 ---
-title: "401(k) & Betriebliche Altersvorsorge Rechner"
-metaTitle: "401(k)-Rechner | Vorsorgekapital & Zuschuss berechnen"
-description: "Berechnen Sie den langfristigen Vermögensaufbau Ihres 401(k)-Pensionsplans oder einer betrieblichen Altersvorsorge (bAV) inklusive Arbeitgeberzuschuss, Gehaltsentwicklung und Zinseszins."
-metaDescription: "Berechnen Sie Ihr 401(k)- oder bAV-Endkapital mit Arbeitgeberzuschuss, Gehaltsplus und Zinseszins – inklusive Formel, Rechenbeispiel und Steuer-Check."
-metaKeywords: "401k rechner, betriebliche altersvorsorge rechner, arbeitgeberzuschuss altersvorsorge, rentensparen zinseszins, traditional vs roth 401k, bav vergleich"
+title: "401(k) & bAV Vorsorgerechner"
+description: "Berechne 2026 dein 401(k)- oder bAV-Kapital mit IRS-Grenzen 2026 (24.500 USD & Super Catch-Up 60–63), Arbeitgeberzuschuss, Traditional vs. Roth & TER-Drag."
+metaTitle: "401(k) & bAV Rechner 2026 — Zuschuss & Zinseszins"
+metaDescription: "Berechne 2026 dein 401(k)- oder bAV-Endkapital: IRS-Grenzen 2026 (24.500 USD), Arbeitgeberzuschuss, reale Kaufkraft, TER-Gebührendrag, 4%-Rente und CSV-Plan."
+metaKeywords: "401k rechner 2026, betriebliche altersvorsorge bAV rechner, arbeitgeberzuschuss 15 prozent, 401k limit 2026 24500, super catch up 60 63, traditional vs roth 401k, TER gebuehren"
 faqs:
-  - question: "Wie berechnet der 401(k)-Rechner den gedeckelten Arbeitgeberzuschuss?"
-    answer: "Der Arbeitgeberzuschuss greift nur bis zur vereinbarten Gehaltsobergrenze. Lautet die Regelung beispielsweise ‚100 % Zuschuss bis 4 % des Bruttogehalts‘, erhalten Sie bei 4 % Eigenbeitrag ebenfalls 4 % vom Arbeitgeber. Erhöhen Sie Ihren Eigenbeitrag auf 7 %, bleibt der Arbeitgeberanteil bei exakt 4 % gedeckelt; zahlen Sie nur 2 % ein, verschenken Sie die Hälfte der möglichen Förderung."
-  - question: "Warum verzinst der Rechner die laufenden Jahresbeiträge nur mit der halben Jahresrendite?"
-    answer: "Gehaltsabhängige Vorsorgebeiträge fließen nicht vollständig am 1. Januar, sondern gleichmäßig mit jeder monatlichen oder vierzehntägigen Lohnabrechnung in den Vertrag. Im Durchschnitt steht ein laufender Jahresbeitrag daher rund sechs Monate im Markt – der Faktor r/2 bildet diese unterjährige Einzahlungsdynamik realistisch ab, ohne das Endvermögen zu überschätzen."
-  - question: "Wann ist ein Traditional-401(k) vorteilhafter als ein Roth-401(k)?"
-    answer: "Entscheidend ist der Vergleich Ihres heutigen Grenzsteuersatzes mit dem erwarteten Steuersatz im Ruhestand. Ein Traditional-401(k) (nachgelagerte Besteuerung) lohnt sich vor allem bei aktuell hohem Einkommen und hoher Steuerprogression, wenn die Rente später niedriger besteuert wird. Ein Roth-401(k) (vorgelagerte Besteuerung) punktet am Berufsanfang, wenn Sie heute wenig Steuern zahlen und alle künftigen Wertzuwächse steuerfrei entnehmen möchten."
-  - question: "Wie stark schmälern laufende Fondskosten (TER) das Vorsorgevermögen über Jahrzehnte?"
-    answer: "Bereits 1,5 Prozentpunkte höhere jährliche Produktkosten wirken wie ein dauerhafter Gegenwind für den Zinseszins. Bei 39 Jahren Laufzeit, 12.000 € Startguthaben, 62.000 € Startgehalt, 7 % Eigenbeitrag und 4 % Arbeitgeberzuschuss sinkt das Endkapital bei 5,0 % statt 6,5 % Nettorendite von 1.625.459 € auf 1.138.354 € – ein Kostenverlust von über 487.000 €."
-  - question: "Wie lässt sich das 401(k)-Modell auf Deutschland, Österreich und die Schweiz übertragen?"
-    answer: "Mathematisch folgen die deutsche betriebliche Altersvorsorge (bAV per Entgeltumwandlung), österreichische Pensionskassen und die Schweizer Pensionskasse (2. Säule / BVG) exakt demselben Prinzip aus prozentualem Bruttobeitrag, Arbeitgeberzuschuss und Kapitalmarktverzinsung. Achten Sie jedoch auf nationale Besonderheiten wie den deutschen Pflichtzuschuss von mindestens 15 %, volle GKV-Beiträge oberhalb des Freibetrags im Ruhestand oder die mindestens paritätische 50-%-Finanzierung in der Schweiz."
+  - question: "Wie hoch sind die offiziellen IRS-Beitragsgrenzen für US-401(k)-Pläne im Jahr 2026?"
+    answer: "Laut IRS Notice 2025-67 liegt das reguläre Arbeitnehmerlimit 2026 bei 24.500 USD (2025: 23.500 USD). Ab Alter 50–59 sowie ab 64 gilt ein Catch-Up von +8.000 USD (32.500 USD gesamt); für die Jahrgänge 60 bis 63 greift der SECURE-2.0-Super-Catch-Up von +11.250 USD (35.750 USD Eigenbeitrag)."
+  - question: "Wie hoch ist das kombinierte 401(k)-Gesamtlimit nach IRC § 415(c) inklusive Arbeitgeberzuschuss?"
+    answer: "2026 beträgt die Gesamtobergrenze aus Eigenbeiträgen und Arbeitgeberzuschüssen 72.000 USD vor Catch-Up — beziehungsweise 80.000 USD ab 50 Jahren und 83.250 USD für 60- bis 63-Jährige. Arbeitgeber-Matching mindert deinen persönlichen 24.500-USD-Rahmen nicht."
+  - question: "Was bedeutet die ab Januar 2026 geltende Roth-Catch-Up-Pflicht für Gutverdiener?"
+    answer: "Überstieg dein Vorjahres-FICA-Gehalt beim Arbeitgeber 150.000 USD, müssen seit 1. Januar 2026 sämtliche Catch-Up-Beiträge ab 50 Jahren verpflichtend als Roth-Beiträge (aus versteuertem Einkommen) statt steuerfrei vor Steuern geleistet werden."
+  - question: "Welches Endkapital erreicht eine deutsche bAV mit 50 % Arbeitgeberzuschuss über 37 Jahre?"
+    answer: "Bei 12.000 € Startguthaben (Alter 30 bis 67), 62.000 € Bruttogehalt (+2 %/Jahr), 6 % Eigenbeitrag (3.720 € Jahr 1), 50 % Arbeitgeberzuschuss bis 6 % (1.860 € Jahr 1), 6,5 % Bruttorendite (0,60 % TER) und 2 % Inflation wächst das Kapital auf 1.022.015,15 € nominal — real 491.191,65 € heutige Kaufkraft (1.637,31 €/Monat bei 4 %-Entnahme)."
+  - question: "Wie teuer sind 0,60 % laufende Vertrags- oder Fondskosten (TER) gegenüber einem ETF?"
+    answer: "Auf unserem 37-Jahres-bAV-Beispiel (62.000 € Gehalt) kostet eine TER von 0,60 % gegenüber einem günstigen ETF (0,15 %) exakt 110.924,44 € nominales Endkapital (53.311,50 € reale Kaufkraft). Eine um +2 % höhere Sparquote liefert dagegen +204.875,27 € Zusatzvermögen."
+  - question: "Wann lohnt sich die deutsche betriebliche Altersvorsorge (bAV) angesichts des 15-%-Pflichtzuschusses?"
+    answer: "Durch die nachgelagerte Besteuerung plus volle GKV- und Pflegeversicherungsbeiträge oberhalb des monatlichen GKV-Freibetrags im Alter rechnet sich eine Entgeltumwandlung meist erst deutlich oberhalb des gesetzlichen 15-%-Pflichtzuschusses — typischerweise ab 30 % bis 50 % Arbeitgeberzuschuss sowie niedrigen Effektivkosten (TER)."
+  - question: "Traditional 401(k) oder Roth 401(k) — welches Modell ist steuerlich überlegen?"
+    answer: "Liegt dein heutiger Grenzsteuersatz deutlich über deinem späteren Rentensteuersatz (z. B. 35 % aktiv vs. 22 % im Ruhestand), schlägt nachgelagerte Besteuerung plus reinvestierter Steuerersparnis das Roth-Modell in unserem bAV-Beispiel um 44.149,14 € netto (Break-even-Rentensteuersatz: 31,3 %)."
+  - question: "Welche Strafen drohen bei vorzeitiger Auszahlung eines 401(k) vor Alter 59½?"
+    answer: "In den USA belegt der IRS Entnahmen vor Alter 59½ regulär mit 10 % Strafsteuer plus regulärer Einkommensteuer (Ausnahmen gelten u. a. bei der Rule of 55 nach Ausscheiden aus dem Unternehmen)."
 ---
 
-Betrieblich geförderte Vorsorgepläne zählen weltweit zu den wirkungsvollsten Instrumenten für den langfristigen Ruhestandsaufbau. Ob ein US-amerikanischer **401(k)-Plan** bei einem internationalen Arbeitgeber, die **betriebliche Altersvorsorge (bAV)** in Deutschland, eine **Pensionskasse** in Österreich oder die **berufliche Vorsorge (2. Säule / BVG)** in der Schweiz: Immer greifen drei Verstärker ineinander – prozentuale Gehaltseinzahlungen, ein direkter **Arbeitgeberzuschuss** und jahrzehntelanger steuerbegünstigter **Zinseszins**. Unser Rechner verknüpft diese Größen mit Ihrer erwarteten Gehaltsentwicklung und schlüsselt exakt auf, wie sich Ihr Endvermögen bis zum Renteneintritt zusammensetzt.
+Ob ein US-amerikanischer **401(k)-Plan** bei einem internationalen Konzern, die deutsche **betriebliche Altersvorsorge (bAV per Entgeltumwandlung)** nach `§ 3 Nr. 63 EStG` oder die Schweizer Pensionskasse (2. Säule / BVG): Langfristiger Ruhestandsaufbau lebt vom Zusammenspiel aus **Arbeitgeberzuschuss**, **Zinseszins** und niedrigen **laufenden Kosten (TER)**. Für **2026** hebt der **IRS Notice 2025-67** zentrale US-Beitragsgrenzen an und aktiviert die **SECURE-2.0-Roth-Catch-Up-Pflicht** für Einkommen über `$150,000`.
 
-## Aufbau und Eingabegrößen des 401(k)-Rechners
+Unser **401(k) & bAV Rechner 2026** vereint drei exakte Simulationsmodi—**Kapitalaufbau, Zuschuss & IRS-Limits 2026**, **Traditional vs. Roth Steuervergleich** sowie **TER-Gebührendrag & Sparquoten-Boost**—inklusive interaktiver SVG-Grafiken, realer Kaufkraft, `4%`-Monatsrente und CSV-Export.
 
-Anders als ein starrer Banksparplan mit gleichbleibenden Euro-Raten passen sich betriebliche Vorsorgepläne automatisch Ihrem Einkommen an. Jede Gehaltserhöhung hebt sowohl Ihren Eigenbeitrag als auch den proportionalen Zuschuss Ihres Arbeitgebers spürbar mit an. Der Rechner erfasst dafür sechs zentrale Stellschrauben:
+---
 
-- **Ansparhorizont:** Aktuelles Alter und geplantes Renteneintrittsalter bestimmen die Anzahl der vollen Beitragsjahre `N`.
-- **Startguthaben (`K_0`):** Bereits bestehendes Vorsorgekapital in Euro, das ab dem ersten Jahr vollständig verzinst wird.
-- **Bruttojahresgehalt (`G_0`) und Gehaltssteigerung (`g`):** Ihr jährliches Bruttoeinkommen samt erwarteter Lohnentwicklung in Prozent pro Jahr.
-- **Eigene Sparquote (`s_AN`):** Der Prozentsatz Ihres Bruttogehalts, den Sie direkt über die Gehaltsabrechnung in den Vorsorgeplan einzahlen.
-- **Arbeitgeberzuschuss (`m_AG` und `c_AG`):** Die Zuschussquote Ihres Arbeitgebers (z. B. 50 % oder 100 %) sowie die geförderte Gehaltsobergrenze (etwa bis 4 % oder 6 % des Bruttogehalts).
-- **Erwartete Jahresrendite (`r`):** Ihre durchschnittliche jährliche Nettorendite nach Abzug laufender Produktkosten.
+## Offizielle 401(k)-Grenzen 2026 (IRS Notice 2025-67) & bAV-Rahmen
 
-## Exakte Jahresformel für Kapitalaufbau und Arbeitgeberzuschuss
+| Vorsorge-Grenzwert (2026) | Limit 2026 | Vorjahr 2025 | Bedeutung für die Praxis |
+| :--- | :---: | :---: | :--- |
+| **401(k) Basis-Eigenbeitrag (< 50 J.)** | **`$24,500`** | `$23,500` | Gilt für 401(k), 403(b), 457 & TSP |
+| **401(k) Catch-Up (50–59 & 64+ J.)** | **`+$8,000`** (`$32,500`) | `+$7,500` (`$31,000`) | Zusatzkontingent ab dem 50. Lebensjahr |
+| **401(k) Super Catch-Up (60–63 J.)** | **`+$11,250`** (`$35,750`) | `+$11,250` (`$34,750`) | Vier Spitzenjahre nach SECURE 2.0 |
+| **IRC § 415(c) Gesamtlimit** | **`$72,000`** | `$70,000` | Arbeitnehmer + Arbeitgeber (`$80k` / `$83.25k` inkl. Catch-Up) |
+| **Roth-Catch-Up-Pflichtgrenze (2026)** | **`> $150,000`** | Neu ab 2026 | FICA-Vorjahreslohn `> $150k` → Catch-Up nur als **Roth** |
+| **DE bAV Entgeltumwandlung (§ 3 Nr. 63)** | **Steuerfrei bis 8% BBG** | 15% Pflichtzuschuss | Ab 30%–50% Arbeitgeberzuschuss besonders attraktiv |
 
-Weil Gehalt, Eigenbeitrag und gedeckelter Arbeitgeberzuschuss dynamisch mitwachsen, berechnet der Rechner die Kapitalentwicklung rekursiv für jedes einzelne Jahr `t = 1, 2, …, N`:
+Vergleiche deine betriebliche Vorsorge direkt mit privaten Säulen über den [Rentenrechner](/de/rechner/rentenrechner), den [Roth-IRA-Rechner](/de/rechner/roth-ira-rechner) und den [RMD-Rechner](/de/rechner/rmd-rechner).
 
-```text
-Jahresgehalt:        G_t = G_0 × (1 + g)^(t − 1)
-Eigenbeitrag:        E_t = G_t × s_AN
-Arbeitgeberzuschuss: Z_t = G_t × min(s_AN, c_AG) × m_AG
-Jahresrendite:       W_t = K_(t−1) × r + (E_t + Z_t) × (r / 2)
-Jahresendguthaben:   K_t = K_(t−1) + E_t + Z_t + W_t
-```
+---
 
-Zwei Details dieser Formel sind in der Praxis entscheidend: Erstens begrenzt `min(s_AN, c_AG)` den Arbeitgeberzuschuss exakt auf die vertragliche Obergrenze – sparen Sie weniger als `c_AG`, lassen Sie geschenktes Gehalt liegen; sparen Sie mehr, wächst Ihr Eigenanteil weiter, während der Zuschuss am Deckel verbleibt. Zweitens verzinst `(E_t + Z_t) × (r / 2)` laufende Jahresbeiträge im Mittel für ein halbes Jahr, weil Lohnabzüge gleichmäßig über zwölf Monate verteilt eingehen.
+## Jahresformel für Netto-Zinseszins, Zuschuss & Reale Kaufkraft
 
-## Durchgerechnetes Fallbeispiel: 39 Jahre Ansparphase bis Alter 67
+In jedem Beitragsjahr `t` (`1 \le t \le N`) verzinsen sich Startguthaben, Eigenbeitrag `E_t` und Arbeitgeberzuschuss `M_t` mit der Nettorendite `r_{\text{net}} = r_{\text{brutto}} - f_{\text{TER}}` (unterjährige Lohnabrechnung mit Faktor `r_{\text{net}}/2`) und werden um die Inflation `\pi` in heutige Kaufkraft umgerechnet:
 
-Verfolgen wir eine **28-jährige Angestellte**, die bis zum regulären Renteneintrittsalter von **67 Jahren** (`N = 39 Jahre`) vorsorgt. Ausgangsdaten: **12.000,00 €** Startguthaben, **62.000,00 €** Bruttojahresgehalt, **2,0 %** jährliche Gehaltssteigerung, **7,0 %** Eigenbeitrag, ein **1:1-Arbeitgeberzuschuss von 100 % bis 4,0 % Gehalt** (`m_AG = 1,0`, `c_AG = 0,04`) und **6,5 % p. a.** Nettorendite.
+$$
+B_t = B_{t-1}(1 + r_{\text{net}}) + (E_t + M_t)\!\left(1 + \frac{r_{\text{net}}}{2}\right), \qquad B_{t,\text{real}} = \frac{B_t}{(1 + \pi)^t}
+$$
 
-**Jahr 1 (Alter 28 auf 29):**
+Überprüfe Fondskosten, langfristige Aktienrenditen und Kaufkraftverlust parallel im [Investmentfonds-Rechner](/de/rechner/investmentfonds-rechner), [S&P-500-Renditerechner](/de/rechner/sp500-renditerechner), [Zinseszinsrechner](/de/rechner/zinseszinsrechner), [Inflationsrechner](/de/rechner/inflationsrechner), [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner) und [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner).
 
-1. **Eigenbeitrag:** `62.000,00 × 0,07 = 4.340,00 €`.
-2. **Arbeitgeberzuschuss:** `62.000,00 × min(0,07; 0,04) × 1,0 = 2.480,00 €`.
-3. **Jahresrendite:** `12.000,00 × 0,065 + (4.340,00 + 2.480,00) × 0,0325 = 780,00 + 221,65 = 1.001,65 €`.
-4. **Endstand nach Jahr 1:** **19.821,65 €**. Im zweiten Jahr steigt das Gehalt auf 63.240,00 €, Eigenbeitrag (4.426,80 €), Zuschuss (2.529,60 €) und Rendite (1.514,49 €) heben das Guthaben auf **28.292,54 €**.
+---
 
-**Gesamtergebnis nach 39 Jahren (Alter 67):** Auf 12.000,00 € Startkapital folgen **252.749,61 €** eigene Einzahlungen, **144.428,35 €** Arbeitgeberzuschüsse und **1.216.281,34 €** kumulierter Zinseszinsertrag (74,8 % des Endvermögens) – zusammen **1.625.459,30 €**. Ohne den Arbeitgeberzuschuss bliebe das Endkapital bei **1.085.255,71 €** stehen; der Zuschuss erzeugt über Zinseszins also **540.203,59 €** Mehrvermögen.
+## Durchgerechnete 2026-Benchmarks: DE bAV vs. US 401(k) & Super Catch-Up
 
-## Zeitfaktor im Vergleich: Was ein späterer Sparbeginn bis Alter 67 kostet
-
-Die folgende Übersicht zeigt für ein Einstiegsgehalt von 62.000 € (2,0 % Gehaltsplus, 0 € Startguthaben, 7 % Eigenbeitrag, 100 % Zuschuss bis 4 %, 6,5 % Nettorendite), wie stark das Einstiegsalter das Endkapital prägt (alle Kapitalbeträge in Euro):
-
-| Einstiegsalter (Laufzeit) | Eigenbeiträge (€) | Arbeitgeberzuschuss (€) | Zinseszinsertrag (€) | Endkapital mit 67 (€) | Zinsanteil |
+| 2026 Szenario | Jahr-1-Beitrag + Zuschuss | Endkapital Nominal | Reale Kaufkraft (Heute) | `4%`-Monatsrente Real | Gebührenverlust (TER) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **25 Jahre (42 Jahre)** | 281.502 | 160.858 | 1.401.829 | **1.844.189** | 76,0 % |
-| **30 Jahre (37 Jahre)** | 234.509 | 134.005 | 914.311 | **1.282.824** | 71,3 % |
-| **35 Jahre (32 Jahre)** | 191.945 | 109.683 | 577.426 | **879.054** | 65,7 % |
-| **45 Jahre (22 Jahre)** | 118.478 | 67.701 | 197.298 | **383.477** | 51,4 % |
-| **50 Jahre (17 Jahre)** | 86.852 | 49.630 | 100.869 | **237.351** | 42,5 % |
+| **DE bAV (Alter `30 → 67`)** `62.000 €`, `6%` + `50%` Zuschuss (bis 6%), `6,5%` / `0,60%` TER | `3.720 €` + `1.860 €` | **`1.022.015,15 €`** | **`491.191,65 €`** | **`1.637,31 €/Mon.`** | `-110.924,44 €` vs `0,15%` |
+| **US Standard (Alter `32 → 65`)** `$85k`, `10%` + `50%` Match (6%), `7,5%` / `0,15%` ER | `$8,500` + `$2,550` | **`$2,400,372.71`** | **`$1,062,652.14`** | **`$3,542.17`/Mon.** | `-$60,148.95` vs `0,03%` |
+| **US 55+ Super Catch-Up (`55 → 67`)** `$165k`, `22%` (IRS-gedeckelt), `7,0%` / `0,45%` ER | `$32,500` + `$8,250` | **`$1,455,322.50`** | **`$1,082,113.61`** | **`$3,607.05`/Mon.** | `-$53,647.79` vs `0,03%` |
 
-Wer den Beginn um zehn Jahre von 25 auf 35 verschiebt, verzichtet nicht bloß auf zehn Beitragsjahre, sondern verliert knapp **eine Million Euro** Endkapital – weil die ertragsstärksten Zinseszinsjahre am Ende der Laufzeit wegfallen. Wer später einsteigt, sollte daher konsequent jede Beförderung nutzen, um die persönliche Sparquote schrittweise anzuheben.
+Im **DE-bAV-Beispiel** über 37 Jahre wachsen `201.007,43 €` eigene Beiträge und `100.503,71 €` Arbeitgeberzuschüsse dank **`708.504,00 €`** Zinseszinsertrag (`69,3%` des Endkapitals) auf über eine Million Euro nominal. Gleichzeitig zeigt Modus 3 ungeschminkt den Effekt der Vertragskosten: Eine TER von `0,60%` statt `0,15%` vernichtet **`110.924,44 €`** Endkapital (`53.311,50 €` real), während `+2%` mehr Eigenbeitrag **`+204.875,27 €`** zusätzlich aufbauen.
 
-## Strategische Entscheidungen und häufige Fallstricke
+---
 
-- **Nachgelagerte versus vorgelagerte Besteuerung:** Bei einem US-amerikanischen **Traditional-401(k)** – ähnlich der deutschen bAV oder Schweizer Säule 3a – senken Beiträge heute die Einkommensteuer, während Rentenzahlungen im Alter besteuert werden. Ein **Roth-401(k)** kehrt diese Logik um: Einzahlungen stammen aus bereits versteuertem Einkommen, dafür bleiben sämtliche Gewinne und Entnahmen im Ruhestand steuerfrei.
-- **Laufende Fondskosten (TER) streng kontrollieren:** Kostet ein aktiver Versicherungs- oder Fondsvertrag 1,5 Prozentpunkte mehr pro Jahr als ein günstiger Indexfonds, fällt das Endkapital unseres 39-Jahres-Beispiels bei 5,0 % statt 6,5 % Nettorendite auf **1.138.354,17 €** – ein stiller Gebührenverlust von **487.105,13 €**.
-- **Guthaben aktiv investieren statt im Geldmarkt parken:** Bei US-401(k)-Plänen landen erste Einzahlungen mitunter automatisch in niedrig verzinsten Geldmarktfonds. Kontrollieren Sie nach Planeröffnung stets die tatsächliche Fondsauswahl und prüfen Sie regelmäßig die Aktienquote passend zu Ihrer Restlaufzeit.
-- **Jobwechsel, Unverfallbarkeit und DACH-Abgaben prüfen:** Lassen Sie einen US-401(k) bei Stellenwechsel niemals vorzeitig auszahlen (sonst drohen Einkommensteuer plus 10 % Strafsteuer vor Alter 59½), sondern übertragen Sie ihn steuerneutral. In Deutschland greift für arbeitgeberfinanzierte bAV-Zusagen die gesetzliche Unverfallbarkeit nach § 1b BetrAVG ab Alter 21 und drei Jahren Betriebszugehörigkeit; bei Entgeltumwandlung lohnt sich ein Vertrag meist erst deutlich oberhalb des gesetzlichen Pflichtzuschusses von 15 %, weil im Alter Steuern sowie volle Kranken- und Pflegeversicherungsbeiträge oberhalb des monatlichen GKV-Freibetrags anfallen. In Österreich können Arbeitnehmer Beiträge aus Pensionskassen oder betrieblichen Kollektivversicherungen bei Firmenwechsel in die neue Vorsorgeeinrichtung mitnehmen; in der Schweiz wechseln angesparte BVG-Guthaben nahtlos in die neue Pensionskasse oder auf ein Freizügigkeitskonto.
+## Traditional vs. Roth Besteuerung & Ganzheitliche Ruhestandsplanung
+
+Bei gleichem Nettogehalt (`35%` heutiger Grenzsteuersatz vs. `22%` im Ruhestand) schlägt die nachgelagerte Besteuerung (inklusive reinvestierter Steuerersparnis) das vorgelagerte Roth-Prinzip im bAV-Szenario um **`44.149,14 €`** netto (`706.381,65 €` vs. `662.232,51 €`; Break-even-Rentensteuersatz: **`31,3%`**).
+
+Plane Steuern, Gehalt, Rentenauszahlung und Vermögensstruktur mit unseren passenden Rechnern: [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner), [Heiratsstrafe-Rechner](/de/rechner/heiratsstrafe-rechner), [Gehaltsrechner](/de/rechner/gehaltsrechner), [Stundenlohn in Jahresgehalt](/de/rechner/stundenlohn-in-jahresgehalt-rechner), [Zweiwöchentliches Gehalt](/de/rechner/zweiwochentliches-gehalt-rechner), [Annuitätenrechner](/de/rechner/annuitaetenrechner), [Rentenauszahlungsrechner](/de/rechner/rentenauszahlungsrechner), [Dividenden-Reinvestitionsrechner](/de/rechner/dividenden-reinvestitionsrechner), [Durchschnittliche Rendite](/de/rechner/durchschnittliche-rendite-rechner), [IRR-Rechner](/de/rechner/irr-rechner), [Spar-Rechner](/de/rechner/spar-rechner), [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner) und [Nettovermögen-Rechner](/de/rechner/nettovermoegen-rechner).
+
+---
+
+## Häufig Gestellte Fragen
+
+### Wie hoch sind die offiziellen IRS-Beitragsgrenzen für US-401(k)-Pläne im Jahr 2026?
+Nach **IRS Notice 2025-67** gelten 2026 **`$24,500`** regulär (`< 50` Jahre), **`$32,500`** für `50–59` sowie `64+` Jahre (`+$8,000` Catch-Up) und **`$35,750`** für `60–63` Jahre (`+$11,250` Super Catch-Up).
+
+### Wie hoch ist das kombinierte 401(k)-Gesamtlimit nach IRC § 415(c) inklusive Arbeitgeberzuschuss?
+Das kombinierte Limit 2026 beträgt **`$72,000`** vor Catch-Up (`$80,000` ab 50, **`$83,250`** im Alter `60–63`).
+
+### Was bedeutet die ab Januar 2026 geltende Roth-Catch-Up-Pflicht für Gutverdiener?
+Wer im Vorjahr mehr als **`$150,000`** FICA-Gehalt beim Arbeitgeber verdiente, muss ab Januar 2026 alle Catch-Up-Beiträge (50+) verpflichtend in die **Roth-Schicht** (nach Steuern) einzahlen.
+
+### Welches Endkapital erreicht eine deutsche bAV mit 50 % Arbeitgeberzuschuss über 37 Jahre?
+Bei `12.000 €` Startguthaben, `62.000 €` Gehalt (`+2%/J`), `6%` Eigenbeitrag, `50%` Zuschuss (bis 6%), `6,5%` Rendite (`0,60%` TER) und `2%` Inflation entstehen **`1.022.015,15 €` nominal** (**`491.191,65 €` real**, `1.637,31 €/Monat` `4%`-Rente).
+
+### Wie teuer sind 0,60 % laufende Vertrags- oder Fondskosten (TER) gegenüber einem ETF?
+Gegenüber `0,15%` ETF-Kosten schmälert eine TER von `0,60%` das 37-Jahres-Endkapital um **`110.924,44 €`** nominal (`53.311,50 €` reale Kaufkraft).
+
+### Wann lohnt sich die deutsche betriebliche Altersvorsorge (bAV) angesichts des 15-%-Pflichtzuschusses?
+Wegen nachgelagerter Einkommensteuer und GKV-/Pflegebeiträgen im Alter wird eine bAV typischerweise ab **30% bis 50% Arbeitgeberzuschuss** und kostengünstiger ETF-Anlage richtig stark.
+
+### Traditional 401(k) oder Roth 401(k) — welches Modell ist steuerlich überlegen?
+Solange dein heutiger Grenzsteuersatz über dem Break-even-Rentensteuersatz liegt (`31,3%` im bAV-Szenario), gewinnt die nachgelagerte Besteuerung (**`44.149,14 €`** Netto-Vorsprung bei `35% → 22%`); bei heute niedrigem Steuersatz gewinnt Roth.
+
+### Welche Strafen drohen bei vorzeitiger Auszahlung eines 401(k) vor Alter 59½?
+Vor Alter `59½` verlangt der IRS in der Regel **`10%` Strafsteuer** plus volle Einkommensteuer, sofern keine Ausnahme wie die Rule of 55 greift.
