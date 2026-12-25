@@ -1,99 +1,98 @@
 ---
 title: "Zakat-Rechner"
-metaTitle: "Zakat-Rechner: Nisab (Gold & Silber) & 2,5 % berechnen"
-description: "Berechnen Sie Ihre jährliche Zakat präzise für Bargeld, Gold, Silber, Aktien, ETFs, Krypto und Geschäftsvermögen abzüglich kurzfristiger Verbindlichkeiten."
-metaDescription: "Zakat-Rechner mit Gold- und Silber-Nisab: Berechnen Sie 2,5 % auf Ersparnisse, Goldschmuck, Aktien, ETFs und Krypto abzüglich fälliger Schulden."
-metaKeywords: "Zakat Rechner, Zakat berechnen, Nisab Gold Silber, Zakat auf Aktien ETF, Zakat 2,5 Prozent, Hawl Mondjahr, Zakat Schmuck Karat, islamische Pflichtabgabe"
+description: "Berechnen Sie Ihre jährliche Zakat (2,5 % Mondjahr / 2,5775 % Sonnenjahr) in 14 Währungen mit Gold- & Silber-Nisab, 24K–14K Feingold, ETF-Quote, Ushur und CSV-Export."
+metaTitle: "Zakat-Rechner 2026 — Gold/Silber Nisab & 2,5 %"
+metaDescription: "Zakat-Rechner 2026: 2,5 % auf Ersparnisse, 24K–14K Goldschmuck, Silber, Aktien/ETFs (25-%-Quote), Krypto und Geschäftsvermögen abzüglich fälliger Schulden."
 faqs:
-  - question: "Soll ich den Gold-Nisab (85 g) oder den Silber-Nisab (595 g) wählen?"
-    answer: "Beide Grenzwerte gehen auf überlieferte Maßstäbe zurück, liegen heute wegen der Preisentwicklung aber weit auseinander. Die hanafitische Rechtsschule sowie viele Hilfswerke empfehlen den deutlich niedrigeren Silber-Nisab, da so mehr Bedürftige unterstützt werden. Andere Gelehrte orientieren sich am Gold-Nisab als stabilerem Kaufkraftmaßstab für moderne Lebenshaltungskosten."
-  - question: "Warum liegt der Zakat-Satz im Sonnenjahr bei 2,577 % statt 2,5 %?"
-    answer: "Der klassische Zakat-Satz von 2,5 % (ein Vierzigstel) bezieht sich auf ein islamisches Mondjahr (Hawl) mit rund 354,36 Tagen. Wer seinen Zakat-Stichtag nach dem gregorianischen Sonnenjahr (365 Tage) ausrichtet, gleicht die rund elf zusätzlichen Tage durch eine proportionale Anpassung auf 2,577 % aus."
-  - question: "Wie berechne ich die Zakat auf langfristige Aktien- und ETF-Sparpläne?"
-    answer: "Bei aktivem Handel unterliegt der volle Marktwert des Depots dem Satz von 2,5 %. Bei langfristigen Anlagen fällt die Zakat nach verbreiteter zeitgenössischer Rechtsmeinung nur auf das zugrunde liegende zakatpflichtige Umlaufvermögen der Unternehmen an – hilfsweise wird häufig eine Pauschale von 25 % des Depotwerts angesetzt (effektiv 0,625 % auf den Gesamtwert)."
-  - question: "Darf ich meine gesamte Immobilienfinanzierung vom Zakat-Vermögen abziehen?"
-    answer: "Nach mehrheitlicher Ansicht moderner Rechtsgremien wird eine langfristige Baufinanzierung über 15 bis 30 Jahre nicht mit der gesamten Restschuld abgezogen, da sie sonst die Zakat-Pflicht dauerhaft neutralisieren könnte. Abzugsfähig sind stattdessen unmittelbar fällige Darlehensraten, offene Rechnungen und fällige Steuerforderungen am Stichtag."
-  - question: "Muss ich auf mein Eigenheim, mein Auto oder täglich getragenen Goldschmuck Zakat zahlen?"
-    answer: "Selbst bewohnte Immobilien, privat genutzte Fahrzeuge, Möbel, Kleidung und eigene Arbeitsmittel sind vollständig zakatfrei. Bei getragenem Gold- und Silberschmuck unterscheiden die Rechtsschulen: Die hanafitische Schule stuft sämtlichen Gold- und Silberschmuck als zakatpflichtig ein, während Schafiiten, Malikiten und Hanbaliten maßvoll getragenen persönlichen Schmuck meist ausnehmen."
+  - question: "Wie hoch ist der Gold- und Silber-Nisab im Jahr 2026?"
+    answer: "Nach klassischem/AAOIFI-Maßstab entspricht der Nisab 85 g Feingold (24K) oder 595 g Feinsilber (999); die hanafitische Tola-Norm nutzt 87,48 g Gold bzw. 612,36 g Silber. Bei 2026er Richtkursen (110 €/g Gold, 1,28 €/g Silber) liegt der klassische Gold-Nisab bei 9.350 € (hanafitisch 9.622,80 €) und der Silber-Nisab bei 761,60 € (hanafitisch 783,82 €)."
+  - question: "Soll ich den Gold-Nisab oder den Silber-Nisab wählen?"
+    answer: "Da Silber historisch stark hinter Gold zurückblieb, liegt der Silber-Nisab (~762 €) deutlich unter dem Gold-Nisab (~9.350 €). Hanafitische Gelehrte und Hilfswerke empfehlen häufig Silber zugunsten Bedürftiger, während viele europäische Gelehrtenräte den Gold-Nisab als realistischeres Wohlstandskriterium heranziehen."
+  - question: "Wie wird die Zakat auf 22K-, 21K-, 18K- oder 14K-Goldschmuck berechnet?"
+    answer: "Entscheidend ist allein der reine Feingoldanteil (24K), ohne Legierung oder Edelsteine. Multiplizieren Sie das Bruttogewicht mit dem Feingehalt (`22K = 91,67 %`, `18K = 75 %`, `14K = 58,33 %`): 60 g 18K-Gold entsprechen exakt 45 g Feingold (4.950 € bei 110 €/g)."
+  - question: "Warum beträgt der Zakat-Satz im Sonnenjahr 2,5775 % statt 2,5 %?"
+    answer: "Der klassische Satz von 1/40 (2,5 %) gilt für das islamische Mondjahr (Hawl, 354,36 Tage). Wer seine Zakat am festen Datum des gregorianischen Sonnenjahrs (365,25 Tage) abrechnet, gleicht die rund 11 zusätzlichen Tage mit exakt 2,5775 % aus."
+  - question: "Wie berechne ich die Zakat auf Aktien, ETF-Sparpläne und Kryptowährungen?"
+    answer: "Aktive Trading-Positionen und Kryptowährungen unterliegen zu 100 % dem Marktwert. Bei langfristigen Aktien- und ETF-Sparplänen erlaubt der AAOIFI-Standard eine Besteuerung des zugrunde liegenden zakatpflichtigen Umlaufvermögens — in der Praxis verbreitet als 25-%-Pauschale (effektiv 0,625 %)."
+  - question: "Darf ich meine gesamte 20-Jahres-Baufinanzierung vom Zakat-Vermögen abziehen?"
+    answer: "Nein. Gemäß AAOIFI-Standard Nr. 35 und herrschender Meinung dürfen nur unmittelbar fällige Rechnungen, Steuerschulden und kurzfristig fällige Kreditraten abgezogen werden — nicht die gesamte langfristige Hypothekenrestschuld."
+  - question: "Wie hoch ist der Satz bei landwirtschaftlicher Zakat (Ushur)?"
+    answer: "Die Ernte-Zakat (Ushur) wird bei der Ernte getrennt von den 2,5 % berechnet: 10 % bei rein natürlicher Bewässerung (Regen/Quellen), 5 % bei künstlicher Bewässerung (Pumpen/Brunnen) und 7,5 % bei gemischter Bewässerung."
+  - question: "Wer sind die acht berechtigten Zakat-Empfänger (Asnaf)?"
+    answer: "Sure At-Tauba (9:60) nennt acht Gruppen: die Armen (Al-Fuqara), die Bedürftigen (Al-Masakin), Zakat-Verwalter, jene deren Herzen gewonnen werden sollen, Befreiung aus Unfreiheit, Verschuldete (Al-Gharimin), auf dem Weg Gottes sowie in Not geratene Reisende (Ibn as-Sabil)."
 ---
 
-## Voraussetzungen der Zakat-Pflicht: Nisab, Hawl und Reinvermögen
+Als dritte Säule des Islam ist die **Zakat al-Maal** eine verpflichtende jährliche Vermögensabgabe von einem Vierzigstel (**2,5 %** pro Mondjahr) auf überschüssiges Nettovermögen oberhalb des **Nisab**, sofern dieses ein volles Mondjahr (**Hawl**) gehalten wurde. Für eine korrekte Berechnung müssen Karat-Schmuckstücke in reines `24K`-Feingold umgerechnet, langfristige ETF-Depots von aktivem Handel getrennt und nur kurzfristig fällige Verbindlichkeiten abgezogen werden.
 
-Als eine der fünf Säulen des Islam ist die **Zakat** keine freiwillige Spende (Sadaqa), sondern eine verpflichtende jährliche Vermögensabgabe zur sozialen Umverteilung. Sie wird fällig, sobald zwei Bedingungen gemeinsam zutreffen: Erstens muss das zakatpflichtige Nettovermögen mindestens den **Nisab** erreichen – jene Vermögensfreigrenze, unterhalb derer niemand abgabepflichtig ist. Zweitens muss ein volles islamisches Mondjahr (**Hawl**, 354 Tage) verstrichen sein, seit das Vermögen diese Grenze erstmals überschritten hat. Mit dem **Zakat-Rechner** erfassen Sie liquide Mittel, Edelmetalle, Wertpapiere, Kryptowährungen und Geschäftsbestände strukturiert und ziehen fällige kurzfristige Schulden direkt ab.
+Unser **Zakat-Rechner 2026** unterstützt **14 Währungen** mit automatisch skalierten, editierbaren 2026-Richtkursen, schaltet zwischen **Gold- & Silber-Nisab**, **Klassisch (`85 g / 595 g`) vs. Hanafitisch (`87,48 g / 612,36 g`)** sowie **Mondjahr (`2,5 %`) vs. Sonnenjahr (`2,5775 %`)** um und bietet separate Module für **24K–14K-Feingold** sowie **Ernte-Ushur (`10 % / 5 % / 7,5 %`)** samt **8-Asnaf-Verteilungsplan**. Ergänzen Sie Ihre Vermögensübersicht im [Nettovermögen-Rechner](/de/rechner/nettovermoegen-rechner) und [Spar-Rechner](/de/rechner/spar-rechner).
 
-## Die Zakat-Formel und Umrechnung von Edelmetall-Feingehalten
+## Formel für Reinvermögen, Karat-Umrechnung & Mond-/Sonnenjahr
 
-Die Höhe der jährlichen Abgabe ergibt sich aus der Gegenüberstellung aller zakatpflichtigen Aktiva und der unmittelbar fälligen Verbindlichkeiten am persönlichen Stichtag:
+Erreicht oder überschreitet Ihr zakatpflichtiges Nettovermögen `W_netto` über einen vollen *Hawl* die Nisab-Grenze, berechnet sich die Abgabe wie folgt:
 
-```
-Nisab_Gold   = 85 g  × Tageskurs Feingold (24 Karat) je Gramm
-Nisab_Silber = 595 g × Tageskurs Feinsilber (999) je Gramm
+$$
+W_{\text{netto}} = \left(L + P_{\text{Au}} \sum_{k} g_k \frac{k}{24} + P_{\text{Ag}} g_{\text{Ag}} + I_{\text{aktiv}} + p_{\text{LT}} I_{\text{LT}} + G\right) - S_{\text{kurz}}, \qquad Z = r_{\text{Kal}} \cdot W_{\text{netto}}
+$$
 
-Nettovermögen = (Bargeld & Bankguthaben + Edelmetalle + Anlagen + Warenlager/Forderungen)
-              − Fällige kurzfristige Verbindlichkeiten
+- **Karat-Feingold-Faktoren (`k/24`):** `24K` (`999er`) = `100 %`, `22K` (`916er`) = `91,67 %`, `21K` (`875er`) = `87,50 %`, `18K` (`750er`) = `75,00 %`, `14K` (`585er`) = `58,33 %`. Edelsteine und Fassungen bleiben zakatfrei.
+- **Steuerfreie Güter des Eigenbedarfs:** Selbst bewohnte Immobilien, Privatfahrzeuge, Hausrat und Arbeitsmittel sind `0 %` befreit; bei Mietobjekten zählen allein angesparte Netto-Mietüberschüsse am Stichtag (berechnen Sie Cashflows im [Mietobjekt-Rechner](/de/rechner/mietobjekt-rechner)).
 
-Falls Nettovermögen ≥ Nisab:
-Zakat (Mondjahr, 354 Tage)   = Nettovermögen × 0,025     (1 ÷ 40)
-Zakat (Sonnenjahr, 365 Tage) = Nettovermögen × 0,02577
-```
+## Rechenbeispiel 2026: Familie im DACH-Raum (`18K`-Gold & ETF-Depot)
 
-Besondere Sorgfalt verlangt die Bewertung von **Goldschmuck**: Maßgeblich ist ausschließlich der enthaltene Feingoldanteil, nicht das Bruttogewicht inklusive Legierungsmetallen oder eingefasster Edelsteine. Die Umrechnung erfolgt über die Karatzahl (`K`) beziehungsweise die im DACH-Raum gebräuchliche Promille-Punze:
+Eine Familie prüft ihre Zakat 2026 bei editierbaren Tagesrichtkursen von **`110,00 €/g`** für `24K`-Feingold und **`1,28 €/g`** für `999`-Silber nach dem klassischen Gold-Nisab (`85 g` = **`9.350,00 €`**):
 
-```
-Feingoldgewicht (g) = Bruttogewicht (g) × (K ÷ 24)
-```
+1. **Bargeld & Bankguthaben:** **`14.200,00 €`** auf Giro- und Tagesgeldkonten (konventionelle Guthabenzinsen getrennt bereinigen).
+2. **`18K`-Goldschmuck (`60 g` Brutto):** `60 g × (18 / 24) = 45,00 g` Feingold `24K` × `110,00 €/g` = **`4.950,00 €`**.
+3. **Wertpapiere & ETFs:** `4.000 €` aktive Aktien/Krypto (`100 %`) + `24.000 €` langfristiger Welt-ETF-Sparplan mit der `25-%`-Umlaufquote (`6.000 €`) = **`10.000,00 €`** (prüfen Sie Ihr Depot im [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner)).
+4. **Bruttovermögen abzüglich fälliger Schulden:** `29.150,00 €` Brutto minus `1.150 €` offene Rechnungen und `1.000 €` fällige Steuern (`2.150 €`) = **`27.000,00 €`** Reinvermögen (klar oberhalb des Gold-Nisab von `9.350,00 €`).
+5. **Fällige Jahres-Zakat:** Im **Mondjahr (`2,5 %`)** ergeben sich exakt **`675,00 €`** (`56,25 €/Monat`), im **Sonnenjahr (`2,5775 %`)** **`695,92 €`**.
 
-Typische Feingehalte im Überblick: `24 K` (`999er`) = `100 %`, `22 K` (`916er`) = `91,67 %`, `21 K` (`875er`) = `87,50 %`, `18 K` (`750er`) = `75,00 %` und `14 K` (`585er`) = `58,33 %`.
+## 2026-Benchmarks nach Währung & Nisab-Standard
 
-## Übersicht: Zakatpflichtige und befreite Vermögenswerte im DACH-Alltag
+| Beispielprofil (2026-Kurse) | Aktiver Nisab | Feingold-Äquiv. | Nettovermögen | Mondjahr (2,5 %) | Sonnenjahr (2,5775 %) |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **DE Familie (`110 €/g` Gold)** | `9.350,00 €` (Gold 85 g) | 45,00 g (`60 g` 18K) | `27.000,00 €` | **`675,00 €`** | `695,92 €` |
+| **EU Familie (`110 €/g` Gold)** | `9.350,00 €` (Gold 85 g) | 30,00 g (`40 g` 18K) | `25.500,00 €` | **`637,50 €`** | `657,26 €` |
+| **US Familie (`$117`/g Gold)** | `$9,945.00` (Gold 85 g) | 36,67 g (`40 g` 22K) | `$39,290.00` | **`$982.25`** | `$1,012.70` |
+| **UK Hanafi (`£1.07`/g Silber)** | `£655.23` (Silber 612,36 g) | 45,83 g (`50 g` 22K) | `£22,123.67` | **`£553.09`** | `£570.24` |
 
-Da moderne Vermögensstrukturen in Deutschland, Österreich und der Schweiz weit über Bargeld und Münzen hinausreichen, ordnet die folgende Übersicht die wichtigsten Vermögensklassen ein:
+**Ernte-Ushur-Beispiel:** Bei `10.000 €` Brutto-Erntewert fallen bei Regenbewässerung `1.000,00 €` (`10 %`) und bei künstlicher Bewässerung `500,00 €` (`5 %`) an.
 
-| Vermögensart | Zakat-Status | Bewertungsansatz am Stichtag | Wichtiger Praxis-Hinweis |
-| :--- | :--- | :--- | :--- |
-| Bargeld, Giro-, Tages- & Festgeld | Zakatpflichtig | `100 %` des Guthabens | Fremdwährungen (CHF, USD) zum Tageskurs umrechnen |
-| Goldbarren, Münzen & Schmuck | Zakatpflichtig (Schmuck je Schule) | Feingewicht × aktueller Grammpreis | Diamanten, Perlen und Fassungen herausrechnen |
-| Aktien & ETFs (Handel vs. Langfrist) | Zakatpflichtig | `100 %` (Handel) oder ~`25 %` (Langfristanlage) | Langfrist-Näherung bildet zakatpflichtiges Umlaufvermögen ab |
-| Kryptowährungen (Bitcoin, ETH etc.) | Zakatpflichtig | `100 %` des Marktwerts in EUR/CHF | Behandlung analog zu liquidem Handelsvermögen |
-| Geschäftsvermögen (Waren, Forderungen) | Zakatpflichtig | Aktueller Verkaufswert / sichere Forderungen | Maschinen, Firmenfahrzeuge und Büroausstattung bleiben frei |
-| Eigenheim, Privatauto & Hausrat | Zakatfrei (`0 %`) | Keine Erfassung | Bei vermieteten Objekten zählen nur angesparte Netto-Mietüberschüsse |
-| Fällige Schulden & Steuerrückstände | Abzugsfähig | Unmittelbar fälliger Betrag | Bei langfristigen Hypotheken i. d. R. nur aktuell fällige Raten |
+## Praxistipps & Hinweis
 
-## Schritt-für-Schritt-Rechenbeispiel einer Familie in Deutschland
+- **Fremdwährungskonten umrechnen:** Halten Sie Guthaben in EUR, CHF, USD oder GBP, rechnen Sie diese am Stichtag im [Währungsrechner](/de/rechner/waehrungsrechner) zum Tageskurs um.
+- **Hinweis:** Die vorbelegten Edelmetallpreise sind editierbare 2026-Richtwerte; ersetzen Sie diese durch den tagesaktuellen Grammpreis Ihres Edelmetallhändlers und wenden Sie sich bei komplexen Firmenbeteiligungen an einen qualifizierten Gelehrten.
 
-Angenommen, am persönlichen Hawl-Stichtag liegen die beispielhaften Edelmetallkurse bei `80,00 €/g` für Feingold (`24 K`) und `0,95 €/g` für Feinsilber (`999`). Daraus ergeben sich diese Schwellenwerte:
+## Häufig Gestellte Fragen
 
-- **Gold-Nisab**: `85 g × 80,00 €/g = 6.800,00 €`
-- **Silber-Nisab**: `595 g × 0,95 €/g = 565,25 €`
+### Wie hoch ist der Gold- und Silber-Nisab im Jahr 2026?
+Nach klassischem/AAOIFI-Maßstab entspricht der Nisab 85 g Feingold (24K) oder 595 g Feinsilber (999); die hanafitische Tola-Norm nutzt 87,48 g Gold bzw. 612,36 g Silber. Bei 2026er Richtkursen (110 €/g Gold, 1,28 €/g Silber) liegt der klassische Gold-Nisab bei 9.350 € (hanafitisch 9.622,80 €) und der Silber-Nisab bei 761,60 € (hanafitisch 783,82 €).
 
-Ein Haushalt erfasst am Stichtag die folgenden Bestände:
+### Soll ich den Gold-Nisab oder den Silber-Nisab wählen?
+Da Silber historisch stark hinter Gold zurückblieb, liegt der Silber-Nisab (~762 €) deutlich unter dem Gold-Nisab (~9.350 €). Hanafitische Gelehrte und Hilfswerke empfehlen häufig Silber zugunsten Bedürftiger, während viele europäische Gelehrtenräte den Gold-Nisab als realistischeres Wohlstandskriterium heranziehen.
 
-1. **Liquide Rücklagen** (Girokonto, Tagesgeld und Bargeld): `9.400,00 €`
-2. **Goldschmuck** (`40 g` in `18 Karat` / `750er` Gold, nach hanafitischer Praxis einbezogen): Feingewicht `40 g × 0,75 = 30 g` → `30 g × 80,00 € = 2.400,00 €`
-3. **Langfristiger ETF-Sparplan** (`16.000,00 €` aktueller Depotwert, bewertet nach der verbreiteten `25-%`-Näherung für Umlaufvermögen): `16.000,00 € × 0,25 = 4.000,00 €`
-4. **Kryptowährungen** (tagesaktueller Börsenwert): `1.200,00 €`
-5. **Summe zakatpflichtiger Aktiva**: `9.400 + 2.400 + 4.000 + 1.200 = 17.000,00 €`
+### Wie wird die Zakat auf 22K-, 21K-, 18K- oder 14K-Goldschmuck berechnet?
+Entscheidend ist allein der reine Feingoldanteil (24K), ohne Legierung oder Edelsteine. Multiplizieren Sie das Bruttogewicht mit dem Feingehalt (`22K = 91,67 %`, `18K = 75 %`, `14K = 58,33 %`): 60 g 18K-Gold entsprechen exakt 45 g Feingold (4.950 € bei 110 €/g).
 
-Davon zieht der Haushalt seine unmittelbar fälligen Verbindlichkeiten ab:
+### Warum beträgt der Zakat-Satz im Sonnenjahr 2,5775 % statt 2,5 %?
+Der klassische Satz von 1/40 (2,5 %) gilt für das islamische Mondjahr (Hawl, 354,36 Tage). Wer seine Zakat am festen Datum des gregorianischen Sonnenjahrs (365,25 Tage) abrechnet, gleicht die rund 11 zusätzlichen Tage mit exakt 2,5775 % aus.
 
-- Offene Kreditkartenrechnung und fällige Nebenkostennachzahlung: `1.400,00 €`
-- Aktuell fällige Monatsrate der Baufinanzierung: `1.200,00 €`
-- **Summe abzugsfähiger Schulden**: `2.600,00 €`
+### Wie berechne ich die Zakat auf Aktien, ETF-Sparpläne und Kryptowährungen?
+Aktive Trading-Positionen und Kryptowährungen unterliegen zu 100 % dem Marktwert. Bei langfristigen Aktien- und ETF-Sparplänen erlaubt der AAOIFI-Standard eine Besteuerung des zugrunde liegenden zakatpflichtigen Umlaufvermögens — in der Praxis verbreitet als 25-%-Pauschale (effektiv 0,625 %).
 
-**Ergebnis**: Das zakatpflichtige Nettovermögen liegt bei `17.000,00 € − 2.600,00 € = 14.400,00 €` und übersteigt damit sowohl den Silber-Nisab (`565,25 €`) als auch den Gold-Nisab (`6.800,00 €`). Nach dem Mondjahr (`2,5 %`) beträgt die fällige Zakat `14.400,00 € × 0,025 = 360,00 €` (beim Sonnenjahr-Satz von `2,577 %` wären es `371,09 €`).
+### Darf ich meine gesamte 20-Jahres-Baufinanzierung vom Zakat-Vermögen abziehen?
+Nein. Gemäß AAOIFI-Standard Nr. 35 und herrschender Meinung dürfen nur unmittelbar fällige Rechnungen, Steuerschulden und kurzfristig fällige Kreditraten abgezogen werden — nicht die gesamte langfristige Hypothekenrestschuld.
 
-## Typische Fehlerquellen, Empfängerregeln und steuerliche Hinweise
+### Wie hoch ist der Satz bei landwirtschaftlicher Zakat (Ushur)?
+Die Ernte-Zakat (Ushur) wird bei der Ernte getrennt von den 2,5 % berechnet: 10 % bei rein natürlicher Bewässerung (Regen/Quellen), 5 % bei künstlicher Bewässerung (Pumpen/Brunnen) und 7,5 % bei gemischter Bewässerung.
 
-### Brutto- statt Feingewicht bei Schmuck ansetzen
+### Wer sind die acht berechtigten Zakat-Empfänger (Asnaf)?
+Sure At-Tauba (9:60) nennt acht Gruppen: die Armen (Al-Fuqara), die Bedürftigen (Al-Masakin), Zakat-Verwalter, jene deren Herzen gewonnen werden sollen, Befreiung aus Unfreiheit, Verschuldete (Al-Gharimin), auf dem Weg Gottes sowie in Not geratene Reisende (Ibn as-Sabil).
 
-Wer `585er`- oder `750er`-Gold unkorrigiert mit dem Kurs für `24-Karat`-Feingold multipliziert, überschätzt den Metallwert um bis zu `42 %`. Prüfen Sie stets die Punze und ziehen Sie das Gewicht von Edelsteinen oder schweren Verschlüssen ab.
+## Weiterführende Vermögens-, Spar-, Anlage- & Steuerrechner
 
-### Private Altersvorsorge und verliehenes Geld differenziert prüfen
+Strukturieren Sie Ersparnisse, Depots, Fremdwährungen und Haushaltsbudget mit unseren spezialisierten Rechnern:
 
-Gesperrte Rentenansprüche ohne Zugriffsmöglichkeit vor dem Ruhestand (etwa gesetzliche Rentenpunkte oder unkündbare Rürup-Verträge) werden nach verbreiteter Ansicht erst bei Auszahlung zakatpflichtig. Bei kündbaren Vorsorgekonten ziehen viele Gelehrte den aktuellen Rückkaufswert abzüglich etwaiger Steuern und Zulagenrückforderungen heran. Privat verliehenes Geld, dessen Rückzahlung sicher erwartet wird, zählt ebenfalls zum eigenen zakatpflichtigen Bestand; zweifelhafte Forderungen werden erst nach tatsächlichem Zahlungseingang erfasst.
-
-### Wer darf Zakat empfangen – und wie greift das Steuerrecht?
-
-Im Unterschied zur freien Sadaqa legt Sure 9, Vers 60 acht feste Empfängergruppen fest, darunter Arme, Bedürftige, überschuldete Menschen und Reisende in akuter Not. Nicht zulässig ist die Zahlung an direkte Unterhaltsberechtigte wie Ehepartner, Eltern, Großeltern oder eigene Kinder. Auch religiöse Institutionen ohne direkten Bedürftigkeitszweck sollten im Zweifel getrennt über freiwillige Spenden unterstützt werden.
-
-Für Steuerpflichtige in Deutschland, Österreich und der Schweiz lohnt zudem ein Blick auf den Spendenabzug: Entrichten Sie Ihre Zakat über eine staatlich anerkannte gemeinnützige Hilfsorganisation mit offizieller Zuwendungsbestätigung, können Sie den Betrag steuerlich geltend machen (in Deutschland als Sonderausgaben bis zu `20 %` des Gesamtbetrags der Einkünfte nach § 10b EStG, in Österreich über die automatische Spendenmeldung). Direkte Zuwendungen an bedürftige Privatpersonen im In- oder Ausland erfüllen zwar uneingeschränkt die religiöse Pflicht, eröffnen jedoch im Regelfall keinen steuerlichen Spendenabzug.
+- **Vermögen & Sparen:** [Nettovermögen-Rechner](/de/rechner/nettovermoegen-rechner), [Spar-Rechner](/de/rechner/spar-rechner), [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner), [Festgeld-Rechner](/de/rechner/festgeld-rechner), [Budgetrechner](/de/rechner/budgetrechner) und [Währungsrechner](/de/rechner/waehrungsrechner).
+- **Geldanlage & Altersvorsorge:** [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner), [S&P-500-Renditerechner](/de/rechner/sp500-renditerechner), [Zinseszinsrechner](/de/rechner/zinseszinsrechner), [Dividenden-Reinvestitionsrechner](/de/rechner/dividenden-reinvestitionsrechner), [Investmentfonds-Rechner](/de/rechner/investmentfonds-rechner), [Anleihenrechner](/de/rechner/anleihenrechner), [Rentenrechner](/de/rechner/rentenrechner), [401(k)-Rechner](/de/rechner/401k-rechner) und [Roth IRA Rechner](/de/rechner/roth-ira-rechner).
+- **Immobilien, Einkommen, Steuern & Kredite:** [Immobilienrechner](/de/rechner/immobilienrechner), [Mietobjekt-Rechner](/de/rechner/mietobjekt-rechner), [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner), [Gehaltsrechner](/de/rechner/gehaltsrechner), [Inflationsrechner](/de/rechner/inflationsrechner), [Schuldenkonsolidierungsrechner](/de/rechner/schuldenkonsolidierungsrechner) und [Kreditrechner](/de/rechner/kreditrechner).

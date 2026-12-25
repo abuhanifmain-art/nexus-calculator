@@ -4169,46 +4169,53 @@ Lenders use specific criteria to determine the maximum loan they will offer you.
     },
     title: "Zakat Calculator",
     category: "Financial",
-    description: "Calculate your annual Zakat online. Formulate cash, gold, silver, investments, crypto, and business inventory against custom liabilities using standard Nisab thresholds.",
+    description: "Calculate annual Islamic Zakat al-Maal (2.5% lunar / 2.5775% solar) across 14 currencies with Gold & Silver Nisab, 24K–14K gold purity, 25% long-term stock proxy, and Agricultural Ushur.",
     meta: {
-      title: "Zakat Calculator – Calculate Your Zakat Instantly",
-      description: "Free online Islamic Zakat Calculator. Calculate Zakat on your assets (cash, gold, silver, stocks, crypto, business) and subtract liabilities based on Nisab.",
-      keywords: "zakat calculator, islamic zakat calculator, gold nisab, silver nisab, calculate zakat, zakat wealth calculator, alms calculator",
-      lastUpdated: "2026-07-19"
+      title: "Zakat Calculator 2026 — Gold & Silver Nisab",
+      description: "2026 Zakat Calculator: compute 2.5% lunar or 2.5775% solar Zakat on cash, 24K–14K gold jewelry, silver, stocks/ETFs, crypto, business inventory & Ushur + CSV.",
+      keywords: "zakat calculator 2026, gold nisab 85g 87.48g, silver nisab 595g 612.36g, zakat on gold jewelry 22k 18k, zakat on stocks 401k, ushur calculator",
+      lastUpdated: "2026-12-25"
     },
     translations: {
       es: {
         title: "Calculadora de Zakat",
-        description: "Calcule su Zakat anual en línea sobre efectivo, oro, plata, inversiones, criptomonedas e inventario comercial utilizando los umbrales de Nisab.",
+        description: "Calcula el Zakat anual (2,5 % lunar o 2,5775 % solar) en 14 divisas con Nisab en oro y plata, pureza de oro 24K–14K, inversiones, criptomonedas, Ushur agrícola y CSV.",
         meta: {
-          title: "Calculadora de Zakat – Calcule su Zakat Anual al Instante",
-          description: "Calculadora gratuita de Zakat islámico en línea. Calcule el Zakat sobre sus activos (efectivo, oro, plata, acciones, criptomonedas) y reste pasivos según el Nisab.",
-          keywords: "calculadora de zakat, calcular zakat, zakat islamico, nisab oro, nisab plata, calculadora azaque",
-          lastUpdated: "2026-07-19"
+          title: "Calculadora de Zakat 2026 — Nisab Oro y Plata",
+          description: "Calculadora de Zakat 2026: calcula el 2,5 % sobre ahorros, oro 24K–14K, plata, acciones, ETFs, criptomonedas y negocios descontando deudas exigibles + CSV.",
+          keywords: "calculadora de zakat 2026, nisab oro 85g, nisab plata 595g, calcular azaque, zakat joyas 18k 22k, zakat acciones etf",
+          lastUpdated: "2026-12-25"
         }
       },
       fr: {
         title: "Calculateur de Zakat",
-        description: "Calculez votre Zakat annuelle en ligne sur les espèces, l'or, l'argent, les investissements et les actifs commerciaux selon le seuil du Nisab.",
+        description: "Calculez votre Zakat al-Maal (2,5 % lunaire ou 2,5775 % solaire) dans 14 devises avec Nisab or/argent, pureté 24K–14K, épargne, actions, crypto, Ushur et export CSV.",
         meta: {
-          title: "Calculateur de Zakat – Calculez Votre Zakat Annuelle en Ligne",
-          description: "Calculateur de Zakat islamique gratuit en ligne. Calculez la Zakat sur votre patrimoine (espèces, or, argent, actions, crypto) et déduisez vos dettes selon le Nisab.",
-          keywords: "calculateur de zakat, calculer zakat, zakat islamique, nisab or, nisab argent, zakat al maal",
-          lastUpdated: "2026-07-19"
+          title: "Calculateur Zakat 2026 — Nisab Or, Argent & 2,5%",
+          description: "Calculateur de Zakat al-Maal 2026 : seuil du Nisab or (85g) et argent (595g), bijoux or 18K/22K, épargne, actions/ETF, dettes exigibles, Ushur et export CSV.",
+          keywords: "calculateur zakat 2026, zakat al maal calcul, seuil nisab or argent 2026, zakat bijoux 18 carats, zakat epargne actions",
+          lastUpdated: "2026-12-25"
         }
       },
       de: {
         title: "Zakat-Rechner",
-        description: "Berechnen Sie Ihre jährliche Zakat online für Bargeld, Gold, Silber, Investitionen und Geschäftsvermögen anhand der Nisab-Schwellenwerte.",
+        description: "Berechnen Sie Ihre jährliche Zakat (2,5 % Mondjahr / 2,5775 % Sonnenjahr) in 14 Währungen mit Gold- & Silber-Nisab, 24K–14K Feingold, ETF-Quote, Ushur und CSV-Export.",
         meta: {
-          title: "Zakat-Rechner – Berechnen Sie Ihre Jährliche Zakat Online",
-          description: "Kostenloser islamischer Online-Zakat-Rechner. Berechnen Sie die Zakat auf Ihr Vermögen (Bargeld, Gold, Silber, Aktien, Krypto) abzüglich Verbindlichkeiten nach Nisab.",
-          keywords: "zakat rechner, zakat berechnen, islamischer zakat rechner, gold nisab, silber nisab",
-          lastUpdated: "2026-07-19"
+          title: "Zakat-Rechner 2026 — Gold/Silber Nisab & 2,5 %",
+          description: "Zakat-Rechner 2026: 2,5 % auf Ersparnisse, 24K–14K Goldschmuck, Silber, Aktien/ETFs (25-%-Quote), Krypto und Geschäftsvermögen abzüglich fälliger Schulden.",
+          keywords: "zakat rechner 2026, nisab gold silber 2026, zakat berechnen 2 5 prozent, zakat goldschmuck 18k 22k, zakat aktien etf sparplan",
+          lastUpdated: "2026-12-25"
         }
       }
     },
-    fields: [],
+    fields: [
+      { id: "cashAndBank", label: "Cash & Bank Savings", type: "currency", defaultValue: 18500, min: 0 },
+      { id: "gold22k", label: "Gold Weight (22K Grams)", type: "number", defaultValue: 40, min: 0 },
+      { id: "activeStocksAndCrypto", label: "Active Stocks & Crypto", type: "currency", defaultValue: 8000, min: 0 },
+      { id: "longTermInvestments", label: "Long-Term ETFs / Retirement", type: "currency", defaultValue: 40000, min: 0 },
+      { id: "immediateDebtsAndBills", label: "Immediate Deductible Debts", type: "currency", defaultValue: 2000, min: 0 },
+      { id: "goldPricePerGram", label: "Gold Spot Price per Gram", type: "currency", defaultValue: 117, min: 1 }
+    ],
     logicModule: "financial"
   },
   {

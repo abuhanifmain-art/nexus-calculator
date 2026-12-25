@@ -1,1098 +1,1102 @@
 "use client";
 
-import React, { useState, useMemo, useEffect } from "react";
-import { 
-  DollarSign, Calculator, Percent, Sparkles, Scale, BookOpen, AlertTriangle, CheckCircle, 
-  HelpCircle, Trash2, Plus, Info, Download, Printer, Copy, Share2, Coins, ArrowRight, BarChart3, PieChart as PieChartIcon
+import React, { useState, useMemo, useEffect, useCallback } from "react";
+import { useTranslations, useLocale } from "next-intl";
+import {
+  Coins,
+  Gem,
+  Wheat,
+  Share2,
+  Check,
+  RotateCcw,
+  Download,
+  Sparkles,
+  BarChart3,
+  CheckCircle2,
+  Info,
+  Scale,
 } from "lucide-react";
-import { ResponsiveContainer, PieChart, Pie, Cell, Tooltip, Legend, BarChart, Bar, XAxis, YAxis, CartesianGrid } from "recharts";
+import type { CalculatorDef } from "@/lib/types";
+import {
+  ZAKAT_CURRENCIES,
+  ZAKAT_PRESETS,
+  calculateZakat,
+  generateZakatCsv,
+  type ZakatMode,
+  type ZakatCurrencyCode,
+  type NisabMetal,
+  type NisabWeightStandard,
+  type CalendarRateType,
+  type IrrigationType,
+  type ZakatPreset,
+} from "@/lib/utils/zakatEngine";
 
-// Currencies definition
-const CURRENCIES = [
-  { code: "USD", symbol: "$" },
-  { code: "EUR", symbol: "€" },
-  { code: "GBP", symbol: "£" },
-  { code: "CAD", symbol: "CA$" },
-  { code: "AUD", symbol: "A$" },
-  { code: "SAR", symbol: "SR" },
-  { code: "AED", symbol: "AED" },
-  { code: "QAR", symbol: "QR" },
-  { code: "KWD", symbol: "KD" },
-  { code: "INR", symbol: "₹" },
-  { code: "PKR", symbol: "Rs" },
-  { code: "BDT", symbol: "৳" },
-  { code: "MYR", symbol: "RM" },
-  { code: "IDR", symbol: "Rp" }
-];
+interface ZakatCalculatorViewProps {
+  calcDef?: CalculatorDef;
+}
 
-// Default gram prices for gold/silver (approximate global starting points)
-const DEFAULT_GOLD_PRICE = 75.0; // USD per gram
-const DEFAULT_SILVER_PRICE = 0.95; // USD per gram
+function toNum(v: string, fallback = 0): number {
+  const n = parseFloat(v.replace(",", "."));
+  return Number.isFinite(n) ? n : fallback;
+}
 
-export function ZakatCalculatorView() {
-  const [isClient, setIsClient] = useState(false);
-  const [currencyCode, setCurrencyCode] = useState("USD");
+export function ZakatCalculatorView({ calcDef: _calcDef }: ZakatCalculatorViewProps) {
+  const t = useTranslations("ZakatCalculator");
+  const locale = useLocale();
 
-  // Input States: Cash & Savings
-  const [cashOnHand, setCashOnHand] = useState<number>(0);
-  const [bankSavings, setBankSavings] = useState<number>(0);
-  const [accountsReceivable, setAccountsReceivable] = useState<number>(0);
+  const initialPreset = useMemo<ZakatPreset>(() => {
+    const l = locale.toLowerCase();
+    if (l.startsWith("de")) return ZAKAT_PRESETS[1];
+    if (l.startsWith("fr") || l.startsWith("es")) return ZAKAT_PRESETS[2];
+    return ZAKAT_PRESETS[0];
+  }, [locale]);
 
-  // Input States: Precious Metals & Nisab settings
-  const [nisabType, setNisabType] = useState<"gold" | "silver">("gold");
-  const [goldPrice, setGoldPrice] = useState<number>(DEFAULT_GOLD_PRICE);
-  const [silverPrice, setSilverPrice] = useState<number>(DEFAULT_SILVER_PRICE);
-  const [goldWeight, setGoldWeight] = useState<number>(0);
-  const [silverWeight, setSilverWeight] = useState<number>(0);
+  const [mode, setMode] = useState<ZakatMode>("wealth");
+  const [currency, setCurrency] = useState<ZakatCurrencyCode>(initialPreset.input.currency);
+  const [nisabMetal, setNisabMetal] = useState<NisabMetal>(initialPreset.input.nisabMetal);
+  const [nisabWeightStandard, setNisabWeightStandard] = useState<NisabWeightStandard>(
+    initialPreset.input.nisabWeightStandard
+  );
+  const [calendarRateType, setCalendarRateType] = useState<CalendarRateType>(
+    initialPreset.input.calendarRateType
+  );
+  const [goldPricePerGram, setGoldPricePerGram] = useState(
+    String(initialPreset.input.goldPricePerGram)
+  );
+  const [silverPricePerGram, setSilverPricePerGram] = useState(
+    String(initialPreset.input.silverPricePerGram)
+  );
 
-  // Input States: Investments & Crypto
-  const [stocksMutualFunds, setStocksMutualFunds] = useState<number>(0);
-  const [cryptoAssets, setCryptoAssets] = useState<number>(0);
-  const [rentalIncome, setRentalIncome] = useState<number>(0);
+  // Wealth inputs
+  const [cashAndBank, setCashAndBank] = useState(String(initialPreset.input.cashAndBank));
+  const [receivables, setReceivables] = useState(String(initialPreset.input.receivables));
+  const [gold24k, setGold24k] = useState(String(initialPreset.input.gold.k24));
+  const [gold22k, setGold22k] = useState(String(initialPreset.input.gold.k22));
+  const [gold21k, setGold21k] = useState(String(initialPreset.input.gold.k21));
+  const [gold18k, setGold18k] = useState(String(initialPreset.input.gold.k18));
+  const [gold14k, setGold14k] = useState(String(initialPreset.input.gold.k14));
+  const [silverGrams, setSilverGrams] = useState(String(initialPreset.input.silverGrams));
+  const [includePersonalJewelry, setIncludePersonalJewelry] = useState<boolean>(
+    initialPreset.input.includePersonalJewelry
+  );
 
-  // Input States: Business Assets
-  const [businessCash, setBusinessCash] = useState<number>(0);
-  const [businessInventory, setBusinessInventory] = useState<number>(0);
-  
-  // Advanced Options: Agricultural & Livestock
-  const [showAdvanced, setShowAdvanced] = useState<boolean>(false);
-  const [agriAssets, setAgriAssets] = useState<number>(0);
-  const [livestockAssets, setLivestockAssets] = useState<number>(0);
+  const [activeStocksAndCrypto, setActiveStocksAndCrypto] = useState(
+    String(initialPreset.input.activeStocksAndCrypto)
+  );
+  const [longTermInvestments, setLongTermInvestments] = useState(
+    String(initialPreset.input.longTermInvestments)
+  );
+  const [longTermZakatablePct, setLongTermZakatablePct] = useState(
+    String(initialPreset.input.longTermZakatablePct)
+  );
+  const [rentalSavings, setRentalSavings] = useState(String(initialPreset.input.rentalSavings));
+  const [businessCashAndInventory, setBusinessCashAndInventory] = useState(
+    String(initialPreset.input.businessCashAndInventory)
+  );
+  const [immediateDebtsAndBills, setImmediateDebtsAndBills] = useState(
+    String(initialPreset.input.immediateDebtsAndBills)
+  );
+  const [taxesAndDueInstallments, setTaxesAndDueInstallments] = useState(
+    String(initialPreset.input.taxesAndDueInstallments)
+  );
 
-  // Custom Assets
-  const [customAssets, setCustomAssets] = useState<{ id: string; name: string; value: number }[]>([]);
-  const [newAssetName, setNewAssetName] = useState("");
-  const [newAssetValue, setNewAssetValue] = useState<number>(0);
-
-  // Input States: Liabilities
-  const [debtsOutstanding, setDebtsOutstanding] = useState<number>(0);
-  const [billsUnpaid, setBillsUnpaid] = useState<number>(0);
-  const [businessLoans, setBusinessLoans] = useState<number>(0);
-  const [taxesDue, setTaxesDue] = useState<number>(0);
-  
-  // Custom Liabilities
-  const [customLiabilities, setCustomLiabilities] = useState<{ id: string; name: string; value: number }[]>([]);
-  const [newLiabName, setNewLiabName] = useState("");
-  const [newLiabValue, setNewLiabValue] = useState<number>(0);
-
-  // UI state
-  const [activeTab, setActiveTab] = useState<"summary" | "breakdown" | "charts" | "explanation">("summary");
+  // Mode 3: Agricultural Ushur
+  const [harvestValue, setHarvestValue] = useState(String(initialPreset.input.harvestValue));
+  const [irrigationType, setIrrigationType] = useState<IrrigationType>(
+    initialPreset.input.irrigationType
+  );
   const [copied, setCopied] = useState(false);
-  const [notification, setNotification] = useState<{ type: "success" | "error"; message: string } | null>(null);
 
+  // URL hydration once on mount
   useEffect(() => {
-    setIsClient(true);
-    // Parse URL params
-    if (typeof window !== "undefined") {
-      const params = new URLSearchParams(window.location.search);
-      if (params.get("curr")) setCurrencyCode(params.get("curr") || "USD");
-      if (params.get("cash")) setCashOnHand(Number(params.get("cash")));
-      if (params.get("savings")) setBankSavings(Number(params.get("savings")));
-      if (params.get("gw")) setGoldWeight(Number(params.get("gw")));
-      if (params.get("sw")) setSilverWeight(Number(params.get("sw")));
-      if (params.get("stocks")) setStocksMutualFunds(Number(params.get("stocks")));
-      if (params.get("crypto")) setCryptoAssets(Number(params.get("crypto")));
-      if (params.get("gp")) setGoldPrice(Number(params.get("gp")));
-      if (params.get("sp")) setSilverPrice(Number(params.get("sp")));
-      if (params.get("nisab")) setNisabType(params.get("nisab") === "silver" ? "silver" : "gold");
+    if (typeof window === "undefined") return;
+    const p = new URLSearchParams(window.location.search);
+    const m = p.get("m");
+    if (m === "wealth" || m === "jewelry" || m === "ushur") setMode(m);
+    const cur = p.get("cur") as ZakatCurrencyCode | null;
+    if (cur && cur in ZAKAT_CURRENCIES) {
+      setCurrency(cur);
+      setGoldPricePerGram(String(ZAKAT_CURRENCIES[cur].defaultGoldPerGram));
+      setSilverPricePerGram(String(ZAKAT_CURRENCIES[cur].defaultSilverPerGram));
     }
+    if (p.get("gp") !== null) setGoldPricePerGram(p.get("gp")!);
+    if (p.get("sp") !== null) setSilverPricePerGram(p.get("sp")!);
+    const nm = p.get("nm");
+    if (nm === "gold" || nm === "silver") setNisabMetal(nm);
+    const nw = p.get("nw");
+    if (nw === "classical" || nw === "hanafi") setNisabWeightStandard(nw);
+    const cal = p.get("cal");
+    if (cal === "lunar" || cal === "solar") setCalendarRateType(cal);
+    if (p.get("cash") !== null) setCashAndBank(p.get("cash")!);
+    if (p.get("g22") !== null) setGold22k(p.get("g22")!);
+    if (p.get("g18") !== null) setGold18k(p.get("g18")!);
+    if (p.get("stk") !== null) setActiveStocksAndCrypto(p.get("stk")!);
+    if (p.get("lt") !== null) setLongTermInvestments(p.get("lt")!);
+    if (p.get("deb") !== null) setImmediateDebtsAndBills(p.get("deb")!);
   }, []);
 
-  const currentCurrency = useMemo(() => {
-    return CURRENCIES.find(c => c.code === currencyCode) || CURRENCIES[0];
-  }, [currencyCode]);
+  const handleCurrencyChange = useCallback((nextCur: ZakatCurrencyCode) => {
+    setCurrency(nextCur);
+    setGoldPricePerGram(String(ZAKAT_CURRENCIES[nextCur].defaultGoldPerGram));
+    setSilverPricePerGram(String(ZAKAT_CURRENCIES[nextCur].defaultSilverPerGram));
+  }, []);
 
-  const formatMoney = (val: number) => {
-    return `${currentCurrency.symbol}${val.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
-  };
+  const fmtCurrency = useCallback(
+    (val: number, decimals = 2) => {
+      const cfg = ZAKAT_CURRENCIES[currency];
+      try {
+        return new Intl.NumberFormat(locale, {
+          style: "currency",
+          currency: cfg.code,
+          minimumFractionDigits: decimals,
+          maximumFractionDigits: decimals,
+        }).format(val);
+      } catch {
+        return `${cfg.symbol}${val.toFixed(decimals)}`;
+      }
+    },
+    [currency, locale]
+  );
 
-  const triggerNotification = (type: "success" | "error", message: string) => {
-    setNotification({ type, message });
-    setTimeout(() => setNotification(null), 3000);
-  };
+  const applyPreset = useCallback((preset: ZakatPreset) => {
+    const inp = preset.input;
+    setCurrency(inp.currency);
+    setNisabMetal(inp.nisabMetal);
+    setNisabWeightStandard(inp.nisabWeightStandard);
+    setCalendarRateType(inp.calendarRateType);
+    setGoldPricePerGram(String(inp.goldPricePerGram));
+    setSilverPricePerGram(String(inp.silverPricePerGram));
+    setCashAndBank(String(inp.cashAndBank));
+    setReceivables(String(inp.receivables));
+    setGold24k(String(inp.gold.k24));
+    setGold22k(String(inp.gold.k22));
+    setGold21k(String(inp.gold.k21));
+    setGold18k(String(inp.gold.k18));
+    setGold14k(String(inp.gold.k14));
+    setSilverGrams(String(inp.silverGrams));
+    setIncludePersonalJewelry(inp.includePersonalJewelry);
+    setActiveStocksAndCrypto(String(inp.activeStocksAndCrypto));
+    setLongTermInvestments(String(inp.longTermInvestments));
+    setLongTermZakatablePct(String(inp.longTermZakatablePct));
+    setRentalSavings(String(inp.rentalSavings));
+    setBusinessCashAndInventory(String(inp.businessCashAndInventory));
+    setImmediateDebtsAndBills(String(inp.immediateDebtsAndBills));
+    setTaxesAndDueInstallments(String(inp.taxesAndDueInstallments));
+    setHarvestValue(String(inp.harvestValue));
+    setIrrigationType(inp.irrigationType);
+  }, []);
 
-  // Add custom asset handler
-  const handleAddCustomAsset = () => {
-    if (!newAssetName.trim()) return;
-    const newAsset = {
-      id: `${Date.now()}-${Math.random()}`,
-      name: newAssetName.trim(),
-      value: Math.max(0, newAssetValue)
-    };
-    setCustomAssets(prev => [...prev, newAsset]);
-    setNewAssetName("");
-    setNewAssetValue(0);
-    triggerNotification("success", "Custom asset added successfully.");
-  };
+  const handleReset = useCallback(() => {
+    applyPreset(initialPreset);
+  }, [applyPreset, initialPreset]);
 
-  const handleRemoveCustomAsset = (id: string) => {
-    setCustomAssets(prev => prev.filter(a => a.id !== id));
-  };
+  const zakatInput = useMemo(
+    () => ({
+      currency,
+      nisabMetal,
+      nisabWeightStandard,
+      calendarRateType,
+      goldPricePerGram: Math.max(0.01, toNum(goldPricePerGram, ZAKAT_CURRENCIES[currency].defaultGoldPerGram)),
+      silverPricePerGram: Math.max(0.01, toNum(silverPricePerGram, ZAKAT_CURRENCIES[currency].defaultSilverPerGram)),
+      cashAndBank: Math.max(0, toNum(cashAndBank, 0)),
+      receivables: Math.max(0, toNum(receivables, 0)),
+      gold: {
+        k24: Math.max(0, toNum(gold24k, 0)),
+        k22: Math.max(0, toNum(gold22k, 0)),
+        k21: Math.max(0, toNum(gold21k, 0)),
+        k18: Math.max(0, toNum(gold18k, 0)),
+        k14: Math.max(0, toNum(gold14k, 0)),
+      },
+      silverGrams: Math.max(0, toNum(silverGrams, 0)),
+      includePersonalJewelry,
+      activeStocksAndCrypto: Math.max(0, toNum(activeStocksAndCrypto, 0)),
+      longTermInvestments: Math.max(0, toNum(longTermInvestments, 0)),
+      longTermZakatablePct: Math.max(0, Math.min(100, toNum(longTermZakatablePct, 25))),
+      rentalSavings: Math.max(0, toNum(rentalSavings, 0)),
+      businessCashAndInventory: Math.max(0, toNum(businessCashAndInventory, 0)),
+      immediateDebtsAndBills: Math.max(0, toNum(immediateDebtsAndBills, 0)),
+      taxesAndDueInstallments: Math.max(0, toNum(taxesAndDueInstallments, 0)),
+      harvestValue: Math.max(0, toNum(harvestValue, 0)),
+      irrigationType,
+    }),
+    [
+      currency,
+      nisabMetal,
+      nisabWeightStandard,
+      calendarRateType,
+      goldPricePerGram,
+      silverPricePerGram,
+      cashAndBank,
+      receivables,
+      gold24k,
+      gold22k,
+      gold21k,
+      gold18k,
+      gold14k,
+      silverGrams,
+      includePersonalJewelry,
+      activeStocksAndCrypto,
+      longTermInvestments,
+      longTermZakatablePct,
+      rentalSavings,
+      businessCashAndInventory,
+      immediateDebtsAndBills,
+      taxesAndDueInstallments,
+      harvestValue,
+      irrigationType,
+    ]
+  );
 
-  // Add custom liability handler
-  const handleAddCustomLiability = () => {
-    if (!newLiabName.trim()) return;
-    const newLiab = {
-      id: `${Date.now()}-${Math.random()}`,
-      name: newLiabName.trim(),
-      value: Math.max(0, newLiabValue)
-    };
-    setCustomLiabilities(prev => [...prev, newLiab]);
-    setNewLiabName("");
-    setNewLiabValue(0);
-    triggerNotification("success", "Custom liability added successfully.");
-  };
+  const result = useMemo(() => calculateZakat(zakatInput), [zakatInput]);
 
-  const handleRemoveCustomLiability = (id: string) => {
-    setCustomLiabilities(prev => prev.filter(l => l.id !== id));
-  };
-
-  // ─── ZAKAT CALCULATIONS ───
-  const results = useMemo(() => {
-    const goldValueCalculated = goldWeight * goldPrice;
-    const silverValueCalculated = silverWeight * silverPrice;
-    
-    // Sum of standard assets
-    const cashTotal = cashOnHand + bankSavings + accountsReceivable;
-    const metalsTotal = goldValueCalculated + silverValueCalculated;
-    const investTotal = stocksMutualFunds + cryptoAssets + rentalIncome;
-    const businessTotal = businessCash + businessInventory;
-    const advancedTotal = agriAssets + livestockAssets;
-    const customAssetsTotal = customAssets.reduce((sum, item) => sum + item.value, 0);
-
-    const totalAssets = cashTotal + metalsTotal + investTotal + businessTotal + advancedTotal + customAssetsTotal;
-
-    // Sum of liabilities
-    const standardLiabTotal = debtsOutstanding + billsUnpaid + businessLoans + taxesDue;
-    const customLiabTotal = customLiabilities.reduce((sum, item) => sum + item.value, 0);
-    const totalLiabilities = standardLiabTotal + customLiabTotal;
-
-    // Net Zakatable wealth (Assets - Liabilities)
-    const netWealth = Math.max(0, totalAssets - totalLiabilities);
-
-    // Nisab thresholds (Standard gold Nisab is 85g, silver Nisab is 595g)
-    const goldNisabThreshold = 85 * goldPrice;
-    const silverNisabThreshold = 595 * silverPrice;
-    const chosenNisabThreshold = nisabType === "gold" ? goldNisabThreshold : silverNisabThreshold;
-
-    const meetsNisab = netWealth >= chosenNisabThreshold;
-    const zakatDue = meetsNisab ? netWealth * 0.025 : 0; // 2.5% rate
-
-    return {
-      goldValue: goldValueCalculated,
-      silverValue: silverValueCalculated,
-      cashTotal,
-      metalsTotal,
-      investTotal,
-      businessTotal,
-      advancedTotal,
-      customAssetsTotal,
-      totalAssets,
-      totalLiabilities,
-      netWealth,
-      goldNisabThreshold,
-      silverNisabThreshold,
-      chosenNisabThreshold,
-      meetsNisab,
-      zakatDue
-    };
+  const handleShare = useCallback(async () => {
+    if (typeof window === "undefined") return;
+    const p = new URLSearchParams();
+    p.set("m", mode);
+    p.set("cur", currency);
+    p.set("nm", nisabMetal);
+    p.set("nw", nisabWeightStandard);
+    p.set("cal", calendarRateType);
+    p.set("gp", goldPricePerGram);
+    p.set("sp", silverPricePerGram);
+    p.set("cash", cashAndBank);
+    if (toNum(gold22k, 0) > 0) p.set("g22", gold22k);
+    if (toNum(gold18k, 0) > 0) p.set("g18", gold18k);
+    if (toNum(activeStocksAndCrypto, 0) > 0) p.set("stk", activeStocksAndCrypto);
+    if (toNum(longTermInvestments, 0) > 0) p.set("lt", longTermInvestments);
+    if (toNum(immediateDebtsAndBills, 0) > 0) p.set("deb", immediateDebtsAndBills);
+    const url = `${window.location.origin}${window.location.pathname}?${p.toString()}`;
+    try {
+      await navigator.clipboard.writeText(url);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      window.history.replaceState(null, "", `?${p.toString()}`);
+    }
   }, [
-    cashOnHand, bankSavings, accountsReceivable,
-    goldWeight, goldPrice, silverWeight, silverPrice,
-    stocksMutualFunds, cryptoAssets, rentalIncome,
-    businessCash, businessInventory,
-    agriAssets, livestockAssets, customAssets,
-    debtsOutstanding, billsUnpaid, businessLoans, taxesDue, customLiabilities,
-    nisabType
+    mode,
+    currency,
+    nisabMetal,
+    nisabWeightStandard,
+    calendarRateType,
+    goldPricePerGram,
+    silverPricePerGram,
+    cashAndBank,
+    gold22k,
+    gold18k,
+    activeStocksAndCrypto,
+    longTermInvestments,
+    immediateDebtsAndBills,
   ]);
 
-  // Chart data formatting
-  const pieData = useMemo(() => {
-    return [
-      { name: "Cash & Savings", value: results.cashTotal, color: "#10b981" },
-      { name: "Gold & Silver", value: results.metalsTotal, color: "#f59e0b" },
-      { name: "Investments", value: results.investTotal, color: "#3b82f6" },
-      { name: "Business Cash/Inventory", value: results.businessTotal, color: "#8b5cf6" },
-      { name: "Advanced Assets", value: results.advancedTotal, color: "#ec4899" },
-      { name: "Custom Assets", value: results.customAssetsTotal, color: "#06b6d4" }
-    ].filter(item => item.value > 0);
-  }, [results]);
-
-  const barData = useMemo(() => {
-    return [
-      { name: "Comparison", Assets: results.totalAssets, Liabilities: results.totalLiabilities }
-    ];
-  }, [results]);
-
-  // Copy shareable link
-  const handleCopyLink = () => {
-    if (typeof window !== "undefined") {
-      const shareUrl = `${window.location.origin}${window.location.pathname}?curr=${currencyCode}&cash=${cashOnHand}&savings=${bankSavings}&gw=${goldWeight}&sw=${silverWeight}&stocks=${stocksMutualFunds}&crypto=${cryptoAssets}&gp=${goldPrice}&sp=${silverPrice}&nisab=${nisabType}`;
-      navigator.clipboard.writeText(shareUrl).then(() => {
-        setCopied(true);
-        triggerNotification("success", "Shareable scenario URL copied to clipboard.");
-        setTimeout(() => setCopied(false), 2000);
-      });
-    }
-  };
-
-  // Copy summary results
-  const handleCopyResults = () => {
-    const text = `Zakat Calculation Summary (${currencyCode})
------------------------------------------
-Total Assets: ${formatMoney(results.totalAssets)}
-Total Liabilities: ${formatMoney(results.totalLiabilities)}
-Net Zakatable Wealth: ${formatMoney(results.netWealth)}
-Nisab Target (${nisabType.toUpperCase()}): ${formatMoney(results.chosenNisabThreshold)}
-Nisab Status: ${results.meetsNisab ? "MET" : "NOT MET"}
-Zakat Due (2.5%): ${formatMoney(results.zakatDue)}`;
-    
-    navigator.clipboard.writeText(text).then(() => {
-      triggerNotification("success", "Calculation summary text copied to clipboard.");
+  const handleExportCsv = useCallback(() => {
+    const csv = generateZakatCsv(zakatInput, result, {
+      category: t("csvCategory"),
+      amount: t("csvAmount"),
+      cash: t("barCash"),
+      metals: t("barMetals"),
+      investments: t("barInvestments"),
+      business: t("barBusiness"),
+      grossAssets: t("grossAssetsLabel"),
+      liabilities: t("liabilitiesLabel"),
+      netWealth: t("netWealthLabel"),
+      nisabThreshold: t("nisabThresholdLabel"),
+      wealthZakat: t("wealthZakatLabel"),
+      ushur: t("ushurDueLabel"),
+      totalZakat: t("grandTotalZakatLabel"),
     });
-  };
+    const blob = new Blob(["\uFEFF" + csv], { type: "text/csv;charset=utf-8;" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `zakat-report-${currency.toLowerCase()}-2026.csv`;
+    a.click();
+    URL.revokeObjectURL(url);
+  }, [zakatInput, result, currency, t]);
 
-  // Print results
-  const handlePrint = () => {
-    window.print();
-  };
+  // SVG Chart 1: Asset Composition Stacked Bar
+  const allocationBar = useMemo(() => {
+    const total = Math.max(1, result.grossZakatableAssets);
+    return {
+      cashPct: (result.cashTotal / total) * 100,
+      metalsPct: (result.metalsZakatableValue / total) * 100,
+      invPct: (result.investmentsTotal / total) * 100,
+      bizPct: (result.businessTotal / total) * 100,
+    };
+  }, [result]);
 
-  // CSV Export
-  const handleExportCSV = () => {
-    const rows = [
-      ["Zakat Calculation Report", ""],
-      ["Date", new Date().toLocaleDateString()],
-      ["Currency", currencyCode],
-      ["", ""],
-      ["ASSET BREAKDOWN", "Value"],
-      ["Cash and Bank Savings", results.cashTotal],
-      ["Gold & Silver metals value", results.metalsTotal],
-      ["Investments (Stocks/Crypto)", results.investTotal],
-      ["Business Assets & Inventory", results.businessTotal],
-      ["Advanced/Custom Assets", results.advancedTotal + results.customAssetsTotal],
-      ["TOTAL ASSETS", results.totalAssets],
-      ["", ""],
-      ["LIABILITIES BREAKDOWN", "Value"],
-      ["Total Liabilities Deductible", results.totalLiabilities],
-      ["", ""],
-      ["SUMMARY STATS", "Value"],
-      ["Net Zakatable Wealth", results.netWealth],
-      ["Chosen Nisab Threshold", results.chosenNisabThreshold],
-      ["Nisab Status", results.meetsNisab ? "Eligible" : "Exempt"],
-      ["ZAKAT PAYABLE (2.5%)", results.zakatDue]
-    ];
+  // SVG Chart 2: Gross Assets vs Liabilities vs Net Wealth & Nisab Threshold Marker
+  const nisabGauge = useMemo(() => {
+    const maxVal = Math.max(1, result.grossZakatableAssets, result.activeNisabThreshold * 1.15);
+    return {
+      grossW: (result.grossZakatableAssets / maxVal) * 440,
+      liabW: (result.totalDeductibleLiabilities / maxVal) * 440,
+      netW: (result.netZakatableWealth / maxVal) * 440,
+      nisabX: 140 + (result.activeNisabThreshold / maxVal) * 440,
+    };
+  }, [result]);
 
-    const csvContent = "data:text/csv;charset=utf-8," 
-      + rows.map(e => e.map(val => `"${val}"`).join(",")).join("\n");
-    
-    const encodedUri = encodeURI(csvContent);
-    const link = document.createElement("a");
-    link.setAttribute("href", encodedUri);
-    link.setAttribute("download", `Zakat_Breakdown_${currencyCode}.csv`);
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-    triggerNotification("success", "CSV file downloaded successfully.");
-  };
+  const asnafPlan = useMemo(
+    () => [
+      { key: "asnafFuqara", pct: 40 },
+      { key: "asnafMasakin", pct: 30 },
+      { key: "asnafGharimin", pct: 15 },
+      { key: "asnafSabil", pct: 10 },
+      { key: "asnafOther", pct: 5 },
+    ],
+    []
+  );
+
+  const sym = ZAKAT_CURRENCIES[currency].symbol.trim();
 
   return (
-    <div className="w-full">
-      {/* Notifications banner */}
-      {notification && (
-        <div className={`fixed top-4 right-4 z-50 flex items-center gap-2 px-4 py-3 rounded-xl shadow-lg border text-sm transition-all duration-300 animate-slide-in ${
-          notification.type === "success" 
-            ? "bg-green-50 border-green-200 text-green-800 dark:bg-green-950 dark:border-green-800 dark:text-green-200" 
-            : "bg-red-50 border-red-200 text-red-800 dark:bg-red-950 dark:border-red-800 dark:text-red-200"
-        }`}>
-          {notification.type === "success" ? <CheckCircle size={18} /> : <AlertTriangle size={18} />}
-          <span>{notification.message}</span>
-        </div>
-      )}
-
-      {/* Main Grid Layout */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-        {/* Left Side: Parameters Panel */}
-        <div className="lg:col-span-7 space-y-6">
-          <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-200 dark:border-slate-800">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 pb-6 border-b border-slate-100 dark:border-slate-800">
-              <div>
-                <h2 className="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                  <Coins className="text-[#518231]" />
-                  Zakat Asset Calculator
-                </h2>
-                <p className="text-sm text-slate-500 mt-1">Configure your personal and business wealth below</p>
-              </div>
-              <div className="flex items-center gap-2">
-                <label className="text-sm font-semibold text-slate-700 dark:text-slate-300 shrink-0">Currency:</label>
-                <select
-                  value={currencyCode}
-                  onChange={(e) => setCurrencyCode(e.target.value)}
-                  className="bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white rounded-xl px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#518231]"
-                >
-                  {CURRENCIES.map(c => (
-                    <option key={c.code} value={c.code}>{c.code} ({c.symbol})</option>
-                  ))}
-                </select>
-              </div>
-            </div>
-
-            {/* Input Accordions */}
-            <div className="space-y-6">
-              
-              {/* Cash & Bank Savings */}
-              <div className="space-y-4">
-                <h3 className="text-sm font-bold text-slate-400 uppercase tracking-wider">1. Cash & Bank Savings</h3>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <div className="space-y-2">
-                    <label className="text-sm font-semibold text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
-                      Cash on Hand
-                      <InfoTooltip text="Cash kept at home, in pockets, or in temporary wallets." />
-                    </label>
-                    <div className="relative rounded-xl shadow-sm">
-                      <div className="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400 font-semibold">{currentCurrency.symbol}</div>
-                      <input
-                        type="number"
-                        min="0"
-                        value={cashOnHand || ""}
-                        onChange={(e) => setCashOnHand(Math.max(0, Number(e.target.value)))}
-                        className="block w-full pl-10 pr-3 py-3 border border-slate-200 dark:border-slate-700 rounded-xl bg-slate-50 dark:bg-slate-950 focus:outline-none focus:ring-2 focus:ring-[#518231] focus:bg-white text-sm"
-                        placeholder="0.00"
-                      />
-                    </div>
-                  </div>
-                  <div className="space-y-2">
-                    <label className="text-sm font-semibold text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
-                      Bank Savings & Deposits
-                      <InfoTooltip text="Funds in savings accounts, checking accounts, or fixed certificates." />
-                    </label>
-                    <div className="relative rounded-xl shadow-sm">
-                      <div className="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400 font-semibold">{currentCurrency.symbol}</div>
-                      <input
-                        type="number"
-                        min="0"
-                        value={bankSavings || ""}
-                        onChange={(e) => setBankSavings(Math.max(0, Number(e.target.value)))}
-                        className="block w-full pl-10 pr-3 py-3 border border-slate-200 dark:border-slate-700 rounded-xl bg-slate-50 dark:bg-slate-950 focus:outline-none focus:ring-2 focus:ring-[#518231] focus:bg-white text-sm"
-                        placeholder="0.00"
-                      />
-                    </div>
-                  </div>
-                  <div className="space-y-2 sm:col-span-2">
-                    <label className="text-sm font-semibold text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
-                      Money Owed to You (Receivables)
-                      <InfoTooltip text="Good loans given to others or accounts receivable that you expect to be repaid." />
-                    </label>
-                    <div className="relative rounded-xl shadow-sm">
-                      <div className="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400 font-semibold">{currentCurrency.symbol}</div>
-                      <input
-                        type="number"
-                        min="0"
-                        value={accountsReceivable || ""}
-                        onChange={(e) => setAccountsReceivable(Math.max(0, Number(e.target.value)))}
-                        className="block w-full pl-10 pr-3 py-3 border border-slate-200 dark:border-slate-700 rounded-xl bg-slate-50 dark:bg-slate-950 focus:outline-none focus:ring-2 focus:ring-[#518231] focus:bg-white text-sm"
-                        placeholder="0.00"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              {/* Precious Metals & Nisab Thresholds */}
-              <div className="space-y-4 pt-4 border-t border-slate-100 dark:border-slate-800">
-                <h3 className="text-sm font-bold text-slate-400 uppercase tracking-wider">2. Precious Metals & Nisab Spot Rates</h3>
-                
-                {/* Nisab Selector */}
-                <div className="bg-slate-50 dark:bg-slate-950 p-4 rounded-2xl border border-slate-100 dark:border-slate-800/80">
-                  <div className="flex items-center justify-between gap-4 mb-3">
-                    <span className="text-sm font-semibold text-slate-700 dark:text-slate-300">Base Calculation Nisab:</span>
-                    <div className="flex bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 p-1 rounded-lg">
-                      <button
-                        type="button"
-                        onClick={() => setNisabType("gold")}
-                        className={`px-3 py-1 text-xs font-semibold rounded-md transition-all ${
-                          nisabType === "gold"
-                            ? "bg-[#518231] text-white"
-                            : "text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white"
-                        }`}
-                      >
-                        Gold Nisab (85g)
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => setNisabType("silver")}
-                        className={`px-3 py-1 text-xs font-semibold rounded-md transition-all ${
-                          nisabType === "silver"
-                            ? "bg-[#518231] text-white"
-                            : "text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white"
-                        }`}
-                      >
-                        Silver Nisab (595g)
-                      </button>
-                    </div>
-                  </div>
-                  
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-3">
-                    <div className="space-y-1.5">
-                      <label className="text-xs font-semibold text-slate-500">Gold Price / gram ({currentCurrency.code})</label>
-                      <input
-                        type="number"
-                        step="0.01"
-                        value={goldPrice}
-                        onChange={(e) => setGoldPrice(Math.max(0.1, Number(e.target.value)))}
-                        className="block w-full px-3 py-2 border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900 text-sm focus:outline-none focus:ring-1 focus:ring-[#518231]"
-                      />
-                    </div>
-                    <div className="space-y-1.5">
-                      <label className="text-xs font-semibold text-slate-500">Silver Price / gram ({currentCurrency.code})</label>
-                      <input
-                        type="number"
-                        step="0.01"
-                        value={silverPrice}
-                        onChange={(e) => setSilverPrice(Math.max(0.01, Number(e.target.value)))}
-                        className="block w-full px-3 py-2 border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900 text-sm focus:outline-none focus:ring-1 focus:ring-[#518231]"
-                      />
-                    </div>
-                  </div>
-                </div>
-
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <div className="space-y-2">
-                    <label className="text-sm font-semibold text-slate-700 dark:text-slate-300">Gold Weight Owned (grams)</label>
-                    <div className="relative rounded-xl shadow-sm">
-                      <input
-                        type="number"
-                        min="0"
-                        value={goldWeight || ""}
-                        onChange={(e) => setGoldWeight(Math.max(0, Number(e.target.value)))}
-                        className="block w-full px-3.5 py-3 border border-slate-200 dark:border-slate-700 rounded-xl bg-slate-50 dark:bg-slate-950 focus:outline-none focus:ring-2 focus:ring-[#518231] focus:bg-white text-sm"
-                        placeholder="0.00"
-                      />
-                      <div className="absolute inset-y-0 right-3.5 flex items-center pointer-events-none text-slate-400 font-semibold">g</div>
-                    </div>
-                  </div>
-                  <div className="space-y-2">
-                    <label className="text-sm font-semibold text-slate-700 dark:text-slate-300">Silver Weight Owned (grams)</label>
-                    <div className="relative rounded-xl shadow-sm">
-                      <input
-                        type="number"
-                        min="0"
-                        value={silverWeight || ""}
-                        onChange={(e) => setSilverWeight(Math.max(0, Number(e.target.value)))}
-                        className="block w-full px-3.5 py-3 border border-slate-200 dark:border-slate-700 rounded-xl bg-slate-50 dark:bg-slate-950 focus:outline-none focus:ring-2 focus:ring-[#518231] focus:bg-white text-sm"
-                        placeholder="0.00"
-                      />
-                      <div className="absolute inset-y-0 right-3.5 flex items-center pointer-events-none text-slate-400 font-semibold">g</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              {/* Investments & Crypto */}
-              <div className="space-y-4 pt-4 border-t border-slate-100 dark:border-slate-800">
-                <h3 className="text-sm font-bold text-slate-400 uppercase tracking-wider">3. Investments & Portfolio</h3>
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                  <div className="space-y-2">
-                    <label className="text-sm font-semibold text-slate-700 dark:text-slate-300">Stocks & Mutual Funds</label>
-                    <div className="relative rounded-xl shadow-sm">
-                      <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400 font-semibold">{currentCurrency.symbol}</div>
-                      <input
-                        type="number"
-                        min="0"
-                        value={stocksMutualFunds || ""}
-                        onChange={(e) => setStocksMutualFunds(Math.max(0, Number(e.target.value)))}
-                        className="block w-full pl-9 pr-3 py-3 border border-slate-200 dark:border-slate-700 rounded-xl bg-slate-50 dark:bg-slate-950 focus:outline-none focus:ring-2 focus:ring-[#518231] focus:bg-white text-sm"
-                        placeholder="0.00"
-                      />
-                    </div>
-                  </div>
-                  <div className="space-y-2">
-                    <label className="text-sm font-semibold text-slate-700 dark:text-slate-300">Cryptocurrency</label>
-                    <div className="relative rounded-xl shadow-sm">
-                      <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400 font-semibold">{currentCurrency.symbol}</div>
-                      <input
-                        type="number"
-                        min="0"
-                        value={cryptoAssets || ""}
-                        onChange={(e) => setCryptoAssets(Math.max(0, Number(e.target.value)))}
-                        className="block w-full pl-9 pr-3 py-3 border border-slate-200 dark:border-slate-700 rounded-xl bg-slate-50 dark:bg-slate-950 focus:outline-none focus:ring-2 focus:ring-[#518231] focus:bg-white text-sm"
-                        placeholder="0.00"
-                      />
-                    </div>
-                  </div>
-                  <div className="space-y-2">
-                    <label className="text-sm font-semibold text-slate-700 dark:text-slate-300">Rental Net Income</label>
-                    <div className="relative rounded-xl shadow-sm">
-                      <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400 font-semibold">{currentCurrency.symbol}</div>
-                      <input
-                        type="number"
-                        min="0"
-                        value={rentalIncome || ""}
-                        onChange={(e) => setRentalIncome(Math.max(0, Number(e.target.value)))}
-                        className="block w-full pl-9 pr-3 py-3 border border-slate-200 dark:border-slate-700 rounded-xl bg-slate-50 dark:bg-slate-950 focus:outline-none focus:ring-2 focus:ring-[#518231] focus:bg-white text-sm"
-                        placeholder="0.00"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              {/* Business Assets */}
-              <div className="space-y-4 pt-4 border-t border-slate-100 dark:border-slate-800">
-                <h3 className="text-sm font-bold text-slate-400 uppercase tracking-wider">4. Business Assets</h3>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <div className="space-y-2">
-                    <label className="text-sm font-semibold text-slate-700 dark:text-slate-300">Business Cash & Accounts</label>
-                    <div className="relative rounded-xl shadow-sm">
-                      <div className="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400 font-semibold">{currentCurrency.symbol}</div>
-                      <input
-                        type="number"
-                        min="0"
-                        value={businessCash || ""}
-                        onChange={(e) => setBusinessCash(Math.max(0, Number(e.target.value)))}
-                        className="block w-full pl-10 pr-3 py-3 border border-slate-200 dark:border-slate-700 rounded-xl bg-slate-50 dark:bg-slate-950 focus:outline-none focus:ring-2 focus:ring-[#518231] focus:bg-white text-sm"
-                        placeholder="0.00"
-                      />
-                    </div>
-                  </div>
-                  <div className="space-y-2">
-                    <label className="text-sm font-semibold text-slate-700 dark:text-slate-300">Saleable Business Inventory</label>
-                    <div className="relative rounded-xl shadow-sm">
-                      <div className="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400 font-semibold">{currentCurrency.symbol}</div>
-                      <input
-                        type="number"
-                        min="0"
-                        value={businessInventory || ""}
-                        onChange={(e) => setBusinessInventory(Math.max(0, Number(e.target.value)))}
-                        className="block w-full pl-10 pr-3 py-3 border border-slate-200 dark:border-slate-700 rounded-xl bg-slate-50 dark:bg-slate-950 focus:outline-none focus:ring-2 focus:ring-[#518231] focus:bg-white text-sm"
-                        placeholder="0.00"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              {/* Liabilities & Deductions */}
-              <div className="space-y-4 pt-4 border-t border-slate-100 dark:border-slate-800">
-                <h3 className="text-sm font-bold text-red-500 dark:text-red-400 uppercase tracking-wider">5. Liabilities & Deductible Debts</h3>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <div className="space-y-2">
-                    <label className="text-sm font-semibold text-slate-700 dark:text-slate-300">Outstanding Personal Debts</label>
-                    <div className="relative rounded-xl shadow-sm">
-                      <div className="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400 font-semibold">{currentCurrency.symbol}</div>
-                      <input
-                        type="number"
-                        min="0"
-                        value={debtsOutstanding || ""}
-                        onChange={(e) => setDebtsOutstanding(Math.max(0, Number(e.target.value)))}
-                        className="block w-full pl-10 pr-3 py-3 border border-slate-200 dark:border-slate-700 rounded-xl bg-slate-50 dark:bg-slate-950 focus:outline-none focus:ring-2 focus:ring-red-500 focus:bg-white text-sm"
-                        placeholder="0.00"
-                      />
-                    </div>
-                  </div>
-                  <div className="space-y-2">
-                    <label className="text-sm font-semibold text-slate-700 dark:text-slate-300">Unpaid Utility & Rent Bills</label>
-                    <div className="relative rounded-xl shadow-sm">
-                      <div className="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400 font-semibold">{currentCurrency.symbol}</div>
-                      <input
-                        type="number"
-                        min="0"
-                        value={billsUnpaid || ""}
-                        onChange={(e) => setBillsUnpaid(Math.max(0, Number(e.target.value)))}
-                        className="block w-full pl-10 pr-3 py-3 border border-slate-200 dark:border-slate-700 rounded-xl bg-slate-50 dark:bg-slate-950 focus:outline-none focus:ring-2 focus:ring-red-500 focus:bg-white text-sm"
-                        placeholder="0.00"
-                      />
-                    </div>
-                  </div>
-                  <div className="space-y-2">
-                    <label className="text-sm font-semibold text-slate-700 dark:text-slate-300">Business Loans (Short-Term)</label>
-                    <div className="relative rounded-xl shadow-sm">
-                      <div className="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400 font-semibold">{currentCurrency.symbol}</div>
-                      <input
-                        type="number"
-                        min="0"
-                        value={businessLoans || ""}
-                        onChange={(e) => setBusinessLoans(Math.max(0, Number(e.target.value)))}
-                        className="block w-full pl-10 pr-3 py-3 border border-slate-200 dark:border-slate-700 rounded-xl bg-slate-50 dark:bg-slate-950 focus:outline-none focus:ring-2 focus:ring-red-500 focus:bg-white text-sm"
-                        placeholder="0.00"
-                      />
-                    </div>
-                  </div>
-                  <div className="space-y-2">
-                    <label className="text-sm font-semibold text-slate-700 dark:text-slate-300">Immediate Taxes Due</label>
-                    <div className="relative rounded-xl shadow-sm">
-                      <div className="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400 font-semibold">{currentCurrency.symbol}</div>
-                      <input
-                        type="number"
-                        min="0"
-                        value={taxesDue || ""}
-                        onChange={(e) => setTaxesDue(Math.max(0, Number(e.target.value)))}
-                        className="block w-full pl-10 pr-3 py-3 border border-slate-200 dark:border-slate-700 rounded-xl bg-slate-50 dark:bg-slate-950 focus:outline-none focus:ring-2 focus:ring-red-500 focus:bg-white text-sm"
-                        placeholder="0.00"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              {/* Advanced toggle & options */}
-              <div className="pt-4 border-t border-slate-100 dark:border-slate-800">
+    <div className="w-full space-y-6">
+      {/* Top Toolbar */}
+      <div className="flex flex-col gap-3 rounded-2xl border border-slate-200/80 bg-white/95 p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900/90">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div className="inline-flex flex-wrap gap-1.5 rounded-xl bg-slate-100 p-1 dark:bg-slate-800/80">
+            {(
+              [
+                { id: "wealth" as const, label: t("modeWealth"), Icon: Coins },
+                { id: "jewelry" as const, label: t("modeJewelry"), Icon: Gem },
+                { id: "ushur" as const, label: t("modeUshur"), Icon: Wheat },
+              ] as const
+            ).map(({ id, label, Icon }) => {
+              const active = mode === id;
+              return (
                 <button
+                  key={id}
                   type="button"
-                  onClick={() => setShowAdvanced(!showAdvanced)}
-                  className="flex items-center gap-1 text-sm font-bold text-[#518231] hover:text-[#436a28]"
-                >
-                  {showAdvanced ? "Hide Advanced & Custom Assets" : "Show Advanced & Custom Assets"}
-                  <ArrowRight size={14} className={`transition-transform ${showAdvanced ? "rotate-90" : ""}`} />
-                </button>
-
-                {showAdvanced && (
-                  <div className="mt-4 space-y-6 bg-slate-50 dark:bg-slate-950 p-5 rounded-2xl border border-slate-200/60 dark:border-slate-800 animate-fade-in">
-                    
-                    {/* Agri & Livestock */}
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                      <div className="space-y-1.5">
-                        <label className="text-xs font-semibold text-slate-600 dark:text-slate-400">Agricultural Produce value</label>
-                        <input
-                          type="number"
-                          value={agriAssets || ""}
-                          onChange={(e) => setAgriAssets(Math.max(0, Number(e.target.value)))}
-                          className="block w-full px-3 py-2 border border-slate-200 dark:border-slate-700 rounded-lg text-sm bg-white dark:bg-slate-900 focus:outline-none focus:ring-1 focus:ring-[#518231]"
-                          placeholder="0"
-                        />
-                      </div>
-                      <div className="space-y-1.5">
-                        <label className="text-xs font-semibold text-slate-600 dark:text-slate-400">Livestock value (Zakat-rated)</label>
-                        <input
-                          type="number"
-                          value={livestockAssets || ""}
-                          onChange={(e) => setLivestockAssets(Math.max(0, Number(e.target.value)))}
-                          className="block w-full px-3 py-2 border border-slate-200 dark:border-slate-700 rounded-lg text-sm bg-white dark:bg-slate-900 focus:outline-none focus:ring-1 focus:ring-[#518231]"
-                          placeholder="0"
-                        />
-                      </div>
-                    </div>
-
-                    {/* Custom Assets Section */}
-                    <div className="space-y-3 pt-3 border-t border-slate-200 dark:border-slate-800">
-                      <span className="text-xs font-bold text-slate-500 uppercase">Custom Assets</span>
-                      
-                      {customAssets.length > 0 && (
-                        <ul className="space-y-2">
-                          {customAssets.map(asset => (
-                            <li key={asset.id} className="flex items-center justify-between bg-white dark:bg-slate-900 px-3 py-2 rounded-lg border border-slate-200/50 dark:border-slate-800 text-sm">
-                              <span className="text-slate-700 dark:text-slate-300 font-medium">{asset.name}</span>
-                              <div className="flex items-center gap-3">
-                                <span className="font-bold text-slate-900 dark:text-white">{formatMoney(asset.value)}</span>
-                                <button type="button" onClick={() => handleRemoveCustomAsset(asset.id)} className="text-red-500 hover:text-red-700">
-                                  <Trash2 size={14} />
-                                </button>
-                              </div>
-                            </li>
-                          ))}
-                        </ul>
-                      )}
-
-                      <div className="flex gap-2">
-                        <input
-                          type="text"
-                          value={newAssetName}
-                          onChange={(e) => setNewAssetName(e.target.value)}
-                          placeholder="Asset Name (e.g. Land Property)"
-                          className="flex-1 px-3 py-2 border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900 text-sm focus:outline-none focus:ring-1 focus:ring-[#518231]"
-                        />
-                        <input
-                          type="number"
-                          value={newAssetValue || ""}
-                          onChange={(e) => setNewAssetValue(Math.max(0, Number(e.target.value)))}
-                          placeholder="Value"
-                          className="w-28 px-3 py-2 border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900 text-sm focus:outline-none focus:ring-1 focus:ring-[#518231]"
-                        />
-                        <button
-                          type="button"
-                          onClick={handleAddCustomAsset}
-                          className="bg-[#518231] hover:bg-[#436a28] text-white p-2 rounded-lg transition-colors flex items-center justify-center shrink-0"
-                        >
-                          <Plus size={16} />
-                        </button>
-                      </div>
-                    </div>
-
-                    {/* Custom Liabilities Section */}
-                    <div className="space-y-3 pt-3 border-t border-slate-200 dark:border-slate-800">
-                      <span className="text-xs font-bold text-slate-500 uppercase">Custom Liabilities / Deductions</span>
-                      
-                      {customLiabilities.length > 0 && (
-                        <ul className="space-y-2">
-                          {customLiabilities.map(liab => (
-                            <li key={liab.id} className="flex items-center justify-between bg-white dark:bg-slate-900 px-3 py-2 rounded-lg border border-slate-200/50 dark:border-slate-800 text-sm">
-                              <span className="text-slate-700 dark:text-slate-300 font-medium">{liab.name}</span>
-                              <div className="flex items-center gap-3">
-                                <span className="font-bold text-red-500 dark:text-red-400">{formatMoney(liab.value)}</span>
-                                <button type="button" onClick={() => handleRemoveCustomLiability(liab.id)} className="text-red-500 hover:text-red-700">
-                                  <Trash2 size={14} />
-                                </button>
-                              </div>
-                            </li>
-                          ))}
-                        </ul>
-                      )}
-
-                      <div className="flex gap-2">
-                        <input
-                          type="text"
-                          value={newLiabName}
-                          onChange={(e) => setNewLiabName(e.target.value)}
-                          placeholder="Deduction Name (e.g. Family Loan)"
-                          className="flex-1 px-3 py-2 border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900 text-sm focus:outline-none focus:ring-1 focus:ring-[#518231]"
-                        />
-                        <input
-                          type="number"
-                          value={newLiabValue || ""}
-                          onChange={(e) => setNewLiabValue(Math.max(0, Number(e.target.value)))}
-                          placeholder="Value"
-                          className="w-28 px-3 py-2 border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900 text-sm focus:outline-none focus:ring-1 focus:ring-[#518231]"
-                        />
-                        <button
-                          type="button"
-                          onClick={handleAddCustomLiability}
-                          className="bg-red-500 hover:bg-red-600 text-white p-2 rounded-lg transition-colors flex items-center justify-center shrink-0"
-                        >
-                          <Plus size={16} />
-                        </button>
-                      </div>
-                    </div>
-
-                  </div>
-                )}
-              </div>
-
-            </div>
-          </div>
-        </div>
-
-        {/* Right Side: Sticky Results & Graphs Panel */}
-        <div className="lg:col-span-5 space-y-6 lg:sticky lg:top-24">
-          
-          {/* Main Results Card */}
-          <div className="bg-slate-900 text-white rounded-3xl p-6 sm:p-8 shadow-xl border border-slate-800 relative overflow-hidden print-card">
-            <div className="absolute top-0 right-0 w-32 h-32 bg-[#518231]/10 rounded-full blur-3xl pointer-events-none"></div>
-            
-            {/* Header info */}
-            <div className="flex justify-between items-start mb-6">
-              <div>
-                <span className="text-xs font-bold uppercase tracking-wider text-slate-400">Total Zakat Due</span>
-                <div className="text-3xl sm:text-4xl font-black mt-1 text-green-400 animate-pulse">{formatMoney(results.zakatDue)}</div>
-              </div>
-              <div className={`px-3 py-1.5 rounded-xl border text-xs font-bold ${
-                results.meetsNisab 
-                  ? "bg-green-950/50 border-green-800 text-green-400" 
-                  : "bg-amber-950/50 border-amber-800 text-amber-400"
-              }`}>
-                {results.meetsNisab ? "Nisab Met (Zakat Eligible)" : "Below Nisab (Exempt)"}
-              </div>
-            </div>
-
-            {/* Quick Metrics */}
-            <div className="grid grid-cols-3 gap-3 border-t border-slate-800 pt-6">
-              <div className="bg-slate-800/40 p-3 rounded-2xl border border-slate-800">
-                <span className="text-[10px] text-slate-400 uppercase font-semibold">Total Assets</span>
-                <div className="text-sm font-bold mt-1 text-slate-100">{formatMoney(results.totalAssets)}</div>
-              </div>
-              <div className="bg-slate-800/40 p-3 rounded-2xl border border-slate-800">
-                <span className="text-[10px] text-slate-400 uppercase font-semibold">Liabilities</span>
-                <div className="text-sm font-bold mt-1 text-red-400">{formatMoney(results.totalLiabilities)}</div>
-              </div>
-              <div className="bg-slate-800/40 p-3 rounded-2xl border border-slate-800">
-                <span className="text-[10px] text-slate-400 uppercase font-semibold">Net Wealth</span>
-                <div className="text-sm font-bold mt-1 text-slate-100">{formatMoney(results.netWealth)}</div>
-              </div>
-            </div>
-
-            {/* Nisab Alert explanation */}
-            <div className="mt-6 bg-slate-800/30 border border-slate-800 p-4 rounded-2xl text-xs text-slate-300 space-y-2 leading-relaxed">
-              <div className="flex items-center gap-2 font-bold text-slate-100">
-                <Scale size={14} className="text-[#518231]" />
-                Nisab Target: {formatMoney(results.chosenNisabThreshold)}
-              </div>
-              <p>
-                Your net wealth of <strong className="text-slate-100">{formatMoney(results.netWealth)}</strong> is calculated by subtracting liabilities from assets. 
-                Your wealth is {results.meetsNisab ? "above" : "below"} the {nisabType} Nisab threshold.
-              </p>
-              {!results.meetsNisab && (
-                <div className="flex items-start gap-1 text-amber-400 bg-amber-950/20 border border-amber-900/50 p-2 rounded-xl mt-2">
-                  <AlertTriangle size={14} className="shrink-0 mt-0.5" />
-                  <span>Your net wealth is below Nisab. You are not religiously required to pay Zakat on this wealth.</span>
-                </div>
-              )}
-            </div>
-
-            {/* Print, Export & Copy Buttons */}
-            <div className="grid grid-cols-2 gap-2 mt-6">
-              <button
-                type="button"
-                onClick={handleCopyLink}
-                className="flex items-center justify-center gap-1.5 bg-slate-800 hover:bg-slate-700 text-white font-semibold py-2 px-3 rounded-xl text-xs transition-colors border border-slate-700"
-              >
-                <Share2 size={13} />
-                {copied ? "Copied!" : "Share Link"}
-              </button>
-              <button
-                type="button"
-                onClick={handleCopyResults}
-                className="flex items-center justify-center gap-1.5 bg-slate-800 hover:bg-slate-700 text-white font-semibold py-2 px-3 rounded-xl text-xs transition-colors border border-slate-700"
-              >
-                <Copy size={13} />
-                Copy Text
-              </button>
-              <button
-                type="button"
-                onClick={handlePrint}
-                className="flex items-center justify-center gap-1.5 bg-slate-800 hover:bg-slate-700 text-white font-semibold py-2 px-3 rounded-xl text-xs transition-colors border border-slate-700"
-              >
-                <Printer size={13} />
-                Print PDF
-              </button>
-              <button
-                type="button"
-                onClick={handleExportCSV}
-                className="flex items-center justify-center gap-1.5 bg-slate-800 hover:bg-slate-700 text-white font-semibold py-2 px-3 rounded-xl text-xs transition-colors border border-slate-700"
-              >
-                <Download size={13} />
-                Export CSV
-              </button>
-            </div>
-          </div>
-
-          {/* Tabbed Interactive Breakdown / Chart panel */}
-          <div className="bg-white dark:bg-slate-900 rounded-3xl shadow-sm border border-slate-200 dark:border-slate-800 overflow-hidden">
-            {/* Tabs Headers */}
-            <div className="flex border-b border-slate-100 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 p-1">
-              {(["summary", "breakdown", "charts", "explanation"] as const).map(tab => (
-                <button
-                  key={tab}
-                  type="button"
-                  onClick={() => setActiveTab(tab)}
-                  className={`flex-1 text-center py-2.5 text-xs font-bold rounded-xl transition-all capitalize ${
-                    activeTab === tab
-                      ? "bg-white dark:bg-slate-900 text-[#518231] shadow-sm"
-                      : "text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-white"
+                  onClick={() => setMode(id)}
+                  className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-xs font-semibold transition-all sm:text-sm ${
+                    active
+                      ? "bg-emerald-600 text-white shadow-sm"
+                      : "text-slate-600 hover:bg-white/70 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-700/70 dark:hover:text-white"
                   }`}
                 >
-                  {tab}
+                  <Icon className="h-4 w-4 shrink-0" />
+                  <span>{label}</span>
                 </button>
+              );
+            })}
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2">
+            <label className="sr-only" htmlFor="zakat-currency">
+              {t("currencyLabel")}
+            </label>
+            <select
+              id="zakat-currency"
+              value={currency}
+              onChange={(e) => handleCurrencyChange(e.target.value as ZakatCurrencyCode)}
+              className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 text-xs font-semibold text-slate-700 focus:border-emerald-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
+            >
+              {Object.values(ZAKAT_CURRENCIES).map((c) => (
+                <option key={c.code} value={c.code}>
+                  {c.code} ({c.symbol.trim()})
+                </option>
               ))}
-            </div>
+            </select>
 
-            {/* Tab Contents */}
-            <div className="p-6">
-              
-              {/* Tab 1: Summary Details */}
-              {activeTab === "summary" && (
-                <div className="space-y-4">
-                  <h4 className="text-sm font-bold text-slate-800 dark:text-white">Calculated Summary</h4>
-                  <div className="space-y-2">
-                    <div className="flex justify-between py-2 border-b border-slate-100 dark:border-slate-800 text-sm">
-                      <span className="text-slate-500">Gross Assets</span>
-                      <span className="font-bold text-slate-900 dark:text-white">{formatMoney(results.totalAssets)}</span>
-                    </div>
-                    <div className="flex justify-between py-2 border-b border-slate-100 dark:border-slate-800 text-sm">
-                      <span className="text-slate-500">Total Liabilities</span>
-                      <span className="font-bold text-red-500">{formatMoney(results.totalLiabilities)}</span>
-                    </div>
-                    <div className="flex justify-between py-2 border-b border-slate-100 dark:border-slate-800 text-sm">
-                      <span className="text-slate-500">Net Zakatable Wealth</span>
-                      <span className="font-bold text-slate-900 dark:text-white">{formatMoney(results.netWealth)}</span>
-                    </div>
-                    <div className="flex justify-between py-2 border-b border-slate-100 dark:border-slate-800 text-sm">
-                      <span className="text-slate-500">Nisab Target ({nisabType.toUpperCase()})</span>
-                      <span className="font-bold text-slate-900 dark:text-white">{formatMoney(results.chosenNisabThreshold)}</span>
-                    </div>
-                  </div>
-                  <div className="bg-[#518231]/5 dark:bg-[#518231]/10 p-4 rounded-2xl border border-[#518231]/20 flex items-start gap-2.5">
-                    <Sparkles className="text-[#518231] shrink-0 mt-0.5" size={16} />
-                    <div className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-                      <strong>Islamic Rule:</strong> Zakat is calculated at the rate of 2.5% on all wealth above Nisab that has been held for one lunar year (Hawl).
-                    </div>
-                  </div>
+            <button
+              type="button"
+              onClick={handleShare}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-medium text-slate-700 transition hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
+            >
+              {copied ? <Check className="h-3.5 w-3.5 text-emerald-500" /> : <Share2 className="h-3.5 w-3.5" />}
+              <span>{copied ? t("copied") : t("shareLink")}</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={handleExportCsv}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-medium text-slate-700 transition hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
+            >
+              <Download className="h-3.5 w-3.5" />
+              <span>{t("exportCsv")}</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={handleReset}
+              aria-label={t("reset")}
+              className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-medium text-slate-600 transition hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
+            >
+              <RotateCcw className="h-3.5 w-3.5" />
+              <span className="hidden sm:inline">{t("reset")}</span>
+            </button>
+          </div>
+        </div>
+
+        {/* Presets Row */}
+        <div className="flex flex-wrap items-center gap-2 border-t border-slate-100 pt-3 dark:border-slate-800">
+          <span className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500 dark:text-slate-400">
+            <Sparkles className="h-3.5 w-3.5 text-emerald-500" />
+            {t("presetsLabel")}:
+          </span>
+          {(
+            [
+              { preset: ZAKAT_PRESETS[0], label: t("presetUs") },
+              { preset: ZAKAT_PRESETS[1], label: t("presetDe") },
+              { preset: ZAKAT_PRESETS[2], label: t("presetFrEs") },
+              { preset: ZAKAT_PRESETS[3], label: t("presetUkSilver") },
+            ] as const
+          ).map(({ preset, label }) => (
+            <button
+              key={preset.id}
+              type="button"
+              onClick={() => applyPreset(preset)}
+              className="rounded-full border border-emerald-200/80 bg-emerald-50/70 px-3 py-1 text-xs font-medium text-emerald-700 transition hover:bg-emerald-100 dark:border-emerald-800/60 dark:bg-emerald-950/40 dark:text-emerald-300 dark:hover:bg-emerald-900/60"
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      {/* Main Grid */}
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
+        {/* LEFT COLUMN: Inputs */}
+        <div className="space-y-4 lg:col-span-5">
+          {/* Card 1: Nisab Standards & Spot Prices */}
+          <div className="rounded-2xl border border-slate-200/80 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900/90">
+            <h2 className="mb-3.5 text-sm font-bold uppercase tracking-wide text-slate-700 dark:text-slate-200">
+              {t("nisabSettingsTitle")}
+            </h2>
+            <div className="space-y-3">
+              <div className="grid grid-cols-2 gap-2">
+                {(
+                  [
+                    { id: "gold" as const, label: `${t("nisabGoldLabel")} (${result.goldNisabGrams}g)` },
+                    { id: "silver" as const, label: `${t("nisabSilverLabel")} (${result.silverNisabGrams}g)` },
+                  ] as const
+                ).map(({ id, label }) => (
+                  <button
+                    key={id}
+                    type="button"
+                    onClick={() => setNisabMetal(id)}
+                    className={`rounded-xl border px-2.5 py-2 text-xs font-semibold transition ${
+                      nisabMetal === id
+                        ? "border-emerald-500 bg-emerald-50 text-emerald-700 dark:border-emerald-600 dark:bg-emerald-950/50 dark:text-emerald-300"
+                        : "border-slate-200 bg-white text-slate-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300"
+                    }`}
+                  >
+                    {label}
+                  </button>
+                ))}
+              </div>
+
+              <div className="grid grid-cols-2 gap-2">
+                <select
+                  value={nisabWeightStandard}
+                  onChange={(e) => setNisabWeightStandard(e.target.value as NisabWeightStandard)}
+                  aria-label={t("weightStandardLabel")}
+                  className="rounded-xl border border-slate-200 bg-slate-50 px-2.5 py-2 text-xs font-semibold text-slate-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
+                >
+                  <option value="classical">{t("stdClassical")}</option>
+                  <option value="hanafi">{t("stdHanafi")}</option>
+                </select>
+                <select
+                  value={calendarRateType}
+                  onChange={(e) => setCalendarRateType(e.target.value as CalendarRateType)}
+                  aria-label={t("calendarRateLabel")}
+                  className="rounded-xl border border-slate-200 bg-slate-50 px-2.5 py-2 text-xs font-semibold text-slate-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
+                >
+                  <option value="lunar">{t("rateLunar")}</option>
+                  <option value="solar">{t("rateSolar")}</option>
+                </select>
+              </div>
+
+              <div className="grid grid-cols-2 gap-3 pt-1">
+                <div>
+                  <label className="mb-1 block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                    {t("goldSpotLabel")} ({sym}/g)
+                  </label>
+                  <input
+                    type="number"
+                    min={0.01}
+                    step={0.5}
+                    value={goldPricePerGram}
+                    onChange={(e) => setGoldPricePerGram(e.target.value)}
+                    className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                  />
                 </div>
-              )}
-
-              {/* Tab 2: Breakdown Cards */}
-              {activeTab === "breakdown" && (
-                <div className="grid grid-cols-2 gap-3">
-                  <BreakdownCard title="Cash & Savings" value={results.cashTotal} color="bg-emerald-500" formatMoney={formatMoney} />
-                  <BreakdownCard title="Gold & Silver" value={results.metalsTotal} color="bg-amber-500" formatMoney={formatMoney} />
-                  <BreakdownCard title="Investments" value={results.investTotal} color="bg-blue-500" formatMoney={formatMoney} />
-                  <BreakdownCard title="Business Wealth" value={results.businessTotal} color="bg-violet-500" formatMoney={formatMoney} />
-                  <BreakdownCard title="Liabilities" value={results.totalLiabilities} color="bg-red-500" formatMoney={formatMoney} isLiab />
-                  <BreakdownCard title="Final Zakat" value={results.zakatDue} color="bg-green-600" formatMoney={formatMoney} />
+                <div>
+                  <label className="mb-1 block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                    {t("silverSpotLabel")} ({sym}/g)
+                  </label>
+                  <input
+                    type="number"
+                    min={0.01}
+                    step={0.05}
+                    value={silverPricePerGram}
+                    onChange={(e) => setSilverPricePerGram(e.target.value)}
+                    className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                  />
                 </div>
-              )}
-
-              {/* Tab 3: Visualization Charts */}
-              {activeTab === "charts" && (
-                <div className="space-y-6">
-                  {isClient ? (
-                    <>
-                      {/* Allocation Donut Chart */}
-                      {pieData.length > 0 ? (
-                        <div className="space-y-2">
-                          <span className="text-xs font-bold text-slate-400 uppercase tracking-wider block">Asset Allocation</span>
-                          <div className="h-48 w-full">
-                            <ResponsiveContainer width="100%" height="100%">
-                              <PieChart>
-                                <Pie
-                                  data={pieData}
-                                  cx="50%"
-                                  cy="50%"
-                                  innerRadius={45}
-                                  outerRadius={65}
-                                  paddingAngle={2}
-                                  dataKey="value"
-                                >
-                                  {pieData.map((entry, index) => (
-                                    <Cell key={`cell-${index}`} fill={entry.color} />
-                                  ))}
-                                </Pie>
-                                <Tooltip formatter={(val: any) => formatMoney(Number(val || 0))} />
-                              </PieChart>
-                            </ResponsiveContainer>
-                          </div>
-                          
-                          {/* Legend list */}
-                          <div className="grid grid-cols-2 gap-2 mt-2">
-                            {pieData.map((item, idx) => (
-                              <div key={idx} className="flex items-center gap-1.5 text-xs text-slate-600 dark:text-slate-400">
-                                <span className="w-2.5 h-2.5 rounded-full shrink-0" style={{ backgroundColor: item.color }}></span>
-                                <span className="truncate">{item.name} ({Math.round((item.value / results.totalAssets) * 100)}%)</span>
-                              </div>
-                            ))}
-                          </div>
-                        </div>
-                      ) : (
-                        <div className="text-center py-10 text-slate-400 text-xs">Enter values to view the allocation chart.</div>
-                      )}
-
-                      {/* Assets vs Liabilities Bar Chart */}
-                      <div className="space-y-2 border-t border-slate-100 dark:border-slate-800 pt-4">
-                        <span className="text-xs font-bold text-slate-400 uppercase tracking-wider block">Assets vs Liabilities</span>
-                        <div className="h-44 w-full">
-                          <ResponsiveContainer width="100%" height="100%">
-                            <BarChart data={barData} margin={{ top: 10, right: 10, left: -20, bottom: 0 }}>
-                              <CartesianGrid strokeDasharray="3 3" vertical={false} />
-                              <XAxis dataKey="name" tick={false} />
-                              <YAxis tickFormatter={(val) => `${currentCurrency.symbol}${val.toLocaleString()}`} />
-                              <Tooltip formatter={(val: any) => formatMoney(Number(val || 0))} />
-                              <Bar dataKey="Assets" fill="#10b981" radius={[4, 4, 0, 0]} />
-                              <Bar dataKey="Liabilities" fill="#ef4444" radius={[4, 4, 0, 0]} />
-                            </BarChart>
-                          </ResponsiveContainer>
-                        </div>
-                      </div>
-                    </>
-                  ) : (
-                    <div className="h-48 flex items-center justify-center text-slate-400 text-xs">Loading charts...</div>
-                  )}
-                </div>
-              )}
-
-              {/* Tab 4: Step-by-Step Explanation */}
-              {activeTab === "explanation" && (
-                <div className="space-y-4 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-                  <h4 className="text-sm font-bold text-slate-800 dark:text-white mb-2">Step-by-Step Calculations</h4>
-                  
-                  <div className="space-y-3">
-                    {/* Step 1 */}
-                    <div className="border-l-2 border-green-500 pl-3">
-                      <span className="font-bold text-slate-800 dark:text-white block">Step 1: Calculate Gross Assets</span>
-                      <p>
-                        Sum of cash ({formatMoney(results.cashTotal)}), metals ({formatMoney(results.metalsTotal)}), investments ({formatMoney(results.investTotal)}), 
-                        business holdings ({formatMoney(results.businessTotal)}), and other custom resources.
-                      </p>
-                      <div className="font-mono mt-1 text-[#518231] font-bold">{formatMoney(results.totalAssets)}</div>
-                    </div>
-
-                    {/* Step 2 */}
-                    <div className="border-l-2 border-red-500 pl-3">
-                      <span className="font-bold text-slate-800 dark:text-white block">Step 2: Subtract Liabilities</span>
-                      <p>Deduct short-term debts, business loans, immediate utility bills, and tax liabilities due.</p>
-                      <div className="font-mono mt-1 text-red-500 font-bold">{formatMoney(results.totalLiabilities)}</div>
-                    </div>
-
-                    {/* Step 3 */}
-                    <div className="border-l-2 border-blue-500 pl-3">
-                      <span className="font-bold text-slate-800 dark:text-white block">Step 3: Compare with Nisab Threshold</span>
-                      <p>
-                        Your net wealth (<strong className="text-slate-800 dark:text-white">{formatMoney(results.netWealth)}</strong>) is compared to the 
-                        {nisabType} Nisab target threshold (<strong className="text-slate-800 dark:text-white">{formatMoney(results.chosenNisabThreshold)}</strong>).
-                      </p>
-                      <div className="font-bold mt-1 text-blue-500">
-                        {results.meetsNisab ? "Net Wealth >= Nisab (Zakat is Due)" : "Net Wealth < Nisab (Exempt)"}
-                      </div>
-                    </div>
-
-                    {/* Step 4 */}
-                    <div className="border-l-2 border-purple-500 pl-3">
-                      <span className="font-bold text-slate-800 dark:text-white block">Step 4: Compute Zakat Payable</span>
-                      {results.meetsNisab ? (
-                        <>
-                          <p>Multiply the net wealth by the standard 2.5% Zakat rate:</p>
-                          <div className="font-mono mt-1 text-green-500 font-bold">
-                            {formatMoney(results.netWealth)} × 0.025 = {formatMoney(results.zakatDue)}
-                          </div>
-                        </>
-                      ) : (
-                        <p>No Zakat is due since your net wealth did not meet the required Nisab target threshold.</p>
-                      )}
-                    </div>
-                  </div>
-                </div>
-              )}
-
+              </div>
             </div>
           </div>
 
+          {mode === "wealth" && (
+            <>
+              {/* Card 2: Cash, Investments & Business */}
+              <div className="rounded-2xl border border-slate-200/80 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900/90">
+                <h2 className="mb-3.5 text-sm font-bold uppercase tracking-wide text-slate-700 dark:text-slate-200">
+                  {t("assetsTitle")}
+                </h2>
+                <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                  <div>
+                    <label className="mb-1 block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                      {t("cashAndBankLabel")} ({sym})
+                    </label>
+                    <input
+                      type="number"
+                      min={0}
+                      step={100}
+                      value={cashAndBank}
+                      onChange={(e) => setCashAndBank(e.target.value)}
+                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                    />
+                  </div>
+                  <div>
+                    <label className="mb-1 block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                      {t("receivablesLabel")} ({sym})
+                    </label>
+                    <input
+                      type="number"
+                      min={0}
+                      step={100}
+                      value={receivables}
+                      onChange={(e) => setReceivables(e.target.value)}
+                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                    />
+                  </div>
+                  <div>
+                    <label className="mb-1 block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                      {t("activeStocksLabel")} ({sym})
+                    </label>
+                    <input
+                      type="number"
+                      min={0}
+                      step={100}
+                      value={activeStocksAndCrypto}
+                      onChange={(e) => setActiveStocksAndCrypto(e.target.value)}
+                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                    />
+                  </div>
+                  <div>
+                    <label className="mb-1 block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                      {t("longTermInvLabel")} ({sym})
+                    </label>
+                    <input
+                      type="number"
+                      min={0}
+                      step={500}
+                      value={longTermInvestments}
+                      onChange={(e) => setLongTermInvestments(e.target.value)}
+                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                    />
+                  </div>
+                  <div>
+                    <label className="mb-1 block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                      {t("longTermProxyPctLabel")} (%)
+                    </label>
+                    <input
+                      type="number"
+                      min={0}
+                      max={100}
+                      step={5}
+                      value={longTermZakatablePct}
+                      onChange={(e) => setLongTermZakatablePct(e.target.value)}
+                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                    />
+                  </div>
+                  <div>
+                    <label className="mb-1 block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                      {t("businessInventoryLabel")} ({sym})
+                    </label>
+                    <input
+                      type="number"
+                      min={0}
+                      step={100}
+                      value={businessCashAndInventory}
+                      onChange={(e) => setBusinessCashAndInventory(e.target.value)}
+                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                    />
+                  </div>
+                  <div className="sm:col-span-2">
+                    <label className="mb-1 block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                      {t("rentalSavingsLabel")} ({sym})
+                    </label>
+                    <input
+                      type="number"
+                      min={0}
+                      step={100}
+                      value={rentalSavings}
+                      onChange={(e) => setRentalSavings(e.target.value)}
+                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              {/* Card 3: Deductible Short-Term Liabilities */}
+              <div className="rounded-2xl border border-slate-200/80 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900/90">
+                <h2 className="mb-3 text-sm font-bold uppercase tracking-wide text-slate-700 dark:text-slate-200">
+                  {t("liabilitiesTitle")}
+                </h2>
+                <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                  <div>
+                    <label className="mb-1 block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                      {t("immediateDebtsLabel")} ({sym})
+                    </label>
+                    <input
+                      type="number"
+                      min={0}
+                      step={100}
+                      value={immediateDebtsAndBills}
+                      onChange={(e) => setImmediateDebtsAndBills(e.target.value)}
+                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                    />
+                  </div>
+                  <div>
+                    <label className="mb-1 block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                      {t("taxesDueLabel")} ({sym})
+                    </label>
+                    <input
+                      type="number"
+                      min={0}
+                      step={100}
+                      value={taxesAndDueInstallments}
+                      onChange={(e) => setTaxesAndDueInstallments(e.target.value)}
+                      className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                    />
+                  </div>
+                </div>
+                <p className="mt-2.5 text-[11px] leading-relaxed text-slate-500 dark:text-slate-400">
+                  {t("liabilitiesNote")}
+                </p>
+              </div>
+            </>
+          )}
+
+          {mode === "jewelry" && (
+            <div className="rounded-2xl border border-slate-200/80 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900/90">
+              <h2 className="mb-3.5 text-sm font-bold uppercase tracking-wide text-slate-700 dark:text-slate-200">
+                {t("jewelryInputsTitle")}
+              </h2>
+              <div className="grid grid-cols-2 gap-3">
+                <div>
+                  <label className="mb-1 block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                    24K (999 — 100%) (g)
+                  </label>
+                  <input
+                    type="number"
+                    min={0}
+                    step={1}
+                    value={gold24k}
+                    onChange={(e) => setGold24k(e.target.value)}
+                    className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                  />
+                </div>
+                <div>
+                  <label className="mb-1 block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                    22K (916 — 91.7%) (g)
+                  </label>
+                  <input
+                    type="number"
+                    min={0}
+                    step={1}
+                    value={gold22k}
+                    onChange={(e) => setGold22k(e.target.value)}
+                    className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                  />
+                </div>
+                <div>
+                  <label className="mb-1 block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                    21K (875 — 87.5%) (g)
+                  </label>
+                  <input
+                    type="number"
+                    min={0}
+                    step={1}
+                    value={gold21k}
+                    onChange={(e) => setGold21k(e.target.value)}
+                    className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                  />
+                </div>
+                <div>
+                  <label className="mb-1 block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                    18K (750 — 75.0%) (g)
+                  </label>
+                  <input
+                    type="number"
+                    min={0}
+                    step={1}
+                    value={gold18k}
+                    onChange={(e) => setGold18k(e.target.value)}
+                    className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                  />
+                </div>
+                <div>
+                  <label className="mb-1 block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                    14K (585 — 58.3%) (g)
+                  </label>
+                  <input
+                    type="number"
+                    min={0}
+                    step={1}
+                    value={gold14k}
+                    onChange={(e) => setGold14k(e.target.value)}
+                    className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                  />
+                </div>
+                <div>
+                  <label className="mb-1 block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                    {t("silverGramsLabel")} (g)
+                  </label>
+                  <input
+                    type="number"
+                    min={0}
+                    step={5}
+                    value={silverGrams}
+                    onChange={(e) => setSilverGrams(e.target.value)}
+                    className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                  />
+                </div>
+              </div>
+
+              <label className="mt-4 flex cursor-pointer items-center gap-2 text-xs font-semibold text-slate-700 dark:text-slate-200">
+                <input
+                  type="checkbox"
+                  checked={includePersonalJewelry}
+                  onChange={(e) => setIncludePersonalJewelry(e.target.checked)}
+                  className="h-4 w-4 rounded border-slate-300 text-emerald-600 focus:ring-emerald-500"
+                />
+                <span>{t("includeJewelryToggle")}</span>
+              </label>
+            </div>
+          )}
+
+          {mode === "ushur" && (
+            <div className="rounded-2xl border border-slate-200/80 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900/90">
+              <h2 className="mb-3.5 text-sm font-bold uppercase tracking-wide text-slate-700 dark:text-slate-200">
+                {t("ushurInputsTitle")}
+              </h2>
+              <div className="space-y-3.5">
+                <div>
+                  <label className="mb-1 block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                    {t("harvestValueLabel")} ({sym})
+                  </label>
+                  <input
+                    type="number"
+                    min={0}
+                    step={500}
+                    value={harvestValue}
+                    onChange={(e) => setHarvestValue(e.target.value)}
+                    className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                  />
+                </div>
+                <div>
+                  <label className="mb-1 block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                    {t("irrigationTypeLabel")}
+                  </label>
+                  <select
+                    value={irrigationType}
+                    onChange={(e) => setIrrigationType(e.target.value as IrrigationType)}
+                    className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                  >
+                    <option value="rain">{t("irrigRain")}</option>
+                    <option value="irrigated">{t("irrigArtificial")}</option>
+                    <option value="mixed">{t("irrigMixed")}</option>
+                  </select>
+                </div>
+                <p className="text-[11px] leading-relaxed text-slate-500 dark:text-slate-400">
+                  {t("ushurNote")}
+                </p>
+              </div>
+            </div>
+          )}
         </div>
-      </div>
-    </div>
-  );
-}
 
-// Sub-component breakdown card
-interface BreakdownCardProps {
-  title: string;
-  value: number;
-  color: string;
-  formatMoney: (val: number) => string;
-  isLiab?: boolean;
-}
+        {/* RIGHT COLUMN: Live Summary, SVG Visuals & Breakdown */}
+        <div className="space-y-5 lg:col-span-7">
+          {/* Nisab Eligibility Banner */}
+          <div
+            className={`flex items-start gap-3 rounded-2xl border p-4 ${
+              result.meetsNisab
+                ? "border-emerald-200 bg-emerald-50/90 dark:border-emerald-800/60 dark:bg-emerald-950/30"
+                : "border-slate-200 bg-slate-50/90 dark:border-slate-700 dark:bg-slate-800/60"
+            }`}
+          >
+            {result.meetsNisab ? (
+              <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-emerald-600 dark:text-emerald-400" />
+            ) : (
+              <Info className="mt-0.5 h-5 w-5 shrink-0 text-slate-500 dark:text-slate-400" />
+            )}
+            <div className="text-xs sm:text-sm">
+              <p className="font-bold text-slate-900 dark:text-white">
+                {result.meetsNisab ? t("nisabMetTitle") : t("nisabExemptTitle")}
+              </p>
+              <p className="mt-0.5 text-slate-700 dark:text-slate-300">
+                {t("nisabThresholdLabel")}: <strong>{fmtCurrency(result.activeNisabThreshold)}</strong>{" "}
+                ({nisabMetal === "gold" ? `${result.goldNisabGrams}g` : `${result.silverNisabGrams}g`})
+              </p>
+            </div>
+          </div>
 
-function BreakdownCard({ title, value, color, formatMoney, isLiab = false }: BreakdownCardProps) {
-  return (
-    <div className="bg-slate-50 dark:bg-slate-950 border border-slate-200/60 dark:border-slate-800 p-3.5 rounded-2xl flex flex-col justify-between">
-      <div className="flex items-center gap-1.5">
-        <span className={`w-2 h-2 rounded-full ${color}`} />
-        <span className="text-[11px] font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wide truncate">{title}</span>
-      </div>
-      <div className={`text-sm font-black mt-2 ${isLiab ? "text-red-500" : "text-slate-900 dark:text-white"}`}>
-        {formatMoney(value)}
-      </div>
-    </div>
-  );
-}
+          {/* 4 Primary KPI Cards */}
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+            <div className="rounded-2xl border border-emerald-300/80 bg-emerald-50/80 p-3.5 dark:border-emerald-800/60 dark:bg-emerald-950/40">
+              <p className="text-[11px] font-bold uppercase tracking-wide text-emerald-800 dark:text-emerald-300">
+                {t("grandTotalZakatLabel")}
+              </p>
+              <p className="mt-1 text-lg font-extrabold text-slate-900 dark:text-white sm:text-xl">
+                {fmtCurrency(result.grandTotalZakatDue)}
+              </p>
+              <p className="mt-1 text-[11px] text-slate-600 dark:text-slate-400">
+                {result.zakatRatePct.toFixed(result.zakatRatePct === 2.5 ? 1 : 4)}% •{" "}
+                {fmtCurrency(result.monthlyInstallment)}/{t("monthShort")}
+              </p>
+            </div>
 
-// Tooltip helper
-interface InfoTooltipProps {
-  text: string;
-}
+            <div className="rounded-2xl border border-slate-200/80 bg-white p-3.5 dark:border-slate-800 dark:bg-slate-900/90">
+              <p className="text-[11px] font-semibold uppercase text-slate-500 dark:text-slate-400">
+                {t("netWealthLabel")}
+              </p>
+              <p className="mt-1 text-lg font-extrabold text-slate-900 dark:text-white sm:text-xl">
+                {fmtCurrency(result.netZakatableWealth)}
+              </p>
+              <p className="mt-1 text-[11px] text-slate-500 dark:text-slate-400">
+                {t("grossAssetsLabel")}: {fmtCurrency(result.grossZakatableAssets, 0)}
+              </p>
+            </div>
 
-function InfoTooltip({ text }: InfoTooltipProps) {
-  return (
-    <div className="group relative inline-block text-slate-400 hover:text-slate-600 cursor-pointer">
-      <Info size={13} />
-      <div className="opacity-0 group-hover:opacity-100 transition-opacity absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-48 p-2.5 bg-slate-900 text-white text-[10px] rounded-lg shadow-xl pointer-events-none z-50 leading-relaxed font-normal">
-        {text}
-        <div className="absolute top-full left-1/2 -translate-x-1/2 w-2 h-2 bg-slate-900 rotate-45"></div>
+            <div className="rounded-2xl border border-slate-200/80 bg-white p-3.5 dark:border-slate-800 dark:bg-slate-900/90">
+              <p className="text-[11px] font-semibold uppercase text-slate-500 dark:text-slate-400">
+                {t("goldNisabCardLabel")}
+              </p>
+              <p className="mt-1 text-lg font-extrabold text-amber-700 dark:text-amber-400 sm:text-xl">
+                {fmtCurrency(result.goldNisabThreshold, 0)}
+              </p>
+              <p className="mt-1 text-[11px] text-slate-500 dark:text-slate-400">
+                {result.goldNisabGrams}g 24K
+              </p>
+            </div>
+
+            <div className="rounded-2xl border border-slate-200/80 bg-white p-3.5 dark:border-slate-800 dark:bg-slate-900/90">
+              <p className="text-[11px] font-semibold uppercase text-slate-500 dark:text-slate-400">
+                {t("silverNisabCardLabel")}
+              </p>
+              <p className="mt-1 text-lg font-extrabold text-slate-700 dark:text-slate-300 sm:text-xl">
+                {fmtCurrency(result.silverNisabThreshold, 0)}
+              </p>
+              <p className="mt-1 text-[11px] text-slate-500 dark:text-slate-400">
+                {result.silverNisabGrams}g 999
+              </p>
+            </div>
+          </div>
+
+          {/* SVG Chart 1: Zakatable Asset Allocation */}
+          <div className="rounded-2xl border border-slate-200/80 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900/90">
+            <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 className="flex items-center gap-1.5 text-sm font-bold text-slate-900 dark:text-white">
+                  <BarChart3 className="h-4 w-4 text-emerald-500" />
+                  {t("chart1Title")}
+                </h3>
+                <p className="text-xs text-slate-500 dark:text-slate-400">{t("chart1Subtitle")}</p>
+              </div>
+              <div className="flex flex-wrap gap-3 text-[11px] font-medium text-slate-600 dark:text-slate-300">
+                <span className="inline-flex items-center gap-1">
+                  <span className="h-2.5 w-2.5 rounded-sm bg-emerald-500" />
+                  {t("barCash")} ({fmtCurrency(result.cashTotal, 0)})
+                </span>
+                <span className="inline-flex items-center gap-1">
+                  <span className="h-2.5 w-2.5 rounded-sm bg-amber-500" />
+                  {t("barMetals")} ({fmtCurrency(result.metalsZakatableValue, 0)})
+                </span>
+                <span className="inline-flex items-center gap-1">
+                  <span className="h-2.5 w-2.5 rounded-sm bg-indigo-500" />
+                  {t("barInvestments")} ({fmtCurrency(result.investmentsTotal, 0)})
+                </span>
+                {result.businessTotal > 0 && (
+                  <span className="inline-flex items-center gap-1">
+                    <span className="h-2.5 w-2.5 rounded-sm bg-purple-500" />
+                    {t("barBusiness")} ({fmtCurrency(result.businessTotal, 0)})
+                  </span>
+                )}
+              </div>
+            </div>
+            <svg viewBox="0 0 640 44" className="h-auto w-full" role="img" aria-label={t("chart1Title")}>
+              <rect x={0} y={8} width={Math.max(0, (allocationBar.cashPct / 100) * 640)} height={28} rx={5} fill="#10b981" />
+              <rect
+                x={(allocationBar.cashPct / 100) * 640}
+                y={8}
+                width={Math.max(0, (allocationBar.metalsPct / 100) * 640)}
+                height={28}
+                fill="#f59e0b"
+              />
+              <rect
+                x={((allocationBar.cashPct + allocationBar.metalsPct) / 100) * 640}
+                y={8}
+                width={Math.max(0, (allocationBar.invPct / 100) * 640)}
+                height={28}
+                fill="#6366f1"
+              />
+              {allocationBar.bizPct > 0 && (
+                <rect
+                  x={((allocationBar.cashPct + allocationBar.metalsPct + allocationBar.invPct) / 100) * 640}
+                  y={8}
+                  width={Math.max(2, (allocationBar.bizPct / 100) * 640)}
+                  height={28}
+                  rx={4}
+                  fill="#a855f7"
+                />
+              )}
+            </svg>
+          </div>
+
+          {/* SVG Chart 2: Assets vs Liabilities vs Net Wealth & Nisab Marker */}
+          <div className="rounded-2xl border border-slate-200/80 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900/90">
+            <h3 className="mb-1 flex items-center gap-1.5 text-sm font-bold text-slate-900 dark:text-white">
+              <Scale className="h-4 w-4 text-emerald-500" />
+              {t("chart2Title")}
+            </h3>
+            <p className="mb-3 text-xs text-slate-500 dark:text-slate-400">{t("chart2Subtitle")}</p>
+            <svg viewBox="0 0 640 154" className="h-auto w-full" role="img" aria-label={t("chart2Title")}>
+              {[
+                { label: t("grossAssetsLabel"), w: nisabGauge.grossW, val: result.grossZakatableAssets, color: "#10b981", y: 14 },
+                { label: t("liabilitiesLabel"), w: nisabGauge.liabW, val: result.totalDeductibleLiabilities, color: "#f43f5e", y: 58 },
+                { label: t("netWealthLabel"), w: nisabGauge.netW, val: result.netZakatableWealth, color: "#6366f1", y: 102 },
+              ].map((row) => (
+                <g key={row.label}>
+                  <text
+                    x={132}
+                    y={row.y + 18}
+                    textAnchor="end"
+                    className="fill-slate-700 text-[11px] font-semibold dark:fill-slate-200"
+                  >
+                    {row.label}
+                  </text>
+                  <rect x={140} y={row.y + 2} width={Math.max(3, row.w)} height={24} rx={5} fill={row.color} />
+                  <text
+                    x={140 + Math.max(3, row.w) + 8}
+                    y={row.y + 18}
+                    className="fill-slate-900 text-xs font-bold dark:fill-slate-100"
+                  >
+                    {fmtCurrency(row.val, 0)}
+                  </text>
+                </g>
+              ))}
+              {/* Vertical Nisab threshold line */}
+              <line
+                x1={Math.min(585, nisabGauge.nisabX)}
+                x2={Math.min(585, nisabGauge.nisabX)}
+                y1={6}
+                y2={138}
+                stroke="#f59e0b"
+                strokeWidth={2}
+                strokeDasharray="4 3"
+              />
+              <text
+                x={Math.min(585, nisabGauge.nisabX)}
+                y={150}
+                textAnchor="middle"
+                className="fill-amber-600 text-[10px] font-bold dark:fill-amber-400"
+              >
+                {t("nisabLineLabel")}: {fmtCurrency(result.activeNisabThreshold, 0)}
+              </text>
+            </svg>
+          </div>
+
+          {/* Mode-Specific Detail Table */}
+          {mode === "jewelry" && (
+            <div className="rounded-2xl border border-slate-200/80 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900/90">
+              <h3 className="mb-3 text-sm font-bold text-slate-900 dark:text-white">
+                {t("karatTableTitle")}
+              </h3>
+              <div className="overflow-x-auto">
+                <table className="w-full text-left text-xs">
+                  <thead>
+                    <tr className="border-b border-slate-200 text-slate-500 dark:border-slate-800 dark:text-slate-400">
+                      <th className="py-2 pr-3 font-semibold">{t("colKarat")}</th>
+                      <th className="py-2 pr-3 font-semibold">{t("colPurity")}</th>
+                      <th className="py-2 pr-3 font-semibold">{t("colGrossG")}</th>
+                      <th className="py-2 pr-3 font-semibold">{t("colPureG")}</th>
+                      <th className="py-2 font-semibold">{t("colValue")}</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-slate-100 dark:divide-slate-800/80">
+                    {result.karatBreakdown.map((r) => (
+                      <tr key={r.karat} className="text-slate-700 dark:text-slate-200">
+                        <td className="py-2 pr-3 font-bold uppercase">{r.karat.replace("k", "")}K</td>
+                        <td className="py-2 pr-3">{r.purityPct.toFixed(1)}%</td>
+                        <td className="py-2 pr-3">{r.grossGrams.toFixed(1)} g</td>
+                        <td className="py-2 pr-3 font-semibold">{r.pureGrams.toFixed(2)} g</td>
+                        <td className="py-2 font-bold">{fmtCurrency(r.value)}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="mt-3 text-xs text-slate-600 dark:text-slate-400">
+                {t("hanafiDeltaNote")}: <strong>{fmtCurrency(result.hanafiMetalsDeltaZakat)}</strong>
+              </p>
+            </div>
+          )}
+
+          {mode === "ushur" && (
+            <div className="rounded-2xl border border-slate-200/80 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900/90">
+              <div className="mb-4 grid grid-cols-1 gap-3 sm:grid-cols-3">
+                <div className="rounded-xl bg-slate-50 p-3 dark:bg-slate-800/70">
+                  <p className="text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+                    {t("wealthZakatLabel")}
+                  </p>
+                  <p className="mt-0.5 text-base font-bold text-slate-900 dark:text-white">
+                    {fmtCurrency(result.wealthZakatDue)}
+                  </p>
+                </div>
+                <div className="rounded-xl bg-amber-50/80 p-3 dark:bg-amber-950/30">
+                  <p className="text-[11px] font-semibold text-amber-800 dark:text-amber-300">
+                    {t("ushurDueLabel")} ({result.ushurRatePct}%)
+                  </p>
+                  <p className="mt-0.5 text-base font-bold text-slate-900 dark:text-white">
+                    {fmtCurrency(result.ushurDue)}
+                  </p>
+                </div>
+                <div className="rounded-xl bg-emerald-50/80 p-3 dark:bg-emerald-950/30">
+                  <p className="text-[11px] font-semibold text-emerald-800 dark:text-emerald-300">
+                    {t("grandTotalZakatLabel")}
+                  </p>
+                  <p className="mt-0.5 text-base font-bold text-slate-900 dark:text-white">
+                    {fmtCurrency(result.grandTotalZakatDue)}
+                  </p>
+                </div>
+              </div>
+
+              <h3 className="mb-2.5 text-sm font-bold text-slate-900 dark:text-white">
+                {t("asnafTitle")}
+              </h3>
+              <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+                {asnafPlan.map((item) => (
+                  <div
+                    key={item.key}
+                    className="flex items-center justify-between rounded-xl border border-slate-100 bg-slate-50/60 px-3 py-2 text-xs dark:border-slate-800 dark:bg-slate-800/40"
+                  >
+                    <span className="font-medium text-slate-700 dark:text-slate-200">
+                      {t(item.key)} ({item.pct}%)
+                    </span>
+                    <span className="font-bold text-emerald-700 dark:text-emerald-400">
+                      {fmtCurrency((result.grandTotalZakatDue * item.pct) / 100)}
+                    </span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+        </div>
       </div>
     </div>
   );

@@ -1,82 +1,98 @@
 ---
 title: "Calculadora de Zakat"
-metaTitle: "Calculadora de Zakat: Nisab en Oro, Plata y Ahorros"
-description: "Calcule su contribución anual obligatoria de Zakat (2,5 %) sobre efectivo, oro, plata, inversiones y mercancías comerciales aplicando el umbral de Nisab vigente."
-metaDescription: "Calcule su Zakat anual del 2,5 % sobre ahorros, oro, plata, acciones y negocios. Compare el umbral de Nisab en oro (85 g) o plata (595 g) y reste deudas."
-metaKeywords: "calculadora de zakat, calcular zakat oro y plata, umbral de nisab actual, zakat sobre ahorros e inversiones, 2.5 por ciento zakat, calculo zakat en espanol"
+description: "Calcula el Zakat anual (2,5 % lunar o 2,5775 % solar) en 14 divisas con Nisab en oro y plata, pureza de oro 24K–14K, inversiones, criptomonedas, Ushur agrícola y exportación CSV."
+metaTitle: "Calculadora de Zakat 2026 — Nisab Oro y Plata"
+metaDescription: "Calculadora de Zakat 2026: calcula el 2,5 % sobre ahorros, oro 24K–14K, plata, acciones, ETFs, criptomonedas y negocios descontando deudas exigibles + CSV."
 faqs:
-  - question: "¿Debo calcular el umbral de Nisab con el estándar del oro (85 g) o el de la plata (595 g)?"
-    answer: "Ambos estándares tienen respaldo en la jurisprudencia islámica clásica. El Nisab de la plata (595 gramos) establece un umbral monetario mucho más bajo, por lo que numerosas escuelas jurídicas lo recomiendan al resultar más inclusivo y beneficiar en mayor medida a las personas necesitadas. El Nisab del oro (85 gramos de 24 quilates) suele emplearse como referencia de estabilidad del poder adquisitivo para patrimonios en divisas."
-  - question: "¿Pagan Zakat la vivienda habitual donde resido o mi vehículo de uso diario?"
-    answer: "No. Los bienes destinados a cubrir las necesidades básicas de vida del propietario y su familia —incluyendo la vivienda principal, el automóvil de transporte personal, los muebles del hogar, la ropa y las herramientas de su oficio— están totalmente exentos de Zakat, independientemente de su valor económico."
-  - question: "¿Cómo tributan en el Zakat los pisos comprados para alquilar?"
-    answer: "Si usted posee un inmueble destinado al alquiler sin intención de revenderlo a corto plazo, el valor de mercado del edificio o piso está exento de Zakat; únicamente deberá pagar el 2,5 % sobre las rentas netas de alquiler que haya ahorrado y conserve en su cuenta al cumplirse su fecha anual de Hawl. Si compró el inmueble para especular o revenderlo, sí tributa por su valor total de mercado como mercancía comercial."
-  - question: "¿Cómo se calcula el Zakat sobre acciones, fondos indexados y criptomonedas?"
-    answer: "Si mantiene acciones, ETF o criptoactivos para compraventa activa ('trading' a corto plazo), debe aplicar el 2,5 % sobre el 100 % de su valor de mercado en la fecha de cálculo. Si mantiene acciones de empresas reales a largo plazo por sus dividendos, la doctrina financiera islámica permite aplicar el 2,5 % únicamente sobre la proporción de activos líquidos de dichas compañías (estimada habitualmente entre el 25 % y el 30 % del valor de la cartera)."
-  - question: "¿Puedo restar el total de mi hipoteca de mis ahorros antes de calcular el Zakat?"
-    answer: "No debe restar el capital pendiente total de una hipoteca a 20 o 30 años, ya que eso anularía artificialmente la obligación del Zakat y el préstamo está respaldado por un inmueble exento. El criterio contable aceptado consiste en deducir únicamente las deudas ya vencidas, facturas inmediatas o, como máximo, las cuotas de capital exigible en el corto plazo que no puedan cubrirse con sus ingresos salariales ordinarios."
+  - question: "¿Cuál es el umbral del Nisab en oro y plata en 2026?"
+    answer: "El estándar clásico/AAOIFI fija el Nisab en 85 gramos de oro puro 24K o 595 gramos de plata 999, mientras la escuela Hanafi usa 87,48 g de oro (7,5 tolas) o 612,36 g de plata (52,5 tolas). A precios de referencia 2026 (110 €/g oro, 1,28 €/g plata), el Nisab clásico es 9 350 € en oro y 761,60 € en plata."
+  - question: "¿Conviene usar el Nisab de oro o el Nisab de plata?"
+    answer: "Dado que la plata cotiza hoy muy por debajo del oro, el Nisab de plata (~762 €) es mucho menor que el de oro (~9 350 €). La escuela Hanafi y organizaciones benéficas suelen recomendar la plata por precaución para ayudar a más necesitados, mientras muchos consejos contemporáneos usan el oro como medida realista de solvencia."
+  - question: "¿Cómo se calcula el Zakat en joyas de oro de 22K, 21K, 18K o 14K?"
+    answer: "Solo tributa el peso de oro fino 24K contenido, excluyendo aleaciones y piedras preciosas. Multiplica el peso bruto por la pureza (`22K = 91,67 %`, `18K = 75 %`, `14K = 58,33 %`): 40 g de oro 18K equivalen a 30 g de oro puro 24K (3 300 € a 110 €/g)."
+  - question: "¿Por qué la tasa de Zakat del año solar es 2,5775 % en lugar de 2,5 %?"
+    answer: "La tasa canónica del Zakat al-Maal es 1/40 (2,5 %) por año lunar islámico (Hawl, 354,36 días). Si liquidas el Zakat según el calendario solar gregoriano (365,25 días), se aplica el 2,5775 % para compensar los 11 días adicionales."
+  - question: "¿Cómo tributan las acciones, ETFs a largo plazo y criptomonedas?"
+    answer: "Las acciones de trading y criptomonedas tributan sobre el 100 % de su valor de mercado. En ETFs o fondos pasivos a largo plazo, la norma AAOIFI permite aplicar el 2,5 % solo sobre los activos circulantes zakatables de las empresas — aproximado habitualmente al 25 % del valor total (0,625 % efectivo)."
+  - question: "¿Puedo restar el capital completo de mi hipoteca a 25 años?"
+    answer: "No. Según el estándar AAOIFI n.º 35 y la mayoría de eruditos contemporáneos, únicamente se deducen las facturas impagadas, impuestos exigibles y cuotas de deuda a corto plazo del ciclo actual, nunca todo el saldo hipotecario plurianual."
+  - question: "¿Qué tasa se aplica al Zakat agrícola (Ushur)?"
+    answer: "El Zakat agrícola (Ushur) se calcula por separado al cosechar: 10 % para cultivos regados naturalmente por lluvia o manantial, 5 % para riego artificial (bombas/pozos) y 7,5 % para riego mixto."
+  - question: "¿Quiénes son los ocho beneficiarios legítimos (Asnaf) del Zakat?"
+    answer: "El Corán (Sura At-Tawbah 9:60) establece ocho categorías: los pobres (Al-Fuqara), los necesitados (Al-Masakin), administradores del Zakat, corazones por reconciliar, liberación de cautivos, personas endeudadas (Al-Gharimin), en el camino de Dios y viajeros en apuros (Ibn as-Sabil)."
 ---
 
-El **Zakat al-Mal** (Zakat sobre el patrimonio) constituye el tercer pilar del Islam y opera como un sistema contable anual de purificación y redistribución de la riqueza productiva. A diferencia de un impuesto sobre la renta salarial o de una donación voluntaria (*Sadaqah*), el Zakat grava con una tasa fija del **2,5 % (una cuadragésima parte)** el patrimonio líquido y comercial neto que supera el umbral mínimo de exención (**Nisab**) y permanece en posesión del titular durante un ciclo anual completo (**Hawl**). Esta calculadora valora sus activos, ajusta la pureza de sus metales preciosos y deduce sus pasivos exigibles con rigor técnico.
+El **Zakat al-Maal** (azaque patrimonial) es el tercer pilar del Islam: una contribución anual obligatoria equivalente al **2,5 %** (1/40) del patrimonio neto excedente mantenido por encima del umbral **Nisab** durante un año lunar completo (**Hawl**). Un cálculo fiel requiere convertir las joyas de oro según su quilataje en gramos de oro puro `24K`, diferenciar el trading activo de la inversión indexada a largo plazo y deducir exclusivamente deudas exigibles a corto plazo.
 
-## Los dos requisitos de obligatoriedad: El umbral del Nisab y el ciclo lunar (Hawl)
+Nuestra **Calculadora de Zakat 2026** incluye **14 divisas internacionales** con precios de referencia editables que se ajustan automáticamente al cambiar de moneda, selector entre **Nisab de oro y plata**, estándar **clásico (`85 g / 595 g`) o Hanafi (`87,48 g / 612,36 g`)**, tasa **lunar (`2,5 %`) o solar (`2,5775 %`)**, pureza de oro `24K–14K` y módulo separado de **Ushur agrícola (`10 % / 5 % / 7,5 %`)** con guía de reparto entre los **8 Asnaf**. Organiza tu balance familiar con la [Calculadora de Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto) y la [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros).
 
-Para que un patrimonio quede sujeto al pago obligatorio del Zakat deben cumplirse simultáneamente dos condiciones objetivas:
+## Fórmula del Zakat, Pureza por Quilates y Criterio Lunar vs. Solar
 
-1. **Superar el umbral del Nisab:** Es el límite mínimo de riqueza libre de deudas inmediatas por debajo del cual una persona está exenta de pagar Zakat. La tradición profética fijó dos patrones metálicos equivalentes en su época:
-   * **Patrón Oro:** **85 gramos** de oro puro de 24 quilates (20 *Mithqals*).
-   * **Patrón Plata:** **595 gramos** de plata pura de ley 999 (200 *Dirhams*).
-   Debido a la divergencia histórica en la cotización de ambos metales, hoy el Nisab de la plata equivale a una cifra monetaria diez veces menor que el del oro. Si posee únicamente efectivo o inversiones, muchos académicos recomiendan el **Nisab de la plata** por generosidad social hacia los necesitados, mientras que otros consejos financieros autorizan el **Nisab del oro** por reflejar mejor el coste de vida actual.
-2. **Completar el Hawl (Año Lunar):** Su riqueza neta debe mantenerse por encima del Nisab durante **12 meses lunares completos (354 días)**. Basta con fijar una fecha fija anual en el calendario lunar (por ejemplo, en Ramadán): si en esa fecha su patrimonio neto computable supera el Nisab tras haberlo alcanzado un año antes, liquida el 2,5 % sobre el saldo total existente ese día.
+Una vez que tu patrimonio neto zakatable `W_neto` iguala o supera el Nisab durante un *Hawl* completo, el importe anual a pagar resulta de:
 
-## Fórmula contable del Patrimonio Neto Sujeto a Zakat (2,5 %)
+$$
+W_{\text{neto}} = \left(E + P_{\text{Au}} \sum_{k} g_k \frac{k}{24} + P_{\text{Ag}} g_{\text{Ag}} + I_{\text{act}} + p_{\text{LP}} I_{\text{LP}} + N\right) - D_{\text{cp}}, \qquad Z = r_{\text{cal}} \cdot W_{\text{neto}}
+$$
 
-La base imponible del Zakat ($B_{\text{Zakat}}$) se obtiene sumando todas las categorías de riqueza líquida o comercial y restando las obligaciones exigibles a corto plazo:
+- **Conversión de Quilates (`g_k × k/24`):** `24K` (`999`) = `100 %`, `22K` (`916`) = `91,67 %`, `21K` (`875`) = `87,50 %`, `18K` (`750`) = `75,00 %` y `14K` (`585`) = `58,33 %`. Las gemas y engastes quedan exentos.
+- **Vivienda y Bienes Esenciales Exentos:** Tu vivienda habitual, vehículo personal, mobiliario y herramientas de trabajo no tributan (`0 %`); en inmuebles alquilados solo se computan los ingresos netos de alquiler ahorrados en la fecha del Zakat (analiza rentas en la [Calculadora de Propiedad de Alquiler](/es/calculadoras/calculadora-propiedad-alquiler)).
 
-$$B_{\text{Zakat}} = \left( A_{\text{Efectivo}} + A_{\text{Metales}} + A_{\text{Inversiones}} + A_{\text{Comercial}} + C_{\text{Cobrar}} \right) - P_{\text{Exigible}}$$
+## Ejemplo Práctico 2026: Familia en Euros con Oro `18K` y ETFs
 
-Determinada la base neta, la cuota anual a distribuir se calcula mediante:
+Considera un hogar que calcula su Zakat en 2026 con precios de referencia editables de **`110,00 €/g`** para oro `24K` y **`1,28 €/g`** para plata `999` bajo el Nisab clásico de oro (`85 g` = **`9 350,00 €`**):
 
-$$\text{Zakat a Pagar} = \begin{cases} 0,025 \times B_{\text{Zakat}} & \text{si } B_{\text{Zakat}} \ge \text{Nisab} \\ 0 & \text{si } B_{\text{Zakat}} < \text{Nisab} \end{cases}$$
+1. **Efectivo y Ahorros Bancarios:** **`16 000,00 €`** en cuentas corrientes y de ahorro.
+2. **Joyas de Oro `18K` (`40 g` Brutos):** `40 g × (18 / 24) = 30,00 g` de oro fino `24K` × `110,00 €/g` = **`3 300,00 €`**.
+3. **Inversiones:** `5 000 €` en acciones activas (`100 %`) + `12 000 €` en ETFs a largo plazo aplicando la cuota zakatable del `25 %` (`3 000 €`) = **`8 000,00 €`** (sigue tus carteras en la [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones)).
+4. **Activos Brutos menos Pasivos a Corto Plazo:** Total bruto **`27 300,00 €`** menos `1 000 €` de facturas pendientes y `800 €` de impuestos exigibles (`1 800 €`) = **`25 500,00 €`** de patrimonio neto (supera el Nisab de `9 350,00 €`).
+5. **Zakat Anual a Pagar:** Al **2,5 % lunar** corresponden **`637,50 €`** (`53,13 €/mes`), o **`657,26 €`** al **2,5775 % solar**.
 
-*(Nota de calendario: Si calcula su Zakat siguiendo el **año solar gregoriano** de 365,25 días en lugar del lunar de 354,36 días, el tipo se ajusta proporcionalmente al **$2,577\,\%$**).*
+## Tabla de Benchmarks 2026 por Divisa y Estándar
 
-Definición de las partidas patrimoniales:
-* $A_{\text{Efectivo}}$: Saldo en cuentas bancarias, ahorro, depósitos, efectivo físico y divisas.
-* $A_{\text{Metales}}$: Valor del oro y plata ajustado por quilataje ($\text{Peso} \times \frac{\text{Quilates}}{24} \times \text{Precio Gramo 24k}$).
-* $A_{\text{Inversiones}}$: Valor computable de acciones, fondos, criptoactivos y participaciones.
-* $A_{\text{Comercial}}$: Valor de venta actual del inventario y mercancías destinadas al comercio.
-* $C_{\text{Cobrar}}$: Préstamos concedidos a terceros solventes o facturas de cobro seguro.
-* $P_{\text{Exigible}}$: Deudas vencidas, impuestos devengados, salarios debidos y recibos inmediatos.
+| Escenario (Precios Ref. 2026) | Nisab Activo | Oro Fino Equiv. | Patrimonio Neto | Zakat Lunar (2,5 %) | Zakat Solar (2,5775 %) |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Familia EU (`110 €/g` Oro)** | `9 350,00 €` (Oro 85 g) | 30,00 g (`40 g` 18K) | `25 500,00 €` | **`637,50 €`** | `657,26 €` |
+| **Familia DE (`110 €/g` Oro)** | `9 350,00 €` (Oro 85 g) | 45,00 g (`60 g` 18K) | `27 000,00 €` | **`675,00 €`** | `695,92 €` |
+| **Familia EE. UU. (`$117`/g)** | `$9,945.00` (Oro 85 g) | 36,67 g (`40 g` 22K) | `$39,290.00` | **`$982.25`** | `$1,012.70` |
+| **UK Hanafi (`£1.07`/g Plata)** | `£655.23` (Plata 612,36 g) | 45,83 g (`50 g` 22K) | `£22,123.67` | **`£553.09`** | `£570.24` |
 
-## Caso práctico paso a paso: Liquidación anual de Zakat familiar
+**Referencia Ushur Agrícola:** Sobre una cosecha bruta de `10 000 €`, el riego natural por lluvia tributa `1 000,00 €` (`10 %`) y el riego artificial `500,00 €` (`5 %`).
 
-Supongamos que llega la fecha anual de cierre de *Hawl* de un hogar. Ese día, el oro de 24k cotiza a **$80,00\text{ €/g}$** ($\text{Nisab Oro} = 85 \times 80 = \mathbf{6.800,00\text{ €}}$) y la plata pura cotiza a **$0,95\text{ €/g}$** ($\text{Nisab Plata} = 595 \times 0,95 = \mathbf{565,25\text{ €}}$).
+## Notas Prácticas y Aviso
 
-1. **Valoración de los activos computables:**
-   * **Efectivo y bancos ($A_{\text{Efectivo}}$):** Disponen de **$14.500,00\text{ €}$** en cuentas.
-   * **Oro ajustado por quilates ($A_{\text{Metales}}$):** Poseen piezas de oro de **18 quilates** con un peso de $60\text{ gramos}$. Su pureza real es $\frac{18}{24} = 75\,\%$ ($45\text{ gramos}$ de oro fino de 24k), valorado en $45\text{ g} \times 80,00\text{ €/g} = \mathbf{3.600,00\text{ €}}$.
-   * **Inversiones ($A_{\text{Inversiones}}$):** Cartera líquida de acciones y criptoactivos valorada en **$6.400,00\text{ €}$**.
-   * **Derechos de cobro ($C_{\text{Cobrar}}$):** Préstamo familiar cobrable de **$1.500,00\text{ €}$**.
-   * *Suma de Activos Brutos:* $14.500 + 3.600 + 6.400 + 1.500 = \mathbf{26.000,00\text{ €}}$.
-2. **Resta de pasivos exigibles ($P_{\text{Exigible}}$):** Facturas e impuestos devengados pendientes por **$2.200,00\text{ €}$**.
-3. **Cálculo de la base neta y cuota (2,5 %):**
-   $$B_{\text{Zakat}} = 26.000,00 - 2.200,00 = \mathbf{23.800,00\text{ €}} \implies \text{Zakat} = 23.800,00 \times 0,025 = \mathbf{595,00\text{ €}}$$
+- **Conversión de Divisas:** Si posees saldos en euros, dólares, libras o dírhams, conviértelos al tipo vigente en tu fecha de Zakat con la [Calculadora de Divisas](/es/calculadoras/calculadora-de-divisas).
+- **Aviso:** Los precios del oro y la plata precargados son referencias editables de 2026; actualízalos con la cotización real del día y consulta a un erudito cualificado ante estructuras empresariales complejas.
 
-## Tabla de tratamiento patrimonial por categoría de activo
+## Preguntas Frecuentes
 
-| Categoría Patrimonial | Estado frente al Zakat | Regla de Valoración Contable | Tasa |
-| :--- | :--- | :--- | :--- |
-| **Efectivo, cuentas y divisas** | **Sujeto al 100 %** | Saldo líquido total en la fecha de cierre del *Hawl*. | **2,5 %** |
-| **Oro y plata de inversión** | **Sujeto al 100 %** | Peso en gramos puros (ajustado por ley) al precio *spot*. | **2,5 %** |
-| **Vivienda habitual y vehículo** | **Exento (0 %)** | Necesidades básicas personales (*Hajah Asliyyah*). | **0 %** |
-| **Inmuebles en alquiler** | **Solo renta ahorrada** | El edificio está exento; tributa el alquiler neto ahorrado. | **2,5 %** |
-| **Acciones de trading y cripto** | **Sujeto al 100 %** | Valor de liquidación a precio de mercado en el *Hawl*. | **2,5 %** |
-| **Inventario y stock comercial** | **Sujeto al 100 %** | Valor de venta actual (excluyendo maquinaria y local). | **2,5 %** |
-| **Hipoteca a largo plazo** | **No deducible en bloque** | Solo se deduce el recibo vencido o exigible a corto plazo. | Limitada |
+### ¿Cuál es el umbral del Nisab en oro y plata en 2026?
+El estándar clásico/AAOIFI fija el Nisab en 85 gramos de oro puro 24K o 595 gramos de plata 999, mientras la escuela Hanafi usa 87,48 g de oro (7,5 tolas) o 612,36 g de plata (52,5 tolas). A precios de referencia 2026 (110 €/g oro, 1,28 €/g plata), el Nisab clásico es 9 350 € en oro y 761,60 € en plata.
 
-## Criterios clave para evitar errores en su declaración
+### ¿Conviene usar el Nisab de oro o el Nisab de plata?
+Dado que la plata cotiza hoy muy por debajo del oro, el Nisab de plata (~762 €) es mucho menor que el de oro (~9 350 €). La escuela Hanafi y organizaciones benéficas suelen recomendar la plata por precaución para ayudar a más necesitados, mientras muchos consejos contemporáneos usan el oro como medida realista de solvencia.
 
-* **Convierta los quilates antes de valorar el oro:** El precio bursátil corresponde a 24 quilates. Si pesa joyas de 18k (75 % pureza) o 14k (58,5 % pureza) sin factor corrector, sobrevalorará su metal entre un 25 % y un 41 %.
-* **Valore el stock comercial a precio de venta actual:** Los autónomos deben inventariar sus mercancías terminadas al precio de mercado en el *Hawl*, excluyendo mobiliario y maquinaria fija.
-* **Préstamos de dudoso cobro:** No incluya deudas en litigio en su base anual; si logra recuperarlas años después, abone entonces el Zakat de un solo ejercicio sobre el importe cobrado.
+### ¿Cómo se calcula el Zakat en joyas de oro de 22K, 21K, 18K o 14K?
+Solo tributa el peso de oro fino 24K contenido, excluyendo aleaciones y piedras preciosas. Multiplica el peso bruto por la pureza (`22K = 91,67 %`, `18K = 75 %`, `14K = 58,33 %`): 40 g de oro 18K equivalen a 30 g de oro puro 24K (3 300 € a 110 €/g).
+
+### ¿Por qué la tasa de Zakat del año solar es 2,5775 % en lugar de 2,5 %?
+La tasa canónica del Zakat al-Maal es 1/40 (2,5 %) por año lunar islámico (Hawl, 354,36 días). Si liquidas el Zakat según el calendario solar gregoriano (365,25 días), se aplica el 2,5775 % para compensar los 11 días adicionales.
+
+### ¿Cómo tributan las acciones, ETFs a largo plazo y criptomonedas?
+Las acciones de trading y criptomonedas tributan sobre el 100 % de su valor de mercado. En ETFs o fondos pasivos a largo plazo, la norma AAOIFI permite aplicar el 2,5 % solo sobre los activos circulantes zakatables de las empresas — aproximado habitualmente al 25 % del valor total (0,625 % efectivo).
+
+### ¿Puedo restar el capital completo de mi hipoteca a 25 años?
+No. Según el estándar AAOIFI n.º 35 y la mayoría de eruditos contemporáneos, únicamente se deducen las facturas impagadas, impuestos exigibles y cuotas de deuda a corto plazo del ciclo actual, nunca todo el saldo hipotecario plurianual.
+
+### ¿Qué tasa se aplica al Zakat agrícola (Ushur)?
+El Zakat agrícola (Ushur) se calcula por separado al cosechar: 10 % para cultivos regados naturalmente por lluvia o manantial, 5 % para riego artificial (bombas/pozos) y 7,5 % para riego mixto.
+
+### ¿Quiénes son los ocho beneficiarios legítimos (Asnaf) del Zakat?
+El Corán (Sura At-Tawbah 9:60) establece ocho categorías: los pobres (Al-Fuqara), los necesitados (Al-Masakin), administradores del Zakat, corazones por reconciliar, liberación de cautivos, personas endeudadas (Al-Gharimin), en el camino de Dios y viajeros en apuros (Ibn as-Sabil).
+
+## Calculadoras Relacionadas de Patrimonio, Ahorro e Inversión
+
+Gestiona tu patrimonio neto, ahorros, divisas y finanzas personales con nuestras herramientas verificadas:
+
+- **Patrimonio y Ahorro:** [Calculadora de Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto), [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros), [Calculadora de Ahorros de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento), [Calculadora de Certificado de Depósito](/es/calculadoras/calculadora-de-certificado-de-deposito), [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto) y [Calculadora de Divisas](/es/calculadoras/calculadora-de-divisas).
+- **Inversiones y Jubilación:** [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones), [Calculadora de Rendimiento S&P 500](/es/calculadoras/calculadora-de-rendimiento-sp500), [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto), [Calculadora de Reinversión de Dividendos](/es/calculadoras/calculadora-de-reinversion-de-dividendos), [Calculadora de Fondos Mutuos](/es/calculadoras/calculadora-fondos-mutuos), [Calculadora de Bonos](/es/calculadoras/calculadora-de-bonos), [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion), [Calculadora 401(k)](/es/calculadoras/calculadora-401k) y [Calculadora Roth IRA](/es/calculadoras/calculadora-roth-ira).
+- **Inmuebles, Impuestos y Deudas:** [Calculadora de Bienes Raíces](/es/calculadoras/calculadora-bienes-raices), [Calculadora de Propiedad de Alquiler](/es/calculadoras/calculadora-propiedad-alquiler), [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos), [Calculadora de Salario](/es/calculadoras/calculadora-de-salario), [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion), [Calculadora de Consolidación de Deuda](/es/calculadoras/calculadora-de-consolidacion-de-deuda) y [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos).
