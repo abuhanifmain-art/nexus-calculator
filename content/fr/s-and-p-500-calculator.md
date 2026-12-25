@@ -1,79 +1,80 @@
 ---
-title: "Calculatrice de Rendement S&P 500"
-metaTitle: "Calculatrice de Rendement S&P 500 : ETF, DCA et Inflation"
-description: "Projetez la croissance de votre capital sur l'indice S&P 500 avec versements programmés (DCA), dividendes réinvestis et ajustement de l'inflation."
-metaDescription: "Simulez vos gains à long terme sur l'indice S&P 500 : calculez l'effet des intérêts composés, des versements mensuels en ETF et du rendement réel net."
-metaKeywords: "calculatrice rendement S&P 500, simulation ETF S&P 500 PEA, rendement historique S&P 500, intérêts composés bourse, investissement programmé DCA"
-faqs:
-  - question: "Quel est le rendement annuel historique moyen de l'indice S&P 500 ?"
-    answer: "Depuis son élargissement à 500 valeurs en 1957, l'indice S&P 500 affiche un rendement annuel composé (CAGR) nominal d'environ 10,2 % à 10,5 % en dollars avec dividendes réinvestis (Total Return). Une fois déduite l'inflation américaine historique, le rendement réel net de pouvoir d'achat s'établit autour de 6,8 % à 7,0 % par an sur longue période."
-  - question: "Comment investir dans le S&P 500 depuis un PEA en France ?"
-    answer: "Bien que le Plan d'Épargne en Actions (PEA) impose que les fonds détiennent au moins 75 % d'actions européennes, plusieurs émetteurs (Amundi, BNP Paribas Easy) proposent des ETF S&P 500 éligibles au PEA grâce à la réplication synthétique (contrat d'échange de performance ou swap). Cela permet de capter la performance exacte de l'indice américain tout en bénéficiant de l'exonération d'impôt sur le revenu après 5 ans."
-  - question: "Faut-il privilégier un ETF S&P 500 couvert contre le change (EUR Hedged) ?"
-    answer: "Sur un horizon de placement supérieur à 10 ans, la couverture contre le risque de change (Hedged) engendre un coût implicite lié à l'écart de taux directeurs entre la Réserve fédérale américaine (Fed) et la Banque centrale européenne (BCE), qui peut amputer la performance de 1 % à 2 % par an. Les investisseurs de long terme privilégient donc majoritairement les ETF non couverts, réservant les versions Hedged aux horizons courts."
-  - question: "Pourquoi choisir un ETF S&P 500 capitalisant plutôt que distribuant ?"
-    answer: "Un ETF capitalisant (mention Acc ou C) réinvestit automatiquement les dividendes détachés par les 500 entreprises directement à l'intérieur du fonds, sans frais de courtage ni événement fiscal intermédiaire. En Compte-Titres Ordinaire (France) ou en Belgique (où les dividendes perçus subissent un précompte mobilier de 30 % alors que les plus-values sur actions sont exonérées), l'ETF capitalisant accélère considérablement la capitalisation."
-  - question: "Quel taux de rendement retenir pour une simulation prudente sur 15 ou 20 ans ?"
-    answer: "Pour éviter tout biais d'optimisme face aux valorisations boursières élevées, les conseillers en gestion de patrimoine recommandent de simuler un rendement nominal compris entre 8 % et 9 % par an (ou 5,5 % à 6,5 % par an en euros constants hors inflation), tout en soustrayant les frais annuels de gestion de votre enveloppe (0,15 % en ETF sur PEA/CTO, ou 0,65 % à 1 % en contrat d'assurance-vie)."
+metaTitle: "Calculatrice S&P 500 (2026) – Historique & ETF"
+metaDescription: "Backtest réel 1975–2025 du S&P 500 dividendes réinvestis (DRIP), simulation DCA ETF mensuel, inflation réelle Fisher, frais TER et fiscalité PEA/PFU 2026."
+metaKeywords: "calculatrice sp500, rendement sp500, backtest sp500 historique, simulation etf sp500 dca, interets composes sp500, fiscalite pea pfu"
 ---
 
-Créé sous sa forme actuelle en mars 1957, l'indice **S&P 500** (*Standard & Poor's 500*) regroupe les 500 plus grandes entreprises cotées sur les bourses américaines (NYSE et Nasdaq), sélectionnées selon leur capitalisation flottante, leur liquidité et leur rentabilité bénéficiaire. Il concentre près de 80 % de la capitalisation boursière des États-Unis et plus de la moitié de l'indice mondial MSCI World, ce qui en fait le baromètre de référence de l'investissement passif en actions.
+# Calculatrice S&P 500 : Backtest Historique 1975–2025, ETF DCA & Pouvoir d'Achat (2026)
 
-Cette calculatrice de rendement S&P 500 projette l'évolution de votre patrimoine boursier en combinant un capital de départ, des versements mensuels programmés (*Dollar-Cost Averaging* ou DCA), le réinvestissement des dividendes, les frais de gestion du support (ETF) et l'érosion monétaire liée à l'inflation.
+Investir chaque mois dans un ETF **S&P 500** (`ESE` sur PEA, `CSPX`/`VUAA` en UCITS, ou `VOO` aux États-Unis) s'est imposé comme la référence de l'épargne boursière à long terme. Pourtant, projeter un simple taux fixe de `10 %` masque quatre moteurs déterminants : le **réinvestissement des dividendes (DRIP)**, l'**inflation réelle**, les **frais courants (`TER`)** et la **fiscalité (PEA `17,2 %` vs PFU `30 %`)**.
 
-## Rendement nominal, dividendes réinvestis (Total Return) et rendement réel
+Notre calculatrice ci-dessus combine trois moteurs professionnels : un **Simulateur ETF / DCA** (bandes ±2 %, part des dividendes, impact des frais TER et impôts), un **Backtest Historique Audité 1975–2025** (51 années civiles réelles du S&P 500 Total Return, Cours Nu et IPC américain) et un **Solveur d'Objectif de Capital** incluant la règle des 4 %. Pour comparer les moyennes géométriques ou affiner vos placements, utilisez aussi notre [Calculateur de Rendement Moyen](/fr/calculatrices/calculateur-rendement-moyen), la [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes) et la [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement).
 
-Trois notions fondamentales doivent être distinguées pour évaluer vos projections boursières à long terme :
+## Formule de Capitalisation Mensuelle et Valeur Réelle (Inflation)
 
-1. **L'indice nu (*S&P 500 Price Return*)** : il mesure uniquement la variation du cours des 500 actions, hors dividendes distribués.
-2. **L'indice dividendes réinvestis (*S&P 500 Total Return*)** : il intègre le réinvestissement immédiat des dividendes en nouvelles fractions d'actions. Sur 20 à 30 ans, ce réinvestissement génère près de 40 % de la performance cumulée totale grâce aux intérêts composés.
-3. **Le rendement réel corrigé de l'inflation** : pour connaître le pouvoir d'achat futur réel de votre portefeuille en monnaie constante d'aujourd'hui, on applique l'équation de Fisher entre le taux de rendement nominal $R$ et le taux d'inflation annuel $i$ :
+En associant un versement initial `P` à des versements mensuels (`PMT`) sur `t` années (`12t` mois) au rendement net de frais `r_net = (1 + r)(1 − TER) − 1` et à une inflation annuelle `π`, le moteur déduit le taux mensuel effectif `i = (1 + r_net)^(1/12) − 1` puis actualise le capital final en pouvoir d'achat d'aujourd'hui :
 
-$$R_{\text{réel}} = \frac{1 + R}{1 + i} - 1$$
+$$
+FV_{\text{réel}} = \frac{P(1 + i)^{12t} + PMT \cdot \frac{(1 + i)^{12t} - 1}{i}}{(1 + \pi)^{t}}
+$$
 
-Un rendement nominal de **9,50 %** par an avec une inflation moyenne de **2,20 %** correspond à un gain réel de pouvoir d'achat de $\frac{1,095}{1,022} - 1 = 7,14\text{ \%}$ par an.
+Le rendement réel annuel suit exactement l'**Équation de Fisher** (`(1 + r_net)/(1 + π) − 1`). Prolongez vos analyses d'actualisation avec notre [Calculateur de CAGR](/fr/calculatrices/calculateur-de-cagr), le [Calculateur de Valeur Future](/fr/calculatrices/calculateur-valeur-future), le [Calculateur de Valeur Actuelle](/fr/calculatrices/calculateur-valeur-actuelle) et la [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation).
 
-## Modèle mathématique de capitalisation avec versements mensuels (DCA)
+## Résultats Audités du Backtest Historique S&P 500 (1975–2025)
 
-Dans le cadre d'un investissement programmé mensuel sur un ETF indiciel S&P 500 capitalisant, la valeur finale ($VF$) du portefeuille au terme de $n$ mois additionne la capitalisation du versement initial ($C_0$) et la somme géométrique des versements mensuels constants ($V$) :
+Que donne réellement le S&P 500 en traversant le krach Dot-Com (`2000–2002`), la crise financière de `2008` (`-37,00 %`), la baisse de `2022` (`-18,11 %`) et la hausse `2023–2025` (`+26,29 %`, `+25,02 %`, `+17,88 %`) ? Tous les résultats ci-dessous sont calculés par notre moteur (`0,03 %` TER) :
 
-$$VF = C_0 \times (1 + r_m)^n + V \times \frac{(1 + r_m)^n - 1}{r_m}$$
+| Période Historique Auditée | Capital & DCA | Total Versé | Solde Final DRIP | Cours Nu Seul | Bonus Dividendes | Pouvoir d'Achat Réel | TCAC Nom. / Réel | Drawdown Max |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **1975–2025 (51 Ans)** | `10 000 €` Unique | `10 000 €` | **`3 960 289,99 €`** | `983 214,33 €` | **`+2 977 075,66 €`** (`75,2 %`) | `634 155,86 €` | `12,44 %` / `8,48 %` | `-37,66 %` (`42+ / 9-`) |
+| **1995–2025 (31 Ans)** | `10 000 €` Unique | `10 000 €` | **`261 886,87 €`** | `147 661,06 €` | **`+114 225,81 €`** (`43,6 %`) | `120 953,68 €` | `11,11 %` / `8,37 %` | `-37,66 %` (`25+ / 6-`) |
+| **1995–2025 (31 Ans DCA)** | `10 000 €` + `500 €/mois` | `196 000 €` | **`1 548 082,47 €`** | `1 030 769,48 €` | **`+517 312,99 €`** | `714 989,17 €` | `11,11 %` / `8,37 %` | `-37,66 %` (`25+ / 6-`) |
+| **2000–2025 (Sommet Dot-Com)** | `10 000 €` Unique | `10 000 €` | **`74 699,58 €`** | `46 225,33 €` | **`+28 474,25 €`** | `38 783,28 €` | `8,04 %` / `5,35 %` | `-37,66 %` (`20+ / 6-`) |
+| **2006–2025 (20 Dernières Années)** | `10 000 €` Unique | `10 000 €` | **`80 129,48 €`** | `54 509,84 €` | **`+25 619,64 €`** | `48 653,92 €` | `10,97 %` / `8,23 %` | `-37,02 %` (`17+ / 3-`) |
 
-Où chaque paramètre correspond à :
-* $C_0$ : le **capital initial investi** au jour 0.
-* $V$ : le **versement périodique mensuel** consacré à l'achat de parts d'ETF.
-* $r_m$ : le **taux de rendement mensuel net de frais**, soit $r_m = \frac{R - f}{12}$ (avec $R$ la croissance annuelle brute de l'indice et $f$ les frais annuels de l'ETF et de l'enveloppe).
-* $n$ : le **nombre total de mois d'investissement** ($n = \text{Années} \times 12$).
+Les chiffres parlent d'eux-mêmes : entre `1975` et `2025`, les **dividendes réinvestis représentent `75,2 %` du capital final** (quadruplant le solde par rapport au cours nu). Et même un investisseur entré au **pire point haut de l'an 2000** a multiplié sa mise par `7,47×` (`74 699,58 €` nominal, `38 783,28 €` réel) en restant investi. Explorez l'effet boule de neige des dividendes via notre [Calculatrice de Réinvestissement des Dividendes](/fr/calculatrices/calculatrice-de-reinvestissement-des-dividendes), vérifiez vos flux avec la [Calculatrice de TRI](/fr/calculatrices/calculatrice-tri) et mesurez le gain global avec le [Calculateur de ROI](/fr/calculatrices/calculateur-de-roi).
 
-## Exemple chiffré : 20 ans d'investissement programmé sur un ETF S&P 500
+## Projections ETF DCA : ETF Indiciel (`0,03 %–0,07 %`) vs Fonds Actif (`0,75 %`)
 
-Simulons la trajectoire d'une épargnante qui ouvre un Plan d'Épargne en Actions (PEA) avec un versement initial de **10 000 €** ($C_0$) et investit **400 € par mois** ($V$) sur un ETF S&P 500 capitalisant pendant **20 ans** ($n = 240\text{ mois}$), avec une hypothèse de performance nominale nette de frais de **9,00 % par an** ($r_m = \frac{0,09}{12} = 0,0075$, soit $0,75\text{ \%/mois}$).
+Voici l'impact exact des frais courants (`TER`), de l'inflation et de l'impôt sur les plus-values :
 
-1. **Facteur de capitalisation sur 240 mois** : $(1 + 0,0075)^{240} \approx 6,009152$.
-2. **Valeur acquise par le capital initial de 10 000 €** : $VF_{\text{initial}} = 10\,000 \times 6,009152 = 60\,091,52\text{ €}$.
-3. **Valeur acquise par les 240 versements mensuels de 400 €** :
-   $$VF_{\text{versements}} = 400 \times \frac{6,009152 - 1}{0,0075} = 267\,154,75\text{ €}$$
-4. **Patrimoine total au bout de 20 ans** : $VF = 60\,091,52 + 267\,154,75 = 327\,246,27\text{ €}$.
-5. **Analyse de la création de valeur** :
-   * Effort d'épargne total déboursé : $10\,000 + (400 \times 240) = 106\,000,00\text{ €}$.
-   * Plus-values et dividendes capitalisés : **221 246,27 €** (**67,6 %** du capital final).
-   * **Pouvoir d'achat réel** : avec une inflation moyenne de **2,20 %/an** sur 20 ans (diviseur $(1,022)^{20} \approx 1,54532$), ce capital de 327 246,27 € équivaut à **211 766 €** d'aujourd'hui.
+| Scénario ETF DCA | Versé | Solde Nominal | Pouvoir d'Achat Réel | Part DRIP | Impact TER | Net Après Impôt | Bande ±2 % | Revenu Réel 4 %/mois |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **ETF US 20 Ans** (`10k + 500/mois`, `10 %`, `2,5 %` IPC, `0,03 %` TER, `15 %` imp.) | `130 000 €` | **`424 608,97 €`** | `259 126,52 €` (`7,28 %` réel) | `+64 578,83 €` | `-1 795,64 €` | `380 417,62 €` | `329 772` / `549 657 €` | `864 €/mois` |
+| **Fonds Actif 20 Ans** (mêmes paramètres, **`0,75 %` TER**) | `130 000 €` | **`383 882,91 €`** | `234 272,59 €` (`6,51 %` réel) | `+57 503,91 €` | **`-42 521,70 €`** | `345 800,47 €` | `299 404` / `495 028 €` | `781 €/mois` |
+| **ETF 30 Ans** (`10k + 500/mois`, `10 %`, `2,5 %` IPC, `0,03 %` TER, `15 %` imp.) | `190 000 €` | **`1 197 786,77 €`** | `571 036,08 €` (`7,28 %` réel) | `+277 884,69 €` | `-8 128,91 €` | `1 046 618,76 €` | `799 731` / `1 812 807 €` | `1 903 €/mois` |
+| **Plan ETF Europe 20 Ans** (`10k + 300/mois`, `8 %`, `2,2 %` IPC, `0,07 %` TER, `18,46 %` imp.) | `82 000 €` | **`215 183,25 €`** | `139 248,51 €` (`5,60 %` réel) | `+33 171,88 €` | `-2 126,04 €` | `190 597,62 €` | `166 533` / `279 872 €` | `464 €/mois` |
 
-## Comparaison des enveloppes fiscales et supports d'investissement S&P 500
+Un écart de frais de `0,72 %` par an ampute le patrimoine final de **`40 726 €`** en 20 ans. Comparez les frais de gestion sur notre [Calculateur de Fonds Communs](/fr/calculatrices/calculateur-fonds-communs) et simulez votre fiscalité avec la [Calculatrice d'Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu).
 
-Voici le bilan comparatif de notre simulation (**10 000 € + 400 €/mois sur 20 ans**, rendement brut de l'indice de **9,15 %/an**) selon l'enveloppe choisie :
+## Objectif Millionnaire Réel & Préparation de la Retraite
 
-| Enveloppe fiscale & Pays | Frais annuels | Rendement net avant impôt | Capital brut à 20 ans | Fiscalité sur la plus-value | Capital net après impôt |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **PEA (France — ETF Synthétique)** | 0,15 % | 9,00 % | 327 246 € | 17,2 % (Prélèvements sociaux) | **289 192 €** |
-| **CTO (France — ETF Physique)** | 0,07 % | 9,08 % | 330 812 € | 30,0 % (PFU / Flat Tax) | **263 368 €** |
-| **Assurance-Vie (France — UC ETF)** | 0,75 % | 8,40 % | 301 980 € | ~24,7 % (après abattement) | **254 711 €** |
-| **Compte-Titres (Belgique — ETF Acc)** | 0,07 % + TOB | 9,08 % | 330 300 € | 0 % (gestion normale) | **329 904 €** |
-| **CELI (Canada — FNB S&P 500)** | 0,09 % + ret. US | 8,84 % | 320 260 $ | 0 % (Libre d'impôt) | **320 260 $** |
+En **Mode 3 (Objectif Capital)**, atteindre `1 000 000 €` nominaux en 25 ans (`10 000 €` initiaux, `10 %`, `0,03 %` TER) demande **`727,32 €/mois`**, mais `2,5 %` d'inflation ramènent ce million à `539 391 €` en pouvoir d'achat actuel. Pour sécuriser **`1 000 000 €` réels** (`1 853 944 €` nominaux), l'effort mensuel atteint **`1 423,26 €/mois`** (`436 977 €` versés, `76,4 %` d'intérêts composés), générant **`3 333 €/mois`** de rente réelle selon la règle des 4 %.
 
-## Discipline comportementale et gestion du risque de séquence
+Structurez votre stratégie globale avec notre [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite), le [Calculateur 401(k)](/fr/calculatrices/calculateur-401k), la [Calculatrice Roth IRA](/fr/calculatrices/calculatrice-roth-ira), le [Calculateur RMD](/fr/calculatrices/calculateur-rmd), le [Calculateur de Rente](/fr/calculatrices/calculateur-rente), le [Calculateur de Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net), le [Calculateur d'Obligations](/fr/calculatrices/calculateur-d-obligations), la [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne), la [Calculatrice d'Épargne à Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement) et la [Calculatrice Financière](/fr/calculatrices/calculatrice-financiere).
 
-Si le S&P 500 délivre environ 10 % par an en moyenne historique, il traverse régulièrement des marchés baissiers (*bear markets*) avec des replis temporaires de **-30 % à -50 %** (comme en 2000-2002, 2008 ou 2022).
+## Foire Aux Questions (FAQ)
 
-* **Maintenez vos versements programmés (DCA) pendant les baisses** : lorsque l'indice recule de 25 % ou 35 %, vos 400 € mensuels achètent davantage de parts d'ETF à prix décoté, abaissant votre prix de revient unitaire et amplifiant le rebond ultérieur.
-* **Sécurisez progressivement à l'approche du décaissement** : subir un krach juste avant l'achat d'un bien immobilier ou le départ en retraite peut compromettre votre projet. Dès qu'il reste moins de 4 à 5 ans avant l'échéance, transférez chaque année 15 % à 25 % du portefeuille vers des fonds monétaires ou un fonds en euros.
+### 1. Quel est le rendement historique annuel du S&P 500 jusqu'en 2025 ?
+Sur nos 51 années civiles auditées (`1975–2025`), le S&P 500 dividendes réinvestis affiche un **TCAC nominal de `12,44 %`** et un **TCAC réel de `8,48 %`** après `524,5 %` d'inflation cumulée aux États-Unis. Sur les 20 dernières années (`2006–2025`), le rendement annuel ressort à **`10,97 %` nominal** (`8,23 %` réel).
+
+### 2. Quelle est la part des dividendes réinvestis (DRIP) sur le long terme ?
+Entre `1975` et `2025`, `10 000 €` sont passés à `983 214,33 €` en cours nu contre **`3 960 289,99 €`** dividendes réinvestis : les dividendes ont généré **`2 977 075,66 €` (`75,2 %` de la valeur finale)**. Sur `1995–2025`, ils représentent encore `+114 225,81 €` (`43,6 %` du capital).
+
+### 3. Quelle différence fiscale entre PEA (`17,2 %`) et CTO PFU (`30 %`) en France ?
+Sur un **PEA de plus de 5 ans** (via ETF synthétiques éligibles comme `ESE` ou `PSP5`), les gains sont exonérés d'impôt sur le revenu et soumis uniquement aux **`17,2 %` de prélèvements sociaux**. Sur un compte-titres ordinaire (CTO), la flat tax (**PFU `30 %`**) s'applique aux plus-values et dividendes. Les boutons fiscaux du calculateur permettent de comparer instantanément les deux enveloppes.
+
+### 4. Faut-il simuler `10 %` nominal ou `7 %` réel ?
+Notre outil affiche simultanément les deux mesures : avec `10 %` nominal, `2,5 %` d'inflation et `0,03 %` de frais TER, vous obtenez un **TCAC nominal net de `9,97 %`** et un **TCAC réel Fisher de `7,28 %`**, soit `424 608,97 €` nominaux et `259 126,52 €` en euros constants sur 20 ans.
+
+### 5. Que s'est-il passé en investissant juste avant le krach Dot-Com de 2000 ?
+En Mode 2 (`2000–2025`), `10 000 €` placés début 2000 — malgré trois années négatives d'affilée (`2000–2002`) et le `-37,00 %` de `2008` — ont tout de même atteint **`74 699,58 €`** nominaux (**`38 783,28 €`** réels, `8,04 %` TCAC nominal) grâce aux dividendes réinvestis.
+
+### 6. Pourquoi privilégier un ETF S&P 500 à bas frais (`0,03 %–0,15 %`) ?
+Comme le prouve le tableau ci-dessus, un fonds actif facturant `0,75 %` au lieu de `0,03 %` prélève **`40 726 €`** de richesse supplémentaire sur 20 ans (`424 609 €` contre `383 883 €`) pour une exposition boursière identique.
+
+### 7. Combien épargner par mois sur le S&P 500 pour atteindre 1 million d'euros ?
+Avec `10 000 €` de départ à `10 %` (`0,03 %` TER), `500 €/mois` suffisent sur `30` ans pour atteindre **`1 197 786,77 €`** nominaux. Pour sécuriser **`1 000 000 €` réels** en `25` ans (`1 853 944 €` nominaux à `2,5 %` d'inflation), il faut **`1 423,26 €/mois`**.
+
+### 8. À quelle fréquence le S&P 500 termine-t-il une année dans le rouge ?
+De `1975` à `2025` (`51` années civiles), le S&P 500 Total Return a clôturé en hausse **`42` fois (`82,4 %`)** et en baisse seulement **`9` fois (`17,6 %`)** — la meilleure année étant `1995` (`+37,58 %`) et la pire `2008` (`-37,00 %`).

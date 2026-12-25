@@ -1,84 +1,80 @@
 ---
-title: "S&P 500 Rendite-Rechner"
-metaTitle: "S&P 500 Rendite-Rechner: ETF-Sparplan & Zinseszins 2026"
-description: "Simulieren Sie langfristigen Vermögensaufbau mit S&P-500-ETFs – inklusive Zinseszinseffekt, Inflationsbereinigung und DACH-Steuerhinweisen."
-metaDescription: "Berechnen Sie langfristige Renditen für S&P-500-ETFs mit Einmalanlage und Sparplan. Inklusive Zinseszins, Inflation und Steuertipps für Anleger."
-metaKeywords: "sp 500 rendite rechner, s&p 500 etf sparplan rechner, s&p 500 historische rendite, zinseszins rechner etf, us aktien vermögensaufbau, s&p 500 rechner"
-faqs:
-  - question: "Sind 10 % Jahresrendite beim S&P 500 auch für europäische Anleger realistisch?"
-    answer: "Die oft zitierten rund 10 % p. a. beziehen sich auf die historische nominale Gesamtrendite in US-Dollar inklusive reinvestierter Dividenden vor Inflation und Steuern. Für eine seriöse Finanzplanung im Euro- oder Frankenraum sollten Sie nach Abzug von ETF-Kosten und Inflation eher mit 6 % bis 8 % nominal oder rund 5 % bis 6,5 % real kalkulieren."
-  - question: "Sollte ich einen thesaurierenden oder ausschüttenden S&P-500-ETF wählen?"
-    answer: "Für den langfristigen Vermögensaufbau bietet ein thesaurierender ETF meist Vorteile, weil Dividenden automatisch, gebührenfrei und ohne Zeitverzug wiederangelegt werden. Steuerlich sind beide Varianten in Deutschland durch die Vorabpauschale und die 30-prozentige Teilfreistellung weitgehend angeglichen; ein Ausschütter kann jedoch helfen, den jährlichen Sparer-Pauschbetrag gezielt auszunutzen."
-  - question: "Warum bevorzugen Anleger aus DACH S&P-500-ETFs mit Fondsdomizil Irland?"
-    answer: "Aufgrund des Doppelbesteuerungsabkommens zwischen Irland und den USA zahlen physisch replizierende irische UCITS-ETFs nur 15 % US-Quellensteuer auf Dividenden statt 30 % wie bei Fondsdomizil Luxemburg. Synthetische Swap-ETFs auf den S&P 500 profitieren sogar von einer vollständigen Quellensteuerbefreiung auf Indexdividenden."
-  - question: "Lohnt sich ein währungsgesicherter (EUR-Hedged) S&P-500-ETF?"
-    answer: "Auf lange Sicht von 15 oder mehr Jahren schmälert eine permanente Währungsabsicherung häufig die Rendite. Die Absicherungskosten entsprechen im Kern der Zinsdifferenz zwischen US-Dollar und Euro zuzüglich höherer laufender Fondskosten. Über kurze Zeiträume glättet Hedging zwar Wechselkursschwankungen, für langfristige Aktienanleger ist die ungesicherte Variante jedoch meist effizienter."
-  - question: "Wie stark kann ein S&P-500-Portfolio in Börsenkrisen zwischenzeitlich fallen?"
-    answer: "Trotz starker Langfristrendite kam es historisch wiederholt zu Rückschlägen von 30 % bis über 50 %, etwa nach dem Platzen der Dotcom-Blase (2000–2002) oder während der Finanzkrise 2008. Wer einen Anlagehorizont von mindestens 15 Jahren einhält und Sparpläne gerade in Krisenphasen fortführt, hat historisch jedoch in jedem gleitenden 20-Jahres-Zeitraum positive Renditen erzielt."
+metaTitle: "S&P 500 Rendite-Rechner (2026) – ETF & Backtest"
+metaDescription: "Geprüfter S&P 500 Backtest 1975–2025 mit Dividenden (DRIP), ETF-Sparplan-Rechner, reale Fisher-Kaufkraft, TER-Vergleich & 30 % Teilfreistellung 2026."
+metaKeywords: "sp 500 renditerechner, etf sparplan rechner sp 500, sp500 backtest historisch, sp500 zinseszins, s&p 500 rendite, abgeltungsteuer teilfreistellung"
 ---
 
-## Historische Rendite des S&P 500 richtig einordnen
+# S&P 500 Rendite-Rechner: Historischer Backtest 1975–2025 & ETF-Sparplan (2026)
 
-Der **S&P 500** bündelt die 500 größten börsennotierten US-Unternehmen und repräsentiert rund 80 % der gesamten US-Marktkapitalisierung. Seit seiner Einführung in der heutigen Form im Jahr 1957 erwirtschaftete der Index inklusive wiederangelegter Dividenden eine durchschnittliche **nominale Gesamtrendite von knapp 10 % pro Jahr** in US-Dollar. Nach Abzug der historischen US-Inflation verblieb eine **reale Kaufkraftrendite von rund 6,5 % bis 7,0 % p. a.**
+Ein kostengünstiger **S&P 500 ETF-Sparplan** (z. B. `CSPX`, `VUAA`, `SXR8` mit Fondsdomizil Irland oder `VOO` in den USA) zählt weltweit zu den renditestärksten Strategien für den langfristigen Vermögensaufbau. Einfache Zinseszinsrechner mit starren `10 %` verschleiern jedoch vier entscheidende Realitäten: **reinvestierte Dividenden (Thesaurierung / DRIP)**, **reale Kaufkraft nach Inflation**, **laufende Fondskosten (`TER`)** und **Steuern (inkl. 30 % Aktienfonds-Teilfreistellung in Deutschland)**.
 
-Diese Langfristzahlen verleiten allerdings leicht zu linearem Wunschdenken. An der Börse gibt es keine gleichmäßigen Jahreszinsen wie auf einem Sparkonto: Auf Jahre mit +25 % folgen Korrekturen von −20 % oder längere Seitwärtsphasen. Der S&P 500 Rendite-Rechner übersetzt die geglättete Durchschnittsrendite (CAGR) in konkrete Endvermögens-Szenarien und macht sichtbar, welchen Unterschied Zeit, Sparrate und Renditeannahme über Jahrzehnte bewirken.
+Unser interaktiver Rechner oben vereint drei professionelle Analysen: einen **ETF-Sparplan-Simulator** (inklusive ±2 %-Bandbreite, Dividendenanteil, TER-Kostenverlust und Steuerabzug), einen **geprüften S&P 500 Backtest 1975–2025** (51 reale Kalenderjahre mit Gesamtrendite, Kursrendite und US-Verbraucherpreisindex) sowie einen **Sparziel-Rechner** samt realer 4 %-Entnahmerente. Für ergänzende Rendite- und Zinseszinsvergleiche nutzen Sie unseren [Durchschnittliche-Rendite-Rechner](/de/rechner/durchschnittliche-rendite-rechner), den [Zinseszinsrechner](/de/rechner/zinseszinsrechner) und den [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner).
 
-## Die Sparplan- und Zinseszinsformel für Index-Investments
+## ETF-Sparplan-Formel mit TER-Kosten und Realer Kaufkraft
 
-Kombinieren Sie ein Startkapital (`K₀`) mit einem regelmäßigen monatlichen ETF-Sparplan (`S`), wirken zwei Zinseszins-Komponenten parallel. Bei monatlicher Verzinsung (`i = r / 12`) über `n = 12 · t` Monate ergibt sich das nominale Endkapital (`K_n`) nachschüssig aus:
+Bei einer Einmalanlage `P` plus monatlicher Sparrate (`PMT`) über `t` Jahre (`12t` Monate), einer Nettorendite nach TER `r_net = (1 + r)(1 − TER) − 1` und einer jährlichen Inflation `π` ermittelt unsere Engine den effektiven Monatszins `i = (1 + r_net)^(1/12) − 1` und diskontiert das nominale Endkapital auf heutige Kaufkraft:
 
-```
-K_n = K₀ · (1 + i)^n + S · [ ((1 + i)^n − 1) / i ]
-```
+$$
+FV_{\text{real}} = \frac{P(1 + i)^{12t} + PMT \cdot \frac{(1 + i)^{12t} - 1}{i}}{(1 + \pi)^{t}}
+$$
 
-Die Variablen im Überblick:
+Die exakte Realrendite p. a. folgt der **Fisher-Gleichung** (`(1 + r_net)/(1 + π) − 1`). Prüfen Sie Zeitwert- und Wachstumsformeln vertiefend im [CAGR-Rechner](/de/rechner/cagr-rechner), [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner), [Barwertrechner](/de/rechner/barwertrechner) und [Inflationsrechner](/de/rechner/inflationsrechner).
 
-- **`K₀`**: Einmalige Anfangsinvestition zu Beginn des Anlagezeitraums.
-- **`S`**: Monatliche Sparplanrate, die über `n` Monate hinweg investiert wird.
-- **`r`**: Erwartete jährliche Durchschnittsrendite (nach laufenden ETF-Kosten/TER, vor Steuern).
-- **`t`**: Anlagedauer in Jahren (`n = 12 · t`).
+## Geprüfter S&P 500 Backtest (1975–2025): Dividenden-Turbo vs. Nur Kurs
 
-Um zu prüfen, welche **reale Kaufkraft (`K_real`)** Ihr künftiges Vermögen in heutigem Geld besitzt, diskontieren Sie das Endkapital mit der erwarteten jährlichen Inflationsrate (`π`):
+Was brachte der S&P 500 tatsächlich durch Dotcom-Crash (`2000–2002`), Finanzkrise (`-37,00 %` im Jahr `2008`), Bärenmarkt `2022` (`-18,11 %`) und die Rally `2023–2025` (`+26,29 %`, `+25,02 %`, `+17,88 %`)? Alle Kennzahlen stammen direkt aus unserer 51-Jahres-Engine (`0,03 %` TER):
 
-```
-K_real = K_n / (1 + π)^t
-```
+| Geprüfter Zeitraum | Anlage & Sparplan | Eingezahlt | Endwert (DRIP) | Nur Kursrendite | Dividenden-Bonus | Reale Kaufkraft | CAGR Nom. / Real | Max. Drawdown |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **1975–2025 (51 Jahre)** | `10.000 €` Einmalanlage | `10.000 €` | **`3.960.289,99 €`** | `983.214,33 €` | **`+2.977.075,66 €`** (`75,2 %`) | `634.155,86 €` | `12,44 %` / `8,48 %` | `-37,66 %` (`42+ / 9-`) |
+| **1995–2025 (31 Jahre)** | `10.000 €` Einmalanlage | `10.000 €` | **`261.886,87 €`** | `147.661,06 €` | **`+114.225,81 €`** (`43,6 %`) | `120.953,68 €` | `11,11 %` / `8,37 %` | `-37,66 %` (`25+ / 6-`) |
+| **1995–2025 (31 J. Sparplan)** | `10.000 €` + `500 €/Mon.` | `196.000 €` | **`1.548.082,47 €`** | `1.030.769,48 €` | **`+517.312,99 €`** | `714.989,17 €` | `11,11 %` / `8,37 %` | `-37,66 %` (`25+ / 6-`) |
+| **2000–2025 (Dotcom-Hoch)** | `10.000 €` Einmalanlage | `10.000 €` | **`74.699,58 €`** | `46.225,33 €` | **`+28.474,25 €`** | `38.783,28 €` | `8,04 %` / `5,35 %` | `-37,66 %` (`20+ / 6-`) |
+| **2006–2025 (Letzte 20 Jahre)** | `10.000 €` Einmalanlage | `10.000 €` | **`80.129,48 €`** | `54.509,84 €` | **`+25.619,64 €`** | `48.653,92 €` | `10,97 %` / `8,23 %` | `-37,02 %` (`17+ / 3-`) |
 
-## Rechenbeispiel: 10.000 € Startkapital plus 300 € Sparplan über 20 Jahre
+Zwei Fakten stechen hervor: Erstens **vervierfachten reinvestierte Dividenden** das Endkapital seit `1975` (`75,2 %` des Gesamtvermögens!). Zweitens erzielte selbst ein Einstieg auf dem **schlechtesten Punkt des Jahres 2000 (Dotcom-Hoch)** noch eine Ver-`7,47`-fachung (`74.699,58 €` nominal, `38.783,28 €` real). Vergleichen Sie Dividendeneffekte im [Dividenden-Reinvestitionsrechner](/de/rechner/dividenden-reinvestitionsrechner), Sparplan-Zahlungsströme im [IRR-Rechner](/de/rechner/irr-rechner) und Gesamtrenditen im [ROI-Rechner](/de/rechner/roi-rechner).
 
-Eine Anlegerin investiert **10.000 € Startkapital** in einen kostengünstigen S&P-500-ETF (TER 0,07 % p. a.) und richtet einen monatlichen Sparplan über **300 €** ein. Statt mit optimistischen 10 % kalkuliert sie vorsichtiger mit **8,0 % nominaler Rendite p. a.** und einer durchschnittlichen Inflation von **2,2 % p. a.** über **20 Jahre (`n = 240 Monate`)**.
+## ETF-Sparplan-Vergleich: DACH UCITS (`0,07 %` TER) vs. Aktivfonds (`0,75 %` TER)
 
-1. **Eigene Einzahlungen**: `10.000 € + (240 × 300 €) = 82.000 €`.
-2. **Monatlicher Renditefaktor**: `i = 0,08 / 12 = 0,00666667`, daraus folgt `(1 + i)^240 = 4,926803`.
-3. **Wachstum der Einmalanlage**: `10.000 € · 4,926803 = 49.268,03 €`.
-4. **Wachstum des Sparplans**: `300 € · (4,926803 − 1) / 0,00666667 = 176.706,12 €`.
-5. **Nominales Endkapital**: `49.268,03 € + 176.706,12 € = 225.974,15 €`. Der reine **Wertzuwachs von 143.974,15 €** macht über 63 % des Endvermögens aus.
-6. **Kaufkraft in heutigen Euro**: Bei 2,2 % Inflation sinkt der reale Gegenwert auf `225.974,15 € / (1,022)^20 = 146.231,47 €` – immer noch ein substanzieller realer Vermögenszuwachs von fast 78 % gegenüber der nominalen Einzahlungssumme.
+So stark verändern TER-Kosten, Laufzeit und die deutsche Abgeltungsteuer (`26,375 % × 70 % = 18,46 %` effektiv nach `30 %` Teilfreistellung für Aktien-ETFs) das reale Ergebnis:
 
-## Szenarienvergleich: Nominale und reale Entwicklung über 10 bis 30 Jahre
+| Sparplan-Szenario | Eingezahlt | Nominalwert | Reale Kaufkraft | DRIP-Anteil | TER-Verlust | Nach Steuern | Bandbreite ±2 % | 4 %-Realrente/M. |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **DACH UCITS 20 J.** (`10k + 300 €/M.`, `8 %`, `2,2 %` Inf, `0,07 %` TER, `18,46 %` St.) | `82.000 €` | **`215.183,25 €`** | `139.248,51 €` (`5,60 %` real) | `+33.171,88 €` | `-2.126,04 €` | **`190.597,62 €`** | `166.533` / `279.872 €` | `464 €/Mon.` |
+| **US VOO 20 J.** (`10k + 500 €/M.`, `10 %`, `2,5 %` Inf, `0,03 %` TER, `15 %` St.) | `130.000 €` | **`424.608,97 €`** | `259.126,52 €` (`7,28 %` real) | `+64.578,83 €` | `-1.795,64 €` | `380.417,62 €` | `329.772` / `549.657 €` | `864 €/Mon.` |
+| **Aktivfonds 20 J.** (identisch zu VOO, aber **`0,75 %` TER**) | `130.000 €` | **`383.882,91 €`** | `234.272,59 €` (`6,51 %` real) | `+57.503,91 €` | **`-42.521,70 €`** | `345.800,47 €` | `299.404` / `495.028 €` | `781 €/Mon.` |
+| **Langfrist-ETF 30 J.** (`10k + 500 €/M.`, `10 %`, `2,5 %` Inf, `0,03 %` TER, `15 %` St.) | `190.000 €` | **`1.197.786,77 €`** | `571.036,08 €` (`7,28 %` real) | `+277.884,69 €` | `-8.128,91 €` | `1.046.618,76 €` | `799.731` / `1.812.807 €` | `1.903 €/Mon.` |
 
-Wie stark Zeit und Renditeannahme das Ergebnis für exakt dasselbe Budget (10.000 € Start + 300 €/Monat) prägen, zeigt diese Gegenüberstellung (gerundet auf volle Euro, vor Steuern):
+Nur `0,72 %` höhere jährliche Fondskosten vernichten in 20 Jahren **`40.726 €`** Endvermögen! Prüfen Sie Fondskosten im [Investmentfonds-Rechner](/de/rechner/investmentfonds-rechner) und Ihre Steuerlast im [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner).
 
-| Horizont | Einzahlung | 6 % p.a. | 8 % p.a. | 10 % p.a. | Kaufkraft bei 8 % (2 % Infl.) |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| **10 Jahre** | 46.000 € | 67.358 € | 77.080 € | 88.524 € | 63.233 € |
-| **20 Jahre** | 82.000 € | 171.714 € | 225.974 € | 301.091 € | 152.074 € |
-| **30 Jahre** | 118.000 € | 361.580 € | 556.465 € | 876.520 € | 307.208 € |
+## Sparziel `1.000.000 €` Real & Altersvorsorge im DACH-Raum
 
-Der Zinseszinseffekt entfaltet seine volle Wucht erst im dritten Jahrzehnt: Zwischen Jahr 20 und Jahr 30 zahlt die Anlegerin nur noch 36.000 € zusätzlich ein, doch im 8-%-Szenario wächst das Depot in diesem letzten Jahrzehnt um über **330.000 €**. Genau dieser exponentielle Knick erklärt, warum ein früher Sparbeginn mit moderaten Beträgen langfristig meist deutlich mehr Vermögen aufbaut als hohe Nachzahlungen wenige Jahre vor dem Ruhestand.
+Im **Modus 3 (Sparziel-Rechner)** erfordert ein nominales Ziel von `1.000.000 €` in 25 Jahren (`10.000 €` Start, `10 %` Rendite, `0,03 %` TER) eine Sparrate von **`727,32 €/Monat`** — bei `2,5 %` Inflation entspricht dies jedoch nur `539.391 €` heutiger Kaufkraft. Wer **`1.000.000 €` echte Kaufkraft** (`1.853.944 €` nominal) anpeilt, benötigt **`1.423,26 €/Monat`** (`436.977 €` Einzahlungen, `76,4 %` Zinseszinsanteil) und erreicht damit **`3.333 €/Monat`** reale 4 %-Rente.
 
-## Worauf Anleger im DACH-Raum bei S&P-500-ETFs achten müssen
+Stimmen Sie Ihr S&P 500 Depot auf Ruhestand, Sicherheitsbausteine und Gesamtvermögen ab: [Rentenrechner](/de/rechner/rentenrechner), [401(k)-Rechner](/de/rechner/401k-rechner), [Roth-IRA-Rechner](/de/rechner/roth-ira-rechner), [RMD-Rechner](/de/rechner/rmd-rechner), [Annuitätenrechner](/de/rechner/annuitaetenrechner), [Nettovermögen-Rechner](/de/rechner/nettovermoegen-rechner), [Anleihenrechner](/de/rechner/anleihenrechner), [Spar-Rechner](/de/rechner/spar-rechner), [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner) und [Finanzrechner](/de/rechner/finanzrechner).
 
-### Steuerliche Behandlung in Deutschland, Österreich und der Schweiz
+## Häufig Gestellte Fragen (FAQ)
 
-Die Nettorendite hängt maßgeblich vom Wohnsitzstaat ab:
+### 1. Wie hoch war die historische Rendite des S&P 500 bis 2025?
+Über unsere 51 geprüften Kalenderjahre (`1975–2025`) erzielte der S&P 500 inklusive wiederangelegter Dividenden eine **nominale CAGR von `12,44 %`** und eine **inflationsbereinigte Realrendite von `8,48 %`** (nach `524,5 %` kumulierter US-Inflation). In den letzten 20 Jahren (`2006–2025`) lag die Nominal-CAGR bei **`10,97 %`** (`8,23 %` real).
 
-- **Deutschland**: Aktien-ETFs mit mindestens 51 % Aktienquote erhalten gemäß Investmentsteuergesetz eine **30-%-Teilfreistellung**. Auf die verbleibenden 70 % der Erträge fallen 25 % Abgeltungsteuer plus 5,5 % Solidaritätszuschlag an – effektiv also rund **18,46 %** (ohne Kirchensteuer), wobei der jährliche **Sparer-Pauschbetrag** (1.000 € für Ledige, 2.000 € für Verheiratete) vorab greift. Bei thesaurierenden Fonds erhebt die Bank zu Jahresbeginn die sogenannte **Vorabpauschale**, die beim späteren Verkauf angerechnet wird.
-- **Österreich**: Kursgewinne und Ausschüttungen unterliegen **27,5 % Kapitalertragsteuer (KESt)**. Wählen Sie unbedingt einen bei der OeKB registrierten **Meldefonds**, um pauschale Strafbesteuerungen bei Nichtmeldefonds zu vermeiden.
-- **Schweiz**: Private Kapitalgewinne (Kurssteigerungen) sind für Privatanleger **steuerfrei**, während Dividenden – auch bei thesaurierenden ETFs – regulär als Einkommen versteuert werden und das Depot der kantonalen Vermögenssteuer unterliegt.
+### 2. Warum sind thesaurierende irische UCITS-ETFs für DACH-Anleger so beliebt?
+Dank des Doppelbesteuerungsabkommens zwischen Irland und den USA zahlen physische irische S&P 500 UCITS-ETFs (`CSPX`, `VUAA`, `SXR8`, ca. `0,07 %` TER) nur **`15 %` US-Quellensteuer** auf Dividenden statt `30 %` bei Fondsdomizil Luxemburg — und thesaurierende Varianten reinvestieren Ausschüttungen automatisch ohne Ordergebühren.
 
-### Währungsrisiko, Quellensteuer und Entnahmephase steuern
+### 3. Wie wirkt die 30 % Teilfreistellung bei deutschen S&P 500 ETFs?
+Auf Gewinne aus Aktien-ETFs (Aktienquote `>= 51 %`) bleiben in Deutschland `30 %` steuerfrei. Statt `26,375 %` Abgeltungsteuer inkl. Soli (ohne Kirchensteuer) fallen effektiv nur **`18,46 %`** an. In unserem DACH-Beispiel (`10.000 € + 300 €/Monat` über 20 Jahre bei `8 %`) bleiben so **`190.597,62 €`** nach Steuern (Button `18.46% DE ETF` oben aktivieren).
 
-Obwohl Ihr ETF an Xetra oder SIX in Euro bzw. Franken gehandelt wird, tragen Sie wirtschaftlich das **US-Dollar-Wechselkursrisiko**. Wertet der Dollar langfristig gegenüber dem Euro ab, schmälert das Ihre Euro-Rendite; wertet er auf, erhalten Sie zusätzlichen Rückenwind. Achten Sie bei der Produktauswahl auf ein **irisch domiziliertes UCITS-Produkt** (nur 15 % US-Quellensteuer auf Dividenden bei physischer Replikation; 0 % bei Swap-ETFs) und vergleichen Sie neben der laufenden Gesamtkostenquote (TER) unbedingt die historische **Tracking Difference**: Viele große synthetische S&P-500-ETFs schneiden durch die eingesparte Quellensteuer nach Kosten sogar leicht besser ab als der offizielle Netto-Referenzindex. Behalten Sie zugleich die hohe Konzentration im Blick, denn die zehn größten US-Technologie- und Wachstumskonzerne machen regelmäßig über 30 % des gesamten Indexgewichts aus.
+### 4. Wie groß ist der Anteil reinvestierter Dividenden (DRIP) langfristig?
+Von `1975` bis `2025` wuchsen `10.000 €` rein über Kursgewinne auf `983.214,33 €`, mit reinvestierten Dividenden jedoch auf **`3.960.289,99 €`** — ganze **`75,2 %`** des Endvermögens stammten aus dem Zinseszins reinvestierter Dividenden.
 
-Unterschätzen Sie schließlich nicht das **Rendite-Reihenfolge-Risiko (Sequence-of-Returns-Risiko)** gegen Ende Ihres Sparziels. Während ein Börseneinbruch in den ersten Sparjahren sogar günstigere Kaufkurse über den Sparplan ermöglicht, kann ein Kurssturz von 30 % kurz vor Rentenbeginn das Depot empfindlich treffen. Bauen Sie daher fünf Jahre vor geplanten größeren Entnahmen schrittweise einen risikoarmen Puffer aus Tagesgeld oder gestaffeltem Festgeld für zwei bis drei Jahresausgaben auf, statt im Krisentief Aktienanteile verkaufen zu müssen.
+### 5. Was passierte bei einem Einstieg genau am Dotcom-Hoch im Jahr 2000?
+Im Modus 2 (`2000–2025`) überstand eine Einmalanlage von `10.000 €` drei Verlustjahre in Folge (`2000–2002`) sowie `-37,00 %` im Jahr `2008` und wuchs bis Ende `2025` dennoch auf **`74.699,58 €`** nominal (**`38.783,28 €`** real, `8,04 %` Nominal-CAGR).
+
+### 6. Sollte man im Euro-Raum mit `10 %` oder eher `7 %–8 %` planen?
+Die historischen `10 %–12 %` gelten in US-Dollar vor Gebühren, Inflation und Steuern. Für eine realistische Ruhestandsplanung im Euro- oder Frankenraum empfehlen sich `7 %–8 %` nominal (entspricht ca. `5,0 %–5,6 %` real nach `2,2 %` Inflation und `0,07 %` TER) — direkt voreingestellt im Button **DACH ETF-Sparplan**.
+
+### 7. Wie viel Sparrate braucht man für 1 Million Euro im S&P 500?
+Mit `10.000 €` Startkapital bei `10 %` (`0,03 %` TER) überschreiten `500 €/Monat` in 30 Jahren die Million (`1.197.786,77 €` nominal). Für **`1.000.000 €` echte heutige Kaufkraft** in 25 Jahren (`1.853.944 €` nominal bei `2,5 %` Inflation) errechnet Modus 3 genau **`1.423,26 €/Monat`**.
+
+### 8. Wie oft schloss der S&P 500 ein Kalenderjahr im Minus ab?
+In den `51` Kalenderjahren von `1975` bis `2025` beendete der S&P 500 Total Return **`42` Jahre positiv (`82,4 %`)** und nur **`9` Jahre negativ (`17,6 %`)**. Das stärkste Jahr war `1995` (`+37,58 %`), das schwächste `2008` (`-37,00 %`).

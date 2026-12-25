@@ -1,73 +1,80 @@
 ---
-title: "Calculadora de Rendimiento S&P 500"
-metaTitle: "Calculadora de Rendimiento S&P 500 — Interés Compuesto"
-description: "Proyecta el crecimiento de tu patrimonio invirtiendo en el índice S&P 500 con aportaciones periódicas, reinversión de dividendos y ajuste por inflación."
-metaDescription: "Simula cuánto crecerá tu dinero en el S&P 500 a largo plazo con aportes mensuales, interés compuesto, dividendos reinvertidos y rentabilidad real ajustada."
-metaKeywords: "calculadora rendimiento sp500, invertir en sp500 interés compuesto, simulador s&p 500 aportes mensuales, rentabilidad histórica sp500, calculadora ETF sp500"
-faqs:
-  - question: "¿Cuál es la rentabilidad histórica promedio del índice S&P 500?"
-    answer: "Desde su ampliación a 500 empresas en 1957, el S&P 500 ha generado una rentabilidad anualizada compuesta (CAGR) nominal de entre el 10,2 % y el 10,5 % incluyendo la reinversión de dividendos. Descontando la inflación histórica estadounidense, el retorno real se sitúa en torno al 6,8 % – 7,2 % anual."
-  - question: "¿Es mejor invertir mediante un ETF de acumulación o uno de distribución?"
-    answer: "En la fase de creación de patrimonio, un ETF o fondo indexado de acumulación (como VUAA o CSPX bajo normativa UCITS) es fiscalmente más eficiente porque reinvierte los dividendos internamente sin pasar por tu cuenta personal, difiriendo el impuesto sobre las ganancias hasta el día en que vendas tus participaciones."
-  - question: "¿Qué diferencia hay entre un fondo indexado y un ETF del S&P 500 para un inversor en España o Latinoamérica?"
-    answer: "En España, los fondos indexados permiten traspasar el capital de un fondo a otro sin tributar por las plusvalías (diferimiento fiscal), ventaja que no tienen los ETFs. En Latinoamérica, los ETFs cotizados en mercados locales (como el SIC en México) o a través de brókers internacionales suelen ofrecer menor coste y mejor liquidez que los fondos bancarios locales."
-  - question: "¿Debo cubrir el riesgo de divisa (EUR Hedged) al invertir en el S&P 500 a largo plazo?"
-    answer: "A plazos superiores a 10 o 15 años, las grandes multinacionales del S&P 500 ya generan cerca del 40 % de sus ingresos fuera de Estados Unidos, lo que actúa como cobertura natural. Los fondos con cobertura de divisa (Hedged) soportan el coste del diferencial de tipos de interés entre la Fed y el BCE, restando rentabilidad neta a largo plazo."
-  - question: "¿Qué ocurre si el mercado sufre una caída del 30 % mientras hago aportaciones mensuales?"
-    answer: "Mediante la estrategia de aportaciones periódicas constantes (Dollar-Cost Averaging o DCA), las caídas bursátiles te permiten adquirir un mayor número de participaciones con el mismo importe mensual, reduciendo tu precio medio de compra y acelerando la recuperación cuando el ciclo alcista regresa."
+metaTitle: "Calculadora S&P 500 (2026) – Histórico y ETF DCA"
+metaDescription: "Backtest real 1975–2025 del S&P 500 con dividendos (DRIP), simulador ETF DCA mensual, inflación real Fisher, comisiones TER e impuestos 2026."
+metaKeywords: "calculadora sp500, rendimiento sp500, backtest historico sp500, invertir en sp500 etf, interes compuesto sp500, rentabilidad real fisher"
 ---
 
-El índice **S&P 500** agrupa a las 500 mayores empresas cotizadas de Estados Unidos —que representan aproximadamente el 80 % de la capitalización bursátil estadounidense y cerca del 50 % del mercado mundial de renta variable— y constituye el estándar de referencia para la inversión pasiva a largo plazo. La clave de su capacidad para multiplicar el patrimonio no reside en acertar el momento exacto de entrada al mercado, sino en combinar el **interés compuesto**, la **reinversión automática de dividendos** y la disciplina de las **aportaciones periódicas mensuales** (*Dollar-Cost Averaging*).
+# Calculadora de Rendimiento S&P 500: Backtest 1975–2025, ETF DCA y Valor Real (2026)
 
-Esta calculadora proyecta el valor futuro de tu cartera diferenciando entre el capital aportado de tu bolsillo, las ganancias generadas por la capitalización compuesta y el poder adquisitivo real tras descontar el efecto de la inflación.
+Invertir periódicamente en un fondo indexado o ETF del **S&P 500** (`VOO`, `CSPX`, `VUAA`) constituye una de las estrategias más eficaces para construir patrimonio a largo plazo. Sin embargo, las calculadoras genéricas que solo proyectan un `10%` lineal ocultan cuatro variables decisivas: la **reinversión de dividendos (DRIP)**, la **inflación (IPC)**, las **comisiones anuales (`TER`)** y las **caídas bursátiles históricas**.
 
-## Fórmula del interés compuesto con aportaciones mensuales y ajuste por inflación
+La herramienta interactiva superior integra tres motores profesionales: un **Simulador ETF / DCA** (con banda de sensibilidad ±2%, desglose de dividendos, arrastre de comisiones e impuestos), un **Backtest Histórico Auditado 1975–2025** (51 años reales del S&P 500 con Retorno Total, Solo Precio e IPC estadounidense) y un **Calculador de Objetivo Patrimonial** con renta real según la regla del 4%. Complemente su análisis con nuestra [Calculadora de Rendimiento Promedio](/es/calculadoras/calculadora-rendimiento-promedio), la [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto) y la [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones).
 
-Para calcular con rigor la evolución de una cartera indexada al S&P 500 que combina un capital inicial con compras periódicas mensuales, se suma la capitalización del desembolso único inicial y el valor futuro de una renta constante:
+## Fórmula de Capitalización Mensual y Poder Adquisitivo Real
 
-$$VF = V_0 \left(1 + \frac{r}{12}\right)^{12t} + A \cdot \frac{\left(1 + \frac{r}{12}\right)^{12t} - 1}{\frac{r}{12}}$$
+Al combinar un capital inicial `P` con aportes mensuales (`PMT`) durante `t` años (`12t` meses) a una rentabilidad neta de comisiones `r_net = (1 + r)(1 − TER) − 1` y una inflación anual `π`, nuestro motor calcula la tasa efectiva mensual `i = (1 + r_net)^(1/12) − 1` y descuenta el patrimonio futuro a poder adquisitivo actual:
 
-Donde las variables del modelo son:
+$$
+FV_{\text{real}} = \frac{P(1 + i)^{12t} + PMT \cdot \frac{(1 + i)^{12t} - 1}{i}}{(1 + \pi)^{t}}
+$$
 
-* **$VF$**: Valor futuro nominal de la cartera al concluir el horizonte de inversión.
-* **$V_0$**: Inversión o capital inicial aportado en el momento cero.
-* **$A$**: Aportación periódica mensual constante.
-* **$r$**: Tasa de rentabilidad anual nominal esperada (en tanto por uno), neta de la comisión anual de gestión del fondo (*TER*).
-* **$t$**: Horizonte temporal expresado en años ($12t$ equivale al número total de meses de capitalización).
+La tasa real anual exacta se determina mediante la **Ecuación de Fisher** (`(1 + r_net)/(1 + π) − 1`), evitando la imprecisión de restar la inflación directamente. Compare tasas compuestas y valor temporal del dinero en nuestra [Calculadora de CAGR](/es/calculadoras/calculadora-de-cagr), la [Calculadora de Valor Futuro](/es/calculadoras/calculadora-valor-futuro), la [Calculadora de Valor Presente](/es/calculadoras/calculadora-valor-presente) y la [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion).
 
-Dado que un horizonte de 15 a 30 años conlleva pérdida de poder de compra monetario, el rendimiento real ajustado por inflación ($r_{\text{real}}$) se determina mediante la **ecuación de Fisher**, donde $\pi$ representa la tasa de inflación anual media:
+## Resultados Auditados del Backtest Histórico S&P 500 (1975–2025)
 
-$$r_{\text{real}} = \frac{1 + r_{\text{nominal}}}{1 + \pi} - 1$$
+¿Cuánto rindió realmente el S&P 500 atravesando la burbuja puntocom (`2000–2002`), la crisis financiera (`-37,00%` en `2008`), el desplome de `2022` (`-18,11%`) y el rally `2023–2025` (`+26,29%`, `+25,02%`, `+17,88%`)? Todos los valores están verificados con nuestro motor (`0,03%` TER):
 
-## Simulación real: 10.000 € iniciales más 300 € al mes durante 25 años
+| Ventana Histórica Auditada | Estrategia Inicial / DCA | Aportado | Saldo Final DRIP | Solo Precio | Bono Dividendos | Valor Real (IPC) | CAGR Nom. / Real | Drawdown Máx. |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **1975–2025 (51 Años)** | `10.000 €` Inicial | `10.000 €` | **`3.960.289,99 €`** | `983.214,33 €` | **`+2.977.075,66 €`** (`75,2%`) | `634.155,86 €` | `12,44%` / `8,48%` | `-37,66%` (`42+ / 9-`) |
+| **1995–2025 (31 Años)** | `10.000 €` Inicial | `10.000 €` | **`261.886,87 €`** | `147.661,06 €` | **`+114.225,81 €`** (`43,6%`) | `120.953,68 €` | `11,11%` / `8,37%` | `-37,66%` (`25+ / 6-`) |
+| **1995–2025 (31 Años DCA)** | `10.000 €` + `500 €/mes` | `196.000 €` | **`1.548.082,47 €`** | `1.030.769,48 €` | **`+517.312,99 €`** | `714.989,17 €` | `11,11%` / `8,37%` | `-37,66%` (`25+ / 6-`) |
+| **2000–2025 (Pico Puntocom)** | `10.000 €` Inicial | `10.000 €` | **`74.699,58 €`** | `46.225,33 €` | **`+28.474,25 €`** | `38.783,28 €` | `8,04%` / `5,35%` | `-37,66%` (`20+ / 6-`) |
+| **2006–2025 (Últimos 20 Años)** | `10.000 €` Inicial | `10.000 €` | **`80.129,48 €`** | `54.509,84 €` | **`+25.619,64 €`** | `48.653,92 €` | `10,97%` / `8,23%` | `-37,02%` (`17+ / 3-`) |
 
-Supongamos que un inversor inicia una cartera indexada al S&P 500 con **10.000 €** (`USD 10,000`) y programa una transferencia automática mensual de **300 €** (`USD 300`) durante **25 años** ($12t = 300\text{ meses}$). Asumimos una rentabilidad nominal neta del **9,60 % anual** (ligeramente por debajo del promedio histórico del 10,2 % tras descontar un 0,07 % de comisión TER y retenciones internas sobre dividendos).
+Dos conclusiones sobresalen: primero, la **reinversión de dividendos multiplicó por cuatro** el patrimonio en `1975–2025` (aportando el `75,2%` del capital final). Segundo, incluso quien invirtió en el **peor momento histórico (enero de 2000)** multiplicó su capital `7,47×` (`74.699,58 €` nominales, `38.783,28 €` reales) manteniendo la inversión. Profundice en la acumulación de dividendos con nuestra [Calculadora de Reinversión de Dividendos](/es/calculadoras/calculadora-de-reinversion-de-dividendos), analice flujos de caja en la [Calculadora de TIR](/es/calculadoras/calculadora-tir) y mida la rentabilidad total con la [Calculadora de ROI](/es/calculadoras/calculadora-de-roi).
 
-1. **Tasa mensual equivalente ($r/12$)**: Dividimos $0,096 / 12 = 0,008$ (0,80 % de crecimiento compuesto mensual).
-2. **Factor de capitalización a 300 meses**: Calculamos $(1 + 0,008)^{300} = (1,008)^{300} = 10,91895$.
-3. **Crecimiento del capital inicial ($V_0$)**:
-   $$10.000 \times 10,91895 = 109.189,50\text{ €}$$
-4. **Crecimiento de las 300 aportaciones mensuales ($A$)**:
-   $$300 \cdot \frac{10,91895 - 1}{0,008} = 300 \cdot \frac{9,91895}{0,008} = 300 \times 1.239,86875 = 371.960,63\text{ €}$$
-5. **Patrimonio total acumulado ($VF$)**: Al sumar ambos bloques ($109.189,50 + 371.960,63$), la cartera alcanza **481.150,13 €**.
-6. **Balance de esfuerzo frente a interés compuesto**: De esos 481.150,13 € finales, el inversor solo ha desembolsado de su bolsillo **100.000 €** ($10.000\text{ €}$ iniciales + $90.000\text{ €}$ en cuotas mensuales). Los **381.150,13 € restantes (el 79,2 % del patrimonio)** son beneficio puro generado por el interés compuesto.
-7. **Ajuste a poder adquisitivo actual**: Si aplicamos una inflación media del 2,5 % anual durante 25 años ($(1,025)^{25} = 1,85394$), esos 481.150,13 € futuros equivalen a **259.528,42 € de poder de compra actual**.
+## Escenarios ETF DCA: Índice Bajo Coste (`0,03%–0,07%`) vs. Fondo Activo (`0,75%`)
 
-## Comparativa de vehículos para invertir en el S&P 500 (España y Latinoamérica)
+Esta comparativa verificada refleja el impacto de las comisiones (`TER`), la inflación y la fiscalidad al reembolso:
 
-La elección del instrumento financiero y su estructura de comisiones (TER) impacta directamente en la rentabilidad neta acumulada:
+| Escenario ETF DCA | Aportado | Saldo Nominal | Poder Adquisitivo Real | Impulso DRIP | Coste TER | Saldo Neto Imp. | Banda ±2% | Renta Real 4%/mes |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **ETF EE.UU. 20 Años** (`10k + 500/mes`, `10%`, `2,5%` IPC, `0,03%` TER, `15%` imp.) | `130.000 €` | **`424.608,97 €`** | `259.126,52 €` (`7,28%` real) | `+64.578,83 €` | `-1.795,64 €` | `380.417,62 €` | `329.772` / `549.657 €` | `864 €/mes` |
+| **Fondo Activo 20 Años** (mismos datos, **`0,75%` TER**) | `130.000 €` | **`383.882,91 €`** | `234.272,59 €` (`6,51%` real) | `+57.503,91 €` | **`-42.521,70 €`** | `345.800,47 €` | `299.404` / `495.028 €` | `781 €/mes` |
+| **ETF 30 Años** (`10k + 500/mes`, `10%`, `2,5%` IPC, `0,03%` TER, `15%` imp.) | `190.000 €` | **`1.197.786,77 €`** | `571.036,08 €` (`7,28%` real) | `+277.884,69 €` | `-8.128,91 €` | `1.046.618,76 €` | `799.731` / `1.812.807 €` | `1.903 €/mes` |
+| **Plan ETF Europa 20 Años** (`10k + 300/mes`, `8%`, `2,2%` IPC, `0,07%` TER, `18,46%` imp.) | `82.000 €` | **`215.183,25 €`** | `139.248,51 €` (`5,60%` real) | `+33.171,88 €` | `-2.126,04 €` | `190.597,62 €` | `166.533` / `279.872 €` | `464 €/mes` |
 
-| Vehículo de Inversión | Ejemplos de Referencia (Tickers / ISIN) | Comisión Anual (TER) | Tratamiento de Dividendos | Ventaja Fiscal y Operativa Principal |
-| :--- | :--- | :--- | :--- | :--- |
-| **Fondo Indexado UCITS (Acumulación)** | Vanguard U.S. 500 Stock Index / Fidelity S&P 500 | 0,06 % – 0,10 % | Reinversión automática interna | En España permite traspasos entre fondos sin pagar IRPF hasta el reembolso final |
-| **ETF UCITS Europeo (Acumulación)** | iShares Core S&P 500 (`CSPX`) / Vanguard (`VUAA`) | 0,07 % | Reinversión automática (retención 15 % en origen por tratado Irlanda-EE. UU.) | Ideal en Latinoamérica y Europa para diferir impuestos sobre dividendos sin riesgo de impuesto sucesorio de EE. UU. |
-| **ETF Estadounidense (Distribución)** | Vanguard (`VOO`) / SPDR (`SPY`) / iShares (`IVV`) | 0,03 % – 0,09 % | Pago en efectivo trimestral | Máxima liquidez mundial; sujeto a retención en origen de EE. UU. (15 % o 30 % según formulario W-8BEN) |
-| **Fondo Bancario Tradicional Bolsa USA** | Fondos comercializados en sucursales bancarias | 1,25 % – 1,85 % | Variable | Ninguna: una comisión del 1,50 % anual drena más del 28 % del patrimonio total a 25 años |
+Una diferencia de apenas `0,72%` en comisión anual destruye **`40.726 €`** en 20 años. Evalúe comisiones de fondos en la [Calculadora de Fondos Mutuos](/es/calculadoras/calculadora-fondos-mutuos) y simule su carga tributaria en la [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos).
 
-## El impacto silencioso de las comisiones y la volatilidad del mercado
+## Cómo Alcanzar `1.000.000 €` Reales y Planificar la Jubilación
 
-Al interpretar las proyecciones de la calculadora, ten presentes tres reglas fundamentales de la inversión indexada:
+En el **Modo 3 (Objetivo Capital)**, reunir `1.000.000 €` nominales en 25 años (partiendo de `10.000 €` al `10%` con `0,03%` TER) exige **`727,32 €/mes`**, pero con un `2,5%` de inflación solo equivaldrá a `539.391 €` actuales. Para asegurar **`1.000.000 €` en poder adquisitivo real** (`1.853.944 €` nominales) necesita **`1.423,26 €/mes`** (`436.977 €` aportados y `76,4%` de interés compuesto), logrando **`3.333 €/mes`** reales bajo la regla del 4%.
 
-* **Vigila el coste anual (TER) por debajo del 0,15 %**: En el ejemplo anterior de 25 años, si en lugar de invertir mediante un ETF o fondo indexado con un TER del 0,07 % utilizas un fondo bancario que cobra un 1,57 % anual, tu rentabilidad neta cae del 9,60 % al 8,10 %. Ese diferencial del 1,5 % reduce tu capital final de **481.150 € a 365.420 €**, haciéndote perder **115.730 €** en comisiones acumuladas.
-* **La rentabilidad del 10 % no es lineal**: El S&P 500 rara vez sube exactamente un 10 % en un año natural; su promedio histórico es el resultado de años alcistas del +25 % combinados con correcciones severas del -20 % al -35 % (como ocurrió en 2001, 2008 o 2022). Interrumpir las aportaciones mensuales durante los mercados bajistas destruye la ventaja matemática del *Dollar-Cost Averaging*.
-* **Mitigación del riesgo de secuencia al acercarte al retiro**: Si vas a necesitar rescatar el capital en un plazo fijo, conviene trasladar progresivamente entre un 20 % y un 40 % de la cartera hacia renta fija de corto plazo o fondos monetarios durante los últimos 5 años previos a la jubilación para evitar vender acciones en medio de una recesión puntual.
+Integre su cartera del S&P 500 con su plan de retiro y liquidez mediante nuestra [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion), [Calculadora 401(k)](/es/calculadoras/calculadora-401k), [Calculadora Roth IRA](/es/calculadoras/calculadora-roth-ira), [Calculadora RMD](/es/calculadoras/calculadora-rmd), [Calculadora de Anualidad](/es/calculadoras/calculadora-anualidad), [Calculadora de Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto), [Calculadora de Bonos](/es/calculadoras/calculadora-de-bonos), [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros), [Calculadora de Cuenta de Ahorros de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento) y [Calculadora Financiera](/es/calculadoras/calculadora-financiera).
+
+## Preguntas Frecuentes
+
+### 1. ¿Cuál ha sido el rendimiento histórico real del S&P 500 hasta 2025?
+En nuestro registro auditado de 51 años (`1975–2025`), el S&P 500 obtuvo un **`12,44%` nominal anual** con dividendos reinvertidos y un **`8,48%` real anual** tras un `524,5%` de inflación estadounidense acumulada. En los últimos 20 años (`2006–2025`), la CAGR nominal fue del **`10,97%`** (`8,23%` real).
+
+### 2. ¿Cuánto peso tienen los dividendos reinvertidos (DRIP) en el S&P 500?
+De `1975` a `2025`, `10.000 €` crecieron a `983.214,33 €` solo por precio frente a **`3.960.289,99 €`** reinvirtiendo dividendos: los dividendos generaron **`2.977.075,66 €` (`75,2%` del saldo final)**. Entre `1995` y `2025` aportaron `114.225,81 €` sobre una inversión única de `10.000 €`.
+
+### 3. ¿Conviene proyectar un `10%` nominal o un `7%` real?
+Nuestro simulador calcula ambos al instante: al introducir `10%` nominal, `2,5%` de inflación y `0,03%` de TER, obtiene una **CAGR nominal neta del `9,97%`** y una **CAGR real Fisher del `7,28%`**, mostrando `424.608,97 €` nominales y `259.126,52 €` en poder adquisitivo actual a 20 años.
+
+### 4. ¿Qué ETF UCITS conviene a inversores europeos frente a VOO o SPY?
+En Europa, los ETF UCITS domiciliados en Irlanda como `CSPX` o `VUAA` (`0,07%` TER) son acumulativos y reducen la retención en origen sobre dividendos estadounidenses del `30%` al `15%` gracias al convenio Irlanda–EE.UU., superando en eficiencia fiscal a fondos luxemburgueses físicos o fondos activos del `0,75%`.
+
+### 5. ¿Qué ocurrió si invertiste justo antes del desplome puntocom de 2000?
+El backtest `2000–2025` demuestra que `10.000 €` invertidos al comienzo del año 2000 —soportando caídas consecutivas en 2000, 2001, 2002 y el `-37,00%` de 2008— crecieron hasta **`74.699,58 €`** nominales (**`38.783,28 €`** reales, `8,04%` CAGR nominal) gracias a mantener la posición y reinvertir dividendos.
+
+### 6. ¿Cómo tributan las ganancias del S&P 500 en España frente a EE.UU.?
+En España, las plusvalías y dividendos tributan en la Base del Ahorro por tramos progresivos (`19%` hasta `6.000 €`, `21%` hasta `50.000 €`, `23%` hasta `200.000 €`, hasta el `28%` o `30%` en rentas muy altas), aunque los fondos indexados traspasables permiten diferir el impuesto hasta el reembolso definitivo. Use los botones fiscales del simulador para ajustar su tipo efectivo.
+
+### 7. ¿Cuánto aportar al mes en el S&P 500 para alcanzar un millón?
+Partiendo de `10.000 €` al `10%` (`0,03%` TER), aportar `500 €/mes` supera el millón nominal en 30 años (`1.197.786,77 €`). Para asegurar **`1.000.000 €` reales en 25 años** (`1.853.944 €` nominales con `2,5%` de inflación), el Modo 3 calcula **`1.423,26 €/mes`**.
+
+### 8. ¿Con qué frecuencia cierra el S&P 500 un año en negativo?
+En los `51` años naturales entre `1975` y `2025`, el índice S&P 500 Total Return cerró en positivo en **`42` años (`82,4%`)** y en negativo solo en **`9` años (`17,6%`)**, con `1995` (`+37,58%`) como mejor año y `2008` (`-37,00%`) como el peor.
