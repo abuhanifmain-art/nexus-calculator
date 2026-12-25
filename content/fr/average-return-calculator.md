@@ -1,91 +1,83 @@
 ---
-title: "Calculateur de Rendement Moyen"
-metaTitle: "Calculateur de Rendement Moyen : Arithmétique et TCAC"
-description: "Calculez le rendement moyen arithmétique et le taux de croissance annuel composé (TCAC) d'un portefeuille financier ou immobilier sur plusieurs périodes."
-metaDescription: "Calculez gratuitement le rendement moyen arithmétique et géométrique (TCAC) de vos placements. Comparez la performance réelle et l'effet de la volatilité."
-metaKeywords: "calculateur rendement moyen, rendement moyen arithmétique, rendement géométrique, TCAC, taux de croissance annuel composé, performance portefeuille, volatilité rendement"
-faqs:
-  - question: "Quelle est la différence entre le rendement moyen arithmétique et le rendement géométrique ?"
-    answer: "Le rendement arithmétique additionne les performances annuelles puis les divise par le nombre d'années, en ignorant la capitalisation. Le rendement géométrique (ou TCAC) intègre l'effet composé des gains et des pertes successifs sur la base réelle du capital réinvesti à chaque période. Dès que les rendements varient d'une année sur l'autre, la moyenne géométrique est toujours inférieure à la moyenne arithmétique."
-  - question: "Pourquoi une baisse de 50 % suivie d'une hausse de 50 % ne ramène-t-elle pas le portefeuille à l'équilibre ?"
-    answer: "Si un capital de 10 000 € subit une perte de 50 %, il tombe à 5 000 €. Une hausse ultérieure de 50 % s'applique sur cette nouvelle base de 5 000 €, ce qui génère un gain de 2 500 € et porte le capital à 7 500 €. Bien que la moyenne arithmétique soit de 0 % ((-50 % + 50 %) / 2), la perte réelle est de 25 %, soit un rendement géométrique annuel de -13,40 %."
-  - question: "Quand faut-il utiliser la moyenne arithmétique plutôt que la moyenne géométrique ?"
-    answer: "La moyenne géométrique est la seule mesure exacte pour évaluer la performance historique passée d'un capital investi sans retrait ni apport intermédiaire. En revanche, en finance statistique, la moyenne arithmétique d'un échantillon historique est souvent utilisée comme estimateur non biaisé du rendement espéré pour une seule année future isolée."
-  - question: "Comment intégrer l'inflation et les frais de gestion dans le calcul du rendement moyen ?"
-    answer: "Il convient d'abord de soustraire les frais de gestion annuels (par exemple 0,60 % à 1,00 % sur un contrat d'assurance-vie en unités de compte) de chaque performance annuelle avant de calculer la moyenne géométrique. Pour obtenir le rendement réel net d'inflation, appliquez la formule de Fisher : ((1 + rendement nominal) / (1 + taux d'inflation)) - 1."
-  - question: "Ce calcul s'applique-t-il si j'effectue des versements programmés tous les mois ?"
-    answer: "Non. Le rendement moyen arithmétique et le TCAC supposent un capital unique investi au départ sans flux intermédiaires (mesure pondérée par le temps, ou TWR). Si vous réalisez des apports ou des retraits réguliers, votre performance personnelle dépend du calendrier des versements et doit être mesurée par le Taux de Rendement Interne (TRI)."
+metaTitle: "Calculateur Rendement Moyen (2026) – TCAC & Vol."
+metaDescription: "Calculez moyenne géométrique (TCAC / CAGR), moyenne arithmétique, coût de volatilité, rendement réel Fisher et TRI DCA avec nos formules 2026."
+metaKeywords: "calculateur rendement moyen, moyenne geometrique rendement, tcac cagr, cout de volatilite, rendement reel fisher, tri portefeuille"
 ---
 
-Évaluer la rentabilité d'un Plan d'Épargne en Actions (PEA), d'un contrat d'assurance-vie en unités de compte ou d'un patrimoine immobilier locatif exige de distinguer deux grandeurs mathématiques que les brochures commerciales confondent fréquemment : la **moyenne arithmétique** et la **moyenne géométrique** (ou Taux de Croissance Annuel Composé, TCAC). Lorsqu'un placement traverse des cycles de hausse et de baisse, la simple moyenne des pourcentages annuels donne une vision artificiellement gonflée du capital réellement accumulé.
+# Calculateur de Rendement Moyen : TCAC (CAGR), Volatilité et Rendement Réel (2026)
 
-## Pourquoi la moyenne arithmétique surestime la performance réelle
+Parler du « rendement moyen » d'un PEA, d'une assurance-vie ou d'un portefeuille d'ETF prête souvent à confusion. La **Moyenne Arithmétique** surestime systématiquement votre capital final car les gains et les pertes boursières se composent de manière multiplicative, jamais additive.
 
-La moyenne arithmétique traite chaque période annuelle comme si le capital initial était réinitialisé au premier janvier de chaque année. Or, en gestion de patrimoine, les gains et les pertes se composent de manière multiplicative : une perte réduit l'assiette sur laquelle s'appliquera le rebond suivant.
+Le calculateur ci-dessus regroupe trois analyses institutionnelles : **Rendements Périodiques & Coût de Volatilité** (écart-type `σ`, drawdown maximal, frais TER, fiscalité de type PFU et inflation exacte de Fisher), **Début & Fin (TCAC / CAGR et Règle des 72)**, ainsi que **Flux / DCA (TRI pondéré par les capitaux)**. Pour approfondir vos projections de capitalisation, associez cet outil à notre [Calculateur de CAGR](/fr/calculatrices/calculateur-de-cagr), notre [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement) et notre [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes).
 
-Ce phénomène mathématique est appelé **érosion liée à la volatilité** (*volatility drag*). Plus l'amplitude des variations annuelles d'un actif est marquée, plus l'écart se creuse entre son rendement moyen apparent (arithmétique) et le taux de croissance effectif de votre épargne (géométrique). Deux fonds affichant tous deux une performance arithmétique moyenne de 7 % par an sur dix ans peuvent livrer des capitaux finaux très différents selon la régularité de leur parcours.
+## Formule de la Moyenne Géométrique (TCAC) et Coût de Volatilité
 
-## Formules mathématiques : moyenne arithmétique vs moyenne géométrique (TCAC)
+Pour une série de rendements périodiques `r₁, r₂, ..., rₙ` sur `n` périodes (`k = 1` annuel, `4` trimestriel ou `12` mensuel), la **Moyenne Géométrique Annualisée (TCAC / TWR)** enchaîne chaque facteur `(1 + rᵢ)` et extrait le taux composé équivalent :
 
-Soit une série de $n$ rendements périodiques successifs exprimés sous forme décimale ($r_1, r_2, \dots, r_n$), où un gain de $12\text{ \%}$ s'écrit $0,12$ et une perte de $8\text{ \%}$ s'écrit $-0,08$.
+$$
+R_{\text{géo,ann}} = \left(\prod_{i=1}^{n} (1 + r_i)\right)^{\frac{k}{n}} - 1 \quad \approx \quad R_{\text{arith,ann}} - \frac{\sigma_{\text{ann}}^{2}}{2}
+$$
 
-### 1. Le rendement moyen arithmétique ($R_a$)
-Il correspond à la somme algébrique des rendements divisée par le nombre total de périodes observées :
+L'écart entre moyenne arithmétique et moyenne géométrique (`R_arith − R_géo`) correspond au **Coût de Volatilité** (*volatility drag* ou drainage de variance), proche de la moitié de la variance annualisée (`σ² / 2`). Plus un actif est volatil, plus sa capitalisation réelle s'érode par rapport à sa moyenne simple. Comparez cette dynamique sur les actions américaines via notre [Calculatrice de Rendement S&P 500](/fr/calculatrices/calculatrice-de-rendement-sp500) et notre [Calculateur de ROI](/fr/calculatrices/calculateur-de-roi).
 
-$$R_a = \frac{1}{n} \sum_{i=1}^{n} r_i = \frac{r_1 + r_2 + \dots + r_n}{n}$$
+## Benchmarks Vérifiés 2026 : Capitalisation Réelle vs Illusion Arithmétique
 
-### 2. Le rendement moyen géométrique ($R_g$ ou TCAC)
-Il mesure le taux annuel constant qui, composé sur $n$ périodes, produit exactement le même multiplicateur final de richesse que la séquence réelle des rendements :
+Le tableau ci-dessous présente des résultats exacts vérifiés par notre moteur sur quatre séquences de marché représentatives :
 
-$$R_g = \left[ \prod_{i=1}^{n} (1 + r_i) \right]^{\frac{1}{n}} - 1 = \left[ (1 + r_1)(1 + r_2)\dots(1 + r_n) \right]^{\frac{1}{n}} - 1$$
+| Scénario et Séquence Annuelle | Capital Initial | Moyenne Arithmétique | TCAC Géométrique | Coût Vol. (`σ`) | Capital Final Réel | Illusion Arithmétique | TCAC Réel (Fisher) | Drawdown Max (Gain Req.) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Cycle Actions 5 Ans** (`+28,7 %, -18,1 %, +26,3 %, +25,0 %, +14,2 %` ; `2,5 %` inf, `0,03 %` TER) | `10 000 €` | `15,22 %` | **`13,70 %`** | `1,52 %` (`17,39 %`) | **`19 003,86 €`** | `20 306,70 €` (`+1 302,84 €`) | `10,93 %` | `-18,10 %` (`+22,10 %`) |
+| **Piège Volatilité ±50 %** (`+50 %, -50 %` ; `0 %` inf/frais/impôt) | `10 000 €` | `0,00 %` | **`-13,40 %`** | `13,40 %` (`50,00 %`) | **`7 500,00 €`** | `10 000,00 €` (`+2 500,00 €`) | `-13,40 %` | `-50,00 %` (`+100,00 %`) |
+| **Krach & Reprise** (`-35 %, +22 %, +18 %, +16 %, +12 %` ; `2,5 %` inf, `0,15 %` TER) | `25 000 €` | `6,60 %` | **`3,98 %`** | `2,62 %` (`21,05 %`) | **`30 392,84 €`** | `34 413,28 €` (`+4 020,44 €`) | `1,45 %` | `-35,00 %` (`+53,85 %`) |
+| **Portefeuille 60/40** (`+11,4 %, -14,2 %, +17,6 %, +14,8 %, +8,5 %, +9,2 %` ; `2,5 %` inf, `0,10 %` TER) | `50 000 €` | `7,88 %` | **`7,33 %`** | `0,55 %` (`10,36 %`) | **`76 444,12 €`** | `78 830,84 €` (`+2 386,72 €`) | `4,71 %` | `-14,20 %` (`+16,55 %`) |
 
-Lorsque vous connaissez uniquement la valeur initiale du portefeuille ($V_0$) et sa valeur finale ($V_n$) après $n$ années sans flux intermédiaires, la formule se simplifie :
+Sur le **Cycle Actions 5 Ans**, l'écart-type de `17,39 %` implique un drainage théorique `σ² / 2 = 1,51 %`, quasiment identique au coût de volatilité exact de `1,52 %` — pourtant, une projection fondée sur la moyenne arithmétique (`15,22 %`) surestime le patrimoine final de **`1 302,84 €`**. Après `0,03 %` de frais annuels (`13,67 %` net de frais, `18 975,38 €`) et `15 %` d'impôt sur la plus-value (ou `30 %` de PFU en compte-titres ordinaire, ajustable dans le champ fiscal), le capital net après impôt ressort à **`17 629,07 €`** (`12,01 %` TCAC net). Analysez l'impact des frais de gestion avec notre [Calculateur de Fonds Communs](/fr/calculatrices/calculateur-fonds-communs) et suivez votre bilan global dans notre [Calculateur de Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net).
 
-$$R_g = \left( \frac{V_n}{V_0} \right)^{\frac{1}{n}} - 1$$
+## Asymétrie du Drawdown : Pourquoi les Pertes Coûtent Plus Cher
 
-### 3. Lien avec la variance ($\sigma^2$)
-Pour des variations modérées, l'écart entre les deux moyennes dépend de la variance $\sigma^2$ (le carré de l'écart-type des rendements) selon l'approximation :
+Une baisse réduit l'assiette de capitalisation : pour revenir à l'équilibre après un recul `d`, le gain nécessaire vaut `d / (1 − d)` :
 
-$$R_g \approx R_a - \frac{\sigma^2}{2}$$
+| Baisse Maximale (`d`) | Capital Restant (sur `10 000 €`) | Gain Requis pour Revenir à 0 | Années pour Récupérer à `8 %` TCAC |
+| :---: | :---: | :---: | :---: |
+| `-10 %` | `9 000 €` | **`+11,11 %`** | `1,37` an |
+| `-20 %` | `8 000 €` | **`+25,00 %`** | `2,90` ans |
+| `-35 %` | `6 500 €` | **`+53,85 %`** | `5,60` ans |
+| `-50 %` | `5 000 €` | **`+100,00 %`** | `9,01` ans |
+| `-75 %` | `2 500 €` | **`+300,00 %`** | `18,01` ans |
 
-La moyenne géométrique n'égale la moyenne arithmétique que lorsque la volatilité est strictement nulle ($\sigma = 0$), comme sur un Livret A ou un dépôt à terme à taux fixe.
+Combiner actions et supports obligataires ou monétaires limite l'ampleur des drawdowns. Comparez ces poches défensives grâce à notre [Calculateur d'Obligations](/fr/calculatrices/calculateur-d-obligations), notre [Calculatrice d'Épargne à Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement) et notre [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne).
 
-## Exemple chiffré : trajectoire d'un portefeuille de 50 000 € sur 4 ans
+## Début & Fin (TCAC) vs Versements Programmés DCA (TRI / MWRR)
 
-Un épargnant investit un capital unique de **50 000 €** sur un portefeuille d'ETF actions au sein d'un PEA et relève les performances suivantes sur quatre ans :
+1. **Mode Début & Fin (Capital unique) :** Si `10 000 €` atteignent `22 500 €` en `7` ans (`+125,00 %` cumulé), diviser `125 % / 7` donne un **ROI simple annualisé trompeur de `17,86 %`**. Le véritable **TCAC s'établit à `12,28 %`** (`2,25×` de multiple), soit un doublement exact tous les **`5,98` ans** (`5,86` ans via la Règle des 72). Avec `2,5 %` d'inflation, l'**Équation de Fisher** donne un **TCAC réel de `9,54 %`** (`18 928,47 €` en pouvoir d'achat constant) et `0,20 %` de frais réduisent le capital final de `313,12 €` (`12,06 %` net). Prolongez l'analyse avec notre [Calculateur de Valeur Future](/fr/calculatrices/calculateur-valeur-future), notre [Calculateur de Valeur Actuelle](/fr/calculatrices/calculateur-valeur-actuelle) et notre [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation).
+2. **Mode Flux / DCA (TRI pondéré par les capitaux) :** Avec `10 000 €` de départ et `500 €` investis chaque mois pendant `10` ans (`70 000 €` versés au total) pour un capital final de `115 000 €` (`45 000 €` de gain, `64,29 %` de ROI simple), notre solveur calcule un **TRI annuel effectif exact de `8,49 %`** (`8,18 %` nominal, **`5,85 %` TRI réel** hors `2,5 %` d'inflation et `89 837,82 €` en euros constants). Pour des flux irréguliers ou le réinvestissement de dividendes, explorez notre [Calculatrice de TRI](/fr/calculatrices/calculatrice-tri), notre [Calculatrice de Réinvestissement des Dividendes](/fr/calculatrices/calculatrice-de-reinvestissement-des-dividendes) et notre [Calculatrice Financière](/fr/calculatrices/calculatrice-financiere).
 
-- **Année 1** : $+20\text{ \%}$ ($r_1 = +0,20$). Le capital passe de $50\,000\text{ €}$ à $60\,000\text{ €}$.
-- **Année 2** : $-15\text{ \%}$ ($r_2 = -0,15$). Le capital recule de $60\,000\text{ €}$ à $51\,000\text{ €}$.
-- **Année 3** : $+10\text{ \%}$ ($r_3 = +0,10$). Le capital progresse de $51\,000\text{ €}$ à $56\,100\text{ €}$.
-- **Année 4** : $+5\text{ \%}$ ($r_4 = +0,05$). Le capital atteint $58\,905\text{ €}$.
+## Retraite, Rentes et Enveloppes à Long Terme
 
-**Calcul de la moyenne arithmétique :**
+Sur vingt ou trente ans, chaque point de rendement composé net sauvé sur les frais, la volatilité ou la fiscalité pèse lourdement sur votre autonomie financière. Simulez vos scénarios avec notre [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite), notre [Calculateur 401(k)](/fr/calculatrices/calculateur-401k), notre [Calculatrice Roth IRA](/fr/calculatrices/calculatrice-roth-ira), notre [Calculateur de Rente](/fr/calculatrices/calculateur-rente), notre [Calculateur RMD](/fr/calculatrices/calculateur-rmd) et notre [Calculatrice de Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet).
 
-$$R_a = \frac{20\text{ \%} - 15\text{ \%} + 10\text{ \%} + 5\text{ \%}}{4} = 5,00\text{ \% par an}$$
+## Foire Aux Questions (FAQ)
 
-Si le portefeuille avait réellement crû au rythme composé de $5,00\text{ \%}$ par an, l'épargnant disposerait de $50\,000 \times (1,05)^4 = 60\,775,31\text{ €}$. Or son relevé affiche **$58\,905,00\text{ €}$**, soit un écart de **$1\,870,31\text{ €}$**.
+### 1. Quelle est la différence entre moyenne arithmétique et moyenne géométrique (TCAC) ?
+La **moyenne arithmétique** additionne les performances périodiques puis divise par leur nombre, sans tenir compte de la capitalisation. La **moyenne géométrique (TCAC / CAGR)** multiplie les facteurs `(1 + r)` pour mesurer le taux annuel composé exact qui transforme votre capital de départ en capital final réel. Dès que les rendements fluctuent, le TCAC est toujours inférieur à la moyenne arithmétique.
 
-**Calcul de la moyenne géométrique exacte (TCAC) :**
+### 2. Pourquoi `+50 %` puis `-50 %` donnent un TCAC de `-13,40 %` et non `0 %` ?
+Avec `10 000 €`, une hausse de `+50 %` porte le portefeuille à `15 000 €`, puis une chute de `-50 %` le ramène à **`7 500 €`** (`-25,00 %` cumulé). Malgré une moyenne arithmétique de `0,00 %`, la performance géométrique annualisée vaut `(0,75)^(1/2) − 1 = -13,40 %`, soit un écart d'illusion de `2 500 €`.
 
-$$R_g = (1,20 \times 0,85 \times 1,10 \times 1,05)^{0,25} - 1 = (1,1781)^{0,25} - 1 \approx 4,18\text{ \% par an}$$
+### 3. Comment agit le coût de volatilité (`σ² / 2`) sur la capitalisation ?
+Plus les variations annuelles sont amples, plus l'écart `R_arith − R_géo` se creuse selon `σ² / 2`. Dans notre cycle actions de 5 ans (`σ = 17,39 %`), l'approximation `(0,1739)² / 2 = 1,51 %` rejoint presque exactement le coût de volatilité mesuré de `1,52 %`.
 
-En vérifiant avec ce taux composé : $50\,000 \times (1,041828)^4 = 58\,905,00\text{ €}$. La différence de $0,82$ point par an traduit le coût mathématique exact du repli subi la deuxième année.
+### 4. Faut-il utiliser le TWR (Moyenne Géométrique) ou le TRI (MWRR) ?
+Le **TWR (Mode 1)** évalue objectivement un fonds ou un ETF indépendamment du calendrier de vos dépôts. Le **TRI / MWRR (Mode 3)** reflète votre performance personnelle avec versements réguliers (DCA) : `10 000 € + 500 €/mois` sur `10` ans aboutissant à `115 000 €` correspond à un TRI annuel effectif de **`8,49 %`**.
 
-## Tableau comparatif : impact de la volatilité sur 100 000 € pendant 10 ans
+### 5. Comment calculer le rendement réel net d'inflation ?
+Soustraire l'inflation au rendement nominal (`r_nom − π`) reste approximatif. Notre moteur applique l'**Équation exacte de Fisher** : `r_réel = (1 + r_nom) / (1 + π) − 1`. Pour `12,28 %` de TCAC nominal et `2,50 %` d'inflation, le TCAC réel exact vaut **`9,54 %`** (et non `9,78 %`).
 
-Comparons quatre profils sur 10 ans (cinq années haussières et cinq années baissières) présentant tous exactement le **même rendement arithmétique de 8,00 % par an**, mais avec une volatilité croissante :
+### 6. Comment annualiser des rendements trimestriels ou mensuels ?
+Choisissez la fréquence **Trimestrielle (`4/an`)** ou **Mensuelle (`12/an`)** en Mode 1. Par exemple, quatre trimestres de `+5 %, -2 %, +6 %, +4 %` donnent une moyenne géométrique trimestrielle de `3,20 %` et un **TCAC annualisé exact de `13,44 %`** (`11 343,70 €` pour `10 000 €` investis).
 
-| Profil de Portefeuille | Alternance (5 ans / 5 ans) | Moyenne Arithmétique | Écart-Type ($\sigma$) | Rendement Géométrique (TCAC) | Capital Final à 10 ans (base 100 000 €) |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Obligataire Stable** | $+8\text{ \%}$ constant | $8,00\text{ \%}$ | $0,00\text{ \%}$ | **$8,00\text{ \%}$** | $215\,892\text{ €}$ |
-| **Fonds Équilibré** | $+16\text{ \%}$ / $0\text{ \%}$ | $8,00\text{ \%}$ | $8,00\text{ \%}$ | **$7,70\text{ \%}$** | $210\,034\text{ €}$ |
-| **Actions Dynamiques** | $+28\text{ \%}$ / $-12\text{ \%}$ | $8,00\text{ \%}$ | $20,00\text{ \%}$ | **$6,12\text{ \%}$** | $181\,136\text{ €}$ |
-| **Actifs Spéculatifs** | $+48\text{ \%}$ / $-32\text{ \%}$ | $8,00\text{ \%}$ | $40,00\text{ \%}$ | **$0,32\text{ \%}$** | $103\,238\text{ €}$ |
+### 7. Que se passe-t-il en cas de perte totale de `-100 %` sur une période ?
+Une baisse de `-100 %` annule le multiplicateur (`1 − 1 = 0`) et ramène immédiatement la valeur du portefeuille à `0,00 €` (`-100,00 %` de TCAC), quels que soient les gains antérieurs. Le calculateur signale explicitement cette perte totale sans afficher d'erreur `NaN`.
 
-Malgré une moyenne arithmétique de $+8,00\text{ \%}$ par an, le profil spéculatif ne délivre qu'un rendement composé réel de $0,32\text{ \%}$ par an à cause de l'ampleur des baisses.
-
-## Pièges fréquents lors de l'évaluation d'un portefeuille
-
-- **Confondre performance du fonds (TWR) et enrichissement personnel (TRI)** : Le TCAC mesure la performance intrinsèque d'un support sans flux intermédiaires. Si vous investissez par versements mensuels programmés (DCA), une baisse en fin de parcours pèse sur un capital beaucoup plus lourd qu'au démarrage : utilisez alors le Taux de Rendement Interne (TRI).
-- **Négliger l'asymétrie des pertes** : Une chute de $-20\text{ \%}$ exige un gain de $+25\text{ \%}$ pour revenir au point de départ ; une baisse de $-50\text{ \%}$ impose $+100\text{ \%}$. Contenir les baisses protège davantage le rendement géométrique que la recherche de hausses extrêmes.
-- **Omettre la fiscalité et l'inflation** : Déduisez toujours les frais annuels de gestion, la fiscalité (PFU de $30\text{ \%}$ sur compte-titres ou prélèvements sociaux de $17,2\text{ \%}$ sur PEA après 5 ans) et le taux d'inflation pour juger votre gain réel de pouvoir d'achat.
+### 8. Quelle est la précision de la Règle des 72 face au doublement exact ?
+La Règle des 72 (`72 / TCAC %`) est particulièrement fiable entre `6 %` et `10 %`. À `12,28 %` de TCAC, elle estime `5,86` ans contre **`5,98` ans** par la formule logarithmique exacte `ln(2) / ln(1,1228)`. Le Mode 2 affiche les deux résultats côte à côte.

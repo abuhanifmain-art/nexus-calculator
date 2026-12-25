@@ -1,91 +1,83 @@
 ---
-title: "Calculadora de Rendimiento Promedio"
-metaTitle: "Calculadora de Rendimiento Promedio | CAGR y Retorno Real"
-description: "Calcule el rendimiento histórico real de sus inversiones. Descubra la tasa de crecimiento anual compuesta (CAGR) y analice el crecimiento de su cartera."
-metaDescription: "Calculadora gratuita de rendimiento promedio y CAGR. Mida la tasa de crecimiento anual compuesta y la media geométrica de su cartera de inversión."
-metaKeywords: "calculadora de rendimiento promedio, calcular cagr, tasa de crecimiento anual compuesta, retorno de inversion, rendimiento cartera de acciones, media geometrica"
-faqs:
-  - question: "¿Cuál es la diferencia entre el rendimiento promedio aritmético y la media geométrica (CAGR)?"
-    answer: "El promedio aritmético suma los rendimientos porcentuales de cada período y los divide entre el número de períodos, asumiendo que el capital invertido se reinicia al mismo monto cada año. La media geométrica o CAGR incorpora el efecto real de la capitalización compuesta, donde las ganancias o pérdidas de un año alteran la base de capital del año siguiente, ofreciendo la tasa exacta de crecimiento patrimonial."
-  - question: "¿Por qué la media geométrica siempre es menor o igual que la media aritmética?"
-    answer: "Por una propiedad matemática conocida como desigualdad entre las medias aritmética y geométrica. Cualquier variación o volatilidad entre los retornos periódicos reduce el crecimiento compuesto porque las pérdidas porcentuales se aplican sobre un capital mayor tras una subida, mientras que las recuperaciones posteriores parten de un capital reducido. Solo cuando el rendimiento es idéntico en todos los períodos ambas medias coinciden exactamente."
-  - question: "¿Cómo afectan las aportaciones periódicas o retiros al cálculo del rendimiento promedio?"
-    answer: "Cuando existen flujos de entrada o salida de efectivo durante la vida de la inversión, el CAGR simple entre el saldo inicial y el saldo final deja de ser válido porque confunde el dinero aportado con la rentabilidad generada. En esos casos se debe emplear el rendimiento ponderado por el tiempo (TWR) para evaluar al gestor o la Tasa Interna de Retorno (TIR) para medir la rentabilidad ponderada por el dinero del inversor."
-  - question: "¿Por qué una pérdida del 50 % requiere una ganancia del 100 % para recuperar el capital?"
-    answer: "Si una cartera de 10 000 € sufre una caída del 50 %, su valor se reduce a 5 000 €. Si al año siguiente sube un 50 %, solo gana 2 500 € sobre la nueva base reducida, llegando a 7 500 €. Para recuperar los 5 000 € perdidos partiendo desde una base de 5 000 €, el activo necesita duplicar su valor, lo que exige una rentabilidad positiva del 100 %."
-  - question: "¿Cómo se descuenta la inflación para obtener el rendimiento promedio real?"
-    answer: "No basta con restar la inflación directamente a la rentabilidad nominal; debe aplicarse la ecuación exacta de Fisher: se divide (1 más la tasa nominal) entre (1 más la tasa de inflación) y al resultado se le resta 1. Esta operación refleja la variación auténtica del poder adquisitivo de la cartera."
+metaTitle: "Calculadora Rendimiento Promedio (2026) – CAGR"
+metaDescription: "Calcule la media geométrica (CAGR), media aritmética, arrastre de volatilidad, retorno real Fisher y TIR de aportaciones periódicas con fórmulas 2026."
+metaKeywords: "calculadora rendimiento promedio, media geometrica vs aritmetica, cagr, arrastre de volatilidad, rentabilidad real fisher, tir cartera"
 ---
 
-Evaluar el desempeño histórico de una cartera de valores, un fondo indexado o un activo inmobiliario exige distinguir entre las métricas estadísticas simples y las tasas de capitalización compuesta. Con frecuencia, los informes comerciales destacan el promedio aritmético de los retornos anuales, una cifra que ignora la asimetría de las caídas del mercado y sobreestima sistemáticamente el capital acumulado cuando existe volatilidad.
+# Calculadora de Rendimiento Promedio: CAGR, Volatilidad y Retorno Real (2026)
 
-Esta guía detalla las ecuaciones financieras que rigen el rendimiento promedio aritmético, la media geométrica o **Tasa de Crecimiento Anual Compuesta (CAGR)**, el ajuste por inflación mediante la identidad de Fisher y el impacto cuantitativo de la dispersión de retornos sobre el patrimonio a largo plazo.
+Hablar del «rendimiento promedio» de una cartera de acciones, fondos indexados o ETF puede llevar a errores graves si no distinguimos entre promedios simples y tasas compuestas. La **Media Aritmética** sobreestima sistemáticamente el patrimonio final porque las ganancias y pérdidas porcentuales se acumulan de forma multiplicativa, no aditiva.
 
-## Fórmulas Matemáticas del Rendimiento Promedio y Compuesto
+La calculadora interactiva superior integra tres motores financieros profesionales: **Retornos Periódicos y Arrastre de Volatilidad** (con desviación estándar `σ`, drawdown máximo, efecto de comisiones TER, impuestos e inflación exacta de Fisher), **Inicio y Fin (CAGR y Regla del 72)**, y **Flujos / DCA (TIR ponderada por capital)**. Para proyectar crecimiento compuesto o analizar inversiones concretas, combine esta herramienta con nuestra [Calculadora de CAGR](/es/calculadoras/calculadora-de-cagr), la [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones) y la [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto).
 
-Según el objetivo del análisis financiero —estimar el valor esperado de un período aislado o medir el crecimiento real acumulado a lo largo de varios años—, se emplean cuatro formulaciones complementarias.
+## Fórmula de la Media Geométrica (CAGR) y Arrastre de Volatilidad
 
-### 1. Rendimiento Promedio Aritmético ($R_A$)
+Para una secuencia de retornos periódicos `r₁, r₂, ..., rₙ` a lo largo de `n` períodos (con `k` períodos por año: `1` anual, `4` trimestral, `12` mensual), la **Media Geométrica Anualizada (CAGR / TWR)** encadena todos los factores de capitalización `(1 + rᵢ)`:
 
-Representa la media simple de una serie de retornos periódicos independientes ($r_1, r_2, \dots, r_n$) observados durante $n$ períodos de igual duración:
+$$
+R_{\text{geo,anual}} = \left(\prod_{i=1}^{n} (1 + r_i)\right)^{\frac{k}{n}} - 1 \quad \approx \quad R_{\text{aritm,anual}} - \frac{\sigma_{\text{anual}}^{2}}{2}
+$$
 
-$$R_A = \frac{1}{n} \sum_{t=1}^{n} r_t = \frac{r_1 + r_2 + \dots + r_n}{n}$$
+La diferencia entre el rendimiento aritmético y el geométrico (`R_aritm − R_geo`) es el **Arrastre de Volatilidad** (*volatility drag* o drenaje de varianza), aproximado por la mitad de la varianza anualizada (`σ² / 2`). Cuanto mayor es la dispersión de los rendimientos, menor es el capital compuesto real aunque el promedio simple parezca idéntico. Compruebe este efecto en índices históricos con nuestra [Calculadora de Rendimiento S&P 500](/es/calculadoras/calculadora-de-rendimiento-sp500) y nuestra [Calculadora de ROI](/es/calculadoras/calculadora-de-roi).
 
-El promedio aritmético es el estimador estadístico del retorno esperado para **un único período futuro** aislado, pero no debe proyectarse de forma compuesta a múltiples años si los retornos presentan varianza.
+## Benchmarks Verificados 2026: Interés Compuesto Real vs. Ilusión Aritmética
 
-### 2. Media Geométrica o Tasa de Crecimiento Anual Compuesta ($\text{CAGR}$ / $R_G$)
+La siguiente tabla reúne cálculos exactos verificados con nuestro motor financiero sobre cuatro escenarios de mercado:
 
-La media geométrica determina la tasa de rentabilidad anual constante que, aplicada de forma compuesta sobre el valor inicial ($V_i$), produce exactamente el valor final ($V_f$) al cabo de $n$ años:
+| Escenario y Secuencia Anual | Capital Inicial | Media Aritmética | CAGR Geométrica | Arrastre Vol. (`σ`) | Saldo Final Real | Ilusión Aritmética | CAGR Real (Fisher) | Drawdown Máx. (Alza Nec.) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Ciclo Renta Variable 5A** (`+28,7%, -18,1%, +26,3%, +25,0%, +14,2%`; `2,5%` inf, `0,03%` TER) | `10.000 €` | `15,22%` | **`13,70%`** | `1,52%` (`17,39%`) | **`19.003,86 €`** | `20.306,70 €` (`+1.302,84 €`) | `10,93%` | `-18,10%` (`+22,10%`) |
+| **Trampa Volatilidad ±50%** (`+50%, -50%`; `0%` inf/TER/imp) | `10.000 €` | `0,00%` | **`-13,40%`** | `13,40%` (`50,00%`) | **`7.500,00 €`** | `10.000,00 €` (`+2.500,00 €`) | `-13,40%` | `-50,00%` (`+100,00%`) |
+| **Caída y Recuperación** (`-35%, +22%, +18%, +16%, +12%`; `2,5%` inf, `0,15%` TER) | `25.000 €` | `6,60%` | **`3,98%`** | `2,62%` (`21,05%`) | **`30.392,84 €`** | `34.413,28 €` (`+4.020,44 €`) | `1,45%` | `-35,00%` (`+53,85%`) |
+| **Cartera 60/40** (`+11,4%, -14,2%, +17,6%, +14,8%, +8,5%, +9,2%`; `2,5%` inf, `0,10%` TER) | `50.000 €` | `7,88%` | **`7,33%`** | `0,55%` (`10,36%`) | **`76.444,12 €`** | `78.830,84 €` (`+2.386,72 €`) | `4,71%` | `-14,20%` (`+16,55%`) |
 
-$$R_G = \left[ \prod_{t=1}^{n} (1 + r_t) \right]^{\frac{1}{n}} - 1 = \left( \frac{V_f}{V_i} \right)^{\frac{1}{n}} - 1$$
+En el **Ciclo de Renta Variable a 5 años**, la volatilidad del `17,39%` genera un drenaje teórico `σ² / 2 = 1,51%`, casi idéntico al arrastre exacto del `1,52%`, pero proyectar con la media aritmética (`15,22%`) infla artificialmente el saldo final en **`1.302,84 €`**. Tras descontar una comisión TER del `0,03%` (`13,67%` CAGR neta, `18.975,38 €`) y un impuesto sobre plusvalías del `15%` al reembolso (o el tramo aplicable del ahorro del `19%` al `28%` en España), el saldo neto después de impuestos queda en **`17.629,07 €`** (`12,01%` CAGR). Evalúe el peso de las comisiones en nuestra [Calculadora de Fondos Mutuos](/es/calculadoras/calculadora-fondos-mutuos) y su impacto global en nuestra [Calculadora de Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto).
 
-Donde:
-* $r_t$: rendimiento porcentual (expresado en tanto por uno) en el período $t$.
-* $n$: número total de períodos o años de la inversión.
-* $V_i$ y $V_f$: capital inicial invertido y patrimonio final acumulado al cierre del período $n$.
+## Asimetría del Drawdown: Por Qué las Pérdidas Pesan Más
 
-### 3. Drenaje por Volatilidad y Rendimiento Real (Ecuación de Fisher)
+Una caída reduce la base sobre la que se capitalizan futuras subidas, exigiendo una ganancia proporcionalmente mayor (`Alza necesaria = d / (1 − d)`):
 
-La diferencia entre la media aritmética ($R_A$) y la media geométrica ($R_G$) crece en proporción a la varianza ($\sigma^2$) de los rendimientos periódicos, fenómeno denominado drenaje por volatilidad:
+| Caída Máxima (`d`) | Capital Restante (sobre `10.000 €`) | Ganancia Necesaria para Recuperar | Años para Recuperar al `8%` CAGR |
+| :---: | :---: | :---: | :---: |
+| `-10%` | `9.000 €` | **`+11,11%`** | `1,37` años |
+| `-20%` | `8.000 €` | **`+25,00%`** | `2,90` años |
+| `-35%` | `6.500 €` | **`+53,85%`** | `5,60` años |
+| `-50%` | `5.000 €` | **`+100,00%`** | `9,01` años |
+| `-75%` | `2.500 €` | **`+300,00%`** | `18,01` años |
 
-$$R_G \approx R_A - \frac{\sigma^2}{2}$$
+Diversificar con renta fija o liquidez remunerada amortigua el drawdown máximo. Compare activos defensivos con nuestra [Calculadora de Bonos](/es/calculadoras/calculadora-de-bonos), la [Calculadora de Cuenta de Ahorros de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento) y la [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros).
 
-Para medir el incremento neto del poder adquisitivo descontando la tasa de inflación anualizada ($\pi$), se aplica la ecuación de Fisher:
+## Valor Inicial/Final (CAGR) frente a Flujos Periódicos (TIR / MWRR)
 
-$$r_{\text{real}} = \frac{1 + R_G}{1 + \pi} - 1$$
+1. **Modo Inicio y Fin (CAGR sin aportes):** Si `10.000 €` crecen hasta `22.500 €` en `7` años (`+125,00%` acumulado), dividir `125% / 7` produce un engañoso **ROI simple anualizado del `17,86%`**. La **CAGR verdadera es del `12,28%`** (`2,25×` múltiplo), duplicando el capital cada **`5,98` años** (`5,86` años según la Regla del 72). Con `2,5%` de inflación, la **Ecuación de Fisher** arroja una **CAGR real del `9,54%`** (`18.928,47 €` de poder adquisitivo actual) y una comisión anual del `0,20%` reduce el capital final en `313,12 €` (`12,06%` CAGR neta). Complemente este cálculo con nuestra [Calculadora de Valor Futuro](/es/calculadoras/calculadora-valor-futuro), la [Calculadora de Valor Presente](/es/calculadoras/calculadora-valor-presente) y la [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion).
+2. **Modo Flujos / DCA (TIR ponderada por capital):** Si parte de `10.000 €`, aporta `500 €` mensuales durante `10` años (`70.000 €` aportados en total) y alcanza `115.000 €` (`45.000 €` de ganancia, `64,29%` ROI simple sobre lo aportado), nuestro solucionador numérico calcula una **TIR efectiva anual exacta del `8,49%`** (`8,18%` nominal anual, **`5,85%` TIR real** ajustada por `2,5%` de inflación y `89.837,82 €` en euros constantes). Para flujos irregulares o reinversión de dividendos, utilice nuestra [Calculadora de TIR](/es/calculadoras/calculadora-tir), la [Calculadora de Reinversión de Dividendos](/es/calculadoras/calculadora-de-reinversion-de-dividendos) y la [Calculadora Financiera](/es/calculadoras/calculadora-financiera).
 
-## Ejemplo Práctico Paso a Paso: Cartera de Renta Variable en 4 Años
+## Planificación Patrimonial y Jubilación a Largo Plazo
 
-Un inversor destina un capital inicial de $V_i = 20\,000\text{ €}$ a una cartera de acciones durante $n = 4\text{ años}$, registrando los siguientes rendimientos anuales:
-* **Año 1**: $+25,0\,\%$ ($r_1 = +0,25$) $\rightarrow$ Capital: $20\,000 \times 1,25 = 25\,000\text{ €}$
-* **Año 2**: $-20,0\,\%$ ($r_2 = -0,20$) $\rightarrow$ Capital: $25\,000 \times 0,80 = 20\,000\text{ €}$
-* **Año 3**: $+15,0\,\%$ ($r_3 = +0,15$) $\rightarrow$ Capital: $20\,000 \times 1,15 = 23\,000\text{ €}$
-* **Año 4**: $+10,0\,\%$ ($r_4 = +0,10$) $\rightarrow$ Capital final ($V_f$): $23\,000 \times 1,10 = 25\,300\text{ €}$
+Una mejora de apenas un punto porcentual en la CAGR neta transforma el capital disponible al retirarse. Modele sus objetivos de largo plazo con nuestra [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion), la [Calculadora 401(k)](/es/calculadoras/calculadora-401k), la [Calculadora Roth IRA](/es/calculadoras/calculadora-roth-ira), la [Calculadora de Anualidad](/es/calculadoras/calculadora-anualidad), la [Calculadora RMD](/es/calculadoras/calculadora-rmd) y la [Calculadora de Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes).
 
-1. **Rendimiento promedio aritmético**:
-   $$R_A = \frac{25\,\% - 20\,\% + 15\,\% + 10\,\%}{4} = \frac{30\,\%}{4} = 7,50\,\%\text{ anual}$$
-   Si el inversor proyectara ese $7,50\,\%$ de forma compuesta durante 4 años, esperaría un saldo erróneo de $20\,000 \times (1,075)^4 = 26\,709,38\text{ €}$ (sobreestimación de $1\,409,38\text{ €}$).
-2. **Media geométrica (CAGR)**:
-   Multiplicamos los factores anuales: $1,25 \times 0,80 \times 1,15 \times 1,10 = 1,2650$. Extraemos la raíz cuarta:
-   $$R_G = (1,2650)^{0,25} - 1 = 1,060527 - 1 = 0,060527 \approx \mathbf{6,05\,\%\text{ anual}}$$
-   Comprobamos con los saldos extremos: $(25\,300 / 20\,000)^{0,25} - 1 = 6,05\,\%$.
-3. **Rendimiento real descontando una inflación del $2,80\,\%$ anual ($\pi = 0,028$)**:
-   $$r_{\text{real}} = \frac{1,060527}{1,0280} - 1 = 1,031641 - 1 = \mathbf{3,16\,\%\text{ anual real}}$$
+## Preguntas Frecuentes
 
-## Tabla Comparativa: El Efecto del Drenaje por Volatilidad
+### 1. ¿Cuál es la diferencia entre media aritmética y media geométrica (CAGR)?
+La **media aritmética** suma los rendimientos de cada período y divide por el número de períodos, ignorando el interés compuesto. La **media geométrica (CAGR)** multiplica los factores `(1 + r)` y calcula la tasa anual constante equivalente que llevó el capital inicial hasta el capital final real. Siempre que existan variaciones entre períodos, la CAGR es menor que la media aritmética.
 
-La siguiente tabla compara cinco carteras durante **10 años** (alternando 5 años alcistas y 5 años bajistas sobre $10\,000\text{ €}$). Aunque **todas tienen una media aritmética idéntica del $10,00\,\%$**, la mayor desviación estándar ($\sigma$) erosiona drásticamente el CAGR y el patrimonio final:
+### 2. ¿Por qué ganar `+50%` y luego perder `-50%` da una CAGR de `-13,40%` y no `0%`?
+Con `10.000 €`, subir un `+50%` lleva la cartera a `15.000 €`, pero caer un `-50%` después reduce el saldo a **`7.500 €`** (`-25,00%` acumulado). Aunque el promedio aritmético sea `0,00%`, el rendimiento compuesto anualizado es `(0,75)^(1/2) − 1 = -13,40%`, dejando una brecha de ilusión de `2.500 €`.
 
-| Perfil de Cartera | Año Alcista (5 a.) | Año Bajista (5 a.) | Media Aritmética | Desviación Estándar | CAGR Real | Capital Final a 10 Años |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Estabilidad total** | $+10,0\,\%$ | $+10,0\,\%$ | $10,00\,\%$ | $0,00\,\%$ | **$10,00\,\%$** | $25\,937,42\text{ €}$ |
-| **Volatilidad baja** | $+20,0\,\%$ | $0,0\,\%$ | $10,00\,\%$ | $10,00\,\%$ | **$9,54\,\%$** | $24\,883,20\text{ €}$ |
-| **Bolsa estándar** | $+30,0\,\%$ | $-10,0\,\%$ | $10,00\,\%$ | $20,00\,\%$ | **$8,17\,\%$** | $21\,924,48\text{ €}$ |
-| **Alta volatilidad** | $+45,0\,\%$ | $-25,0\,\%$ | $10,00\,\%$ | $35,00\,\%$ | **$4,28\,\%$** | $15\,208,75\text{ €}$ |
-| **Especulación extrema** | $+70,0\,\%$ | $-50,0\,\%$ | $10,00\,\%$ | $60,00\,\%$ | **$-7,79\,\%$** | $4\,437,05\text{ €}$ |
+### 3. ¿Qué mide el arrastre de volatilidad (`σ² / 2`)?
+Cuantifica la pérdida de crecimiento compuesto causada por la dispersión de los rendimientos. En nuestro ciclo bursátil de 5 años (`σ = 17,39%`), la aproximación `(0,1739)² / 2 = 1,51%` prácticamente coincide con la brecha exacta del `1,52%` entre el `15,22%` aritmético y el `13,70%` geométrico.
 
-## Criterios Institucionales y Errores Frecuentes al Evaluar Carteras
+### 4. ¿Cuándo usar TWR (Media Geométrica) y cuándo usar TIR (MWRR)?
+Use **Retornos Periódicos / TWR (Modo 1)** para comparar la habilidad de un fondo o ETF sin sesgo por sus entradas de dinero. Use **Flujos / TIR (Modo 3)** cuando quiera conocer la rentabilidad real que obtuvo su propio dinero con aportes mensuales (DCA): `10.000 € + 500 €/mes` durante `10` años hasta `115.000 €` equivalen a una TIR efectiva anual del **`8,49%`**.
 
-* **Asimetría matemática de las pérdidas (*Drawdowns*)**: las caídas porcentuales exigen rentabilidades exponencialmente mayores para recuperar el nivel previo. Una caída del $10\,\%$ requiere un $+11,11\,\%$; un retroceso del $25\,\%$ exige un $+33,33\,\%$; una pérdida del $40\,\%$ obliga a ganar un $+66,67\,\%$; y un desplome del $75\,\%$ necesita un $+300,00\,\%$ solo para empatar.
-* **Rendimiento Ponderado por el Tiempo (TWR) frente a la TIR**: si realiza aportaciones periódicas, no puede dividir el saldo final entre el capital total aportado para hallar el CAGR. Para evaluar el activo subyacente aislando el momento de los flujos de caja debe encadenar geométricamente los subperíodos (**TWR**); para medir la rentabilidad efectiva de cada euro según la fecha exacta en que se aportó, debe calcular la **Tasa Interna de Retorno (TIR)**.
-* **Impacto compuesto de las comisiones (*TER*)**: una comisión anual de gestión del $1,50\,\%$ frente al $0,15\,\%$ de un fondo indexado resta directamente $1,35$ puntos anuales a la tasa geométrica, absorbiendo más del $25\,\%$ del patrimonio potencial al cabo de 25 años.
+### 5. ¿Cómo se calcula el rendimiento real ajustado por inflación?
+Restar la inflación a la rentabilidad nominal solo es una aproximación imprecisa. Nuestro motor aplica la **Ecuación exacta de Fisher**: `r_real = (1 + r_nom) / (1 + π) − 1`. Con `12,28%` de CAGR nominal y `2,50%` de inflación anual, la CAGR real exacta es **`9,54%`** (no `9,78%`).
+
+### 6. ¿Cómo anualizar rendimientos trimestrales o mensuales?
+Seleccione **Trimestral (`4/año`)** o **Mensual (`12/año`)** en el Modo 1. Por ejemplo, cuatro trimestres de `+5%, -2%, +6%, +4%` arrojan una media geométrica trimestral del `3,20%` y una **CAGR anualizada exacta del `13,44%`** (`11.343,70 €` sobre `10.000 €`).
+
+### 7. ¿Qué sucede si un período registra una pérdida del `-100%`?
+Un rendimiento del `-100%` multiplica el capital por cero (`1 − 1 = 0`), llevando el patrimonio final a `0,00 €` (`-100,00%` CAGR) sin importar las ganancias previas. La calculadora detecta esta pérdida total de forma segura sin producir errores `NaN`.
+
+### 8. ¿Qué tan precisa es la Regla del 72 frente al tiempo exacto de duplicación?
+La Regla del 72 (`72 / CAGR%`) es muy precisa entre el `6%` y el `10%`. Al `12,28%` de CAGR, la Regla del 72 estima `5,86` años frente al cálculo logarítmico exacto `ln(2) / ln(1,1228)` de **`5,98` años**. El Modo 2 muestra ambos valores simultáneamente.

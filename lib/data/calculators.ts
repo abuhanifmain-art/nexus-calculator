@@ -3389,61 +3389,54 @@ Because bond prices and yields move in opposite directions, understanding the re
     },
     title: "Average Return Calculator",
     category: "Financial",
-    description: "Calculate Arithmetic Average Return and Geometric (CAGR) Return for an investment portfolio globally.",
+    description: "Calculate Geometric Mean (CAGR), Arithmetic Mean, Volatility Drag, Real Fisher Return, and Cash-Flow IRR for any investment portfolio.",
     meta: {
-      title: "Average Return Calculator | Arithmetic vs Geometric",
-      description: "Free online Average Return Calculator. Calculate simple Arithmetic Mean and the precise Geometric Mean (CAGR) of your portfolio to evaluate investment performance.",
-      keywords: "average return calculator, geometric mean return, arithmetic average return, investment return, cagr calculator, portfolio return",
-      lastUpdated: "2025-06-01"
+      title: "Average Return Calculator (2026) – CAGR & Drag",
+      description: "Free 2026 Average Return Calculator: compare Geometric Mean (CAGR) vs Arithmetic Mean, measure Volatility Drag, Real Fisher inflation return, fees, and DCA IRR.",
+      keywords: "average return calculator, geometric mean return, arithmetic vs geometric return, cagr calculator, volatility drag calculator, portfolio return, money-weighted irr",
+      lastUpdated: "2026-12-25"
     },
-    fields: [],
+    fields: [
+      { id: "initialCapital", label: "Initial Portfolio Value", type: "currency", defaultValue: 10000, unit: "$", min: 0 },
+      { id: "frequency", label: "Period Frequency", type: "select", defaultValue: "annual", options: [{ label: "Annual", value: "annual" }, { label: "Quarterly", value: "quarterly" }, { label: "Monthly", value: "monthly" }] },
+      { id: "inflationPct", label: "Annual Inflation Rate", type: "percent", defaultValue: 2.5, unit: "%", min: -10, max: 50 },
+      { id: "annualFeePct", label: "Annual Expense Ratio (TER)", type: "percent", defaultValue: 0.03, unit: "%", min: 0, max: 15 },
+      { id: "taxRatePct", label: "Capital Gains Tax Rate", type: "percent", defaultValue: 15, unit: "%", min: 0, max: 60 },
+      { id: "years", label: "Holding Horizon (Years)", type: "years", defaultValue: 7, unit: "yr", min: 0, max: 100 }
+    ],
     logicModule: "financial",
     translations: {
       es: {
         title: "Calculadora de Rendimiento Promedio",
-        description: "Calcule el rendimiento promedio aritmético y el rendimiento geométrico (CAGR) de una cartera de inversión al instante.",
+        description: "Calcule la media geométrica (CAGR), media aritmética, arrastre de volatilidad, retorno real Fisher y TIR de aportaciones periódicas.",
         meta: {
-          title: "Calculadora de Rendimiento Promedio – Media Aritmética vs Geométrica",
-          description: "Calculadora gratuita de rendimiento promedio. Calcule la media aritmética simple y la media geométrica precisa (CAGR) de su cartera para evaluar el rendimiento de su inversión.",
-          keywords: "calculadora de rendimiento promedio, rendimiento medio geometrico, rendimiento medio aritmetico, cagr, rentabilidad cartera",
-          lastUpdated: "2026-06-01"
+          title: "Calculadora Rendimiento Promedio (2026) – CAGR",
+          description: "Calculadora gratuita 2026 de rendimiento promedio: compare media geométrica (CAGR) vs aritmética, arrastre de volatilidad, inflación real Fisher, comisiones y TIR.",
+          keywords: "calculadora de rendimiento promedio, media geometrica vs aritmetica, cagr, arrastre de volatilidad, rentabilidad real fisher, tir cartera",
+          lastUpdated: "2026-12-25"
         }
       },
       fr: {
         title: "Calculateur de Rendement Moyen",
-        description: "Calculez instantanément le rendement moyen arithmétique et le rendement géométrique (TCAC / CAGR) d'un portefeuille d'investissement.",
+        description: "Calculez la moyenne géométrique (TCAC / CAGR), la moyenne arithmétique, le coût de volatilité, le rendement réel Fisher et le TRI DCA.",
         meta: {
-          title: "Calculateur de Rendement Moyen – Moyenne Arithmétique vs Géométrique",
-          description: "Calculateur gratuit de rendement moyen en ligne. Calculez la moyenne arithmétique simple et la moyenne géométrique exacte (CAGR) de votre portefeuille d'investissement.",
-          keywords: "calculateur rendement moyen, moyenne geometrique rendement, moyenne arithmetique rendement, cagr portefeuille, rentabilite investissement",
-          lastUpdated: "2026-06-01"
+          title: "Calculateur Rendement Moyen (2026) – TCAC & Vol.",
+          description: "Calculateur gratuit 2026 de rendement moyen : comparez moyenne géométrique (TCAC) et arithmétique, coût de volatilité, inflation réelle Fisher, frais et TRI.",
+          keywords: "calculateur rendement moyen, moyenne geometrique rendement, tcac cagr, cout de volatilite, rendement reel fisher, tri portefeuille",
+          lastUpdated: "2026-12-25"
         }
       },
       de: {
         title: "Durchschnittliche-Rendite-Rechner",
-        description: "Berechnen Sie sofort die arithmetische Durchschnittsrendite und die geometrische Rendite (CAGR) für ein Anlageportfolio.",
+        description: "Berechnen Sie geometrisches Mittel (CAGR), arithmetisches Mittel, Volatilitäts-Drag, reale Fisher-Rendite und Sparplan-IZF (IRR).",
         meta: {
-          title: "Durchschnittliche-Rendite-Rechner – Arithmetisch vs. Geometrisch",
-          description: "Kostenloser Online-Rechner für die durchschnittliche Rendite. Berechnen Sie das einfache arithmetische Mittel und das präzise geometrische Mittel (CAGR) Ihres Portfolios.",
-          keywords: "durchschnittliche rendite rechner, geometrische rendite, arithmetische rendite, cagr rechner, portfoliorendite berechnen",
-          lastUpdated: "2026-06-01"
+          title: "Durchschnittliche Rendite Rechner (2026) – CAGR",
+          description: "Kostenloser 2026 Rendite-Rechner: Geometrisches Mittel (CAGR) vs. Arithmetisches Mittel, Volatilitäts-Drag, reale Fisher-Rendite, TER-Gebühren und Sparplan-IZF.",
+          keywords: "durchschnittliche rendite rechner, geometrische rendite, arithmetisches mittel, cagr rechner, volatilitaets drag, reale rendite fisher, izf irr",
+          lastUpdated: "2026-12-25"
         }
       }
-    },
-    seoContent: `
-## How to Use the Average Return Calculator
-
-When analyzing the performance of an investment portfolio over several periods, the term "average" can be misleading if you don't know which type of average is being used. This calculator computes both the Arithmetic Average Return and the Geometric Average Return (often called Compound Annual Growth Rate, or CAGR), allowing you to accurately assess your returns.
-
-### Arithmetic vs. Geometric Mean
-
-1. **Arithmetic Average:** This is a simple average of the periodic returns. While it is easy to calculate, it often overstates true investment compounding, especially when there's high volatility.
-2. **Geometric Average (CAGR):** The geometric mean considers the exact compounding effect period-over-period. It represents the single, steady rate of return that would have grown the initial capital to the final capital. The geometric average is the most accurate way to evaluate long-term, multi-year investment growth.
-
-### Why Does It Matter?
-
-If your portfolio goes up 50% one year and down 50% the next, your arithmetic average return is 0% \`((50 - 50) / 2)\`. However, if you start with $100, a 50% gain takes you to $150, and a 50% loss takes you down to $75. Your actual geometric return is negative. Utilizing true geometric calculation prevents you from being misguided by volatility.
-    `
+    }
   },
   {
     slug: "debt-to-income-ratio-calculator",

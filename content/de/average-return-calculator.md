@@ -1,88 +1,83 @@
 ---
-title: "Durchschnittliche Rendite Rechner"
-metaTitle: "Durchschnittliche Rendite Rechner: CAGR exakt berechnen"
-description: "Berechnen Sie die echte geometrische Jahresrendite (CAGR) und das arithmetische Mittel Ihrer Geldanlagen – sowohl aus einzelnen Periodenrenditen als auch aus Anfangs- und Endwert."
-metaDescription: "Berechnen Sie geometrische Rendite (CAGR) und arithmetisches Mittel aus Renditefolgen oder Anfangs- und Endwert – inklusive Volatilitäts-Check."
-metaKeywords: "durchschnittliche rendite rechner, cagr berechnen, geometrische rendite, arithmetisches mittel rendite, jährliche wachstumsrate, volatilitätsbremse, reale rendite"
-faqs:
-  - question: "Welche Formel unterscheidet die geometrische Rendite (CAGR) vom arithmetischen Durchschnitt?"
-    answer: "Das arithmetische Mittel addiert alle Periodenrenditen und teilt durch deren Anzahl: (r_1 + r_2 + … + r_n) ÷ n. Die geometrische Durchschnittsrendite (CAGR) verknüpft hingegen die Wachstumsfaktoren multiplikativ: [(1 + r_1) × … × (1 + r_n)]^(1 ÷ n) − 1 beziehungsweise (Endwert ÷ Anfangswert)^(1 ÷ n) − 1. Nur sie bildet den realen Vermögenszuwachs mit Zinseszins ab."
-  - question: "Warum liegt die geometrische Rendite bei schwankenden Kursen immer unter der arithmetischen?"
-    answer: "Wegen der sogenannten Volatilitätsbremse: Prozentuale Verluste wirken auf ein höheres Kapital stärker als prozentual gleich hohe Gewinne auf ein geschrumpftes Kapital. Mathematisch gilt näherungsweise r_geom ≈ r_arith − σ² ÷ 2. Je größer die Schwankungsbreite (Standardabweichung σ), desto stärker bleibt die echte Wachstumsrate hinter dem simplen Durchschnitt zurück."
-  - question: "Wie berechne ich die inflationsbereinigte Realrendite exakt nach der Fisher-Gleichung?"
-    answer: "Statt die Inflation einfach abzuziehen, lautet die exakte Fisher-Formel r_real = (1 + r_nom) ÷ (1 + π) − 1. Bei einer nominalen CAGR von 3,50 % und 2,50 % jährlicher Inflation ergibt das exakt (1,0350 ÷ 1,0250) − 1 = 0,98 % p. a. real (gegenüber der groben Näherung von 1,00 %)."
-  - question: "Kann ich die CAGR-Formel direkt für einen monatlichen ETF-Sparplan verwenden?"
-    answer: "Nein. Die einfache Formel (Endwert ÷ Anfangswert)^(1 ÷ n) − 1 setzt voraus, dass zwischendurch kein Kapital eingezahlt oder entnommen wurde. Bei regelmäßigen Sparplanraten würden neue Einzahlungen fälschlich als Kursgewinn erscheinen; für Sparpläne benötigen Sie den internen Zinsfuß (IZF / XINTZINSFUSS) oder die zeitgewichtete Rendite (TTWROR)."
-  - question: "Warum erfordert ein Kursverlust von 50 % einen anschließenden Gewinn von 100 %?"
-    answer: "Fällt ein Depot von 10.000,00 € um 50 %, verbleibt ein Wert von 5.000,00 €. Um diese 5.000,00 € wieder um 5.000,00 € auf 10.000,00 € zu steigern, muss sich das Restkapital verdoppeln – das entspricht einer Steigerung um exakt 100 %."
+metaTitle: "Durchschnittliche Rendite Rechner (2026) – CAGR"
+metaDescription: "Berechnen Sie geometrisches Mittel (CAGR), arithmetisches Mittel, Volatilitäts-Drag, reale Fisher-Rendite und Sparplan-IZF (IRR) mit 2026 Formeln."
+metaKeywords: "durchschnittliche rendite rechner, geometrische rendite, arithmetisches mittel, cagr rechner, volatilitaets drag, reale rendite fisher, izf irr"
 ---
 
-## Arithmetische Durchschnittsrendite versus geometrische Wachstumsrate (CAGR)
+# Durchschnittliche Rendite Rechner: CAGR, Volatilitäts-Drag & Reale Rendite (2026)
 
-Wer die historische Wertentwicklung eines Aktiendepots, eines globalen ETFs oder einer Einzelaktie prüft, begegnet in Fondsprospekten und Broker-Übersichten häufig widersprüchlichen Prozentangaben. Die Hauptursache ist der fundamentale Unterschied zwischen dem **arithmetischen Mittel** und dem **geometrischen Mittel** – in der internationalen Finanzpraxis als **CAGR** (jährliche Wachstumsrate mit Zinseszinseffekt) etabliert. Während der einfache Durchschnitt lediglich Einzelprozente addiert und den Zinseszinseffekt ignoriert, bildet allein die geometrische Wachstumsrate die tatsächliche Vermögensveränderung über mehrere Jahre hinweg korrekt ab.
+Wer die „durchschnittliche Rendite“ eines ETF-Depots, Aktienportfolios oder Fonds bewertet, tappt schnell in die Falle des einfachen Durchschnitts. Das **arithmetische Mittel** überschätzt das tatsächliche Endvermögen systematisch, weil prozentuale Gewinne und Verluste multiplikativ über den Zinseszins wirken und nicht linear addiert werden dürfen.
 
-Unser **Durchschnittliche Rendite Rechner** deckt beide Analysewege in zwei umschaltbaren Modi ab: Im Modus **Periodische Renditen** erfassen Sie beliebig viele aufeinanderfolgende Jahres- oder Periodenrenditen und erkennen sofort die Abweichung zwischen arithmetischem und geometrischem Mittel. Im Modus **Anfangs- und Endwert** berechnen Sie aus Startkapital, Endkapital und Haltedauer in Jahren direkt Ihre jährliche CAGR sowie die kumulierte Gesamtrendite.
+Unser interaktiver Rechner oben vereint drei professionelle Auswertungen: **Periodenrenditen & Volatilitäts-Drag** (inklusive Standardabweichung `σ`, maximalem Drawdown, TER-Gebühren, Kapitalertragsteuer und exakter Fisher-Inflation), **Start & Ende (CAGR und 72er-Regel)** sowie **Sparplan / Cashflows (geldgewichteter IZF / IRR)**. Für ergänzende Kapital- und Zinseszinsanalysen nutzen Sie unseren [CAGR-Rechner](/de/rechner/cagr-rechner), den [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner) und den [Zinseszinsrechner](/de/rechner/zinseszinsrechner).
 
-## Mathematische Formeln für Renditefolgen, CAGR und reale Kaufkraft
+## Geometrisches Mittel (CAGR) und Volatilitäts-Drag-Formel
 
-Für eine Folge von `n` aufeinanderfolgenden Periodenrenditen `r_1, r_2, …, r_n` (als Dezimalzahlen, etwa `0,10` für zehn Prozent Gewinn und `−0,05` für fünf Prozent Verlust) gelten folgende mathematische Gleichungen:
+Für eine Reihe periodischer Renditen `r₁, r₂, ..., rₙ` über `n` Perioden (`k = 1` jährlich, `4` quartalsweise, `12` monatlich) verkettet das **annualisierte geometrische Mittel (CAGR / TWR)** alle Wachstumsfaktoren `(1 + rᵢ)`:
 
-```text
-Arithmetisches Mittel:
-  r_arith = (r_1 + r_2 + … + r_n) / n
+$$
+R_{\text{geo,p.a.}} = \left(\prod_{i=1}^{n} (1 + r_i)\right)^{\frac{k}{n}} - 1 \quad \approx \quad R_{\text{arith,p.a.}} - \frac{\sigma_{\text{p.a.}}^{2}}{2}
+$$
 
-Geometrisches Mittel (aus Periodenrenditen):
-  r_geom  = [(1 + r_1) * (1 + r_2) * … * (1 + r_n)]^(1/n) - 1
+Die Differenz zwischen arithmetischer und geometrischer Rendite (`R_arith − R_geo`) heißt **Volatilitäts-Drag** (*Variance Drain*) und entspricht näherungsweise der halben annualisierten Varianz (`σ² / 2`). Höhere Schwankungen schmälern das reale Endvermögen selbst bei identischem einfachem Durchschnitt. Prüfen Sie diesen Effekt an langfristigen Marktzyklen mit unserem [S&P 500 Renditerechner](/de/rechner/sp500-renditerechner) und dem [ROI-Rechner](/de/rechner/roi-rechner).
 
-CAGR (aus Anfangswert V_0, Endwert V_n und Laufzeit n in Jahren):
-  CAGR    = (V_n / V_0)^(1/n) - 1
-  R_ges   = (V_n - V_0) / |V_0|
-```
+## Verifizierte 2026 Benchmarks: Echter Zinseszins vs. Arithmetische Illusion
 
-Dass die geometrische Durchschnittsrendite bei schwankenden Kursen systematisch unter dem arithmetischen Mittel liegt, beruht auf der sogenannten **Volatilitätsbremse**. Bei annähernd normalverteilten Renditen mit Standardabweichung `σ` beschreibt diese Näherungsformel den Effekt sehr präzise:
+Die folgende Tabelle zeigt exakte, mit unserer Rechen-Engine geprüfte Ergebnisse für vier praxisnahe Renditereihen:
 
-```text
-r_geom ≈ r_arith - (σ² / 2)
-```
+| Szenario & Jahresrenditen | Startkapital | Arithm. Mittel | Geometr. CAGR | Vol.-Drag (`σ`) | Tatsächliches Endkapital | Arithm. Illusion | Reale CAGR (Fisher) | Max. Drawdown (Aufholbedarf) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Aktien-Zyklus 5 J.** (`+28,7 %, -18,1 %, +26,3 %, +25,0 %, +14,2 %`; `2,5 %` Inf, `0,03 %` TER) | `10.000 €` | `15,22 %` | **`13,70 %`** | `1,52 %` (`17,39 %`) | **`19.003,86 €`** | `20.306,70 €` (`+1.302,84 €`) | `10,93 %` | `-18,10 %` (`+22,10 %`) |
+| **±50 % Volatilitätsfalle** (`+50 %, -50 %`; `0 %` Inf/TER/Steuer) | `10.000 €` | `0,00 %` | **`-13,40 %`** | `13,40 %` (`50,00 %`) | **`7.500,00 €`** | `10.000,00 €` (`+2.500,00 €`) | `-13,40 %` | `-50,00 %` (`+100,00 %`) |
+| **Crash & Erholung** (`-35 %, +22 %, +18 %, +16 %, +12 %`; `2,5 %` Inf, `0,15 %` TER) | `25.000 €` | `6,60 %` | **`3,98 %`** | `2,62 %` (`21,05 %`) | **`30.392,84 €`** | `34.413,28 €` (`+4.020,44 €`) | `1,45 %` | `-35,00 %` (`+53,85 %`) |
+| **60/40 Portfolio** (`+11,4 %, -14,2 %, +17,6 %, +14,8 %, +8,5 %, +9,2 %`; `2,5 %` Inf, `0,10 %` TER) | `50.000 €` | `7,88 %` | **`7,33 %`** | `0,55 %` (`10,36 %`) | **`76.444,12 €`** | `78.830,84 €` (`+2.386,72 €`) | `4,71 %` | `-14,20 %` (`+16,55 %`) |
 
-Je heftiger eine Geldanlage von Jahr zu Jahr schwankt, desto stärker bremst die Volatilität den langfristigen Zinseszinseffekt aus. Nur bei vollkommen konstanten Jahresrenditen (`σ = 0`) fallen arithmetisches und geometrisches Mittel exakt zusammen.
+Im **5-Jahres-Aktienzyklus** führt eine Volatilität von `17,39 %` zu einem theoretischen Variance Drain von `σ² / 2 = 1,51 %` — nahezu identisch mit dem exakten Volatilitäts-Drag von `1,52 %`. Wer dennoch mit dem arithmetischen Mittel (`15,22 %`) rechnet, überschätzt das Endvermögen um **`1.302,84 €`**. Nach `0,03 %` ETF-TER (`13,67 %` Netto-CAGR, `18.975,38 €`) und `15 %` Kapitalsteuer (bzw. `26,375 %` Abgeltungsteuer inkl. Soli bzw. ca. `18,46 %` effektiv bei `30 %` Aktienfonds-Teilfreistellung, im Rechner frei anpassbar) verbleiben **`17.629,07 €`** (`12,01 %` Nachsteuer-CAGR). Prüfen Sie laufende Fondskosten mit unserem [Investmentfonds-Rechner](/de/rechner/investmentfonds-rechner) und den Vermögensüberblick im [Nettovermögen-Rechner](/de/rechner/nettovermoegen-rechner).
 
-Um aus der nominalen Wachstumsrate `r_nom` den tatsächlichen Kaufkraftzuwachs bei einer jährlichen Inflationsrate `π` zu ermitteln, verwendet die Finanzmathematik die exakte **Fisher-Gleichung** anstelle einer groben Subtraktion:
+## Drawdown-Asymmetrie: Warum Verluste Schwerer Wiegen als Gewinne
 
-```text
-r_real = (1 + r_nom) / (1 + π) - 1
-```
+Da ein Verlust die Kapitalbasis schmälert, steigt der nötige prozentuale Aufholgewinn überproportional an (`Aufholbedarf = d / (1 − d)`):
 
-## Durchgerechnetes Beispiel: Vier-Jahres-Renditefolge im Vergleich
+| Maximaler Drawdown (`d`) | Restkapital (je `10.000 €`) | Nötiger Gewinn bis Break-even | Jahre zur Erholung bei `8 %` CAGR |
+| :---: | :---: | :---: | :---: |
+| `-10 %` | `9.000 €` | **`+11,11 %`** | `1,37` Jahre |
+| `-20 %` | `8.000 €` | **`+25,00 %`** | `2,90` Jahre |
+| `-35 %` | `6.500 €` | **`+53,85 %`** | `5,60` Jahre |
+| `-50 %` | `5.000 €` | **`+100,00 %`** | `9,01` Jahre |
+| `-75 %` | `2.500 €` | **`+300,00 %`** | `18,01` Jahre |
 
-Angenommen, Sie investieren **10.000,00 €** als Einmalanlage in ein Aktienportfolio mit vier aufeinanderfolgenden Jahresrenditen: **Jahr 1: +20 %**, **Jahr 2: −15 %**, **Jahr 3: +25 %** und **Jahr 4: −10 %**.
+Eine Beimischung von Anleihen oder Liquiditätsreserven begrenzt tiefe Drawdowns. Vergleichen Sie defensive Bausteine mit unserem [Anleihenrechner](/de/rechner/anleihenrechner), dem [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner) und dem [Spar-Rechner](/de/rechner/spar-rechner).
 
-1. **Arithmetisches Mittel (beschönigender Durchschnitt):** Die Summe der vier Einzelrenditen beträgt `20 − 15 + 25 − 10 = 20 Prozentpunkte`. Geteilt durch vier Jahre ergibt sich ein scheinbarer Schnitt von **`+5,00 %` pro Jahr**.
-2. **Tatsächlicher Kapitalverlauf Schritt für Schritt:** Nach Jahr eins wächst das Depot auf `12.000,00 €` (`10.000 × 1,20`), fällt im zweiten Jahr um fünfzehn Prozent auf `10.200,00 €`, steigt im dritten Jahr um fünfundzwanzig Prozent auf `12.750,00 €` und schließt nach minus zehn Prozent im vierten Jahr bei exakt **`11.475,00 €`**.
-3. **Kumulierte Gesamtrendite (`R_ges`):** Der absolute Gewinn beträgt `1.475,00 €`, entsprechend einer Gesamtrendite von **`+14,75 %`** und einem Gesamtwachstumsfaktor von `1,1475`.
-4. **Echte geometrische Jahresrendite (CAGR):** Sie ziehen die vierte Wurzel aus dem Gesamtfaktor (`1,1475^0,25 = 1,034997`) und ziehen eins ab. Die tatsächliche Jahresrendite liegt bei **`+3,50 %` pro Jahr**.
-5. **Kaufkraftbereinigte Realrendite (bei `2,50 %` Inflation):** Nach der Fisher-Gleichung ergibt `(1,0350 / 1,0250) − 1` exakt **`+0,98 %` pro Jahr** real.
+## Start & Ende (CAGR) vs. Sparplan-Rendite (IZF / IRR)
 
-Obwohl das arithmetische Mittel optimistische fünf Prozent pro Jahr verspricht, ist das Vermögen real vor Inflation tatsächlich nur um **3,50 %** pro Jahr gewachsen – ein Renditeunterschied von **1,50 Prozentpunkten** pro Jahr allein durch Kursschwankungen.
+1. **Modus Start & Ende (Einmalanlage):** Wachsen `10.000 €` in `7` Jahren auf `22.500 €` (`+125,00 %` Gesamtrendite), ergibt die Division `125 % / 7` eine irreführende **einfache Jahresrendite von `17,86 %`**. Die echte **CAGR beträgt `12,28 %`** (`2,25×` Faktor) mit einer exakten Verdopplungszeit von **`5,98` Jahren** (`5,86` Jahre laut 72er-Regel). Bei `2,5 %` Inflation liefert die **exakte Fisher-Gleichung** eine **reale CAGR von `9,54 %`** (`18.928,47 €` heutige Kaufkraft), während `0,20 %` jährliche Gebühren das Endkapital um `313,12 €` senken (`12,06 %` Netto-CAGR). Ergänzen Sie diese Analyse mit dem [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner), dem [Barwertrechner](/de/rechner/barwertrechner) und dem [Inflationsrechner](/de/rechner/inflationsrechner).
+2. **Modus Sparplan / Cashflows (Geldgewichteter IZF):** Wer mit `10.000 €` startet, `10` Jahre lang monatlich `500 €` einzahlt (`70.000 €` Gesamteinzahlung) und `115.000 €` erreicht (`45.000 €` Gewinn, `64,29 %` einfacher ROI), erzielt laut unserem numerischen Löser einen **exakten effektiven Jahres-IZF von `8,49 %`** (`8,18 %` nominal p. a., **`5,85 %` realer IZF** nach `2,5 %` Inflation und `89.837,82 €` reale Kaufkraft). Für unregelmäßige Zahlungen oder Dividenden-Wiederanlage nutzen Sie unseren [IRR-Rechner](/de/rechner/irr-rechner), den [Dividenden-Reinvestitionsrechner](/de/rechner/dividenden-reinvestitionsrechner) und den [Finanzrechner](/de/rechner/finanzrechner).
 
-## Referenztabelle: Verlust-Asymmetrie und erforderlicher Aufholgewinn
+## Langfristige Altersvorsorge & Vermögensplanung
 
-Die folgende Übersicht verdeutlicht die mathematische Asymmetrie von Kursverlusten und zeigt, wie stark das arithmetische Mittel bei heftigen Schwankungen täuscht:
+Bereits ein Prozentpunkt höhere Netto-CAGR durch niedrige ETF-Kosten, geringeren Volatilitäts-Drag und steuereffiziente Anlage entscheidet über zehntausende Euro im Ruhestand. Planen Sie langfristige Szenarien mit unserem [Rentenrechner](/de/rechner/rentenrechner), dem [401(k)-Rechner](/de/rechner/401k-rechner), dem [Roth-IRA-Rechner](/de/rechner/roth-ira-rechner), dem [Annuitätenrechner](/de/rechner/annuitaetenrechner), dem [RMD-Rechner](/de/rechner/rmd-rechner) und dem [Zinssatzrechner](/de/rechner/zinssatzrechner).
 
-| Kursverlust | Restwert je 10.000 € | Nötiger Aufholgewinn | Arithmetisch (2 Jahre) | Echte CAGR (2 Jahre) |
-| :--- | :--- | :--- | :--- | :--- |
-| **−10 %** | 9.000,00 € | +11,11 % | +0,56 % p. a. | 0,00 % p. a. |
-| **−20 %** | 8.000,00 € | +25,00 % | +2,50 % p. a. | 0,00 % p. a. |
-| **−30 %** | 7.000,00 € | +42,86 % | +6,43 % p. a. | 0,00 % p. a. |
-| **−40 %** | 6.000,00 € | +66,67 % | +13,33 % p. a. | 0,00 % p. a. |
-| **−50 %** | 5.000,00 € | +100,00 % | +25,00 % p. a. | 0,00 % p. a. |
-| **−75 %** | 2.500,00 € | +300,00 % | +112,50 % p. a. | 0,00 % p. a. |
+## Häufig Gestellte Fragen (FAQ)
 
-Selbst bei einem Depot, das nach einem Einbruch um fünfzig Prozent im Folgejahr um einhundert Prozent steigt und damit exakt am Ausgangspunkt steht, meldet das arithmetische Mittel irreführende `+25,00 %` pro Jahr, während die CAGR unbestechlich `0,00 %` anzeigt.
+### 1. Was ist der Unterschied zwischen arithmetischem und geometrischem Mittel (CAGR)?
+Das **arithmetische Mittel** addiert alle Periodenrenditen und teilt durch ihre Anzahl, ignoriert jedoch den Zinseszins. Das **geometrische Mittel (CAGR)** multipliziert alle `(1 + r)`-Faktoren und liefert den exakten konstanten Jahreszins, der das Startkapital ins tatsächliche Endkapital überführt. Sobald Renditen schwanken, liegt die CAGR immer unter dem arithmetischen Mittel.
 
-## Praxistipps und häufige Fehler bei der Renditebewertung im DACH-Raum
+### 2. Warum ergeben `+50 %` und anschließend `-50 %` eine CAGR von `-13,40 %` statt `0 %`?
+Aus `10.000 €` werden nach `+50 %` genau `15.000 €`; ein anschließendes Minus von `-50 %` halbiert das Depot auf **`7.500 €`** (`-25,00 %` Gesamtrendite). Obwohl das arithmetische Mittel `0,00 %` beträgt, liegt die echte geometrische Jahresrendite bei `(0,75)^(1/2) − 1 = -13,40 %` — eine Schein-Lücke von `2.500 €`.
 
-- **Kursindex nicht mit Performanceindex verwechseln:** Beim Depotvergleich entscheidet die Dividendenbehandlung maßgeblich über die Aussagekraft. Der deutsche **DAX** ist als Performanceindex konstruiert und rechnet ausgeschüttete Dividenden automatisch wieder ein. Der schweizerische **SMI** und der österreichische **ATX** werden hingegen klassisch als Preisindizes ohne Dividenden publiziert – für einen fairen Vergleich mit thesaurierenden ETFs sollten Sie daher die Gesamtertrags-Varianten **SMIC** beziehungsweise **ATX TR** heranziehen.
-- **Ein- und Auszahlungen sauber trennen (TTWROR vs. IZF):** Die klassische CAGR aus Anfangs- und Endwert setzt voraus, dass zwischendurch kein Geld zu- oder abfließt. Wer monatlich einen ETF-Sparplan bespart oder Teilverkäufe tätigt, sollte zur Bewertung der Anlagestrategie die **zeitgewichtete Rendite (TTWROR)** und zur Messung des eigenen Euro-Erfolgs den **internen Zinsfuß (IZF)** verwenden.
-- **Laufende Gebühren und nationale Steuern berücksichtigen:** Produktkosten (TER), Ordergebühren sowie die Kapitalbesteuerung – in Deutschland die Abgeltungsteuer (`26,375 %` inklusive Solidaritätszuschlag abzüglich Sparer-Pauschbetrag und eventueller Teilfreistellung), in Österreich `27,5 %` Kapitalertragsteuer und in der Schweiz Einkommenssteuern auf Dividenden sowie kantonale Vermögenssteuern – schmälern die echte Nettorendite.
-- **Totalverlust und kurze Messzeiträume vermeiden:** Fällt eine Einzelposition in einer Periode auf minus einhundert Prozent, wird der Produktfaktor null und die geometrische Rendite kollabiert vollständig. Außerdem verzerrt das Hochrechnen unterjähriger Zeiträume das Ergebnis massiv; belastbar wird die CAGR erst über rollierende fünf, zehn oder fünfzehn Jahre. Erst auf solchen langen Zeithorizonten glätten sich konjunkturelle Zyklen so weit, dass Sie Ihre tatsächliche Anlagestrategie objektiv bewerten und fundierte Anpassungen vornehmen können.
+### 3. Wie wirkt sich der Volatilitäts-Drag (`σ² / 2`) auf mein Depot aus?
+Je stärker die Jahresrenditen schwanken, desto größer wird der Verlust zwischen arithmetischem und geometrischem Mittel gemäß `σ² / 2`. Im 5-Jahres-Aktienzyklus (`σ = 17,39 %`) liegt die Näherung `(0,1739)² / 2 = 1,51 %` fast exakt beim realen Volatilitäts-Drag von `1,52 %`.
+
+### 4. Wann nutze ich TWR (Geometrisches Mittel) und wann IZF (MWRR)?
+Die **zeitgewichtete Rendite TWR (Modus 1)** vergleicht Fonds oder Indizes objektiv ohne Einfluss eigener Einzahlungszeitpunkte. Der **geldgewichtete IZF / IRR (Modus 3)** misst Ihre persönliche Sparplan-Rendite: `10.000 € + 500 €/Monat` über `10` Jahre auf `115.000 €` entsprechen exakt **`8,49 %` effektivem Jahres-IZF**.
+
+### 5. Wie berechnet man die reale Rendite nach Inflation?
+Das bloße Abziehen der Inflation (`r_nom − π`) überschätzt die Kaufkraft leicht. Unser Rechner nutzt die **exakte Fisher-Gleichung** `r_real = (1 + r_nom) / (1 + π) − 1`. Bei `12,28 %` nominaler CAGR und `2,50 %` Inflation beträgt die reale CAGR exakt **`9,54 %`** (nicht `9,78 %`).
+
+### 6. Wie werden Quartals- oder Monatsrenditen annualisiert?
+Wählen Sie im Modus 1 als Intervall **Quartalsweise (`4/J`)** oder **Monatlich (`12/J`)**. Vier Quartalsrenditen von `+5 %, -2 %, +6 %, +4 %` ergeben ein geometrisches Quartalsmittel von `3,20 %` und eine **exakte annualisierte CAGR von `13,44 %`** (`11.343,70 €` aus `10.000 €`).
+
+### 7. Was passiert bei einem Totalverlust von `-100 %` in einer Periode?
+Eine Rendite von `-100 %` erzeugt den Wachstumsfaktor `(1 − 1) = 0` und reduziert das Endkapital unabhängig von früheren Gewinnen auf `0,00 €` (`-100,00 %` CAGR). Der Rechner fängt diesen Totalverlust sauber ohne `NaN`-Fehler ab.
+
+### 8. Wie genau ist die 72er-Regel im Vergleich zur exakten Verdopplungszeit?
+Die 72er-Regel (`72 / CAGR %`) liefert zwischen `6 %` und `10 %` sehr gute Näherungen. Bei `12,28 %` CAGR schätzt sie `5,86` Jahre gegenüber der exakten logarithmischen Formel `ln(2) / ln(1,1228)` mit **`5,98` Jahren**. Modus 2 zeigt beide Werte direkt nebeneinander an.
