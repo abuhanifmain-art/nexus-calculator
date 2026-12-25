@@ -1,78 +1,104 @@
 ---
-title: "Remboursement de Prêt Étudiant"
-metaTitle: "Calculateur de Prêt Étudiant : Mensualités, Différé et TAEG"
-description: "Simulez le remboursement de votre prêt étudiant avec ou sans différé d'amortissement, calculez vos mensualités réelles et estimez le coût total du crédit."
-metaDescription: "Simulez vos mensualités de prêt étudiant, comparez le différé partiel ou total et calculez le coût global des intérêts selon le TAEG et la durée choisie."
-metaKeywords: "calculateur prêt étudiant, simulation crédit étudiant, différé partiel ou total, prêt étudiant garanti par l'État, tableau d'amortissement prêt étudiant, remboursement anticipé crédit études"
+title: "Calculatrice de Prêt Étudiant"
+description: "Simulez vos mensualités de prêt étudiant en 2026 : différé partiel ou total, garantie Bpifrance, remboursements anticipés, Avalanche vs Boule de Neige et rachat."
+metaTitle: "Prêt Étudiant 2026 — Mensualités & Différé"
+metaDescription: "Calculez vos mensualités de prêt étudiant en 2026 : différé partiel ou total, garantie Bpifrance, remboursements anticipés, rachat de crédit et taux d'effort."
+metaKeywords: "calculatrice prêt étudiant 2026, simulation différé partiel total, prêt étudiant garanti par l'État Bpifrance, mensualité prêt étudiant, remboursement anticipé études, rachat prêt étudiant"
 faqs:
   - question: "Quelle est la différence entre un différé partiel et un différé total sur un prêt étudiant ?"
-    answer: "En différé partiel, vous réglez chaque mois les intérêts intercalaires (et l'assurance) pendant vos études, ce qui maintient votre capital emprunté intact. En différé total, vous ne payez que l'assurance pendant votre scolarité : les intérêts non réglés sont capitalisés annuellement et s'ajoutent au capital à rembourser à la fin des études, augmentant le coût global du prêt."
-  - question: "Y a-t-il des pénalités en cas de remboursement anticipé d'un prêt étudiant ?"
-    answer: "En France, le prêt étudiant relève juridiquement du crédit à la consommation (jusqu'à 75 000 €). Selon l'article L312-34 du Code de la consommation, aucun frais de remboursement anticipé ne peut être exigé si le montant remboursé par anticipation est inférieur à 10 000 € sur une période glissante de 12 mois. Au-delà de ce seuil, l'indemnité est plafonnée à 1 % du capital remboursé s'il reste plus d'un an de contrat (0,5 % sinon)."
-  - question: "Comment fonctionne le prêt étudiant garanti par l'État ?"
-    answer: "Géré avec le concours de Bpifrance et distribué par les banques partenaires, ce dispositif permet d'emprunter jusqu'à 20 000 € sans caution parentale ni justificatif de revenus. L'État garantit 70 % du risque auprès de la banque, mais le taux d'intérêt (TAEG) reste librement fixé par l'établissement prêteur et la durée minimale est de 2 ans."
-  - question: "L'assurance emprunteur est-elle obligatoire pour souscrire un crédit étudiant ?"
-    answer: "Légalement, l'assurance décès-invalidité (ADI) est facultative pour un crédit étudiant. En pratique, la plupart des banques l'exigent pour couvrir le garant (parents ou État) en cas d'accident grave. Grâce à la délégation d'assurance, vous pouvez comparer le contrat groupe bancaire (souvent facturé entre 0,10 % et 0,30 % du capital initial par an) avec une assurance externe."
-  - question: "Quel salaire net faut-il viser à la sortie d'études pour absorber sa mensualité ?"
-    answer: "Les banques appliquent la règle prudentielle d'un taux d'endettement maximal de 33 % à 35 % des revenus nets (en incluant votre futur loyer ou projet immobilier). Pour une mensualité de prêt étudiant de 450 €, il est recommandé que cette charge ne dépasse pas 15 % à 20 % de votre premier salaire net (soit 2 250 € à 3 000 € net mensuel) afin de préserver votre capacité à vous loger."
+    answer: "En différé partiel (franchise partielle), vous remboursez chaque mois les intérêts et l'assurance pendant vos études afin que le capital emprunté reste intact. En différé total (franchise totale), vous ne payez que l'assurance et les intérêts non réglés sont capitalisés dans le capital, ce qui augmente vos mensualités futures."
+  - question: "Combien coûte réellement un différé total de 36 mois sur 25 000 € à 2,40% ?"
+    answer: "Sur un prêt étudiant de 25 000 € à 2,40% avec 36 mois de différé total suivis de 5 ans d'amortissement, 1 864,45 € d'intérêts se capitalisent, portant le capital à rembourser à 26 864,45 € (mensualité de 475,59 €). Opter pour le différé partiel évite les intérêts sur intérêts et économise 180,42 € au total."
+  - question: "Combien économise un versement supplémentaire de 75 €/mois dès l'entrée dans la vie active ?"
+    answer: "Ajouter 75 € par mois à la mensualité standard de 475,59 € sur un prêt de 25 000 € à 2,40% (après 36 mois de différé total) réduit la durée de remboursement de 60 à 52 mois (8 mois gagnés) et abaisse le coût total des intérêts de 3 535,37 € à 3 295,66 €, soit 239,71 € d'économie."
+  - question: "Qu'est-ce que le prêt étudiant garanti par l'État (Bpifrance) en 2026 ?"
+    answer: "Le prêt étudiant garanti par l'État via Bpifrance permet aux étudiants majeurs de moins de 28 ans d'emprunter jusqu'à 20 000 € sans caution parentale ni condition de ressources auprès des banques partenaires, avec une durée de remboursement de 2 à 10 ans et une possibilité de différé."
+  - question: "Méthode Avalanche ou Boule de Neige pour solder plusieurs prêts étudiants ?"
+    answer: "La méthode Avalanche (priorité au taux le plus élevé) est toujours la plus rentable. Sur un portefeuille de 3 prêts totalisant 38 000 USD (6,52%, 8,07% et 9,07%) avec 150 USD/mois d'effort supplémentaire, l'Avalanche termine en 80 mois en économisant 6 664,95 USD face aux minimums, battant la Boule de Neige de 953,51 USD et 2 mois."
+  - question: "Quand faut-il renégocier ou faire racheter un prêt étudiant ?"
+    answer: "Sur un capital restant de 26 864,45 € à 2,40% sur 5 ans, un rachat à 1,90% ramène la mensualité de 475,59 € à 469,70 € et fait gagner 353,41 € d'intérêts. Vérifiez toujours l'absence d'indemnités de remboursement anticipé (souvent nulles sur les prêts consommation/étudiants sous 10 000 €/an) et le coût de la nouvelle assurance emprunteur."
+  - question: "Quel taux d'effort salarial ne pas dépasser après son diplôme ?"
+    answer: "Pour préserver votre capacité d'épargne et votre futur accès au crédit immobilier (plafonné à 35% d'endettement par le HCSF en France), visez une mensualité de prêt étudiant inférieure à 10%–12% de votre salaire brut mensuel. À 475,59 €/mois pour 38 000 € brut/an, l'effort atteint 15,0%."
+  - question: "Peut-on rembourser son prêt étudiant par anticipation sans frais en France ?"
+    answer: "Oui, pour les crédits à la consommation et prêts étudiants encadrés par le Code de la consommation, le remboursement anticipé est sans indemnité tant que le montant remboursé ne dépasse pas 10 000 € sur 12 mois glissants (et plafonné à 0,5% ou 1% au-delà selon la durée restante)."
 ---
 
-Financer un cursus dans l'enseignement supérieur — école d'ingénieurs, école de commerce, études médicales ou échange universitaire à l'étranger — nécessite souvent un emprunt structuré sur plusieurs années. Contrairement à un crédit personnel classique où le remboursement du capital débute dès le premier mois, le prêt étudiant dissocie la **période d'études** (phase de franchise ou de différé) de la **période d'activité professionnelle** (phase d'amortissement).
+Emprunter pour financer une grande école, un master ou une année à l'étranger en 2026 ne se résume jamais au taux d'appel affiché en vitrine. Entre la **durée du différé (partiel ou total)**, la **capitalisation des intérêts**, les frais de dossier et l'impact de votre future mensualité sur votre **taux d'endettement**, chaque paramètre compte.
 
-Ce calculateur de prêt étudiant modélise vos échéances mensuelles, le coût cumulé des intérêts et l'impact d'une franchise partielle ou totale afin d'anticiper votre effort financier dès votre premier emploi en France, en Belgique, en Suisse ou au Canada.
+Notre **Calculatrice de Prêt Étudiant 2026** propose trois modules de simulation précis—**Mensualités, Différé & Remboursement Anticipé**, **Multi-Prêts Avalanche vs Boule de Neige** et **Rachat de Crédit & Taux d'Effort**—accompagnés de graphiques SVG instantanés et d'un export CSV prêt pour votre tableur.
 
-## Architecture d'un Crédit Étudiant : Franchise et Amortissement
+---
 
-Un prêt bancaire étudiant s'étale généralement sur une durée totale de **2 à 10 ans** (jusqu'à 12 ans pour les études médicales longues) et se décompose en deux séquences :
+## Formule d'Amortissement et Mécanique du Différé Total
 
-1. **La période de franchise (de 1 à 5 ans)** : tant que vous êtes étudiant, vous ne remboursez pas le capital emprunté. Vous choisissez entre deux mécanismes :
-   - **La franchise partielle (différé partiel)** : vous payez uniquement les intérêts mensuels calculés sur le capital débloqué ainsi que la cotisation d'assurance emprunteur. Le capital dû reste strictement égal au montant emprunté.
-   - **La franchise totale (différé total)** : vous ne réglez aucune mensualité de capital ni d'intérêts pendant vos études (seule l'assurance reste prélevée). En contrepartie, les intérêts annuels non payés s'ajoutent au capital emprunté par capitalisation annuelle (anatocisme encadré par l'article 1343-2 du Code civil en France), augmentant le capital à amortir à la sortie d'école.
-2. **La période d'amortissement (de 2 à 5 ans)** : une fois diplômé et inséré sur le marché du travail, vous remboursez simultanément le capital et les intérêts par mensualités constantes.
+Pendant un différé total de `g` mois au taux mensuel `r = \text{taux nominal} / 12`, les intérêts non versés se capitalisent et gonflent le capital emprunté `P` en un nouveau solde de départ `B_0`. La mensualité constante `M` sur les `n` mois d'amortissement actif s'établit alors à :
 
-## Formules Mathématiques du Remboursement
+$$
+B_0 = P(1 + r)^g, \qquad M = B_0 \cdot \frac{r(1 + r)^n}{(1 + r)^n - 1}
+$$
 
-Pour calculer la mensualité constante $M$ (hors assurance) durant la phase d'amortissement, le moteur financier applique l'équation actuarielle des annuités constantes :
+* **Différé partiel (franchise partielle) :** Vous réglez uniquement les intérêts chaque mois durant vos études ; `B_0` reste égal à `P` et aucun intérêt ne se capitalise.
+* **Remboursement anticipé :** Chaque mensualité majorée ou versement exceptionnel annuel réduit immédiatement le capital restant dû. Comparez votre tableau d'amortissement ligne par ligne avec notre [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement), notre [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret) et notre [Calculatrice de Paiement](/fr/calculatrices/calculatrice-de-paiement).
 
-$$M = C_{amort} \times \frac{t_m}{1 - (1 + t_m)^{-n}}$$
+---
 
-Où chaque variable correspond à un paramètre contractuel :
-- $C_{amort}$ : le **capital à amortir** à l'issue de la période d'études (en euros ou en dollars).
-- $t_m$ : le **taux d'intérêt périodique mensuel** proportionnel, obtenu en divisant le taux nominal annuel $T$ par 12 ($t_m = T / 12$).
-- $n$ : le **nombre de mensualités d'amortissement** (durée de remboursement actif en années multipliée par 12).
+## Cas Pratique 2026 : Prêt Étudiant de 25 000 € à 2,40% avec 36 Mois de Différé
 
-### Calcul du capital à l'issue du différé
+Prenons un étudiant en école d'ingénieurs ou de commerce empruntant **25 000 €** à **2,40%** (hors assurance) avec **36 mois de différé total** puis **5 ans (60 mois)** de remboursement actif (le prêt garanti par l'État **Bpifrance** couvre quant à lui jusqu'à `20 000 €` sans caution parentale) :
 
-Selon l'option retenue lors de la signature, le capital $C_{amort}$ entrant en phase de remboursement diffère :
-- **Sans différé ou en différé partiel** : $C_{amort} = C_0$ (capital initial emprunté). Pendant la franchise partielle, l'étudiant verse chaque mois des intérêts intercalaires égaux à $I_{mensuel} = C_0 \times t_m$.
-- **En différé total** (avec capitalisation annuelle sur $A$ années d'études) : $C_{amort} = C_0 \times (1 + T)^A$.
+| Scénario de Remboursement | Capital au Début | Mensualité | Durée Active | Intérêts Totaux | Gain vs Standard |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Standard (36 mois différé total)** | 26 864,45 € | 475,59 € | 60 mois | 3 535,37 € | Référence |
+| **Différé partiel (intérêts payés)** | 25 000,00 € | 442,59 € | 60 mois | 3 354,95 € | **180,42 € gagnés** |
+| **Standard + 75 €/mois anticipés** | 26 864,45 € | 550,59 € | **52 mois** | **3 295,66 €** | **239,71 € et 8 mois** |
+| **Rachat de crédit à 1,90% (5 ans)** | 26 864,45 € | 469,70 € | 60 mois | **3 181,96 €** | **353,41 € gagnés** |
 
-## Exemple Chiffré Pas à Pas : Emprunt de 25 000 € sur 8 Ans
+Pour les études aux États-Unis, notez que les taux fixes officiels **Federal Direct 2026–2027** atteignent **6,52%** (Undergraduate), **8,07%** (Graduate Unsubsidized) et **9,07%** (PLUS). Estimez l'enveloppe globale de vos études avec notre [Calculateur de Coût d'Études](/fr/calculatrices/calculateur-cout-etudes) et vérifiez le coût réel tout compris grâce au [Calculateur TAEG](/fr/calculatrices/calculateur-taeg).
 
-Une étudiante emprunte **25 000 €** au taux nominal annuel fixe de **2,40 %** (taux mensuel $t_m = 0,024 / 12 = 0,002$, soit $0,20\text{ \%}$ par mois) pour financer 3 ans de cycle Master ($36\text{ mois}$ de franchise), suivis de 5 ans de remboursement actif ($n = 60\text{ mois}$). L'assurance emprunteur à $0,15\text{ \%}$ par an représente $3,13\text{ €/mois}$.
+---
 
-### Scénario A : Différé Partiel (recommandé avec un job étudiant ou une alternance)
-1. **Pendant les 36 mois d'études** : l'étudiante règle chaque mois les intérêts intercalaires de $25\,000 \times 0,002 = 50,00\text{ €}$. Sur 3 ans, ces intérêts totalisent $36 \times 50,00 = 1\,800,00\text{ €}$.
-2. **Durant les 60 mois d'amortissement** : le capital à rembourser demeure de $25\,000\text{ €}$.
-   $$M = 25\,000 \times \frac{0,002}{1 - (1,002)^{-60}} = 442,57\text{ €/mois}$$
-3. **Coût total des intérêts (hors assurance)** : les intérêts d'amortissement s'élèvent à $(60 \times 442,57) - 25\,000 = 1\,554,20\text{ €}$, soit un total sur 8 ans de $1\,800,00 + 1\,554,20 = \mathbf{3\,354,20\text{ €}}$ (plus $300,48\text{ €}$ d'assurance).
+## Plusieurs Prêts Étudiants : Avalanche vs Boule de Neige
 
-### Scénario B : Différé Total (aucun intérêt payé pendant 3 ans)
-1. **Pendant les 36 mois d'études** : les intérêts capitalisés annuellement portent la dette à $C_{amort} = 25\,000 \times (1,024)^3 = 26\,843,55\text{ €}$.
-2. **Durant les 60 mois d'amortissement** : la mensualité calculée sur $26\,843,55\text{ €}$ grimpe à **$475,20\text{ €/mois}$**.
-3. **Coût total des intérêts (hors assurance)** : $(60 \times 475,20) - 25\,000 = \mathbf{3\,512,00\text{ €}}$, soit un surcoût de $157,80\text{ €}$ et une échéance alourdie de $32,63\text{ €}$ par mois.
+Si vous cumulez plusieurs lignes de financement (prêt bancaire, prêt garanti Bpifrance, prêt privé ou étranger), le Mode 2 simule exactement l'ordre de remboursement optimal. Sur notre portefeuille de référence de **38 000 USD** (`8 000` à `6,52%`, `14 000` à `8,07%`, `16 000` à `9,07%`, taux pondéré `8,16%`) avec **150 USD/mois** d'effort supplémentaire :
+* **Minimums seuls :** `120` mois et `17 746,26 USD` d'intérêts.
+* **Boule de Neige** (plus petit solde d'abord) : `82` mois, `12 034,82 USD` d'intérêts (`5 711,44 USD` économisés).
+* **Avalanche** (taux le plus cher d'abord) : **`80` mois**, **`11 081,31 USD`** d'intérêts (**`6 664,95 USD`** économisés, soit **`953,51 USD`** et **`2` mois** de mieux que la Boule de Neige).
 
-## Tableau Comparatif des Modalités (25 000 € à 2,40 %)
+Pour piloter l'ensemble de vos crédits à la consommation, combinez cette analyse avec le [Calculateur de Remboursement de Dette](/fr/calculatrices/calculateur-remboursement-dette), le [Calculateur de Consolidation de Dettes](/fr/calculatrices/calculateur-de-consolidation-de-dettes), le [Remboursement de Cartes de Crédit](/fr/calculatrices/remboursement-cartes-de-credit) et le [Paiement Minimum Carte de Crédit](/fr/calculatrices/calculatrice-de-paiement-minimum-carte-de-credit).
 
-| Modalité Choisie | Durée | Mensualité Études | Mensualité Post-Études | Capital Amorti | Intérêts Totaux |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Amortissement immédiat** | 5 ans | 442,57 € | 442,57 € | 25 000,00 € | 1 554,20 € |
-| **Différé partiel (3 + 5 ans)** | 8 ans | 50,00 € | 442,57 € | 25 000,00 € | 3 354,20 € |
-| **Différé total (3 + 5 ans)** | 8 ans | 0,00 € | 475,20 € | 26 843,55 € | 3 512,00 € |
-| **Différé total (5 + 5 ans)** | 10 ans | 0,00 € | 498,29 € | 28 147,50 € | 4 897,40 € |
+---
 
-## Conseils Pratiques et Pièges à Éviter
+## Rachat de Prêt, Taux d'Effort et Gestion Post-Diplôme
 
-- **Exigez un déblocage progressif par tranches** : si votre école facture $8\,000\text{ €}$ par an sur 3 ans, débloquez les fonds annuellement plutôt qu'en un versement unique de $24\,000\text{ €}$. Les intérêts intercalaires ne portant que sur les sommes versées, vous divisez par deux le coût de la franchise.
-- **Exploitez la gratuité des remboursements anticipés sous 10 000 €** : en droit français (article L312-34 du Code de la consommation), tout remboursement anticipé inférieur ou égal à $10\,000\text{ €}$ par période de 12 mois est exonéré d'indemnités (IRA). Utilisez votre prime d'embauche pour réduire le capital juste avant la fin du différé.
-- **Préservez votre capacité d'emprunt immobilier** : avec un plafond d'endettement fixé à **35 % des revenus nets** par le HCSF, une mensualité étudiante de $475\text{ €}$ ampute votre capacité d'achat immobilier d'environ $85\,000\text{ €}$.
+Avec un premier salaire de **38 000 € brut/an**, une mensualité de `475,59 €` mobilise **`15,0%`** du salaire brut mensuel (et pèse directement dans la limite d'endettement HCSF de `35%` lors d'un projet immobilier). Allonger légèrement la durée ou renégocier à `1,90%` (`469,70 €/mois`, `353,41 €` d'économie) permet d'équilibrer votre budget dès l'embauche. Complétez votre plan financier avec :
+* **Crédit & Taux :** [Prêt Personnel](/fr/calculatrices/calculateur-pret-personnel), [Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet) et [Calculatrice d'Intérêts](/fr/calculatrices/calculatrice-interets).
+* **Salaire & Budget :** [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire), [Salaire Horaire en Annuel](/fr/calculatrices/calculatrice-de-salaire-horaire-en-annuel), [Salaire Bihebdomadaire](/fr/calculatrices/calculatrice-de-salaire-bihebdomadaire), [Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu) et [Calculateur de Budget](/fr/calculatrices/calculateur-budget).
+* **Épargne & Patrimoine :** [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne), [Compte d'Épargne à Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement), [Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes), [Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net) et [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation).
+
+---
+
+## Questions Fréquentes
+
+### Quelle est la différence entre un différé partiel et un différé total sur un prêt étudiant ?
+En **différé partiel**, vous payez chaque mois les intérêts (et l'assurance) pendant vos études : le capital emprunté ne grossit pas. En **différé total**, les intérêts s'ajoutent au capital à rembourser, augmentant mécaniquement le coût total du crédit.
+
+### Combien coûte réellement un différé total de 36 mois sur 25 000 € à 2,40% ?
+Sur `25 000 €` à `2,40%` avec `36` mois de différé total puis `5` ans d'amortissement, **1 864,45 €** d'intérêts se capitalisent (`26 864,45 €` de capital de départ, mensualité **475,59 €**). Le différé partiel évite cette capitalisation et fait économiser **180,42 €**.
+
+### Combien économise un versement supplémentaire de 75 €/mois dès l'entrée dans la vie active ?
+Ajouter `75 €/mois` (`550,59 €` au total) ramène la durée d'amortissement de `60` à **52 mois** (`8` mois gagnés) et réduit les intérêts cumulés de `3 535,37 €` à **3 295,66 €**, soit **239,71 €** économisés.
+
+### Qu'est-ce que le prêt étudiant garanti par l'État (Bpifrance) en 2026 ?
+C'est un prêt accessible aux étudiants de moins de 28 ans auprès des banques partenaires, garanti à 70% par l'État via Bpifrance, plafonné à **20 000 €** sans caution parentale ni condition de ressources, remboursable sur `2` à `10` ans.
+
+### Méthode Avalanche ou Boule de Neige pour solder plusieurs prêts étudiants ?
+La méthode **Avalanche** (taux le plus élevé en priorité) minimise toujours le coût global. Sur notre portefeuille test de `38 000 USD` (`+150 USD/mois`), elle économise **6 664,95 USD** contre les minimums et devance la Boule de Neige de **953,51 USD** et `2` mois.
+
+### Quand faut-il renégocier ou faire racheter un prêt étudiant ?
+Un rachat est pertinent lorsque l'écart de TAEG compense largement les frais éventuels : passer de `2,40%` à `1,90%` sur `26 864,45 €` (5 ans) baisse la mensualité à **469,70 €** et économise **353,41 €** d'intérêts.
+
+### Quel taux d'effort salarial ne pas dépasser après son diplôme ?
+Visez idéalement moins de **10% à 12%** de votre salaire brut mensuel afin de préserver votre capacité d'épargne et de rester confortablement sous la règle HCSF des `35%` d'endettement global. À `475,59 €/mois` pour `38 000 €` brut/an, l'effort est de `15,0%`.
+
+### Peut-on rembourser son prêt étudiant par anticipation sans frais en France ?
+Oui : pour un prêt étudiant relevant du crédit à la consommation, aucun frais de remboursement anticipé n'est dû si le montant remboursé reste inférieur ou égal à **10 000 €** sur 12 mois glissants.

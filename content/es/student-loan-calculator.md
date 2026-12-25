@@ -1,89 +1,105 @@
 ---
 title: "Calculadora de Préstamos Estudiantiles"
-metaTitle: "Calculadora de Préstamos Estudiantiles | Cuotas y Plazos"
-description: "Calcula la cuota mensual de tu préstamo universitario, el interés total devengado, el efecto de la carencia y el ahorro con pagos anticipados al capital."
-metaDescription: "Calcula tu cuota mensual de préstamos estudiantiles públicos y privados, los intereses totales y cuánto ahorras con abonos extra al capital."
-metaKeywords: "calculadora préstamos estudiantiles, cuota crédito educativo, deuda universitaria, cuadro de amortización estudiantil, refinanciar préstamo universitario, capitalización de intereses"
+description: "Calcula cuotas mensuales de préstamos estudiantiles en 2026, capitalización en periodo de carencia, abonos anticipados, Avalancha vs. Bola de Nieve y refinanciación."
+metaTitle: "Préstamos Estudiantiles 2026 — Cuota y Carencia"
+metaDescription: "Calcula cuotas de préstamos estudiantiles en 2026, intereses en periodo de carencia, abonos extras, Avalancha vs. Bola de Nieve y ahorro por refinanciación."
+metaKeywords: "calculadora préstamos estudiantiles 2026, crédito universitario carencia, capitalización intereses estudios, avalancha vs bola de nieve deudas, refinanciar préstamo estudiantil, amortización anticipada"
 faqs:
-  - question: "¿Qué diferencia hay entre los préstamos estudiantiles públicos o federales y los privados?"
-    answer: "Los créditos públicos o respaldados por el Estado suelen ofrecer tipos de interés fijos regulados, períodos de carencia flexibles, planes de pago vinculados a los ingresos y posibles programas de condonación. Los préstamos educativos privados los conceden bancos o financieras comerciales en función del historial crediticio del estudiante o de un avalista, pueden tener tasas variables y ofrecen menos protecciones ante dificultades económicas."
-  - question: "¿Qué ocurre con los intereses durante el período de carencia o gracia al finalizar los estudios?"
-    answer: "En los préstamos subsidiados, el organismo público asume los intereses mientras estudias y durante la carencia inicial. En cambio, en los préstamos no subsidiados y privados, los intereses se devengan a diario desde el desembolso; si no los abonas antes de iniciar la amortización, se capitalizan y se suman al capital principal."
-  - question: "¿Cómo reducen los abonos adicionales al capital el costo total de la deuda universitaria?"
-    answer: "Cada aportación extraordinaria que excede la cuota mensual obligatoria rebaja directamente el saldo principal pendiente. Al disminuir la base sobre la que se calculan los intereses diarios, pagas menos intereses en todas las cuotas posteriores y acortas meses o años del plazo total del préstamo."
-  - question: "¿En qué se diferencian consolidar y refinanciar un préstamo estudiantil?"
-    answer: "Consolidar agrupa varios créditos públicos en uno solo aplicando un tipo ponderado redondeado, simplificando la gestión sin bajar necesariamente el interés. Refinanciar consiste en contratar un préstamo privado nuevo para liquidar deudas anteriores a una TAE inferior; puede generar grandes ahorros, pero implica renunciar de forma irreversible a las protecciones públicas."
-  - question: "¿Conviene usar el método avalancha o el método bola de nieve si tengo varios créditos educativos?"
-    answer: "Desde el punto de vista matemático, el método avalancha ahorra más dinero porque destina todos los pagos extra al préstamo con el tipo de interés más alto mientras cubre los mínimos del resto. El método bola de nieve liquida primero el saldo más pequeño para ganar impulso psicológico, aunque suele resultar algo más costoso en intereses."
+  - question: "¿Cómo afecta el periodo de carencia al saldo de un préstamo estudiantil?"
+    answer: "En una carencia total, los intereses devengados mientras estudias o buscas tu primer empleo se capitalizan (se suman al capital inicial). Por ejemplo, en un préstamo de 30.000 € al 5,50% con 6 meses de carencia total, se capitalizan 834,51 €, elevando el saldo inicial de amortización a 30.834,51 € y la cuota mensual a 10 años a 334,64 €."
+  - question: "¿Cuánto dinero ahorro si pago solo los intereses durante la carencia?"
+    answer: "En el ejemplo de 30.000 € al 5,50% durante 10 años con 6 meses de carencia, pagar únicamente los intereses durante la carencia (carencia de capital) evita pagar intereses sobre intereses y ahorra 261,80 € en el coste financiero total frente a la carencia total."
+  - question: "¿Cuánto reduce el plazo aportar 100 € extra al mes en un crédito universitario?"
+    answer: "Añadir 100 € mensuales extra sobre la cuota estándar de 334,64 € (total 434,64 €/mes) en un préstamo de 30.000 € al 5,50% con 6 meses de carencia acorta la vida del crédito de 120 a 87 meses (33 meses menos) y recorta los intereses totales de 10.156,26 € a 7.379,54 €, ahorrando 2.776,72 €."
+  - question: "¿Qué conviene más para varios préstamos educativos: método Avalancha o Bola de Nieve?"
+    answer: "El método Avalancha (atacar primero el préstamo con mayor tipo de interés) siempre minimiza el coste total. En una cartera de 3 préstamos por 38.000 USD (6,52%, 8,07% y 9,07%) con 150 USD mensuales extra, Avalancha termina en 80 meses ahorrando 6.664,95 USD frente a pagos mínimos y supera a Bola de Nieve en 953,51 USD y 2 meses."
+  - question: "¿Cuándo merece la pena refinanciar o subrogar un préstamo estudiantil?"
+    answer: "Si bajas el tipo de interés del 5,50% al 4,25% sobre un saldo de 30.834,51 € a 10 años, la cuota baja de 334,64 € a 315,86 € al mes y ahorras 2.252,92 € en intereses totales. Antes de refinanciar préstamos públicos o federales (como los Federal Direct de EE. UU. al 6,52%–9,07% en 2026–2027), verifica que no pierdas programas de condonación ni planes vinculados a ingresos."
+  - question: "¿Cuál es el porcentaje de salario recomendado para pagar cuotas universitarias?"
+    answer: "Los asesores financieros recomiendan mantener las cuotas educativas por debajo del 8% al 10% del salario bruto mensual. Con una cuota de 334,64 € y un salario bruto anual de 34.000 €, el esfuerzo supone un 11,8% (nivel moderado); por encima del 15% conviene revisar plazos o ingresos disponibles."
+  - question: "¿Qué es la comisión de apertura y cómo reduce el importe neto recibido?"
+    answer: "La comisión de apertura o formalización (por ejemplo, el 1,057% en préstamos federales estadounidenses o entre 0% y 2% en préstamos bancarios europeos y latinoamericanos) se descuenta al desembolso o se suma al coste efectivo (TAE), por lo que conviene comparar ofertas usando siempre la TAE real."
+  - question: "¿Es mejor amortizar plazo o amortizar cuota al hacer pagos extraordinarios?"
+    answer: "Reducir plazo (manteniendo la misma cuota mensual tras un pago extra o abono anual) ahorra sustancialmente más intereses porque el capital vivo cae mucho más rápido. Reducir cuota solo es preferible cuando necesitas aliviar la liquidez mensual inmediata."
 ---
 
-Financiar una carrera universitaria o un posgrado suele ser el primer compromiso financiero de largo plazo en la vida profesional. Sin embargo, el costo real de un crédito educativo rara vez coincide con el importe de la matrícula: el tipo de interés nominal (TIN), la Tasa Anual Equivalente (TAE o CAT), la carencia durante los estudios y el plazo elegido pueden sumar miles de euros o dólares adicionales.
+Financiar un grado, máster o posgrado en 2026 exige mirar mucho más allá de la cuota mensual anunciada. Los **periodos de carencia total o parcial**, la **capitalización de intereses**, las comisiones de apertura y la convivencia de varios créditos educativos con tipos dispares pueden encarecer miles de euros el coste real de tus estudios.
 
-Nuestra **Calculadora de Préstamos Estudiantiles** (compatible con euros € o dólares USD) determina tu cuota mensual fija, los intereses totales y el desglose entre capital e intereses para comparar ofertas o planificar pagos anticipados.
+Nuestra **Calculadora de Préstamos Estudiantiles 2026** integra tres simuladores deterministas en tiempo real—**Cuota, Carencia y Abonos Extra**, **Multi-Préstamo Avalancha vs. Bola de Nieve** y **Refinanciación y Esfuerzo Salarial**—con gráficos SVG interactivos y exportación completa a CSV.
 
-## Préstamos Educativos Públicos frente a Privados
+---
 
-Antes de simular el calendario de devolución, conviene identificar la naturaleza del crédito. Los **préstamos públicos o federales** distinguen entre créditos *subsidiados* —donde el Estado cubre los intereses mientras estudias y durante la carencia inicial— y *no subsidiados*, que generan intereses desde el primer desembolso. Los **préstamos privados**, concedidos por bancos o cooperativas, evalúan el historial crediticio del estudiante o de un avalista, pueden aplicar tipos variables y carecen de planes ajustados al salario.
+## Cómo Funciona la Amortización y la Capitalización en Carencia
 
-## Fórmulas de Amortización, Devengo Diario y Capitalización
+Durante los meses de estudio o búsqueda de empleo (`g` meses de carencia), si optas por **carencia total**, los intereses devengados al tipo mensual `r = \text{TIN}/12` se capitalizan sobre el principal inicial `P`, generando un nuevo saldo `B_0` antes de pagar la primera cuota regular `M` durante `n` meses:
 
-La mayoría de los préstamos educativos de cuota constante emplean el **sistema de amortización francés**. Al iniciar el reembolso, la cuota mensual fija ($M$) responde a la ecuación de anualidad vencida:
+$$
+B_0 = P(1 + r)^g, \qquad M = B_0 \cdot \frac{r(1 + r)^n}{(1 + r)^n - 1}
+$$
 
-$$M = P \times \frac{r(1 + r)^n}{(1 + r)^n - 1}$$
+Este mecanismo explica por qué dos préstamos con el mismo tipo nominal pueden costar cifras muy diferentes:
+* **Carencia parcial (solo intereses):** Pagar únicamente los intereses mensuales durante los estudios mantiene `B_0 = P` y elimina el efecto de intereses sobre intereses.
+* **Amortización anticipada:** Cada euro extra mensual o aportación anual extraordinaria ataca directamente el capital pendiente, acelerando la caída de intereses. Explora tablas detalladas con nuestra [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion), [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos) y [Calculadora de Pagos](/es/calculadoras/calculadora-de-pagos).
 
-Donde las variables significan:
+---
 
-* **$M$**: Cuota mensual constante (capital más intereses).
-* **$P$**: Capital principal financiado al iniciar la amortización (incluye comisiones financiadas e intereses capitalizados).
-* **$r$**: Tasa de interés nominal mensual en tanto por uno ($r = \frac{\text{TIN anual}}{12 \times 100}$).
-* **$n$**: Plazo total expresado en mensualidades ($n = \text{años} \times 12$).
+## Ejemplo Real 2026: Crédito Universitario de 30.000 € al 5,50% con 6 Meses de Carencia
 
-### Interés Diario, Período de Carencia e Interés Total
+Supongamos un crédito de estudios o máster en España o Europa de **30.000 €** al **5,50% TIN**, con **6 meses de carencia total** y **10 años (120 meses)** de devolución activa:
 
-En los créditos universitarios los intereses suelen devengarse diariamente sobre el saldo vivo ($P_{\text{saldo}}$). Durante una carencia no subsidiada, esos intereses impagados se incorporan al capital mediante la **capitalización**:
+| Escenario de Devolución | Saldo al Iniciar Pago | Cuota Mensual | Plazo Real | Intereses Totales | Ahorro vs. Estándar |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Estándar (6 meses carencia total)** | 30.834,51 € | 334,64 € | 120 meses | 10.156,26 € | Referencia |
+| **Carencia parcial (pagando intereses)** | 30.000,00 € | 325,58 € | 120 meses | 9.894,46 € | **261,80 € ahorrados** |
+| **Estándar + 100 €/mes de abono extra** | 30.834,51 € | 434,64 € | **87 meses** | **7.379,54 €** | **2.776,72 € y 33 meses** |
+| **Refinanciación al 4,25% (10 años)** | 30.834,51 € | 315,86 € | 120 meses | **7.903,34 €** | **2.252,92 € ahorrados** |
 
-$$I_{\text{diario}} = P_{\text{saldo}} \times \frac{\text{TIN anual}}{365 \times 100}, \qquad P_{\text{cap}} = P_0 + I_{\text{acumulado}}, \qquad I_{\text{total}} = (M \times n) - P$$
+Si además comparas estudios en el extranjero (por ejemplo, EE. UU.), los tipos fijos oficiales **Federal Direct 2026–2027** de StudentAid.gov se sitúan en **6,52%** para grado, **8,07%** para posgrado no subsidiado y **9,07%** para préstamos PLUS (con comisiones del `1,057%` y `4,228%`). Planifica el presupuesto universitario completo con la [Calculadora de Costo de Universidad](/es/calculadoras/calculadora-costo-universidad) y compara la TAE real en nuestra [Calculadora TAE](/es/calculadoras/calculadora-tae).
 
-## Ejemplo Práctico Resuelto Paso a Paso
+---
 
-Supongamos que terminas la carrera con un préstamo de **$30.000\text{ €}$** al **$5,50\text{ \%}$ TIN anual** y eliges el plazo estándar de **$10\text{ años}$** ($n = 120\text{ meses}$).
+## Varios Préstamos Educativos: Estrategia Avalancha vs. Bola de Nieve
 
-1. **Calcular la tasa mensual ($r$):**
-   $$r = \frac{5,50}{12 \times 100} = 0,00458333\text{ mensual}$$
-2. **Obtener el factor de capitalización compuesta para $120\text{ meses}$:**
-   $$(1 + r)^{120} = (1,00458333)^{120} \approx 1,73107642$$
-3. **Calcular la cuota mensual fija ($M$):**
-   $$M = 30.000 \times \frac{0,00458333 \times 1,73107642}{1,73107642 - 1} = 30.000 \times 0,01085263 = 325,58\text{ €/mes}$$
-4. **Desglosar el primer mes del cuadro de amortización:**
-   * **Intereses del mes 1:** $30.000 \times 0,00458333 = 137,50\text{ €}$.
-   * **Capital amortizado en el mes 1:** $325,58 - 137,50 = 188,08\text{ €}$ (saldo pendiente: **$29.811,92\text{ €}$**).
-5. **Determinar el costo total en 10 años:**
-   * **Total pagado** ($325,5788 \times 120$): **$39.069,46\text{ €}$**.
-   * **Intereses totales ($I_{\text{total}}$):** $39.069,46 - 30.000,00 = \mathbf{9.069,46\text{ €}}$.
+Muchos graduados acumulan distintos tramos de financiación (grado, máster y crédito bancario privado). En el Modo 2, modelando una cartera combinada de **38.000 USD** (`8.000` al `6,52%`, `14.000` al `8,07%` y `16.000` al `9,07%`, TAE ponderada `8,16%`) con una aportación extra de **150 USD/mes**:
+* **Solo pagos mínimos:** `120` meses y `17.746,26 USD` en intereses.
+* **Bola de Nieve** (menor saldo primero): `82` meses, `12.034,82 USD` en intereses (`5.711,44 USD` ahorrados).
+* **Avalancha** (mayor interés primero): **`80` meses**, **`11.081,31 USD`** en intereses (**`6.664,95 USD`** ahorrados, superando a Bola de Nieve en **`953,51 USD`** y **`2` meses**).
 
-**Efecto de capitalizar 6 meses de carencia ($180\text{ días}$):** A razón de $4,52\text{ €/día}$, se acumulan $813,70\text{ €}$ que elevan el principal a $P_{\text{cap}} = 30.813,70\text{ €}$. La cuota sube a $334,41\text{ €}$ y el pago total alcanza $40.129,15\text{ €}$: **$1.059,69\text{ €}$ adicionales** por no cubrir los intereses durante la gracia.
+Si también gestionas tarjetas u otros préstamos personales, coordina tu plan integral con la [Calculadora de Pago de Deudas](/es/calculadoras/calculadora-pago-deudas), [Calculadora de Consolidación de Deuda](/es/calculadoras/calculadora-de-consolidacion-de-deuda), [Calculadora de Pago de Tarjetas de Crédito](/es/calculadoras/pago-tarjetas-de-credito) y [Calculadora de Pago Mínimo de Tarjeta](/es/calculadoras/calculadora-de-pago-minimo-de-tarjeta-de-credito).
 
-## Comparativa de Plazos y Pagos Extra al Capital ($30.000\text{ €}$ al $5,50\text{ \%}$)
+---
 
-Esta tabla contrasta cinco estrategias sobre **$30.000\text{ €}$** al **$5,50\text{ \%}$ TIN**, desde ampliar el plazo hasta acelerar la amortización con abonos mensuales al principal:
+## Refinanciación, Esfuerzo Salarial y Planificación Financiera
 
-| Estrategia de Pago | Plazo Real | Cuota Mensual | Interés Total | Total Pagado | Frente al Plan Estándar |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Estándar (10 años)** | 120 meses | 325,58 € | 9.069,46 € | 39.069,46 € | Referencia base |
-| **Extendido (15 años)** | 180 meses | 245,13 € | 14.122,51 € | 44.122,51 € | +5.053,05 € sobrecosto |
-| **Extendido (20 años)** | 240 meses | 206,37 € | 19.527,89 € | 49.527,89 € | +10.458,43 € sobrecosto |
-| **Acelerado (+75 €/mes)** | 92 meses | 400,58 € | 6.831,71 € | 36.831,71 € | **−2.237,75 € ahorro** |
-| **Acelerado (+150 €/mes)** | 75 meses | 475,58 € | 5.490,71 € | 35.490,71 € | **−3.578,75 € ahorro** |
+Con un salario bruto inicial de **34.000 € anuales**, la cuota de `334,64 €/mes` representa el **`11,8%`** del ingreso bruto mensual (esfuerzo moderado). Reducir el tipo al `4,25%` mediante subrogación o refinanciación recorta **2.252,92 €** de intereses y mejora tu margen mensual. Evalúa alternativas de financiación y tu capacidad real de ahorro con estas herramientas complementarias:
+* **Crédito y Tipos:** [Préstamos Personales](/es/calculadoras/calculadora-prestamos-personales), [Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes) y [Calculadora de Interés](/es/calculadoras/calculadora-de-interes).
+* **Ingresos e Impuestos:** [Calculadora de Salario](/es/calculadoras/calculadora-de-salario), [Salario por Hora a Anual](/es/calculadoras/calculadora-de-salario-por-hora-a-anual), [Salario Quincenal](/es/calculadoras/calculadora-de-salario-quincenal), [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos) y [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto).
+* **Ahorro y Patrimonio:** [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros), [Cuenta de Ahorros de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento), [Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto), [Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto) e [Inflación](/es/calculadoras/calculadora-de-inflacion).
 
-Extender el plazo de 10 a 20 años recorta la cuota en $119,21\text{ €/mes}$, pero **duplica con creces los intereses**. En cambio, sumar $150\text{ €}$ mensuales liquida el préstamo **3 años y 9 meses antes** y ahorra **$3.578,75\text{ €}$**.
+---
 
-## Estrategias Probadas y Errores Comunes al Pagar Deuda Educativa
+## Preguntas Frecuentes
 
-### 1. Especificar el Destino de los Abonos Extraordinarios
-Un error habitual es transferir dinero adicional sin dar instrucciones expresas: muchas entidades aplican el excedente como **adelanto de cuotas futuras** en vez de amortizar capital. Indica siempre en tu portal bancario que cada abono extra reduzca directamente el **capital principal del préstamo con mayor TIN** (método avalancha).
+### ¿Cómo afecta el periodo de carencia al saldo de un préstamo estudiantil?
+En carencia total, los intereses acumulados durante los estudios se suman al principal. En un préstamo de `30.000 €` al `5,50%` con `6` meses de carencia, se capitalizan **834,51 €**, llevando el saldo de partida a **30.834,51 €** y la cuota a 10 años a **334,64 €/mes**.
 
-### 2. Domiciliación Bancaria y Pagos Quincenales
-Numerosos organismos y bancos ofrecen una **rebaja de $0,25$ puntos porcentuales** por activar el débito automático. Además, ingresar la mitad de la cuota cada catorce días suma $26$ medios pagos ($13$ mensualidades completas anuales en vez de $12$), rebajando el saldo medio diario sin presionar tu presupuesto.
+### ¿Cuánto dinero ahorro si pago solo los intereses durante la carencia?
+Abonar los intereses mensuales durante la carencia (carencia parcial) evita que esos intereses generen nuevos intereses durante la década siguiente, ahorrando **261,80 €** en nuestro caso base de `30.000 €` al `5,50%`.
 
-### 3. Controlar la Capitalización y Ponderar la Refinanciación
-Abonar solo los intereses devengados durante la carrera o la carencia impide que el saldo se capitalice. Y antes de refinanciar créditos públicos en la banca privada buscando una TAE menor, verifica si calificas para **planes vinculados a ingresos**, prórrogas por desempleo o condonaciones públicas: al privatizar la deuda renuncias a esas garantías de forma permanente.
+### ¿Cuánto reduce el plazo aportar 100 € extra al mes en un crédito universitario?
+Pagar `100 €` adicionales cada mes sobre la cuota de `334,64 €` reduce el plazo de `120` a **87 meses** (`33` meses menos) y rebaja los intereses totales de `10.156,26 €` a **7.379,54 €**, logrando un ahorro neto de **2.776,72 €**.
+
+### ¿Qué conviene más para varios préstamos educativos: método Avalancha o Bola de Nieve?
+Matemáticamente, la estrategia **Avalancha** siempre ahorra más dinero. En nuestra cartera de referencia de `38.000 USD` con `150 USD/mes` extra, Avalancha ahorra **6.664,95 USD** frente a pagos mínimos y vence a Bola de Nieve por **953,51 USD** y `2` meses.
+
+### ¿Cuándo merece la pena refinanciar o subrogar un préstamo estudiantil?
+Conviene cuando consigues una rebaja clara de TAE (por ejemplo, pasar del `5,50%` al `4,25%` ahorra **2.252,92 €** en 10 años sobre `30.834,51 €`) sin penalizaciones altas ni pérdida de protecciones estatales o programas públicos de condonación.
+
+### ¿Cuál es el porcentaje de salario recomendado para pagar cuotas universitarias?
+Procura que tus cuotas de estudios no superen el **8%–10%** de tu salario bruto mensual. Entre el `10%` y el `15%` la carga es moderada (`11,8%` en el caso de `34.000 €/año`); por encima del `15%` el presupuesto queda muy tensionado.
+
+### ¿Qué es la comisión de apertura y cómo reduce el importe neto recibido?
+Es un cargo porcentual descontado al inicio del crédito (como el `1,057%` en los préstamos Federal Direct de EE. UU. o `4,228%` en PLUS). Reduce el efectivo disponible al desembolso mientras sigues pagando intereses sobre el nominal completo.
+
+### ¿Es mejor amortizar plazo o amortizar cuota al hacer pagos extraordinarios?
+Amortizar **plazo** genera el mayor ahorro de intereses totales porque reduce el capital vivo mucho antes. Elegir reducción de cuota tiene sentido únicamente si necesitas rebajar tu compromiso mensual por falta de liquidez.

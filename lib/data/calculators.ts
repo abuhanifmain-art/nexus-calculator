@@ -2292,30 +2292,54 @@ Use this specialized calculator to ensure your financial modeling matches the re
     },
     title: "Student Loan Calculator",
     category: "Financial",
-    description: "Calculate your student loan payoff details, including monthly payment and total interest.",
+    description: "Calculate student loan payments with 2026–2027 Federal Direct rates (6.52% / 8.07% / 9.07%), grace/deferment capitalization, extra payments, Avalanche vs. Snowball, and refinancing.",
     meta: {
-      title: "Student Loan Calculator - Estimate Payoff and Interest",
-      description: "Quickly estimate your monthly student loan payments, total interest costs, and payoff timelines with our free calculator. Supports both public and private loans.",
-      keywords: "student loan calculator, student debt payoff, interest calculator, monthly loan payment, college loan",
-      lastUpdated: "2025-03-01"
+      title: "Student Loan Calculator 2026 — Payoff & 6.52%",
+      description: "2026 Student Loan Calculator: 2026–2027 Federal rates (6.52%/8.07%/9.07%), grace capitalization, extra payments, Avalanche vs. Snowball, IDR, refinance & CSV.",
+      keywords: "student loan calculator 2026, federal student loan rates 2026 2027 6.52, student loan payoff calculator, grace period capitalization, avalanche vs snowball",
+      lastUpdated: "2026-12-25"
     },
-    fields: [], // Custom UI
-    logicModule: "financial", // Handled by custom hook/view
-    seoContent: `
-## How to Use the Student Loan Calculator
-
-Paying off student loans is a major financial goal for many graduates. This student loan calculator helps you estimate the monthly payments and total interest required to pay off your student loans over a specified time period.
-
-### Understanding the Inputs:
-1. **Loan Amount:** The total student loan balance you owe, or the amount you plan to borrow.
-2. **Interest Rate:** Your loan's annual interest rate. Federal student loan interest rates are typically fixed, while private student loans can be fixed or variable.
-3. **Loan Term:** The amount of time you have to pay off the loan. Standard federal student loans have a 10-year term, but you may have the option to choose terms ranging from 5 to 25 years.
-
-### Strategies to Pay Off Student Loans Faster
-- **Make Extra Payments:** Applying any extra cash you have towards your loan principal significantly reduces the interest you pay and speeds up your payoff date.
-- **Refinance:** If you have high-interest private loans, refinancing them to a lower rate could reduce your payments and save you money in interest. Note that refinancing federal loans turns them into private loans, making them ineligible for federal benefits such as income-driven repayment or forgiveness.
-- **Bi-weekly Payments:** Alternatively, you can split your monthly payment in half and pay it every two weeks. This leads to making one extra full payment per year, which shortens your term and lowers long-term interest.
-    `,
+    translations: {
+      es: {
+        title: "Calculadora de Préstamos Estudiantiles",
+        description: "Calcula cuotas de préstamos universitarios, capitalización en carencia, pagos extra al capital, estrategia avalancha vs. bola de nieve, refinanciación y exportación CSV.",
+        meta: {
+          title: "Préstamos Estudiantiles 2026 — Cuota y Carencia",
+          description: "Calculadora de préstamos estudiantiles 2026: cuota mensual, capitalización durante la carencia, abonos extra, avalancha vs. bola de nieve, refinanciación y CSV.",
+          keywords: "calculadora prestamos estudiantiles 2026, cuota credito universitario, periodo de carencia intereses, amortizacion prestamo estudiante, avalancha bola de nieve",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculatrice de Prêt Étudiant",
+        description: "Simulez votre prêt étudiant : mensualités, différé partiel ou total (capitalisation), remboursements anticipés, stratégie avalanche vs boule de neige et export CSV.",
+        meta: {
+          title: "Prêt Étudiant 2026 — Mensualités & Différé",
+          description: "Calculatrice prêt étudiant 2026 : mensualités, comparaison différé partiel vs total, capitalisation d'intérêts, remboursement anticipé, multi-prêts & CSV.",
+          keywords: "calculatrice pret etudiant 2026, simulation credit etudiant, differe partiel ou total, pret etudiant garanti etat, remboursement anticipe pret etudiant",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Studienkredit-Rechner (KfW & BAföG)",
+        description: "Berechnen Sie Studienkredit-Raten, Zinsaufschub in der Karenzzeit, Sondertilgungen, Umschuldung und vergleichen Sie KfW-Darlehen mit der BAföG-Obergrenze (10.010 €).",
+        meta: {
+          title: "Studienkredit Rechner 2026 — KfW, BAföG & Rate",
+          description: "Studienkredit Rechner 2026: Monatsrate, Karenzzeit-Kapitalisierung (KfW), Sondertilgung, BAföG-Vergleich (10.010 € Deckel), Multi-Kredit-Tilgung & CSV-Export.",
+          keywords: "studienkredit rechner 2026, kfw studienkredit rechner, bafoeg rueckzahlung 10010, karenzzeit zinsaufschub, sondertilgung studienkredit",
+          lastUpdated: "2026-12-25"
+        }
+      }
+    },
+    fields: [
+      { id: "principal", label: "Student Loan Principal", type: "currency", defaultValue: 35000, min: 100 },
+      { id: "annualRatePct", label: "Annual Interest Rate (%)", type: "percent", defaultValue: 6.52, min: 0, max: 25, step: 0.05 },
+      { id: "repaymentYears", label: "Repayment Term (Years)", type: "years", defaultValue: 10, min: 1, max: 30 },
+      { id: "defermentMonths", label: "Grace / Deferment Period (Months)", type: "number", defaultValue: 6, min: 0, max: 72 },
+      { id: "extraMonthlyPayment", label: "Extra Monthly Payment", type: "currency", defaultValue: 100, min: 0 },
+      { id: "annualLumpSum", label: "Annual Lump-Sum Prepayment", type: "currency", defaultValue: 0, min: 0 }
+    ],
+    logicModule: "financial"
   },
   {
     slug: "loan-calculator",
