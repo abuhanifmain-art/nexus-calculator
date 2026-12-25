@@ -1,87 +1,68 @@
 ---
-title: "Festgeld-Zinsrechner"
-metaTitle: "Festgeld-Zinsrechner: Endbetrag, Zinseszins & Zinstreppe"
-description: "Ermitteln Sie den garantierten Endbetrag und Zinsertrag Ihrer Festgeldanlage – wahlweise mit jährlicher Ausschüttung oder Zinsansammlung."
-metaDescription: "Berechnen Sie Endkapital und garantierten Zinsertrag für Festgeld und Termingeld. Vergleichen Sie Zinsansammlung, Ausschüttung und Festgeldleiter."
-metaKeywords: "festgeld zinsrechner, festgeld rechner, termingeld berechnen, festgeld zinseszins, festgeldleiter berechnen, zinstreppe festgeld, einlagensicherung"
-faqs:
-  - question: "Was unterscheidet jährliche Zinsausschüttung von Zinsansammlung beim Festgeld?"
-    answer: "Bei jährlicher Ausschüttung überweist die Bank die verdienten Zinsen jedes Jahr auf Ihr Referenzkonto – Sie erhalten reine lineare Zinsen ohne Zinseszinseffekt. Bei Zinsansammlung (Thesaurierung) verbleiben die Zinsen auf dem Festgeldkonto und werden in den Folgejahren mitverzinst, was den Brutto-Endbetrag spürbar erhöht."
-  - question: "Kann ich mein Festgeld im Notfall vorzeitig kündigen?"
-    answer: "Anders als bei US-amerikanischen Certificates of Deposit (CDs), die oft gegen eine Zinsstrafe vorzeitig auflösbar sind, ist europäisches Festgeld grundsätzlich bis zum vereinbarten Fälligkeitstag fest gebunden. Eine vorzeitige Auflösung gestatten Banken nur in engen gesetzlichen Härtefällen (etwa drohende Privatinsolvenz) oder aus Kulanz gegen hohen Zinsverzicht."
-  - question: "Warum kann eine Zinsauszahlung erst am Laufzeitende in Deutschland steuerlich nachteilig sein?"
-    answer: "Fließen mehrjährige Festgeldzinsen steuerlich erst bei Endfälligkeit in einem Betrag zu, können Sie Ihren jährlichen Sparer-Pauschbetrag von 1.000 € (2.000 € für Ehepaare) nur ein einziges Mal im Auszahlungsjahr anrechnen. Bei jährlicher Zinsgutschrift schöpfen Sie den Freibetrag hingegen jedes Jahr erneut aus."
-  - question: "Wie funktioniert eine Festgeldleiter (Zinstreppe) in der Praxis?"
-    answer: "Sie teilen Ihren Anlagebetrag in mehrere gleich große Tranchen mit gestaffelten Laufzeiten – etwa ein bis fünf Jahre. Jedes Jahr wird eine Tranche fällig und verschafft Ihnen frische Liquidität; benötigen Sie das Geld nicht, legen Sie es wieder am langen Ende für fünf Jahre zu höheren Langfristzinsen an."
-  - question: "Sind aufgelaufene Festgeldzinsen oberhalb von 100.000 € durch die Einlagensicherung geschützt?"
-    answer: "Nein. Die gesetzliche EU-Einlagensicherung deckt maximal 100.000 € pro Kunde und Bank insgesamt ab – inklusive bereits aufgelaufener Zinsen. Wer genau 100.000 € über fünf Jahre mit Zinsansammlung anlegt, trägt für die Zinserträge darüber hinaus das Ausfallrisiko der Bank. Ein Puffer von 85.000 € bis 90.000 € je Institut schützt auch die Zinsen vollständig."
+metaTitle: "Festgeld-Rechner (2026) – Zinsen, Steuer & Treppe"
+metaDescription: "Festgeld-Rechner 2026: Zinseszins vs. endfällige Auszahlung, Abgeltungsteuer mit 1.000 € Sparer-Pauschbetrag, reale Kaufkraft & Zinstreppe berechnen."
+metaKeywords: "festgeld rechner 2026, festgeld zinsen berechnen, festgeld zinstreppe, sparer pauschbetrag festgeld, zinsertrag festgeldanlage, abgeltungsteuer"
 ---
 
-## Planbare Rendite durch Zinsbindung: Wie Festgeld funktioniert
+# Festgeld-Rechner: Endbetrag, Sparer-Pauschbetrag, Inflation & Zinstreppe (2026)
 
-Festgeld – im Bankwesen auch **Termingeld** und international **Certificate of Deposit (CD)** genannt – tauscht kurzfristige Flexibilität gegen maximale Zinssicherheit. Sie überlassen einer Bank einen festen Betrag über eine klar definierte Laufzeit von meist **3 Monaten bis 10 Jahren** und erhalten dafür einen **vertraglich garantierten Festzins**. Selbst wenn die Europäische Zentralbank oder die Schweizerische Nationalbank die Leitzinsen kurz nach Ihrem Abschluss drastisch senken, bleibt Ihr Ertrag bis zum letzten Tag unverändert.
+Mit einem **Festgeldkonto** sichern Sie sich einen vertraglich garantierten Festzins über `6` bis `60` Monate — unabhängig von künftigen Zinssenkungen der EZB und geschützt durch die **gesetzliche EU-Einlagensicherung bis `100.000 €`** je Kunde und Bank (`250.000 $` FDIC in den USA, `100.000 CHF` esisuisse in der Schweiz).
 
-Der Haken ist ebenso eindeutig: Während der Laufzeit haben Sie keinen Zugriff auf das angelegte Geld. Umso wichtiger ist es, vorab nicht nur den nominalen Zinssatz, sondern auch die konkrete Zinsgutschrift-Methode und steuerliche Effekte exakt durchzurechnen.
+Unser interaktiver Festgeld-Rechner oben vereint drei zentrale Werkzeuge: **Festgeld-Endbetrag & Netto-Rendite nach Steuer** (inklusive jährlicher Zinsgutschrift vs. **endfälliger Auszahlung**, `1.000 €` / `2.000 €` *Sparer-Pauschbetrag* und Kaufkraftverlust durch Inflation), den **Festgeld-Zinstreppen-Rechner (`3` bis `5` Stufen)** sowie den **Vorfälligkeits- & Wechsel-Rechner**. Vergleichen Sie gebundenes Festgeld direkt mit täglicher Liquidität im [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner), dem [Spar-Rechner](/de/rechner/spar-rechner) und dem [Zinseszinsrechner](/de/rechner/zinseszinsrechner).
 
-## Zwei Berechnungsmodelle: Lineare Ausschüttung gegen Zinsansammlung
+## Festgeld-Formel: Jährliche Zinsgutschrift vs. Endfällige Auszahlung
 
-Bei mehrjährigen Festgeldern wenden Banken zwei unterschiedliche Gutschriftverfahren an, die mathematisch zu deutlich abweichenden Endbeträgen führen:
+Für einen Anlagebetrag `P`, Nominalzins `r`, Laufzeit `t = Monate / 12` Jahre und `n` Zinsgutschriften pro Jahr (`365`, `12`, `4` oder `1`) lautet der Unterschied zwischen Zinseszins-Anlage (`FV_comp`) und einfacher endfälliger Auszahlung (`FV_in fine`) inklusive effektivem Jahreszins:
 
-**1. Jährliche Zinsausschüttung auf das Referenzkonto (einfacher, linearer Zins)**
+$$
+FV_{\text{comp}} = P\left(1 + \frac{r}{n}\right)^{nt}, \qquad \text{Effektivzins}_{\text{comp}} = \left(1 + \frac{r}{n}\right)^{n} - 1, \qquad \text{Effektivzins}_{\text{endf.}} = (1 + rt)^{\frac{1}{t}} - 1
+$$
 
-```
-K_n = K₀ · (1 + r · t)
-```
+Bei mehrjährigem Festgeld ohne jährliche Wiederanlage (*endfällig*) entfällt der Zinseszinseffekt — und im deutschen Steuerrecht greift zusätzlich das **Zuflussprinzip** (siehe Steuerfalle unten). Prüfen Sie Zinsformeln vertiefend im [Einfacher-Zinsrechner](/de/rechner/einfacher-zinsrechner), [Zinsrechner](/de/rechner/zinsrechner), [Zinssatzrechner](/de/rechner/zinssatzrechner), [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner) und [Barwertrechner](/de/rechner/barwertrechner).
 
-Die Zinsen fließen jedes Jahr ab und erhöhen das verzinste Kapital nicht. Bei unterjährigen Laufzeiten (etwa 6 Monate) rechnen Banken zeitanteilig nach der jeweiligen Zinsmethode – meist taggenau (`act/365`) oder nach der deutschen kaufmännischen Methode (`30/360`).
+## Verifizierte 2026 Praxisbeispiele: Die `645 €` Zuflussprinzip-Steuerfalle
 
-**2. Jährliche oder unterjährige Zinsansammlung auf dem Festgeldkonto (Zinseszins)**
+Alle folgenden Ergebnisse wurden exakt mit unserer Rechen-Engine ermittelt:
 
-```
-K_n = K₀ · (1 + r / m)^(m · t)
-```
+| Festgeld-Szenario 2026 | Laufzeit & Gutschrift | Brutto-Endbetrag (Eff.) | Steuerabzug | Netto-Endbetrag (Netto-Zins) | Reale Kaufkraft (Realzins) |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **DACH Festgeld Jährlich** (`50.000 €` @ `3,25 %`, `26,375 %` + `1k €` Freib.) | `36` M. · Jährlich | **`55.035,15 €`** (`3,25 %`) | **`-536,77 €`** | **`54.498,38 €`** (`2,91 %`) | `51.054,13 €` (`+0,70 %`) |
+| **DACH Festgeld Endfällig** (identisch, aber **nur 1× Freibetrag**!) | `36` M. · Endfällig | `54.875,00 €` (`3,15 %`) | **`-1.022,03 €`** | `53.852,97 €` (`2,51 %`) | `50.449,51 €` (`+0,30 %`) |
+| **Frankreich CAT *In Fine*** (`40.000 €` @ `3,40 %`, `30 %` PFU, `2,0 %` Inf.) | `36` M. · Endfällig | **`44.080,00 €`** (`3,29 %`) | `-1.224,00 €` | **`42.856,00 €`** (`2,33 %`) | `40.384,17 €` (`+0,32 %`) |
+| **Spanien Plazo Fijo** (`25.000 €` @ `3,10 %`, `19 %` Steuer, `2,2 %` Inf.) | `24` M. · Jährlich | **`26.574,02 €`** (`3,10 %`) | `-299,06 €` | **`26.274,96 €`** (`2,52 %`) | `25.155,92 €` (`+0,31 %`) |
+| **US Online CD 3 J.** (`10.000` @ `4,80 %`, `22 %` Steuer, `2,5 %` Inf.) | `36` M. · Monatlich | **`11.545,52`** (`4,91 %`) | `-340,02` | **`11.205,51`** (`3,87 %`) | `10.405,43` (`+1,33 %`) |
 
-Hierbei bezeichnen **`K₀`** den Anlagebetrag, **`r`** den garantierten Jahreszins, **`t`** die Laufzeit in Jahren und **`m`** die Zahl der Gutschriften pro Jahr (in Europa meist `m = 1`, bei internationalen CDs häufig `m = 4` oder `m = 12`).
+Beachten Sie die obersten beiden Zeilen: Bei `50.000 €` zu `3,25 %` über 3 Jahre nutzt eine **jährliche Zinsgutschrift** den `1.000 €` Sparer-Pauschbetrag dreimal hintereinander (nur `536,77 €` Steuer) plus Zinseszins — ein endfälliges Festgeld bündelt alle `4.875 €` Zinsen in einem Steuerjahr (`1.022,03 €` Steuer) und kostet Sie insgesamt **`645,41 €` Netto-Verlust**! Vergleichen Sie sichere Anleihen, Inflation und Einkommensteuer mit dem [Anleihenrechner](/de/rechner/anleihenrechner), dem [Inflationsrechner](/de/rechner/inflationsrechner) und dem [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner).
 
-## Durchgerechnetes Beispiel: 40.000 € Festgeld über 5 Jahre bei 3,60 % p. a.
+## Festgeld-Zinstreppe & Vorzeitige Kündigung (Wechsel-Rechner)
 
-Ein Sparer legt **40.000 €** für genau **5 Jahre** zu **3,60 % p. a.** an und vergleicht zwei Angebote mit unterschiedlichem Auszahlungsmodus:
+1. **5-stufige Zinstreppe (`50.000 €`):** Verteilen Sie `50.000 €` zu je **`10.000 €`** auf `1` bis `5` Jahre (`4,60 %`, `4,45 %`, `4,35 %`, `4,25 %`, `4,20 %` monatlich, `22 %` Steuer), erzielen Sie **`4,46 %` Durchschnittszins** (`6.971,87 €` brutto, **`5.438,06 €`** netto) und erhalten jedes Jahr eine fällige Tranche zurück — ideal gegen Zinsänderungsrisiko.
+2. **Wann lohnt sich ein Zinswechsel trotz Strafzins?** Bei `10.000 €` Alt-Vertrag (`3,00 %`, `12` Monate gelaufen, `24` Monate Restlaufzeit, `180` Zinstage Strafzins = **`147,95 €`**) amortisiert sich ein Wechsel in **`4,80 %`** nach **`9,9` Monaten** und bringt **`+236,89 €`** Mehrertrag (`11.177,40 €` statt `10.940,51 €`).
 
-- **Angebot A – jährliche Zinsausschüttung**: Pro Jahr werden exakt `40.000 € · 0,036 = 1.440,00 €` überwiesen. Nach fünf Jahren summieren sich die Bruttozinsen auf **7.200,00 €** (`K_n = 47.200,00 €`).
-- **Angebot B – Zinsansammlung mit Auszahlung erst bei Endfälligkeit (`m = 1`)**: Durch den Zinseszinseffekt wächst das Kapital auf `40.000 € · (1,036)^5 = 47.737,40 €`. Die Bruttozinsen betragen **7.737,40 €** – ein Brutto-Vorteil von **+537,40 €**.
+Ergänzen Sie Ihr Festgeld-Polster durch langfristigen Vermögensaufbau mit dem [CAGR-Rechner](/de/rechner/cagr-rechner), [Durchschnittliche-Rendite-Rechner](/de/rechner/durchschnittliche-rendite-rechner), [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner), [S&P 500 Renditerechner](/de/rechner/sp500-renditerechner), [Dividenden-Reinvestitionsrechner](/de/rechner/dividenden-reinvestitionsrechner), [Investmentfonds-Rechner](/de/rechner/investmentfonds-rechner), [Annuitätenrechner](/de/rechner/annuitaetenrechner), [Rentenrechner](/de/rechner/rentenrechner), [RMD-Rechner](/de/rechner/rmd-rechner), [Nettovermögen-Rechner](/de/rechner/nettovermoegen-rechner) und [Budgetrechner](/de/rechner/budgetrechner).
 
-**Der überraschende Steuer-Effekt in Deutschland (Einzelperson ohne sonstige Kapitalerträge):**
+## Häufig Gestellte Fragen (FAQ)
 
-- Bei **Angebot A** greift der Sparer-Pauschbetrag von 1.000 € in jedem der fünf Jahre. Pro Jahr sind nur **440,00 €** steuerpflichtig (`440 € · 26,375 % = 116,05 €` Steuer/Jahr, insgesamt **580,25 €**). Netto bleiben **6.619,75 €** Zinsgewinn.
-- Bei **Angebot B (endfälliger steuerlicher Zufluss)** gilt der 1.000-€-Freibetrag nur einmalig im 5. Jahr. Auf die restlichen **6.737,40 €** fallen sofort **1.776,99 €** Abgeltungsteuer samt Soli an – der Nettogewinn fällt auf **5.960,41 €**.
+### 1. Warum ist jährliche Zinsgutschrift steuerlich besser als endfälliges Festgeld?
+Nach dem deutschen **Zuflussprinzip** werden Zinsen in dem Kalenderjahr versteuert, in dem sie gutgeschrieben werden. Bei jährlicher Gutschrift nutzen Sie den `1.000 €` **Sparer-Pauschbetrag** (`2.000 €` für Ehepaare) jedes Jahr aufs Neue und sparen bei `50.000 €` (`3,25 %`, 3 Jahre) **`645,41 €`** gegenüber endfälliger Auszahlung.
 
-Obwohl Angebot B brutto über 537 € mehr Zinsen erwirtschaftet, liegt Angebot A **netto um 659,34 € vorn**. Nur wenn die Bank die angesammelten Zinsen bereits jährlich steuerwirksam gutschreibt oder Ihr Sparer-Pauschbetrag ohnehin durch andere Anlagen ausgeschöpft ist, schlägt die Zinsansammlung das Ausschüttungsmodell auch nach Steuern.
+### 2. Wie hoch ist die Abgeltungsteuer auf Festgeldzinsen 2026?
+Auf Zinsen oberhalb des Sparer-Pauschbetrags fallen `25 %` Abgeltungsteuer plus `5,5 %` Solidaritätszuschlag an — insgesamt **`26,375 %`** ohne Kirchensteuer (mit `8 %` Kirchensteuer `27,82 %`, mit `9 %` `27,99 %`). Aktivieren Sie oben den Button `26.375% (DE + 1k €)` mit einem Klick.
 
-## Die Festgeldleiter (Zinstreppe): Liquidität und Top-Zinsen kombinieren
+### 3. Bis zu welchem Betrag ist mein Festgeld gesetzlich geschützt?
+In der gesamten EU schützt die gesetzliche Einlagensicherung **`100.000 €`** pro Sparer und Bank (`200.000 €` bei Gemeinschaftskonten). Bei größeren Beträgen sollten Sie das Geld auf mehrere Banken mit guter Länderbonität (z. B. AAA/AA) aufteilen.
 
-Wer nicht sein gesamtes Vermögen starr für fünf Jahre binden möchte, nutzt die bewährte **Festgeldleiter**. Angenommen, Sie verteilen **50.000 €** in fünf Tranchen zu je **10.000 €** über Laufzeiten von ein bis fünf Jahren (mit jährlicher Zinsansammlung, Werte gerundet auf volle Euro):
+### 4. Wie funktioniert eine Festgeld-Zinstreppe?
+Im **Modus 2 (Zinstreppe)** teilen Sie Ihren Gesamtbetrag in `3` bis `5` gleich große Teilbeträge mit gestaffelten Laufzeiten (`1`, `2`, `3`, `4`, `5` Jahre). Jedes Jahr wird eine Stufe frei und kann entweder verbraucht oder wieder langfristig zum aktuellen Top-Zins angelegt werden.
 
-| Tranche | Anlage | Laufzeit | Festzins p.a. | Zinsertrag | Auszahlung |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| **Stufe 1** | 10.000 € | 1 Jahr | 3,10 % | 310 € | 10.310 € |
-| **Stufe 2** | 10.000 € | 2 Jahre | 3,25 % | 661 € | 10.661 € |
-| **Stufe 3** | 10.000 € | 3 Jahre | 3,40 % | 1.055 € | 11.055 € |
-| **Stufe 4** | 10.000 € | 4 Jahre | 3,50 % | 1.475 € | 11.475 € |
-| **Stufe 5** | 10.000 € | 5 Jahre | 3,60 % | 1.934 € | 11.934 € |
-| **Gesamt** | **50.000 €** | **1–5 Jahre** | **Ø 3,37 %** | **5.435 €** | **55.435 €** |
+### 5. Kann ich deutsches Festgeld vorzeitig kündigen?
+Reguläres Festgeld in Deutschland ist während der Laufzeit grundsätzlich unkündbar (Ausnahme: gesetzliches Sonderkündigungsrecht bei schweren Notlagen). Manche ausländische Banken oder US-CDs erlauben vorzeitige Kündigung gegen Zinsabschlag — berechnen Sie den Break-Even im **Modus 3**.
 
-Der strategische Clou: Jedes Jahr stehen Ihnen über 10.000 € frei zur Verfügung – entweder für geplante Ausgaben oder zur Wiederanlage am 5-Jahres-Ende, wodurch Sie nach einer Aufbauphase dauerhaft den hohen 5-Jahres-Zins kassieren und gleichzeitig jährliche Liquidität behalten.
+### 6. Was bringt Festgeld real nach Abzug von Steuern und Inflation?
+Auf `50.000 €` zu `3,25 %` bleiben nach Steuer `2,91 %` Nettozins; bei `2,20 %` Inflation verbleibt eine **reale Netto-Rendite von `+0,70 %` p. a.** (`51.054,13 €` heutige Kaufkraft nach 3 Jahren).
 
-## Wichtige Vertragsklauseln und Fallstricke vor dem Abschluss
+### 7. Muss ich einen Freistellungsauftrag bei der Bank einreichen?
+Ja. Ohne Freistellungsauftrag führt die Bank automatisch ab dem ersten Euro Zins `26,375 %` Abgeltungsteuer ab; zu viel gezahlte Steuern müssen dann erst über die Anlage KAP der Steuererklärung zurückgeholt werden.
 
-### Zinskurve richtig deuten und Wiederanlagerisiko steuern
-
-Die optimale Laufzeit hängt stark von der aktuellen Zinsstruktur ab. In Phasen einer **inversen Zinskurve** zahlen Banken für zwölf Monate teilweise ähnlich hohe oder sogar höhere Zinsen als für fünf Jahre. Dennoch kann eine längere Bindung sinnvoll sein, wenn Zinssenkungen der Zentralbanken absehbar sind: Wer kurzfristig anlegt, trägt das **Wiederanlagerisiko**, dass der Anschlusszins im nächsten Jahr deutlich tiefer liegt. Rechnen Sie im Zinsrechner stets durch, ab welchem künftigen Einjahreszins eine lange Bindung vorteilhafter gewesen wäre.
-
-### Prolongationsfalle bei Laufzeitende ausschalten
-
-Viele Banken – besonders über europäische Zinsplattformen – sehen in ihren AGB eine **automatische Verlängerung (Prolongation)** vor. Verpassen Sie die Kündigungsfrist (oft 2 bis 14 Werktage vor Fälligkeit), bindet die Bank Ihr Guthaben erneut über die gleiche Laufzeit – häufig zu deutlich schlechteren Standardkonditionen. Deaktivieren Sie die automatische Wiederanlage direkt nach Kontoeröffnung oder tragen Sie den Stichtag sofort im Kalender ein.
-
-### Quellensteuer, DACH-Steuerregeln und Einlagensicherungsgrenze beachten
-
-Bei Festgeldern in EU-Staaten wie Italien, Frankreich, Spanien oder Portugal erheben ausländische Finanzbehörden teilweise **Quellensteuer** (15 % bis 30 %), die sich nur durch rechtzeitige Einreichung einer steuerlichen **Ansässigkeitsbescheinigung** auf 0 % reduzieren lässt. Während österreichische Sparer auf inländisches Festgeld automatisch 25 % KESt zahlen (und Zinsen aus dem Ausland selbst in der Einkommensteuererklärung angeben), nutzen Schweizer Privatanleger als klassisches Pendant zum deutschen Festgeld häufig festverzinsliche **Kassenobligationen** ihrer Hausbank mit fester Laufzeit. Planen Sie unabhängig vom Wohnsitz Ihren Anlagebetrag pro Institut stets mit Puffer: Da die gesetzliche Einlagensicherung von **100.000 €** (bzw. 100.000 CHF in der Schweiz) Kapital **und** Zinsen gemeinsam deckelt, sollten Sie bei mehrjährigen Anlagen maximal rund 85.000 € bis 90.000 € bei derselben Bank bündeln und größere Summen auf Institute in erstklassig bewerteten Ländern verteilen.
+### 8. Was passiert am Ende der Festgeld-Laufzeit (Prolongation)?
+Achten Sie auf die Vertragsbedingungen: Einige Banken verlängern das Festgeld automatisch (Prolongation) zu deutlich schlechteren Standardzinsen, wenn Sie nicht rechtzeitig vor Fälligkeit (oft `3` bis `30` Tage vorher) kündigen.

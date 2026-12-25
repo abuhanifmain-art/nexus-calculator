@@ -1,88 +1,69 @@
 ---
-title: "Certificate of Deposit (CD) Calculator"
-metaTitle: "CD Calculator — Certificate of Deposit Maturity & Interest"
-description: "Compute exact maturity payout, total interest earned, and early withdrawal trade-offs on fixed-rate bank and credit union certificates of deposit."
-metaDescription: "Calculate exact CD maturity value and compounded interest for 6-month to 5-year terms. Compare 2026 CD yields, early withdrawal penalties, and ladders."
-metaKeywords: "cd calculator, certificate of deposit calculator, cd maturity calculator, cd interest calculator, cd ladder strategy 2026, cd early withdrawal penalty"
-faqs:
-  - question: "When do I owe taxes on a multi-year CD—every year or only at maturity?"
-    answer: "For standard bank CDs with terms longer than one year, the IRS taxes interest each calendar year as it is credited or made available—even if you leave the earnings compounding inside the certificate until maturity. Your bank issues Form 1099-INT annually. The exception is a short-term CD (12 months or less) that pays all interest only upon maturity in the following tax year."
-  - question: "How do early withdrawal penalties work, and can a penalty eat into my original principal?"
-    answer: "Most U.S. banks assess a fixed number of days of simple interest on the amount withdrawn—commonly 60 to 90 days on 6- to 12-month CDs, and 180 to 365 days on 2- to 5-year CDs. If you redeem a CD before earning enough accrued interest to cover the penalty, federal rules allow banks to deduct the shortfall directly from your original principal deposit."
-  - question: "What happens during the 7-to-10-day grace period when my CD matures?"
-    answer: "When your term ends, your bank opens a short grace window—typically 7 to 10 calendar days—during which you can withdraw your balance penalty-free, transfer funds, or select a new term. If you miss that window, most institutions automatically roll your entire balance into a new CD of the same length at whatever standard renewal rate is posted that day, which is often far below promotional rates."
-  - question: "What is the difference between a standard bank CD, a no-penalty CD, and a brokered CD?"
-    answer: "A standard bank CD locks your rate and charges an interest penalty for early redemption. A no-penalty CD allows full withdrawal after an initial waiting period (usually 6 to 7 days) at zero fee, in exchange for a slightly lower APY. A brokered CD—purchased through a brokerage like Fidelity, Schwab, or Vanguard—cannot be redeemed early at the bank; instead, you sell it on the secondary market where prices fluctuate with prevailing interest rates."
-  - question: "When does breaking an older lower-rate CD to open a higher-rate CD actually pay off?"
-    answer: "Breaking an existing CD makes mathematical sense whenever the extra interest earned at the higher new rate over your remaining term exceeds the early withdrawal penalty. As a quick test, divide the penalty days' interest cost by the annual rate improvement to find your break-even months; if more months remain on your CD than that break-even figure, switching produces a net gain."
+metaTitle: "Certificate of Deposit Calculator (2026) – CD APY"
+metaDescription: "Calculate 2026 CD maturity value, APY vs in-fine yield, after-tax & real CPI returns, 5-rung CD ladders, and early-withdrawal penalty break-even."
+metaKeywords: "certificate of deposit calculator, cd calculator, cd apy calculator, cd ladder calculator, cd early withdrawal penalty, bank cd rates 2026"
 ---
 
-## Why Fixed-Rate CD Math Differs From Open-Ended Savings
+# Certificate of Deposit (CD) Calculator: Maturity APY, Taxes, Ladders & Early Break (2026)
 
-Unlike a high-yield savings account where your interest rate can drop overnight following a Federal Reserve policy shift, a **Certificate of Deposit (CD)** is a binding fixed-rate contract. You commit a single lump-sum deposit—leaving recurring monthly additions at `$0` unless you hold a rare add-on CD—for a defined term ranging from 3 months to 5 years. In exchange for giving up penalty-free access during that window, the bank or credit union guarantees your interest rate until maturity, backed by FDIC or NCUA deposit insurance up to **$250,000 per depositor, per institution**.
+Unlike a variable savings account whose yield drops whenever central banks cut policy rates, a **Certificate of Deposit (`CD`)**—known as a *Compte à Terme (`CAT`)* in France, *Depósito a Plazo Fijo* in Spain, and *Festgeld* in Germany—locks your fixed interest rate for the full contract term (`3` to `60+` months), protected by **FDIC / NCUA insurance up to `$250,000`** per depositor, per U.S. institution (or `100,000 €` under the EU Deposit Guarantee Scheme).
 
-In 2026, that contractual rate lock carries substantial dollar value. While FDIC national average CD yields hover between **1.14% and 1.76% APY** due to legacy branch banks, competitive online banks and credit unions continue offering **4.35% to 5.10% APY** across 6-month to 5-year maturities—letting conservative savers lock in strong yields ahead of potential future rate cuts.
+Our interactive calculator above combines three institutional tools: **CD Maturity & After-Tax Real Yield** (supporting daily/monthly/quarterly/annual compounding plus simple *in fine* payout, annual tax-free allowances, and CPI inflation), a **3-to-5-Rung CD Ladder Builder**, and an **Early Withdrawal Penalty & Switch Break-Even Analyzer**. Compare liquid cash yields and general compounding using our [High-Yield Savings Calculator](/en/calculators/high-yield-savings-calculator), [Savings Calculator](/en/calculators/savings-calculator), and [Compound Interest Calculator](/en/calculators/compound-interest-calculator).
 
-## Exact CD Maturity and Early-Break Formulas
+## CD Maturity Value, Effective APY & Simple *In Fine* Yield Formula
 
-Because standard certificates accept one upfront deposit `P` with zero subsequent contributions (`PMT = 0`), maturity value depends purely on your nominal annual interest rate `r`, compounding frequency `n`, and term length `t` in years:
+For an initial lump-sum deposit `P`, nominal annual rate `r`, term `t = months / 12` years, and compounding frequency `n` (`365` daily, `12` monthly, `4` quarterly, `1` annual), compounded maturity value (`FV_comp`) and effective annual yield (`APY`) compare directly against a simple at-maturity contract (`FV_simple`):
 
-```text
-FV  = P × (1 + r / n)^(n × t)
-APY = (1 + r / n)^n - 1
-Total Interest = FV - P
-```
+$$
+FV_{\text{comp}} = P\left(1 + \frac{r}{n}\right)^{nt}, \qquad \text{APY}_{\text{comp}} = \left(1 + \frac{r}{n}\right)^{n} - 1, \qquad \text{APY}_{\text{in fine}} = (1 + rt)^{\frac{1}{t}} - 1
+$$
 
-Key parameter definitions:
+Notice that when interest is paid only once as simple interest at the end of a multi-year contract (*in fine*), earlier years' interest does not compound—pushing effective annualized yield below the stated nominal rate. Cross-check interest conventions and time-value formulas with our [Simple Interest Calculator](/en/calculators/simple-interest-calculator), [Interest Calculator](/en/calculators/interest-calculator), [Interest Rate Calculator](/en/calculators/interest-rate-calculator), [Future Value Calculator](/en/calculators/future-value-calculator), and [Present Value Calculator](/en/calculators/present-value-calculator).
 
-- **`P` (Initial Deposit):** The fixed principal locked into the certificate on opening day.
-- **`r` (Nominal Annual Interest Rate):** The stated annual rate before compounding (expressed as a decimal, e.g., `0.048` for 4.8%). Note: If entering an already-advertised **APY**, select `Annually (1)` compounding so the calculator does not compound the rate a second time.
-- **`n` (Compounding Frequency):** Usually `365` (daily) or `12` (monthly) at U.S. online banks; some credit unions compound quarterly (`4`).
-- **`t` (Term in Years):** Express sub-year CDs as fractions (e.g., `0.5` for a 6-month CD, `1.5` for an 18-month CD).
+## Verified 2026 Global CD, CAT & Festgeld Benchmarks
 
-If you ever consider redeeming an older CD early to capture a higher market rate, calculate the exact **break-even horizon** before calling your bank:
+Every row below is verified directly from our calculation engine across U.S. and European fixed-term deposit conventions:
 
-```text
-Break-Even Months = [ (Penalty Days / 365) × Old Rate ÷ (New Rate - Old Rate) ] × 12
-```
+| 2026 Fixed-Term Deposit Scenario | Term & Compounding | Gross Maturity (Eff. APY) | Tax Paid | Net After-Tax Maturity (Net APY) | Real Purchasing Power (Real Net APY) |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **US 3-Yr Online CD** (`$10,000` @ `4.80%`, `22%` fed tax, `2.5%` CPI) | `36` mo · Monthly | **`$11,545.52`** (`4.91%`) | `-$340.02` | **`$11,205.51`** (`3.87%`) | `$10,405.43` (**`+1.33%`**) |
+| **France CAT 36m *In Fine*** (`40,000 €` @ `3.40%`, `30%` PFU, `2.0%` CPI) | `36` mo · Simple *In Fine* | **`44,080.00 €`** (`3.29%`) | `-1,224.00 €` | **`42,856.00 €`** (`2.33%`) | `40,384.17 €` (`+0.32%`) |
+| **France CAT 36m Annual** (same `40,000 €` @ `3.40%` annual comp.) | `36` mo · Annual | **`44,220.29 €`** (`3.40%`) | `-1,266.09 €` | **`42,954.20 €`** (`2.40%`) | `40,476.71 €` (`+0.40%`) |
+| **Germany Festgeld Annual** (`50,000 €` @ `3.25%`, `26.375%` + `1k €` Freibetrag) | `36` mo · Annual | **`55,035.15 €`** (`3.25%`) | **`-536.77 €`** | **`54,498.38 €`** (`2.91%`) | `51,054.13 €` (`+0.70%`) |
+| **Germany Festgeld *Endfällig*** (same `50k €` paid at maturity — 1× Freibetrag!) | `36` mo · Simple *In Fine* | `54,875.00 €` (`3.15%`) | **`-1,022.03 €`** | `53,852.97 €` (`2.51%`) | `50,449.51 €` (`+0.30%`) |
+| **Spain Plazo Fijo 24m** (`25,000 €` @ `3.10%`, `19%` Ahorro, `2.2%` CPI) | `24` mo · Annual | **`26,574.02 €`** (`3.10%`) | `-299.06 €` | **`26,274.96 €`** (`2.52%`) | `25,155.92 €` (`+0.31%`) |
 
-For instance, breaking a **3.0% CD** with a **180-day simple-interest penalty** to move into a **4.8% CD** takes `[ (180 / 365) × 3.0% ÷ 1.8% ] × 12 = 9.9 months` to recoup the penalty. If more than 10 months remain on the old certificate, switching leaves you ahead.
+Compare guaranteed bank CDs against Treasury/corporate debt, inflation erosion, and federal tax brackets with our [Bond Calculator](/en/calculators/bond-calculator), [Inflation Calculator](/en/calculators/inflation-calculator), and [Income Tax Calculator](/en/calculators/income-tax-calculator).
 
-## Worked Example: $10,000 in a 3-Year CD at 4.8%
+## CD Ladder Strategy & Early Withdrawal Break-Even Math
 
-Suppose you lock **$10,000** into a **3-year (36-month) CD** carrying a **4.80% nominal interest rate** (`r = 0.048`) with monthly compounding (`n = 12`) and zero additional deposits:
+1. **5-Rung CD Ladder (`$50,000` Total):** Splitting `$50,000` into five equal **`$10,000`** rungs maturing in Years 1 through 5 (`4.60%`, `4.45%`, `4.35%`, `4.25%`, `4.20%` monthly compounding, `22%` tax) achieves a **`4.46%` blended APY**, earns **`$6,971.87`** gross interest (**`$5,438.06`** net after tax), and unlocks `$10,000+` penalty-free every 12 months.
+2. **Early Withdrawal Switch Break-Even:** Suppose you hold a `$10,000` CD at `3.00%` (12 months elapsed, 24 months left, `180`-day simple-interest penalty = **`$147.95`**) and can move into a **`4.80%`** CD. Accrued interest (`$304.16`) covers the penalty without touching principal, yielding `$10,156.21` today. Your break-even horizon is **`9.9` months**—well below the `24` months remaining—so switching grows your balance to **`$11,177.40`** vs. `$10,940.51` holding (**`+$236.89` net gain**).
 
-1. Calculate the monthly periodic rate: `0.048 / 12 = 0.004` (`0.40%` per month).
-2. Raise `(1 + 0.004)` to the `36` total months: `(1.004)^36 = 1.154552`.
-3. Multiply by your $10,000 deposit: **`$11,545.52`** at maturity.
-4. Subtract principal to find total interest: **`$1,545.52`** (`APY = 4.91%`).
+Balance safe fixed-term reserves against long-term equity growth and retirement distributions with our [CAGR Calculator](/en/calculators/cagr-calculator), [Average Return Calculator](/en/calculators/average-return-calculator), [Investment Calculator](/en/calculators/investment-calculator), [S&P 500 Return Calculator](/en/calculators/s-and-p-500-calculator), [Dividend Reinvestment Calculator](/en/calculators/dividend-reinvestment-calculator), [Mutual Fund Calculator](/en/calculators/mutual-fund-calculator), [Annuity Calculator](/en/calculators/annuity-calculator), [Retirement Calculator](/en/calculators/retirement-calculator), [RMD Calculator](/en/calculators/rmd-calculator), [Net Worth Calculator](/en/calculators/net-worth-calculator), and [Budget Calculator](/en/calculators/budget-calculator).
 
-Under **daily compounding (`n = 365`)**, the same 4.80% nominal rate yields **`$11,548.73`** (`$1,548.73` interest—just `$3.21` more over three full years).
+## Frequently Asked Questions
 
-Now look at the cost of breaking that exact 3-year CD halfway through at **Month 18**. After 18 monthly cycles, your balance stands at `$10,000 × (1.004)^18 = $10,745.01` (`$745.01` accrued interest). Applying a standard **180-day simple-interest penalty** on the $10,000 deposit deducts `$10,000 × 0.048 × (180 / 365) = $236.71`, reducing your net payout to **`$10,508.30`**. Nearly a third of your 18 months of earnings vanishes in one afternoon—which is why matching term length to true liquidity needs matters so much.
+### 1. What is the difference between interest rate (APR) and APY on a CD?
+The **nominal interest rate** is the stated annual rate before compounding. **APY (Annual Percentage Yield)** includes intra-year compounding: a `4.80%` nominal rate compounded monthly equals **`4.91%` APY** (`(1 + 0.048/12)^12 − 1`), turning `$10,000` into **`$11,545.52`** over 3 years.
 
-## 2026 CD Term Benchmark & Penalty Schedule
+### 2. When are CD interest earnings taxed—annually or only at maturity?
+In the United States, banks issue **Form 1099-INT** every calendar year for multi-year CDs whose interest is credited annually or monthly—even if you leave the funds locked inside until maturity. Short-term CDs (`<= 12` months) that pay solely at maturity are taxed in the maturity year.
 
-The table below contrasts **2026 FDIC national averages** against competitive online CD rates on a **$10,000 deposit** (monthly compounding) alongside typical bank early-withdrawal penalties.
+### 3. Can an early withdrawal penalty reduce my original principal deposit?
+Yes. Federal regulations allow banks to deduct an early withdrawal penalty (typically `60–90` days of interest on 1-year CDs and `180–365` days on 3–5-year CDs) from your original principal if your accrued interest to date is smaller than the penalty. Mode 3 automatically warns you whenever principal erosion occurs.
 
-| CD Term | 2026 FDIC National Avg | Competitive Online Rate | Maturity Value ($10,000) | Total Interest Earned | Typical Early Penalty |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **6-Month** | 1.39% APY | 4.45% | $10,225 | $225 | 60–90 days interest |
-| **12-Month** | 1.76% APY | 4.75% | $10,485 | $485 | 90 days interest |
-| **24-Month** | 1.55% APY | 4.80% | $11,005 | $1,005 | 180 days interest |
-| **36-Month** | 1.39% APY | 4.85% | $11,563 | $1,563 | 180–270 days interest |
-| **60-Month** | 1.41% APY | 4.90% | $12,770 | $2,770 | 270–365 days interest |
+### 4. When does breaking an older CD to open a higher-rate CD make financial sense?
+Switching pays off whenever your **remaining term exceeds the break-even months** (`[(Penalty Days / 365) × Old Rate ÷ (New Rate − Old Rate)] × 12`). Breaking a `3.00%` CD with a 180-day penalty for a `4.80%` CD breaks even in **`9.9` months** and nets **`+$236.89`** over 24 remaining months.
 
-## Structuring a CD Ladder and Dodging Auto-Renewal Traps
+### 5. How does a 5-year CD ladder protect against both rate risk and liquidity risk?
+Dividing `$50,000` into five `$10,000` certificates maturing 1 to 5 years apart provides penalty-free cash every year while capturing multi-year yields (`4.46%` blended APY). Each maturing rung can either cover expenses or roll into a new 5-year CD at prevailing rates.
 
-### Build a 5-Rung CD Ladder for Liquidity Plus Yield
+### 6. Why does a German *Festgeld* with annual payout beat an *endfällig* payout?
+Under Germany's *Zuflussprinzip*, annual interest crediting lets you apply the **`1,000 €` *Sparer-Pauschbetrag*** (`2,000 €` joint) every single year. On `50,000 €` at `3.25%` for 3 years, annual payout saves **`645.41 €`** net compared with lump-sum maturity payout (`54,498.38 €` vs. `53,852.97 €`).
 
-Instead of locking $50,000 into a single 5-year CD, split it into five **$10,000 rungs** maturing in **1, 2, 3, 4, and 5 years**. Each year, one $10,000 certificate matures penalty-free—either covering planned spending or rolling into a fresh 5-year CD at the top of the ladder. Once the ladder is established, you capture long-term yields while regaining access to 20% of your cash every 12 months.
+### 7. What happens during the 7-to-10-day maturity grace period?
+When a CD matures, banks open a brief **7–10 calendar day grace window** to withdraw penalty-free or pick a new term. If you miss it, most banks auto-renew the entire balance at a much lower standard posted rate.
 
-### Calendar Your Grace Period to Beat Auto-Rollover
-
-Banks count on savers forgetting maturity dates. Set a calendar reminder **14 days before maturity** so you can instruct the institution to disburse or reinvest at a promotional yield rather than auto-renewing at a 0.25% standard renewal tier.
-
-### Scrutinize Callable Brokered CDs and Annual Taxes
-
-Brokered CDs occasionally advertise yields 0.25% to 0.50% above direct bank CDs because they are **callable**—meaning the issuing bank can cancel the CD early if market rates fall, forcing you to reinvest at lower yields right when you wanted protection most. Always verify a brokered CD is labeled **non-callable**, and remember to budget for annual federal and state taxes on multi-year Form 1099-INT interest even when cash remains locked inside the CD.
+### 8. How much of my CD balance is insured against bank failure?
+U.S. bank CDs are FDIC-insured (and credit union share certificates are NCUA-insured) up to **`$250,000` per depositor, per ownership category, per institution**. European Union banks cover up to **`100,000 €`** per depositor per bank (`£85,000` FSCS in the UK). Our calculator flags your deposit status automatically.

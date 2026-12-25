@@ -104,6 +104,7 @@ const registry: Record<string, ComponentType<CalcComponentProps>> = {
   'currency-calculator': dynamic(() => import('@/app/components/CurrencyCalculatorView').then(m => ({ default: m.CurrencyCalculatorView as ComponentType<CalcComponentProps> }))),
   'savings-calculator': dynamic(() => import('@/app/components/SavingsCalculatorView').then(m => ({ default: m.SavingsCalculatorView as ComponentType<CalcComponentProps> }))),
   'cd-calculator': dynamic(() => import('@/app/components/CDCalculatorView').then(m => ({ default: m.CDCalculatorView as ComponentType<CalcComponentProps> }))),
+  'certificate-of-deposit-calculator': dynamic(() => import('@/app/components/CertificateOfDepositCalculatorView').then(m => ({ default: m.CertificateOfDepositCalculatorView as ComponentType<CalcComponentProps> }))),
   'tip-calculator': dynamic(() => import('@/app/components/TipCalculatorView').then(m => ({ default: m.TipCalculatorView as ComponentType<CalcComponentProps> }))),
   'zakat-calculator': dynamic(() => import('@/app/components/ZakatCalculatorView').then(m => ({ default: m.ZakatCalculatorView as ComponentType<CalcComponentProps> }))),
   'projectile-motion-calculator': dynamic(() => import('@/app/components/ProjectileMotionCalculatorView').then(m => ({ default: m.ProjectileMotionCalculatorView as ComponentType<CalcComponentProps> }))),

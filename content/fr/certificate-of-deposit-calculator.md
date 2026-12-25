@@ -1,77 +1,69 @@
 ---
-title: "Calculatrice de Rendement de Dépôt à Terme"
-metaTitle: "Calculatrice de Dépôt à Terme : Compte à Terme (CAT) & CPG"
-description: "Calculez le rendement garanti à l'échéance, les intérêts composés et le gain net après impôt d'un compte à terme (CAT) ou certificat de placement (CPG)."
-metaDescription: "Simulez votre compte à terme (CAT) ou certificat de dépôt (CPG) : estimez vos intérêts garantis à l'échéance, le taux actuariel annuel et la fiscalité."
-metaKeywords: "calculatrice compte à terme CAT, simulateur dépôt à terme, certificat de placement garanti CPG, calcul intérêts compte à terme, taux actuariel CAT"
-faqs:
-  - question: "Quelle est la différence entre un compte à terme à taux fixe et à taux progressif ?"
-    answer: "Un compte à terme (CAT) à taux fixe verrouille un taux annuel unique garanti du premier au dernier jour du contrat (par exemple 3,40 % sur 24 mois). À l'inverse, un CAT à taux progressif rémunère votre épargne par paliers croissants tous les 6 ou 12 mois (par exemple 2,60 % la 1re année, 3,20 % la 2e année et 4,00 % la 3e année) et autorise généralement une sortie sans pénalité à chaque date d'anniversaire de palier."
-  - question: "Pourquoi faut-il ouvrir plusieurs petits comptes à terme plutôt qu'un seul gros contrat ?"
-    answer: "Juridiquement, un compte à terme ne permet ni versement complémentaire ni retrait partiel en cours de vie. Si vous placez 40 000 € sur un seul CAT et avez soudainement besoin de 8 000 € pour une dépense imprévue, vous devrez clôturer l'intégralité du contrat de 40 000 € et subir la pénalité de sortie anticipée sur toute la somme. En ouvrant quatre CAT distincts de 10 000 € (sans aucun frais d'ouverture), vous pouvez en casser un seul en cas de besoin tout en préservant le taux plein sur les 30 000 € restants."
-  - question: "Quelle est la différence entre le taux nominal et le taux de rendement actuariel (TRAAB) ?"
-    answer: "Sur un compte à terme pluriannuel dont les intérêts sont versés en une seule fois à l'échéance finale (in fine) sans être capitalisés chaque année, les intérêts de la première année ne produisent pas eux-mêmes d'intérêts les années suivantes. Le Taux de Rendement Actuariel Annuel Brut (TRAAB) ramène ce gain total à une base annuelle composée comparable : ainsi, un taux nominal simple de 3,50 % sur 3 ans payé in fine correspond à un TRAAB réel de 3,39 %."
-  - question: "Quels sont le préavis et les pénalités en cas de retrait anticipé sur un CAT ?"
-    answer: "En raison des normes prudentielles bancaires (ratio de liquidité LCR à 30 jours), la plupart des banques européennes imposent un préavis de 31 ou 32 jours calendaires avant le déblocage effectif des fonds d'un compte à terme. La pénalité contractuelle consiste généralement en une minoration du taux promis (par exemple -0,50 point ou application de 50 % du taux initial), et aucun intérêt n'est versé si la clôture intervient au cours du premier mois."
-  - question: "Quelle fiscalité s'applique aux intérêts d'un compte à terme ou d'un CPG ?"
-    answer: "En France, les intérêts d'un CAT subissent le Prélèvement Forfaitaire Unique (PFU ou Flat Tax) de 30 % (ou le barème de l'impôt sur le revenu + 17,2 % de prélèvements sociaux sur option). En Belgique, le précompte mobilier de 30 % s'applique dès le premier euro, sans bénéficier de la tranche d'exonération réservée aux comptes d'épargne réglementés. Au Canada, les intérêts d'un CPG sont imposables à 100 % à votre taux marginal, sauf s'il est détenu dans un CELI ou un REER."
+metaTitle: "Calculatrice Compte à Terme (2026) – CAT & TRAAB"
+metaDescription: "Simulez votre compte à terme (CAT / CPG) 2026 : intérêts composés vs in fine (TRAAB), net après PFU 30 %, pouvoir d'achat réel, échelle et sortie anticipée."
+metaKeywords: "calculatrice compte a terme, simulateur depot a terme cat, traab compte a terme, certificat de placement garanti cpg, pfu 30 cat, echelle cat"
 ---
 
-Appelé **Compte à Terme (CAT)** ou **Dépôt à Terme (DAT)** en France et en Belgique, **Obligation de caisse** en Suisse, et **Certificat de Placement Garanti (CPG)** au Canada, ce placement bancaire repose sur un contrat clair : vous immobilisez un versement unique pendant une durée déterminée (de 1 mois à 5 ans) et la banque s'engage contractuellement à vous verser un taux d'intérêt fixe garanti jusqu'à l'échéance.
+# Calculatrice de Compte à Terme (CAT / CPG) : TRAAB, PFU 30 %, Échelle & Sortie Anticipée (2026)
 
-Contrairement aux livrets d'épargne dont le taux peut être abaissé lorsque les banques centrales réduisent leurs taux directeurs, le dépôt à terme fige votre rémunération dès la signature. Cette calculatrice de rendement de dépôt à terme estime vos intérêts bruts et nets, votre capital final à l'échéance et votre taux actuariel selon la fréquence de capitalisation.
+Le **Compte à Terme (`CAT`)** en France et en Belgique — appelé **Certificat de Placement Garanti (`CPG`)** au Canada et *Certificate of Deposit (`CD`)* aux États-Unis — verrouille un taux fixe contractuel sur `3` à `60` mois, protégé jusqu'à **`100 000 €`** par déposant et par banque par le FGDR (ou `250 000 $` FDIC aux États-Unis et `100 000 CA$` SADC au Canada).
 
-## Mécanique contractuelle : intérêts composés, paiement *in fine* ou taux progressif
+Notre calculatrice ci-dessus réunit trois modules professionnels : **Échéance CAT, TRAAB & Gain Net après PFU** (capitalisation quotidienne, mensuelle, trimestrielle, annuelle ou **intérêts simples *in fine***, abattement fiscal et inflation), **Échelle de CAT (`3` à `5` paliers)** pour concilier taux long et liquidité annuelle, et **Simulateur de Sortie Anticipée** avec calcul du point mort. Comparez ce placement bloqué aux livrets disponibles sur notre [Calculatrice d'Épargne à Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement), la [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne) et la [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes).
 
-Avant de souscrire un dépôt à terme, vérifiez dans la fiche précontractuelle la convention de calcul des intérêts retenue par la banque :
+## Formules de Valeur à l'Échéance : Intérêts Composés vs *In Fine* (TRAAB)
 
-1. **La capitalisation périodique (annuelle, trimestrielle ou mensuelle)** : à chaque fin de période, les intérêts acquis s'ajoutent au capital initial pour produire eux-mêmes des intérêts durant la période suivante. C'est la norme pour les CPG canadiens à intérêt composé et de nombreux CAT européens de plus de 12 mois.
-2. **Les intérêts simples payés *in fine* à l'échéance** : fréquente sur les CAT français de 12 à 36 mois, cette méthode calcule l'intérêt uniquement sur le capital initial déposé, sans capitalisation intermédiaire. Sur plus d'un an, elle réduit légèrement le **Taux de Rendement Actuariel Annuel Brut (TRAAB)**.
-3. **Le compte à terme à taux progressif** : le contrat est découpé en paliers semestriels ou annuels avec un taux facial croissant à chaque palier, offrant souvent une sortie sans pénalité à chaque échéance de palier.
+Pour un capital placé `P`, un taux nominal annuel brut `r`, une durée `t = mois / 12` ans et `n` capitalisations par an (`365`, `12`, `4` ou `1`), le capital brut composé (`FV_comp`) et le **Taux de Rendement Actuariel Annuel Brut (`TRAAB`)** se comparent ainsi face au versement unique *in fine* :
 
-## Équations mathématiques de la valeur à l'échéance et du taux actuariel (TRAAB)
+$$
+FV_{\text{comp}} = P\left(1 + \frac{r}{n}\right)^{nt}, \qquad \text{TRAAB}_{\text{comp}} = \left(1 + \frac{r}{n}\right)^{n} - 1, \qquad \text{TRAAB}_{\text{in fine}} = (1 + rt)^{\frac{1}{t}} - 1
+$$
 
-### 1. Dépôt à terme à intérêts composés
-Pour un capital initial $C_0$ bloqué pendant $t$ années au taux nominal annuel brut $R$, avec une fréquence de capitalisation de $m$ fois par an ($m = 1$ annuelle, $m = 4$ trimestrielle, $m = 12$ mensuelle), la valeur brute à l'échéance ($VF_{\text{brute}}$) s'écrit :
+Sur un CAT pluriannuel payé *in fine* (intérêts simples versés une seule fois au terme), les intérêts de la première année ne produisent pas d'intérêts ensuite : un taux facial de `3,40 %` sur `36` mois équivaut ainsi à un **TRAAB réel de `3,29 %`** au lieu de `3,40 %`. Vérifiez vos calculs actuariels avec le [Calculateur d'Intérêt Simple](/fr/calculatrices/calculateur-d-interet-simple), la [Calculatrice d'Intérêts](/fr/calculatrices/calculatrice-interets), la [Calculatrice de Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet), le [Calculateur de Valeur Future](/fr/calculatrices/calculateur-valeur-future) et le [Calculateur de Valeur Actuelle](/fr/calculatrices/calculateur-valeur-actuelle).
 
-$$VF_{\text{brute}} = C_0 \times \left(1 + \frac{R}{m}\right)^{m \times t}$$
+## Benchmarks Vérifiés 2026 : CAT France, Festgeld DACH, Espagne & CD US
 
-### 2. Dépôt à terme à intérêts simples payés *in fine* et calcul du TRAAB
-Si le contrat prévoit un paiement unique d'intérêts simples au terme de $M$ mois ($M > 12$), l'intérêt brut total ($I_{\text{brut}}$) et le **Taux de Rendement Actuariel Annuel Brut (TRAAB)** sont :
+Chaque résultat ci-dessous est calculé exactement par notre moteur :
 
-$$I_{\text{brut}} = C_0 \times R \times \frac{M}{12} \quad \text{et} \quad \text{TRAAB} = \left(1 + R \times \frac{M}{12}\right)^{\frac{12}{M}} - 1$$
+| Scénario Dépôt à Terme 2026 | Durée & Convention | Capital Brut (TRAAB) | Impôt / PFU | Capital Net (TRAAB Net) | Valeur Réelle (Rend. Réel) |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **CAT France 36m *In Fine*** (`40 000 €` à `3,40 %`, `30 %` PFU, `2,0 %` IPC) | `36` m · Simple *In Fine* | **`44 080,00 €`** (`3,29 %`) | `-1 224,00 €` | **`42 856,00 €`** (`2,33 %`) | `40 384,17 €` (`+0,32 %`) |
+| **CAT France 36m Capitalisé** (mêmes `40 000 €` à `3,40 %` annuel) | `36` m · Annuelle | **`44 220,29 €`** (`3,40 %`) | `-1 266,09 €` | **`42 954,20 €`** (`2,40 %`) | `40 476,71 €` (`+0,40 %`) |
+| **Festgeld Allemagne Annuel** (`50 000 €` à `3,25 %`, `26,375 %` + `1k €` exon.) | `36` m · Annuelle | **`55 035,15 €`** (`3,25 %`) | **`-536,77 €`** | **`54 498,38 €`** (`2,91 %`) | `51 054,13 €` (`+0,70 %`) |
+| **Festgeld Allemagne *In Fine*** (versement unique — 1× abattement) | `36` m · Simple *In Fine* | `54 875,00 €` (`3,15 %`) | **`-1 022,03 €`** | `53 852,97 €` (`2,51 %`) | `50 449,51 €` (`+0,30 %`) |
+| **Plazo Fijo Espagne 24m** (`25 000 €` à `3,10 %`, `19 %` impôt, `2,2 %` IPC) | `24` m · Annuelle | **`26 574,02 €`** (`3,10 %`) | `-299,06 €` | **`26 274,96 €`** (`2,52 %`) | `25 155,92 €` (`+0,31 %`) |
+| **CD US 3 Ans** (`10 000` à `4,80 %`, `22 %` impôt, `2,5 %` IPC) | `36` m · Mensuelle | **`11 545,52`** (`4,91 %`) | `-340,02` | **`11 205,51`** (`3,87 %`) | `10 405,43` (`+1,33 %`) |
 
-Après application du prélèvement fiscal au taux $\tau$ ($\tau = 30\text{ \%}$ de PFU en France ou de précompte mobilier en Belgique), le gain net encaissé vaut $I_{\text{net}} = I_{\text{brut}} \times (1 - \tau)$.
+Comparez le compte à terme aux obligations souveraines, à l'érosion monétaire et à votre tranche marginale avec notre [Calculateur d'Obligations](/fr/calculatrices/calculateur-d-obligations), la [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation) et la [Calculatrice d'Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu).
 
-## Exemple chiffré : placement de 40 000 € sur un Compte à Terme de 36 mois
+## Échelle de CAT (Ladder) et Arbitrage de Sortie Anticipée
 
-Prenons un épargnant sécurisant **40 000 €** ($C_0$) pendant **36 mois (3 ans)** ($t = 3$) sur un Compte à Terme au taux nominal annuel fixe de **3,40 % brut** ($R = 0,034$), soumis au PFU de **30 %** ($\tau = 0,30$).
+1. **Échelle sur 5 Paliers (`50 000 €`) :** Fractionner `50 000 €` en cinq CAT de **`10 000 €`** échelonnés de 1 à 5 ans (`4,60 %`, `4,45 %`, `4,35 %`, `4,25 %`, `4,20 %` mensuel, `22 %` impôt) dégage un **TRAAB moyen de `4,46 %`** (`6 971,87 €` bruts, **`5 438,06 €`** nets) et libère `10 000 €+` chaque année sans pénalité — évitant de devoir casser un gros contrat unique.
+2. **Rentabilité d'une Sortie Anticipée :** Sur `10 000 €` bloqués à `3,00 %` (`12` mois écoulés, `24` mois restants, pénalité de `180` jours = **`147,95 €`**), arbitrer vers un nouveau contrat à **`4,80 %`** atteint son point mort en **`9,9` mois** et rapporte **`+236,89 €` nets** (`11 177,40 €` contre `10 940,51 €`).
 
-### Cas n° 1 : Contrat avec capitalisation annuelle des intérêts ($m = 1$)
-1. **Coefficient de capitalisation sur 3 ans** : $(1 + 0,034)^3 \approx 1,1055073$.
-2. **Capital brut acquis au terme des 36 mois** : $VF_{\text{brute}} = 40\,000 \times 1,1055073 = \mathbf{44\,220,29\text{ €}}$.
-3. **Intérêts bruts et fiscalité** :
-   * Intérêts bruts générés : $44\,220,29 - 40\,000 = \mathbf{4\,220,29\text{ €}}$.
-   * Retenue fiscale (PFU 30 %) : $4\,220,29 \times 0,30 = 1\,266,09\text{ €}$.
-   * **Intérêts nets encaissés** : **2 954,20 €**, portant le capital final net à **42 954,20 €** (TRAAB de 3,40 % brut, soit **2,40 % net/an**).
+Articulez votre trésorerie garantie avec vos placements boursiers et retraite via notre [Calculateur de CAGR](/fr/calculatrices/calculateur-de-cagr), [Calculateur de Rendement Moyen](/fr/calculatrices/calculateur-rendement-moyen), [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement), [Calculatrice S&P 500](/fr/calculatrices/calculatrice-de-rendement-sp500), [Calculatrice de Réinvestissement des Dividendes](/fr/calculatrices/calculatrice-de-reinvestissement-des-dividendes), [Calculateur de Fonds Communs](/fr/calculatrices/calculateur-fonds-communs), [Calculateur de Rente](/fr/calculatrices/calculateur-rente), [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite), [Calculateur RMD](/fr/calculatrices/calculateur-rmd), [Calculateur de Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net) et [Calculateur de Budget](/fr/calculatrices/calculateur-budget).
 
-### Cas n° 2 : Contrat à intérêts simples payés *in fine* au 36e mois
-* Sans capitalisation annuelle intermédiaire : $I_{\text{brut}} = 40\,000 \times 0,034 \times 3 = \mathbf{4\,080,00\text{ €}}$.
-* Le TRAAB réel descend à $(1 + 0,102)^{1/3} - 1 = \mathbf{3,29\text{ \% brut}}$, et le gain net après PFU ressort à **2 856,00 €**, soit **98,20 € nets de moins** que le contrat capitalisé.
+## Foire Aux Questions (FAQ)
 
-## Grille comparative : rendement d'un dépôt de 40 000 € selon la durée
+### 1. Quelle différence entre taux nominal et TRAAB sur un Compte à Terme ?
+Sur un CAT de `36` mois à `3,40 %` versant les intérêts simples **in fine** (en une fois à l'échéance), `40 000 €` génèrent `4 080,00 €` bruts, soit un **TRAAB de `3,29 %`**. Avec capitalisation annuelle, les intérêts atteignent `4 220,29 €` bruts (**`3,40 %`** TRAAB), soit **`+98,20 €` nets** supplémentaires après PFU.
 
-| Durée & Structure | Taux brut | TRAAB | Intérêts bruts | Impôt (30 %) | Intérêts nets | Capital net final |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **6 mois** *(In fine)* | 3,50 % | 3,53 % | 700,00 € | 210,00 € | **490,00 €** | 40 490,00 € |
-| **12 mois** *(Fixe)* | 3,45 % | 3,45 % | 1 380,00 € | 414,00 € | **966,00 €** | 40 966,00 € |
-| **24 mois** *(Capitalisé)* | 3,40 % | 3,40 % | 2 766,24 € | 829,87 € | **1 936,37 €** | 41 936,37 € |
-| **36 mois** *(Capitalisé)* | 3,40 % | 3,40 % | 4 220,29 € | 1 266,09 € | **2 954,20 €** | 42 954,20 € |
-| **36 mois** *(In fine)* | 3,40 % | 3,29 % | 4 080,00 € | 1 224,00 € | **2 856,00 €** | 42 856,00 € |
-| **60 mois** *(Capitalisé)* | 3,60 % | 3,60 % | 7 737,42 € | 2 321,23 € | **5 416,19 €** | 45 416,19 € |
+### 2. Quelle fiscalité s'applique à un CAT en France et en Belgique en 2026 ?
+En France, les intérêts de CAT subissent le **PFU (Flat Tax) de `30 %`** (`12,8 %` d'IR + `17,2 %` de prélèvements sociaux), ou le barème progressif sur option. En Belgique, le précompte mobilier de `30 %` s'applique dès le premier euro. Au Canada, les intérêts de CPG sont exonérés uniquement en CELI ou REER.
 
-## Stratégie d'échelonnement (Laddering) et précautions contractuelles
+### 3. Pourquoi ouvrir plusieurs petits CAT au lieu d'un seul contrat ?
+Un compte à terme n'autorise ni versement complémentaire ni retrait partiel. En fractionnant `40 000 €` en quatre CAT de `10 000 €` (ou via le **Mode 2 Échelle CAT**), un besoin imprévu ne vous oblige à clôturer qu'un seul contrat en préservant le taux plein sur les autres.
 
-* **Fractionnez vos dépôts (*CAT / CPG Laddering*)** : plutôt que de bloquer 40 000 € sur un unique contrat, ouvrez **quatre contrats de 10 000 €** (sans frais supplémentaires). En cas de besoin imprévu, vous ne résilierez qu'une seule ligne de 10 000 € sans pénaliser les trois autres.
-* **Verrouillez des échéances longues au sommet du cycle des taux** : lorsque les banques centrales amorcent une baisse des taux directeurs, un compte à terme de 24 à 60 mois fige un rendement élevé pendant plusieurs années.
-* **Intégrez le préavis incompressible de 32 jours** : même en acceptant la pénalité de retrait anticipé, votre banque appliquera un délai légal de **31 à 32 jours calendaires** avant le virement des fonds.
+### 4. Quels sont le préavis et les pénalités de sortie anticipée sur un CAT ?
+En Europe, la réglementation bancaire LCR impose un préavis courant de **31 à 32 jours calendaires** et une minoration contractuelle du taux (ou `60` à `180` jours d'intérêts), sans rémunération en cas de retrait durant le premier mois.
+
+### 5. Quand vaut-il la peine de casser un vieux CAT pour un taux plus élevé ?
+Dès que la durée restante dépasse le point mort (`Mode 3`). Casser un placement à `3,00 %` avec `180` jours de pénalité (`147,95 €`) pour passer à `4,80 %` est amorti en **`9,9` mois** et dégage **`+236,89 €`** sur `24` mois restants.
+
+### 6. Un CAT bat-il réellement l'inflation après PFU de `30 %` ?
+Sur `40 000 €` à `3,40 %` *in fine*, le PFU de `30 %` ramène le TRAAB net à **`2,33 %`**. Avec `2,00 %` d'inflation annuelle, le gain de pouvoir d'achat réel reste positif mais modeste (**`+0,32 %/an`**, soit `40 384,17 €` en euros constants).
+
+### 7. Quelle est la garantie des dépôts sur un CAT ou un CPG ?
+En France et dans toute l'UE, le FGDR garantit jusqu'à **`100 000 €`** par client et par établissement bancaire (`100 000 CA$` via la SADC au Canada, `250 000 $` via la FDIC aux États-Unis).
+
+### 8. Compte à Terme ou Livret A / LDDS : lequel remplir d'abord ?
+Les livrets réglementés français (Livret A, LDDS, LEP) sont totalement exonérés d'impôt et de prélèvements sociaux tout en restant liquides. Un CAT devient pertinent une fois vos plafonds réglementés remplis ou pour figer un taux garanti sur 2 à 5 ans avant une baisse des taux directeurs.
