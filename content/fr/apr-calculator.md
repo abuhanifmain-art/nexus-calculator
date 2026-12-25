@@ -1,88 +1,97 @@
 ---
-title: "Calculateur TAEG (Taux Annuel Effectif Global)"
-metaTitle: "Calculateur TAEG : Taux Annuel Effectif Global en Ligne"
-description: "Calculez le TAEG réel de votre prêt immobilier ou crédit à la consommation en intégrant le taux nominal, les frais de dossier, les garanties et le courtage."
-metaDescription: "Calculez le TAEG réel de votre prêt immobilier ou crédit conso. Intégrez frais de dossier, courtage et garanties pour comparer vos offres bancaires."
-metaKeywords: "calculateur taeg, taux annuel effectif global, taux effectif suisse, taux annuel en pourcentage canada, coût total crédit, taeg prêt immobilier, taux d'usure, comparer offres de prêt"
+title: "Calculateur TAEG & APR"
+description: "Calculez le TAEG réglementaire (Code de la consommation) et l'APR nominal en intégrant frais de dossier, garantie, assurance emprunteur mensuelle, revente anticipée et comparatif Offre A vs B."
+metaTitle: "Calculateur TAEG & APR 2026 — Taux Réel Crédit"
+metaDescription: "Calculateur TAEG 2026 : simulez TAEG officiel et APR avec frais de dossier, garantie, assurance emprunteur, revente anticipée, Offre A vs B & CSV."
 faqs:
-  - question: "Pourquoi le TAEG est-il toujours supérieur au taux nominal débiteur ?"
-    answer: "Le taux nominal débiteur ne rémunère que le capital emprunté. Le TAEG agrège l'ensemble des coûts rendus obligatoires par l'établissement prêteur pour accorder le financement : intérêts nominaux, frais de dossier bancaires, honoraires de courtage, frais de garantie (caution mutuelle ou hypothèque), frais d'évaluation du bien et cotisations d'assurance emprunteur exigées. L'amortissement de ces frais sur la durée du prêt relève mécaniquement le taux global."
-  - question: "Quels frais doivent être intégrés ou exclus du calcul du TAEG ?"
-    answer: "En France (article R.314-4 du Code de la consommation) et en Belgique (Code de droit économique), le TAEG inclut les frais de dossier, les commissions de courtage, les frais de constitution de sûreté réelle ou de cautionnement ainsi que l'assurance emprunteur lorsqu'elle conditionne l'octroi du crédit. En revanche, les frais de notaire liés à l'acte d'acquisition immobilière, les droits d'enregistrement et les pénalités éventuelles de remboursement anticipé en sont exclus."
-  - question: "Quelle différence existe entre méthode proportionnelle et TAEG actuariel européen ?"
-    answer: "La méthode proportionnelle multiplie simplement le taux mensuel effectif par douze, convention proche du taux annuel en pourcentage nord-américain. En Europe (France, Belgique) et en Suisse (taux d'intérêt effectif selon la LCC), la loi impose la méthode actuarielle qui compose le taux mensuel sur douze mois selon la formule (1 + i)^12 - 1. Pour un même prêt, le TAEG actuariel dépasse toujours légèrement le taux proportionnel."
-  - question: "Un TAEG plus bas garantit-il systématiquement le crédit le moins cher ?"
-    answer: "Uniquement si vous conservez le prêt jusqu'à son terme contractuel. En cas de revente immobilière ou de renégociation au bout de trois à cinq ans, des frais initiaux élevés n'ont pas le temps d'être amortis par un taux nominal légèrement inférieur. Dans ce cas, une offre affichant un taux débiteur un peu plus élevé mais sans frais de dossier ni pénalités peut coûter nettement moins cher en euros décaissés."
-  - question: "Quel est le rôle du taux d'usure en France et du plafond légal en Suisse ?"
-    answer: "En France, le TAEG d'une offre bancaire ne peut jamais dépasser le taux d'usure publié périodiquement par la Banque de France pour chaque catégorie et durée de crédit, sous peine de refus légal du dossier. En Suisse, la Loi fédérale sur le crédit à la consommation (LCC) fixe un taux d'intérêt maximal annuel révisé par le Conseil fédéral. Au Canada, les prêteurs doivent communiquer le taux annuel du coût d'emprunt pour protéger le consommateur."
+  - question: "Quelle est la différence entre le taux nominal débiteur et le TAEG ?"
+    answer: "Le taux nominal sert uniquement à calculer les intérêts mensuels sur le capital emprunté. Le TAEG (Taux Annuel Effectif Global, régi par le Code de la consommation) agrège les intérêts, les frais de dossier, les frais de garantie (caution/hypothèque), les frais de courtage et l'assurance emprunteur obligatoire en un seul taux annuel comparable."
+  - question: "En quoi le TAEG européen diffère-t-il de l'APR américain ?"
+    answer: "Les deux méthodes résolvent exactement le même taux actuariel mensuel (`r_m`) égalisant le capital net perçu et la valeur actuelle des mensualités. L'APR américain utilise une méthode proportionnelle (`r_m × 12`), tandis que le TAEG français et européen utilise la méthode équivalente composée (`(1 + r_m)^12 - 1`)."
+  - question: "Comment le TAEG sert-il de plafond légal face au taux d'usure de la Banque de France ?"
+    answer: "En France, une banque n'a légalement pas le droit d'accorder un crédit dont le TAEG dépasse le taux d'usure publié trimestriellement par la Banque de France pour la catégorie et la durée du prêt concerné — frais de garantie et assurance emprunteur inclus."
+  - question: "Un crédit à 0 % avec frais de dossier a-t-il vraiment un TAEG nul ?"
+    answer: "Non. Emprunter 20 000 € sur 36 mois à 0,00 % nominal (555,56 €/mois) avec 1 000 € de frais de dossier retenus au départ ramène le capital net à 19 000 €, ce qui génère un TAEG réel de 3,411 % (APR nominal de 3,359 %)."
+  - question: "Pourquoi comparer deux offres de prêt selon la durée de détention prévue ?"
+    answer: "Sur 220 000 € sur 20 ans, une Offre A à 3,60 % avec 3 200 € de frais et 55 €/mois d'assurance (TAEG 4,331 %) coûte moins cher à terme qu'une Offre B à 3,95 % avec 1 000 € de frais et 35 €/mois d'assurance (TAEG 4,389 %) — mais seulement après le 54e mois (4,5 ans)."
+  - question: "Intégrer les frais de dossier et de garantie au prêt modifie-t-il le TAEG ?"
+    answer: "Intégrer 3 200 € de frais dans le capital emprunté sur 220 000 € à 3,60 % porte la mensualité de 1 342,25 € à 1 360,97 €, tout en conservant un TAEG quasi identique (4,322 % vs 4,331 %) car les frais financés génèrent eux-mêmes des intérêts."
+  - question: "Comment convertir un taux nominal annuel (APR) de 24 % en taux effectif annuel ?"
+    answer: "Un taux nominal de 24,000 % capitalisé mensuellement (`m = 12`) correspond à un taux effectif annuel de 26,824 %. En capitalisation journalière (`m = 365`, fréquente sur les cartes bancaires US), le taux effectif grimpe à 27,115 %."
+  - question: "Quels frais doivent obligatoirement figurer dans le calcul du TAEG en France ?"
+    answer: "L'article L314-1 du Code de la consommation inclut les intérêts, frais de dossier, frais de garantie (caution Crédit Logement, hypothèque ou PPD), honoraires de courtier, ouverture de compte imposée et assurance emprunteur exigée par le prêteur. Les frais de notaire d'acquisition du bien en sont exclus."
 ---
 
-Pour comparer objectivement deux propositions de prêt immobilier, de crédit automobile ou de prêt personnel, le seul **taux nominal débiteur** reste trompeur : une banque peut afficher un taux facial bas tout en facturant des frais de dossier, de courtage ou de garantie élevés. Les réglementations francophones imposent donc un indicateur harmonisé : le **Taux Annuel Effectif Global (TAEG)** en France et en Belgique, le **taux d'intérêt effectif** en Suisse et le **taux annuel en pourcentage** au Canada.
+Un taux nominal attractif affiché sur une simulation bancaire masque souvent l'essentiel du coût réel d'un emprunt : frais de dossier, caution bancaire ou hypothèque, honoraires de courtage et **assurance emprunteur mensuelle**. En France et dans l'Union européenne, le **TAEG (Taux Annuel Effectif Global)** constitue l'unique référence légale permettant à la fois de comparer objectivement deux offres sur la fiche **FISE** et de vérifier le respect du **taux d'usure** publié par la Banque de France.
 
-Ce calculateur combine capital emprunté, taux nominal, durée et frais initiaux obligatoires pour révéler le **taux effectif réel**, la **mensualité constante**, le **capital net perçu** et le **coût total du crédit**.
+Notre **Calculateur TAEG & APR 2026** utilise un algorithme actuariel par bissection bornée (fiable même à `0 %` nominal) pour afficher simultanément le **TAEG composé européen** et l'**APR nominal américain**, tracer la **courbe du TAEG réel en cas de revente anticipée**, arbitrer **Offre A vs Offre B** au mois près et convertir **Taux Nominal ↔ TAEG / APY**. Croisez vos résultats avec la [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret) et le [Calculateur de Rachat de Crédit Immobilier](/fr/calculatrices/calculateur-de-rachat-de-credit-immobilier).
 
-## Équations du TAEG : Mensualité, Actualisation et Norme Actuarielle
+## Formule Actuarielle du TAEG (Code de la Consommation) & APR
 
-Le calcul repose sur l'équivalence des flux actualisés : les frais payés au déblocage réduisent la somme nette reçue par l'emprunteur, alors que les échéances demeurent calculées sur le capital brut.
+À partir du capital net réellement mis à disposition `P_net`, de la mensualité globale `M` (échéance + assurance emprunteur obligatoire) et du capital restant dû `B_H` en cas de solde anticipé au mois `H`, notre moteur résout le taux actuariel mensuel exact `r_m` :
 
-**1. Mensualité constante hors assurance ($M$)** :
+$$
+P_{\text{net}} = \sum_{t=1}^{H} \frac{M}{(1 + r_m)^t} + \frac{B_H}{(1 + r_m)^H}, \qquad \text{TAEG} = (1 + r_m)^{12} - 1, \qquad \text{APR}_{\text{US}} = 12 r_m
+$$
 
-$$M = C \times \frac{r(1 + r)^n}{(1 + r)^n - 1}$$
+- **Méthode Équivalente (TAEG) vs Proportionnelle (APR) :** Même avec `0 €` de frais et sans assurance, un crédit à `3,60 %` nominal affiche un **TAEG de `3,660 %`** en raison de la capitalisation mensuelle (`(1 + 0,036/12)^12 - 1`). Comparez taux nominal et intérêts composés sur la [Calculatrice de Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet).
+- **Poids de l'Assurance Emprunteur :** Sur un prêt immobilier de 20 ans, une assurance à `55 €/mois` représente `13 200 €` cumulés et majore le TAEG d'environ `+0,52` point à elle seule — d'où l'intérêt majeur de la délégation d'assurance (Loi Lemoine).
 
-* **$C$** : capital nominal emprunté (`€`, `CHF` ou `$ CAD`).
-* **$r = t_{\text{nom}} / 12$** : taux mensuel proportionnel issu du taux nominal annuel $t_{\text{nom}}$.
-* **$n$** : nombre total de mensualités (années $\times 12$).
+## Exemple Chiffré 2026 : Prêt Immobilier `220 000 €` (`3,60 %` vs `3,95 %`)
 
-**2. Taux mensuel effectif ($i$)** :
+Comparons deux propositions immobilières de **`220 000 €`** sur **20 ans (`240` mois)** pour une durée de détention prévue de **7 ans** :
 
-Avec des frais initiaux obligatoires $F$, le montant net décaissé vaut $C_{\text{net}} = C - F$. Le taux périodique effectif $i$ vérifie :
+1. **Offre A (`3,60 %`, `3 200 €` dossier/garantie + `55 €/mois` assurance) :** La mensualité totale atteint **`1 342,25 €`**, le capital net perçu est **`216 800 €`**, les intérêts totalisent **`88 938,85 €`** et les frais + assurances s'élèvent à **`16 400 €`** (coût total **`105 338,85 €`**). Le **TAEG réglementaire s'établit à `4,331 %`** (APR nominal `4,248 %`, `+65` points de base au-dessus du taux nominal).
+2. **Offre B (`3,95 %`, `1 000 €` frais réduits + `35 €/mois` assurance déléguée) :** La mensualité ressort à **`1 362,37 €`**, le **TAEG atteint `4,389 %`** et le coût total grimpe à **`107 968 €`**.
+3. **Seuil de Rentabilité (Point Mort) :** L'Offre A absorbe ses `2 200 €` de frais initiaux supplémentaires au **54e mois** (`4,5` ans). Si vous conservez le bien 7 ans ou plus, l'Offre A l'emporte ; si vous revendez sous 4 ans, l'Offre B limite votre coût réel.
+4. **Piège du Crédit `0 %` avec Frais (`20 000 €` / 36 mois + `1 000 €` dossier) :** Mensualité **`555,56 €`**, mais **TAEG réel de `3,411 %`** (`3,359 %` APR).
 
-$$C - F = \sum_{k=1}^{n} \frac{M}{(1 + i)^k} = M \times \frac{1 - (1 + i)^{-n}}{i}$$
+## Benchmarks Comparatifs TAEG, TAE, PAngV & APR
 
-Lorsqu'une assurance emprunteur obligatoire $A$ est prélevée chaque mois, elle s'ajoute à $M$ dans le numérateur. Cette équation n'ayant pas de résolution algébrique directe pour $n > 4$, le calculateur trouve $i$ par itération de Newton-Raphson.
+| Scénario de Crédit | Taux Nominal / Durée | Frais Init. / Mens. | Mensualité | APR Nominal | TAEG / TAE / PAngV | Taux Réel Horizon |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **FR Immobilier (`220k €`)** | 3,60 % / 20 ans | `3 200 €` / `55 €` | `1 342,25 €` | 4,248 % | **4,331 % (TAEG)** | 4,298 % (7a TAEG) |
+| **Crédit 0 % (`20k €`)** | 0,00 % / 36 mois | `1 000 €` / `0 €` | `555,56 €` | 3,359 % | **3,411 % (TAEG)** | 3,411 % (3a TAEG) |
+| **ES Hipoteca (`200k €`)** | 3,50 % / 20 ans | `4 000 €` / `35 €` | `1 194,92 €` | 4,070 % | **4,146 % (TAE)** | 4,194 % (7a TAE) |
+| **DE Darlehen (`100k €`)** | 5,00 % / 10 ans | `2 500 €` / `0 €` | `1 060,66 €` | 5,552 % | **5,696 % (PAngV)** | 5,869 % (5a PAngV) |
+| **US Mortgage (`$300k`)** | 6,25 % / 30 ans | `$6,500` / `$0` | `$1,847.15` | **6,459 %** | 6,653 % | 6,655 % (7a APR) |
 
-**3. Annualisation selon la zone géographique** :
+## Conseils Pratiques & Avertissement
 
-$$\text{Taux proportionnel} = 12 \times i \qquad \text{et} \qquad \text{TAEG}_{\text{actuariel}} = (1 + i)^{12} - 1$$
+- **Optimisez votre TAEG grâce à la Loi Lemoine :** En substituant une assurance emprunteur groupe (`55 €/mois`) par une délégation externe (`35 €/mois`), vous abaissez instantanément votre TAEG sans changer de banque ni payer de frais de dossier.
+- **Surveillez les Crédits Renouvelables :** Un taux nominal de `24,000 %` capitalisé mensuellement produit **`26,824 %`** de taux effectif (`27,115 %` en journalier) — simulez un plan de désendettement avec le [Calculateur de Remboursement de Cartes de Crédit](/fr/calculatrices/remboursement-cartes-de-credit) ou le [Calculateur de Consolidation de Dettes](/fr/calculatrices/calculateur-de-consolidation-de-dettes).
+- **Avertissement :** Ces calculs appliquent les équations actuarielles officielles (Directive Crédit UE / CFPB Reg Z) à titre indicatif et ne remplacent pas la Fiche d'Information Standardisée Européenne (FISE) de votre banque.
 
-L'outil affiche le taux proportionnel ($12 \times i$, usage courant en Amérique du Nord), tandis que la directive européenne 2014/17/UE (France, Belgique) et la LCC suisse retiennent la formule actuarielle composée $(1 + i)^{12} - 1$.
+## Foire Aux Questions
 
-## Exemples Chiffrés Pas à Pas : Immobilier et Consommation
+### Quelle est la différence entre le taux nominal débiteur et le TAEG ?
+Le taux nominal sert uniquement à calculer les intérêts mensuels sur le capital emprunté. Le TAEG (Taux Annuel Effectif Global, régi par le Code de la consommation) agrège les intérêts, les frais de dossier, les frais de garantie (caution/hypothèque), les frais de courtage et l'assurance emprunteur obligatoire en un seul taux annuel comparable.
 
-### Cas n° 1 : Prêt immobilier de 200 000 € sur 20 ans
+### En quoi le TAEG européen diffère-t-il de l'APR américain ?
+Les deux méthodes résolvent exactement le même taux actuariel mensuel (`r_m`) égalisant le capital net perçu et la valeur actuelle des mensualités. L'APR américain utilise une méthode proportionnelle (`r_m × 12`), tandis que le TAEG français et européen utilise la méthode équivalente composée (`(1 + r_m)^12 - 1`).
 
-Un ménage emprunte **$200\,000\text{ €}$** sur **$20\text{ ans}$** ($n = 240$) à **$3{,}60\,\%$** nominal ($r = 0{,}30\,\%$ par mois), avec **$4\,500\text{ €}$** de frais initiaux ($1\,200\text{ €}$ de dossier, $2\,300\text{ €}$ de caution bancaire et $1\,000\text{ €}$ de courtage).
+### Comment le TAEG sert-il de plafond légal face au taux d'usure de la Banque de France ?
+En France, une banque n'a légalement pas le droit d'accorder un crédit dont le TAEG dépasse le taux d'usure publié trimestriellement par la Banque de France pour la catégorie et la durée du prêt concerné — frais de garantie et assurance emprunteur inclus.
 
-1. **Mensualité constante** : $M = 200\,000 \times \frac{0{,}003 \times (1{,}003)^{240}}{(1{,}003)^{240} - 1} = \mathbf{1\,170{,}22\text{ €}}$.
-2. **Capital net perçu** : $C_{\text{net}} = 200\,000 - 4\,500 = \mathbf{195\,500\text{ €}}$.
-3. **Taux mensuel effectif** : La résolution de $195\,500 = 1\,170{,}22 \times \frac{1 - (1+i)^{-240}}{i}$ donne **$i = 0{,}32159\,\%$**.
-4. **Taux annuels et coût global** : Le taux proportionnel atteint **$3{,}86\,\%$** ($+0{,}26$ point) et le **TAEG actuariel** ressort à **$(1{,}0032159)^{12} - 1 = 3{,}93\,\%$**. Les intérêts cumulés s'élèvent à $80\,853{,}50\text{ €}$, soit **$85\,353{,}50\text{ €}$** de coût total avec les frais.
+### Un crédit à 0 % avec frais de dossier a-t-il vraiment un TAEG nul ?
+Non. Emprunter 20 000 € sur 36 mois à 0,00 % nominal (555,56 €/mois) avec 1 000 € de frais de dossier retenus au départ ramène le capital net à 19 000 €, ce qui génère un TAEG réel de 3,411 % (APR nominal de 3,359 %).
 
-### Cas n° 2 : Crédit personnel de 15 000 € sur 4 ans
+### Pourquoi comparer deux offres de prêt selon la durée de détention prévue ?
+Sur 220 000 € sur 20 ans, une Offre A à 3,60 % avec 3 200 € de frais et 55 €/mois d'assurance (TAEG 4,331 %) coûte moins cher à terme qu'une Offre B à 3,95 % avec 1 000 € de frais et 35 €/mois d'assurance (TAEG 4,389 %) — mais seulement après le 54e mois (4,5 ans).
 
-Pour **$15\,000\text{ €}$** empruntés à **$5{,}40\,\%$** sur **$48\text{ mois}$** avec **$600\text{ €}$** de frais de dossier ($4\,\%$) :
+### Intégrer les frais de dossier et de garantie au prêt modifie-t-il le TAEG ?
+Intégrer 3 200 € de frais dans le capital emprunté sur 220 000 € à 3,60 % porte la mensualité de 1 342,25 € à 1 360,97 €, tout en conservant un TAEG quasi identique (4,322 % vs 4,331 %) car les frais financés génèrent eux-mêmes des intérêts.
 
-* **Mensualité** : **$348{,}16\text{ €}$** pour **$14\,400\text{ €}$** nets perçus.
-* **Taux effectif** : $i = 0{,}62485\,\%$ mensuel, soit **$7{,}50\,\%$** proportionnel ($+2{,}10$ points) et **$7{,}76\,\%$** en TAEG actuariel, pour un coût total de **$2\,311{,}87\text{ €}$** ($1\,711{,}87\text{ €}$ d'intérêts plus $600\text{ €}$ de frais).
+### Comment convertir un taux nominal annuel (APR) de 24 % en taux effectif annuel ?
+Un taux nominal de 24,000 % capitalisé mensuellement (`m = 12`) correspond à un taux effectif annuel de 26,824 %. En capitalisation journalière (`m = 365`, fréquente sur les cartes bancaires US), le taux effectif grimpe à 27,115 %.
 
-## Impact de la Durée sur le TAEG à Frais Initiaux Identiques
+### Quels frais doivent obligatoirement figurer dans le calcul du TAEG en France ?
+L'article L314-1 du Code de la consommation inclut les intérêts, frais de dossier, frais de garantie (caution Crédit Logement, hypothèque ou PPD), honoraires de courtier, ouverture de compte imposée et assurance emprunteur exigée par le prêteur. Les frais de notaire d'acquisition du bien en sont exclus.
 
-Simulation pour **$100\,000\text{ €}$** à **$4{,}00\,\%$** nominal ($4{,}07\,\%$ actuariel sans frais) grevés de **$3\,000\text{ €}$** de frais initiaux :
+## Calculateurs de Crédits, Taux et Immobilier Associés
 
-| Durée | Mensualités | Mensualité | Taux proportionnel ($12i$) | TAEG actuariel | Coût total |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **3 ans** | 36 | 2 952,40 € | 6,03 % | 6,20 % | 9 286,35 € |
-| **5 ans** | 60 | 1 841,65 € | 5,25 % | 5,38 % | 13 499,13 € |
-| **10 ans** | 120 | 1 012,45 € | 4,65 % | 4,75 % | 24 494,17 € |
-| **15 ans** | 180 | 739,69 € | 4,45 % | 4,54 % | 36 143,83 € |
-| **20 ans** | 240 | 605,98 € | 4,35 % | 4,44 % | 48 435,28 € |
-| **25 ans** | 300 | 527,84 € | 4,29 % | 4,38 % | 61 351,05 € |
+Comparez vos financements, tableaux d'amortissement et taux effectifs grâce à nos outils complémentaires :
 
-Des frais fixes pèsent d'autant plus sur le TAEG que la durée est brève ($+2{,}13$ points sur 3 ans contre $+0{,}30$ point sur 25 ans), alors qu'allonger le prêt réduit le TAEG mais multiplie par six la facture en euros.
-
-## Repères Pratiques et Pièges Courants de Comparaison
-
-* **Anticiper le paradoxe du remboursement anticipé** : Le TAEG suppose le maintien du prêt jusqu'à son terme. En cas de revente après 3 ans sur $200\,000\text{ €}$ (20 ans), une offre à $3{,}40\,\%$ avec $5\,000\text{ €}$ de frais coûte **$24\,325\text{ €}$** cumulés contre **$20\,485\text{ €}$** à $3{,}60\,\%$ sans frais.
-* **Distinguer TAEG et TAEA** : En France, la loi Lemoine permet de substituer l'assurance emprunteur à tout moment ; comparez séparément le TAEG hors assurance et le **Taux Annuel Effectif d'Assurance (TAEA)**.
-* **Respecter la convention canadienne** : Les hypothèques canadiennes à taux fixe se capitalisent semestriellement par la loi, abaissant légèrement le taux mensuel équivalent sous $t_{\text{nom}} / 12$.
-* **Comparer à durée strictement égale** : Ne jugez jamais deux TAEG sur des maturités différentes, car un amortissement plus long dilue artificiellement les frais tout en alourdissant le coût total.
+- **Taux et Calculs Financiers :** [Calculatrice de Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet), [Calculatrice d'Intérêts](/fr/calculatrices/calculatrice-interets), [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes), [Calculateur d'Intérêt Simple](/fr/calculatrices/calculateur-d-interet-simple) et [Calculatrice Financière](/fr/calculatrices/calculatrice-financiere).
+- **Crédits Conso, Auto et Pro :** [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret), [Calculateur de Prêt Personnel](/fr/calculatrices/calculateur-pret-personnel), [Calculatrice de Prêt Auto](/fr/calculatrices/calculatrice-pret-auto), [Calculatrice de Prêt Auto d'Occasion](/fr/calculatrices/calculatrice-de-pret-auto-d-occasion), [Calculateur de Prêt Professionnel](/fr/calculatrices/calculateur-pret-professionnel), [Calculatrice de Prêt Étudiant](/fr/calculatrices/calculatrice-pret-etudiant), [Calculatrice de Paiement](/fr/calculatrices/calculatrice-de-paiement), [Calculatrice de Location](/fr/calculatrices/calculatrice-de-location), [Calculateur de Consolidation de Dettes](/fr/calculatrices/calculateur-de-consolidation-de-dettes) et [Calculateur de Remboursement de Cartes de Crédit](/fr/calculatrices/remboursement-cartes-de-credit).
+- **Immobilier et Amortissement :** [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire), [Calculatrice Hypothécaire 30 Ans](/fr/calculatrices/calculatrice-hypothecaire-30-ans), [Calculatrice Hypothécaire 15 Ans](/fr/calculatrices/calculatrice-hypothecaire-15-ans), [Calculateur de Rachat de Crédit Immobilier](/fr/calculatrices/calculateur-de-rachat-de-credit-immobilier), [Calculateur d'Amortissement Hypothécaire](/fr/calculatrices/calculateur-amortissement-hypothecaire), [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement) et [Calculateur HELOC](/fr/calculatrices/calculateur-heloc).

@@ -1,91 +1,98 @@
 ---
-title: "Calculadora APR (Tasa Anual Equivalente)"
-metaTitle: "Calculadora APR | Conoce el Costo Financiero Total Real"
-description: "Calcula la Tasa de Porcentaje Anual (APR) real de préstamos hipotecarios, vehiculares y personales considerando comisiones de apertura, seguros y costos de cierre."
-metaDescription: "Calcula la Tasa Anual Equivalente (APR) real de cualquier crédito. Compara la tasa de interés nominal contra comisiones y cargos de apertura."
-metaKeywords: "calculadora apr, tasa anual equivalente, calcular tae, costo financiero total, comparar tasas prestamos, apr vs tasa de interes nominal"
+title: "Calculadora TAE y APR"
+description: "Calcula la Tasa Anual Equivalente (TAE oficial / CAT) y el APR estadounidense incluyendo comisiones de apertura, seguros vinculados, gastos financiados y comparativa Oferta A vs. B."
+metaTitle: "Calculadora TAE y APR 2026 — Coste Real Préstamo"
+metaDescription: "Calculadora TAE y APR 2026: calcula la Tasa Anual Equivalente (TAE/CAT) y APR real con comisiones, seguros mensuales, cancelación anticipada, Oferta A vs. B y CSV."
 faqs:
-  - question: "¿En qué se diferencia el Tipo de Interés Nominal (TIN) del APR o la TAE?"
-    answer: "El Tipo de Interés Nominal (TIN) refleja únicamente el porcentaje que la entidad financiera cobra como remuneración por el capital prestado, sin considerar la frecuencia de capitalización ni los gastos asociados. El APR (Annual Percentage Rate) y la TAE (Tasa Anual Equivalente) integran dentro de un solo indicador anualizado tanto los intereses nominales como las comisiones de apertura, gastos de estudio y costos obligatorios de formalización."
-  - question: "¿Cuál es la diferencia matemática entre el APR estadounidense y la TAE europea?"
-    answer: "Ambos indicadores parten de hallar la tasa interna de retorno periódica (por ejemplo, mensual) que iguala el capital neto recibido con el valor presente de las cuotas. Sin embargo, el APR multiplica esa tasa efectiva mensual por 12 (anualización simple o proporcional), mientras que la TAE europea y el CAT mexicano elevan (1 más la tasa mensual) a la potencia 12 y restan 1, incorporando el efecto del interés compuesto mes a mes."
-  - question: "¿Por qué un préstamo a corto plazo con comisión de apertura tiene un APR mucho más alto que uno a largo plazo?"
-    answer: "Porque los gastos fijos iniciales (como una comisión de apertura del 2 %) se reparten únicamente durante la vida del crédito. En un préstamo personal a 12 o 24 meses, ese cargo inicial se amortiza en muy poco tiempo, elevando drásticamente la tasa efectiva anualizada; en una hipoteca a 25 o 30 años, el mismo porcentaje inicial se diluye a lo largo de cientos de cuotas mensuales."
-  - question: "¿Conviene pagar puntos de descuento o comisiones iniciales para reducir la tasa de interés nominal?"
-    answer: "Solo resulta rentable si mantienes el préstamo durante un tiempo superior al punto de equilibrio financiero (break-even point). Si pagas una comisión inicial elevada a cambio de rebajar el TIN en 0,25 puntos porcentuales, pero cancelas, vendes el inmueble o refinancias el crédito a los tres años, no habrás acumulado suficiente ahorro en cuotas mensuales para compensar el desembolso inicial, y tu APR efectivo real habrá sido mucho mayor."
-  - question: "¿Puede el APR ser igual a la tasa de interés nominal?"
-    answer: "Sí. En el estándar estadounidense (APR simple), cuando un préstamo no cobra absolutamente ninguna comisión de apertura, gasto de originación, seguro obligatorio vinculado ni cargo administrativo de cierre, la tasa efectiva mensual coincide exactamente con la tasa nominal mensual y el APR es idéntico al TIN. En el estándar TAE, incluso sin comisiones, la TAE será ligeramente superior al TIN debido a la capitalización mensual."
+  - question: "¿En qué se diferencia el Tipo de Interés Nominal (TIN) de la TAE oficial?"
+    answer: "El TIN refleja solo el interés puro aplicado al capital prestado sin comisiones ni frecuencia de capitalización. La TAE (Tasa Anual Equivalente, regulada por el Banco de España y la Directiva Europea) integra la capitalización mensual, la comisión de apertura, los gastos obligatorios y los seguros vinculados en una única tasa anual comparable."
+  - question: "¿Cuál es la diferencia exacta entre la TAE europea (o CAT) y el APR estadounidense?"
+    answer: "Ambos parten de la misma tasa interna mensual (`r_m`) que iguala el capital neto recibido con el valor actual de las cuotas. El APR estadounidense multiplica `r_m × 12` (anualización simple), mientras que la TAE europea y el CAT mexicano componen mensualmente mediante `(1 + r_m)^12 - 1`."
+  - question: "¿Por qué una hipoteca al 3,85 % TIN sin comisiones puede ser más barata que una al 3,50 % con seguro vinculado?"
+    answer: "En una hipoteca de 200 000 € a 20 años, el 3,50 % TIN con 4 000 € de apertura/gastos y 35 €/mes de seguro vinculado eleva la TAE al 4,146 % (coste total 90 780,66 €). Otra oferta al 3,85 % TIN sin comisiones ni seguro tiene una TAE del 3,919 % y un coste total de 87 091 € — ahorrando 3 690 €."
+  - question: "¿Puede un préstamo promocional al 0 % TIN tener una TAE elevada?"
+    answer: "Sí. Si financias 20 000 € a 36 meses al 0,00 % TIN (555,56 €/mes) pero pagas una comisión de apertura de 1 000 €, solo recibes 19 000 € netos — lo que genera una TAE oficial del 3,411 % (APR nominal del 3,359 %)."
+  - question: "¿Cómo afecta cancelar o subrogar el préstamo antes de tiempo a mi TAE real?"
+    answer: "Cancelar o subrogar antes del vencimiento concentra las comisiones iniciales en menos años. En una hipoteca de 200 000 € al 3,50 % con 4 000 € de gastos iniciales y 35 €/mes de seguro, la TAE a 20 años es del 4,146 %, pero si cancelas a los 7 años sube al 4,194 %."
+  - question: "¿Cambia la TAE si financio las comisiones dentro del capital del préstamo?"
+    answer: "Financiar los 4 000 € iniciales dentro del principal aumenta la cuota mensual de 1 194,92 € a 1 218,12 €, mientras la TAE compuesta se mantiene prácticamente idéntica (4,135 % frente a 4,146 %) porque pagas intereses sobre la comisión financiada."
+  - question: "¿Cómo pasar del TIN de una tarjeta revolving (24 % APR) a su TAE real?"
+    answer: "Con capitalización mensual (`m = 12`), un 24,000 % nominal equivale a una TAE del 26,824 %. Si la entidad liquida intereses diariamente (`m = 365`), la tasa efectiva anual sube al 27,115 %."
+  - question: "¿Qué gastos incluye y excluye la TAE oficial según la Ley 5/2019?"
+    answer: "La TAE hipotecaria incluye intereses nominales, comisiones de apertura/estudio, seguros obligatorios de daños o vida exigidos para bonificar el tipo, gastos de mantenimiento de cuenta vinculada y tasación. Excluye gastos notariales o registrales asumidos por la entidad e impuestos de compraventa."
 ---
 
-Al evaluar ofertas de préstamos hipotecarios, créditos automotrices o financiación personal, fijarse únicamente en el **Tipo de Interés Nominal (TIN)** conduce con frecuencia a decisiones financieras subóptimas. Una entidad bancaria puede publicitar un tipo nominal aparentemente bajo, pero exigir comisiones de apertura, gastos de originación, costos de tasación o seguros vinculados que encarecen de forma sustancial el financiamiento.
+Al comparar hipotecas, préstamos personales o financiación de vehículos, guiarse solo por el **Tipo de Interés Nominal (TIN)** es una trampa frecuente: una comisión de apertura o un seguro mensual vinculado pueden encarecer un préstamo aparentemente barato en varios miles de euros. La **Tasa Anual Equivalente (TAE)** —regulada por el Banco de España y equivalente al **CAT** mexicano y al **TAEG** europeo— unifica intereses, periodicidad de pagos y todos los gastos obligatorios en un único porcentaje comparable.
 
-La **Tasa de Porcentaje Anual (APR)** —y su homóloga compuesta en España y Latinoamérica, la **Tasa Anual Equivalente (TAE)** o **Costo Anual Total (CAT)**— sintetiza el interés nominal y todos los cargos obligatorios de formalización en una única tasa porcentual anualizada, permitiendo comparar préstamos heterogéneos bajo una misma base matemática.
+Nuestra **Calculadora TAE y APR 2026** emplea un motor numérico exacto por bisección acotada (sin errores `NaN` incluso al `0 %` TIN) que muestra simultáneamente la **TAE oficial compuesta** y el **APR nominal estadounidense**, dibuja la **curva de TAE real ante cancelación anticipada**, enfrenta la **Oferta A frente a la Oferta B** y convierte **TIN ↔ TAE / APY**. Contrasta tus cuotas con nuestra [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos) y la [Calculadora de Refinanciamiento Hipotecario](/es/calculadoras/calculadora-de-refinanciamiento-hipotecario).
 
-## Fórmulas Financieras para el Cálculo del APR y la TAE
+## Fórmula Oficial de la TAE (Banco de España / UE) y APR
 
-El cálculo riguroso de la tasa anual real de un préstamo amortizable mediante cuotas periódicas constantes (sistema de amortización francés) se desarrolla en cuatro etapas secuenciales.
+Dado el capital neto efectivamente recibido `P_neto`, el desembolso mensual total `M` (cuota francesa más seguros o comisiones mensuales obligatorias) y el saldo pendiente `B_H` en caso de cancelación en el mes `H`, el motor resuelve la tasa efectiva mensual exacta `r_m`:
 
-### 1. Cuota Periódica Contractual ($C$) y Capital Neto Recibido ($P_{\text{neto}}$)
+$$
+P_{\text{neto}} = \sum_{t=1}^{H} \frac{M}{(1 + r_m)^t} + \frac{B_H}{(1 + r_m)^H}, \qquad \text{TAE} = (1 + r_m)^{12} - 1, \qquad \text{APR}_{\text{EE. UU.}} = 12 r_m
+$$
 
-Primero se determina el pago periódico ($C$, habitualmente mensual, con $m = 12$ pagos al año) sobre el capital nominal solicitado ($P$) aplicando la tasa nominal por período ($i_{\text{nom}} = \frac{\text{TIN}}{m}$) durante $n$ pagos totales:
+- **Capital Neto (`P_neto`):** Si abonas o te descuentan la comisión al inicio, `P_neto = Importe - GastosIniciales`. Si financias los gastos dentro del préstamo, recibes `Importe` íntegro pero pagas cuotas sobre `Importe + GastosIniciales`.
+- **Por Qué la TAE Siempre Supera al TIN Incluso Sin Comisiones:** Incluso con `0 €` de gastos, un préstamo al `3,85 %` TIN con pagos mensuales arroja una **TAE del `3,919 %`** por el efecto de la capitalización mensual (`(1 + 0,0385/12)^12 - 1`). Analiza tipos nominales puros en nuestra [Calculadora de Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes).
+- **Impacto de Seguros Vinculados:** Añadir `35 €/mes` de seguro obligatorio suma `8 400 €` en 20 años y dispara la TAE en casi medio punto porcentual.
 
-$$C = P \cdot \frac{i_{\text{nom}} (1 + i_{\text{nom}})^n}{(1 + i_{\text{nom}})^n - 1}$$
+## Ejemplo Práctico 2026: Hipoteca `200 000 €` (`3,50 %` + Gastos vs. `3,85 %` Sin Gastos)
 
-A continuación, se descuentan del principal nominal ($P$) todos los gastos iniciales obligatorios de apertura, estudio, originación y cierre ($G_0$) retenidos o abonados al formalizar el préstamo para hallar el capital neto efectivamente recibido:
+Compara dos ofertas vinculantes (FEIN) a **20 años (`240` meses)** por **`200 000 €`** con un horizonte previsto de **7 años**:
 
-$$P_{\text{neto}} = P - G_0$$
+1. **Oferta A (`3,50 %` TIN, `4 000 €` apertura/gastos + `35 €/mes` seguro):** La cuota total asciende a **`1 194,92 €/mes`**, el capital neto disponible es **`196 000 €`**, los intereses suman **`78 380,66 €`** y los gastos/seguros alcanzan **`12 400 €`** (coste total **`90 780,66 €`**). La **TAE oficial es del `4,146 %`** (APR nominal `4,070 %`, `+57` puntos básicos sobre el TIN). Si cancelas al año 7, tu TAE real sube al **`4,194 %`**.
+2. **Oferta B (`3,85 %` TIN, `0 €` comisiones, `0 €/mes` seguro):** La cuota es prácticamente igual (**`1 196,21 €/mes`**), pero la **TAE oficial baja al `3,919 %`** (APR `3,850 %`) y el coste total cae a **`87 091 €`**.
+3. **Conclusión del Comparador:** Aunque la Oferta B anuncia un TIN `0,35 %` más alto, **la Oferta B vence en todos los horizontes** y ahorra **`3 690 €`** en el coste total del préstamo!
+4. **Trampa del `0 %` TIN con Comisión (`20 000 €` a 36 meses + `1 000 €` apertura):** Cuota de **`555,56 €/mes`**, pero con una **TAE real del `3,411 %`** (`3,359 %` APR).
 
-### 2. Ecuación de Equivalencia Financiera y Anualización (APR vs. TAE)
+## Comparativa Internacional de TAE, TAEG, PAngV y APR
 
-Se calcula la tasa interna de retorno periódica ($i_{\text{ef}}$) que iguala el capital neto disponible ($P_{\text{neto}}$) con el valor actual de las $n$ cuotas periódicas ($C$):
+| Escenario de Préstamo | TIN / Plazo | Gastos Init. / Mens. | Cuota Mensual | APR Nominal | TAE / TAEG / PAngV | Tasa Real Horizonte |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **ES Hipoteca (`200k €`)** | 3,50 % / 20 años | `4 000 €` / `35 €` | `1 194,92 €` | 4,070 % | **4,146 % (TAE)** | 4,194 % (7a TAE) |
+| **Préstamo 0 % (`20k €`)** | 0,00 % / 36 meses | `1 000 €` / `0 €` | `555,56 €` | 3,359 % | **3,411 % (TAE)** | 3,411 % (3a TAE) |
+| **FR Crédit (`220k €`)** | 3,60 % / 20 años | `3 200 €` / `55 €` | `1 342,25 €` | 4,248 % | **4,331 % (TAEG)** | 4,298 % (7a TAEG) |
+| **DE Darlehen (`100k €`)** | 5,00 % / 10 años | `2 500 €` / `0 €` | `1 060,66 €` | 5,552 % | **5,696 % (PAngV)** | 5,869 % (5a PAngV) |
+| **EE. UU. Hipoteca (`$300k`)** | 6,25 % / 30 años | `$6,500` / `$0` | `$1,847.15` | **6,459 %** | 6,653 % | 6,655 % (7a APR) |
 
-$$P_{\text{neto}} = \sum_{t=1}^{n} \frac{C}{(1 + i_{\text{ef}})^t} = C \cdot \frac{1 - (1 + i_{\text{ef}})^{-n}}{i_{\text{ef}}}$$
+## Claves Prácticas y Aviso Informativo
 
-Dado que $i_{\text{ef}}$ no puede despejarse algebraicamente de forma directa para $n > 4$, se resuelve por iteración numérica (método de Newton-Raphson) y se anualiza según la normativa aplicable:
+- **Revisa Bonificaciones con Seguros Bancarios:** Antes de aceptar un descuento de `0,30 %` en el TIN a cambio de seguros de vida/hogar más caros con el banco, introduce la prima mensual real en la calculadora para comprobar si la **TAE** sube o baja.
+- **Controla Tarjetas Revolving:** Un `24,000 %` nominal anual en tarjetas revolving equivale a **`26,824 %` TAE** mensual (`27,115 %` con capitalización diaria); planifica su liquidación en nuestra [Calculadora de Pago de Tarjetas de Crédito](/es/calculadoras/pago-tarjetas-de-credito) o [Calculadora de Consolidación de Deuda](/es/calculadoras/calculadora-de-consolidacion-de-deuda).
+- **Aviso:** Los cálculos siguen la normativa estándar europea (TAE/TAEG/PAngV) y CFPB Regulation Z con fines educativos y no sustituyen la Ficha Europea de Información Normalizada (FEIN).
 
-$$\text{APR (Estándar EE. UU.)} = i_{\text{ef}} \times m, \qquad \text{TAE (Estándar Europeo / CAT)} = (1 + i_{\text{ef}})^m - 1$$
+## Preguntas Frecuentes
 
-Donde:
-* $P$: importe nominal del préstamo solicitado.
-* $G_0$: suma de comisiones de apertura, costos de cierre y cargos obligatorios iniciales.
-* $n$: número total de cuotas durante la vida del crédito ($n = \text{años} \times m$).
-* $m$: frecuencia de pagos por año ($m = 12$ para cuotas mensuales).
+### ¿En qué se diferencia el Tipo de Interés Nominal (TIN) de la TAE oficial?
+El TIN refleja solo el interés puro aplicado al capital prestado sin comisiones ni frecuencia de capitalización. La TAE (Tasa Anual Equivalente, regulada por el Banco de España y la Directiva Europea) integra la capitalización mensual, la comisión de apertura, los gastos obligatorios y los seguros vinculados en una única tasa anual comparable.
 
-## Ejemplo Práctico Paso a Paso: Hipoteca de 200 000 € con Comisiones
+### ¿Cuál es la diferencia exacta entre la TAE europea (o CAT) y el APR estadounidense?
+Ambos parten de la misma tasa interna mensual (`r_m`) que iguala el capital neto recibido con el valor actual de las cuotas. El APR estadounidense multiplica `r_m × 12` (anualización simple), mientras que la TAE europea y el CAT mexicano componen mensualmente mediante `(1 + r_m)^12 - 1`.
 
-Un comprador solicita un préstamo hipotecario con las siguientes condiciones:
-* **Importe nominal ($P$)**: $200\,000\text{ €}$
-* **Tipo de Interés Nominal ($\text{TIN}$)**: $4,50\,\%$ anual ($i_{\text{nom}} = 0,045 / 12 = 0,00375$)
-* **Plazo de amortización**: $20\text{ años}$ ($n = 240\text{ cuotas mensuales}$, $m = 12$)
-* **Comisión de apertura y gastos de formalización ($G_0$)**: $4\,000\text{ €}$ ($2,00\,\%$ del capital)
+### ¿Por qué una hipoteca al 3,85 % TIN sin comisiones puede ser más barata que una al 3,50 % con seguro vinculado?
+En una hipoteca de 200 000 € a 20 años, el 3,50 % TIN con 4 000 € de apertura/gastos y 35 €/mes de seguro vinculado eleva la TAE al 4,146 % (coste total 90 780,66 €). Otra oferta al 3,85 % TIN sin comisiones ni seguro tiene una TAE del 3,919 % y un coste total de 87 091 € — ahorrando 3 690 €.
 
-1. **Calcular la cuota mensual constante ($C$)**:
-   Con $(1 + 0,00375)^{240} = 2,455466$, sustituimos en la fórmula de amortización francesa:
-   $$C = 200\,000 \times \frac{0,00375 \times 2,455466}{2,455466 - 1} = 1\,265,30\text{ € al mes}$$
-2. **Determinar el capital neto recibido ($P_{\text{neto}}$)**:
-   $$P_{\text{neto}} = 200\,000\text{ €} - 4\,000\text{ €} = 196\,000\text{ €}$$
-3. **Hallar la tasa efectiva mensual ($i_{\text{ef}}$)**:
-   Igualando $196\,000\text{ €}$ al valor actual de $240\text{ pagos}$ de $1\,265,30\text{ €}$, la resolución numérica arroja $i_{\text{ef}} = 0,0039534$ ($0,39534\,\%\text{ mensual}$).
-4. **Obtener el APR y la TAE anualizados**:
-   * **APR anual**: $\text{APR} = 0,0039534 \times 12 = 0,04744 \approx \mathbf{4,74\,\%}$ ($24$ puntos básicos por encima del TIN).
-   * **TAE compuesta**: $\text{TAE} = (1 + 0,0039534)^{12} - 1 = 0,04848 \approx \mathbf{4,85\,\%}$.
-   * **Desembolso total**: $(240 \times 1\,265,30\text{ €}) + 4\,000\text{ €} = \mathbf{307\,672\text{ €}}$ ($103\,672\text{ €}$ en intereses más $4\,000\text{ €}$ en cargos iniciales).
+### ¿Puede un préstamo promocional al 0 % TIN tener una TAE elevada?
+Sí. Si financias 20 000 € a 36 meses al 0,00 % TIN (555,56 €/mes) pero pagas una comisión de apertura de 1 000 €, solo recibes 19 000 € netos — lo que genera una TAE oficial del 3,411 % (APR nominal del 3,359 %).
 
-## Tabla Comparativa: Impacto de las Comisiones y el Plazo en un Crédito de 100 000 €
+### ¿Cómo afecta cancelar o subrogar el préstamo antes de tiempo a mi TAE real?
+Cancelar o subrogar antes del vencimiento concentra las comisiones iniciales en menos años. En una hipoteca de 200 000 € al 3,50 % con 4 000 € de gastos iniciales y 35 €/mes de seguro, la TAE a 20 años es del 4,146 %, pero si cancelas a los 7 años sube al 4,194 %.
 
-La siguiente tabla muestra cómo una misma comisión inicial altera drásticamente el APR y la TAE según el plazo del préstamo, y cómo comparar ofertas con distinto TIN:
+### ¿Cambia la TAE si financio las comisiones dentro del capital del préstamo?
+Financiar los 4 000 € iniciales dentro del principal aumenta la cuota mensual de 1 194,92 € a 1 218,12 €, mientras la TAE compuesta se mantiene prácticamente idéntica (4,135 % frente a 4,146 %) porque pagas intereses sobre la comisión financiada.
 
-| Escenario ($P = 100\,000\text{ €}$) | Plazo | TIN Anual | Gastos ($G_0$) | Cuota Mensual | APR Real | TAE Compuesta | Costo Financiero Total |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Oferta A (Hipoteca con comisión)** | $15\text{ años}$ | $5,00\,\%$ | $3\,000\text{ €}$ | $790,79\text{ €}$ | **$5,46\,\%$** | **$5,60\,\%$** | $45\,342,85\text{ €}$ |
-| **Oferta B (Hipoteca sin comisión)** | $15\text{ años}$ | $5,30\,\%$ | $0\text{ €}$ | $806,57\text{ €}$ | **$5,30\,\%$** | **$5,43\,\%$** | $45\,182,78\text{ €}$ |
-| **Oferta C (Préstamo a 5 años)** | $5\text{ años}$ | $5,00\,\%$ | $3\,000\text{ €}$ | $1\,887,12\text{ €}$ | **$6,27\,\%$** | **$6,45\,\%$** | $16\,227,40\text{ €}$ |
-| **Oferta D (Crédito a 2 años)** | $2\text{ años}$ | $5,00\,\%$ | $3\,000\text{ €}$ | $4\,387,14\text{ €}$ | **$8,14\,\%$** | **$8,45\,\%$** | $8\,291,34\text{ €}$ |
+### ¿Cómo pasar del TIN de una tarjeta revolving (24 % APR) a su TAE real?
+Con capitalización mensual (`m = 12`), un 24,000 % nominal equivale a una TAE del 26,824 %. Si la entidad liquida intereses diariamente (`m = 365`), la tasa efectiva anual sube al 27,115 %.
 
-Entre la **Oferta A** ($5,00\,\%$ TIN con $3\,000\text{ €}$ de comisión) y la **Oferta B** ($5,30\,\%$ TIN sin comisiones), la Oferta B resulta financieramente más barata tanto en APR ($5,30\,\%$ frente a $5,46\,\%$) como en costo total desembolsado.
+### ¿Qué gastos incluye y excluye la TAE oficial según la Ley 5/2019?
+La TAE hipotecaria incluye intereses nominales, comisiones de apertura/estudio, seguros obligatorios de daños o vida exigidos para bonificar el tipo, gastos de mantenimiento de cuenta vinculada y tasación. Excluye gastos notariales o registrales asumidos por la entidad e impuestos de compraventa.
 
-## Claves para Comparar Préstamos y Evitar Trampas Financieras
+## Calculadoras Relacionadas de Préstamos, Hipotecas y Tipos de Interés
 
-* **El riesgo de amortización o cancelación anticipada**: el APR oficial asume que usted mantendrá el préstamo durante todo el plazo contractual. Si contrata una hipoteca a 30 años pagando $4\,000\text{ €}$ de comisión inicial para rebajar el TIN, pero vende el inmueble o refinancia al quinto año, esos $4\,000\text{ €}$ se habrán amortizado en solo 60 meses en vez de 360, disparando su APR efectivo real.
-* **Comisiones deducidas frente a comisiones financiadas**: cuando el banco suma las comisiones de apertura al principal del préstamo ($P + G_0$) para que no tenga que abonarlas al firmar, usted pasa a pagar intereses compuestos mensuales sobre las propias comisiones durante toda la vigencia del crédito.
-* **Productos vinculados o bonificados**: antes de aceptar una rebaja de $0,25$ puntos en el TIN a cambio de contratar seguros de vida o de protección de pagos con el banco, incorpore el sobrecosto anual de dichas pólizas como gasto periódico; con frecuencia, contratar un seguro independiente en el mercado libre y asumir un TIN sin bonificar ofrece una TAE real menor.
+Evalúa el coste real de financiación y cuadros de amortización con nuestras herramientas especializadas:
+
+- **Tipos de Interés y Finanzas:** [Calculadora de Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes), [Calculadora de Interés](/es/calculadoras/calculadora-de-interes), [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto), [Calculadora de Interés Simple](/es/calculadoras/calculadora-de-interes-simple) y [Calculadora Financiera](/es/calculadoras/calculadora-financiera).
+- **Préstamos Personales, Auto y Deudas:** [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos), [Calculadora de Préstamos Personales](/es/calculadoras/calculadora-prestamos-personales), [Calculadora de Préstamo de Auto](/es/calculadoras/calculadora-prestamo-auto), [Calculadora de Préstamos de Autos Usados](/es/calculadoras/calculadora-de-prestamos-de-autos-usados), [Calculadora de Préstamos Comerciales](/es/calculadoras/calculadora-prestamos-comerciales), [Calculadora de Préstamos Estudiantiles](/es/calculadoras/calculadora-prestamos-estudiantiles), [Calculadora de Pagos](/es/calculadoras/calculadora-de-pagos), [Calculadora de Arrendamiento](/es/calculadoras/calculadora-de-arrendamiento), [Calculadora de Consolidación de Deuda](/es/calculadoras/calculadora-de-consolidacion-de-deuda) y [Calculadora de Pago de Tarjetas de Crédito](/es/calculadoras/pago-tarjetas-de-credito).
+- **Hipotecas y Amortización:** [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas), [Calculadora de Hipoteca a 30 Años](/es/calculadoras/calculadora-de-hipoteca-a-30-anos), [Calculadora de Hipoteca a 15 Años](/es/calculadoras/calculadora-de-hipoteca-a-15-anos), [Calculadora de Refinanciamiento Hipotecario](/es/calculadoras/calculadora-de-refinanciamiento-hipotecario), [Calculadora de Amortización de Hipoteca](/es/calculadoras/calculadora-amortizacion-hipoteca), [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion) y [Calculadora HELOC](/es/calculadoras/calculadora-heloc).

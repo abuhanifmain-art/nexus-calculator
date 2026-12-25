@@ -2660,33 +2660,54 @@ Use Mode 2 to verify your business meets the 1.25x lender DSCR threshold and Mod
     },
     title: "APR Calculator",
     category: "Financial",
-    description: "Calculate the Annual Percentage Rate (APR) to find the true cost of a loan including upfront fees and interest.",
+    description: "Calculate true US Regulation Z APR and EU compounded effective rate (TAE / TAEG / § 16 PAngV) including origination fees, points, monthly insurance, early-payoff APR, and Offer A vs. B comparisons.",
     meta: {
-      title: "APR Calculator | Calculate True Loan Cost & APR",
-      description: "Free APR calculator. Determine the real cost of borrowing by calculating the Annual Percentage Rate (APR) based on loan amount, interest rate, term, and hidden fees.",
-      keywords: "apr calculator, effective interest rate, annual percentage rate, true cost of loan, loan fees, compare loans, apr vs interest rate",
-      lastUpdated: "2025-03-01"
+      title: "APR Calculator 2026 — True Loan Rate & Fees",
+      description: "2026 APR Calculator: compute US Reg Z APR & EU TAE/TAEG/PAngV effective rate with upfront or rolled-in fees, early-payoff horizon decay, Offer A vs. B & CSV.",
+      keywords: "apr calculator 2026, true apr calculator, loan apr with fees, apr vs apy converter, early payoff apr, tae taeg pangv effektivzins",
+      lastUpdated: "2026-12-25"
     },
-    fields: [],
-    logicModule: "financial",
-    seoContent: `
-## How to Use the APR Calculator
-
-The Annual Percentage Rate (APR) is one of the most important numbers to look at when comparing loans. Unlike the stated interest rate, the APR includes the various fees and charges you pay to get the loan, giving you a more accurate picture of its true cost. Our APR Calculator makes it easy to uncover this true cost.
-
-### Why APR Matters
-
-When a lender offers you a loan, they will quote an interest rate, but they often charge upfront fees like origination fees, closing costs, or administrative fees. Since these fees reduce the actual amount of money you receive while your payments are based on the full loan amount, the real cost of borrowing (the APR) is higher than the stated interest rate.
-
-### Key Terms
-
-1. **Loan Amount:** The total amount you are borrowing before fees are deducted.
-2. **Stated Interest Rate:** The nominal annual interest rate quoted by the lender, without fees.
-3. **Upfront Fees:** Also known as hidden fees or closing costs. These are deducted from the loan amount or added to your balance.
-4. **APR (Annual Percentage Rate):** The effective annual rate that reflects the total cost of borrowing, factoring in the interest and the upfront fees over the loan term.
-
-By comparing the APRs of different lending offers rather than just their stated interest rates, you can make smarter borrowing decisions and avoid costly surprises.
-    `
+    translations: {
+      es: {
+        title: "Calculadora TAE y APR",
+        description: "Calcula la TAE oficial (Banco de España / CAT) y el APR estadounidense incluyendo comisiones de apertura, seguros vinculados, gastos financiados y comparador Oferta A vs. B.",
+        meta: {
+          title: "Calculadora TAE y APR 2026 — Coste Real Préstamo",
+          description: "Calculadora TAE y APR 2026: calcula la Tasa Anual Equivalente (TAE/CAT) y APR real con comisiones, seguros mensuales, amortización anticipada, Oferta A vs. B y CSV.",
+          keywords: "calculadora tae 2026, calcular tae prestamo, calculadora apr, tae vs tin, coste financiero total cat, comparar hipotecas tae",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculateur TAEG & APR",
+        description: "Calculez le TAEG réglementaire (Code de la consommation) et l'APR nominal en incluant frais de dossier, garantie, assurance emprunteur mensuelle et comparatif Offre A vs B.",
+        meta: {
+          title: "Calculateur TAEG & APR 2026 — Taux Réel Crédit",
+          description: "Calculateur TAEG 2026 : simulez TAEG officiel et APR avec frais de dossier, garantie, assurance emprunteur, revente anticipée, Offre A vs B & CSV.",
+          keywords: "calculateur taeg 2026, calcul taeg pret immobilier, taux annuel effectif global, apr vs taeg, frais dossier assurance emprunteur",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Effektivzins-Rechner (PAngV & APR)",
+        description: "Berechnen Sie den gesetzlichen Effektivzins nach § 16 PAngV sowie den US-APR inklusive Disagio, Abschlussgebühren, laufenden Kosten, vorzeitiger Ablösung und Angebotsvergleich.",
+        meta: {
+          title: "Effektivzins-Rechner 2026 — PAngV & APR Vergleich",
+          description: "Effektivzins-Rechner 2026: Effektiver Jahreszins (§ 16 PAngV) & US-APR mit Disagio, Gebühren, vorzeitiger Tilgung, Angebot A vs. B Vergleich & CSV.",
+          keywords: "effektivzins rechner 2026, effektiver jahreszins pangv, apr rechner, sollzins vs effektivzins, disagio effektivzins, kreditvergleich effektivzins",
+          lastUpdated: "2026-12-25"
+        }
+      }
+    },
+    fields: [
+      { id: "loanAmount", label: "Loan Amount", type: "currency", defaultValue: 300000, min: 100 },
+      { id: "statedRatePct", label: "Stated Nominal Rate (%)", type: "percent", defaultValue: 6.25, min: 0, max: 60, step: 0.05 },
+      { id: "termValue", label: "Loan Term (Years)", type: "years", defaultValue: 30, min: 1, max: 40 },
+      { id: "upfrontFees", label: "Upfront Origination & Closing Fees", type: "currency", defaultValue: 6500, min: 0 },
+      { id: "monthlyFee", label: "Mandatory Monthly Fee / Insurance", type: "currency", defaultValue: 0, min: 0 },
+      { id: "holdingHorizonYears", label: "Expected Holding Horizon (Years)", type: "years", defaultValue: 7, min: 1, max: 40 }
+    ],
+    logicModule: "financial"
   },
   {
     slug: "heloc-calculator",
