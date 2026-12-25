@@ -1,87 +1,89 @@
 ---
-title: "Calculadora de Seguro Social"
-metaTitle: "Calculadora de Seguro Social | Estima Tu Pensión Mensual"
-description: "Estima tu prestación mensual de jubilación del Seguro Social según tu edad actual, salario anual y edad de retiro entre los 62 y los 70 años."
-metaDescription: "Calcula tu pensión mensual estimada del Seguro Social según salario y edad de retiro. Compara cobrar a los 62, 67 o 70 años y su punto de equilibrio."
-metaKeywords: "calculadora de seguro social, beneficios de jubilación, pensión mensual seguro social, edad plena de jubilación, retiro anticipado 62 años, jubilación diferida 70 años, calcular seguro social, monto de seguro primario"
+title: "Calculadora de Seguro Social (SSA)"
+description: "Calcula tu pensión del Seguro Social EE. UU. en 2026 con COLA del 2,8%, tope salarial 184.500 USD, punto de equilibrio 62 vs. 67 vs. 70, prueba de ingresos e IRPF."
+metaTitle: "Calculadora Seguro Social 2026 — Pensión y Edad"
+metaDescription: "Calcula gratis tu pensión del Seguro Social en 2026: COLA 2,8%, puntos PIA 2026, punto de equilibrio edad 62 vs. 67 vs. 70, límite laboral 24.480 USD e impuestos."
+metaKeywords: "calculadora seguro social 2026, pension seguro social usa 2026, cola 2.8 2026, jubilarse a los 62 67 o 70, puntos pia 2026 1286 7749, limite ingresos seguro social 24480"
 faqs:
-  - question: "¿Por qué conviene comparar el punto de equilibrio antes de pedir el Seguro Social a los 62, 67 o 70 años?"
-    answer: "El punto de equilibrio señala la edad exacta a partir de la cual los cobros mensuales más altos por esperar compensan las mensualidades dejadas de percibir al principio. Esperar de los 62 a los 67 años alcanza el equilibrio a los 78 años y 8 meses; diferir de los 67 a los 70 años lo alcanza a los 82 años y 6 meses. Si tienes buena salud o antecedentes familiares de longevidad, postergar suele generar un ingreso vitalicio acumulado superior."
-  - question: "¿Cuántos años de ingresos considera el Seguro Social para determinar mi pensión mensual?"
-    answer: "La Administración del Seguro Social de Estados Unidos toma los 35 años mejor remunerados de tu historial laboral, indexados a la evolución salarial histórica, y los divide entre 420 meses. Si cotizaste menos de 35 años, cada año faltante se computa con valor cero, lo que reduce el promedio mensual y la prestación resultante."
-  - question: "¿Qué ocurre si sigo trabajando mientras cobro el Seguro Social antes de la Edad Plena de Jubilación?"
-    answer: "Si solicitas la pensión anticipada entre los 62 y los 66 años y continúas percibiendo salarios por encima del límite anual fijado por el organismo, se retiene temporalmente parte del beneficio mensual. Al llegar a tu Edad Plena de Jubilación ese límite desaparece y la prestación se recalcula al alza para devolverte gradualmente las cuotas retenidas."
-  - question: "¿Cuál es el tope salarial imponible y por qué ganar más de esa cifra no incrementa mi pensión?"
-    answer: "Cada año se establece un techo máximo de ingresos sujetos al impuesto de nómina del Seguro Social —168.600 USD anuales en el modelo de referencia 2024—. Todo salario que exceda ese límite no paga cotización al Seguro Social ni se suma al cálculo del Ingreso Mensual Indexado Promedio, por lo que existe un beneficio máximo alcanzable."
-  - question: "¿Los beneficios estimados del Seguro Social se ajustan anualmente por inflación?"
-    answer: "Sí. Una vez elegible, tu prestación mensual incorpora el ajuste anual por costo de vida basado en el índice de precios al consumidor, protegiendo tu poder adquisitivo durante toda la jubilación. Al aplicarse de forma porcentual sobre una base más alta, retrasar el cobro también amplifica el impacto absoluto de cada futura subida por inflación."
+  - question: "¿Cuáles son el COLA 2026, el tope salarial y la pensión máxima del Seguro Social?"
+    answer: "Para 2026, la Administración del Seguro Social (SSA) fijó el ajuste COLA en 2,8%, subió la base salarial imponible OASDI a 184.500 USD (desde 176.100 USD en 2025) y situó las pensiones máximas aproximadas en 4.152 USD/mes a la Edad Plena (FRA) y 5.181 USD/mes a los 70 años."
+  - question: "¿Cuáles son los puntos de inflexión (bend points) PIA oficiales de 2026?"
+    answer: "Para quienes cumplen 62 años en 2026, la fórmula PIA aplica el 90% a los primeros 1.286 USD del AIME, el 32% entre 1.286 USD y 7.749 USD, y el 15% por encima de 7.749 USD."
+  - question: "¿A qué edad conviene esperar hasta los 67 o 70 años frente a cobrar a los 62?"
+    answer: "Con Edad Plena (FRA) de 67 años (nacidos desde 1960), esperar a los 67 supera el acumulado de los 62 a los 78,6 años; esperar a los 70 supera a los 62 a los 80,3 años y supera a los 67 a los 82,4 años. Con un salario medio de 75.000 USD hasta los 88 años, cobrar a los 70 paga 735.456 USD frente a 599.700 USD a los 62 (+135.756 USD)."
+  - question: "¿Cuánto reduce mi pensión solicitar el Seguro Social a los 62 años frente a esperar a los 70?"
+    answer: "Con FRA de 67 años, cobrar a los 62 reduce el cheque de por vida en un 30% (70% del PIA), mientras que diferir hasta los 70 suma +8% anual (+24% total = 124% del PIA), logrando un pago mensual 77,1% superior."
+  - question: "¿Cuál es el límite de ingresos laborales del Seguro Social en 2026 si trabajo antes del FRA?"
+    answer: "Si cobras antes de tu FRA en 2026, la SSA retiene temporalmente 1 USD por cada 2 USD ganados por encima de 24.480 USD/año (2.040 USD/mes). En el año en que cumples el FRA el límite sube a 65.160 USD (1 USD por cada 3 USD); al alcanzar el FRA desaparece el límite."
+  - question: "¿Qué porcentaje de mi pensión del Seguro Social paga impuestos federales en 2026?"
+    answer: "Según IRS Pub 915, depende del Ingreso Provisional (otros ingresos + intereses exentos + 50% del Seguro Social). En declaración individual tributa hasta el 50% sobre 25.000 USD y hasta el 85% sobre 34.000 USD; en matrimonio conjunto (MFJ), los umbrales son 32.000 USD y 44.000 USD."
+  - question: "¿Cómo afectan menos de 35 años trabajados al cálculo del AIME?"
+    answer: "La SSA promedia siempre tus 35 años de mayores ingresos indexados (420 meses). Cada año faltante entra como cero: trabajar 30 años ganando 80.000 USD baja tu AIME de 6.666,67 USD a 5.714,29 USD y recorta tu pensión."
+  - question: "¿Cómo funciona el beneficio conyugal del 50% en el Seguro Social?"
+    answer: "Un cónyuge puede recibir hasta el 50% del PIA del cónyuge con mayores ingresos si solicita a su propia Edad Plena (por ejemplo, +1.906,61 USD/mes sobre un PIA de 3.813,21 USD), reduciéndose si solicita antes del FRA."
 ---
 
-Elegir a qué edad solicitar el **Seguro Social** define una parte crítica de tu renta vitalicia. Entre cobrar anticipadamente a los 62 años y esperar hasta los 70 existe una brecha permanente del **77,14 %** en el ingreso mensual garantizado, una diferencia que determina cuánto capital privado deberás retirar de tus ahorros cada año.
+Elegir entre solicitar el **Seguro Social de EE. UU.** a los **62**, **67 (FRA)** o **70 años** puede representar más de **`$135,000`** de diferencia a lo largo de la jubilación. Nuestra **Calculadora de Seguro Social 2026** actualiza la fórmula oficial de la **SSA para 2026**: **COLA del `2,8%`**, tope salarial **`$184,500`**, puntos PIA **`$1,286 / $7,749`**, prueba de ingresos laborales **`$24,480 / $65,160`** y tributación federal **IRS Pub 915 (`0%–85%`)**.
 
-Esta **Calculadora de Seguro Social** modela la fórmula progresiva del sistema federal estadounidense (en `USD $`) según tu edad actual, tu salario anual y tu edad prevista de retiro entre los 62 y los 70 años, comparando el pago a los 62, a la **Edad Plena de Jubilación** (67 años) y a los 70 años.
+Explora tres simuladores en tiempo real—**Pensión y PIA 2026**, **Curvas de Punto de Equilibrio 62 vs. 67 vs. 70** y **Prueba de Ingresos e Impuestos IRS**—con gráficos SVG y exportación CSV.
 
-## Fórmula Progresiva del Beneficio y Ajustes por Edad
+---
 
-El cálculo oficial combina un promedio salarial con tope, tres tramos progresivos y factores mensuales de reducción o bonificación según el momento del retiro.
+## Parámetros Oficiales del Seguro Social 2026 (SSA.gov)
 
-### 1. Ingreso Mensual Indexado Promedio y Monto de Seguro Primario
+| Parámetro SSA 2026 | Valor Oficial 2026 | Valor 2025 | Impacto en tu Pensión |
+| :--- | :---: | :---: | :--- |
+| **Ajuste COLA Anual** | **`+2,8%`** | `+2,5%` | Protege el poder adquisitivo cada enero |
+| **Tope Salarial Imponible OASDI** | **`$184,500`** | `$176,100` | Salario máximo sujeto al `6,2%` FICA |
+| **Puntos PIA (`90%/32%/15%`)** | **`$1,286` / `$7,749`** | `$1,226` / `$7,391` | Fórmula progresiva sobre tu AIME |
+| **Límite Laboral (Menor de FRA)** | **`$24,480`/año** | `$23,400`/año | Retiene `$1` por cada `$2` sobre el tope |
+| **Límite Laboral (Año del FRA)** | **`$65,160`/año** | `$62,160`/año | Retiene `$1` por cada `$3`; sin límite al FRA |
+| **Pensión Máxima (FRA / 70 años)** | **`$4,152` / `$5,181`** | `$4,018` / `$5,108` | Requiere 35 años al tope imponible |
 
-El modelo acota el salario anual ($I_{\text{anual}}$) al tope imponible de referencia ($I_{\text{máx}} = 168.600\text{ USD}$ en el parámetro 2024) para estimar el **Ingreso Mensual Indexado Promedio** ($I_m$). Sobre $I_m$ se aplican los puntos de inflexión $p_1 = 1.174\text{ USD}$ y $p_2 = 7.078\text{ USD}$ para hallar el **Monto de Seguro Primario** ($B_{\text{plena}}$), equivalente al 100 % a los 67 años:
+Coordina tu pensión estatal con tus cuentas privadas mediante [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion), [Calculadora 401(k)](/es/calculadoras/calculadora-401k), [Calculadora Roth IRA](/es/calculadoras/calculadora-roth-ira) y [Calculadora RMD](/es/calculadoras/calculadora-rmd).
 
-$$I_m = \frac{\min(I_{\text{anual}},\; I_{\text{máx}})}{12}$$
+---
 
-$$B_{\text{plena}} = 0{,}90 \cdot \min(I_m, p_1) + 0{,}32 \cdot \max\bigl(0,\; \min(I_m, p_2) - p_1\bigr) + 0{,}15 \cdot \max(0,\; I_m - p_2)$$
+## Fórmula Oficial PIA 2026 y Puntos de Equilibrio (`62` vs. `67` vs. `70`)
 
-Esta estructura sustituye el `90 %` del primer tramo, el `32 %` del tramo intermedio y solo el `15 %` del tramo superior, otorgando mayor tasa de reemplazo a rentas bajas y medias.
+La SSA promedia tus mejores `35` años indexados (`420` meses) en el **AIME** y aplica los tramos oficiales de 2026 (`$1,286` y `$7,749`) para fijar tu **PIA** a la Edad Plena:
 
-### 2. Retiro Anticipado y Créditos por Jubilación Diferida
+$$
+\text{PIA}_{2026} = 0{,}90\min(\text{AIME}, 1286) + 0{,}32\max\!\bigl(0, \min(\text{AIME}, 7749) - 1286\bigr) + 0{,}15\max(0, \text{AIME} - 7749)
+$$
 
-Para nacidos desde 1960, la Edad Plena de Jubilación es **67 años**. Reclamar antes aplica una reducción permanente de $\frac{5}{9}\,\%$ (`0,5556 %`) durante cada uno de los primeros 36 meses y de $\frac{5}{12}\,\%$ (`0,4167 %`) por cada mes adicional (hasta 60 meses a los 62 años). Esperar después de los 67 otorga **créditos por jubilación diferida** de $\frac{2}{3}\,\%$ (`0,6667 %`) mensual —un **8 % anual**— hasta un máximo de 36 meses (70 años):
+| Perfil 2026 (FRA `67`) | Edad `62` (`70%`) | FRA `67` (`100%`) | Edad `70` (`124%`) | Acumulado (`62` / `67` / `70`) | Edades de Equilibrio |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Salario Medio (`$75,000`, 35a)** | `$1,922.12`/mes | **`$2,745.88`/mes** | `$3,404.89`/mes | `$599,700` / `$691,962` / **`$735,456`** *(88a)* | `78,6` / `80,3` / `82,4` |
+| **Salario Alto (`$140,000`, 35a)** | `$2,669.25`/mes | `$3,813.21`/mes | **`$4,728.38`/mes** *(+`$1,907` cónyuge)* | `$896,867` / `$1,052,446` / **`$1,134,811`** *(90a)* | `78,6` / `80,3` / `82,4` |
+| **Retiro `62` + Trabajo (`$80k`, 30a, `$38k` sueldo)** | **`$1,802.12`/mes** | `$2,574.45`/mes | `$3,192.32`/mes | **Retención `$6,760`/año** (`$563`/mes) | `78,6` / `80,3` / `82,4` |
 
-$$B_{\text{anticipada}} = B_{\text{plena}} \cdot \left[1 - \frac{5}{900}\min(m, 36) - \frac{5}{1200}\max(0, m - 36)\right]$$
+En nuestro perfil de `$75,000` (casado MFJ con `$45,000` de otros ingresos), el Ingreso Provisional alcanza `$61,475`, haciendo gravable el **`63,3%`** de la pensión (`$20,854`; neto estimado `$2,537.34`/mes al `12%`). Planifica tu retiro integral con [Anualidades](/es/calculadoras/calculadora-anualidad), [Pagos de Anualidades](/es/calculadoras/calculadora-de-pagos-de-anualidades), [Impuestos](/es/calculadoras/calculadora-de-impuestos), [Impuesto Matrimonio](/es/calculadoras/calculadora-impuesto-matrimonio), [Salario](/es/calculadoras/calculadora-de-salario), [Salario por Hora](/es/calculadoras/calculadora-de-salario-por-hora-a-anual), [Salario Quincenal](/es/calculadoras/calculadora-de-salario-quincenal), [Inflación](/es/calculadoras/calculadora-de-inflacion), [Inversiones](/es/calculadoras/calculadora-de-inversiones), [Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto), [S&P 500](/es/calculadoras/calculadora-de-rendimiento-sp500), [Fondos Mutuos](/es/calculadoras/calculadora-fondos-mutuos), [Dividendos](/es/calculadoras/calculadora-de-reinversion-de-dividendos), [Valor Futuro](/es/calculadoras/calculadora-valor-futuro), [Ahorros](/es/calculadoras/calculadora-de-ahorros), [Ahorros Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento), [Presupuesto](/es/calculadoras/calculadora-presupuesto) y [Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto).
 
-$$B_{\text{diferida}} = B_{\text{plena}} \cdot \left(1 + \frac{2}{300} \cdot \min(d, 36)\right)$$
+---
 
-Donde:
+## Preguntas Frecuentes
 
-* **$I_m$**: Ingreso Mensual Indexado Promedio estimado en `USD $`.
-* **$B_{\text{plena}}$**: Pensión mensual íntegra correspondiente a los 67 años.
-* **$m = 12 \cdot (67 - E)$**: Meses de anticipación para edades $E$ entre 62 y 66 años.
-* **$d = 12 \cdot (E - 67)$**: Meses de demora para edades $E$ entre 68 y 70 años.
+### ¿Cuáles son el COLA 2026, el tope salarial y la pensión máxima del Seguro Social?
+En 2026 el COLA es **`2,8%`**, el tope salarial **`$184,500`** y las pensiones máximas alcanzan **`$4,152`/mes** en FRA y **`$5,181`/mes** a los `70` años.
 
-## Ejemplo Práctico Paso a Paso: Salario Anual de 75.000 USD
+### ¿Cuáles son los puntos de inflexión (bend points) PIA oficiales de 2026?
+`90%` de los primeros **`$1,286`** de AIME, `32%` entre **`$1,286`** y **`$7,749`**, y `15%` sobre **`$7,749`**.
 
-Evaluemos a un trabajador con ingresos estables de **$I_{\text{anual}} = 75.000\text{ USD}$**:
+### ¿A qué edad conviene esperar hasta los 67 o 70 años frente a cobrar a los 62?
+FRA `67` supera a `62` a los **`78,6` años**, `70` supera a `62` a los **`80,3` años** y `70` supera a `67` a los **`82,4` años** (`+$135,756` hasta los `88` con `$75,000` de salario).
 
-1. **Ingreso mensual base:** `75.000 / 12` da **$I_m = 6.250{,}00\text{ USD}$** (por debajo del tope de `168.600 USD`).
-2. **Primer tramo (90 %):** $1.174 \times 0{,}90 = \mathbf{1.056{,}60\text{ USD}}$.
-3. **Segundo tramo (32 %):** $(6.250 - 1.174) \times 0{,}32 = 5.076 \times 0{,}32 = \mathbf{1.624{,}32\text{ USD}}$. Al ser $I_m < 7.078$, el tercer tramo es `0 USD`.
-4. **Pensión a los 67 años:** $B_{\text{plena}} = 1.056{,}60 + 1.624{,}32 = \mathbf{2.680{,}92\text{ USD/mes}}$ (`32.171,04 USD/año`), con tasa de reemplazo bruta del **`42,89 %`**.
-5. **Contraste entre 62 y 70 años:** a los 62 ($m = 60$) el recorte es $36 \times \frac{5}{9}\,\% + 24 \times \frac{5}{12}\,\% = 30\,\%$, dejando **`1.876,64 USD/mes`**. A los 70 ($d = 36$) el bono del `+24 %` eleva el pago a **`3.324,34 USD/mes`**.
-6. **Punto de equilibrio:** esperar de 62 a 67 resigna 60 cheques (`112.598,64 USD`) recuperados a `804,28 USD/mes` extra en **140 meses** (**78 años y 8 meses**). Esperar de 67 a 70 recupera el importe diferido en **150 meses** (**82 años y 6 meses**), y supera al retiro a los 62 desde los **80 años y 5 meses**.
+### ¿Cuánto reduce mi pensión solicitar el Seguro Social a los 62 años frente a esperar a los 70?
+A los `62` pierdes **`30%`** permanente (`70%` del PIA) mientras que a los `70` sumas **`+24%`** (`124%` del PIA, un cheque `77,1%` mayor).
 
-## Tabla Comparativa de Pensión por Edad (Salario de 75.000 USD)
+### ¿Cuál es el límite de ingresos laborales del Seguro Social en 2026 si trabajo antes del FRA?
+**`$24,480`/año** antes del FRA (retiene `$1` por cada `$2`, es decir `$6,760`/año con `$38,000` de salario) y **`$65,160`/año** el año del FRA (`$1` por `$3`).
 
-Los totales anuales parten del beneficio mensual exacto previo al redondeo a centavos:
+### ¿Qué porcentaje de mi pensión del Seguro Social paga impuestos federales en 2026?
+Hasta el **`50%`** sobre `$25,000` (soltero) / `$32,000` (MFJ) de Ingreso Provisional, y hasta el **`85%`** sobre `$34,000` / `$44,000`.
 
-| Edad de Retiro | Ajuste frente a 67 Años | Factor Base | Pensión Mensual | Total Anual |
-| :--- | :--- | :--- | :--- | :--- |
-| **62 años** | -30,00 % | 70,00 % | 1.876,64 USD | 22.519,73 USD |
-| **63 años** | -25,00 % | 75,00 % | 2.010,69 USD | 24.128,28 USD |
-| **64 años** | -20,00 % | 80,00 % | 2.144,74 USD | 25.736,83 USD |
-| **65 años** | -13,33 % | 86,67 % | 2.323,46 USD | 27.881,57 USD |
-| **66 años** | -6,67 % | 93,33 % | 2.502,19 USD | 30.026,30 USD |
-| **67 años (Plena)** | 0,00 % | 100,00 % | 2.680,92 USD | 32.171,04 USD |
-| **68 años** | +8,00 % | 108,00 % | 2.895,39 USD | 34.744,72 USD |
-| **69 años** | +16,00 % | 116,00 % | 3.109,87 USD | 37.318,41 USD |
-| **70 años (Máxima)** | +24,00 % | 124,00 % | 3.324,34 USD | 39.892,09 USD |
+### ¿Cómo afectan menos de 35 años trabajados al cálculo del AIME?
+Cada año por debajo de `35` promedia como `$0`, reduciendo tu AIME (`$5,714.29` en lugar de `$6,666.67` con 30 años a `$80,000`).
 
-Nótese que el punto de equilibrio calculado se mantiene idéntico para cualquier nivel salarial, pues el monto base se cancela en la proporción. Por ello, tu expectativa de vida y tu liquidez inmediata pesan más que el salario al decidir cuándo reclamar.
-
-## Errores Habituales al Planificar tu Seguro Social
-
-* **Suponer 35 años completos al sueldo actual:** pausas laborales, estudios o empleo sin cotización introducen ceros en el promedio de 35 años y rebajan la prestación oficial; verifica tu registro anual real.
-* **Olvidar la pensión de supervivencia conyugal:** al fallecer el cónyuge con mayor prestación, el sobreviviente conserva el cheque superior; diferir hasta los 70 años el beneficio mayor blinda a la pareja.
-* **Desatender impuestos y primas médicas:** si sumas retiros privados o rentas, hasta el **85 %** del Seguro Social puede tributar en el impuesto federal sobre la renta, reduciendo tu liquidez neta.
-* **Postergar más allá de los 70 años:** los créditos por demora se detienen exactamente a los 70 años; solicitar después solo implica perder mensualidades irrecuperables.
+### ¿Cómo funciona el beneficio conyugal del 50% en el Seguro Social?
+Alcanza hasta el **`50%`** del PIA del cónyuge principal al solicitar en FRA (`+$1,906.61`/mes sobre `$3,813.21` PIA).

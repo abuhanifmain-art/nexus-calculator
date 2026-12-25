@@ -1648,14 +1648,53 @@ const baseCalculators: CalculatorDef[] = [
     },
     title: "Social Security Calculator",
     category: "Financial",
-    description: "Estimate your retirement benefits with our free Social Security Calculator based on your age, salary, and retirement goals.",
+    description: "Estimate 2026 US Social Security benefits using official SSA bend points ($1,286/$7,749), $184,500 wage base, 2.8% COLA, Age 62 vs. 67 vs. 70 break-even, 2026 earnings test, and IRS 0%–85% taxation.",
     meta: {
-       title: "Social Security Calculator | Estimate Retirement Benefits",
-       description: "Free online Social Security Calculator. Accurately estimate your monthly retirement benefits based on your current age, income, and expected retirement age.",
-       keywords: "social security calculator, retirement benefits, calculate social security, retirement calculator, retirement age, monthly benefit estimate",
-      lastUpdated: "2025-03-01"
+      title: "Social Security Calculator 2026 — 62 vs. 67 vs. 70",
+      description: "Free 2026 Social Security Calculator: official 2026 SSA bend points, 2.8% COLA, 184,500 wage cap, Age 62 vs. 67 vs. 70 break-even curve, earnings test & tax.",
+      keywords: "social security calculator 2026, 2026 social security cola 2.8, social security break even age 62 67 70, 2026 pia bend points 1286 7749, 2026 earnings test 24480, social security tax 85 percent",
+      lastUpdated: "2026-12-25"
     },
-    fields: [],
+    translations: {
+      es: {
+        title: "Calculadora de Seguro Social (SSA)",
+        description: "Calcula tu pensión del Seguro Social EE. UU. en 2026 con COLA del 2,8%, tope salarial 184.500 USD, punto de equilibrio 62 vs. 67 vs. 70, prueba de ingresos e IRPF.",
+        meta: {
+          title: "Calculadora Seguro Social 2026 — Pensión y Edad",
+          description: "Calcula gratis tu pensión del Seguro Social en 2026: COLA 2,8%, puntos PIA 2026, punto de equilibrio edad 62 vs. 67 vs. 70, límite laboral 24.480 USD e impuestos.",
+          keywords: "calculadora seguro social 2026, pension seguro social usa 2026, cola 2.8 2026, jubilarse a los 62 67 o 70, limite ingresos seguro social 24480, impuestos seguro social",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculateur Sécurité Sociale (Retraite USA)",
+        description: "Estimez votre pension Social Security 2026 (COLA 2,8%, plafond 184 500 USD, seuils PIA 2026), seuil de rentabilité 62 vs 67 vs 70 ans et fiscalité IRS.",
+        meta: {
+          title: "Calculateur Sécurité Sociale 2026 — Retraite USA",
+          description: "Calculez gratuitement votre pension Social Security 2026 : COLA 2,8%, plafonds SSA 2026, point mort 62 vs 67 vs 70 ans, plafond d'activité et fiscalité IRS.",
+          keywords: "calculateur securite sociale 2026, retraite usa social security, cola 2026 2.8, age 62 67 ou 70 social security, fiscalite pension usa, simulateur retraite americaine",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Sozialversicherung & US-Rentenrechner",
+        description: "Berechne 2026 US Social Security Renten (2,8% COLA, 184.500 USD Beitragsbemessung, PIA-Formel 2026), Break-even Alter 62 vs. 67 vs. 70, Zuverdienst & Steuer.",
+        meta: {
+          title: "Sozialversicherung & Rente Rechner 2026 — 62–70",
+          description: "Berechne 2026 gratis US Social Security Rente: 2,8% COLA, 2026 PIA-Grenzen, Break-even Alter 62 vs. 67 vs. 70, Zuverdienstgrenze 24.480 USD & IRS-Steuer.",
+          keywords: "sozialversicherungsrechner 2026, us rente social security rechner, rentenalter 62 67 70 break even, social security cola 2026, us rente steuer 85 prozent",
+          lastUpdated: "2026-12-25"
+        }
+      }
+    },
+    fields: [
+      { id: "birthYear", label: "Birth Year", type: "number", defaultValue: 1966 },
+      { id: "avgAnnualEarnings", label: "Average Annual Earnings", type: "number", defaultValue: 75000 },
+      { id: "yearsWorked", label: "Years Worked (10–35)", type: "number", defaultValue: 35 },
+      { id: "claimAge", label: "Claiming Age (62–70)", type: "number", defaultValue: 67 },
+      { id: "longevityAge", label: "Life Expectancy Age", type: "number", defaultValue: 88 },
+      { id: "otherTaxableIncome", label: "Other Annual Retirement Income", type: "number", defaultValue: 45000 }
+    ],
     logicModule: "financial"
   },
   {
