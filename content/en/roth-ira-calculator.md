@@ -1,100 +1,102 @@
 ---
 title: "Roth IRA Calculator"
-metaTitle: "Roth IRA Calculator: Unleash the Power of Tax-Free Wealth"
-description: "Your primary tool for modeling the most powerful retirement account available to the American public."
-metaDescription: "Your primary tool for modeling the most powerful retirement account available to the American public."
+description: "Project tax-free Roth IRA retirement wealth under official 2026 IRS Notice 2025-67 limits, compare Traditional IRA and taxable brokerage accounts, and check MAGI phase-outs."
+metaTitle: "Roth IRA Calculator 2026 — Tax-Free Growth & MAGI"
+metaDescription: "2026 Roth IRA Calculator: official IRS 7,500 USD and 8,600 USD catch-up limits, real purchasing power, Roth vs. Traditional vs. Taxable, MAGI phase-out & CSV."
 faqs:
-  - question: "Can I withdraw money from my Roth IRA before I retire?"
-    answer: "Yes, but with strict rules. You can withdraw your original contributions (the money you put in) at any time, for any reason, without taxes or penalties. However, if you withdraw the earnings (the profit) before age 59½, you will generally owe income taxes and a 10% penalty on the earnings."
-  - question: "What happens if I make too much money to contribute to a Roth IRA?"
-    answer: "If your income exceeds the IRS limits ($161,000 for single filers in 2024), you cannot contribute directly. However, you can use a legal maneuver called a 'Backdoor Roth IRA,' where you make a non-deductible contribution to a Traditional IRA and immediately convert it to a Roth IRA."
-  - question: "Do I have to pay taxes on Roth IRA withdrawals?"
-    answer: "No. The primary benefit of a Roth IRA is that all qualified withdrawals in retirement (after age 59½ and assuming the account has been open for 5 years) are 100% tax-free. You already paid taxes on the money before you put it into the account."
-  - question: "Can I have both a 401(k) and a Roth IRA?"
-    answer: "Yes, absolutely. A 401(k) is an employer-sponsored plan, while a Roth IRA is an Individual Retirement Account that you open yourself. Maximizing an employer 401(k) match and then funding a personal Roth IRA is a highly recommended financial strategy."
-  - question: "Are there Required Minimum Distributions (RMDs) for a Roth IRA?"
-    answer: "No. Unlike Traditional IRAs or 401(k)s, which force you to start withdrawing money (and paying taxes) at age 73, original owners of a Roth IRA are never forced to withdraw money. You can leave the money in the account to grow tax-free for your entire life and pass it to your heirs."
+  - question: "What are the official 2026 IRS Roth IRA contribution and catch-up limits?"
+    answer: "Under IRS Notice 2025-67 for tax year 2026, the base Roth IRA contribution limit increased to `$7,500` for individuals under age 50. Savers age 50 and older receive an inflation-indexed `$1,100` catch-up contribution, bringing the total 2026 maximum to `$8,600`."
+  - question: "What are the 2026 Roth IRA MAGI income phase-out limits?"
+    answer: "For 2026, direct Roth IRA contributions phase out between `$153,000` and `$168,000` MAGI for Single and Head of Household filers, between `$242,000` and `$252,000` for Married Filing Jointly, and remain fixed at `$0` to `$10,000` for Married Filing Separately who lived with their spouse."
+  - question: "How much tax does a Roth IRA actually save compared to a taxable brokerage account?"
+    answer: "Starting at age 30 with `$10,000`, contributing `$7,500` per year with the automatic `+$1,100` age-50 catch-up at an 8.0% return reaches `$1,628,322` tax-free by age 65. The same money in a taxable brokerage account (15% capital gains plus 0.40% annual dividend tax drag) finishes at `$1,295,177`—meaning the Roth IRA saves `$333,145` in lifetime taxes."
+  - question: "When does a Roth IRA beat a Traditional IRA on an equal after-tax budget?"
+    answer: "Even if you invest 100% of your Traditional IRA tax deduction into a taxable side-fund, that side-fund still owes capital gains taxes. In our age-30 benchmark (22% current tax rate, 24% retirement tax rate), the Roth IRA beats Traditional IRA plus side-fund by `$105,858`, with an exact break-even retirement tax rate of 17.5%."
+  - question: "How does the IRS partial Roth IRA contribution rounding rule work in 2026?"
+    answer: "Under IRS Publication 590-A, if your MAGI falls inside the phase-out window, multiply your age limit by the remaining fraction of the band, round UP to the next `$10`, and apply a `$200` statutory floor if above zero. A single filer age 35 with `$160,000` MAGI qualifies for exactly `$4,000` directly."
+  - question: "How does a Backdoor Roth IRA work and what triggers the Pro-Rata Rule?"
+    answer: "High earners above the 2026 MAGI cap contribute non-deductible dollars to a Traditional IRA and convert them to a Roth IRA (reported on IRS Form 8606). If you hold `$0` in pre-tax Traditional, SEP, or SIMPLE IRAs, the conversion is nearly 100% tax-free. Holding `$50,000` in a pre-tax IRA while converting `$4,300` makes 92.1% (`$3,959`) taxable under the Pro-Rata Rule."
+  - question: "What are the age 59½ and 5-year rules for tax-free Roth IRA withdrawals?"
+    answer: "You may withdraw your original Roth IRA contributions at any age with zero tax or penalty. To withdraw investment earnings 100% tax-free and penalty-free, you must be at least age 59½ and have satisfied the 5-year clock starting January 1 of the tax year of your first Roth contribution."
+  - question: "Does a Roth IRA have Required Minimum Distributions (RMDs)?"
+    answer: "No. Original Roth IRA owners are completely exempt from lifetime Required Minimum Distributions (RMDs), unlike Traditional IRAs and pre-tax 401(k) accounts, making Roth IRAs an unmatched tool for tax-free legacy compounding."
 ---
 
-Welcome to the **Roth IRA Calculator**, your primary tool for modeling the most powerful retirement account available to the American public. In the world of finance, taxes are the ultimate drag on wealth accumulation. While a traditional 401(k) provides a tax break today, it forces you to pay massive taxes in retirement. The Roth Individual Retirement Account (IRA) flips this dynamic completely. By paying taxes on your money upfront today, you secure a lifetime of 100% tax-free growth and tax-free withdrawals in retirement.
+A **Roth Individual Retirement Account (Roth IRA)** flips traditional retirement taxation on its head: you contribute after-tax dollars today so every dividend, rebalancing trade, and decade of compound growth escapes federal income and capital gains taxes forever. With **IRS Notice 2025-67** raising tax year **2026** limits to **`$7,500`** (and **`$8,600`** for savers age 50 and older), quantifying your tax-free compounding advantage, real purchasing power, and MAGI eligibility has never been more valuable.
 
-In this exhaustive, 1,500+ word guide, we will explore the incredible mathematical advantages of the Roth IRA. We will explain how to use our calculator to project your tax-free wealth, the strict IRS contribution limits, the income restrictions you must navigate, and the massive generational wealth benefits of using a Roth IRA as an estate planning tool. Stop letting taxes erode your future—let the math show you a better way.
+Our **2026 Roth IRA Calculator** combines three specialized financial engines in one view: monthly-compounded growth with automatic age-50 catch-up, an equal-budget **Roth vs. Traditional IRA vs. Taxable Brokerage** comparison (including a reinvested tax-deduction side-fund), and an exact **IRS Publication 590-A MAGI & Backdoor Pro-Rata Checker**. Coordinate your full retirement roadmap alongside our [401(k) Calculator](/calculators/401k-calculator) and [Retirement Calculator](/calculators/retirement-calculator).
 
-## How to Use the Roth IRA Calculator
+## Tax-Free Compounding & Equal-Budget Tax-Alpha Methodology
 
-Our free online Roth IRA Calculator is specifically designed to project the exponential, tax-free growth of your investments over decades. To build an accurate projection, input the following variables:
+Over a 30- to 35-year horizon, compounding turns tax-free earnings into more than 80% of your ending balance. To compare a Roth IRA honestly against a pre-tax Traditional IRA (`t_ret` retirement tax rate) on the exact same after-tax cash budget, our engine models both the Traditional IRA and a **taxable side-fund** funded by each year's upfront tax savings (`S_side,net`):
 
-1.  **Current Age:** How old you are today.
-2.  **Retirement Age:** The age you plan to begin withdrawing your money (Note: You must be at least 59½ to withdraw earnings penalty-free).
-3.  **Current Balance:** The amount of money currently sitting in your Roth IRA. If you are opening a brand-new account today, enter $0.
-4.  **Annual Contribution:** The total amount of money you plan to contribute to the account each year. (For 2024, the standard IRS limit is $7,000, or $8,000 if you are age 50 or older).
-5.  **Expected Annual Return:** The average growth rate you expect your investments to achieve. For a broadly diversified S&P 500 index fund, financial planners typically use a historical average of 7% to 10%. 
+$$
+FV_{\text{Roth}} = P_0 \left(1 + \frac{r}{12}\right)^{12n} + \sum_{k=1}^{12n} c_k \left(1 + \frac{r}{12}\right)^{12n - k}, \qquad t_{\text{BE}} = 1 - \frac{FV_{\text{Roth}} - S_{\text{side,net}}}{FV_{\text{Trad,gross}}}
+$$
 
-Once you hit "Calculate," our engine will reveal your total projected balance at retirement. Because this is a Roth account, the final number you see is exactly what you get to keep. The calculator will also break down exactly how much of that balance came from your own out-of-pocket contributions, and how much was generated purely by compounding, tax-free interest.
+- **Automatic Age-50 Catch-Up (`c_k`):** Under **IRS Notice 2025-67 (2026)**, when you turn age 50 your annual limit steps up by **`+$1,100`** (from **`$7,500`** to **`$8,600`**).
+- **Brokerage Tax Drag:** Unlike a Roth IRA, a standard brokerage account suffers annual dividend/rebalancing tax drag (typically `0.35%–0.50%`) plus long-term capital gains tax (`15%–20%` in the US) upon sale—verify pure compounding sensitivity in our [Compound Interest Calculator](/calculators/compound-interest-calculator).
+- **Exact Break-Even Retirement Tax Rate (`t_BE`):** Whenever your expected retirement marginal tax rate exceeds `t_BE`, the Roth IRA outperforms a Traditional IRA even if you diligently invest 100% of your upfront tax refunds!
 
-## The Magic of Tax-Free Compounding
+## Worked 2026 Example: Age 30 Maxing Out (`$7,500` → `$8,600` at 50)
 
-To understand why financial advisors are obsessed with the Roth IRA, you must understand how devastating taxes can be to long-term compounding.
+Suppose a **30-year-old single filer** (`$125,000` MAGI, `22%` current bracket, `24%` expected retirement bracket) holds **`$10,000`** today, invests **`$7,500`** annually (`$625`/month), activates the automatic **`+$1,100`** age-50 catch-up (`$8,600`/year from ages 50 to 64), and earns **`8.0%`** nominal (`2.5%` inflation) until age **65** (`35` years):
 
-Let's look at a mathematical example. You are 25 years old. You invest **$500 a month** into a standard, taxable brokerage account. You achieve an **8% annual return**. 
-*   By age 65, your account has grown to roughly **$1.75 million**.
-*   However, when you sell those investments in retirement to pay for your life, the IRS steps in. You owe long-term capital gains taxes (typically 15% to 20%) on all $1.4 million of your profit. You could easily lose **$210,000 to $280,000** directly to the IRS.
+1. **Total Contributions & Catch-Up Boost:** Out-of-pocket contributions total **`$289,000`** (`$10,000` start + `$262,500` base contributions + **`$16,500`** across 15 catch-up years).
+2. **Projected Tax-Free Roth Wealth:** At age 65, the account reaches **`$1,628,322`** nominal (**`$686,128`** in today's inflation-adjusted dollars), of which **`$1,339,322`** (**`82.3%`**) is completely tax-free investment growth (benchmark equity history in our [S&P 500 Calculator](/calculators/s-and-p-500-calculator)).
+3. **4% Tax-Free Retirement Income:** Applying the 4% withdrawal rule yields **`$5,428`/month** nominal (**`$2,287`/month** real) with zero federal tax and zero RMD obligations (check Traditional RMD impacts in our [RMD Calculator](/calculators/rmd-calculator)).
+4. **Tax Saved vs. Taxable Brokerage:** The identical contributions in a taxable brokerage account (`15%` cap gains + `0.40%` annual dividend drag) net **`$1,295,177`** after tax—meaning the Roth IRA saves **`$333,145`** in lifetime taxes.
+5. **Roth IRA vs. Traditional IRA (`22%` → `24%`):** Even investing every dollar of annual Traditional IRA tax savings into a side-fund (`$284,939` net) leaves Traditional combined at **`$1,522,464`** (`$1,237,525` without the side-fund). The Roth IRA wins by **`+$105,858`** (`t_BE = 17.5%`).
 
-Now, let's run the exact same math in our **Roth IRA Calculator**. 
-You invest the exact same **$500 a month** at the exact same **8% return**.
-*   By age 65, the account grows to the exact same **$1.75 million**.
-*   When you withdraw the money in retirement, the IRS gets absolutely nothing. You pay **$0 in taxes**. 
+## 2026 IRS Roth IRA Contribution & MAGI Phase-Out Benchmarks
 
-Because you funded the Roth IRA with "after-tax" money (money from your paycheck that had already been taxed), the government legally cannot touch the growth. That $1.75 million is entirely yours. This is the single greatest legal tax shelter available to the middle class.
+Official **IRS Notice 2025-67 (Tax Year 2026)** eligibility limits and modeled 3-account outcomes across investor profiles:
 
-## IRS Rules and Limitations
+| Investor Profile (2026) | Horizon / Return | Annual Limit | Projected Roth (Nominal / Real) | Taxable Brokerage Net | Tax Saved | Break-Even Ret. Tax |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **US Age 30 (`$10k` Start)** | 35 yrs / 8.0% | `$7,500` → `$8,600` | `$1,628,322` / `$686,128` | `$1,295,177` | **`$333,145`** | 17.5% |
+| **US Age 50+ (`$120k` Start)** | 17 yrs / 7.5% | `$8,600` | `$721,810` / `$474,370` | `$619,803` | **`$102,007`** | 20.6% |
+| **DE ETF Benchmark (`15k €`)** | 30 yrs / 7.5% | `7,500 €` → `8,600 €` | `1,013,828 €` / `527,761 €` | `815,614 €` | **`198,215 €`** | 28.2% |
+| **EU PFU 30% (`12k €`)** | 33 yrs / 7.5% | `7,500 €` → `8,600 €` | `1,250,893 €` / `610,015 €` | `871,738 €` | **`379,154 €`** | 20.9% |
 
-Because the Roth IRA is such an incredibly powerful wealth-building tool, the IRS places strict limitations on who can use it and how much they can contribute. 
+**2026 IRS MAGI Phase-Out Windows:** Single / Head of Household **`$153,000 – $168,000`** (`$160,000` MAGI age 35 → `$4,000` direct + `$3,500` Backdoor); Married Filing Jointly **`$242,000 – $252,000`** (`$245,000` MAGI age 50 → `$6,020` direct + `$2,580` Backdoor); Married Filing Separately **`$0 – $10,000`**.
 
-### 1. Annual Contribution Limits
-The IRS strictly limits how much cash you can shelter in a Roth IRA each year. 
-*   For **2024**, the maximum contribution is **$7,000**.
-*   If you are age 50 or older, the IRS allows a "catch-up" contribution of an extra $1,000, bringing your maximum to **$8,000**.
-*   These limits are tied to inflation and generally increase every few years. 
+## Strategic Rules, Backdoor Pro-Rata Traps & Disclaimer
 
-### 2. Income Limits (The Phase-Out)
-The IRS does not want high-income earners utilizing this tax shelter. Therefore, they impose strict income limits. 
-For 2024, if you are single, your ability to contribute directly to a Roth IRA begins to "phase out" once your Modified Adjusted Gross Income (MAGI) hits **$146,000**, and you are completely barred from contributing if you make over **$161,000**. 
-*(Note: High earners can legally bypass this restriction using a complex maneuver called a "Backdoor Roth IRA").*
+- **Eliminate Pre-Tax IRAs Before a Backdoor Roth:** Under the IRS Pro-Rata Rule, all Traditional, Rollover, SEP, and SIMPLE IRAs are aggregated on December 31 of the conversion year. Holding **`$50,000`** in a pre-tax IRA when converting **`$4,300`** of non-deductible basis makes **`92.1%`** (`$3,959`) taxable (`$950` tax at `24%`). Rolling pre-tax IRA funds into an employer 401(k) first restores a clean **`$0`-tax** Backdoor Roth.
+- **Coordinate Filing Status & Marginal Brackets:** Dual-income households should verify federal bracket interactions in our [Marriage Tax Calculator](/calculators/marriage-tax-calculator) and [Income Tax Calculator](/calculators/income-tax-calculator) before choosing Roth vs. Traditional deductions.
+- **Educational Disclaimer:** Projections assume steady monthly compounding and constant statutory rules; market volatility, sequence-of-returns risk, state taxes, and future tax legislation can alter real-world results. Consult a CPA or fiduciary advisor before executing Backdoor conversions.
 
-### 3. The 5-Year Rule and Age 59½
-The IRS is giving you a massive tax break, but in return, they demand that you actually use the account for retirement. 
-*   **The Age Rule:** Generally, you cannot withdraw your *earnings* (the profit) from the account until you are **59½ years old**. If you withdraw the earnings early, you will be hit with taxes and a brutal 10% early withdrawal penalty.
-*   **The 5-Year Rule:** The account must have been open for at least five years before you can withdraw earnings tax-free, regardless of your age.
-*   **The Principal Exception:** Unlike a Traditional IRA, the IRS allows you to withdraw your *original contributions* (the principal) from a Roth IRA at any time, at any age, tax-free and penalty-free. 
+## Frequently Asked Questions
 
-## Roth IRA vs. Traditional IRA: The Tax Calculation
+### What are the official 2026 IRS Roth IRA contribution and catch-up limits?
+Under IRS Notice 2025-67 for tax year 2026, the base Roth IRA contribution limit increased to `$7,500` for individuals under age 50. Savers age 50 and older receive an inflation-indexed `$1,100` catch-up contribution, bringing the total 2026 maximum to `$8,600`.
 
-When deciding between a Roth IRA and a Traditional IRA, the mathematical decision comes down to a single question: **When do you want to pay taxes?**
+### What are the 2026 Roth IRA MAGI income phase-out limits?
+For 2026, direct Roth IRA contributions phase out between `$153,000` and `$168,000` MAGI for Single and Head of Household filers, between `$242,000` and `$252,000` for Married Filing Jointly, and remain fixed at `$0` to `$10,000` for Married Filing Separately who lived with their spouse.
 
-### The Traditional IRA (Pay Taxes Later)
-When you put money into a Traditional IRA, you get a tax deduction *today*. If you make $70,000 and put $7,000 into a Traditional IRA, the IRS only taxes you as if you made $63,000. 
-The downside? The money grows tax-deferred. When you withdraw the money in retirement, every single dollar (principal and growth) is taxed as ordinary income.
+### How much tax does a Roth IRA actually save compared to a taxable brokerage account?
+Starting at age 30 with `$10,000`, contributing `$7,500` per year with the automatic `+$1,100` age-50 catch-up at an 8.0% return reaches `$1,628,322` tax-free by age 65. The same money in a taxable brokerage account (15% capital gains plus 0.40% annual dividend tax drag) finishes at `$1,295,177`—meaning the Roth IRA saves `$333,145` in lifetime taxes.
 
-### The Roth IRA (Pay Taxes Today)
-When you put money into a Roth IRA, you get zero tax deduction today. You pay taxes on your $70,000 income, and you put $7,000 of what is left over into the Roth. 
-The upside? You never pay taxes on that money ever again.
+### When does a Roth IRA beat a Traditional IRA on an equal after-tax budget?
+Even if you invest 100% of your Traditional IRA tax deduction into a taxable side-fund, that side-fund still owes capital gains taxes. In our age-30 benchmark (22% current tax rate, 24% retirement tax rate), the Roth IRA beats Traditional IRA plus side-fund by `$105,858`, with an exact break-even retirement tax rate of 17.5%.
 
-**Which is mathematically better?**
-If you believe your tax bracket in retirement will be *higher* than your current tax bracket, the Roth IRA is mathematically superior. Because most young professionals are in the lowest tax brackets of their entire lives, contributing to a Roth IRA in your 20s and 30s is almost universally recommended by financial planners. 
+### How does the IRS partial Roth IRA contribution rounding rule work in 2026?
+Under IRS Publication 590-A, if your MAGI falls inside the phase-out window, multiply your age limit by the remaining fraction of the band, round UP to the next `$10`, and apply a `$200` statutory floor if above zero. A single filer age 35 with `$160,000` MAGI qualifies for exactly `$4,000` directly.
 
-## The Ultimate Estate Planning Tool
+### How does a Backdoor Roth IRA work and what triggers the Pro-Rata Rule?
+High earners above the 2026 MAGI cap contribute non-deductible dollars to a Traditional IRA and convert them to a Roth IRA (reported on IRS Form 8606). If you hold `$0` in pre-tax Traditional, SEP, or SIMPLE IRAs, the conversion is nearly 100% tax-free. Holding `$50,000` in a pre-tax IRA while converting `$4,300` makes 92.1% (`$3,959`) taxable under the Pro-Rata Rule.
 
-Our Roth IRA calculator models your life until retirement, but the power of the Roth extends far beyond your own lifespan. It is arguably the best generational wealth transfer vehicle in existence. 
+### What are the age 59½ and 5-year rules for tax-free Roth IRA withdrawals?
+You may withdraw your original Roth IRA contributions at any age with zero tax or penalty. To withdraw investment earnings 100% tax-free and penalty-free, you must be at least age 59½ and have satisfied the 5-year clock starting January 1 of the tax year of your first Roth contribution.
 
-If you die with $1 million in a Traditional IRA and leave it to your children, the IRS forces your children to drain the account within 10 years and pay massive income taxes on every dollar they withdraw. Your $1 million legacy might be slashed to $600,000 by the government.
+### Does a Roth IRA have Required Minimum Distributions (RMDs)?
+No. Original Roth IRA owners are completely exempt from lifetime Required Minimum Distributions (RMDs), unlike Traditional IRAs and pre-tax 401(k) accounts, making Roth IRAs an unmatched tool for tax-free legacy compounding.
 
-If you die with $1 million in a Roth IRA and leave it to your children, they inherit the account completely tax-free. They are still required to drain the account within 10 years, but they will owe $0 to the IRS on those withdrawals. 
+## Related Retirement, Investment & Tax Calculators
 
-Furthermore, unlike a Traditional IRA, a Roth IRA has **no Required Minimum Distributions (RMDs)** during your lifetime. The IRS never forces you to withdraw the money. If you don't need the money to live, you can literally let it sit and compound tax-free until the day you die, passing massive wealth to your heirs.
+Build a complete tax-efficient retirement portfolio using our verified sibling calculators:
 
-## Conclusion: Start the Clock Today
-
-The mathematics of compounding interest dictate that time is the most valuable asset you possess. Because the IRS limits how much you can contribute to a Roth IRA each year ($7,000), you cannot "catch up" later in life by dumping $50,000 into the account all at once. If you miss a year, that tax-sheltered space is gone forever.
-
-By utilizing the **Roth IRA Calculator**, you can visualize exactly what is at stake. Even if you can only afford to contribute $100 a month right now, that $100 will compound completely immune to the IRS for the rest of your life. Run the numbers, automate your monthly contributions, and lock in your tax-free retirement today.
+- **Retirement Accounts & Income:** [Retirement Calculator](/calculators/retirement-calculator), [401(k) Calculator](/calculators/401k-calculator), [RMD Calculator](/calculators/rmd-calculator), [Social Security Calculator](/calculators/social-security-calculator), [Annuity Calculator](/calculators/annuity-calculator), and [Annuity Payout Calculator](/calculators/annuity-payout-calculator).
+- **Investing & Compound Growth:** [Compound Interest Calculator](/calculators/compound-interest-calculator), [Investment Calculator](/calculators/investment-calculator), [S&P 500 Calculator](/calculators/s-and-p-500-calculator), [Dividend Reinvestment Calculator](/calculators/dividend-reinvestment-calculator), [Average Return Calculator](/calculators/average-return-calculator), [Mutual Fund Calculator](/calculators/mutual-fund-calculator), and [Bond Calculator](/calculators/bond-calculator).
+- **Savings, Inflation, Taxes & Wealth:** [High-Yield Savings Calculator](/calculators/high-yield-savings-calculator), [Certificate of Deposit Calculator](/calculators/certificate-of-deposit-calculator), [Savings Calculator](/calculators/savings-calculator), [Future Value Calculator](/calculators/future-value-calculator), [Inflation Calculator](/calculators/inflation-calculator), [Income Tax Calculator](/calculators/income-tax-calculator), [Marriage Tax Calculator](/calculators/marriage-tax-calculator), [Net Worth Calculator](/calculators/net-worth-calculator), and [Budget Calculator](/calculators/budget-calculator).

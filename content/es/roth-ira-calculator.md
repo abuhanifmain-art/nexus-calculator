@@ -1,81 +1,100 @@
 ---
 title: "Calculadora Roth IRA"
-metaTitle: "Calculadora Roth IRA | Ahorro para Jubilación sin Impuestos"
-description: "Calcule su saldo estimado de Roth IRA al jubilarse y proyecte cuánta riqueza libre de impuestos puede acumular mediante el interés compuesto."
-metaDescription: "Calculadora Roth IRA gratuita en línea. Estime sus ahorros de jubilación libres de impuestos, proyecte el interés compuesto y planifique su retiro hoy."
-metaKeywords: "calculadora roth ira, calculadora de jubilacion, crecimiento libre de impuestos, interes compuesto, ahorro retiro, roth vs tradicional, limites irs"
+description: "Proyecta tu jubilación libre de impuestos con los límites oficiales IRS 2026, compara Roth vs. IRA Tradicional vs. bróker gravado y verifica las franjas MAGI y Backdoor."
+metaTitle: "Calculadora Roth IRA 2026 — Crecimiento y MAGI"
+metaDescription: "Calculadora Roth IRA 2026: límites oficiales IRS de 7.500 USD y 8.600 USD (+50 años), valor real, Roth vs. Tradicional vs. bróker gravado, MAGI y CSV."
 faqs:
-  - question: "¿Cuál es el límite anual de aportación a una cuenta Roth IRA y qué es la contribución de recuperación?"
-    answer: "El Servicio de Impuestos Internos (IRS) establece un límite máximo de contribución anual combinada para todas sus cuentas IRA (Tradicional y Roth). Para los ahorradores menores de 50 años, el límite estándar es de 7.000 $ anuales, mientras que quienes tienen 50 años o más pueden realizar una aportación adicional de recuperación (catch-up) de 1.000 $, alcanzando un total de 8.000 $ por ejercicio fiscal, siempre que cuenten con ingresos laborales ganados equivalentes."
-  - question: "¿Cómo afectan los límites de ingresos (MAGI) a la elegibilidad para aportar directamente a un Roth IRA?"
-    answer: "Su capacidad para contribuir directamente depende de su Ingreso Bruto Ajustado Modificado (MAGI) y su estado civil tributario. Cuando su MAGI entra en el rango de reducción gradual (phase-out), el monto máximo permitido disminuye proporcionalmente hasta llegar a cero. Si sus ingresos superan el umbral máximo establecido por el IRS, no podrá realizar aportaciones directas, aunque aún podría utilizar estrategias legales como la conversión indirecta."
-  - question: "¿Qué diferencia fiscal existe entre una cuenta Roth IRA y una cuenta IRA Tradicional al jubilarse?"
-    answer: "En una IRA Tradicional, las aportaciones suelen ser deducibles de impuestos hoy, pero tanto el capital como los rendimientos tributan como ingresos ordinarios al retirarlos en la jubilación. En una cuenta Roth IRA, usted invierte dinero por el que ya pagó impuestos; a cambio, todo el crecimiento compuesto y los retiros calificados durante su jubilación están 100 % exentos de impuestos sobre la renta y sobre las ganancias de capital."
-  - question: "¿En qué consiste la regla de los 5 años y los 59 años y medio para realizar retiros sin penalización?"
-    answer: "Para que la extracción de los rendimientos generados en un Roth IRA se considere una distribución calificada libre de impuestos y exenta de la multa del 10 %, deben cumplirse dos condiciones simultáneas: el titular debe haber cumplido al menos 59,5 años de edad y deben haber transcurrido como mínimo cinco años fiscales desde el 1 de enero del primer año en que realizó su primera aportación a cualquier cuenta Roth IRA."
-  - question: "¿Puedo retirar mis aportaciones originales antes de la edad de jubilación si surge una emergencia?"
-    answer: "Sí. Dado que las contribuciones directas a una cuenta Roth IRA se realizan con dinero después de impuestos, las normas fiscales permiten retirar el capital aportado (el principal, sin tocar las ganancias) en cualquier momento, a cualquier edad y por cualquier motivo, sin pagar impuestos adicionales ni sufrir la penalización del 10 %. Esto convierte al Roth IRA en un vehículo de jubilación con una liquidez de respaldo excepcional."
+  - question: "¿Cuáles son los límites oficiales de aportación al Roth IRA en 2026 según el IRS?"
+    answer: "Según el IRS Notice 2025-67 para el año fiscal 2026, el límite anual base subió a `$7,500` USD para menores de 50 años. A partir de los 50 años se añade un complemento catch-up de `$1,100` USD, elevando el máximo anual a `$8,600` USD."
+  - question: "¿Cuáles son los límites de ingresos MAGI para aportar directamente en 2026?"
+    answer: "En 2026 la aportación directa se reduce progresivamente entre `$153,000` y `$168,000` USD para solteros o cabezas de familia, entre `$242,000` y `$252,000` USD para matrimonios en declaración conjunta y entre `$0` y `$10,000` USD en declaración separada conviviendo."
+  - question: "¿Cuántos impuestos ahorra un Roth IRA frente a una cuenta de bróker gravada?"
+    answer: "Empezando a los 30 años con `$10,000`, aportando `$7,500` al año más el extra de `$1,100` desde los 50 al 8,0 % anual, acumulas `$1,628,322` libres de impuestos a los 65 años frente a `$1,295,177` netos en bróker gravado (15 % plusvalías + 0,40 % arrastre): un ahorro fiscal de `$333,145`."
+  - question: "¿Cuándo supera el Roth IRA a un IRA Tradicional con el mismo esfuerzo neto?"
+    answer: "Incluso reinvirtiendo el 100 % de la deducción fiscal del IRA Tradicional en un fondo paralelo gravado, ese fondo paga impuestos sobre plusvalías. Con un tipo del 22 % hoy y 24 % al jubilarse, el Roth gana por `$105,858` (tipo fiscal de equilibrio del 17,5 %)."
+  - question: "¿Cómo calcula el IRS la aportación parcial dentro de la franja MAGI 2026?"
+    answer: "Bajo la Publicación 590-A del IRS, se multiplica el tope anual por la fracción restante de la franja, se redondea hacia arriba al múltiplo de `$10` y se aplica un mínimo legal de `$200`. Un soltero de 35 años con `$160,000` de MAGI puede aportar exactamente `$4,000` directamente."
+  - question: "¿Qué es un Backdoor Roth IRA y cuándo afecta la regla Pro-Rata?"
+    answer: "Quienes superan el límite MAGI realizan una aportación no deducible a un IRA Tradicional y la convierten enseguida a Roth (Formulario 8606). Con `$0` en cuentas IRA pre-impuestos la conversión es ~100 % libre de impuestos; si ya tienes `$50,000` previos, el 92,1 % de una conversión de `$4,300` tributa por la regla Pro-Rata."
+  - question: "¿Cuáles son las reglas de los 59½ años y los 5 años para retirar sin impuestos?"
+    answer: "Tus aportaciones originales pueden retirarse en cualquier momento sin impuestos ni multas. Para retirar las ganancias 100 % libres de impuestos debes cumplir al menos 59½ años y haber mantenido una cuenta Roth abierta durante 5 años fiscales."
+  - question: "¿Tiene el Roth IRA distribuciones mínimas obligatorias (RMD)?"
+    answer: "No. A diferencia de los IRA Tradicionales o 401(k) previos a impuestos, el titular original de un Roth IRA nunca está obligado a retirar RMD en vida, permitiendo acumular patrimonio exento para herederos."
 ---
 
-Planificar la independencia financiera a largo plazo exige comprender no solo qué rentabilidad genera su cartera, sino qué porcentaje de ese patrimonio conservará tras cumplir con el fisco. Una **cuenta Roth IRA** (*Individual Retirement Arrangement*) constituye uno de los vehículos de inversión más eficaces para acumular riqueza, pues permite que el interés compuesto trabaje durante décadas dentro de un escudo fiscal donde las ganancias de capital, los dividendos reinvertidos y los retiros calificados al jubilarse quedan completamente libres de impuestos.
+El **Roth IRA (Individual Retirement Account)** es la cuenta de jubilación con mayor eficiencia fiscal en Estados Unidos y una referencia matemática clave para inversores internacionales que comparan la tributación anticipada frente a cuentas gravadas. Con el **IRS Notice 2025-67**, los límites del año fiscal **2026** ascendieron a **`$7,500`** anuales (**`$8,600`** a partir de los 50 años), ampliando el capital capaz de componer al 100 % libre de impuestos.
 
-*(Nota para inversores internacionales: aunque el Roth IRA se rige por el código tributario del IRS, su matemática de capitalización exenta de impuestos al retiro es equivalente a la de instrumentos como la cuenta TFSA en Canadá o la cuenta ISA en el Reino Unido).*
+Nuestra **Calculadora Roth IRA 2026** integra tres motores precisos: crecimiento mensual compuesto con incremento automático catch-up a los 50 años, comparativa a igual presupuesto neto (**Roth IRA vs. IRA Tradicional con fondo fiscal reinvertido vs. bróker gravado**) y verificador exacto de **elegibilidad MAGI 2026 y regla Pro-Rata Backdoor**. Planifica tu estrategia global junto a nuestra [Calculadora 401(k)](/es/calculadoras/calculadora-401k) y la [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion).
 
-## Funcionamiento Financiero y Fiscal de una Cuenta Roth IRA
+## Fórmula de Capitalización Exenta y Tipo de Equilibrio Fiscal
 
-A diferencia de los planes de pensiones diferidos tradicionales —donde el ahorrador recibe una deducción fiscal inmediata pero asume una factura tributaria futura sobre todo el saldo acumulado—, el modelo Roth invierte la ecuación temporal. Las aportaciones se efectúan con ingresos netos (*después de impuestos*), renunciando al alivio fiscal hoy para blindar todo el crecimiento futuro.
+Para comparar con rigor un Roth IRA frente a un IRA Tradicional (cuyo saldo bruto tributa al tipo marginal en jubilación `t_ret`) bajo el mismo sacrificio neto, sumamos al IRA Tradicional el valor neto tras impuestos de reinvertir cada deducción anual (`S_fondo,neto`):
 
-Este diseño resulta ventajoso por tres motivos matemáticos y patrimoniales:
+$$
+VF_{\text{Roth}} = P_0 \left(1 + \frac{r}{12}\right)^{12n} + \sum_{k=1}^{12n} c_k \left(1 + \frac{r}{12}\right)^{12n - k}, \qquad t_{\text{eq}} = 1 - \frac{VF_{\text{Roth}} - S_{\text{fondo,neto}}}{VF_{\text{Trad,bruto}}}
+$$
 
-1. **Asimetría del crecimiento compuesto:** En horizontes de 25 a 40 años, entre el $75\%$ y el $85\%$ del saldo final de una cartera de renta variable proviene de los rendimientos acumulados, no del capital depositado. Con un Roth IRA, usted tributa únicamente sobre el capital inicial aportado y recibe la totalidad de los intereses libres de impuestos.
-2. **Liquidez flexible sobre el principal:** Las reglas de prelación del IRS estipulan que cualquier extracción de fondos se descuenta primero de las contribuciones directas. Por ello, puede retirar el principal depositado en cualquier momento sin multas ni impuestos, manteniendo los rendimientos intactos hasta después de los 59,5 años.
-3. **Ausencia de Distribuciones Mínimas Obligatorias (RMD):** A diferencia de las cuentas 401(k) o IRA Tradicionales, que obligan al jubilado a extraer y tributar sobre un porcentaje de su saldo desde los 73 o 75 años, el titular original de un Roth IRA jamás está obligado a retirar fondos en vida.
+- **Salto Automático a los 50 Años (`c_k`):** Bajo **IRS Notice 2025-67 (2026)**, al cumplir 50 años tu tope anual suma **`+$1,100`** adicionales (de **`$7,500`** a **`$8,600`**).
+- **Arrastre Fiscal en Bróker Gravado:** Una cuenta ordinaria soporta retención anual sobre dividendos (`0,35 %–0,45 %`) más el impuesto sobre plusvalías al reembolsar (`15 %` en EE. UU., `19 %–28 %` en la Base del Ahorro en España o `30 %` en el PFU francés). Explora el efecto puro del interés compuesto en la [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto).
+- **Tipo Fiscal de Equilibrio (`t_eq`):** Si tu tipo marginal al jubilarte supera `t_eq`, el Roth IRA vence al IRA Tradicional incluso reinvirtiendo cada céntimo del ahorro fiscal inicial.
 
-## Fórmula Matemática de Capitalización y Poder Adquisitivo Real
+## Ejemplo Práctico 2026: Ahorrador de 30 Años al Máximo IRS
 
-Para proyectar con exactitud el patrimonio acumulado al retiro, el cálculo combina el crecimiento exponencial del saldo inicial con el valor futuro de una anualidad de aportaciones periódicas constantes:
+Supón un contribuyente soltero de **30 años** (`$125,000` MAGI, `22 %` tipo marginal actual, `24 %` en jubilación) con **`$10,000`** iniciales que aporta **`$7,500`** al año con el catch-up automático de **`$8,600`** desde los 50 años hasta los **65 años** (`35` años) al **`8,0 %`** nominal (`2,5 %` inflación):
 
-$$VF = VP \cdot (1 + r)^n + C \cdot \left[ \frac{(1 + r)^n - 1}{r} \right]$$
+1. **Aportaciones Totales y Extra Catch-Up:** Desembolsas **`$289,000`** acumulados (`$10,000` iniciales + `$262,500` base + **`$16,500`** en 15 años de catch-up).
+2. **Patrimonio Roth Exento:** A los 65 años alcanzas **`$1,628,322`** nominales (**`$686,128`** en poder adquisitivo actual), de los cuales **`$1,339,322`** (**`82,3 %`**) son ganancias 100 % libres de impuestos (contrasta rentabilidades históricas en la [Calculadora de Rendimiento S&P 500](/es/calculadoras/calculadora-de-rendimiento-sp500)).
+3. **Renta Segura del 4 % Libre de Impuestos:** Equivalente a **`$5,428`/mes** nominales (**`$2,287`/mes** reales) sin retenciones ni RMD obligatorios (simula RMD en cuentas tradicionales con la [Calculadora RMD](/es/calculadoras/calculadora-rmd)).
+4. **Ahorro Fiscal vs. Bróker Gravado:** El mismo plan en bróker ordinario (`15 %` plusvalías + `0,40 %` arrastre) termina en **`$1,295,177`** netos: el Roth IRA te ahorra **`$333,145`** en impuestos.
+5. **Roth vs. IRA Tradicional (`22 %` → `24 %`):** Incluso invirtiendo la deducción fiscal anual (`$284,939` netos), el IRA Tradicional combinado queda en **`$1,522,464`** (`$1,237,525` sin fondo paralelo). El Roth IRA lidera por **`+$105,858`** (`t_eq = 17,5 %`).
 
-Si las aportaciones se depositan al inicio de cada año en lugar de al cierre del ejercicio, el segundo término se multiplica por $(1 + r)$. Las variables son:
+## Tabla Comparativa de Escenarios y Límites MAGI 2026
 
-* $VF$: **Valor Futuro** o saldo total exento de impuestos al alcanzar la edad de jubilación.
-* $VP$: **Valor Presente** o saldo inicial ya acumulado en la cuenta Roth IRA.
-* $C$: **Contribución periódica** anual depositada de forma constante.
-* $r$: **Tasa de rendimiento anual nominal** esperada de la cartera (en formato decimal; por ejemplo, $0.08$ para un $8\%$).
-* $n$: **Horizonte temporal** de inversión en años ($\text{Edad de Jubilación} - \text{Edad Actual}$).
+| Perfil (2026) | Plazo / Retorno | Aporte Anual | Roth Proyectado (Nom. / Real) | Bróker Neto | Impuesto Ahorrado | Tipo Eq. Jub. |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **EE. UU. 30 Años (`$10k`)** | 35 años / 8,0 % | `$7,500` → `$8,600` | `$1,628,322` / `$686,128` | `$1,295,177` | **`$333,145`** | 17,5 % |
+| **EE. UU. 50+ (`$120k`)** | 17 años / 7,5 % | `$8,600` | `$721,810` / `$474,370` | `$619,803` | **`$102,007`** | 20,6 % |
+| **Ref. Europa 32 Años (`12k €`)** | 33 años / 7,5 % | `7 500 €` → `8 600 €` | `1 250 893 €` / `610 015 €` | `871 738 €` | **`379 154 €`** | 20,9 % |
+| **Ref. ETF DE 35 Años (`15k €`)** | 30 años / 7,5 % | `7 500 €` → `8 600 €` | `1 013 828 €` / `527 761 €` | `815 614 €` | **`198 215 €`** | 28,2 % |
 
-Para descontar el efecto de la inflación anual ($i$), la tasa de rentabilidad real ($r_{\text{real}}$) se obtiene mediante la ecuación de Fisher:
+**Franjas MAGI Oficiales IRS 2026:** Soltero / Cabeza de Familia **`$153,000 – $168,000`** (con `$160,000` a los 35 años → `$4,000` directos + `$3,500` Backdoor); Casados Conjunta **`$242,000 – $252,000`** (con `$245,000` a los 50 años → `$6,020` directos + `$2,580` Backdoor); Casados Separada **`$0 – $10,000`**.
 
-$$r_{\text{real}} = \frac{1 + r}{1 + i} - 1$$
+## Regla Pro-Rata, Residencia Fiscal y Aviso Legal
 
-## Ejemplo Práctico Paso a Paso: Proyección de Retiro a 35 Años
+- **Cuidado con la Regla Pro-Rata en Backdoor Roth:** Si mantienes **`$50,000`** en un IRA Tradicional/SEP/SIMPLE antes de convertir **`$4,300`** no deducibles, el **`92,1 %`** (`$3,959`) tributa ese mismo año (`$950` de impuesto al `24 %`). Traspasar saldos previos a un 401(k) empresarial antes del 31 de diciembre elimina el impuesto Pro-Rata.
+- **Residentes Fiscales Fuera de EE. UU.:** Si resides en España o Latinoamérica, revisa el convenio de doble imposición vigente antes de retirar fondos de un Roth IRA, ya que la exención estadounidense no siempre es reconocida localmente. Modela tu carga fiscal en la [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos) y la [Calculadora de Impuesto de Matrimonio](/es/calculadoras/calculadora-impuesto-matrimonio).
+- **Aviso:** Esta herramienta ofrece simulaciones educativas basadas en IRS Notice 2025-67 y no constituye asesoramiento fiscal ni financiero regulado.
 
-Una inversora de **30 años** planifica su jubilación a los **65 años** ($n = 35\text{ años}$). Cuenta con un saldo inicial de $VP = \$12\,000$ y aporta el límite anual de $C = \$7\,000$ al cierre de cada año en un fondo indexado con un rendimiento anual estimado de $r = 8\%$ ($0.08$). Su tipo impositivo marginal estimado durante la jubilación es del $24\%$.
+## Preguntas Frecuentes
 
-1. **Factor de capitalización a 35 años:** $(1 + 0.08)^{35} = (1.08)^{35} \approx 14.785344$.
-2. **Crecimiento del saldo inicial ($VP$):** $VF_{\text{inicial}} = \$12\,000 \times 14.785344 = \$177\,424.13$.
-3. **Crecimiento de las aportaciones ($C$):**
-   $$VF_{\text{aportaciones}} = \$7\,000 \times \left[ \frac{14.785344 - 1}{0.08} \right] = \$7\,000 \times 172.316804 = \$1\,206\,217.63$$
-4. **Saldo total a los 65 años ($VF$):** $\$177\,424.13 + \$1\,206\,217.63 = \$1\,383\,641.76$.
-5. **Desglose y ahorro fiscal neto:**
-   * **Capital total aportado:** $\$12\,000 + (35 \times \$7\,000) = \$257\,000.00$ ($18.57\%$ del fondo).
-   * **Ganancias libres de impuestos:** $\$1\,383\,641.76 - \$257\,000.00 = \$1\,126\,641.76$ ($81.43\%$ del fondo).
-   * **Ahorro fiscal:** En una cuenta tradicional gravada al $24\%$, los impuestos absorberían $\$332\,074.02$, dejando solo $\$1\,051\,567.74$ netos.
+### ¿Cuáles son los límites oficiales de aportación al Roth IRA en 2026 según el IRS?
+Según el IRS Notice 2025-67 para el año fiscal 2026, el límite anual base subió a `$7,500` USD para menores de 50 años. A partir de los 50 años se añade un complemento catch-up de `$1,100` USD, elevando el máximo anual a `$8,600` USD.
 
-## Tabla Comparativa: Roth IRA frente a IRA Tradicional y Cuenta Estándar
+### ¿Cuáles son los límites de ingresos MAGI para aportar directamente en 2026?
+En 2026 la aportación directa se reduce progresivamente entre `$153,000` y `$168,000` USD para solteros o cabezas de familia, entre `$242,000` y `$252,000` USD para matrimonios en declaración conjunta y entre `$0` y `$10,000` USD en declaración separada conviviendo.
 
-| Característica Fiscal | Cuenta Roth IRA | Cuenta IRA Tradicional | Cuenta Sujeta a Impuestos |
-| :--- | :--- | :--- | :--- |
-| **Origen de aportaciones** | Después de impuestos (no deducible) | Antes de impuestos (deducible) | Después de impuestos (no deducible) |
-| **Límite anual (IRS)** | $\$7\,000$ ($\$8\,000$ si tiene $\ge 50$ años) | $\$7\,000$ ($\$8\,000$ si tiene $\ge 50$ años) | Sin límite máximo |
-| **Impuestos sobre dividendos** | $0\%$ (crecimiento blindado) | $0\%$ (diferido hasta el retiro) | Gravado cada año (*tax drag*) |
-| **Tributación en el retiro** | **$0\%$ (100 % libre de impuestos)** | Gravado al $100\%$ como renta ordinaria | Tributa sobre plusvalías |
-| **Retiro de capital (< 59,5 años)** | Libre de impuestos y sin multa | Impuesto sobre la renta + multa $10\%$ | Libre sobre principal |
-| **Retiros Mínimos (RMD)** | **No aplican** en vida del titular | Obligatorios desde los 73 / 75 años | No aplican |
+### ¿Cuántos impuestos ahorra un Roth IRA frente a una cuenta de bróker gravada?
+Empezando a los 30 años con `$10,000`, aportando `$7,500` al año más el extra de `$1,100` desde los 50 al 8,0 % anual, acumulas `$1,628,322` libres de impuestos a los 65 años frente a `$1,295,177` netos en bróker gravado (15 % plusvalías + 0,40 % arrastre): un ahorro fiscal de `$333,145`.
 
-## Consejos Estratégicos y Errores Comunes
+### ¿Cuándo supera el Roth IRA a un IRA Tradicional con el mismo esfuerzo neto?
+Incluso reinvirtiendo el 100 % de la deducción fiscal del IRA Tradicional en un fondo paralelo gravado, ese fondo paga impuestos sobre plusvalías. Con un tipo del 22 % hoy y 24 % al jubilarse, el Roth gana por `$105,858` (tipo fiscal de equilibrio del 17,5 %).
 
-* **Dejar el dinero sin invertir:** Transferir efectivo al Roth IRA y olvidar comprar activos (ETFs, fondos indexados o bonos) es un error frecuente. Si deja el saldo en la cuenta monetaria de liquidación, perderá décadas de capitalización bursátil.
-* **Multa del 6 % por exceso de contribución:** Si un bono laboral eleva su Ingreso Bruto Ajustado Modificado (MAGI) por encima del umbral permitido por el IRS, su aportación directa sufrirá una multa del $6\%$ anual hasta corregirse mediante recaracterización o conversión (*Backdoor Roth IRA*).
-* **Arbitraje de tramos impositivos:** Priorice el Roth IRA cuando su tasa marginal sea baja o moderada ($10\%$ a $22\%$), asegurando un tipo del $0\%$ cuando sus rentas futuras sean mayores.
+### ¿Cómo calcula el IRS la aportación parcial dentro de la franja MAGI 2026?
+Bajo la Publicación 590-A del IRS, se multiplica el tope anual por la fracción restante de la franja, se redondea hacia arriba al múltiplo de `$10` y se aplica un mínimo legal de `$200`. Un soltero de 35 años con `$160,000` de MAGI puede aportar exactamente `$4,000` directamente.
+
+### ¿Qué es un Backdoor Roth IRA y cuándo afecta la regla Pro-Rata?
+Quienes superan el límite MAGI realizan una aportación no deducible a un IRA Tradicional y la convierten enseguida a Roth (Formulario 8606). Con `$0` en cuentas IRA pre-impuestos la conversión es ~100 % libre de impuestos; si ya tienes `$50,000` previos, el 92,1 % de una conversión de `$4,300` tributa por la regla Pro-Rata.
+
+### ¿Cuáles son las reglas de los 59½ años y los 5 años para retirar sin impuestos?
+Tus aportaciones originales pueden retirarse en cualquier momento sin impuestos ni multas. Para retirar las ganancias 100 % libres de impuestos debes cumplir al menos 59½ años y haber mantenido una cuenta Roth abierta durante 5 años fiscales.
+
+### ¿Tiene el Roth IRA distribuciones mínimas obligatorias (RMD)?
+No. A diferencia de los IRA Tradicionales o 401(k) previos a impuestos, el titular original de un Roth IRA nunca está obligado a retirar RMD en vida, permitiendo acumular patrimonio exento para herederos.
+
+## Calculadoras Relacionadas de Jubilación, Inversión e Impuestos
+
+Completa tu planificación patrimonial y fiscal con nuestras herramientas especializadas:
+
+- **Jubilación y Rentas:** [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion), [Calculadora 401(k)](/es/calculadoras/calculadora-401k), [Calculadora RMD](/es/calculadoras/calculadora-rmd), [Calculadora de Seguro Social](/es/calculadoras/calculadora-de-seguro-social), [Calculadora de Anualidad](/es/calculadoras/calculadora-anualidad) y [Calculadora de Pagos de Anualidades](/es/calculadoras/calculadora-de-pagos-de-anualidades).
+- **Inversión e Interés Compuesto:** [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto), [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones), [Calculadora de Rendimiento S&P 500](/es/calculadoras/calculadora-de-rendimiento-sp500), [Calculadora de Reinversión de Dividendos](/es/calculadoras/calculadora-de-reinversion-de-dividendos), [Calculadora de Rendimiento Promedio](/es/calculadoras/calculadora-rendimiento-promedio), [Calculadora de Fondos Mutuos](/es/calculadoras/calculadora-fondos-mutuos) y [Calculadora de Bonos](/es/calculadoras/calculadora-de-bonos).
+- **Ahorro, Inflación, Impuestos y Patrimonio:** [Calculadora de Ahorros de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento), [Calculadora de Certificado de Depósito](/es/calculadoras/calculadora-de-certificado-de-deposito), [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros), [Calculadora de Valor Futuro](/es/calculadoras/calculadora-valor-futuro), [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion), [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos), [Calculadora de Impuesto de Matrimonio](/es/calculadoras/calculadora-impuesto-matrimonio), [Calculadora de Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto) y [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto).

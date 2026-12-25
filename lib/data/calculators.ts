@@ -399,14 +399,53 @@ const baseCalculators: CalculatorDef[] = [
     },
     title: "Roth IRA Calculator",
     category: "Financial",
-    description: "Calculate your estimated Roth IRA balance at retirement and track tax-free growth.",
+    description: "Project tax-free Roth IRA retirement growth under 2026 IRS Notice 2025-67 limits ($7,500 / $8,600 catch-up), compare Traditional IRA & taxable accounts, and check MAGI phase-outs.",
     meta: {
-      title: "Roth IRA Calculator | Tax-Free Retirement Growth",
-      description: "Estimate your Roth IRA savings and see the power of tax-free compound interest with our free calculating tool.",
-      keywords: "roth ira calculator, retirement calculator, tax-free growth, roth ira contribution, ira investment",
-      lastUpdated: "2025-03-01"
+      title: "Roth IRA Calculator 2026 — Tax-Free Growth & MAGI",
+      description: "2026 Roth IRA Calculator: IRS $7,500 / $8,600 catch-up limits, inflation-adjusted wealth, Roth vs. Traditional vs. Taxable comparison, MAGI phase-out & CSV.",
+      keywords: "roth ira calculator 2026, 2026 roth ira contribution limit 7500, roth ira catch up 8600, roth ira magi phase out 2026, backdoor roth pro rata calculator",
+      lastUpdated: "2026-12-25"
     },
-    fields: [], // Handled by custom view
+    translations: {
+      es: {
+        title: "Calculadora Roth IRA",
+        description: "Proyecta el crecimiento libre de impuestos de tu Roth IRA con los límites IRS 2026 ($7.500 / $8.600 desde los 50 años), compara cuentas y verifica tu elegibilidad MAGI.",
+        meta: {
+          title: "Calculadora Roth IRA 2026 — Crecimiento y MAGI",
+          description: "Calculadora Roth IRA 2026: límites IRS $7.500 y $8.600 (+50 años), valor real con inflación, Roth vs. Tradicional vs. bróker gravado, MAGI y CSV.",
+          keywords: "calculadora roth ira 2026, limite roth ira 2026 7500, jubilacion libre impuestos, magi roth ira 2026, backdoor roth ira",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculatrice Roth IRA",
+        description: "Simulez la croissance exonérée d'impôt d'un Roth IRA selon les plafonds IRS 2026 (7 500 $ / 8 600 $ dès 50 ans), comparez avec un PEA/CTO et vérifiez les seuils MAGI.",
+        meta: {
+          title: "Calculatrice Roth IRA 2026 — Croissance & MAGI",
+          description: "Calculatrice Roth IRA 2026 : plafonds IRS 7 500 $ et 8 600 $ (50+ ans), rendement réel, comparatif Traditional IRA / compte-titres, seuils MAGI et CSV.",
+          keywords: "calculatrice roth ira 2026, plafond roth ira 2026 7500, retraite sans impot us, seuils magi roth ira, backdoor roth ira",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Roth IRA Rechner",
+        description: "Berechnen Sie steuerfreies Altersvorsorge-Wachstum nach IRS-Grenzen 2026 (7.500 $ / 8.600 $ ab 50), vergleichen Sie mit ETF-Depot (Teilfreistellung) und prüfen Sie MAGI-Grenzen.",
+        meta: {
+          title: "Roth IRA Rechner 2026 — Steuerfrei & Depot-Check",
+          description: "Roth IRA Rechner 2026: IRS-Limits 7.500 $ & 8.600 $ (ab 50 J.), inflationsbereinigte Rente, Vergleich zu ETF-Depot (Abgeltungsteuer) & Traditional IRA + CSV.",
+          keywords: "roth ira rechner 2026, roth ira limit 2026 7500, steuerfreies rentenwachstum, roth ira vs etf depot deutschland, magi grenzen 2026",
+          lastUpdated: "2026-12-25"
+        }
+      }
+    },
+    fields: [
+      { id: "currentAge", label: "Current Age", type: "years", defaultValue: 30, min: 18, max: 85 },
+      { id: "retirementAge", label: "Retirement Age", type: "years", defaultValue: 65, min: 19, max: 95 },
+      { id: "currentBalance", label: "Current Roth IRA Balance", type: "currency", defaultValue: 10000, min: 0 },
+      { id: "annualContribution", label: "Annual Contribution (2026 Limit $7,500)", type: "currency", defaultValue: 7500, min: 0 },
+      { id: "expectedReturnPct", label: "Expected Annual Return (%)", type: "percent", defaultValue: 8.0, min: 0, max: 20, step: 0.25 },
+      { id: "inflationRatePct", label: "Expected Inflation Rate (%)", type: "percent", defaultValue: 2.5, min: 0, max: 10, step: 0.1 }
+    ],
     logicModule: "financial"
   },
   {

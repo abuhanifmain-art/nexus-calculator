@@ -1,108 +1,100 @@
 ---
 title: "Roth IRA Rechner"
-metaTitle: "Roth IRA Rechner | Steuerfreies Rentenwachstum planen"
-description: "Berechnen Sie Ihr steuerfreies Altersvorsorgevermögen im US-amerikanischen Roth IRA und vergleichen Sie die Nettorendite mit europäischen Vorsorgemodellen."
-metaDescription: "Berechnen Sie steuerfreies Rentenwachstum mit dem Roth IRA Rechner: US-Altersvorsorge, Zinseszins und DACH-Vergleiche (Säule 3a, ETF-Depot) im Detail."
-metaKeywords: "roth ira rechner, steuerfreies rentenwachstum, altersvorsorge berechnen, zinseszins altersvorsorge, us rentenkonto expats, nachsteuerrendite berechnen"
+description: "Berechnen Sie steuerfreies Rentenwachstum nach offiziellen IRS-Limits 2026, vergleichen Sie Roth IRA mit deutschem ETF-Depot (Abgeltungsteuer) & Traditional IRA und prüfen Sie MAGI-Grenzen."
+metaTitle: "Roth IRA Rechner 2026 — Steuerfrei & Depot-Check"
+metaDescription: "Roth IRA Rechner 2026: IRS-Limits 7.500 USD & 8.600 USD (ab 50 J.), inflationsbereinigte Rente, Vergleich zu ETF-Depot (Abgeltungsteuer) & Traditional IRA + CSV."
 faqs:
-  - question: "Was ist ein Roth IRA und wie unterscheidet er sich von der klassischen Altersvorsorge?"
-    answer: "Ein Roth IRA (Individual Retirement Account) ist ein US-amerikanisches Altersvorsorgekonto mit vorgelagerter Besteuerung: Die Einzahlungen erfolgen aus bereits versteuertem Nettoeinkommen und sind steuerlich nicht absetzbar. Dafür wachsen alle Zinsen, Dividenden und Kursgewinne vollkommen steuerfrei heran, und auch die Auszahlung im Ruhestand (ab 59,5 Jahren und mindestens 5 Jahren Kontobestand) ist zu 100 % steuerfrei."
-  - question: "Welche jährlichen Einzahlungsgrenzen und Einkommenslimits gelten beim Roth IRA?"
-    answer: "Im US-Steuerrecht ist der jährliche Höchstbeitrag gesetzlich gedeckelt (aktuell 7.000 USD pro Jahr für Personen unter 50 Jahren sowie 8.000 USD inklusive des sogenannten Catch-up-Beitrags ab 50 Jahren). Zudem sinkt die Berechtigung zur direkten Einzahlung ab einem bestimmten modifizierten Bruttoeinkommen (MAGI), wobei Besserverdiener häufig den legalen Umweg über einen sogenannten Backdoor Roth IRA nutzen."
-  - question: "Was passiert mit einem US-Roth-IRA bei einem Umzug nach Deutschland, Österreich oder in die Schweiz?"
-    answer: "Für Rückkehrer und US-Expats im DACH-Raum hängt die steuerliche Behandlung vom jeweiligen Doppelbesteuerungsabkommen (DBA) ab. Während die USA Auszahlungen steuerfrei belassen, behandeln Deutschland (nach DBA USA-Deutschland Art. 18a) und Österreich den angewachsenen Ertragsanteil bei Auszahlung oft als steuerpflichtige Renten- oder Kapitalleistung. Eine steuerliche Beratung vor dem Wohnsitzwechsel ist daher unerlässlich."
-  - question: "Welche Vorsorgemodelle im DACH-Raum kommen dem Roth-IRA-Prinzip am nächsten?"
-    answer: "In der Schweiz genießen Privatanleger eine ähnliche Struktur von Natur aus, da private Kursgewinne auf Aktien und ETFs steuerfrei sind (nur Dividenden unterliegen der Einkommensteuer). In Deutschland kommt eine kostengünstige Netto-Fondsrentenversicherung (Abgeltungsteuerfreiheit in der Ansparphase, Besteuerung von nur 50 % der Erträge ab 62 Jahren und 12 Jahren Laufzeit) dem Prinzip am nächsten."
-  - question: "Wann ist das Roth-Prinzip (vorgelagerte Steuer) besser als die nachgelagerte Besteuerung?"
-    answer: "Die vorgelagerte Besteuerung (Roth-Prinzip) schlägt die nachgelagerte Besteuerung (wie Traditional IRA, deutsche Basisrente/Rürup oder Schweizer Säule 3a) immer dann, wenn Ihr persönlicher Grenzsteuersatz heute niedriger ist als im späteren Ruhestand – etwa bei Berufseinsteigern, in Teilzeitphasen oder wenn im Alter hohe steuerpflichtige Gesamteinkünfte erwartet werden."
+  - question: "Wie hoch sind die offiziellen IRS-Einzahlungsgrenzen für den Roth IRA 2026?"
+    answer: "Laut IRS Notice 2025-67 steigt das reguläre Einzahlungslimit für das Steuerjahr 2026 auf `7.500 $` USD unter 50 Jahren. Ab dem 50. Lebensjahr erhöht der inflationsangepasste Catch-Up-Beitrag von `1.100 $` das Jahresmaximum auf `8.600 $` USD."
+  - question: "Welche MAGI-Einkommensgrenzen gelten beim Roth IRA im Jahr 2026?"
+    answer: "Für 2026 greift die Abschmelzung (Phase-Out) bei Single / Head of Household zwischen `153.000 $` und `168.000 $`, bei Married Filing Jointly zwischen `242.000 $` und `252.000 $` und bleibt bei Married Filing Separately unverändert bei `0 $` bis `10.000 $`."
+  - question: "Wie groß ist der Steuervorteil gegenüber einem deutschen Aktien-ETF-Depot?"
+    answer: "Bei 15.000 € Startkapital, 7.500 €/Jahr (+1.100 € ab 50 J.) über 30 Jahre zu 7,5 % wächst das steuerfreie Roth-Modell auf 1.013.828 € (527.761 € real). Ein deutsches Aktien-ETF-Depot (effektiv 18,46 % Abgeltungsteuer nach 30 % Teilfreistellung + 0,35 % Vorabpauschale-Drag) landet bei 815.614 € — ein Steuervorteil von 198.215 €."
+  - question: "Wann schlägt das Roth-Prinzip die nachgelagerte Besteuerung (Traditional IRA / Rürup)?"
+    answer: "Sobald Ihr Grenzsteuersatz im Ruhestand über dem exakten Break-Even-Rentensteuersatz liegt. In unserem DACH-Beispiel (35 % heute, 28 % im Alter) liegt der Break-Even bei 28,2 % — wird die Steuererstattung nicht konsequent angelegt, gewinnt das Roth-Modell sogar um +283.872 €."
+  - question: "Wie behandelt Deutschland einen US-Roth-IRA bei Rückkehr aus den USA?"
+    answer: "Nach dem Doppelbesteuerungsabkommen (DBA USA–Deutschland, Art. 18) und deutscher Finanzrechtsprechung bleiben US-Roth-Auszahlungen in Deutschland nicht automatisch steuerfrei; Ertragsanteile können als sonstige Einkünfte oder Kapitalerträge erfasst werden. Vor einem Wegzug ist eine Fachberatung zwingend empfehlenswert."
+  - question: "Welche Altersvorsorge im DACH-Raum kommt dem Roth-IRA-Prinzip am nächsten?"
+    answer: "In der Schweiz sind private Kursgewinne auf Aktien und ETFs regulär steuerfrei (nur Dividenden werden besteuert). In Deutschland ähnelt eine kostengünstige Netto-Fondsrentenversicherung (keine Abgeltungsteuer in der Ansparphase, Halbeinkünfteverfahren ab Alter 62 und 12 Jahren Laufzeit) dem Roth-Prinzip am ehesten."
+  - question: "Wie funktioniert der Backdoor Roth IRA und was löst die Pro-Rata-Regel aus?"
+    answer: "Besserverdiener oberhalb der 2026er MAGI-Grenze zahlen nicht absetzbar in einen Traditional IRA ein und konvertieren sofort in den Roth IRA (IRS Form 8606). Bei `0 $` Vorsteuer-IRA-Guthaben ist dies nahezu steuerfrei; bei `50.000 $` Altbestand werden 92,1 % einer `4.300 $`-Konvertierung nach Pro-Rata steuerpflichtig."
+  - question: "Wann sind Auszahlungen aus dem Roth IRA zu 100 % steuerfrei und RMD-frei?"
+    answer: "Eingezahlte Eigenbeiträge können jederzeit straffrei entnommen werden. Für komplett steuerfreie Ertragsentnahmen müssen das Alter von 59,5 Jahren und die 5-Jahres-Haltefrist erfüllt sein; gesetzliche Mindestentnahmen (RMDs) entfallen zu Lebzeiten vollständig."
 ---
 
-Der **Roth IRA** (*Individual Retirement Account*) gilt weltweit als Referenzmodell für den steuerfreien privaten Vermögensaufbau und ist für zwei Zielgruppen im deutschsprachigen Raum von zentraler Bedeutung: zum einen für Fachkräfte, Entsandte und Auswanderer mit US-Steuerbezug, die ihre Altersvorsorge planen; zum anderen für Anleger in Deutschland, Österreich und der Schweiz, die den mathematischen Unterschied zwischen **vorgelagerter Besteuerung** (Sparbeiträge aus dem Nettoeinkommen, steuerfreie Kapitalerträge) und einem regulär besteuerten Wertpapierdepot simulieren möchten.
+Der **Roth IRA (*Individual Retirement Account*)** ist das weltweit bekannteste Modell für **vorgelagerte Besteuerung**: Beiträge stammen aus bereits versteuertem Nettoeinkommen, während sämtliche Dividenden, Umschichtungen und Kursgewinne über Jahrzehnte vollständig steuerfrei wachsen. Mit **IRS Notice 2025-67** steigen die US-Höchstgrenzen für **2026** auf **`7.500 $`** (**`8.600 $`** ab 50 Jahren) — entscheidend sowohl für US-Expats und Rückkehrer als auch für DACH-Anleger, die den Netto-Vorteil gegenüber einem deutschen **Aktien-ETF-Depot (Abgeltungsteuer mit 30 % Teilfreistellung)** simulieren.
 
----
+Unser **Roth IRA Rechner 2026** vereint drei professionelle Rechenmodule: monatlichen Zinseszins mit automatischem Catch-Up ab 50 Jahren, den 3-Konten-Vergleich bei identischem Netto-Budget (**Roth IRA vs. Traditional IRA mit Steuer-Zusatzdepot vs. ETF-Depot**) sowie die exakte **IRS-2026-MAGI- und Backdoor-Pro-Rata-Prüfung**. Ergänzen Sie Ihre Ruhestandsplanung direkt mit unserem [Rentenrechner](/de/rechner/rentenrechner) und dem [401(k)-Rechner](/de/rechner/401k-rechner).
 
-## Das Prinzip der vorgelagerten Besteuerung im Detail
+## Methodik: Steuerfreier Zinseszins & Break-Even-Rentensteuersatz
 
-In modernen Steuersystemen lassen sich Altersvorsorgekonten in zwei steuerliche Grundtypen unterteilen:
+Um das vorgelagerte Roth-Prinzip fair mit einer nachgelagert besteuerten Vorsorge (Traditional IRA, Rürup-/Basisrente oder Säule 3a mit Steuersatz `t_Rente` im Alter) zu vergleichen, rechnet unser Motor bei identischem Netto-Aufwand ein **reinvestiertes Steuer-Zusatzdepot (`S_Steuer,netto`)** mit:
 
-1. **Nachgelagerte Besteuerung (z. B. Traditional IRA, 401(k), deutsche Basisrente/Rürup, Schweizer Säule 3a):** Die jährlichen Beiträge mindern das heute zu versteuernde Einkommen. Das Kapital wächst während der Ansparphase steuerfrei, wird jedoch bei der Auszahlung im Rentenalter mit dem persönlichen Einkommensteuersatz (bzw. in der Schweiz mit einem reduzierten Kapitalleistungssteuersatz) belegt.
-2. **Vorgelagerte Besteuerung (Roth-Prinzip):** Auf die Einzahlungen erhalten Sie heute keinen Steuerabzug – Sie zahlen aus Ihrem bereits versteuerten Nettogehalt ein. Im Gegenzug greift der Fiskus weder während der mehrjährigen Ansparphase (keine Steuer auf Umschichtungen, Dividenden oder Vorabpauschalen) noch bei der späteren Entnahme im Ruhestand zu.
+$$
+EW_{\text{Roth}} = K_0 \left(1 + \frac{r}{12}\right)^{12n} + \sum_{k=1}^{12n} c_k \left(1 + \frac{r}{12}\right)^{12n - k}, \qquad t_{\text{BE}} = 1 - \frac{EW_{\text{Roth}} - S_{\text{Steuer,netto}}}{EW_{\text{Trad,brutto}}}
+$$
 
-Über lange Anlagehorizonte von 20 bis 40 Jahren entfaltet das Roth-Prinzip eine starke Hebelwirkung: Da der Zinseszinseffekt ab etwa dem fünfzehnten Anlagejahr den Großteil des Endvermögens aus erwirtschafteten Kapitalgewinnen speist, bleibt beim Roth-Modell genau dieser dominierende Ertragsblock zu **100 % steuerfrei**. Voraussetzung für eine steuerfreie Entnahme der Erträge ist nach US-Recht, dass der Kontoinhaber das Alter von **59,5 Jahren** erreicht hat und die erste Einzahlung mindestens **5 Steuerjahre** zurückliegt. Eingezahlte Eigenbeiträge dürfen jederzeit steuer- und straffrei entnommen werden.
+- **Automatisches Catch-Up ab 50 (`c_k`):** Nach **IRS Notice 2025-67 (2026)** erhöht sich der maximale Jahresbeitrag ab dem 50. Lebensjahr um **`+1.100 $`** (von **`7.500 $`** auf **`8.600 $`**).
+- **Deutsches Aktien-ETF-Depot als Benchmark:** Ein reguläres Wertpapierdepot in Deutschland trägt `26,375 %` Abgeltungsteuer inkl. Soli, gemindert durch **30 % Aktienfonds-Teilfreistellung** auf effektiv **`18,46 %`** Endsteuer zzgl. jährlichem Vorabpauschale- bzw. Dividenden-Drag (`~0,35 %`). Prüfen Sie reine Zinseszinskurven im [Zinseszinsrechner](/de/rechner/zinseszinsrechner).
+- **Break-Even-Rentensteuersatz (`t_BE`):** Übersteigt Ihr tatsächlicher Steuersatz im Ruhestand den Wert `t_BE`, schlägt das Roth-Prinzip die nachgelagerte Besteuerung selbst bei 100-%-Wiederanlage der jährlichen Steuerersparnis.
 
----
+## Rechenbeispiel 2026: DACH-ETF-Benchmark (`30 Jahre`) & US-Standard
 
-## Mathematische Formeln für das steuerfreie Rentenwachstum
+Eine **35-jährige Anlegerin** startet mit **`15.000 €`** und spart **`7.500 €`/Jahr** (plus automatischem **`+1.100 €`** Catch-Up ab Alter 50 bis 64) bei **`7,5 %`** Jahresrendite (`2,2 %` Inflation) bis zum **65. Lebensjahr** (`30` Jahre), bei `35 %` heutigem und `28 %` künftigem Grenzsteuersatz:
 
-Um den Endwert eines Roth-Kontos mit einem regulär besteuerten Wertpapierdepot sowie einem nachgelagerten Vorsorgekonto zu vergleichen, nutzt unser Rechner drei Gleichungen.
+1. **Gesamteinzahlungen & Catch-Up-Effekt:** Über 30 Jahre fließen **`256.500 €`** eigenes Kapital (`15.000 €` Start + `225.000 €` Basis + **`16.500 €`** aus 15 Catch-Up-Jahren).
+2. **Steuerfreies Roth-Endkapital:** Zum Rentenbeginn stehen **`1.013.828 €`** nominal (**`527.761 €`** in heutiger Kaufkraft) bereit — davon sind **`757.328 €`** (**`74,7 %`**) komplett steuerfreie Erträge (vergleichen Sie Aktienrenditen im [S&P-500-Renditerechner](/de/rechner/sp500-renditerechner)).
+3. **4-%-Entnahmerente ohne Steuerabzug:** Das Kapital trägt eine monatliche Rente von **`3.379 €`** nominal (**`1.759 €`** real) ohne gesetzliche Mindestentnahmen (prüfen Sie US-Entnahmepflichten im [RMD-Rechner](/de/rechner/rmd-rechner)).
+4. **Steuervorteil gegenüber deutschem ETF-Depot:** Identische Einzahlungen im besteuerten Aktien-ETF-Depot (`18,46 %` effektive Steuer + `0,35 %` Vorabpauschale-Drag) erreichen netto **`815.614 €`** — das Roth-Modell spart exakt **`198.215 €`** Steuern.
+5. **Vorgelagert vs. Nachgelagert (`35 %` → `28 %`):** Ohne Wiederanlage der Steuererstattung erzielt die nachgelagerte Schicht nur **`729.956 €`** netto (`+283.872 €` Vorsprung für Roth); mit diszipliniertem Steuer-Zusatzdepot (`285.465 €`) liegen beide bei `1.015.421 €` nahezu gleichauf (`t_BE = 28,2 %`).
 
-### 1. Steuerfreier Endwert im Roth-Modell
-Ausgehend von einem vorhandenen Startguthaben $K_0$ und konstanten jährlichen Netto-Beiträgen $B_{\text{netto}}$ zum Periodenende lautet der Endwert nach $n$ Jahren:
+## 2026-Benchmarks & Offizielle IRS-MAGI-Grenzen
 
-$$EW_{\text{Roth}} = K_0 \cdot (1 + r)^n + B_{\text{netto}} \cdot \frac{(1 + r)^n - 1}{r}$$
+| Profil (2026) | Dauer / Rendite | Jahresbeitrag | Roth-Endwert (Nom. / Real) | Depot Netto | Steuervorteil | Break-Even-Steuer |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **DE ETF-Benchmark (`15k €`)** | 30 J. / 7,5 % | `7.500 €` → `8.600 €` | `1.013.828 €` / `527.761 €` | `815.614 €` | **`198.215 €`** | 28,2 % |
+| **US 30 Jahre (`10k $`)** | 35 J. / 8,0 % | `7.500 $` → `8.600 $` | `1.628.322 $` / `686.128 $` | `1.295.177 $` | **`333.145 $`** | 17,5 % |
+| **US 50+ Catch-Up (`120k $`)** | 17 J. / 7,5 % | `8.600 $` | `721.810 $` / `474.370 $` | `619.803 $` | **`102.007 $`** | 20,6 % |
+| **EU 30-%-Depot (`12k €`)** | 33 J. / 7,5 % | `7.500 €` → `8.600 €` | `1.250.893 €` / `610.015 €` | `871.738 €` | **`379.154 €`** | 20,9 % |
 
-Da bei qualifizierter Entnahme im Ruhestand keine Steuern anfallen, entspricht dieser Brutto-Endwert exakt Ihrem verfügbaren Netto-Ruhestandskapital.
+**Offizielle IRS-2026-MAGI-Korridore:** Single / HoH **`153.000 $ – 168.000 $`** (bei `160.000 $` mit 35 J. → `4.000 $` direkt + `3.500 $` Backdoor); Married Filing Jointly **`242.000 $ – 252.000 $`** (bei `245.000 $` mit 50 J. → `6.020 $` direkt + `2.580 $` Backdoor); Married Filing Separately **`0 $ – 10.000 $`**.
 
-### 2. Vergleichswert im regulär besteuerten Wertpapierdepot
-Wird dasselbe Netto-Kapital in einem klassischen Depot angelegt und der gesamte Wertzuwachs am Ende mit dem effektiven Kapitalertragsteuersatz $s_{\text{Kap}}$ versteuert, verbleibt netto:
+## Pro-Rata-Falle, DBA-Hinweis & Rechtlicher Disclaimer
 
-$$EW_{\text{Depot, netto}} = EW_{\text{Roth}} - \left[EW_{\text{Roth}} - K_0 - \left(n \cdot B_{\text{netto}}\right)\right] \cdot s_{\text{Kap}}$$
+- **Pro-Rata-Regel beim Backdoor Roth beachten:** Bestehen zum 31. Dezember noch **`50.000 $`** in einem Traditional-, SEP- oder SIMPLE-IRA, werden bei einer **`4.300 $`**-Konvertierung **`92,1 %`** (`3.959 $`) sofort steuerpflichtig (`950 $` Steuer bei `24 %`). Ein vorheriger Rollover in einen 401(k) vermeidet diese Steuerfalle.
+- **Steuerlast im Familienverbund prüfen:** Berechnen Sie Ihre aktuelle Einkommensteuerbelastung im [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner) und [Heiratsstrafe-Rechner](/de/rechner/heiratsstrafe-rechner).
+- **Hinweis:** Alle Berechnungen basieren auf IRS Notice 2025-67 und konstanten Renditeannahmen; sie ersetzen keine individuelle Steuerberatung zu US- oder DACH-Doppelbesteuerungsabkommen.
 
-### 3. Äquivalenzformel zur nachgelagerten Besteuerung
-Wenn Sie bei einem heutigen Grenzsteuersatz $s_{\text{Ein}}$ denselben Netto-Verzicht leisten, können Sie in ein nachgelagert besteuertes Konto den höheren Bruttobetrag $B_{\text{brutto}} = \frac{B_{\text{netto}}}{1 - s_{\text{Ein}}}$ einzahlen. Nach Abzug des Steuersatzes im Ruhestand $s_{\text{Rente}}$ ergibt sich:
+## Häufig Gestellte Fragen
 
-$$EW_{\text{Nachgelagert, netto}} = EW_{\text{Roth}} \cdot \frac{1 - s_{\text{Rente}}}{1 - s_{\text{Ein}}}$$
+### Wie hoch sind die offiziellen IRS-Einzahlungsgrenzen für den Roth IRA 2026?
+Laut IRS Notice 2025-67 steigt das reguläre Einzahlungslimit für das Steuerjahr 2026 auf `7.500 $` USD unter 50 Jahren. Ab dem 50. Lebensjahr erhöht der inflationsangepasste Catch-Up-Beitrag von `1.100 $` das Jahresmaximum auf `8.600 $` USD.
 
-Ist Ihr Steuersatz im Ruhestand höher als heute ($s_{\text{Rente}} > s_{\text{Ein}}$), erzielt das Roth-Modell ein höheres Nettovermögen.
+### Welche MAGI-Einkommensgrenzen gelten beim Roth IRA im Jahr 2026?
+Für 2026 greift die Abschmelzung (Phase-Out) bei Single / Head of Household zwischen `153.000 $` und `168.000 $`, bei Married Filing Jointly zwischen `242.000 $` und `252.000 $` und bleibt bei Married Filing Separately unverändert bei `0 $` bis `10.000 $`.
 
-### Definition der Variablen und Einheiten
-* $EW_{\text{Roth}}$ (**Roth-Endwert**): Steuerfreies Gesamtvermögen zum Renteneintritt in Euro (`€`), Schweizer Franken (`CHF`) oder US-Dollar (`USD`).
-* $K_0$ (**Aktueller Kontostand**): Zu Beginn angespartes Kapital in `€`, `CHF` oder `USD`.
-* $B_{\text{netto}}$ (**Jährlicher Sparbeitrag**): Aus dem Nettoeinkommen geleistete Jahreseinzahlung in `€`, `CHF` oder `USD`.
-* $r$ (**Erwartete Jahresrendite**): Durchschnittliche jährliche Wertentwicklung als Dezimalzahl (z. B. `7,00 %` $= 0,07$).
-* $n$ (**Ansparzeitraum**): Differenz aus geplantem Rentenalter und aktuellem Alter in Jahren (`Jahre`).
-* $s_{\text{Kap}}, s_{\text{Ein}}, s_{\text{Rente}}$ (**Steuersätze**): Effektive Kapitalertragsteuer bzw. Grenzsteuersätze in Erwerbs- und Rentenphase.
+### Wie groß ist der Steuervorteil gegenüber einem deutschen Aktien-ETF-Depot?
+Bei 15.000 € Startkapital, 7.500 €/Jahr (+1.100 € ab 50 J.) über 30 Jahre zu 7,5 % wächst das steuerfreie Roth-Modell auf 1.013.828 € (527.761 € real). Ein deutsches Aktien-ETF-Depot (effektiv 18,46 % Abgeltungsteuer nach 30 % Teilfreistellung + 0,35 % Vorabpauschale-Drag) landet bei 815.614 € — ein Steuervorteil von 198.215 €.
 
----
+### Wann schlägt das Roth-Prinzip die nachgelagerte Besteuerung (Traditional IRA / Rürup)?
+Sobald Ihr Grenzsteuersatz im Ruhestand über dem exakten Break-Even-Rentensteuersatz liegt. In unserem DACH-Beispiel (35 % heute, 28 % im Alter) liegt der Break-Even bei 28,2 % — wird die Steuererstattung nicht konsequent angelegt, gewinnt das Roth-Modell sogar um +283.872 €.
 
-## Schritt-für-Schritt-Rechenbeispiel über 30 Jahre
+### Wie behandelt Deutschland einen US-Roth-IRA bei Rückkehr aus den USA?
+Nach dem Doppelbesteuerungsabkommen (DBA USA–Deutschland, Art. 18) und deutscher Finanzrechtsprechung bleiben US-Roth-Auszahlungen in Deutschland nicht automatisch steuerfrei; Ertragsanteile können als sonstige Einkünfte oder Kapitalerträge erfasst werden. Vor einem Wegzug ist eine Fachberatung zwingend empfehlenswert.
 
-Eine **35-jährige Anlegerin** plant ihren Ruhestand mit **65 Jahren** ($n = 30\text{ Jahre}$). Sie startet mit einem Guthaben von **15.000,00 €** und zahlt jährlich **6.000,00 €** (`500,00 €` monatlich) in ein Welt-Aktienportfolio mit einer durchschnittlichen Rendite von **7,00 % p. a.** ein.
+### Welche Altersvorsorge im DACH-Raum kommt dem Roth-IRA-Prinzip am nächsten?
+In der Schweiz sind private Kursgewinne auf Aktien und ETFs regulär steuerfrei (nur Dividenden werden besteuert). In Deutschland ähnelt eine kostengünstige Netto-Fondsrentenversicherung (keine Abgeltungsteuer in der Ansparphase, Halbeinkünfteverfahren ab Alter 62 und 12 Jahren Laufzeit) dem Roth-Prinzip am ehesten.
 
-1. **Aufzinsungsfaktor über 30 Jahre berechnen:**
-   $$(1 + 0,07)^{30} = 1,07^{30} \approx 7,612255$$
+### Wie funktioniert der Backdoor Roth IRA und was löst die Pro-Rata-Regel aus?
+Besserverdiener oberhalb der 2026er MAGI-Grenze zahlen nicht absetzbar in einen Traditional IRA ein und konvertieren sofort in den Roth IRA (IRS Form 8606). Bei `0 $` Vorsteuer-IRA-Guthaben ist dies nahezu steuerfrei; bei `50.000 $` Altbestand werden 92,1 % einer `4.300 $`-Konvertierung nach Pro-Rata steuerpflichtig.
 
-2. **Wachstum des Startguthabens ermitteln:**
-   $$EW_{\text{Start}} = 15.000,00\text{ €} \cdot 7,612255 = 114.183,83\text{ €}$$
+### Wann sind Auszahlungen aus dem Roth IRA zu 100 % steuerfrei und RMD-frei?
+Eingezahlte Eigenbeiträge können jederzeit straffrei entnommen werden. Für komplett steuerfreie Ertragsentnahmen müssen das Alter von 59,5 Jahren und die 5-Jahres-Haltefrist erfüllt sein; gesetzliche Mindestentnahmen (RMDs) entfallen zu Lebzeiten vollständig.
 
-3. **Endwert der laufenden Jahresbeiträge berechnen:**
-   $$EW_{\text{Beiträge}} = 6.000,00\text{ €} \cdot \frac{7,612255 - 1}{0,07} = 6.000,00\text{ €} \cdot 94,460786 = 566.764,72\text{ €}$$
+## Weiterführende Altersvorsorge-, Geldanlage- & Steuerrechner
 
-4. **Steuerfreies Gesamtvermögen und Gewinnanteil bestimmen:**
-   $$EW_{\text{Roth}} = 114.183,83\text{ €} + 566.764,72\text{ €} = 680.948,55\text{ €}$$
-   * **Gesamte Eigenbeiträge:** $15.000,00\text{ €} + (30 \cdot 6.000,00\text{ €}) = 195.000,00\text{ €}$ (`28,64 %` Anteil)
-   * **Steuerfreier Kapitalertrag:** $680.948,55\text{ €} - 195.000,00\text{ €} = 485.948,55\text{ €}$ (`71,36 %` Anteil)
+Planen Sie Vermögensaufbau, Rente und Steueroptimierung ganzheitlich mit unseren spezialisierten Rechnern:
 
-5. **Steuervorteil gegenüber DACH-Standarddepots quantifizieren:**
-   * Gegenüber voller deutscher Abgeltungsteuer inkl. Solidaritätszuschlag (`26,375 %` auf `485.948,55 €` Gewinn): **128.168,93 € Steuerersparnis** (Netto-Depotwert sonst `552.779,62 €`).
-   * Gegenüber einem deutschen Aktien-ETF-Depot mit `30 %` Teilfreistellung (`18,4625 %` effektive Steuer): **89.718,25 € Steuerersparnis** (Netto-Depotwert sonst `591.230,30 €`).
-   * Gegenüber der österreichischen Kapitalertragsteuer (`27,50 %` KESt): **133.635,85 € Steuerersparnis** (Netto-Depotwert sonst `547.312,70 €`).
-
----
-
-## Systemvergleich: Roth IRA vs. Altersvorsorge im DACH-Raum
-
-| Kriterium | US Roth IRA (USA) | Aktien-ETF-Depot (Deutschland) | Netto-Fondsrente (Deutschland) | Wertpapierdepot (Österreich) | Freies Depot / Säule 3a (Schweiz) |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Einzahlungsquelle** | Nettoeinkommen | Nettoeinkommen | Nettoeinkommen | Nettoeinkommen | Netto (Depot) / Brutto-Abzug (3a) |
-| **Jährliches Limit** | 7.000 USD (ab 50 J.: 8.000 USD) | Unbegrenzt | Unbegrenzt | Unbegrenzt | Unbegrenzt / 7.258 CHF (3a) |
-| **Steuer Ansparphase** | **0,00 %** (steuerfrei) | Vorabpauschale (`18,46 %` eff.) | **0,00 %** (steuerfreie Wechsel) | `27,50 %` KESt auf Ausschüttungen | Kursgewinne **0,00 %**, Dividenden als Einkommen |
-| **Steuer Auszahlung** | **0,00 %** (ab 59,5 J. & 5 J.) | `18,4625 %` auf Gewinn | Halbeinkünfteverfahren (ab 62 J./12 J.) | `27,50 %` KESt auf Kursgewinne | Kursgewinne **0,00 %** / Reduzierter Satz (3a) |
-
----
-
-## Wichtige Praxis-Hinweise und typische Planungsfehler
-
-* **Einkommensgrenzen und Umwandlungsstrategie:** Wer in den USA die Einkommensgrenzen überschreitet, darf nicht direkt in einen Roth IRA einzahlen, kann jedoch häufig Beiträge über einen nicht abzugsfähigen Traditional IRA einzahlen und zeitnah in einen Roth IRA umwandeln.
-* **Wegzugsrisiko für Rückkehrer in den DACH-Raum:** Planen Sie nach einigen Berufsjahren in den USA die Rückkehr nach Deutschland, Österreich oder in die Schweiz, prüfen Sie vor dem Wohnsitzwechsel das Doppelbesteuerungsabkommen, da die US-Steuerfreiheit der Erträge im europäischen Wohnsitzstaat oft nicht vollständig übernommen wird.
-* **Vorzeitige Entnahme von Erträgen vermeiden:** Während Sie eingezahlte Nennbeträge beim Roth IRA jederzeit abheben dürfen, lösen vorzeitige Entnahmen des *Gewinnanteils* vor dem Alter von 59,5 Jahren in den USA Einkommensteuer plus **10,00 % Strafsteuer** aus.
+- **Altersvorsorge & Rentenplanung:** [Rentenrechner](/de/rechner/rentenrechner), [401(k)-Rechner](/de/rechner/401k-rechner), [RMD-Rechner](/de/rechner/rmd-rechner), [Sozialversicherungsrechner](/de/rechner/sozialversicherungsrechner), [Annuitätenrechner](/de/rechner/annuitaetenrechner) und [Rentenauszahlungsrechner](/de/rechner/rentenauszahlungsrechner).
+- **Geldanlage & Zinseszins:** [Zinseszinsrechner](/de/rechner/zinseszinsrechner), [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner), [S&P-500-Renditerechner](/de/rechner/sp500-renditerechner), [Dividenden-Reinvestitionsrechner](/de/rechner/dividenden-reinvestitionsrechner), [Durchschnittliche-Rendite-Rechner](/de/rechner/durchschnittliche-rendite-rechner), [Investmentfonds-Rechner](/de/rechner/investmentfonds-rechner) und [Anleihenrechner](/de/rechner/anleihenrechner).
+- **Sparen, Inflation, Steuern & Vermögen:** [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner), [Festgeld-Rechner](/de/rechner/festgeld-rechner), [Spar-Rechner](/de/rechner/spar-rechner), [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner), [Inflationsrechner](/de/rechner/inflationsrechner), [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner), [Heiratsstrafe-Rechner](/de/rechner/heiratsstrafe-rechner), [Nettovermögen-Rechner](/de/rechner/nettovermoegen-rechner) und [Budgetrechner](/de/rechner/budgetrechner).
