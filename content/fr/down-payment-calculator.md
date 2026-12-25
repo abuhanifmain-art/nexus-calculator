@@ -1,79 +1,89 @@
 ---
-title: "Calculateur d'Apport Initial"
-metaTitle: "Calculateur d'Apport Initial : Immobilier et Automobile"
-description: "Calculez l'apport initial idéal pour un achat immobilier ou automobile, mesurez son impact sur la mensualité et les intérêts totaux, ou déterminez l'apport requis pour une mensualité cible."
-metaDescription: "Calculez votre apport initial pour acheter un logement ou un véhicule : impact sur la mensualité, les intérêts totaux et l'apport requis par objectif."
-metaKeywords: "calculateur apport initial, calcul apport maison, acompte voiture, mise de fonds hypothèque, mensualité cible crédit, tableau d'amortissement, TAEG, frais de notaire"
+title: "Calculateur d'Apport Initial & Frais de Notaire"
+description: "Simulez en 2026 votre apport personnel immobilier ou auto : apport + frais de notaire, comparaison 3,5%–20%, budget d'achat maximal et délai d'épargne."
+metaTitle: "Calculateur Apport Initial 2026 — Notaire & Prêt"
+metaDescription: "Calculez gratuitement votre apport initial en 2026 : apport personnel, frais de notaire ancien ou neuf, comparatif 3,5% à 20%, budget maximal et épargne."
+metaKeywords: "calculateur apport initial 2026, apport personnel immobilier frais de notaire, combien apport pret immobilier france, apport voiture 20 4 10, capacite achat apport, epargne achat immobilier"
 faqs:
-  - question: "Quel pourcentage d'apport initial les banques exigent-elles en France, en Belgique, en Suisse et au Canada ?"
-    answer: "En France, les banques demandent généralement au moins 10 % du prix d'achat pour couvrir les frais de notaire et de garantie. En Belgique, la Banque nationale plafonne couramment la quotité financée à 90 % pour une résidence principale (10 % d'apport hors droits d'enregistrement). En Suisse, un minimum légal de 20 % de fonds propres est requis (dont au moins 10 % hors deuxième pilier LPP). Au Canada et au Québec, la mise de fonds minimale débute à 5 % jusqu'à 500 000 CAD, mais descendre sous 20 % déclenche l'assurance prêt hypothécaire SCHL."
-  - question: "Pourquoi recommande-t-on un apport de 20 % lors de l'achat d'une voiture neuve à crédit ?"
-    answer: "Une voiture neuve perd typiquement 20 % à 25 % de sa valeur dès sa première année de circulation. Sans apport initial suffisant, le solde restant dû sur votre crédit dépasse rapidement la valeur vénale du véhicule : en cas de revente anticipée ou de sinistre total, l'indemnité d'assurance ne suffit alors plus à solder le prêt."
-  - question: "Comment fonctionne le calcul inversé à partir d'une mensualité cible ?"
-    answer: "Le mode objectif de mensualité inverse la formule d'amortissement : à partir de la mensualité maximale que vous souhaitez consacrer au remboursement, du taux et de la durée, le calculateur détermine le capital maximal empruntable, puis le soustrait du prix d'achat pour afficher exactement l'apport initial à réunir."
-  - question: "Faut-il mobiliser toute son épargne pour maximiser son apport personnel ?"
-    answer: "Non. Vider totalement ses livrets d'épargne pour augmenter l'apport expose à de graves tensions de trésorerie dès les premiers mois (travaux imprévus, ameublement, régularisation fiscale, panne de véhicule). Conservez impérativement une épargne de précaution équivalente à trois à six mois de dépenses courantes avant de fixer votre apport net."
-  - question: "Les frais de notaire et droits de mutation sont-ils inclus dans l'apport initial saisi ?"
-    answer: "Non. L'apport saisi dans le calculateur vient directement réduire le capital emprunté sur le prix vendeur du bien. Vous devez donc d'abord retrancher de votre épargne disponible les frais d'acquisition annexes (7 % à 8 % de frais de notaire dans l'ancien en France, droits d'enregistrement en Belgique ou taxe de bienvenue au Québec) afin d'obtenir votre apport net réel."
+  - question: "Quel apport total prévoir pour acheter un bien ancien de 320 000 € en France en 2026 ?"
+    answer: "En immobilier ancien, les frais de notaire avoisinent 7,8 % (24 960 € sur 320 000 €). En ajoutant 15 % d'apport sur le prix net vendeur (48 000 €), votre trésorerie totale à mobiliser atteint 72 960 € pour un emprunt de 272 000 € (mensualité de 1 563,55 €/mois sur 20 ans à 3,40 %)."
+  - question: "Les banques françaises exigent-elles un apport minimum en 2026 ?"
+    answer: "Oui, dans la grande majorité des dossiers, les banques demandent un apport couvrant au minimum les frais de notaire et de garantie (soit environ 10 % dans l'ancien ou 3 %–4 % dans le neuf), tout en respectant le plafond HCSF de 35 % de taux d'endettement et 25 ans de durée."
+  - question: "Quel prix immobilier maximal puis-je viser avec 70 000 € d'épargne disponible ?"
+    answer: "Selon la formule Prix Max = Trésorerie / (Apport % + Frais %), avec 70 000 € d'épargne visant 15 % d'apport plus 7,8 % de frais de notaire (22,8 % au total), votre prix maximal finançable est de 307 017,54 €."
+  - question: "Combien de mois faut-il pour épargner 72 960 € avec 25 000 € de départ sur un livret à 2,4 % ?"
+    answer: "En partant de 25 000 € et en mettant de côté 1 000 €/mois rémunérés à 2,4 % net, vous atteignez 72 960 € en 44 mois (3 ans et 8 mois), dont 4 243,38 € d'intérêts cumulés."
+  - question: "Comment fonctionnent les plafonds 2026 et l'assurance PMI pour un achat aux États-Unis ?"
+    answer: "Aux États-Unis, les plafonds 2026 atteignent 832 750 USD en prêt conforme FHFA et 541 287 USD en plancher FHA. Sous 20 % d'apport, l'assurance PMI s'applique jusqu'à 78 % LTV (ou à vie en prêt FHA sous 10 % d'apport)."
+  - question: "Combien économise un apport de 20 % par rapport à 10 % sur une maison de 425 000 USD ?"
+    answer: "À 6,50 % sur 30 ans (PMI 0,65 %), passer de 10 % à 20 % abaisse la mensualité initiale de 2 624,85 USD à 2 149,03 USD, supprime 22 583,44 USD de PMI et réduit les intérêts de 54 207 USD — soit 76 790 USD d'économie globale."
+  - question: "Quel apport personnel conseiller pour un crédit auto (règle 20/4/10) ?"
+    answer: "La règle 20/4/10 recommande au moins 20 % d'apport, 4 ans maximum de remboursement et moins de 10 % du revenu brut mensuel consacré à la voiture. Sur 38 000 USD (8 % taxes/carte grise), cela représente 10 640 USD au comptant et 720,93 USD/mois à 6,50 %."
+  - question: "Faut-il injecter toute son épargne dans l'apport immobilier ?"
+    answer: "Non : conservez impérativement une épargne de précaution (3 à 6 mois de dépenses courantes) après le passage chez le notaire afin d'absorber travaux, taxe foncière ou imprévus sans crédit à la consommation."
 ---
 
-L'**apport initial** — appelé **apport personnel** en France et en Belgique, **fonds propres** en Suisse ou **mise de fonds** au Canada — constitue le premier levier d'optimisation de tout achat immobilier ou automobile financé à crédit. En diminuant le capital emprunté, il allège vos mensualités, comprime les intérêts sur l'ensemble du **tableau d'amortissement** et améliore votre profil de risque bancaire afin d'obtenir un meilleur **TAEG** (taux annuel effectif global).
+Préparer un achat immobilier ou automobile en **2026** exige de raisonner en **trésorerie globale à mobiliser** : l'**apport personnel** sur le prix vendeur, augmenté des **frais de notaire** (`~7,5%–8%` dans l'ancien, `~2,5%–3%` dans le neuf en France) ou des frais de clôture à l'étranger.
 
-Notre **Calculateur d'Apport Initial** fonctionne dans les deux sens : il évalue instantanément la mensualité, les intérêts cumulés et le coût total à partir d'un apport en montant ou en pourcentage, et intègre un **mode objectif de mensualité** qui déduit à rebours l'apport exact requis pour respecter votre budget.
+Notre **Calculateur d'Apport Initial 2026** réunit trois outils de décision immédiats—**Trésorerie Totale & Comparatif 4 Paliers (`3,5%` à `20%`)**, **Budget Maximal Inversé & Mensualité Cible** et **Calendrier d'Épargne sur Livret**—avec graphiques SVG natifs, préréglages France/US/Allemagne/Espagne/Auto et export CSV.
 
-## Formules de l'Apport Initial et du Calcul par Mensualité Cible
+---
 
-Le calcul relie le prix d'achat, l'apport mobilisé et les conditions du prêt, exprimés en **euros (€)**.
+## Formule d'Apport Total, Frais de Notaire et Prix Maximal
 
-### 1. Simulation directe : mensualité, intérêts et coût global
+Pour un prix d'achat `P`, un taux d'apport `d` et des frais annexes `c`, la trésorerie requise `C_{\text{total}}` et le budget maximal `P_{\max}` accessible avec votre épargne disponible `C_{\text{dispo}}` obéissent à :
 
-Pour un prix $P$, un apport $E = P \times \frac{p}{100}$, un capital emprunté $C = \max(0,\, P - E)$, un taux annuel $t_{\text{ann}}$ ($r = t_{\text{ann}}/12$) et $A$ années ($n = 12A$ mois), la mensualité fixe vaut :
+$$
+C_{\text{total}} = P(d + c), \qquad P_{\max} = \frac{C_{\text{dispo}}}{d + c}, \qquad L = P(1 - d)
+$$
 
-$$M = C \times \frac{r(1 + r)^n}{(1 + r)^n - 1} \qquad \text{(ou } M = \frac{C}{n} \text{ si } r = 0\text{)}$$
+Prolongez cette simulation avec notre [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire), la [Calculatrice 30 Ans](/fr/calculatrices/calculatrice-hypothecaire-30-ans), la [Calculatrice 15 Ans](/fr/calculatrices/calculatrice-hypothecaire-15-ans), l'[Amortissement Hypothécaire](/fr/calculatrices/calculateur-amortissement-hypothecaire) et le [Remboursement Hypothécaire](/fr/calculatrices/calculateur-remboursement-hypothecaire).
 
-Les intérêts cumulés ($I_{\text{tot}}$) et le décaissement global apport inclus ($K_{\text{tot}}$) s'écrivent :
+---
 
-$$I_{\text{tot}} = (M \times n) - C, \qquad K_{\text{tot}} = E + (M \times n) = P + I_{\text{tot}}$$
+## Études de Cas 2026 : Immobilier France (320 000 €) vs États-Unis (`$425,000`)
 
-### 2. Mode objectif de mensualité (calcul inversé)
+| Scénario 2026 | Apport + Frais | Trésorerie Totale | Emprunt | Mensualité Initiale | Coût Total Intérêts |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **FR Immobilier Ancien `320 000 €`** (`15%` + `7,8%` notaire, `3,40%`, 20a) | `48 000 €` + `24 960 €` | **`72 960 €`** | `272 000 €` | **`1 563,55 €/mois`** | `103 251,84 €` |
+| **US `3,5%` FHA (`$425k`)** (`3,5%` + `3%` closing, `6,50%`, 30a) | `$14,875` + `$12,750` | **`$27,625`** | `$417,301` | `$2,825.61`/mois *(MIP inclus)* | `$532,246` + `$67,671` MIP |
+| **US `10%` Conv. (`$425k`)** (`10%` + `3%`, `6,50%`, PMI `0,65%`) | `$42,500` + `$12,750` | **`$55,250`** | `$382,500` | `$2,624.85`/mois *(PMI mois 109)* | `$487,858` + `$22,583` PMI |
+| **US `20%` Sans PMI (`$425k`)** (`20%` + `3%`, `6,50%`, 30a) | `$85,000` + `$12,750` | **`$97,750`** | `$340,000` | **`$2,149.03`/mois** | **`$433,651`** (`$0` PMI) |
 
-Pour une mensualité maximale souhaitée ($M_{\text{cible}}$), le capital maximal empruntable ($C_{\max}$) et l'apport minimal requis ($E_{\text{requis}}$) s'obtiennent par inversion :
+Pour les projets outre-Atlantique, notez les plafonds **2026** FHFA (`$832,750`) et FHA (`$541,287` à `$1,249,125`) et affinez votre montage via le [Calculateur Prêt FHA](/fr/calculatrices/calculateur-pret-fha) et le [Rachat de Crédit Immobilier](/fr/calculatrices/calculateur-de-rachat-de-credit-immobilier).
 
-$$C_{\max} = M_{\text{cible}} \times \frac{(1 + r)^n - 1}{r(1 + r)^n}, \qquad E_{\text{requis}} = \max(0,\, P - C_{\max})$$
+---
 
-* **$P$, $E$ et $p$** : prix vendeur du bien, apport net affecté au prix et pourcentage correspondant.
-* **$C$, $r$ et $n$** : capital emprunté, taux mensuel périodique et nombre total d'échéances.
-* **$M_{\text{cible}}$ et $E_{\text{requis}}$** : mensualité cible hors assurances annexes et apport minimal nécessaire pour l'atteindre.
+## Capacité d'Achat Inversée, Épargne & Crédit Auto (`20/4/10`)
 
-## Exemple Chiffré Pas à Pas : Logement à 320 000 € et Mensualité Cible
+* **Budget Maximal (Mode 2) :** Avec **`70 000 €`** de trésorerie (`15%` apport + `7,8%` notaire = `22,8%`), vous financez jusqu'à **`307 017,54 €`**. Pour limiter la mensualité sur `320 000 €` à `1 400 €/mois`, l'apport requis s'établit à `76 451,56 €` (`23,9%`). Confrontez votre projet avec l'[Abordabilité Maison](/fr/calculatrices/calculateur-abordabilite-maison), [Louer vs Acheter](/fr/calculatrices/calculateur-louer-vs-acheter), [Calculateur de Loyer](/fr/calculatrices/calculateur-de-loyer), [Immobilier](/fr/calculatrices/calculatrice-immobilier), [Propriété Locative](/fr/calculatrices/calculateur-propriete-locative) et [Taux de Capitalisation](/fr/calculatrices/calculateur-de-taux-de-capitalisation).
+* **Plan d'Épargne (Mode 3) :** En partant de `25 000 €` avec `1 000 €/mois` sur un livret à `2,4%`, vous réunissez `72 960 €` en **`44` mois** (`4 243,38 €` d'intérêts). Utilisez aussi [Épargne Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement), [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne), [Budget](/fr/calculatrices/calculateur-budget) et [Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net).
+* **Crédit Auto (`20/4/10`) :** Sur `$38,000` (`8%` taxes = `$3,040`), `20%` d'apport (`$7,600`) totalisent `$10,640` au comptant et `$720.93`/mois sur 4 ans (`6,50%`). Comparez vos financements avec [Prêt Auto](/fr/calculatrices/calculatrice-pret-auto), [Prêt Auto d'Occasion](/fr/calculatrices/calculatrice-de-pret-auto-d-occasion), [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret), [Amortissement](/fr/calculatrices/calculatrice-amortissement) et [Calculateur TAEG](/fr/calculatrices/calculateur-taeg).
 
-Un ménage acquiert un appartement **320 000 €** avec **20 % d'apport net** (**64 000 €**, frais de notaire payés à part), complété par un crédit fixe à **3,60 %** sur **25 ans** ($n = 300$).
+---
 
-1. **Capital emprunté et facteur de capitalisation** : $C = 320\,000 - 64\,000 = \mathbf{256\,000\text{ €}}$. Avec $r = 0{,}003$ exact, $(1{,}003)^{300} \approx \mathbf{2{,}456292}$.
-2. **Mensualité capital et intérêts** :
-   $$M = 256\,000 \times \frac{0{,}003 \times 2{,}456292}{2{,}456292 - 1} = \mathbf{1\,295{,}37\text{ €/mois}}$$
-3. **Intérêts et coût global** : le total versé au prêteur atteint **388 610,08 €**, dont **132 610,08 €** d'intérêts cumulés, soit un coût global apport compris de **452 610,08 €**.
-4. **Calcul inversé pour une mensualité cible de 1 150 €** : aux mêmes taux et durée,
-   $$C_{\max} = 1\,150 \times \frac{2{,}456292 - 1}{0{,}003 \times 2{,}456292} = \mathbf{227\,271{,}51\text{ €}}, \qquad E_{\text{requis}} = 320\,000 - 227\,271{,}51 = \mathbf{92\,728{,}49\text{ €}}$$
-   Atteindre **1 150 €/mois** exige donc **28,98 % d'apport**, soit **28 728,49 €** d'épargne supplémentaire.
+## Questions Fréquentes
 
-## Impact Comparé du Taux d'Apport sur un Achat de 320 000 €
+### Quel apport total prévoir pour acheter un bien ancien de 320 000 € en France en 2026 ?
+Avec `15%` d'apport (`48 000 €`) et `7,8%` de frais de notaire (`24 960 €`), la trésorerie totale à prévoir est de **72 960 €** (`1 563,55 €/mois` sur `20` ans à `3,40%`).
 
-À taux constant (**3,60 %** sur **25 ans**), chaque palier de **5 % d'apport** (16 000 €) allège durablement l'emprunt :
+### Les banques françaises exigent-elles un apport minimum en 2026 ?
+Oui, elles exigent généralement de financer au moins les frais de notaire et de garantie (`~10%` dans l'ancien) tout en respectant les règles HCSF (`35%` d'endettement maximal).
 
-|Taux d'Apport|Apport Initial|Capital Emprunté|Mensualité|Intérêts Totaux|Coût Total|Économie vs 5 %|
-|:---|:---|:---|:---|:---|:---|:---|
-|**5 %**|16 000 €|304 000 €|1 538,25 €|157 474,47 €|477 474,47 €|Référence (0 €)|
-|**10 %**|32 000 €|288 000 €|1 457,29 €|149 186,34 €|469 186,34 €|**8 288,13 €**|
-|**15 %**|48 000 €|272 000 €|1 376,33 €|140 898,21 €|460 898,21 €|**16 576,26 €**|
-|**20 %**|64 000 €|256 000 €|**1 295,37 €**|**132 610,08 €**|**452 610,08 €**|**24 864,39 €**|
-|**30 %**|96 000 €|224 000 €|1 133,45 €|116 033,82 €|436 033,82 €|**41 440,65 €**|
+### Quel prix immobilier maximal puis-je viser avec 70 000 € d'épargne disponible ?
+En divisant `70 000 €` par `22,8%` (`15%` apport + `7,8%` frais), votre budget maximal atteint **307 017,54 €**.
 
-Passer de **5 % à 20 %** (+48 000 €) réduit la mensualité de **242,88 €/mois** et supprime **24 864,39 € d'intérêts** — un gain garanti équivalent à **51,8 %** de l'apport additionnel, avant même les économies d'assurance. Sur une voiture neuve de **35 000 €** financée à **5,50 %** sur **48 mois**, verser **20 % d'apport** (**7 000 €**) ramène pareillement la mensualité de **813,98 €** à **651,18 €** (-162,80 €/mois) et économise **814,18 €** d'intérêts tout en protégeant contre la décote initiale.
+### Combien de mois faut-il pour épargner 72 960 € avec 25 000 € de départ sur un livret à 2,4 % ?
+Avec `1 000 €/mois` épargnés à `2,4%`, vous atteignez `72 960 €` en **44 mois** (`4 243,38 €` d'intérêts).
 
-## Seuils Bancaires Francophones et Pièges à Éviter
+### Comment fonctionnent les plafonds 2026 et l'assurance PMI pour un achat aux États-Unis ?
+En 2026, le plafond FHFA est **`$832,750`** et le plancher FHA **`$541,287`**. Sous `20%` d'apport, le PMI s'arrête à `78%` LTV en prêt conventionnel mais reste dû à vie en FHA sous `10%`.
 
-* **Isoler les frais d'acquisition de votre apport net** : Retranchez toujours de votre épargne les frais de notaire (7 % à 8 % dans l'ancien en France, 2 % à 3 % dans le neuf), les droits d'enregistrement régionaux en Belgique, les frais de registre foncier en Suisse ou la taxe de bienvenue au Québec avant de renseigner votre apport net.
-* **Respecter les seuils d'assurance et de quotité** : En **France**, viser 10 % à 20 % facilite le respect du plafond HCSF de 35 % sur 25 ans ; en **Belgique**, passer sous 80 % de quotité empruntée améliore sensiblement le barème ; en **Suisse**, les **20 %** de fonds propres exigés doivent inclure au moins **10 % hors deuxième pilier LPP** ; au **Canada**, franchir **20 % de mise de fonds** supprime totalement la prime d'assurance **SCHL** (jusqu'à 4 % du prêt).
-* **Préserver une épargne de précaution et comparer au TAEG** : Conservez trois à six mois de charges courantes liquides après signature pour absorber travaux ou imprévus, et vérifiez si votre épargne financière placée rapporte davantage net d'impôt que le TAEG de l'emprunt.
-* **Éviter le crédit automobile sans apport sur longue durée** : Emprunter 100 % du prix d'un véhicule neuf sur 60 à 72 mois crée presque systématiquement une dette résiduelle supérieure à la valeur argus dès la première année, exposant à une perte sèche en cas de revente anticipée ou de sinistre total.
+### Combien économise un apport de 20 % par rapport à 10 % sur une maison de 425 000 USD ?
+Il abaisse la mensualité de `$2,624.85` à **`$2,149.03`**, efface **`$22,583.44`** de PMI et économise **`$54,207`** d'intérêts (**`$76,790`** au total).
+
+### Quel apport personnel conseiller pour un crédit auto (règle 20/4/10) ?
+Visez **`20%` d'apport**, maximum `4` ans de crédit et `< 10%` de votre revenu brut (`$10,640` cash et `$720.93`/mois sur `$38,000` à `6,50%`).
+
+### Faut-il injecter toute son épargne dans l'apport immobilier ?
+Non : gardez toujours `3` à `6` mois de dépenses en épargne liquide disponible après l'achat.

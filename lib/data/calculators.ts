@@ -3717,33 +3717,54 @@ This FHA Loan Calculator helps first-time homebuyers and existing owners estimat
     },
     title: "Down Payment Calculator",
     category: "Financial",
-    description: "Calculate your ideal down payment for a house, car, or other purchase, and see how it affects your loan.",
+    description: "Calculate exact 2026 cash-to-close (down payment + closing costs), 3.5% FHA vs. 5%/10%/20% PMI-free tiers, reverse buying power, and HYSA savings timeline.",
     meta: {
-      title: "Down Payment Calculator | Estimate Your Deposit",
-      description: "Free online Down Payment Calculator. Find out how much you need to save for a house or car down payment and how it impacts your monthly mortgage or auto loan payments.",
-      keywords: "down payment calculator, house down payment, car down payment, deposit calculator, mortgage deposit",
-      lastUpdated: "2025-06-01"
+      title: "Down Payment Calculator 2026 — Cash, PMI & Goal",
+      description: "Free 2026 Down Payment Calculator: model cash-to-close, closing costs, 3.5% FHA vs. 20% PMI-free tiers, 2026 FHFA limits, buying power & HYSA timeline.",
+      keywords: "down payment calculator 2026, cash to close calculator, 3.5 fha vs 20 percent down, pmi drop off 78 ltv, house down payment savings goal, closing costs calculator",
+      lastUpdated: "2026-12-25"
     },
-    fields: [],
-    logicModule: "financial",
-    seoContent: `
-## How to Use the Down Payment Calculator
-
-Whether you're buying a house, a car, or any other large purchase requiring financing, your down payment plays a critical role in your overall loan terms. This Down Payment Calculator helps you determine how much money you need upfront and how different down payment amounts will affect your monthly payments.
-
-### Why Your Down Payment Matters
-
-The down payment is the initial, upfront portion of the total cost that you pay out of pocket. 
-
-*   **Lower Monthly Payments:** A larger down payment reduces the principal amount you need to borrow, which directly lowers your monthly payments.
-*   **Less Interest Paid:** Because you're borrowing less money, you will pay less total interest over the life of the loan.
-*   **Better Interest Rates:** Lenders often offer lower interest rates to borrowers who can put down a larger deposit, as it reduces the lender's risk.
-*   **Avoiding PMI:** In real estate, putting down at least 20% of the home's purchase price usually allows you to avoid paying Private Mortgage Insurance (PMI), which can save you thousands of dollars over time.
-
-### Saving for a Down Payment
-
-Saving a significant amount of money takes time and discipline. Consider setting up a dedicated savings account or automating your savings to steadily build your down payment fund over time.
-    `
+    translations: {
+      es: {
+        title: "Calculadora de Pago Inicial y Entrada",
+        description: "Calcula en 2026 el efectivo total para comprar vivienda o coche: entrada + ITP/gastos, comparativa 3,5%–20%, poder de compra inverso y plan de ahorro.",
+        meta: {
+          title: "Calculadora Pago Inicial 2026 — Entrada y Gastos",
+          description: "Calcula gratis tu pago inicial en 2026: entrada de vivienda o coche, ITP y gastos de escritura, comparativa de tramos, poder de compra y tiempo de ahorro.",
+          keywords: "calculadora pago inicial 2026, entrada hipoteca gastos itp, calculadora enganche casa auto, cuanto ahorrar para comprar piso, hipoteca 80 por ciento",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculateur d'Apport Initial & Frais de Notaire",
+        description: "Simulez en 2026 votre apport personnel immobilier ou auto : apport + frais de notaire, comparaison 3,5%–20%, budget d'achat maximal et délai d'épargne.",
+        meta: {
+          title: "Calculateur Apport Initial 2026 — Notaire & Prêt",
+          description: "Calculez gratuitement votre apport initial en 2026 : apport personnel, frais de notaire ancien ou neuf, comparatif 3,5% à 20%, capacité d'achat et épargne.",
+          keywords: "calculateur apport initial 2026, apport personnel immobilier frais de notaire, combien apport pret immobilier, apport voiture credit auto, epargne achat maison",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Anzahlung & Eigenkapital Rechner",
+        description: "Berechne 2026 Eigenkapital & Kaufnebenkosten für Haus oder Auto: 3,5%–20% Vergleich, umgekehrte Kaufkraft-Formel, Tagesgeld-Sparziel und CSV-Export.",
+        meta: {
+          title: "Anzahlung & Eigenkapital Rechner 2026 — Haus/Auto",
+          description: "Berechne 2026 gratis Anzahlung, Eigenkapital & Kaufnebenkosten (Grunderwerbsteuer, Notar, Makler) für Haus oder Auto inkl. Vergleich, Kaufkraft & Sparplan.",
+          keywords: "anzahlung rechner 2026, eigenkapital rechner hauskauf, kaufnebenkosten berechnen, anzahlung auto finanzierung, wie viel eigenkapital immobilie",
+          lastUpdated: "2026-12-25"
+        }
+      }
+    },
+    fields: [
+      { id: "purchasePrice", label: "Purchase Price", type: "number", defaultValue: 425000 },
+      { id: "downPaymentPct", label: "Down Payment (%)", type: "number", defaultValue: 10 },
+      { id: "closingCostsPct", label: "Closing Costs (%)", type: "number", defaultValue: 3.0 },
+      { id: "interestRatePct", label: "Interest Rate (%)", type: "number", defaultValue: 6.5 },
+      { id: "loanTermYears", label: "Loan Term (Years)", type: "number", defaultValue: 30 },
+      { id: "pmiAnnualRatePct", label: "Annual PMI Rate (%)", type: "number", defaultValue: 0.65 }
+    ],
+    logicModule: "financial"
   },
   {
     slug: "future-value-calculator",

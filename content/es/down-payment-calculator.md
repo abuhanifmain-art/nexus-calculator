@@ -1,90 +1,89 @@
 ---
-title: "Calculadora de Pago Inicial"
-metaTitle: "Calculadora de Pago Inicial | Enganche, Cuota e Interés"
-description: "Calcula el pago inicial o enganche necesario para comprar una vivienda o un automóvil, evalúa su efecto en la cuota mensual y determina el depósito requerido para ajustarte a tu presupuesto."
-metaDescription: "Calcula el pago inicial o enganche ideal para tu casa o auto. Compara cuotas mensuales, intereses totales y el depósito necesario según tu presupuesto."
-metaKeywords: "calculadora de pago inicial, enganche de casa, entrada hipoteca, depósito para auto, relación préstamo valor, cuota mensual hipoteca, seguro hipotecario"
+title: "Calculadora de Pago Inicial y Entrada"
+description: "Calcula en 2026 el efectivo total para comprar vivienda o coche: entrada + ITP/gastos, comparativa 3,5%–20%, poder de compra inverso y plan de ahorro."
+metaTitle: "Calculadora Pago Inicial 2026 — Entrada y Gastos"
+metaDescription: "Calcula gratis tu pago inicial en 2026: entrada de vivienda o coche, ITP y gastos de escritura, comparativa de tramos, poder de compra y tiempo de ahorro."
+metaKeywords: "calculadora pago inicial 2026, entrada hipoteca gastos itp, calculadora enganche casa auto, cuanto ahorrar para comprar piso, hipoteca 80 por ciento, regla 20 4 10 coche"
 faqs:
-  - question: "¿Qué porcentaje de pago inicial se recomienda aportar al comprar una vivienda?"
-    answer: "El umbral de referencia en España, Latinoamérica y Estados Unidos es el 20 % del valor del inmueble. Este porcentaje permite encuadrarse dentro del límite bancario habitual del 80 % de financiación, acceder a un tipo de interés nominal (TIN) más competitivo y evitar recargos como seguros hipotecarios adicionales o avales de terceros."
-  - question: "¿Los impuestos y gastos de escrituración están incluidos dentro del pago inicial?"
-    answer: "No. El pago inicial o entrada se descuenta directamente del precio de compraventa para reducir el capital del préstamo. Los impuestos de transmisión (ITP o IVA), notaría, registro de la propiedad, tasación y gestoría se abonan aparte al contado, lo que suele exigir un ahorro adicional de entre el 8 % y el 12 % del precio de la vivienda."
-  - question: "¿Cómo puedo calcular el enganche exacto necesario para lograr una cuota mensual determinada?"
-    answer: "Debes aplicar el cálculo inverso de anualidades: a partir de tu cuota mensual objetivo, la tasa de interés y el plazo elegido, la calculadora determina el capital máximo financiable y lo resta del precio de compra. La diferencia resultante es el pago inicial mínimo que debes aportar para no superar tu límite mensual."
-  - question: "¿Cuánto pago inicial conviene dar al financiar un automóvil nuevo?"
-    answer: "La pauta financiera más prudente es aportar al menos un 20 % del precio del vehículo. Dado que un automóvil nuevo suele perder entre un 15 % y un 25 % de su valor comercial durante el primer año, un enganche insuficiente provoca que el saldo pendiente del crédito supere rápidamente al valor real de reventa del coche."
-  - question: "¿Siempre resulta rentable aportar el mayor pago inicial posible?"
-    answer: "No necesariamente. Aunque un enganche más alto reduce de forma directa los intereses acumulados y la cuota mensual, vaciar el fondo de emergencia para aumentar el depósito puede obligarte a recurrir después a tarjetas de crédito o préstamos personales con una TAE muy superior a la de la hipoteca."
+  - question: "¿Cuánto dinero ahorrado necesito realmente para comprar una vivienda de 300.000 € en España en 2026?"
+    answer: "En España los bancos financian normalmente hasta el 80% del valor de compra o tasación (20% de entrada = 60.000 €) y debes sumar alrededor de un 10% de impuestos y gastos de compraventa (ITP del 6%–10% en segunda mano o 10% IVA + AJD en obra nueva, notaría y registro = 30.000 €). En total necesitas 90.000 € en efectivo (30% del precio)."
+  - question: "¿Cuál es la cuota mensual en una vivienda de 300.000 € con 20% de entrada al 3,20% a 25 años?"
+    answer: "Con 60.000 € de entrada (hipoteca de 240.000 € al 80% LTV) a un 3,20% TIN durante 25 años, la cuota mensual resulta en 1.163,23 €/mes y los intereses totales acumulados ascienden a 108.968,87 €."
+  - question: "¿Qué precio máximo de vivienda puedo comprar si tengo 75.000 € ahorrados?"
+    answer: "Aplicando la fórmula inversa Precio Máximo = Efectivo / (Entrada + Gastos), con 75.000 € disponibles y la regla habitual del 30% total (20% entrada + 10% gastos/ITP), tu precio máximo de compra es exactamente 250.000 € (50.000 € de entrada y 25.000 € de impuestos y escritura)."
+  - question: "¿Cuánto tiempo tardaré en ahorrar 90.000 € para la entrada si ya tengo 30.000 €?"
+    answer: "Partiendo de 30.000 € y ahorrando 1.100 €/mes en una cuenta remunerada al 2,5% TAE, alcanzarás el objetivo de 90.000 € en 50 meses (4 años y 2 meses), generando 6.193,16 € en intereses."
+  - question: "¿Cómo funcionan los límites y el seguro PMI si compro casa en Estados Unidos en 2026?"
+    answer: "En EE. UU. puedes comprar desde el 3% (Convencional) o 3,5% (FHA), con límites 2026 FHFA de 832.750 USD y piso FHA de 541.287 USD. Sin embargo, aportar menos del 20% exige pagar seguro hipotecario PMI (cancelable al 78% LTV) o MIP vitalicio en préstamos FHA."
+  - question: "¿Cuánto ahorra dar el 20% frente al 10% de entrada en una casa de 425.000 USD en EE. UU.?"
+    answer: "A 6,50% a 30 años (PMI 0,65%), pasar del 10% al 20% de enganche rebaja la cuota inicial de 2.624,85 USD a 2.149,03 USD/mes, elimina 22.583,44 USD de PMI y recorta 54.207 USD en intereses: un ahorro combinado de 76.790 USD."
+  - question: "¿Qué enganche se recomienda al financiar un coche (regla 20/4/10)?"
+    answer: "Para evitar depreciación negativa, la regla 20/4/10 sugiere dar al menos un 20% de entrada, financiar a un máximo de 4 años y no destinar más del 10% del ingreso bruto mensual al vehículo. En un coche de 38.000 USD (8% impuestos), supone 10.640 USD al contado y 720,93 USD/mes al 6,50%."
+  - question: "¿Es mejor aportar todo mi ahorro a la entrada o conservar un fondo de emergencia?"
+    answer: "Conserva siempre un colchón líquido de 3 a 6 meses de gastos tras firmar la escritura. Quedarte a cero tras pagar entrada e impuestos te expone a recurrir a financiación cara ante cualquier reforma o imprevisto."
 ---
 
-El **pago inicial** —conocido como **entrada** en España y **enganche** o **pie** en Latinoamérica— es la porción del precio de una vivienda o vehículo que el comprador desembolsa al contado con fondos propios al firmar la compraventa. El resto constituye el capital principal financiado mediante préstamo bancario.
+Al comprar vivienda o coche en **2026**, el error más común es calcular solo el porcentaje de **entrada (enganche)** olvidando los **impuestos y gastos de escritura** (*ITP*, *IVA*, notaría y registro). En España y Europa, esos gastos añaden en torno al **`10%`** del precio, elevando la liquidez real necesaria al **`30%`** cuando el banco financia el `80%`.
 
-Definir con precisión ese depósito, ya sea en euros (€) o en dólares estadounidenses (USD), condiciona simultáneamente tu patrimonio neto inicial, la relación préstamo-valor que determina el tipo de interés nominal (TIN) y la Tasa Anual Equivalente (TAE), la cuota mensual y el coste acumulado en intereses.
+Nuestra **Calculadora de Pago Inicial 2026** incluye tres simuladores en tiempo real—**Efectivo al Cierre y Comparativa de 4 Niveles**, **Poder de Compra Inverso y Cuota Objetivo** y **Calendario de Ahorro con Cuenta Remunerada**—con gráficos SVG nativos, escenarios para España, EE. UU., Alemania, Francia y Auto, y exportación CSV.
 
-## Ecuaciones del Pago Inicial y Cuota Objetivo
+---
 
-El modelo vincula el precio de adquisición con el sistema francés de cuotas constantes tanto en sentido directo como en sentido inverso (despejar el depósito necesario para fijar una cuota máxima).
+## Fórmula del Efectivo Total y del Precio Máximo de Compra
 
-### 1. Cálculo directo de financiación y coste
+Dado el precio `P`, el porcentaje de entrada `d` y el porcentaje de impuestos/gastos `c`, el efectivo total requerido `C_{\text{cierre}}` y el precio máximo alcanzable `P_{\max}` a partir de tus ahorros disponibles `C_{\text{disp}}` son:
 
-Si $V$ es el precio total y $p$ el porcentaje de entrada, el pago inicial ($E$), el capital financiado ($P$) y la relación préstamo-valor ($\text{RPV}$) son:
+$$
+C_{\text{cierre}} = P(d + c), \qquad P_{\max} = \frac{C_{\text{disp}}}{d + c}, \qquad L = P(1 - d)
+$$
 
-$$E = V \cdot \frac{p}{100}, \qquad P = V - E, \qquad \text{RPV} = \frac{P}{V} \times 100$$
+Compara tu cuota y cuadro de amortización completo con nuestra [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas), [Hipoteca a 30 Años](/es/calculadoras/calculadora-de-hipoteca-a-30-anos), [Hipoteca a 15 Años](/es/calculadoras/calculadora-de-hipoteca-a-15-anos), [Amortización de Hipoteca](/es/calculadoras/calculadora-amortizacion-hipoteca) y [Pago de Hipoteca](/es/calculadoras/calculadora-pago-hipoteca).
 
-Con una tasa mensual efectiva $i = \frac{\text{TIN}}{12 \times 100}$ y $n$ mensualidades, la cuota mensual fija ($M$), el interés total ($I_{\text{total}}$) y el desembolso global ($D_{\text{total}}$) responden a:
+---
 
-$$M = P \cdot \frac{i(1 + i)^n}{(1 + i)^n - 1}$$
+## Casos Reales 2026: Vivienda en España (300.000 €) vs. Casa en EE. UU. (`$425,000`)
 
-$$I_{\text{total}} = (M \cdot n) - P, \qquad D_{\text{total}} = E + (M \cdot n)$$
+| Escenario 2026 | Entrada + Gastos | Efectivo Total al Cierre | Préstamo | Cuota Mensual Inicial | Intereses Totales |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **España Vivienda `300.000 €`** (`20%` + `10%` ITP/gastos, `3,20%`, 25a) | `60.000 €` + `30.000 €` | **`90.000 €`** | `240.000 €` | **`1.163,23 €/mes`** | `108.968,87 €` |
+| **EE. UU. `3,5%` FHA (`$425k`)** (`3,5%` + `3%` cierre, `6,50%`, 30a) | `$14,875` + `$12,750` | **`$27,625`** | `$417,301` | `$2,825.61`/mes *(incl. MIP)* | `$532,246` + `$67,671` MIP |
+| **EE. UU. `10%` Conv. (`$425k`)** (`10%` + `3%`, `6,50%`, PMI `0,65%`) | `$42,500` + `$12,750` | **`$55,250`** | `$382,500` | `$2,624.85`/mes *(PMI mes 109)* | `$487,858` + `$22,583` PMI |
+| **EE. UU. `20%` Sin PMI (`$425k`)** (`20%` + `3%`, `6,50%`, 30a) | `$85,000` + `$12,750` | **`$97,750`** | `$340,000` | **`$2,149.03`/mes** | **`$433,651`** (`$0` PMI) |
 
-### 2. Cálculo inverso para una cuota mensual objetivo
+Si financias en Estados Unidos, recuerda los límites oficiales **2026**: techo conforme FHFA de **`$832,750`** y piso FHA de **`$541,287`** (hasta `$1,249,125` en zonas de alto coste). Simula opciones FHA y refinanciación en la [Calculadora Préstamo FHA](/es/calculadoras/calculadora-prestamo-fha) y la [Calculadora de Refinanciamiento Hipotecario](/es/calculadoras/calculadora-de-refinanciamiento-hipotecario).
 
-Cuando partes de un límite presupuestario mensual ($M_{\text{obj}}$), el capital máximo financiable ($P_{\text{máx}}$) y el depósito mínimo requerido ($E_{\text{req}}$) se despejan directamente:
+---
 
-$$P_{\text{máx}} = M_{\text{obj}} \cdot \frac{(1 + i)^n - 1}{i(1 + i)^n}, \qquad E_{\text{req}} = \max\!\left(0,\; V - P_{\text{máx}}\right)$$
+## Poder de Compra Inverso, Plan de Ahorro y Compra de Coche
 
-Definición de variables:
+* **Poder de Compra (Modo 2):** Con **75.000 €** ahorrados bajo la regla española del `30%` (`20%` entrada + `10%` ITP/gastos), tu precio máximo de compra es **250.000 €**. Si en cambio quieres limitar tu cuota hipotecaria sobre `300.000 €` a `1.000 €/mes`, necesitarás `93.677,87 €` de entrada (`31,2%`). Valida tu presupuesto global con la [Asequibilidad de Vivienda](/es/calculadoras/calculadora-asequibilidad-vivienda), [Alquilar vs. Comprar](/es/calculadoras/calculadora-alquilar-vs-comprar), [Calculadora de Alquiler](/es/calculadoras/calculadora-de-alquiler), [Bienes Raíces](/es/calculadoras/calculadora-bienes-raices), [Propiedad en Alquiler](/es/calculadoras/calculadora-propiedad-alquiler) y [Cap Rate](/es/calculadoras/calculadora-de-cap-rate).
+* **Calendario de Ahorro (Modo 3):** Con `30.000 €` iniciales y `1.100 €/mes` al `2,5%` TAE, reúnes los `90.000 €` necesarios en **`50` meses** (`6.193,16 €` en intereses). Optimiza tu liquidez con [Cuenta de Ahorros de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento), [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros), [Presupuesto](/es/calculadoras/calculadora-presupuesto) y [Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto).
+* **Financiación de Vehículo (`20/4/10`):** Para un coche de `$38,000` (`8%` impuestos = `$3,040`), dar `20%` (`$7,600`) supone `$10,640` al contado y `$720.93`/mes a 4 años (`6,50%`). Compara ofertas en [Préstamo de Auto](/es/calculadoras/calculadora-prestamo-auto), [Autos Usados](/es/calculadoras/calculadora-de-prestamos-de-autos-usados), [Préstamos](/es/calculadoras/calculadora-de-prestamos), [Amortización](/es/calculadoras/calculadora-de-amortizacion) y [Calculadora TAE](/es/calculadoras/calculadora-tae).
 
-* **$V$:** Precio total del inmueble o vehículo.
-* **$E$ y $p$:** Importe monetario del pago inicial y su porcentaje sobre $V$.
-* **$P$:** Capital principal financiado por la entidad bancaria.
-* **$i$ y $n$:** Tipo de interés mensual efectivo y plazo total en meses.
-* **$M_{\text{obj}}$ y $E_{\text{req}}$:** Cuota mensual deseada y pago inicial necesario para alcanzarla.
+---
 
-## Ejemplo Numérico Paso a Paso: Vivienda y Cuota Objetivo
+## Preguntas Frecuentes
 
-Analicemos la compra de una vivienda de **300.000 €** con hipoteca fija al **4,20 % TIN anual** a **25 años** (300 meses) y un **pago inicial del 20 %**.
+### ¿Cuánto dinero ahorrado necesito realmente para comprar una vivienda de 300.000 € en España en 2026?
+Al financiar el `80%`, necesitas **60.000 €** (`20%` entrada) más aproximadamente **30.000 €** (`10%` en ITP/IVA, notaría y registro): **90.000 €** en efectivo total.
 
-1. **Entrada y capital financiado:**
-   $E = 300.000 \times 0,20 = 60.000\text{ €}$, por lo que $P = 240.000\text{ €}$ y la relación préstamo-valor queda en el **80 %**.
-2. **Tasa mensual y factor compuesto:**
-   $$i = \frac{4,20}{12 \times 100} = 0,0035, \qquad (1 + 0,0035)^{300} \approx 2,85241720$$
-3. **Cuota fija, intereses y desembolso total:**
-   $$M = 240.000 \times \frac{0,0035 \times 2,85241720}{2,85241720 - 1} = 1.293,46\text{ €/mes}$$
-   En 300 recibos se abonan 388.038,47 € al banco, de los cuales **148.038,47 €** son intereses. Sumando los 60.000 € de entrada, el desembolso global alcanza **448.038,47 €**.
-4. **Cálculo inverso para limitar la cuota a 1.150,00 €/mes:**
-   Con el mismo factor de anualidad ($0,0053894232$), el préstamo máximo viable es:
-   $$P_{\text{máx}} = \frac{1.150,00}{0,0053894232} = 213.380,91\text{ €}$$
-   Así, el comprador necesita un enganche requerido de **86.619,09 €**, equivalente al **28,87 %** del precio de la vivienda.
+### ¿Cuál es la cuota mensual en una vivienda de 300.000 € con 20% de entrada al 3,20% a 25 años?
+Una hipoteca de `240.000 €` al `3,20%` durante `25` años arroja una cuota de **1.163,23 €/mes** y `108.968,87 €` en intereses totales.
 
-## Comparativa del Pago Inicial en una Compra de 300.000 €
+### ¿Qué precio máximo de vivienda puedo comprar si tengo 75.000 € ahorrados?
+Dividiendo `75.000 €` entre `0,30` (`20%` entrada + `10%` gastos) obtienes un precio máximo exacto de **250.000 €**.
 
-La tabla muestra el efecto de modificar el porcentaje de entrada sobre el mismo inmueble de 300.000 € al 4,20 % TIN a 25 años, manteniendo fijo el tipo para aislar el impacto puro del capital prestado:
+### ¿Cuánto tiempo tardaré en ahorrar 90.000 € para la entrada si ya tengo 30.000 €?
+Aportando `1.100 €/mes` en una cuenta remunerada al `2,5%` TAE alcanzarás los `90.000 €` en **50 meses** (ganando `6.193,16 €` en intereses).
 
-| Pago Inicial (%) | Entrada (€) | Préstamo ($P$) | Relación Préstamo-Valor | Cuota Mensual | Intereses Totales | Ahorro frente al 5 % |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **5 %** | 15.000 € | 285.000 € | 95 % | 1.535,99 € | 175.795,68 € | 0,00 € |
-| **10 %** | 30.000 € | 270.000 € | 90 % | 1.455,14 € | 166.543,28 € | 9.252,40 € |
-| **15 %** | 45.000 € | 255.000 € | 85 % | 1.374,30 € | 157.290,87 € | 18.504,81 € |
-| **20 %** | 60.000 € | 240.000 € | 80 % | 1.293,46 € | 148.038,47 € | 27.757,21 € |
-| **25 %** | 75.000 € | 225.000 € | 75 % | 1.212,62 € | 138.786,06 € | 37.009,62 € |
-| **30 %** | 90.000 € | 210.000 € | 70 % | 1.131,78 € | 129.533,66 € | 46.262,02 € |
+### ¿Cómo funcionan los límites y el seguro PMI si compro casa en Estados Unidos en 2026?
+En 2026 el límite FHFA es **`$832,750`** y el piso FHA **`$541,287`**. Con menos del `20%` pagas PMI convencional (se cancela al `78%` LTV) o MIP vitalicio en FHA si das menos del `10%`.
 
-Cada tramo de 5 puntos adicionales (15.000 € más de entrada) recorta la cuota en **80,84 € mensuales** y ahorra **9.252,40 €** en intereses. En el mercado bancario real, cruzar el umbral del 20 % amplifica aún más esa ventaja al suprimir seguros hipotecarios obligatorios y abrir acceso a diferenciales más bajos.
+### ¿Cuánto ahorra dar el 20% frente al 10% de entrada en una casa de 425.000 USD en EE. UU.?
+Reduce la cuota inicial de `$2,624.85` a **`$2,149.03`/mes**, ahorra **`$22,583.44`** en PMI y **`$54,207`** en intereses (**`$76,790`** en total).
 
-## Errores Frecuentes al Planificar el Pago Inicial
+### ¿Qué enganche se recomienda al financiar un coche (regla 20/4/10)?
+Al menos **`20%` de entrada**, máximo `4` años de plazo y cuota total inferior al `10%` de tu ingreso bruto (`$10,640` al contado y `$720.93`/mes en un coche de `$38,000` al `6,50%`).
 
-* **Confundir ahorro total con entrada disponible:** Impuestos de transmisión (ITP o IVA), notaría, registro y tasación absorben entre un 8 % y un 12 % adicional. Para aportar el 20 % de entrada en vivienda habitual suele requerirse ahorrar cerca del 30 % del precio.
-* **Vaciar por completo el fondo de emergencia:** Descapitalizarse para subir el enganche deja al hogar expuesto a imprevistos o reparaciones, lo que puede forzar deuda posterior en tarjetas a una TAE muy superior. Reserva siempre de tres a seis meses de gastos líquidos.
-* **Ignorar el coste de oportunidad:** Retrasar años la compra para reunir un 10 % extra resulta contraproducente si la vivienda se encarece más rápido que el rendimiento neto de tu ahorro o si repuntan los tipos hipotecarios.
-* **Subestimar la depreciación en vehículos:** Aportar menos del 15 % o 20 % en un coche nuevo financiado a 60–84 meses genera patrimonio negativo durante los primeros años, obligándote a cubrir la diferencia en caso de siniestro o venta anticipada.
+### ¿Es mejor aportar todo mi ahorro a la entrada o conservar un fondo de emergencia?
+Mantén siempre una reserva intocable de `3` a `6` meses de gastos básicos después de pagar la entrada y la escritura.

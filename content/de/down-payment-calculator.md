@@ -1,100 +1,89 @@
 ---
-title: "Anzahlungsrechner: Eigenkapital für Immobilien & Auto"
-metaTitle: "Anzahlungsrechner | Eigenkapital für Haus & Auto berechnen"
-description: "Berechnen Sie die optimale Anzahlung für Immobilien oder Fahrzeuge, vergleichen Sie Kreditraten nach Beleihungsauslauf und ermitteln Sie mit der Zahlungsziel-Funktion das nötige Eigenkapital für Ihre Wunschrate."
-metaDescription: "Berechnen Sie, wie viel Anzahlung (Eigenkapital) Sie für ein Haus oder Auto benötigen. Sehen Sie, wie sich die Anzahlung auf Ihren Kredit auswirkt."
-metaKeywords: "anzahlungsrechner, eigenkapital berechnen, eigenkapital hauskauf, anzahlung auto, beleihungsauslauf, baufinanzierung eigenkapital, kaufnebenkosten"
+title: "Anzahlung & Eigenkapital Rechner"
+description: "Berechne 2026 Eigenkapital & Kaufnebenkosten für Haus oder Auto: 3,5%–20% Vergleich, umgekehrte Kaufkraft-Formel, Tagesgeld-Sparziel und CSV-Export."
+metaTitle: "Anzahlung & Eigenkapital Rechner 2026 — Haus/Auto"
+metaDescription: "Berechne 2026 gratis Anzahlung, Eigenkapital & Kaufnebenkosten (Grunderwerbsteuer, Notar, Makler) für Haus oder Auto inkl. Vergleich, Kaufkraft & Sparplan."
+metaKeywords: "anzahlung rechner 2026, eigenkapital rechner hauskauf, kaufnebenkosten berechnen, anzahlung auto finanzierung, wie viel eigenkapital immobilie, 20 4 10 regel auto"
 faqs:
-  - question: "Wie viel Eigenkapital verlangen Banken beim Hauskauf in Deutschland, Österreich und der Schweiz?"
-    answer: "In Deutschland empfehlen Baufinanzierer mindestens die vollständigen Kaufnebenkosten (ca. 9 % bis 12 % des Kaufpreises) plus 10 % bis 20 % des reinen Kaufpreises als Eigenkapital. In Österreich orientieren sich Banken weiterhin an einer Eigenmittelquote von mindestens 20 % des gesamten Finanzierungsbedarfs inklusive Nebenkosten. In der Schweiz gilt gesetzlich eine feste Untergrenze von 20 % des Belehnungswertes, wovon mindestens 10 % als hartes Eigenkapital stammen müssen und nicht aus der Pensionskasse bezogen werden dürfen."
-  - question: "Zählen Grunderwerbsteuer, Notar und Makler in die Anzahlung hinein?"
-    answer: "Nein – und genau hier liegt eine der häufigsten Fehlkalkulationen. Kaufnebenkosten erhöhen den Marktwert der Immobilie nicht und werden von Banken bei der Ermittlung des Beleihungsauslaufs nicht als Sicherheitswert anerkannt. Wer 80.000 € Erspartes besitzt, aber 40.000 € für Kaufnebenkosten benötigt, bringt rechnerisch nur 40.000 € echte Anzahlung auf den Kaufpreis ein."
-  - question: "Wie funktioniert die Zahlungsziel-Funktion im Anzahlungsrechner?"
-    answer: "Wenn Sie genau wissen, welche maximale Monatsrate dauerhaft in Ihr Haushaltsbudget passt, geben Sie diese Wunschrate direkt in das Feld für das Zahlungsziel ein. Der Rechner kehrt dann die Annuitätenformel um, ermittelt die maximal tragbare Darlehenssumme für den gewählten Zinssatz und die Laufzeit und zieht diesen Betrag vom Kaufpreis ab – das Ergebnis ist Ihre exakt benötigte Anzahlung."
-  - question: "Welche Anzahlung ist bei einem Autokauf sinnvoll?"
-    answer: "Für Neuwagen und junge Gebrauchtwagen gelten 20 % Anzahlung als bewährte Faustregel. Da Fahrzeuge bereits im ersten Jahr häufig 20 % bis 25 % an Marktwert verlieren, schützt eine solide Anzahlung davor, dass die offene Restschuld über dem aktuellen Wiederverkaufswert liegt – eine riskante Lücke bei Diebstahl, Totalschaden oder vorzeitigem Fahrzeugwechsel."
-  - question: "Sollte ich mein gesamtes Erspartes für eine möglichst hohe Anzahlung einsetzen?"
-    answer: "Nein. Auch wenn mehr Eigenkapital den Beleihungsauslauf senkt und Zinsen spart, sollten Sie niemals vollständig illiquide in eine Finanzierung starten. Halten Sie zwingend einen separaten Notgroschen von drei bis sechs Nettomonatsgehältern sowie eine sofort verfügbare Rücklage für Umzug, Einrichtung oder unvorhergesehene Reparaturen zurück."
+  - question: "Wie viel Eigenkapital brauche ich 2026 für ein Haus zum Kaufpreis von 400.000 € in Deutschland?"
+    answer: "Für eine solide Baufinanzierung empfehlen Banken mindestens 20% Anzahlung auf den Kaufpreis (80.000 €) plus die vollständigen Kaufnebenkosten von rund 10,5% (42.000 € für Grunderwerbsteuer, Notar, Grundbuch und Makler) — insgesamt also 122.000 € Gesamteigenkapital für ein 320.000-€-Darlehen."
+  - question: "Wie hoch ist die Monatsrate bei 400.000 € Kaufpreis, 20% Eigenkapital und 3,60% Sollzins?"
+    answer: "Bei 320.000 € Darlehenssumme (80% Beleihungsauslauf), 3,60% Sollzins und 25 Jahren Gesamtlaufzeit liegt die monatliche Rate bei 1.619,21 € und die Gesamtzinsen betragen 165.762,60 €. Mit nur 10% Eigenkapital (82.000 € gesamt) steigen Rate (1.821,61 €) und Zinsen (186.483 €) um über 20.700 €."
+  - question: "Welchen maximalen Kaufpreis kann ich mir mit 100.000 € Eigenkapital leisten?"
+    answer: "Nach der Formel Max. Kaufpreis = Eigenkapital / (Anzahlung % + Nebenkosten %) ergibt sich bei 100.000 € Startkapital, 20% Eigenanteil und 10,5% Kaufnebenkosten (30,5% gesamt) ein maximaler Kaufpreis von 327.868,85 € (65.574 € Anzahlung + 34.426 € Nebenkosten)."
+  - question: "Wie lange muss ich für 122.000 € Eigenkapital sparen, wenn ich 45.000 € Startguthaben habe?"
+    answer: "Mit 45.000 € Startkapital und 1.500 € monatlicher Sparrate auf einem Tagesgeldkonto mit 2,5% Zinsen erreichst du das 122.000-€-Ziel in 47 Monaten (knapp 4 Jahre), inklusive 8.110,29 € Zinsertrag."
+  - question: "Welche Kaufnebenkosten fallen beim Immobilienkauf in Deutschland typischerweise an?"
+    answer: "In Deutschland setzen sich die Kaufnebenkosten aus Grunderwerbsteuer (3,5% in Bayern bis 6,5% in NRW/Brandenburg/Schleswig-Holstein), Notar- und Grundbuchkosten (~2,0%) sowie ggf. hälftiger Maklerprovision (~3,57%) zusammen — insgesamt meist 9% bis 12% des Kaufpreises."
+  - question: "Wie funktioniert die Anzahlung bei einem Hauskauf in den USA 2026 (FHFA, FHA & PMI)?"
+    answer: "In den USA liegen die 2026-Limits bei 832.750 USD (FHFA Conforming) und 541.287 USD (FHA Floor). Unter 20% Anzahlung verlangen US-Banken eine Hypothekenversicherung (PMI bis 78% LTV bzw. lebenslange FHA-MIP unter 10%): Auf 425.000 USD spart 20% statt 10% exakt 76.790 USD an PMI und Zinsen."
+  - question: "Welche Anzahlung ist beim Autokauf 2026 sinnvoll (20/4/10-Regel)?"
+    answer: "Die 20/4/10-Regel empfiehlt mindestens 20% Anzahlung, maximal 4 Jahre Laufzeit und höchstens 10% des Bruttomonatsgehalts für alle Autokosten. Bei einem 38.000-USD-Fahrzeug (8% Steuern/Gebühren) ergibt das 10.640 USD Barkapital und 720,93 USD/Monat zu 6,50%."
+  - question: "Sollte ich mein gesamtes Erspartes als Anzahlung einsetzen?"
+    answer: "Nein. Halte nach Kauf und Umzug stets eine eiserne Liquiditätsreserve von mindestens 3 bis 6 Monatsausgaben für Reparaturen, Möbel oder unerwartete Nachzahlungen auf dem Tagesgeldkonto zurück."
 ---
 
-## Warum die Höhe Ihrer Anzahlung doppelt auf die Kreditkosten wirkt
+Ob **Immobilienkauf in Deutschland** oder **Autokauf**: Die reine Prozentzahl der **Anzahlung** täuscht leicht über den tatsächlichen Geldbedarf hinweg. In Deutschland müssen Käufer neben dem eigentlichen **Eigenkapitalanteil (`10%–20%`)** fast immer die kompletten **Kaufnebenkosten (`9%–12%` für Grunderwerbsteuer, Notar, Grundbuch & Makler)** aus eigenen Mitteln bezahlen.
 
-Ob Eigentumswohnung, Einfamilienhaus oder Fahrzeug: Die anfängliche **Anzahlung** – im Immobilienbereich das auf den reinen Kaufpreis angerechnete **Eigenkapital** – prägt die Gesamtkosten jeder Finanzierung gleich doppelt.
+Unser **Anzahlung & Eigenkapital Rechner 2026** kombiniert drei exakte Werkzeuge—**Gesamteigenkapital & 4-Stufen-Vergleich (`3,5%` bis `20%`)**, **Kaufkraft- & Wunschraten-Rechner** sowie **Tagesgeld-Sparziel-Zeitplan**—mit interaktiven SVG-Grafiken, regionalen Vorlagen (DE, US, ES, FR & Auto) und CSV-Export.
 
-Erstens reduziert jeder angezahlte Euro den benötigten Nettodarlehensbetrag und verhindert, dass über Jahre oder Jahrzehnte hinweg Zinsen auf diesen Teil des Kaufpreises anfallen. Zweitens senkt höheres Eigenkapital den **Beleihungsauslauf**, also das Verhältnis von Kreditsumme zu Objektwert. Weil das Ausfallrisiko der Bank dadurch merklich abnimmt, gewähren Kreditinstitute spürbare Zinsabschläge. Unser **Anzahlungsrechner** berechnet Monatsrate, Gesamtzinsen und Gesamtaufwand unmittelbar – und ermittelt über die **Zahlungsziel-Funktion** sogar rückwärts, wie viel Eigenkapital für eine feste monatliche Wunschrate nötig ist.
+---
 
-## Finanzmathematische Formeln für Anzahlung und Zahlungsziel
+## Eigenkapital-, Kaufnebenkosten- & Kaufkraft-Formel
 
-Zunächst teilt sich der Kaufpreis `P` in die Anzahlung `E` (oder den prozentualen Anteil `p`) und das verbleibende Nettodarlehen `K`:
+Bei einem Kaufpreis `P`, gewünschter Anzahlung `d` und Kaufnebenkosten `c` hängen der gesamte Eigenkapitalbedarf `C_{\text{gesamt}}` und der maximal finanzierbare Kaufpreis `P_{\max}` aus vorhandenem Kapital `C_{\text{vorh}}` direkt zusammen:
 
-```text
-E = P × (p / 100)
-K = P − E
-Beleihungsauslauf (%) = (K / P) × 100
-```
+$$
+C_{\text{gesamt}} = P(d + c), \qquad P_{\max} = \frac{C_{\text{vorh}}}{d + c}, \qquad L = P(1 - d)
+$$
 
-Für ein Annuitätendarlehen mit dem Jahreszinssatz `r` (als Dezimalzahl), der Laufzeit `t` in Jahren, dem Monatszins `i = r / 12` und insgesamt `n = 12 × t` Zahlungsmonaten lautet die gleichbleibende monatliche Kreditrate `R`:
+Berechne deinen detaillierten Tilgungsplan und Zinsbindungsverlauf direkt weiter im [Hypothekenrechner](/de/rechner/hypothekenrechner), [30-Jahre-Hypothekenrechner](/de/rechner/30-jahre-hypothekenrechner), [15-Jahre-Hypothekenrechner](/de/rechner/15-jahre-hypothekenrechner), [Hypothekentilgung-Rechner](/de/rechner/hypothekentilgung-rechner) und [Hypotheken-Tilgungsrechner](/de/rechner/hypotheken-tilgungsrechner).
 
-```text
-R = K × [i × (1 + i)^n] / [(1 + i)^n − 1]
-```
+---
 
-Die gesamten Zinskosten betragen `Z_ges = (R × n) − K`, der gesamte Mittelabfluss inklusive Anzahlung `G_ges = E + (R × n)`.
+## Praxisbeispiele 2026: DE Hauskauf (`400.000 €`) vs. US-Immobilie (`$425,000`)
 
-### Umkehrformel der Zahlungsziel-Funktion
+| 2026 Szenario | Anzahlung + Nebenkosten | Gesamteigenkapital | Darlehen | Anfängliche Monatsrate | Gesamtzinsen |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **DE Haus `400.000 €` (`20%`)** (`10,5%` Nebenk., `3,60%`, 25 J.) | `80.000 €` + `42.000 €` | **`122.000 €`** | `320.000 €` | **`1.619,21 €/Mon.`** | **`165.762,60 €`** |
+| **DE Haus `400.000 €` (`10%`)** (`10,5%` Nebenk., `3,60%`, 25 J.) | `40.000 €` + `42.000 €` | `82.000 €` | `360.000 €` | `1.821,61 €/Mon.` | `186.483 €` *(+20.720 €)* |
+| **US `10%` Conv. (`$425k`)** (`3%` Closing, `6,50%`, `0,65%` PMI) | `$42,500` + `$12,750` | `$55,250` | `$382,500` | `$2,624.85`/Mon. *(PMI bis M. 109)* | `$487,858` + `$22,583` PMI |
+| **US `20%` Ohne PMI (`$425k`)** (`3%` Closing, `6,50%`, 30 J.) | `$85,000` + `$12,750` | **`$97,750`** | `$340,000` | **`$2,149.03`/Mon.** | **`$433,651`** (`$0` PMI) |
 
-Geben Sie eine gewünschte maximale Monatsrate `R_Ziel` vor, ermittelt der Rechner über die Barwertformel zunächst das höchstmögliche Darlehen `K_max` und daraus die benötigte Anzahlung `E_erf`:
+Bei US-Finanzierungen greifen 2026 das FHFA-Limit von **`$832,750`** sowie das FHA-Limit ab **`$541,287`** (`3,5%` Anzahlung mit lebenslanger MIP von `$67,671` im `$425k`-Beispiel). Vergleiche Anschluss- und Sonderfinanzierungen mit dem [FHA-Kredit-Rechner](/de/rechner/fha-kredit-rechner) und [Hypothek-Umschulden-Rechner](/de/rechner/hypothek-umschulden-rechner).
 
-```text
-K_max = R_Ziel × [(1 + i)^n − 1] / [i × (1 + i)^n]
-E_erf = max(0; P − K_max)
-```
+---
 
-Übersteigt `K_max` bereits den Kaufpreis `P`, reicht die gewählte Wunschrate rechnerisch sogar ohne Anzahlung aus (`E_erf = 0 €`).
+## Kaufkraft-Rechner, Sparziel-Zeitplan & Auto-Anzahlung (`20/4/10`)
 
-## Schritt-für-Schritt-Rechenbeispiel: Immobilienkauf zu 420.000 €
+* **Rückwärts-Kaufkraft (Modus 2):** Mit **100.000 €** vorhandenem Eigenkapital (`20%` Anzahlung + `10,5%` Nebenkosten = `30,5%`) liegt dein maximaler Kaufpreis bei **327.868,85 €**. Soll die Monatsrate beim `400.000-€`-Haus maximal `1.500 €` betragen, benötigst du **103.558,90 €** Anzahlung (`25,9%`). Prüfe Tragbarkeit und Rendite mit [Haus-Erschwinglichkeit](/de/rechner/haus-erschwinglichkeits-rechner), [Mieten vs. Kaufen](/de/rechner/mieten-vs-kaufen-rechner), [Mietrechner](/de/rechner/mietrechner), [Immobilienrechner](/de/rechner/immobilienrechner), [Mietobjekt-Rechner](/de/rechner/mietobjekt-rechner) und [Mietrendite-Rechner](/de/rechner/mietrendite-rechner).
+* **Tagesgeld-Sparplan (Modus 3):** Mit `45.000 €` Startkapital und `1.500 €/Monat` Sparrate zu `2,5%` Tagesgeldzins sind die `122.000 €` nach **`47` Monaten** erreicht (`8.110,29 €` Zinsen). Optimiere dein Sparen mit [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner), [Spar-Rechner](/de/rechner/spar-rechner), [Budgetrechner](/de/rechner/budgetrechner) und [Nettovermögen-Rechner](/de/rechner/nettovermoegen-rechner).
+* **Auto-Anzahlung (`20/4/10`-Regel):** Bei einem `$38,000`-Auto (`8%` Nebenkosten) bedeuten `20%` Anzahlung (`$7,600`) genau `$10,640` Barkapital und `$720.93`/Monat auf `4` Jahre (`6,50%`). Nutze dafür auch [Autokreditrechner](/de/rechner/autokreditrechner), [Gebrauchtwagen-Kreditrechner](/de/rechner/gebrauchtwagen-kreditrechner), [Kreditrechner](/de/rechner/kreditrechner), [Tilgungsrechner](/de/rechner/tilgungsrechner) und [Effektivzins-Rechner](/de/rechner/effektivzins-rechner).
 
-Ein Haushalt erwirbt eine Immobilie für **`P = 420.000 €`** bei einem gebundenen Sollzins von **`r = 3,80 % p. a.`** und **`t = 25 Jahren`** Laufzeit (`n = 300 Monate`). Der Monatszins beträgt **`i = 0,038 / 12 ≈ 0,00316667`**.
+---
 
-### Teil A: Standardberechnung mit 20 % Anzahlung
+## Häufig Gestellte Fragen
 
-1. **Anzahlung und Kreditbetrag:** `E = 420.000 € × 0,20 = 84.000 €`, Nettodarlehen `K = 336.000 €` (**80 % Beleihungsauslauf**).
-2. **Aufzinsungsfaktor über 300 Monate:** `(1 + 0,00316667)^300 ≈ 2,581831`.
-3. **Annuitätenfaktor:** `(0,00316667 × 2,581831) / (2,581831 − 1) ≈ 0,00516857`.
-4. **Monatliche Kreditrate:** `R = 336.000 € × 0,00516857 = 1.736,64 €`.
-5. **Gesamtzinsen:** Über 300 Monate fließen `520.991,41 €` an die Bank; nach Abzug von `336.000 €` Tilgung fallen **184.991,41 €** reine Zinsen an (Gesamtabfluss inklusive Anzahlung: **604.991,41 €**).
+### Wie viel Eigenkapital brauche ich 2026 für ein Haus zum Kaufpreis von 400.000 € in Deutschland?
+Mit soliden `20%` Anzahlung (`80.000 €`) plus `10,5%` Kaufnebenkosten (`42.000 €`) benötigst du insgesamt **122.000 €** Eigenkapital (`320.000 €` Darlehen).
 
-### Teil B: Rückwärtsrechnung per Zahlungsziel-Funktion
+### Wie hoch ist die Monatsrate bei 400.000 € Kaufpreis, 20% Eigenkapital und 3,60% Sollzins?
+Auf `25` Jahre beträgt die Rate **1.619,21 €/Monat** bei `165.762,60 €` Gesamtzinsen — über `20.700 €` Zinsersparnis gegenüber nur `10%` Eigenkapital.
 
-Darf die Monatsrate aus Budgetgründen maximal **`R_Ziel = 1.500 €`** betragen, liefert die Barwertformel bei unveränderten Konditionen (`3,80 %`, 25 Jahre):
+### Welchen maximalen Kaufpreis kann ich mir mit 100.000 € Eigenkapital leisten?
+Bei `20%` Anzahlung und `10,5%` Nebenkosten (`30,5%` gesamt) finanziert `100.000 € / 0,305` einen maximalen Kaufpreis von **327.868,85 €**.
 
-1. **Maximal tragbares Darlehen:** `K_max = 1.500 € / 0,00516857 = 290.215,92 €`.
-2. **Erforderliche Anzahlung:** `E_erf = 420.000 € − 290.215,92 € = 129.784,08 €` – exakt **30,90 %** des Kaufpreises.
+### Wie lange muss ich für 122.000 € Eigenkapital sparen, wenn ich 45.000 € Startguthaben habe?
+Mit `1.500 €/Monat` zu `2,5%` Tagesgeldzins erreichst du `122.000 €` in **47 Monaten** (`8.110,29 €` Zinsertrag).
 
-## Vergleichstabelle: Wirkung der Beleihungsauslauf-Schwellen
+### Welche Kaufnebenkosten fallen beim Immobilienkauf in Deutschland typischerweise an?
+Grunderwerbsteuer (`3,5%–6,5%` je Bundesland), Notar- und Grundbuchkosten (`~2,0%`) sowie ggf. Maklerprovision (`~3,57%`) summieren sich meist auf **9% bis 12%**.
 
-Hypothekenbanken im DACH-Raum staffeln ihre Bauzinsen an markanten Beleihungsgrenzen (**60 %**, **80 %**, **90 %** und **100 %**). Die Übersicht zeigt für **420.000 €** Kaufpreis über **25 Jahre**, wie Kreditsumme und Zinsstaffel zusammenwirken:
+### Wie funktioniert die Anzahlung bei einem Hauskauf in den USA 2026 (FHFA, FHA & PMI)?
+2026 gelten `$832,750` (FHFA) und `$541,287` (FHA Floor). Unter `20%` greift PMI bis `78%` LTV; auf `$425,000` spart `20%` statt `10%` insgesamt **`$76,790`**.
 
-| Anzahlung | Betrag | Beleihung | Darlehen | Sollzins p. a.* | Monatsrate | Gesamtzinsen (25 J.) |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **0 %** (Vollfinanzierung) | 0 € | 100 % | 420.000 € | 4,40 % | 2.310,72 € | 273.216,36 € |
-| **10 %** | 42.000 € | 90 % | 378.000 € | 4,10 % | 2.016,15 € | 226.846,12 € |
-| **20 %** (Richtwert) | 84.000 € | 80 % | 336.000 € | 3,80 % | 1.736,64 € | 184.991,41 € |
-| **30 %** | 126.000 € | 70 % | 294.000 € | 3,60 % | 1.487,65 € | 152.294,39 € |
-| **40 %** | 168.000 € | 60 % | 252.000 € | 3,45 % | 1.254,82 € | 124.447,18 € |
+### Welche Anzahlung ist beim Autokauf 2026 sinnvoll (20/4/10-Regel)?
+Mindestens **`20%` Anzahlung**, maximal `4` Jahre Laufzeit und `< 10%` des Bruttomonatsgehalts (`$10,640` Barkapital und `$720.93`/Monat bei `$38,000` zu `6,50%`).
 
-*\*Illustrative DACH-Zinsstaffelung entlang üblicher Beleihungsgrenzen; reale Konditionen hängen von Bonität, Objektlage und Zinsbindung ab.*
-
-Gegenüber einer Vollfinanzierung entlasten bereits **20 % Eigenkapital** das Monatsbudget um **574,08 €** und sparen **88.224,95 €** Zinsen. Bei **40 % Eigenkapital** (erstklassiger 60-%-Beleihungsauslauf) schrumpft die Zinslast sogar um **148.769,18 €**.
-
-### Regionale Richtwerte in Deutschland, Österreich und der Schweiz
-
-Während deutsche Banken bei stabiler Bonität vereinzelt noch 90-%- oder 100-%-Finanzierungen mit spürbarem Zinsaufschlag vergeben, verlangen österreichische Institute in der Praxis meist mindestens **20 % Eigenmittel** bezogen auf den Gesamtbedarf inklusive Nebenkosten. In der **Schweiz** schreiben die Richtlinien der Bankiervereinigung verbindlich mindestens **20 % Eigenkapital** vor, wovon wenigstens die Hälfte – also **10 % des Belehnungswertes** – als echtes, nicht aus der zweiten Säule (Pensionskasse) stammendes Eigenkapital eingebracht werden muss.
-
-## Häufige Planungsfehler bei der Anzahlung vermeiden
-
-* **Kaufnebenkosten nicht separat einplanen:** In Deutschland verschlingen Grunderwerbsteuer (3,5 % bis 6,5 % je Bundesland), Notar und Grundbuch (rund 2 %) sowie Käufer-Maklerprovision (bis 3,57 %) rasch **9 % bis 12 %** zusätzlich zum Kaufpreis – in Österreich häufig **8 % bis 10 %**. Diese Nebenkosten senken den Beleihungsauslauf nicht und müssen zwingend separat gedeckt werden.
-* **Knapp über einer Beleihungsgrenze bleiben:** Liegt Ihr Beleihungsauslauf bei 81 % statt 80 % (oder 61 % statt 60 %), verteuert der Zinsaufschlag häufig das gesamte Darlehen. Wenige Tausend Euro zusätzliche Anzahlung erzielen hier oft eine außergewöhnlich hohe steuerfreie Rendite.
-* **Liquiditätsreserve komplett auflösen:** Behalten Sie stets drei bis sechs Nettomonatsgehälter als Notgroschen sowie Rücklagen für Umzug, Küche oder unvorhergesehene Sanierungen zurück, um teure Nachfinanzierungen zu vermeiden.
-* **Wertverlust beim Autokauf unterschätzen:** Ohne Anzahlung übersteigt die Restschuld eines Neuwagens in den ersten zwei Jahren rasch den Wiederverkaufswert. Mindestens **20 % Anzahlung** und höchstens 48 bis 60 Monate Laufzeit schützen zuverlässig vor negativem Eigenkapital.
-* **Laufende Objektkosten ausblenden:** Die berechnete Kreditrate deckt ausschließlich Zins und Tilgung. Kalkulieren Sie bei Immobilien zusätzlich Hausgeld, Grundsteuer, Gebäudeversicherung und eine persönliche Instandhaltungsrücklage (mindestens 1,00 € bis 1,50 € je Quadratmeter Wohnfläche monatlich) ein.
+### Sollte ich mein gesamtes Erspartes als Anzahlung einsetzen?
+Nein — behalte nach dem Kauf stets `3` bis `6` Monatsausgaben als liquide Rücklage auf dem Tagesgeldkonto.
