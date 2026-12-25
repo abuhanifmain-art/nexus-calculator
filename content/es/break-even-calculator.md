@@ -1,86 +1,89 @@
 ---
-title: "Calculadora de Punto de Equilibrio y Umbral de Rentabilidad"
-description: "Calcule su punto de equilibrio en unidades y facturación. Domine el margen de contribución, el margen de seguridad y los costes fijos con ejemplos en euros."
+title: "Calculadora de Punto de Equilibrio (Break-Even)"
+metaTitle: "Calculadora Punto de Equilibrio 2026: Unidades"
+description: "Calcula punto de equilibrio en unidades y ventas, margen de contribución, margen de seguridad, mezcla multi-producto, neto sin IVA (21 %) y equilibrio de caja."
+metaDescription: "Calculadora de punto de equilibrio 2026: unidades, ventas, margen de contribución, seguridad, neto sin IVA (21 %), mezcla multi-SKU, sensibilidad y CSV."
+metaKeywords: "calculadora punto de equilibrio 2026, punto muerto empresa, margen de contribucion, margen de seguridad, equilibrio multi producto, flujo de caja"
 faqs:
-  - question: "¿Qué indica exactamente el punto de equilibrio de un negocio?"
-    answer: "Señala el volumen mínimo de unidades vendidas o de facturación mensual necesario para cubrir exactamente la suma de costes fijos y costes variables. Por debajo de esa cifra la empresa registra pérdidas operativas, y cada unidad adicional vendida por encima genera beneficio neto operativo equivalente a su margen de contribución."
-  - question: "¿Cómo se aplica la fórmula en una empresa SaaS o de servicios sin unidades físicas?"
-    answer: "En modelos SaaS o de suscripción, las unidades equivalen al número de clientes activos o licencias mensuales, el precio es el ingreso medio por usuario (ARPU) y el coste variable incluye comisiones de cobro, consumo en la nube y soporte directo por cliente."
-  - question: "¿Deben incluirse los impuestos como el IVA en el precio de venta?"
-    answer: "No. El cálculo de rentabilidad operativa debe realizarse siempre con precios y costes netos de IVA u otros impuestos indirectos repercutibles, ya que el impuesto recaudado pertenece a la Hacienda pública y no forma parte del margen de la empresa."
-  - question: "¿Qué es el margen de seguridad y por qué conviene medirlo?"
-    answer: "El margen de seguridad expresa el porcentaje en que pueden caer las ventas previstas o actuales antes de entrar en pérdidas. Cuanto más amplio sea ese colchón, mayor resistencia tendrá la empresa frente a crisis de demanda o campañas comerciales menos efectivas."
-  - question: "¿Cómo cambia el umbral de rentabilidad si suben los costes fijos?"
-    answer: "Todo incremento en los costes fijos, como un nuevo alquiler o la contratación de personal de estructura, eleva de forma proporcional el volumen necesario para alcanzar el equilibrio, salvo que la empresa consiga mejorar simultáneamente el precio de venta o reducir el coste variable unitario."
+  - question: "¿Qué es el margen de contribución y por qué determina el punto de equilibrio?"
+    answer: "El margen de contribución unitario es el precio de venta neto (sin IVA) menos el coste variable total por unidad (producto, envío y comisiones porcentuales). Indica cuántos euros aporta cada venta para cubrir los costes fijos. Con un precio neto de 60,00 € y 30,00 € de coste variable total, cada unidad aporta 30,00 € (50,0 %), exigiendo 480 unidades para cubrir 14.400 € de costes fijos mensuales."
+  - question: "¿Por qué hay que restar el IVA (21 %) antes de calcular el punto muerto?"
+    answer: "El IVA recaudado en ventas pertenece a Hacienda, no a tu empresa. Si introduces el PVP con 21 % de IVA (72,60 €) como si fuera ingreso neto, inflas artificialmente el margen de contribución en 12,60 € por unidad y subestimas peligrosamente las ventas necesarias para no perder dinero."
+  - question: "¿Qué ocurre si el precio neto es igual o inferior al coste variable unitario?"
+    answer: "El punto de equilibrio es matemáticamente inalcanzable porque cada unidad vendida amplía las pérdidas operativas en lugar de absorber estructura fija. En esa situación conviene subir el precio neto, renegociar proveedores o retirar el producto antes de invertir en publicidad."
+  - question: "¿Cómo se calcula el punto de equilibrio cuando vendo varios productos (multi-SKU)?"
+    answer: "Se obtiene el ratio de margen de contribución ponderado multiplicando el ratio de cada SKU por su porcentaje de participación en las ventas totales y sumándolos. Al dividir los costes fijos entre ese ratio ponderado (53,75 % en nuestro ejemplo multi-producto) resulta una facturación de equilibrio compuesta de 26.790,70 €."
+  - question: "¿Por qué un descuento del 10 % puede empeorar drásticamente la rentabilidad?"
+    answer: "Un descuento recorta íntegramente el margen de contribución mientras los costes variables apenas cambian. En nuestro caso base al 50 % de margen (60 € neto, 27,60 € coste directo y 4 % comisión), rebajar el precio un 10 % obliga a vender un 23,76 % más de unidades solo para volver a cubrir los mismos costes fijos."
+  - question: "¿En qué se diferencia el punto de equilibrio contable del equilibrio de caja?"
+    answer: "El equilibrio contable (EBIT = 0) incluye amortizaciones que no suponen salida de efectivo, pero omite las cuotas de amortización del principal de préstamos y el CapEx de mantenimiento. El equilibrio de tesorería elimina las amortizaciones contables y suma principal + CapEx, exigiendo 520 unidades frente a 480 contables (+40 unidades) para no quemar caja."
+  - question: "¿Qué indica el Grado de Apalancamiento Operativo (DOL)?"
+    answer: "Mide cuánto se amplifica el beneficio operativo ante una variación porcentual de las ventas (Margen de Contribución Total dividido entre EBIT). Un apalancamiento de 4,00x a 640 unidades significa que crecer un 10 % en ventas dispara el EBIT un 40 %, pero caer un 10 % también recorta el beneficio un 40 %."
+  - question: "¿Qué Margen de Seguridad es recomendable mantener en 2026?"
+    answer: "El Margen de Seguridad mide cuánto pueden caer tus ventas actuales antes de entrar en pérdidas. En servicios recurrentes se recomienda al menos un 20 %–30 %, mientras que en comercio electrónico, hostelería o negocios estacionales conviene apuntar a un 25 %–40 %."
 ---
 
-El **punto de equilibrio** —conocido también en contabilidad de gestión como **umbral de rentabilidad**— determina el nivel exacto de ventas en unidades o en facturación a partir del cual una empresa cubre la totalidad de sus gastos fijos y variables sin ganar ni perder dinero. Conocer esta cifra antes de lanzar un producto, abrir un local o escalar una tienda de comercio electrónico resulta indispensable para fijar objetivos comerciales realistas.
+El **punto de equilibrio** (o **punto muerto**) señala el volumen exacto de unidades o facturación neta en el que los ingresos cubren la totalidad de costes fijos y variables (`EBIT = 0`). Antes de firmar un local, contratar personal o lanzar campañas de pago, el análisis **Coste-Volumen-Utilidad (CVU)** fija el suelo mínimo que protege la liquidez del negocio.
 
-Además del volumen mínimo de supervivencia, el análisis del umbral de rentabilidad permite calcular el **margen de contribución** de cada venta y el **margen de seguridad** del negocio frente a caídas imprevistas de la demanda. Nuestra calculadora automatiza estos tres indicadores para comercios electrónicos, fabricantes y negocios de suscripción SaaS.
+Esta **Calculadora de Punto de Equilibrio 2026** integra cuatro herramientas profesionales: **CVU de Producto Único** con extractor automático de IVA (`21 %`), **Mezcla Multi-Producto (Multi-SKU)**, **Matriz de Sensibilidad `5 × 5`** con alerta de trampa de descuentos, y **Equilibrio Contable vs. Equilibrio de Tesorería (Caja)**.
 
-## Fórmula matemática, margen de contribución y variables clave
+## Ecuaciones CVU, Mezcla Ponderada y Equilibrio de Caja
 
-El cálculo parte de separar rigurosamente la estructura de gastos en dos bloques: los **costes fijos** (aquellos que no cambian con el volumen producido dentro de una capacidad normal, como alquileres, nóminas de estructura, seguros o licencias administrativas) y los **costes variables unitarios** (materias primas, fabricación por pieza, embalaje, transporte por pedido y comisiones de pasarela de pago).
+Para unos costes fijos mensuales `F`, un precio neto sin IVA `P_neto = PVP / (1 + IVA)`, un coste variable total unitario `V` (coste directo más comisiones `%`) y una mezcla multi-producto con pesos de venta `w_i`:
 
-A partir de esa clasificación se obtiene primero el **margen de contribución unitario**, es decir, la aportación limpia de cada unidad vendida para pagar la estructura fija:
+$$Q_{\text{PE}} = \frac{F}{P_{\text{neto}} - V}, \qquad V_{\text{PE}}^{\text{mix}} = \frac{F}{\sum_{i} w_i \cdot \frac{P_i - V_i}{P_i}}, \qquad Q_{\text{caja}} = \frac{F - \text{Amort} + \text{Principal} + \text{CapEx}}{P_{\text{neto}} - V}$$
 
-`Margen de Contribución Unitario = Precio de Venta Unitario − Coste Variable Unitario`
+Donde:
+* **P_neto − V**: margen de contribución unitario (`MC`), imprescindiblemente positivo para alcanzar equilibrio.
+* **w_i**: participación porcentual de cada línea de producto en la facturación neta.
+* **Amort, Principal, CapEx**: ajuste de tesorería que resta amortizaciones contables sin salida de caja y añade cuotas de principal bancario e inversiones recurrentes.
 
-Dividiendo los costes fijos del periodo entre dicho margen se halla el volumen de equilibrio:
+## Ejemplo Práctico 2026: Comercio Online en España (`72,60 €` PVP con `21 %` IVA)
 
-`Unidades de Equilibrio = Costes Fijos ÷ (Precio de Venta − Coste Variable)`
+Analicemos una tienda online con **`14.400 €`** de costes fijos mensuales (almacén, sueldos con Seguridad Social, software y `1.500 €` de amortización contable), un PVP de **`72,60 €`** con `21 %` IVA (`12,60 €` de IVA -> **`60,00 €` netos**), **`27,60 €`** de coste variable directo y **`4,0 %`** de comisiones de pasarela (`2,40 €` -> **`30,00 €`** de coste variable total).
 
-Si se prefiere expresar el umbral en euros de facturación (especialmente útil cuando existen múltiples referencias), se divide el coste fijo entre el ratio de margen de contribución (`Margen de Contribución ÷ Precio de Venta`):
+| Indicador CVU (2026) | Resultado Exacto | Interpretación Operativa |
+| :--- | :--- | :--- |
+| **Margen de Contribución (`MC`)** | **`30,00 €`** (`50,0 %` Ratio MC) | `60,00 € − (27,60 € + 2,40 €)` netos por unidad |
+| **Punto de Equilibrio Contable** | **`480` unidades** / **`28.800 €`** | `14.400 € ÷ 30,00 €` (sin IVA) |
+| **Meta de Beneficio (`7.200 €/mes`)** | **`720` unidades** / **`43.200 €`** | `(14.400 € + 7.200 €) ÷ 30,00 €` |
+| **Desempeño Actual (`640` ud./mes)** | **`4.800 €` EBIT** (`25,0 %` Seguridad) | Las ventas pueden caer `160` unidades antes de perder dinero |
+| **Apalancamiento Operativo (`DOL`)** | **`4,00×`** | Cada `+10 %` en ventas eleva el beneficio operativo un `+40 %` |
+| **Trampa del Descuento (`-10 %`)** | **`+23,76 %` más unidades (`595` ud.)** | Un descuento del `10 %` exige `115` ventas adicionales solo para empatar |
+| **Equilibrio de Caja (`+2.100 €` principal, `+600 €` CapEx)** | **`520` unidades** / **`31.200 €`** | Obligaciones de caja = `15.600 €` (`+40` unidades sobre el contable) |
 
-`Facturación de Equilibrio = Costes Fijos ÷ Ratio de Margen de Contribución`
+Al incorporar un Pack Profesional de mayor margen (`120 €` neto, `42 €` variable, `30 %` del mix) junto al Producto Base (`55 %`) y un Complemento (`15 %`), el **ratio de margen ponderado** sube al **`53,75 %`**, reduciendo la facturación de equilibrio compuesta a **`26.790,70 €`**.
 
-Por último, el **margen de seguridad** cuantifica la holgura operativa respecto al volumen de ventas previsto o real:
+## Calculadoras Relacionadas de Empresa, Precios y Finanzas
 
-`Margen de Seguridad (%) = [(Ventas Previstas − Ventas de Equilibrio) ÷ Ventas Previstas] × 100`
+Afina tus precios con la [Calculadora de Margen](/es/calculadoras/calculadora-de-margen), comprueba el desglose fiscal en la [Calculadora de IVA](/es/calculadoras/calculadora-iva) y la [Calculadora de Impuesto sobre Ventas](/es/calculadoras/calculadora-impuesto-ventas), y modela incentivos en la [Calculadora de Comisiones](/es/calculadoras/calculadora-de-comisiones).
 
-Esta metodología sigue los principios de contabilidad analítica de costes directos aplicados en pymes europeas y latinoamericanas, trabajando siempre con importes netos sin IVA.
+Si necesitas financiar inventario o maquinaria, compara condiciones en la [Calculadora de Préstamos Comerciales](/es/calculadoras/calculadora-prestamos-comerciales), la [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos), la [Calculadora de Pagos](/es/calculadoras/calculadora-de-pagos), la [Calculadora de TAE](/es/calculadoras/calculadora-tae) y la [Calculadora de Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes).
 
-## Ejemplo práctico paso a paso en euros
+Evalúa la rentabilidad de tus proyectos mediante la [Calculadora de ROI](/es/calculadoras/calculadora-de-roi), la [Calculadora de TIR](/es/calculadoras/calculadora-tir), la [Calculadora de CAGR](/es/calculadoras/calculadora-de-cagr), la [Calculadora de Depreciación](/es/calculadoras/calculadora-depreciacion), la [Calculadora Financiera](/es/calculadoras/calculadora-financiera) y la [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto). Controla también nóminas, impuestos y patrimonio con la [Calculadora de Salario](/es/calculadoras/calculadora-de-salario), la [Calculadora de Salario por Hora a Anual](/es/calculadoras/calculadora-de-salario-por-hora-a-anual), la [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos), la [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion), la [Calculadora de Divisas](/es/calculadoras/calculadora-de-divisas), la [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones) y la [Calculadora de Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto).
 
-Imagine una tienda de comercio electrónico especializada con sede en España que comercializa mochilas técnicas urbanas y desea calcular su umbral mensual de rentabilidad:
+## Preguntas Frecuentes
 
-- **Costes fijos mensuales (`6.000 €`):** alquiler de almacén (`1.800 €`), salarios fijos y cotizaciones sociales (`2.900 €`), suscripciones de plataforma y gestión (`500 €`) y gestoría más suministros (`800 €`).
-- **Precio de venta unitario (sin IVA):** `80 €`.
-- **Coste variable unitario (`32 €`):** coste de fabricación puesto en almacén (`21 €`), embalaje y envío al cliente (`7 €`) y comisión de pasarela de pago (`4 €`).
+### ¿Qué es el margen de contribución y por qué determina el punto de equilibrio?
+El margen de contribución unitario es el precio de venta neto (sin IVA) menos el coste variable total por unidad (producto, envío y comisiones porcentuales). Indica cuántos euros aporta cada venta para cubrir los costes fijos. Con un precio neto de `60,00 €` y `30,00 €` de coste variable total, cada unidad aporta `30,00 €` (`50,0 %`), exigiendo `480` unidades para cubrir `14.400 €` de costes fijos mensuales.
 
-**Desarrollo aritmético paso a paso:**
-1. **Margen de contribución unitario:** `80 € − 32 € = 48 €` por mochila vendida.
-2. **Ratio de margen de contribución:** `48 € ÷ 80 € = 0,60` (`60 %` de cada euro facturado).
-3. **Unidades de equilibrio mensuales:** `6.000 € ÷ 48 € = 125 unidades` al mes.
-4. **Facturación de equilibrio mensual:** `125 × 80 € = 10.000 €` (verificable mediante `6.000 € ÷ 0,60 = 10.000 €`).
+### ¿Por qué hay que restar el IVA (21 %) antes de calcular el punto muerto?
+El IVA recaudado en ventas pertenece a Hacienda, no a tu empresa. Si introduces el PVP con `21 %` de IVA (`72,60 €`) como si fuera ingreso neto, inflas artificialmente el margen de contribución en `12,60 €` por unidad y subestimas peligrosamente las ventas necesarias para no perder dinero.
 
-Si la previsión comercial realista del negocio es vender `200 unidades` mensuales (`16.000 €` de facturación):
-5. **Margen de seguridad en unidades:** `200 − 125 = 75 unidades`.
-6. **Margen de seguridad porcentual:** `(75 ÷ 200) × 100 = 37,50 %`.
-7. **Beneficio operativo mensual estimado (BAII):** `(200 × 48 €) − 6.000 € = 9.600 € − 6.000 € = 3.600 €`.
+### ¿Qué ocurre si el precio neto es igual o inferior al coste variable unitario?
+El punto de equilibrio es matemáticamente inalcanzable porque cada unidad vendida amplía las pérdidas operativas en lugar de absorber estructura fija. En esa situación conviene subir el precio neto, renegociar proveedores o retirar el producto antes de invertir en publicidad.
 
-## Matriz de escenarios por modelo de negocio y apalancamiento operativo
+### ¿Cómo se calcula el punto de equilibrio cuando vendo varios productos (multi-SKU)?
+Se obtiene el ratio de margen de contribución ponderado multiplicando el ratio de cada SKU por su porcentaje de participación en las ventas totales y sumándolos. Al dividir los costes fijos entre ese ratio ponderado (`53,75 %` en nuestro ejemplo multi-producto) resulta una facturación de equilibrio compuesta de `26.790,70 €`.
 
-La tabla siguiente compara cómo cambian el margen de contribución y el punto de equilibrio en seis estructuras empresariales distintas con diferentes niveles de costes fijos y variables:
+### ¿Por qué un descuento del 10 % puede empeorar drásticamente la rentabilidad?
+Un descuento recorta íntegramente el margen de contribución mientras los costes variables apenas cambian. En nuestro caso base al `50 %` de margen (`60 €` neto, `27,60 €` coste directo y `4 %` comisión), rebajar el precio un `10 %` obliga a vender un `23,76 %` más de unidades solo para volver a cubrir los mismos costes fijos.
 
-| Modelo empresarial | Costes fijos | Precio | Coste variable | Margen unitario | Equilibrio |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| SaaS B2B mensual | 12.000 € | 120 € | 20 € | 100 € (83,3 %) | 120 clientes |
-| Comercio electrónico | 6.000 € | 80 € | 32 € | 48 € (60,0 %) | 125 pedidos |
-| Fabricación bajo pedido | 18.000 € | 150 € | 75 € | 75 € (50,0 %) | 240 unidades |
-| Restaurante urbano | 22.000 € | 40 € | 15 € | 25 € (62,5 %) | 880 comensales |
-| Consultoría por proyecto | 9.000 € | 1.800 € | 300 € | 1.500 € (83,3 %) | 6 proyectos |
-| Mayorista de volumen | 15.000 € | 50 € | 38 € | 12 € (24,0 %) | 1.250 unidades |
+### ¿En qué se diferencia el punto de equilibrio contable del equilibrio de caja?
+El equilibrio contable (`EBIT = 0`) incluye amortizaciones que no suponen salida de efectivo, pero omite las cuotas de amortización del principal de préstamos y el CapEx de mantenimiento. El equilibrio de tesorería elimina las amortizaciones contables y suma principal + CapEx, exigiendo `520` unidades frente a `480` contables (`+40` unidades) para no quemar caja.
 
-Cuanto mayor es la proporción de costes fijos respecto al coste variable —como ocurre en SaaS o industria automatizada—, mayor es el apalancamiento operativo: cuesta más alcanzar el equilibrio, pero después los beneficios crecen con rapidez.
+### ¿Qué indica el Grado de Apalancamiento Operativo (DOL)?
+Mide cuánto se amplifica el beneficio operativo ante una variación porcentual de las ventas (Margen de Contribución Total dividido entre `EBIT`). Un apalancamiento de `4,00×` a `640` unidades significa que crecer un `10 %` en ventas dispara el `EBIT` un `40 %`, pero caer un `10 %` también recorta el beneficio un `40 %`.
 
-## Errores comunes, decisiones de precios y cautelas financieras
-
-El punto de equilibrio es una herramienta de control ágil, pero conviene vigilar sus supuestos simplificadores:
-
-- **Tratar la publicidad variable como coste fijo:** Si el gasto en anuncios crece con cada pedido captado, debe imputarse como coste variable unitario; de lo contrario, el umbral real será superior al calculado.
-- **Confundir equilibrio contable con tesorería:** La amortización de maquinaria es un gasto contable sin salida de caja mensual, mientras que la devolución del principal de un préstamo consume liquidez aunque no figure en la fórmula básica.
-- **Ignorar la mezcla de productos:** En catálogos con múltiples artículos, aplicar el cálculo sobre un único producto estrella induce a error; utilice el margen de contribución medio ponderado.
-- **Descuidar la capacidad máxima instalada:** La fórmula supone precios constantes y costes fijos inalterados, algo que cambia al ampliar turnos, almacén o aplicar descuentos por volumen.
-
-*Aviso informativo: los ejemplos numéricos y fórmulas presentados tienen carácter exclusivamente orientativo y formativo; no sustituyen un plan de viabilidad auditado ni asesoramiento financiero, contable o tributario profesional independiente.*
+### ¿Qué Margen de Seguridad es recomendable mantener en 2026?
+El Margen de Seguridad mide cuánto pueden caer tus ventas actuales antes de entrar en pérdidas. En servicios recurrentes se recomienda al menos un `20 %`–`30 %`, mientras que en comercio electrónico, hostelería o negocios estacionales conviene apuntar a un `25 %`–`40 %`.
