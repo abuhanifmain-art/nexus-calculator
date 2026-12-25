@@ -1,88 +1,82 @@
 ---
-title: "Calculateur de Patrimoine Net : Bilan Personnel et Ratio d'Endettement"
-description: "Calculez votre patrimoine net et votre ratio dette/actifs en euros. Méthode du bilan personnel, exemple chiffré et repères statistiques par tranche d'âge."
+title: "Calculateur de Patrimoine Net"
+metaTitle: "Calculateur Patrimoine Net 2026 : Actif & Dettes"
+description: "Calculez votre patrimoine net total, liquide et net d'impôt latent, votre ratio dette/actifs, vos percentiles par âge 2026 (Europe BCE & Fed SCF), votre progression FIRE 4 % et une projection sur 15 à 30 ans."
+metaDescription: "Calculateur gratuit et 100 % local de Patrimoine Net 2026 : 6 actifs, 4 passifs, patrimoine liquide, percentiles par âge Europe/USA, projection 15 ans et export CSV."
+metaKeywords: "calculateur patrimoine net 2026, bilan patrimonial personnel, patrimoine net liquide, ratio dette actifs, patrimoine median par age europe"
 faqs:
-  - question: "Que faut-il inclure exactement dans les actifs pour calculer son patrimoine net ?"
-    answer: "Les actifs regroupent tout ce que vous possédez ayant une valeur marchande réalisable : liquidités sur comptes courants et livrets réglementés, portefeuilles financiers (PEA, assurance-vie, compte-titres, épargne retraite), valeur vénale actuelle de vos biens immobiliers, parts de société et véhicules ou biens de valeur estimés prudemment."
-  - question: "Faut-il comptabiliser la résidence principale et le crédit immobilier associé ?"
-    answer: "Oui, absolument. Vous devez inscrire la valeur de marché estimée de votre logement à l'actif et le capital restant dû de votre emprunt immobilier au passif. C'est la différence entre ces deux montants qui forme votre équité immobilière nette réelle au sein de votre bilan personnel."
-  - question: "Un patrimoine net négatif chez un jeune actif est-il préoccupant ?"
-    answer: "Pas nécessairement en début de carrière. Un diplômé ayant souscrit un prêt étudiant ou un jeune acquéreur venant de supporter des frais de notaire et d'agence peut afficher un patrimoine net temporairement négatif. L'essentiel est de suivre la progression annuelle de ce solde à mesure que le capital est amorti."
-  - question: "Pourquoi comparer la médiane et la moyenne dans les statistiques de patrimoine ?"
-    answer: "La moyenne arithmétique est fortement tirée vers le haut par une minorité de très grandes fortunes, ce qui donne une image déformée de la situation courante. La médiane, qui sépare la population exactement en deux moitiés égales, constitue un repère beaucoup plus réaliste pour situer votre propre bilan patrimonial."
-  - question: "À quelle fréquence faut-il mettre à jour son bilan patrimonial personnel ?"
-    answer: "Une mise à jour trimestrielle ou semestrielle offre le meilleur équilibre. Actualiser ses soldes tous les jours entretient une focalisation inutile sur la volatilité boursière à court terme, tandis qu'un suivi tous les six mois permet d'ajuster son taux d'épargne, son désendettement et son allocation d'actifs."
+  - question: "Comment calculer son patrimoine net total et son patrimoine liquide ?"
+    answer: "Le patrimoine net total correspond au total des actifs (livrets, PEA, assurance-vie, PER, immobilier, véhicules) diminué du total des dettes (capital restant dû immobilier, crédits conso et dettes fiscales). Le patrimoine liquide exclut la résidence principale et l'épargne bloquée : (Liquidités + Placements financiers liquides) moins dettes non immobilières."
+  - question: "Faut-il inclure la résidence principale et le crédit immobilier ?"
+    answer: "Oui. Inscrivez la valeur vénale prudente de votre logement à l'actif et le capital restant dû (hors intérêts futurs) au passif. L'option de décote de 6 % intègre les frais d'agence pour obtenir une valeur nette de liquidation."
+  - question: "Pourquoi appliquer une décote d'impôt latent sur le PER ou les plus-values ?"
+    answer: "Un Plan d'Épargne Retraite (PER) ou un portefeuille chargé en plus-values supporte une fiscalité à la sortie (barème IR ou PFU 30 %). Appliquer une décote fiscale (ex. 30 % sur 20 000 € = 6 000 €) évite de surestimer votre richesse réellement disponible."
+  - question: "Quel est le patrimoine net médian par tranche d'âge en Europe et aux États-Unis ?"
+    answer: "D'après les enquêtes européennes (BCE HFCS / PHF), les repères médians avoisinent 28 000 € (<35 ans), 112 000 € (35–44 ans), 195 000 € (45–54 ans), 258 000 € (55–64 ans) et 245 000 € (65–74 ans). Comparez-vous toujours à la médiane (P50) avant la moyenne."
+  - question: "Quel ratio dette/actifs viser selon votre âge ?"
+    answer: "Lors d'un premier achat immobilier, un ratio de 50 % à 75 % est courant. Entre 40 et 55 ans, descendre sous 35 % témoigne d'un désendettement sain, avec un objectif inférieur à 15 % à l'approche de la retraite."
+  - question: "Combien de mois de dépenses conserver en épargne de précaution ?"
+    answer: "Les gestionnaires de patrimoine recommandent 3 à 6 mois de dépenses incompressibles sur des supports immédiatement disponibles (Livret A, LDDS, LEP) avant d'investir le surplus en actifs risqués."
+  - question: "Comment fonctionne l'indicateur FIRE (règle des 4 %) du calculateur ?"
+    answer: "L'outil multiplie vos dépenses annuelles essentielles par 25 pour fixer votre capital d'indépendance financière et applique un taux de retrait prudent de 4 % à votre patrimoine financier net d'impôt latent."
+  - question: "Mes données patrimoniales sont-elles transmises à un serveur ?"
+    answer: "Non. L'ensemble des calculs, percentiles, graphiques et exports CSV fonctionne 100 % localement dans votre navigateur sans aucune collecte."
 ---
 
-Le **patrimoine net** représente la photographie fidèle de votre santé financière à un instant donné. Il correspond à ce qu'il vous resterait concrètement si vous vendiez l'ensemble de vos biens à leur valeur de marché pour rembourser intégralement toutes vos dettes.
+## Guide Complet du Bilan Patrimonial et du Patrimoine Net 2026
 
-Au-delà du niveau de salaire mensuel, parfois trompeur lorsqu'il s'accompagne de charges élevées, le bilan patrimonial personnel mesure l'accumulation réelle de richesse dans la durée. Associé au ratio dette sur actifs, cet indicateur vous aide à piloter votre désendettement, sécuriser votre épargne de précaution et préparer vos projets de long terme.
+Le **patrimoine net** résume en un chiffre votre solidité financière réelle : ce qu'il resterait après vente prudente de l'ensemble de vos actifs et remboursement intégral de toutes vos dettes. Contrairement au revenu mensuel, le bilan patrimonial mesure la richesse effectivement conservée et capitalisée.
 
-## Formules mathématiques, bilan personnel et ratio dette/actifs
+Notre **Calculateur de Patrimoine Net 2026** fonctionne `100 %` en local sur **6 postes d'actifs** et **4 postes de passifs**, calculant **Patrimoine Net Total**, **Patrimoine Liquide**, **Patrimoine Net d'Impôt Latent**, **Percentiles par Âge 2026 (Europe BCE/PHF & Fed SCF)**, **Progression FIRE 25x** et **Trajectoire 15–30 ans avec Export CSV**.
 
-Le calcul du patrimoine net transpose à l'échelle d'un foyer la logique du bilan comptable :
+---
 
-`Patrimoine net (€) = Total des actifs − Total des passifs`
+## Formule du Bilan Personnel et Ratio d'Endettement
 
-L'**actif brut** rassemble vos avoirs valorisés à leur prix de cession réaliste :
+$$\text{Patrimoine Net} = \sum \text{Actifs} - \sum \text{Passifs}, \qquad \text{Ratio Dette/Actifs} = \frac{\sum \text{Passifs}}{\sum \text{Actifs}} \times 100\%$$
 
-- **Actifs liquides et épargne sécurisée** : comptes courants, Livret A, LDDS, LEP, comptes à terme et fonds en euros d'assurance-vie.
-- **Actifs financiers de long terme** : PEA, compte-titres ordinaire, épargne salariale et Plan d'Épargne Retraite (PER), valorisés au dernier cours connu.
-- **Actifs immobiliers et professionnels** : estimation prudente de la résidence principale, des biens locatifs, des SCPI ou des parts cessibles d'entreprise.
+- **Patrimoine Liquide :** `(Liquidités + PEA / CTO / Assurance-Vie) − Dettes Non Immobilières`.
+- **Patrimoine Net Disponible :** `Patrimoine Net − Impôt Latent Retraite/PER − Frais de Vente Immobilière (6 % optionnel)`.
 
-Le **passif** regroupe vos dettes exigibles : capital restant dû des prêts immobiliers (hors intérêts futurs), crédits à la consommation, prêts étudiants, financements automobiles et impôts restant à payer.
+---
 
-Pour évaluer la solidité de votre structure financière, calculez ensuite le **ratio dette/actifs** :
+## Exemple Chiffré Vérifié 2026 (Foyer en France, 38 Ans)
 
-`Ratio dette/actifs (%) = (Total des passifs ÷ Total des actifs) × 100`
+Considérons un foyer de `38` ans détenant **`425 000 €`** d'actifs (`22 000 €` livrets, `48 000 €` PEA/assurance-vie, `20 000 €` PER, `320 000 €` résidence principale, `15 000 €` véhicule) et **`195 000 €`** de passifs (`185 000 €` crédit immobilier, `8 000 €` prêt auto, `2 000 €` crédit conso/impôts), pour `2 800 €/mois` de charges essentielles :
 
-Un ratio supérieur à `70 %` traduit un fort levier (fréquent lors d'un premier achat immobilier), tandis qu'un seuil inférieur à `30 %` reflète une large autonomie financière.
+- **Patrimoine Net Total :** `425 000 € − 195 000 €` = **`230 000 €`** (`54,12 %` de fonds propres ; **`45,88 %`** de ratio dette/actifs).
+- **Patrimoine Liquide :** `(22 000 + 48 000) − 10 000` = **`60 000 €`** ; **Équité Immobilière :** **`135 000 €`** ; **Matelas de Sécurité :** **`7,9` mois**.
+- **Patrimoine Net d'Impôt Latent (`30 %` sur `20 000 €` PER) :** **`224 000 €`** (`6 000 €` de fiscalité différée).
+- **Percentile Européen (`35–44` ans) :** **`P67`** (`2,05x` la médiane européenne de `112 000 €`).
+- **Projection à 15 Ans (`900 €/mois` investis à `6,5 %`, `850 €/mois` de capital amorti, `2,5 %` immobilier) :** Atteint **`912 088 €`** de patrimoine net à `53` ans, avec une dette résiduelle ramenée à `42 000 €`.
 
-## Exemple pratique chiffré étape par étape
+---
 
-Prenons l'exemple d'un foyer actif de `38 ans` résidant en France et établissant son bilan annuel en euros.
+## Repères Statistiques par Âge 2026 (Europe BCE/PHF vs. USA Fed SCF)
 
-**Étape 1 : inventaire des actifs bruts**
-- Résidence principale (valeur vénale prudente) : `320 000 €`
-- Épargne de précaution (Livret A et LDDS) : `22 000 €`
-- Placements financiers (PEA et assurance-vie) : `68 000 €`
-- Véhicule et équipement mobilier liquidable : `15 000 €`
-- **Total des actifs** = `320 000 + 22 000 + 68 000 + 15 000 = 425 000 €`
+| Tranche d'Âge | Médiane Europe (EUR) | Moyenne Europe (EUR) | Médiane USA (USD) | Moyenne USA (USD) |
+| :--- | ---: | ---: | ---: | ---: |
+| **Moins de 35 ans** | **`28 000 €`** | `115 000 €` | `$39,000` | `$183,500` |
+| **35–44 ans** | **`112 000 €`** | `268 000 €` | `$135,600` | `$549,600` |
+| **45–54 ans** | **`195 000 €`** | `415 000 €` | `$247,200` | `$975,800` |
+| **55–64 ans** | **`258 000 €`** | `540 000 €` | `$364,500` | `$1,566,900` |
+| **65–74 ans** | **`245 000 €`** | `510 000 €` | `$409,900` | `$1,794,600` |
+| **75 ans et +** | **`198 000 €`** | `418 000 €` | `$335,600` | `$1,624,100` |
 
-**Étape 2 : recensement des passifs exigibles**
-- Capital restant dû du crédit immobilier : `185 000 €`
-- Prêt automobile restant à rembourser : `8 000 €`
-- Solde d'imposition et crédit renouvelable : `2 000 €`
-- **Total des passifs** = `185 000 + 8 000 + 2 000 = 195 000 €`
+---
 
-**Étape 3 : calcul du patrimoine net et du ratio**
-- **Patrimoine net** = `425 000 € − 195 000 € = 230 000 €`
-- **Ratio dette/actifs** = `(195 000 ÷ 425 000) × 100 = 45,88 %`
+## 3 Règles d'Or pour Piloter Votre Patrimoine
 
-Ce foyer détient `230 000 €` de patrimoine net, dont `135 000 €` d'équité immobilière (`320 000 − 185 000`) et `90 000 €` d'épargne financière. Son ratio de `45,88 %` reste équilibré pour un ménage trentenaire en cours d'amortissement immobilier.
+1. **Éliminez d'abord les crédits à la consommation :** Rembourser un crédit renouvelable cher améliore immédiatement votre patrimoine net sans risque de marché.
+2. **Équilibrez pierre et placements financiers :** Conserver une poche liquide diversifiée (PEA, ETF, fonds euros) protège contre l'illiquidité immobilière.
+3. **Actualisez votre bilan chaque trimestre :** Un suivi régulier lisse la volatilité boursière tout en validant votre taux d'épargne réel.
 
-## Repères statistiques par tranche d'âge (référence Réserve fédérale)
+---
 
-À titre de comparaison internationale, l'enquête triennale sur les finances des consommateurs (SCF) de la Réserve fédérale américaine sert de référence mondiale pour observer la trajectoire patrimoniale selon l'âge. Le tableau suivant reprend les données de l'enquête 2022 (ajustées en dollars 2025 par l'institution et converties en euros sur la base indicative de `1 USD = 0,92 €`) :
+## Calculatrices Associées : Épargne, Placements & Crédits
 
-| Tranche d'âge du foyer | Patrimoine net médian (réf. en €) | Patrimoine net moyen (réf. en €) | Dynamique patrimoniale typique |
-| :--- | :--- | :--- | :--- |
-| Moins de 35 ans | 39 300 € | 184 700 € | Épargne de précaution, remboursement des prêts d'études |
-| 35 à 44 ans | 136 500 € | 553 400 € | Primo-accession immobilière, hausse des revenus |
-| 45 à 54 ans | 249 000 € | 982 500 € | Pic d'épargne et amortissement accéléré des dettes |
-| 55 à 64 ans | 367 000 € | 1 577 500 € | Préparation de la retraite, désendettement avancé |
-| 65 à 74 ans | 412 700 € | 1 806 800 € | Sommet patrimonial avant décumulation progressive |
-| 75 ans et plus | 337 900 € | 1 635 200 € | Utilisation partielle du capital et transmissions |
-
-Les patrimoines européens diffèrent des statistiques américaines en raison des régimes de retraite par répartition et du financement public des études. Néanmoins, l'écart entre **médiane** et **moyenne** — quatre à cinq fois plus élevée — et le sommet atteint entre `55` et `74 ans` restent des repères utiles.
-
-## Enseignements stratégiques, erreurs fréquentes et précautions
-
-Pour transformer votre bilan personnel en outil de pilotage fiable, évitez quatre erreurs fréquentes :
-
-- **Surévaluer les biens d'usage et l'immobilier** : appliquez une décote de prudence de `10 %` sur l'estimation de votre logement pour refléter les frais d'agence et délais de vente.
-- **Confondre patrimoine net et liquidité** : un patrimoine entièrement logé dans la pierre ne couvre pas un besoin urgent de trésorerie ; conservez trois à six mois de dépenses en épargne disponible.
-- **Omettre la fiscalité latente** : les plus-values sur compte-titres ou les retraits d'un PER supportent une fiscalité future qu'il convient d'anticiper.
-- **Hiérarchiser vos dettes** : remboursez en priorité les crédits à la consommation à taux élevé avant d'amortir par anticipation un prêt immobilier à taux fixe bas.
-
-*Avertissement : ces méthodes et données comparatives sont fournies à titre purement informatif. Elles ne constituent ni un conseil patrimonial personnalisé, ni une recommandation fiscale ; consultez un conseiller en gestion de patrimoine ou un notaire.*
+- **Budget et Précaution :** [Calculateur de Budget](/fr/calculatrices/calculateur-budget), [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne), [Épargne à Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement), [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire), [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation)
+- **Placements & Rendement :** [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement), [Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes), [Fonds Communs](/fr/calculatrices/calculateur-fonds-communs), [Réinvestissement des Dividendes](/fr/calculatrices/calculatrice-de-reinvestissement-des-dividendes), [Calculateur de ROI](/fr/calculatrices/calculateur-de-roi), [Calculateur de CAGR](/fr/calculatrices/calculateur-de-cagr)
+- **Retraite :** [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite), [Calculateur 401(k)](/fr/calculatrices/calculateur-401k), [Calculateur Roth IRA](/fr/calculatrices/calculatrice-roth-ira), [Calculateur RMD](/fr/calculatrices/calculateur-rmd)
+- **Immobilier et Dettes :** [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire), [Amortissement Hypothécaire](/fr/calculatrices/calculateur-amortissement-hypothecaire), [Consolidation de Dettes](/fr/calculatrices/calculateur-de-consolidation-de-dettes), [Remboursement Cartes de Crédit](/fr/calculatrices/remboursement-cartes-de-credit), [Ratio d'Endettement](/fr/calculatrices/calculateur-ratio-endettement)
+- **Fiscalité & Transmission :** [Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu), [Droits de Succession](/fr/calculatrices/calculateur-droits-de-succession)

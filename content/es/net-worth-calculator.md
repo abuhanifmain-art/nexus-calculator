@@ -1,85 +1,82 @@
 ---
-title: "Calculadora de Patrimonio Neto y Balance Personal"
-description: "Calcule su patrimonio neto real restando sus deudas a sus activos. Incluye ratio deuda-activo, ejemplos prácticos en euros y referencias por tramo de edad."
+title: "Calculadora de Patrimonio Neto"
+metaTitle: "Calculadora Patrimonio Neto 2026: Activo/Pasivo"
+description: "Calcula patrimonio neto total, líquido y disponible tras impuestos, ratio deuda/activo, percentiles por edad 2026 (Fed SCF y Europa PHF), avance FIRE 4 % y proyección a 15–30 años."
+metaDescription: "Calculadora gratuita y privada de Patrimonio Neto 2026: 6 bloques de activos, 4 de pasivos, patrimonio líquido, percentiles por edad, proyección y exportación CSV."
+metaKeywords: "calculadora patrimonio neto 2026, patrimonio neto liquido, ratio deuda activo, percentiles patrimonio por edad, balance personal euros"
 faqs:
-  - question: "¿Debe incluirse la vivienda habitual en el cálculo del patrimonio neto?"
-    answer: "Sí. La vivienda habitual forma parte de los activos reales por su valor prudente de mercado, mientras que el capital pendiente de la hipoteca se registra íntegramente en el pasivo. No obstante, para planificación financiera conviene calcular también el patrimonio neto líquido excluyendo el inmueble de residencia."
-  - question: "¿Puede una persona tener un patrimonio neto negativo?"
-    answer: "Sí, es frecuente en jóvenes recién graduados con préstamos de estudios, tras financiar un vehículo al cien por cien o cuando el saldo pendiente de la hipoteca supera el valor actual de tasación del inmueble. Un seguimiento trimestral permite verificar la reducción progresiva del saldo negativo."
-  - question: "¿Qué diferencia hay entre patrimonio neto y nivel de ingresos?"
-    answer: "Los ingresos miden el flujo de dinero que entra cada mes o año, mientras que el patrimonio neto mide la riqueza acumulada que permanece tras pagar gastos y descontar deudas. Una persona con salario alto pero gasto equivalente y deuda elevada puede tener menor patrimonio neto que otra con ingresos moderados y alta tasa de ahorro."
-  - question: "¿Cómo deben valorarse los vehículos y bienes de consumo en el balance personal?"
-    answer: "Deben valorarse siempre a precio realista de reventa o valor venal actual, nunca por su precio de compra original. Los automóviles sufren una depreciación rápida desde el primer año, por lo que sobrevalorarlos distorsiona la solvencia real del hogar."
-  - question: "¿Cuál es un ratio deuda-activo saludable para las finanzas familiares?"
-    answer: "En fases iniciales con hipoteca reciente es habitual situarse entre el 50 % y el 75 %. A medida que avanza la carrera profesional y se amortiza deuda, un ratio inferior al 35 % aporta holgura financiera y menor vulnerabilidad ante subidas de tipos de interés."
+  - question: "¿Cómo se calcula el patrimonio neto total y el patrimonio neto líquido?"
+    answer: "El patrimonio neto total resulta de restar todos los pasivos (hipoteca, préstamos y tarjetas) al valor real de los activos (efectivo, fondos, planes de pensiones, inmuebles y vehículos). El patrimonio neto líquido excluye la vivienda y cuentas bloqueadas: (Efectivo + Bolsa/Fondos) menos deuda no hipotecaria."
+  - question: "¿Debe incluirse la vivienda habitual y su hipoteca en el balance personal?"
+    answer: "Sí. La vivienda se registra a valor prudente de mercado en el activo y el capital pendiente de la hipoteca en el pasivo. Activar el descuento opcional del 6 % por gastos de venta permite estimar la liquidez neta conservadora."
+  - question: "¿Por qué conviene descontar el impuesto latente en planes de pensiones?"
+    answer: "Al rescatar un plan de pensiones en España, el importe tributa como rendimiento del trabajo en el IRPF. Aplicar un ajuste fiscal (por ejemplo 24 % sobre 25.000 € = 6.000 €) muestra el patrimonio realmente gastable tras impuestos."
+  - question: "¿Cuál es el patrimonio neto mediano por edad en Europa y EE. UU.?"
+    answer: "En las referencias europeas (BCE HFCS / PHF) la mediana se sitúa en torno a 28.000 € (<35 años), 112.000 € (35–44), 195.000 € (45–54), 258.000 € (55–64) y 245.000 € (65–74). Conviene comparar siempre frente a la mediana (P50) y no frente a la media."
+  - question: "¿Qué ratio deuda/activo se considera saludable?"
+    answer: "Con una hipoteca reciente es normal moverse entre 45 % y 70 %. A partir de los 45 años conviene bajar del 35 % y acercarse a menos del 15 % antes de la jubilación."
+  - question: "¿Cuántos meses de gastos debe cubrir el fondo de emergencia?"
+    answer: "Se recomienda mantener entre 3 y 6 meses de gastos esenciales en cuentas remuneradas o depósitos líquidos antes de amortizar deuda hipotecaria barata."
+  - question: "¿Cómo funciona la regla del 4 % (FIRE) dentro de la calculadora?"
+    answer: "Multiplica tus gastos anuales esenciales por 25 para obtener tu objetivo de independencia financiera y calcula el 4 % anual sobre tu patrimonio financiero invertible tras impuestos latentes."
+  - question: "¿Se envían mis cifras patrimoniales a algún servidor?"
+    answer: "No. Todos los cálculos, percentiles, proyecciones y descargas CSV se ejecutan al 100 % en local dentro de tu navegador."
 ---
 
-El **patrimonio neto** representa el valor económico real de una persona o unidad familiar en un momento concreto, obtenido al restar todas sus obligaciones y deudas pendientes al valor conjunto de sus bienes y derechos financieros. Funciona como la fotografía exacta del balance personal y constituye el indicador principal para medir el progreso hacia la independencia financiera.
+## Guía Completa de Patrimonio Neto y Balance Personal 2026
 
-A diferencia de las métricas basadas únicamente en el salario mensual, analizar el patrimonio neto junto con el **ratio deuda-activo** revela si los ingresos se están transformando en solvencia duradera o si el nivel de vida se sostiene mediante endeudamiento. Nuestra calculadora consolida activos líquidos, inversiones, bienes inmuebles y pasivos para ofrecer un diagnóstico inmediato.
+El **patrimonio neto** refleja tu solvencia económica real en una sola cifra: lo que conservarías si vendieras todos tus bienes a valor prudente de mercado y cancelaras hasta el último euro de deuda hoy mismo. Mientras el salario mide el flujo mensual, el balance personal mide la riqueza duradera acumulada.
 
-## Fórmula del balance personal y ratios de solvencia
+Nuestra **Calculadora de Patrimonio Neto 2026** funciona `100 %` en local sobre **6 categorías de activos** y **4 de pasivos**, mostrando **Patrimonio Neto Total**, **Patrimonio Líquido**, **Patrimonio Disponible Tras Impuestos Latentes**, **Percentiles por Edad 2026 (Europa BCE/PHF y Fed SCF)**, **Progreso FIRE 25x** y **Proyección Anual con CSV**.
 
-La ecuación fundamental de contabilidad patrimonial aplica el mismo principio que el balance de situación de una empresa:
+---
 
-`Patrimonio Neto = Activos Totales − Pasivos Totales`
+## Fórmula del Balance Personal y Ratio Deuda/Activo
 
-Los **Activos Totales** agrupan todo lo que posee el hogar con valor económico realizable: saldo en cuentas corrientes y depósitos, fondos indexados, acciones, planes de pensiones, valor de mercado de bienes inmuebles, participaciones empresariales y valor venal de vehículos. Los **Pasivos Totales** reúnen cada deuda exigible: capital pendiente de hipotecas, préstamos personales, financiación de automóviles, saldos aplazados en tarjetas de crédito y deudas fiscales o comerciales.
+$$\text{Patrimonio Neto} = \sum \text{Activos} - \sum \text{Pasivos}, \qquad \text{Ratio Deuda/Activo} = \frac{\sum \text{Pasivos}}{\sum \text{Activos}} \times 100\%$$
 
-Para evaluar el grado de apalancamiento del balance se calcula complementariamente el ratio de endeudamiento patrimonial:
+- **Patrimonio Neto Líquido:** `(Efectivo + Fondos/Acciones) − Deuda No Hipotecaria`.
+- **Patrimonio Disponible Tras Impuestos:** `Patrimonio Neto − Impuesto Latente en Planes de Pensiones − Coste Opcional de Venta (6 %)`.
 
-`Ratio Deuda/Activo = (Pasivos Totales ÷ Activos Totales) × 100`
+---
 
-En el análisis patrimonial europeo y anglosajón suele diferenciarse también el **patrimonio neto líquido** (activos financieros realizables menos deudas no hipotecarias), ya que el capital inmovilizado en la vivienda habitual no genera liquidez inmediata sin vender el hogar o recurrir a crédito.
+## Caso Práctico Verificado 2026 (Hogar en España, 38 Años)
 
-## Ejemplo práctico paso a paso en euros
+Suponga un hogar de `38` años con **`360.000 €`** en activos (`18.000 €` efectivo, `42.000 €` fondos indexados, `25.000 €` plan de pensiones, `260.000 €` vivienda habitual, `15.000 €` coche) y **`170.000 €`** en pasivos (`162.000 €` hipoteca, `6.000 €` coche, `2.000 €` tarjeta), con `2.400 €/mes` de gastos esenciales:
 
-Suponga el balance personal de un hogar en España cuyo titular tiene 38 años, es propietario de una vivienda con hipoteca y mantiene ahorro invertido:
+- **Patrimonio Neto Total:** `360.000 € − 170.000 €` = **`190.000 €`** (`52,78 %` solvencia; **`47,22 %`** ratio deuda/activo).
+- **Patrimonio Líquido:** `(18.000 + 42.000) − 8.000` = **`52.000 €`**; **Equidad Inmobiliaria:** **`98.000 €`**; **Fondo de Emergencia:** **`7,5` meses**.
+- **Patrimonio Tras Impuesto Latente (`24 %` sobre `25.000 €`):** **`184.000 €`** (`6.000 €` de IRPF diferido).
+- **Percentil Europeo (`35–44` años):** **`P61`** (`1,70x` la mediana europea de `112.000 €`).
+- **Proyección a 15 Años (`800 €/mes` ahorro al `6,5 %`, `650 €/mes` amortización deuda, `2,5 %` vivienda):** Alcanza **`775.234 €`** de patrimonio neto a los `53` años, reduciendo la deuda total a `53.000 €`.
 
-**Inventario de Activos:**
-- Cuenta corriente y fondo de emergencia: `18.000 €`
-- Cartera de fondos indexados y acciones: `42.000 €`
-- Plan de pensiones acumulado: `25.000 €`
-- Vivienda habitual (estimación prudente de mercado): `260.000 €`
-- Automóvil (valor venal actual): `15.000 €`
-- **Activos Totales:** `18.000 + 42.000 + 25.000 + 260.000 + 15.000 = 360.000 €`
+---
 
-**Inventario de Pasivos:**
-- Capital pendiente del préstamo hipotecario: `162.000 €`
-- Préstamo pendiente del vehículo: `6.000 €`
-- Saldo aplazado en tarjeta de crédito: `2.000 €`
-- **Pasivos Totales:** `162.000 + 6.000 + 2.000 = 170.000 €`
+## Referencias de Patrimonio Neto por Edad 2026 (Europa BCE/PHF vs. Fed SCF)
 
-**Cálculo final del balance:**
-1. **Patrimonio Neto Total:** `360.000 € − 170.000 € = 190.000 €`.
-2. **Ratio Deuda/Activo:** `(170.000 ÷ 360.000) × 100 = 47,22 %`.
-3. **Patrimonio neto financiero líquido (sin vivienda ni coche):** `85.000 € − 8.000 € = 77.000 €`.
+| Tramo de Edad | Mediana Europa (EUR) | Media Europa (EUR) | Mediana EE. UU. (USD) | Media EE. UU. (USD) |
+| :--- | ---: | ---: | ---: | ---: |
+| **Menor de 35** | **`28.000 €`** | `115.000 €` | `$39,000` | `$183,500` |
+| **35–44 años** | **`112.000 €`** | `268.000 €` | `$135,600` | `$549,600` |
+| **45–54 años** | **`195.000 €`** | `415.000 €` | `$247,200` | `$975,800` |
+| **55–64 años** | **`258.000 €`** | `540.000 €` | `$364,500` | `$1,566,900` |
+| **65–74 años** | **`245.000 €`** | `510.000 €` | `$409,900` | `$1,794,600` |
+| **75+ años** | **`198.000 €`** | `418.000 €` | `$335,600` | `$1,624,100` |
 
-Aunque casi el `47 %` de sus activos está respaldado por deuda, el hogar mantiene una posición neta sólida y un colchón financiero líquido positivo de `77.000 €`, con margen claro para liquidar primero los `2.000 €` de tarjeta de crédito por su elevado coste financiero.
+---
 
-## Referencias de patrimonio neto por tramo de edad (Reserva Federal)
+## 3 Hábitos Clave para Acelerar tu Patrimonio Neto
 
-La referencia estadística internacional más citada es la **Encuesta de Finanzas del Consumidor (*Survey of Consumer Finances*, SCF)** publicada por la Reserva Federal de Estados Unidos (datos de la edición 2022, expresados en dólares estadounidenses). Conviene analizar la **mediana** —el hogar situado exactamente en el punto medio— junto con la **media**, ya que las grandes fortunas elevan drásticamente el promedio:
+1. **Liquide primero deuda revolving y tarjetas:** Amortizar `2.000 €` al `20 %` TAE ofrece un retorno garantizado imposible de igualar sin riesgo.
+2. **Automatice el ahorro en activos productivos:** Diversificar fuera del ladrillo hacia fondos indexados reduce el riesgo de concentración inmobiliaria.
+3. **Revise su balance trimestralmente:** Actualizar las cifras el último día de cada trimestre ofrece claridad sin sufrir el ruido bursátil diario.
 
-| Tramo de edad | Mediana | Media | Fase del ciclo patrimonial |
-| :--- | :--- | :--- | :--- |
-| Menor de 35 años | 39.000 USD | 183.500 USD | Inicio laboral y deuda inicial |
-| De 35 a 44 años | 135.600 USD | 548.100 USD | Consolidación y vivienda |
-| De 45 a 54 años | 247.200 USD | 975.800 USD | Ahorro y menor hipoteca |
-| De 55 a 64 años | 364.500 USD | 1.566.900 USD | Acumulación previa al retiro |
-| De 65 a 74 años | 409.900 USD | 1.794.600 USD | Máximo histórico familiar |
-| 75 años o más | 335.600 USD | 1.624.100 USD | Consumo gradual de reservas |
-| Total de hogares | 192.900 USD | 1.063.700 USD | Brecha entre mediana y media |
+---
 
-En España y gran parte de Europa, la *Encuesta Financiera de las Familias* publicada por el Banco de España refleja una progresión equivalente por tramos de edad, aunque con un peso mucho mayor de la vivienda habitual en propiedad frente a los activos financieros cotizados y un nivel patrimonial medio inferior en dólares por las diferencias salariales y de capitalización entre ambas economías. Comparar el balance propio frente a la mediana de cada franja ofrece una referencia realista del avance patrimonial a largo plazo.
+## Calculadoras Relacionadas de Finanzas, Deuda e Inversión
 
-## Errores habituales en el balance y consideraciones patrimoniales
-
-Actualizar este cálculo una vez cada trimestre o semestre aporta disciplina financiera, siempre que se eviten sesgos frecuentes:
-
-- **Inflar el valor de bienes ilíquidos:** Tasar la vivienda por el precio de anuncios optimistas en portales inmobiliarios en lugar de usar precios reales de cierre distorsiona el patrimonio neto. Aplicar un descuento de prudencia del `5 %` al `10 %` sobre precios ofertados mejora la precisión.
-- **Olvidar los impuestos latentes:** Un plan de pensiones o una cartera con fuertes plusvalías acumuladas tiene un pasivo fiscal implícito. Al rescatar un plan de pensiones en España, por ejemplo, el importe íntegro tributa como rendimiento del trabajo en el IRPF, por lo que su valor neto disponible tras impuestos será inferior al saldo bruto mostrado por la entidad.
-- **Incluir objetos personales sin mercado secundario:** Mobiliario, ropa o electrónica doméstica carecen de valor significativo de liquidación y no deben engrosar la columna de activos.
-- **Desatender la calidad de la deuda:** No toda deuda pesa igual; una hipoteca a tipo fijo moderado sobre un activo productivo difiere radicalmente de deuda al consumo al `18 %` TAE.
-
-*Aviso informativo: esta guía y sus cálculos prácticos tienen fines exclusivamente educativos y de organización personal; no constituyen asesoramiento financiero, patrimonial ni fiscal adaptado a su situación particular o familiar.*
+- **Presupuesto y Liquidez:** [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto), [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros), [Cuenta de Ahorros de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento), [Calculadora de Salario](/es/calculadoras/calculadora-de-salario), [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion)
+- **Inversión y Rentabilidad:** [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones), [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto), [Calculadora de Fondos Mutuos](/es/calculadoras/calculadora-fondos-mutuos), [Reinversión de Dividendos](/es/calculadoras/calculadora-de-reinversion-de-dividendos), [Calculadora de ROI](/es/calculadoras/calculadora-de-roi), [Calculadora de CAGR](/es/calculadoras/calculadora-de-cagr)
+- **Jubilación:** [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion), [Calculadora 401(k)](/es/calculadoras/calculadora-401k), [Calculadora Roth IRA](/es/calculadoras/calculadora-roth-ira), [Calculadora RMD](/es/calculadoras/calculadora-rmd)
+- **Hipoteca y Deuda:** [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas), [Amortización de Hipoteca](/es/calculadoras/calculadora-amortizacion-hipoteca), [Consolidación de Deuda](/es/calculadoras/calculadora-de-consolidacion-de-deuda), [Pago de Tarjetas de Crédito](/es/calculadoras/pago-tarjetas-de-credito), [Ratio Deuda-Ingreso](/es/calculadoras/calculadora-ratio-deuda-ingreso)
+- **Impuestos y Sucesiones:** [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos), [Impuestos Sucesorios](/es/calculadoras/calculadora-de-impuestos-sucesorios)

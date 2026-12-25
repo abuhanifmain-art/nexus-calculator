@@ -1,85 +1,82 @@
 ---
-title: "Reinvermögen-Rechner: Persönliche Bilanz und Quote berechnen"
-description: "Ermitteln Sie Ihr persönliches Reinvermögen (Net Worth) und Ihre Verschuldungsquote präzise anhand von Aktiva, Passiva und aktuellen Alters-Benchmarks."
+title: "Nettovermögen-Rechner"
+metaTitle: "Nettovermögen-Rechner 2026: Bilanz & Quote"
+description: "Berechnen Sie Gesamt-, liquides und Nachsteuer-Nettovermögen, Verschuldungsquote, 2026 Alters-Perzentile (Bundesbank PHF & Fed SCF), 4-%-FIRE-Deckung und 15–30-Jahres-Prognose lokal im Browser."
+metaDescription: "Kostenloser privater Nettovermögen-Rechner 2026: 6 Aktiva & 4 Passiva, liquides Reinvermögen, Alters-Perzentile (PHF/SCF), FIRE-Quote, Prognose & CSV."
+metaKeywords: "nettovermoegen rechner 2026, reinvermoegen berechnen, verschuldungsquote, liquides nettovermoegen, vermoegen nach alter median, bundesbank phf"
 faqs:
-  - question: "Welche Vermögenswerte gehören in die persönliche Vermögensbilanz?"
-    answer: "Zu den Aktiva zählen sämtliche wirtschaftlich verwertbaren Güter zu ihrem realistischen aktuellen Marktwert: Bankguthaben, Tages- und Festgeld, Wertpapierdepots, der Verkehrswert selbstgenutzter oder vermieteter Immobilien, Rückkaufswerte kapitalbildender Versicherungen sowie Unternehmensanteile. Alltagsgegenstände mit starkem Wertverlust wie Möbel oder Elektronik bleiben meist außen vor."
-  - question: "Sollten gesetzliche Rentenansprüche beim Reinvermögen mitgezählt werden?"
-    answer: "In der klassischen persönlichen Vermögensbilanz werden gesetzliche Renten- oder Pensionsansprüche nicht aktiviert, da sie weder beleihbar noch vorzeitig veräußerbar sind. Es ist jedoch sinnvoll, sie als separate Säule für die Ruhestandsplanung zu erfassen, um das tatsächlich benötigte liquide Privatvermögen realistisch einzuschätzen."
-  - question: "Ab welcher Verschuldungsquote wird die finanzielle Lage kritisch?"
-    answer: "Eine allgemeine Warngrenze hängt stark vom Alter und der Art der Schulden ab. Während bei einem jungen Immobilienkauf eine Fremdkapitalquote von 60 % bis 80 % üblich sein kann, deutet ein hoher Anteil unbesicherter Konsumkredite auf ein strukturelles Liquiditätsrisiko hin. Ziel über die Erwerbsjahre ist ein kontinuierliches Absinken der Quote in Richtung null vor Renteneintritt."
-  - question: "Wie wirkt sich eine Umschuldung auf mein Reinvermögen aus?"
-    answer: "Unmittelbar am Tag der Umschuldung bleibt das Reinvermögen nahezu unverändert, sofern keine hohen Vorfälligkeitsentschädigungen anfallen, da ein alter Kredit lediglich durch ein neues Darlehen abgelöst wird. Langfristig steigert die Zinsersparnis jedoch Ihre monatliche Tilgungskraft und beschleunigt den Aufbau Ihres positiven Nettovermögens erheblich."
-  - question: "Warum liegen Durchschnittswerte bei Alters-Benchmarks so deutlich über dem Median?"
-    answer: "Sowohl in den Erhebungen der US-Notenbank Federal Reserve als auch in der Bundesbank-Vermögensstudie verzerren sehr vermögende Haushalte am oberen Rand das arithmetische Mittel stark nach oben. Für eine realistische persönliche Einordnung ist daher ausschließlich der Median – der Wert genau in der Mitte der Verteilung – der maßgebliche Vergleichswert."
+  - question: "Wie berechnen sich Gesamt-Nettovermögen und liquides Nettovermögen?"
+    answer: "Das Gesamt-Nettovermögen (Reinvermögen) entspricht sämtlichen Aktiva (Tagesgeld, ETF-Depot, Altersvorsorge, Immobilien, Fahrzeuge) abzüglich aller Passiva (Baufinanzierung, Raten-, Studien- und Kreditkartenschulden). Das liquide Nettovermögen klammert Immobilien und gebundene Vorsorge aus: (Tagesgeld + freies Wertpapierdepot) minus Konsumschulden."
+  - question: "Gehören selbstgenutzte Immobilie und Baufinanzierung in die Bilanz?"
+    answer: "Ja. Setzen Sie den konservativen aktuellen Verkehrswert der Immobilie auf der Aktivseite und die offene Darlehensrestschuld auf der Passivseite an. Optional lassen sich 6 % Verkaufskosten für eine vorsichtige Liquidationssicht abziehen."
+  - question: "Warum ist der Abschlag für latente Steuern auf Altersvorsorge und Depots wichtig?"
+    answer: "Auf nachgelagert besteuerte Altersvorsorge oder hohe Buchgewinne im Wertpapierdepot fallen bei Auszahlung Einkommensteuer bzw. Abgeltungsteuer (26,375 % inkl. Soli) an. Ein realistischer Steuerabschlag zeigt Ihr tatsächlich frei verfügbares Nettovermögen."
+  - question: "Wo liegt das Median-Nettovermögen nach Alter in Europa (PHF) und den USA (SCF)?"
+    answer: "Europäische Haushaltsstudien (EZB HFCS / Bundesbank PHF) zeigen Mediane von ca. 28.000 € (<35 J.), 112.000 € (35–44 J.), 195.000 € (45–54 J.), 258.000 € (55–64 J.) und 245.000 € (65–74 J.). Maßgeblich ist immer der Median (P50), da Superreiche den Durchschnitt stark nach oben verzerren."
+  - question: "Welche Verschuldungsquote gilt als gesund?"
+    answer: "Nach einem jungen Immobilienkauf sind 45 % bis 75 % üblich. Ab Mitte 40 signalisiert eine Quote unter 35 % zügige Entschuldung; bis zum Ruhestand empfiehlt sich ein Wert unter 15 %."
+  - question: "Wie groß sollte mein Notgroschen auf dem Tagesgeldkonto sein?"
+    answer: "Als bewährte Liquiditätsreserve gelten 3 bis 6 Monatsausgaben auf einem täglich verfügbaren Tagesgeldkonto, bevor überschüssiges Kapital langfristig investiert oder sondergetilgt wird."
+  - question: "Wie berechnet der Rechner die 4-%-FIRE-Entnahme und das 25x-Ziel?"
+    answer: "Das 25x-FIRE-Ziel multipliziert Ihre jährlichen Fixkosten mit 25. Die jährliche 4-%-Entnahme wird vorsichtig nur auf Ihr investierbares Geldvermögen nach latentem Steuerabschlag gerechnet."
+  - question: "Werden meine Vermögensdaten an einen Server übertragen?"
+    answer: "Nein. Sämtliche Berechnungen, Alters-Perzentile, Diagramme und CSV-Exporte laufen zu 100 % lokal und anonym in Ihrem Browser."
 ---
 
-Das **Reinvermögen** (international **Net Worth**) ist die zentrale Bilanzkennzahl Ihrer persönlichen Finanzgesundheit. Es zeigt in einem einzigen Eurobetrag, was finanziell übrig bliebe, wenn Sie heute sämtliche Vermögenswerte zum realistischen Marktwert veräußern und damit alle bestehenden Schulden vollständig tilgen würden.
+## Nettovermögen-Rechner 2026: Persönliche Vermögensbilanz & Benchmarks
 
-Während das laufende Brutto- oder Nettoeinkommen lediglich Ihre Ertragskraft abbildet, misst das Reinvermögen, wie viel von diesem Einkommen nach Lebenshaltungskosten, Steuern und Abgaben tatsächlich als Substanz aufgebaut wurde. Ergänzt um die **Verschuldungsquote** erhalten Sie eine verlässliche Grundlage für die Ruhestandsplanung, Umschuldungen oder größere Investitionsentscheidungen.
+Das **Nettovermögen** (auch **Reinvermögen** oder *Net Worth*) ist die präziseste Kennzahl Ihrer finanziellen Stabilität: Sie zeigt, wie viel Kapital nach Veräußerung aller Vermögenswerte zum realistischen Marktwert und vollständiger Tilgung sämtlicher Schulden übrig bliebe.
 
-## Formel, Bilanzstruktur und Verschuldungsquote
+Unser **Nettovermögen-Rechner 2026** arbeitet `100 %` privat im Browser über **6 Aktiv-Positionen** und **4 Passiv-Positionen** und liefert **Gesamt-Nettovermögen**, **Liquides Nettovermögen**, **Nachsteuer-Nettovermögen** (inkl. latentem Steuerabschlag und optionaler `6 %` Verkaufskosten-Korrektur), **Alters-Perzentile 2026 (Europa/PHF & US Fed SCF)**, **FIRE-Fortschritt** sowie eine **15–30-Jahres-Prognose mit CSV-Export**.
 
-Die Berechnung folgt dem Grundprinzip einer kaufmännischen Bilanz:
+---
 
-`Reinvermögen = Gesamtvermögen (Aktiva) − Gesamtverbindlichkeiten (Passiva)`
+## Bilanzformel & Verschuldungsquote
 
-Ergänzend misst die **Verschuldungsquote (Debt-to-Asset Ratio)** das Verhältnis von Fremdkapital zu Bruttovermögen:
+$$\text{Nettovermögen} = \sum \text{Aktiva} - \sum \text{Passiva}, \qquad \text{Verschuldungsquote} = \frac{\sum \text{Passiva}}{\sum \text{Aktiva}} \times 100\%$$
 
-`Verschuldungsquote (%) = (Gesamtverbindlichkeiten ÷ Gesamtvermögen) × 100`
+- **Liquides Nettovermögen:** `(Tagesgeld + ETF-/Aktiendepot) − Konsum- & Ratenkredite`.
+- **Verfügbares Nachsteuer-Nettovermögen:** `Nettovermögen − Latente Steuer − Optionale Immobilien-Verkaufskosten (6 %)`.
 
-Für eine saubere Abgrenzung teilen Sie Ihre Positionen konsequent in zwei Seiten auf:
+---
 
-- **Aktiva (Bruttovermögen):** Liquide Mittel (Giro-, Tages- und Festgeldkonten), Kapitalmarktanlagen (Aktien, ETFs, Anleihen), Immobilien zum aktuellen Verkehrswert (nicht zum historischen Kaufpreis), Fahrzeugzeitwerte, betriebliche oder private Altersvorsorgeguthaben mit Rückkaufswert sowie Edelmetalle oder Unternehmensbeteiligungen.
-- **Passiva (Verbindlichkeiten):** Restschulden aus Immobilienfinanzierungen, Kfz- und Konsumentenkredite, Bafög- oder Studienkredite, offene Kreditkartensalden, Dispositionskredite sowie bereits feststehende Steuernachzahlungen.
+## Verifiziertes Praxisbeispiel 2026 (DACH-Haushalt, 38 Jahre)
 
-Das Gegenstück zur Verschuldungsquote ist die **Eigenkapitalquote** (`Reinvermögen ÷ Gesamtvermögen`). Übersteigt die Summe der Verbindlichkeiten den aktuellen Wert der Vermögenswerte, liegt ein negatives Reinvermögen vor – ein Zustand, der zu Beginn des Berufslebens durch Studienkredite oder unmittelbar nach einem Immobilienkauf mit Nebenkostenfinanzierung durchaus vorkommen kann, über die Jahre aber planmäßig abgebaut werden sollte.
+Ein `38`-jähriger Angestelltenhaushalt verfügt über **`485.000 €`** Gesamtvermögen (`22.000 €` Tagesgeld, `65.000 €` ETF-Depot, `18.000 €` Altersvorsorge, `380.000 €` Eigentumswohnung) und **`230.000 €`** Schulden (`215.000 €` Immobiliendarlehen, `12.000 €` Autokredit, `3.000 €` Kreditkarte/Steuer) bei `3.100 €/Monat` Fixkosten:
 
-## Schritt-für-Schritt-Beispiel: Vermögensbilanz eines DACH-Haushalts
+- **Gesamt-Nettovermögen:** `485.000 € − 230.000 €` = **`255.000 €`** (`52,58 %` Eigenkapitalquote; **`47,42 %`** Verschuldungsquote).
+- **Liquides Nettovermögen:** `(22.000 + 65.000) − 15.000` = **`72.000 €`**; **Immobilien-Eigenkapital:** **`165.000 €`**; **Notgroschen:** **`7,1` Monate**.
+- **Nachsteuer-Nettovermögen (`26,375 %` Abschlag auf `18.000 €`):** **`250.252,50 €`**.
+- **Europa-Perzentil (`35–44` Jahre):** **`P70`** (`2,28x` des europäischen Medians von `112.000 €`).
+- **15-Jahres-Prognose (`1.100 €/Mon.` Sparrate @ `6,5 %`, `950 €/Mon.` Tilgung, `2,5 %` Immobilienwert):** Steigt bis Alter `53` auf **`1.078.392 €`** und erreicht den **1-Million-Euro-Meilenstein mit Alter `52`**.
 
-Betrachten wir einen 38-jährigen Angestelltenhaushalt in Deutschland, der vor einigen Jahren eine Eigentumswohnung erworben und kürzlich einen Altbaukredit günstig umgeschuldet hat:
+---
 
-**Aktiva (Vermögenswerte):**
-- Selbstgenutzte Eigentumswohnung (konservativer Marktwert): `380.000,00 €`
-- ETF- und Aktiendepot: `65.000,00 €`
-- Tagesgeld (Notgroschen): `22.000,00 €`
-- Kapitalbildende Altersvorsorge (aktueller Rückkaufswert): `18.000,00 €`
-- **Summe Gesamtvermögen:** `485.000,00 €`
+## Alters-Benchmarks 2026: Europa (EZB/PHF) vs. USA (Fed SCF)
 
-**Passiva (Verbindlichkeiten):**
-- Restschuld Immobiliendarlehen: `215.000,00 €`
-- Ratenkredit für Fahrzeug: `12.000,00 €`
-- Offene Kreditkarten- und Steuerverbindlichkeiten: `3.000,00 €`
-- **Summe Gesamtverbindlichkeiten:** `230.000,00 €`
+| Altersgruppe | Median Europa (EUR) | Schnitt Europa (EUR) | Median USA (USD) | Schnitt USA (USD) |
+| :--- | ---: | ---: | ---: | ---: |
+| **Unter 35 Jahre** | **`28.000 €`** | `115.000 €` | `$39,000` | `$183,500` |
+| **35–44 Jahre** | **`112.000 €`** | `268.000 €` | `$135,600` | `$549,600` |
+| **45–54 Jahre** | **`195.000 €`** | `415.000 €` | `$247,200` | `$975,800` |
+| **55–64 Jahre** | **`258.000 €`** | `540.000 €` | `$364,500` | `$1,566,900` |
+| **65–74 Jahre** | **`245.000 €`** | `510.000 €` | `$409,900` | `$1,794,600` |
+| **75+ Jahre** | **`198.000 €`** | `418.000 €` | `$335,600` | `$1,624,100` |
 
-**Auswertung Schritt für Schritt:**
-1. **Reinvermögen berechnen:** `485.000,00 € − 230.000,00 € = 255.000,00 €`
-2. **Verschuldungsquote ermitteln:** `(230.000,00 € ÷ 485.000,00 €) × 100 = 47,42 %`
-3. **Eigenkapitalquote bestimmen:** `(255.000,00 € ÷ 485.000,00 €) × 100 = 52,58 %`
-4. **Liquides Nettovermögen prüfen:** Zieht man den illiquiden Immobilienwert inklusive zugehöriger Hypothek ab, verbleiben `105.000,00 €` Geldvermögen gegenüber `15.000,00 €` Konsumschulden – also ein liquider Puffer von `90.000,00 €`.
+---
 
-## Alters-Benchmarks: Federal Reserve SCF und DACH-Einordnung
+## 3 Grundregeln für nachhaltigen Vermögensaufbau
 
-Als internationaler Referenzstandard gilt der *Survey of Consumer Finances (SCF)* der US-Notenbank Federal Reserve (Erhebungsstand 2022, veröffentlicht Ende 2023; hier zur Einordnung gerundet in Euro bei rund 1,08 USD/EUR ausgewiesen). Für Deutschland liefert die Studie *Private Haushalte und ihre Finanzen (PHF)* der Deutschen Bundesbank ergänzende Richtwerte, wobei das Median-Reinvermögen in Deutschland historisch aufgrund geringerer Wohneigentumsquoten und stärkerer gesetzlicher Rentenansprüche etwas niedriger liegt (gesamtdeutscher Median zuletzt rund `106.600 €`).
+1. **Teure Konsum- und Dispokredite zuerst tilgen:** Jede getilgte Schuld mit `10–18 %` Zins wirkt wie eine garantierte, steuerfreie Nettorendite.
+2. **Klumpenrisiko Immobilie ausgleichen:** Bauen Sie parallel zur Tilgung ein weltweit gestreutes ETF-Depot auf, um Liquidität und Renditechancen zu sichern.
+3. **Bilanz halbjährlich am festen Stichtag pflegen:** So bleiben langfristige Zinseszins- und Tilgungserfolge klar sichtbar ohne Stress durch Börsenschwankungen.
 
-| Altersgruppe (Haushaltsvorstand) | US-Median (Fed SCF, ca. in €) | US-Durchschnitt (Fed SCF, ca. in €) | Typische Verschuldungsquote | Charakteristische Bilanzstruktur |
-| --- | --- | --- | --- | --- |
-| Unter 35 Jahre | 36.100 € | 170.000 € | 50 % – 85 % | Aufbau Notgroschen, Studien- und Konsumkredite, Einstieg ins Depot |
-| 35 bis 44 Jahre | 125.500 € | 505.700 € | 40 % – 65 % | Immobilienerwerb prägt Aktiva und Passiva, erste Depot-Substanz |
-| 45 bis 54 Jahre | 228.900 € | 902.800 € | 25 % – 45 % | Höchste Sparfähigkeit, zügige Hypothekentilgung, Zinseszinsschub |
-| 55 bis 64 Jahre | 337.700 € | 1.448.600 € | 10 % – 25 % | Schuldenfreiheit rückt näher, Vorbereitung auf Entnahmephase |
-| 65 bis 74 Jahre | 379.500 € | 1.661.300 € | 5 % – 15 % | Höchststand des Nettovermögens, beginnender moderater Kapitalverzehr |
-| 75 Jahre und älter | 310.700 € | 1.503.900 € | Unter 10 % | Weitgehend entschuldet, Pflege- und Liquiditätsreserven im Fokus |
+---
 
-Die enorme Kluft zwischen Median und Durchschnitt verdeutlicht, warum der **Median** die einzig sinnvolle Messlatte darstellt: Selbst wenige Haushalte mit Betriebs- oder Millionenvermögen heben den Durchschnittswert auf das Drei- bis Vierfache des typischen Haushaltsniveaus an.
+## Verwandte Vermögens-, Kredit- und Finanzrechner
 
-## Strategische Steuerung, typische Fehler und Haftungshinweis
-
-Eine jährliche Aktualisierung Ihrer Vermögensbilanz am selben Stichtag offenbart Entwicklungen, die im Alltag unsichtbar bleiben. Vermeiden Sie dabei vier klassische Fehleinschätzungen:
-
-- **Überbewertung illiquider Sachwerte:** Setzen Sie Immobilien, Fahrzeuge oder Sammlerstücke stets mit einem konservativen Veräußerungswert an und ziehen Sie im Zweifel fiktive Verkaufskosten ab. Ein zu hoch geschätzter Verkehrswert täuscht ein Polster vor, das im Ernstfall nicht realisierbar ist.
-- **Vernachlässigung des liquiden Reinvermögens:** Ein hohes Gesamtvermögen hilft wenig, wenn 90 % davon in einer selbstgenutzten Immobilie gebunden sind. Achten Sie auf ein ausgewogenes Verhältnis zwischen Sachwerten und kurzfristig verfügbaren Rücklagen.
-- **Unterschiede bei Brutto-Netto-Basis und Umschuldung:** Wie viel Kapital monatlich in die Bilanz fließt, hängt im Angestelltenverhältnis unmittelbar von der Abgabenlast (Sozialversicherung sowie steuerliche Einordnung wie Steuerklasse I oder Steuerklasse III in Deutschland) ab. Auf der Passivseite beschleunigt eine Umschuldung teurer Konsum- oder Dispokredite in ein niedriger verzinstes Tilgungsdarlehen den Vermögensaufbau meist zuverlässiger als riskante Zusatzrenditen am Kapitalmarkt.
-- **Unterschätzte latente Steuerlasten:** Bei steuerpflichtigen Wertpapieren, Immobilien außerhalb der Spekulationsfrist oder betrieblichen Rücklagen haftet ein Teil des ausgewiesenen Buchwerts für künftige Abgaben (etwa Abgeltungsteuer in Deutschland oder KESt in Österreich bei Realisation). Werden diese latenten Steuern gedanklich mitberücksichtigt, ergibt sich ein noch realistischeres Bild der tatsächlich frei verfügbaren Nettosubstanz.
-
-**Hinweis:** Diese Informationen dienen ausschließlich der persönlichen Finanzübersicht und Weiterbildung. Sie stellen keine individuelle Steuer-, Rechts- oder Anlageberatung dar.
+- **Budget & Rücklagen:** [Budgetrechner](/de/rechner/budgetrechner), [Spar-Rechner](/de/rechner/spar-rechner), [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner), [Gehaltsrechner](/de/rechner/gehaltsrechner), [Inflationsrechner](/de/rechner/inflationsrechner)
+- **Geldanlage & Rendite:** [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner), [Zinseszinsrechner](/de/rechner/zinseszinsrechner), [Investmentfonds-Rechner](/de/rechner/investmentfonds-rechner), [Dividenden-Reinvestitionsrechner](/de/rechner/dividenden-reinvestitionsrechner), [ROI-Rechner](/de/rechner/roi-rechner), [CAGR-Rechner](/de/rechner/cagr-rechner)
+- **Altersvorsorge:** [Rentenrechner](/de/rechner/rentenrechner), [401(k)-Rechner](/de/rechner/401k-rechner), [Roth-IRA-Rechner](/de/rechner/roth-ira-rechner), [RMD-Rechner](/de/rechner/rmd-rechner)
+- **Immobilien & Schulden:** [Hypothekenrechner](/de/rechner/hypothekenrechner), [Hypothekentilgung-Rechner](/de/rechner/hypothekentilgung-rechner), [Schuldenkonsolidierungsrechner](/de/rechner/schuldenkonsolidierungsrechner), [Kreditkarten abbezahlen](/de/rechner/kreditkarten-abbezahlen), [Schulden-Einkommens-Verhältnis](/de/rechner/schulden-einkommens-verhaeltnis-rechner)
+- **Steuern & Nachlass:** [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner), [Erbschaftssteuerrechner](/de/rechner/erbschaftssteuerrechner)

@@ -1,88 +1,86 @@
 ---
-title: "Net Worth Calculator — Formula, Debt-to-Asset Ratio & Benchmarks"
-description: "Calculate your personal net worth and debt-to-asset ratio using Federal Reserve age benchmarks, CFPB liquidity guidance, and 2026 IRS balance sheet rules."
+title: "Net Worth Calculator"
+metaTitle: "Net Worth Calculator 2026: Assets & Debt Ratio"
+description: "Calculate total, liquid, and after-tax spendable net worth, debt-to-asset ratio, 2026 Federal Reserve SCF & EU age percentiles, 4% FIRE coverage, and 15–30 year wealth projection."
+metaDescription: "Free private 2026 Net Worth Calculator: tally 6 asset & 4 debt buckets, liquid & after-tax net worth, Fed SCF age percentiles, 4% FIRE progress & CSV export."
+metaKeywords: "net worth calculator 2026, personal net worth, liquid net worth, after tax net worth, debt to asset ratio, net worth percentile by age, federal reserve scf"
 faqs:
-  - question: "What should be included in assets and liabilities for an accurate net worth?"
-    answer: "Include everything you own with verifiable market value—cash, checking, high-yield savings, retirement accounts (401(k), IRA), taxable brokerages, real estate equity market value, business interests, and realistic vehicle resale values—minus every obligation you owe, including mortgages, auto loans, student debt, HELOCs, and credit card balances."
-  - question: "Should my primary residence be included in my net worth calculation?"
-    answer: "Yes, standard household balance sheets include your home's conservative market value under assets and the remaining mortgage principal under liabilities. However, financial planners also track Liquid Net Worth—excluding primary residence equity and vehicles—because home equity cannot pay monthly bills without selling or borrowing against the property."
-  - question: "What is a healthy debt-to-asset ratio by age?"
-    answer: "Early in a career, a debt-to-asset ratio of 50% to 80% is common due to mortgages and student loans. By ages 40 to 50, targeting below 35% to 40% indicates steady deleveraging and equity buildup, while retirees generally aim for under 15% to 20% so fixed retirement income is not strained by debt service."
-  - question: "How do 2026 IRS retirement limits help accelerate personal net worth?"
-    answer: "Maximizing tax-advantaged accounts reduces tax drag on compounding. Under 2026 IRS rules, employees can defer up to $24,500 into a 401(k) or 403(b) (plus catch-up contributions for ages 50+ and enhanced catch-ups for ages 60 to 63) and $7,500 into an IRA, building protected balance-sheet assets faster than taxable accounts."
-  - question: "Why can net worth drop temporarily even when I am saving every month?"
-    answer: "Net worth reflects mark-to-market asset prices minus fixed debt balances. During an equity market pullback or local housing cooldown, falling investment valuations can temporarily outweigh monthly savings and mortgage principal paydown. Tracking net worth quarterly alongside your savings rate prevents short-term price noise from derailing long-term plans."
+  - question: "What is the exact formula for personal net worth and liquid net worth?"
+    answer: "Total Net Worth equals Total Assets minus Total Liabilities. Liquid Net Worth removes illiquid primary real estate, vehicles, and restricted retirement accounts: Liquid Net Worth = (Cash + Taxable Brokerage) minus Non-Mortgage Debt. Tracking both prevents being asset-rich but cash-poor."
+  - question: "Should my primary residence and mortgage be included in net worth?"
+    answer: "Yes. Standard household balance sheets include conservative market value of your home under assets and remaining mortgage principal under liabilities. Subtracting optional 6% selling costs shows conservative liquidation equity."
+  - question: "Why does after-tax spendable net worth matter for 401(k) and IRA balances?"
+    answer: "A $136,000 Traditional 401(k) does not have the same spending power as a $136,000 Roth IRA because future withdrawals are taxed as ordinary income. Applying a realistic deferred-tax haircut (such as 22%, or $29,920) reveals true after-tax spendable wealth."
+  - question: "What is the median US net worth by age under Federal Reserve SCF benchmarks?"
+    answer: "Federal Reserve Survey of Consumer Finances (SCF) medians are $39,000 under age 35, $135,600 for ages 35–44, $247,200 for ages 45–54, $364,500 for ages 55–64, $409,900 for ages 65–74, and $335,600 for ages 75+. Always compare against the median (P50) before the mean because ultra-high-net-worth households skew averages upward."
+  - question: "What is a healthy debt-to-asset ratio across life stages?"
+    answer: "Early-career homeowners commonly carry a 50%–75% debt-to-asset ratio due to recent mortgages and student loans. By ages 40–50, pushing below 35%–40% signals healthy deleveraging, while retirees generally target below 15%–20%."
+  - question: "How many months of emergency cash runway should I maintain?"
+    answer: "Both the CFPB and standard financial planning guidelines recommend holding 3 to 6 months of essential monthly expenses in FDIC-insured cash or high-yield savings before accelerating low-rate mortgage prepayments."
+  - question: "How do 2026 IRS retirement contribution limits accelerate net worth?"
+    answer: "Under 2026 IRS rules, workers can shelter up to $24,500 in a 401(k)/403(b) (plus age 50+ catch-ups) and $7,500 in an IRA, compounding assets without annual dividend or capital-gains drag."
+  - question: "Is my financial data uploaded to any server when using this calculator?"
+    answer: "No. All balance-sheet totals, percentile benchmarks, multi-year projections, and CSV exports run 100% locally inside your browser with zero server storage or tracking."
 ---
 
-Net worth is the single clearest snapshot of overall financial health, measuring what remains if you liquidated every asset at fair market value and paid off every dollar of debt today. Whereas income shows how much cash flows through your household each month, net worth captures how much wealth you have actually retained and compounded over time.
+## 2026 Personal Net Worth Calculator & Balance-Sheet Guide
 
-Tracking both total net worth and your **debt-to-asset ratio** reveals whether lifestyle spending, mortgage leverage, or high-interest consumer balances are helping or eroding your personal balance sheet. Comparing those figures against Federal Reserve age benchmarks and CFPB financial-well-being principles turns abstract account balances into concrete planning targets.
+**Net worth** is the clearest single-number gauge of lasting financial health: what remains if you liquidated every asset at realistic market value and retired every dollar of debt today. While annual income measures cash flow, your personal balance sheet measures how much wealth you have kept, compounded, and deleveraged over time.
 
-## Mathematical Formula, Variables & Regulatory Methodology
+Our **2026 Net Worth Calculator** runs `100%` locally in your browser across **6 asset buckets** and **4 liability buckets**, computing **Total Net Worth**, **Liquid Net Worth**, **After-Tax Spendable Net Worth** (applying deferred-tax haircuts to Traditional 401(k)/IRA balances and optional `6%` real-estate selling costs), **2026 Federal Reserve SCF & EU Age-Cohort Percentiles**, **4% FIRE Safe Withdrawal Coverage**, and a **5–30 Year Trajectory with CSV Export**.
 
-The core personal balance-sheet identity mirrors corporate accounting:
+---
 
-`Net Worth = Total Assets − Total Liabilities`
+## Core Balance-Sheet Formulas
 
-Where:
-- **Total Assets** include liquid cash (checking, savings, money market funds, CDs), investment assets (taxable brokerages, 401(k)s, Traditional/Roth IRAs, HSAs), and non-financial assets (fair market value of primary residence, investment property, vested business equity, and conservative vehicle resale values).
-- **Total Liabilities** include secured debts (primary mortgage balance, HELOCs, auto loans) and unsecured debts (student loans, personal loans, credit card balances, and unpaid tax liabilities).
+Personal accounting mirrors corporate balance-sheet solvency:
 
-Alongside net worth, calculate your leverage and liquidity cushions:
+$$\text{Net Worth} = \sum \text{Assets} - \sum \text{Liabilities}, \qquad \text{Debt-to-Asset} = \frac{\sum \text{Liabilities}}{\sum \text{Assets}} \times 100\%$$
 
-`Debt-to-Asset Ratio = (Total Liabilities ÷ Total Assets) × 100`
-`Liquid Net Worth = (Cash + Marketable Investments) − Non-Mortgage Debt`
+- **Liquid Net Worth:** `(Cash & HYSA + Taxable Brokerage) − Non-Mortgage Debt` (measures near-term financial flexibility without tapping retirement accounts or selling your home).
+- **After-Tax Spendable Net Worth:** `Net Worth − (Pre-Tax Retirement × Deferred Tax %) − Optional 6% Home Selling Cost`.
 
-In the United States, the Federal Reserve's triennial Survey of Consumer Finances (SCF) establishes the authoritative national benchmark for household net worth across age cohorts. Complementing SCF wealth data, the Consumer Financial Protection Bureau (CFPB) emphasizes liquid emergency reserves—typically 3 to 6 months of essential expenses—because high gross net worth locked inside illiquid real estate or restricted retirement plans leaves households vulnerable to high-APR borrowing during income disruptions. Additionally, using 2026 IRS retirement deferral ceilings (`$24,500` for 401(k)/403(b) plans and `$7,500` for IRAs, subject to income phase-outs) accelerates asset growth by shielding dividends and capital gains from annual taxation.
+---
 
-## Step-by-Step Worked Practical Example
+## Worked 2026 Example (Age 38 US Household — Verified Benchmark)
 
-Consider a 38-year-old US household building an updated 2026 personal balance sheet (all values in USD):
+Consider a `38`-year-old US household holding **`$700,000`** in gross assets (`$34,000` cash/HYSA, `$45,000` taxable ETFs, `$136,000` Traditional 401(k), `$50,000` Roth IRA, `$420,000` primary home, `$15,000` vehicle) and **`$340,000`** in total liabilities (`$295,000` mortgage, `$28,000` student loans, `$12,000` auto loan, `$5,000` credit cards), with `$5,500/mo` essential expenses:
 
-**Step 1: Sum All Assets**
-- Cash & High-Yield Savings: `$34,000`
-- Retirement Accounts (401(k) + Roth IRA): `$186,000`
-- Taxable Brokerage ETFs: `$45,000`
-- Primary Residence (conservative market valuation): `$420,000`
-- Vehicle (conservative private-party resale value): `$15,000`
-- `Total Assets = $34,000 + $186,000 + $45,000 + $420,000 + $15,000 = $700,000`
+- **Total Net Worth:** `$700,000 − $340,000` = **`$360,000`** (`51.43%` equity ratio; **`48.57%`** debt-to-asset ratio).
+- **Liquid Net Worth:** `($34,000 + $45,000) − $45,000` = **`$34,000`**; **Home Equity:** **`$125,000`**; **Cash Runway:** **`6.2` months**.
+- **After-Tax Spendable Net Worth (`22%` deferred tax on `$136k` 401(k)):** `$360,000 − $29,920` = **`$330,080`**.
+- **4% Safe Draw & FIRE Progress:** **`$9,403/year`** safe draw (`14.2%` of `$1,650,000` 25x FIRE target).
+- **Fed SCF Age `35–44` Percentile:** **`P70`** (`2.65x` the `$135,600` cohort median).
+- **15-Year Projection (`$1,800/mo` savings @ `7%`, `$1,100/mo` debt principal, `3%` home growth):** Reaches **`$1,797,850`** net worth by age `53`, crossing the **`$1,000,000` milestone at age `47`**.
 
-**Step 2: Sum All Liabilities**
-- Remaining Mortgage Principal: `$295,000`
-- Auto Loan Balance: `$12,000`
-- Federal Student Loans: `$28,000`
-- Credit Card Balances: `$5,000`
-- `Total Liabilities = $295,000 + $12,000 + $28,000 + $5,000 = $340,000`
+---
 
-**Step 3: Compute Net Worth and Key Ratios**
-- `Net Worth = $700,000 − $340,000 = $360,000`
-- `Debt-to-Asset Ratio = ($340,000 ÷ $700,000) × 100 = 48.57%`
-- `Non-Retirement Liquid Assets − Non-Mortgage Debt = ($34,000 + $45,000) − $45,000 = $34,000` (positive liquid buffer even before touching retirement funds or home equity)
+## 2026 Age-Cohort Net Worth Benchmarks (Federal Reserve SCF)
 
-At `$360,000`, this household sits comfortably above the Federal Reserve SCF median (`$135,600`) for the 35–44 age bracket, while carrying moderate leverage driven primarily by a fixed-rate mortgage.
+| Age Cohort | P25 (USD) | Median / P50 (USD) | P75 (USD) | Mean (USD) | P90 (USD) |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| **Under 35** | `$8,000` | **`$39,000`** | `$140,000` | `$183,500` | `$360,000` |
+| **35–44** | `$32,000` | **`$135,600`** | `$415,000` | `$549,600` | `$980,000` |
+| **45–54** | `$68,000` | **`$247,200`** | `$710,000` | `$975,800` | `$1,750,000` |
+| **55–64** | `$95,000` | **`$364,500`** | `$1,060,000` | `$1,566,900` | `$2,720,000` |
+| **65–74** | `$118,000` | **`$409,900`** | `$1,190,000` | `$1,794,600` | `$3,020,000` |
+| **75+** | `$96,000` | **`$335,600`** | `$960,000` | `$1,624,100` | `$2,610,000` |
 
-## US Net Worth Benchmarks by Age (Federal Reserve SCF)
+---
 
-Because wealth compounds exponentially over decades and high-earners skew averages upward, always compare your position against **median** net worth first, then **mean** net worth, using the latest published Federal Reserve Survey of Consumer Finances age cohorts:
+## 4 Balance-Sheet Traps to Avoid
 
-| Age Group (Reference Person) | Median Net Worth (USD) | Mean Net Worth (USD) | Typical Debt-to-Asset Profile | Key Balance Sheet Priority |
-| :--- | :--- | :--- | :--- | :--- |
-| Under 35 | `$39,000` | `$183,500` | 55%–85% | Clear high-APR debt, build CFPB emergency fund |
-| 35–44 | `$135,600` | `$549,600` | 40%–60% | Capture employer 401(k) match, build equity |
-| 45–54 | `$247,200` | `$975,800` | 25%–45% | Max 2026 tax-advantaged catch-up & brokerage |
-| 55–64 | `$364,500` | `$1,566,900` | 15%–30% | De-risk sequence exposure, pay down mortgage |
-| 65–74 | `$409,900` | `$1,794,600` | 5%–20% | Optimize withdrawal order & healthcare reserves |
-| 75 and Older | `$335,600` | `$1,624,100` | 0%–15% | Preserve liquidity & estate/beneficiary alignment |
+1. **Overvaluing Illiquid Property or Vehicles:** Value homes conservatively (or toggle the `6%` selling-cost haircut) and mark vehicles to private-party resale value rather than purchase price.
+2. **Ignoring Embedded Tax on Pre-Tax Accounts:** Discount Traditional 401(k)/IRA balances by your expected retirement tax rate to avoid overstating spendable wealth.
+3. **Eliminating High-APR Debt Before Low-Rate Mortgages:** Paying off `$5,000` of `22%` credit card debt delivers a guaranteed `22%` tax-free return on net worth.
+4. **Over-Monitoring Daily Volatility:** Reconcile your balance sheet quarterly on the same date so compounding trends stay clear above daily market noise.
 
-Notice that median net worth peaks in the 65–74 bracket (`$409,900`) before tapering slightly after age 75 as retirees draw down principal for living and long-term care expenses. For households in peak earning years, wealth accumulation typically accelerates through two simultaneous engines: automated payroll contributions paired with employer matching into retirement accounts, and steady mortgage amortization that shifts monthly payments from interest expense toward home equity. Reviewing both engines together helps clarify why net worth often grows slowly in your twenties before compounding rapidly in your forties and fifties.
+---
 
-## Strategic Insights, Common Mistakes & Risk Caveats
+## Related Wealth, Debt & Retirement Calculators
 
-Building an accurate balance sheet requires discipline and realistic valuation assumptions:
-
-- **Inflating Illiquid Asset Values:** Overestimating home equity using peak neighborhood listings or valuing cars, collectibles, and furniture at purchase price rather than depreciated resale value creates phantom net worth. Haircut illiquid assets by expected selling costs (6% to 8% for real estate).
-- **Ignoring Embedded Tax Liabilities:** A `$500,000` Traditional 401(k) does not carry the same after-tax spending power as a `$500,000` Roth IRA because future withdrawals are taxed as ordinary income. Discount pre-tax retirement accounts mentally by your expected effective retirement tax rate when projecting spendable wealth.
-- **Confusing Gross Assets with Liquidity:** Holding `$300,000` in home equity alongside `$2,000` in cash leaves a household exposed to CFPB-flagged liquidity shocks. Maintain 3–6 months of core expenses in FDIC-insured cash or Treasury bills before aggressively prepaying low-rate mortgage debt.
-- **Updating Too Frequently:** Checking net worth daily introduces anxiety from stock volatility. Update your balance sheet quarterly on the same calendar date to track genuine progress.
-
-*Disclaimer: This article and the net worth calculator are intended solely for educational planning and personal budgeting. They do not constitute financial, legal, or tax advice; consult a licensed CFP or CPA for personalized guidance.*
+- **Budgeting & Cash Reserves:** [Budget Calculator](/en/calculators/budget-calculator), [Savings Calculator](/en/calculators/savings-calculator), [High-Yield Savings Calculator](/en/calculators/high-yield-savings-calculator), [Salary Calculator](/en/calculators/salary-calculator), [Inflation Calculator](/en/calculators/inflation-calculator)
+- **Investing & Compounding:** [Investment Calculator](/en/calculators/investment-calculator), [Compound Interest Calculator](/en/calculators/compound-interest-calculator), [Mutual Fund Calculator](/en/calculators/mutual-fund-calculator), [Dividend Reinvestment Calculator](/en/calculators/dividend-reinvestment-calculator), [ROI Calculator](/en/calculators/roi-calculator), [CAGR Calculator](/en/calculators/cagr-calculator)
+- **Retirement Accounts:** [Retirement Calculator](/en/calculators/retirement-calculator), [401(k) Calculator](/en/calculators/401k-calculator), [Roth IRA Calculator](/en/calculators/roth-ira-calculator), [RMD Calculator](/en/calculators/rmd-calculator)
+- **Mortgages & Debt Elimination:** [Mortgage Calculator](/en/calculators/mortgage-calculator), [Mortgage Amortization Calculator](/en/calculators/mortgage-amortization-calculator), [Debt Consolidation Calculator](/en/calculators/debt-consolidation-calculator), [Credit Cards Payoff Calculator](/en/calculators/credit-cards-payoff), [Debt-to-Income Ratio Calculator](/en/calculators/debt-to-income-ratio-calculator)
+- **Taxes & Estate Planning:** [Income Tax Calculator](/en/calculators/income-tax-calculator), [Estate Tax Calculator](/en/calculators/estate-tax-calculator)
