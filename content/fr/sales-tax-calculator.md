@@ -1,91 +1,86 @@
 ---
-title: "Calculatrice de Taxe de Vente / TVA"
-metaTitle: "Calculatrice TVA et Taxe de Vente | Calcul HT et TTC"
-description: "Calculez instantanément la TVA, la TPS/TVQ ou la taxe de vente en mode direct (HT vers TTC) ou inversé (TTC vers HT) avec décomposition exacte du montant de taxe."
-metaDescription: "Ajoutez la TVA ou faites le calcul inversé TTC vers HT en un clic. Formules exactes et taux officiels pour France, Belgique, Suisse et Québec."
-metaKeywords: "calculatrice tva, calcul tva inversé, passer du ttc au ht, calculatrice taxe de vente, tps tvq québec, taux tva france belgique suisse, prix hors taxe, montant ttc"
+title: "Calculatrice de Taxe de Vente"
+metaTitle: "Calculatrice Taxe de Vente 2026 : HT, TTC & TVA"
+description: "Calculez taxe de vente et TVA (20 %, 10 %, 5,5 %, 2,1 % et TPS/TVQ Québec) en HT vers TTC ou inversé TTC vers HT, ticket multi-taux, remises et taux effectif."
+metaDescription: "Calculatrice taxe de vente et TVA 2026 : calcul HT vers TTC et inversé TTC vers HT, taux France 20 %/10 %/5,5 %, 50 États US, ticket multi-taux et CSV."
+metaKeywords: "calculatrice taxe de vente 2026, calcul ht ttc tva, extraire tva montant ttc, taux tva france 2026, tps tvq quebec, taxe vente etats unis"
 faqs:
-  - question: "Pourquoi ne peut-on pas simplement soustraire 20 % d'un prix TTC pour retrouver le prix HT ?"
-    answer: "Parce que la TVA s'applique au prix hors taxe (HT) et non au total toutes taxes comprises (TTC). Si un bien vaut 1 200 € HT, une TVA de 20 % ajoute 240 € pour atteindre 1 440 € TTC. Retirer naïvement 20 % de 1 440 € soustrairait 288 € et produirait un faux montant HT de 1 152 €. Pour inverser la TVA sans erreur, il faut toujours diviser le montant TTC par 1 + le taux décimal (ici 1,20)."
-  - question: "Comment convertir rapidement un prix TTC en prix HT (calcul inversé de TVA) ?"
-    answer: "Divisez le montant TTC par le coefficient (1 + t), où t représente le taux de taxe exprimé en décimal (0,20 pour 20 %, 0,21 pour 21 %, 0,081 pour 8,1 % ou 0,14975 pour la TPS+TVQ au Québec). Soustrayez ensuite le montant HT obtenu du montant TTC pour isoler le montant exact de taxe collectée ou déductible."
-  - question: "Comment fonctionnent la TPS et la TVQ ensemble au Québec ?"
-    answer: "Depuis le 1er janvier 2013, la Taxe sur les produits et services (TPS fédérale à 5 %) et la Taxe de vente du Québec (TVQ à 9,975 %) ne se composent plus l'une sur l'autre : elles s'appliquent toutes les deux directement sur le prix hors taxe. Le taux combiné exact est donc de 14,975 %, soit un multiplicateur de 1,14975 pour passer du prix affiché en rayon au total à la caisse."
-  - question: "Quelle est la différence entre la TVA européenne et la taxe de vente nord-américaine ?"
-    answer: "La Taxe sur la Valeur Ajoutée (TVA en France, en Belgique et en Suisse) est un impôt indirect multi-stades perçu à chaque maillon de la chaîne économique avec déduction de la TVA payée sur les achats, et les prix aux particuliers sont légalement affichés TTC. À l'inverse, une taxe de vente au détail (aux États-Unis ou dans certaines provinces canadiennes) est prélevée en une seule étape au point de vente final, sur des prix généralement affichés hors taxe."
-  - question: "À quel moment arrondir la TVA sur une facture comportant plusieurs lignes ?"
-    answer: "En comptabilité européenne, il est recommandé de sommer d'abord les montants hors taxe de toutes les lignes relevant d'un même taux, puis d'appliquer le taux de TVA une seule fois sur chaque sous-total avant d'arrondir au centime le plus proche. En France, le BOFiP admet également l'arrondi ligne par ligne, à condition d'appliquer la même méthode avec constance sur l'ensemble du document."
+  - question: "Comment passer d'un prix TTC à un prix HT (calcul inversé de taxe) ?"
+    answer: "Divisez le montant TTC par (1 + taux de taxe en décimal) pour retrouver le prix hors taxes exact, puis soustrayez le HT au TTC pour isoler la taxe. Pour 250,00 € TTC à 20 % de TVA, divisez 250,00 par 1,20 : le montant HT vaut 208,33 € et la TVA 41,67 €."
+  - question: "Pourquoi soustraire directement 20 % du montant TTC est-il faux ?"
+    answer: "Parce que le taux de 20 % s'applique sur la base HT et non sur le total TTC. En retirant 20 % de 250,00 € TTC, vous obtenez 200,00 € au lieu de 208,33 € HT—une erreur comptable de 8,33 €."
+  - question: "Quels sont les quatre taux de TVA applicables en France en 2026 ?"
+    answer: "La France applique quatre taux : le taux normal de 20 % (biens courants, électronique, services), le taux intermédiaire de 10 % (restauration, travaux de rénovation, transports), le taux réduit de 5,5 % (alimentation de base en magasin, livres, abonnements énergie) et le taux particulier de 2,1 % (médicaments remboursés, presse inscrite)."
+  - question: "Comment calculer la taxe de vente cumulée au Québec (TPS + TVQ) ou aux États-Unis ?"
+    answer: "Saisissez la taxe fédérale/d'État dans le premier champ et la taxe provinciale/locale dans le second. Au Québec, la TPS (5,0 %) et la TVQ (9,975 %) forment un cumul exact de 14,975 % sur la base HT. Aux États-Unis en 2026, la Louisiane atteint le taux combiné moyen le plus élevé à 10,11 % (5,0 % État + 5,11 % local)."
+  - question: "Comment ventiler un ticket de caisse comportant plusieurs taux de TVA ?"
+    answer: "Utilisez l'onglet Ticket Multi-Taux pour isoler chaque taux (20 %, 10 %, 5,5 %). Sur un reçu de 260,00 € TTC comprenant 180 € à 20 %, 45 € de repas à 10 % et 35 € de livres/alimentation à 5,5 %, le total HT est 224,08 € et la TVA ventilée atteint 35,92 € (taux moyen effectif de 16,03 %)."
+  - question: "Comment une remise commerciale HT diffère-t-elle d'un bon d'achat TTC ?"
+    answer: "Une remise commerciale accordée avant facturation abaisse directement l'assiette taxable HT et réduit d'autant la taxe collectée. Un bon d'achat ou chèque cadeau utilisé en règlement final s'impute sur le TTC sans diminuer la TVA due."
+  - question: "Comment retrouver le taux de taxe effectif à partir du prix HT et du prix TTC ?"
+    answer: "Soustrayez le montant HT au total TTC, divisez la différence par le montant HT et multipliez par 100. Un écart de 20,00 € sur 100,00 € HT correspond exactement à un taux effectif de 20,000 %."
+  - question: "Quelle réforme fiscale européenne majeure concerne la restauration en 2026 ?"
+    answer: "Depuis le 1er janvier 2026, l'Allemagne a abaissé de manière permanente sa TVA (Umsatzsteuer) sur tous les repas en restauration (sur place et à emporter) à 7 %, tandis que les boissons restent soumises au taux normal de 19 %."
 ---
 
-Établir une facture en France ou en Belgique, vérifier une note de frais en Suisse ou anticiper le montant réel à la caisse au Québec impose de maîtriser exactement la conversion entre **prix hors taxe (HT)** et **prix toutes taxes comprises (TTC)**. Une erreur dans le calcul inversé suffit à fausser une déclaration de TVA, une marge commerciale ou un remboursement comptable.
+Que vous établissiez une facture en **France** (`TVA 20 % / 10 % / 5,5 % / 2,1 %`), calculiez la **TPS + TVQ au Québec (`14,975 %`)**, ou vérifiiez un reçu aux **États-Unis** (50 États + taxes locales), la maîtrise du passage **HT ↔ TTC** garantit des marges justes et des déclarations sans écart.
 
-Notre calculatrice fonctionne dans les deux sens, en euros (`€`), francs suisses (`CHF`) ou dollars canadiens (`CAD`) : le **mode direct (HT vers TTC)** calcule la taxe à ajouter et le total brut, tandis que le **mode inversé (TTC vers HT)** extrait précisément le net hors taxe et l'impôt inclus à partir d'un reçu global.
+Cette **Calculatrice de Taxe de Vente 2026** réunit quatre modules dédiés : **Calcul HT ↔ TTC** avec séparation taxe nationale/locale et remises HT vs coupons TTC, **Ticket Multi-Taux**, **Détecteur de Taux Effectif** et **Comparatif Fiscal International** (incluant l'annuaire 2026 des **50 États américains + DC**).
 
-## Formules de calcul direct (HT vers TTC) et inversé (TTC vers HT)
+## Formules HT vers TTC, Calcul Inversé et Taux Effectif
 
-### 1. Calcul direct : ajouter la taxe
+Pour une base hors taxes `HT`, un taux cumulé `t = t_etat + t_local` (exprimé en décimal) et un montant toutes taxes comprises `TTC` :
 
-À partir d'un montant net hors taxe ($P_{\text{HT}}$) et d'un taux décimal $t$, la taxe ($T$) et le prix final ($P_{\text{TTC}}$) valent :
+$$\text{TTC} = \text{HT} \cdot (1 + t), \qquad \text{HT} = \frac{\text{TTC}}{1 + t}, \qquad \text{Taxe} = \text{TTC} - \text{HT} = \frac{\text{TTC} \cdot t}{1 + t}, \qquad t_{\text{eff}} = \frac{\text{TTC} - \text{HT}}{\text{HT}}$$
 
-$$T = P_{\text{HT}} \times t \qquad \text{et} \qquad P_{\text{TTC}} = P_{\text{HT}} \times (1 + t)$$
+Où :
+* **HT** : montant net imposable après remise commerciale éventuelle.
+* **t_etat + t_local** : taux cumulé (ex. `20 %` en France, `5 % + 9,975 % = 14,975 %` au Québec, `6,25 % + 1,95 % = 8,20 %` au Texas).
+* **TTC / (1 + t)** : formule inversée exacte évitant l'erreur classique de soustraction directe.
 
-### 2. Calcul inversé : extraire la taxe d'un prix TTC
+## Exemples Chiffrés 2026 : France (`20 % / 10 % / 5,5 %`), Québec & USA
 
-Pour isoler l'assiette hors taxe d'un prix taxes comprises, il faut impérativement **diviser** par $(1 + t)$ et jamais soustraire directement le pourcentage :
+Prenons une base de **`250,00 €`** en France (taux normal `20 %`) et un ticket multi-taux typique de **`260,00 € TTC`** :
 
-$$P_{\text{HT}} = \frac{P_{\text{TTC}}}{1 + t} \qquad \text{et} \qquad T = P_{\text{TTC}} - P_{\text{HT}} = P_{\text{TTC}} \times \frac{t}{1 + t}$$
+| Scénario Fiscal (2026) | Montant HT | Ventilation de la Taxe | Total Taxes | Montant Final TTC |
+| :--- | :--- | :--- | :--- | :--- |
+| **Ajout TVA (`250,00 € HT` à `20 %`)** | `250,00 €` | `20,00 %` TVA normale | **`50,00 €`** | **`300,00 €`** |
+| **Calcul inversé (`250,00 € TTC` à `20 %`)** | **`208,33 €`** | Division `250 ÷ 1,20` | **`41,67 €`** | `250,00 €` *(évite `8,33 €` d'erreur)* |
+| **Ticket multi-taux (`180 €` à `20 %`, `45 €` à `10 %`, `35 €` à `5,5 %`)** | `224,08 €` | `30,00 €` + `4,09 €` + `1,82 €` | **`35,92 €`** | **`260,00 €`** (`16,03 %` moyen) |
+| **Québec TPS+TVQ (`250,00` HT à `14,975 %`)** | `250,00` | `12,50` TPS (`5 %`) + `24,94` TVQ (`9,975 %`) | **`37,44`** | **`287,44`** |
 
-### 3. Cumul de deux taxes non composées (TPS et TVQ au Québec)
+En comparaison transfrontalière sur une base HT identique de `250,00 €`, le total TTC s'élève à **`267,50 €`** aux Canaries (`7 %` IGIC), **`270,25 €`** en Suisse (`8,1 %`), **`297,50 €`** en Allemagne (`19 %`), **`300,00 €`** en France (`20 %`) et **`302,50 €`** en Espagne (`21 %`).
 
-Depuis 2013, la TPS fédérale ($t_1 = 5\,\%$) et la TVQ québécoise ($t_2 = 9{,}975\,\%$) portent toutes deux directement sur le prix HT (et non plus en cascade l'une sur l'autre) :
+## Calculatrices Fiscales, Tarification et Commerce Associées
 
-$$P_{\text{TTC}} = P_{\text{HT}} \times (1 + t_1 + t_2) \qquad \Longrightarrow \qquad t_{\text{combiné}} = 14{,}975\,\%$$
+Approfondissez vos calculs européens sur le [Calculateur de TVA](/fr/calculatrices/calculateur-tva), vérifiez vos marges nettes dans la [Calculatrice de Marge](/fr/calculatrices/calculatrice-de-marge) et le [Calculateur de Seuil de Rentabilité](/fr/calculatrices/calculateur-de-seuil-de-rentabilite), et estimez vos rétributions commerciales via le [Calculateur de Commission](/fr/calculatrices/calculateur-de-commission).
 
-* **$P_{\text{HT}}$ et $P_{\text{TTC}}$** : montant net hors taxe et montant brut toutes taxes comprises (`€`, `CHF`, `CAD`).
-* **$t$** : taux décimal ($\text{taux en \%} \div 100$, soit $0{,}20$ pour $20\,\%$).
-* **$T$** : montant exact de taxe collectée ou déductible.
-* **$1 + t$** : coefficient multiplicateur (HT → TTC) et diviseur (TTC → HT).
-* **$\frac{t}{1 + t}$** : fraction réelle de taxe contenue dans le prix TTC ($16{,}67\,\%$ pour une TVA à $20\,\%$).
+Pilotez impôts et budget avec la [Calculatrice Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu), le [Calculateur de Budget](/fr/calculatrices/calculateur-budget), la [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation) et le [Convertisseur de Devises](/fr/calculatrices/convertisseur-de-devises).
 
-## Exemples chiffrés pas à pas (Europe et Québec)
+Pour financer des achats importants ou votre trésorerie, comparez le [Calculateur de Prêt Professionnel](/fr/calculatrices/calculateur-pret-professionnel), la [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret), la [Calculatrice de Paiement](/fr/calculatrices/calculatrice-de-paiement), le [Calculateur TAEG](/fr/calculatrices/calculateur-taeg) et la [Calculatrice Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet). Évaluez rentabilité et actifs grâce au [Calculateur de ROI](/fr/calculatrices/calculateur-de-roi), la [Calculatrice TRI](/fr/calculatrices/calculatrice-tri), le [Calculateur CAGR](/fr/calculatrices/calculateur-de-cagr), le [Calculateur d'Amortissement](/fr/calculatrices/calculateur-amortissement) et la [Calculatrice Financière](/fr/calculatrices/calculatrice-financiere). Suivez enfin revenus et patrimoine avec la [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire), la [Calculatrice Salaire Horaire en Annuel](/fr/calculatrices/calculatrice-de-salaire-horaire-en-annuel), la [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne) et le [Calculateur de Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net).
 
-### Exemple 1 : Calcul inversé de la TVA française à 20 %
+## Questions Fréquentes
 
-Une entreprise règle une prestation facturée **$1\,440{,}00\text{ €}$ TTC** au taux normal français de **$20\,\%$** ($t = 0{,}20$).
+### Comment passer d'un prix TTC à un prix HT (calcul inversé de taxe) ?
+Divisez le montant TTC par `(1 + taux de taxe en décimal)` pour retrouver le prix hors taxes exact, puis soustrayez le HT au TTC pour isoler la taxe. Pour `250,00 € TTC` à `20 %` de TVA, divisez `250,00` par `1,20` : le montant HT vaut `208,33 €` et la TVA `41,67 €`.
 
-1. **Calcul du montant net HT** :
-   $$P_{\text{HT}} = \frac{1\,440{,}00}{1{,}20} = \mathbf{1\,200{,}00\text{ €}}$$
-2. **Extraction de la TVA déductible** :
-   $$T = 1\,440{,}00 - 1\,200{,}00 = \mathbf{240{,}00\text{ €}} \quad (\text{soit } 16{,}67\,\% \text{ du TTC})$$
-3. **Écart lié à l'erreur classique** : retrancher naïvement $20\,\%$ de $1\,440{,}00\text{ €}$ enlèverait $288{,}00\text{ €}$ pour donner un faux HT de $1\,152{,}00\text{ €}$ — soit une anomalie comptable de **$48{,}00\text{ €}$**.
+### Pourquoi soustraire directement 20 % du montant TTC est-il faux ?
+Parce que le taux de `20 %` s'applique sur la base HT et non sur le total TTC. En retirant `20 %` de `250,00 € TTC`, vous obtenez `200,00 €` au lieu de `208,33 € HT`—une erreur comptable de `8,33 €`.
 
-### Exemple 2 : Ajout de la TPS et de la TVQ au Québec
+### Quels sont les quatre taux de TVA applicables en France en 2026 ?
+La France applique quatre taux : le taux normal de `20 %` (biens courants, électronique, services), le taux intermédiaire de `10 %` (restauration, travaux de rénovation, transports), le taux réduit de `5,5 %` (alimentation de base en magasin, livres, abonnements énergie) et le taux particulier de `2,1 %` (médicaments remboursés, presse inscrite).
 
-Un ordinateur est étiqueté **$850{,}00\text{ CAD}$** hors taxe à Montréal.
+### Comment calculer la taxe de vente cumulée au Québec (TPS + TVQ) ou aux États-Unis ?
+Saisissez la taxe fédérale/d'État dans le premier champ et la taxe provinciale/locale dans le second. Au Québec, la TPS (`5,0 %`) et la TVQ (`9,975 %`) forment un cumul exact de `14,975 %` sur la base HT. Aux États-Unis en 2026, la Louisiane atteint le taux combiné moyen le plus élevé à `10,11 %` (`5,0 %` État + `5,11 %` local).
 
-1. **TPS ($5{,}00\,\%$)** : $850{,}00 \times 0{,}05 = \mathbf{42{,}50\text{ CAD}}$.
-2. **TVQ ($9{,}975\,\%$)** : $850{,}00 \times 0{,}09975 = 84{,}7875 \approx \mathbf{84{,}79\text{ CAD}}$.
-3. **Total taxes** : $42{,}50 + 84{,}79 = \mathbf{127{,}29\text{ CAD}}$ (identique au calcul combiné $850 \times 0{,}14975 = 127{,}2875 \approx 127{,}29\text{ CAD}$).
-4. **Total à régler** : $850{,}00 + 127{,}29 = \mathbf{977{,}29\text{ CAD}}$.
+### Comment ventiler un ticket de caisse comportant plusieurs taux de TVA ?
+Utilisez l'onglet **Ticket Multi-Taux** pour isoler chaque taux (`20 %`, `10 %`, `5,5 %`). Sur un reçu de `260,00 € TTC` comprenant `180 €` à `20 %`, `45 €` de repas à `10 %` et `35 €` de livres/alimentation à `5,5 %`, le total HT est `224,08 €` et la TVA ventilée atteint `35,92 €` (taux moyen effectif de `16,03 %`).
 
-## Tableau comparatif des taux officiels dans la francophonie
+### Comment une remise commerciale HT diffère-t-elle d'un bon d'achat TTC ?
+Une remise commerciale accordée avant facturation abaisse directement l'assiette taxable HT et réduit d'autant la taxe collectée. Un bon d'achat ou chèque cadeau utilisé en règlement final s'impute sur le TTC sans diminuer la TVA due.
 
-Ces coefficients s'appliquent aux taux normaux en vigueur pour convertir un prix TTC en HT :
+### Comment retrouver le taux de taxe effectif à partir du prix HT et du prix TTC ?
+Soustrayez le montant HT au total TTC, divisez la différence par le montant HT et multipliez par `100`. Un écart de `20,00 €` sur `100,00 € HT` correspond exactement à un taux effectif de `20,000 %`.
 
-| Juridiction | Impôt | Taux normal | Taux réduits / spéciaux | Diviseur ($1 + t$) | Part dans le TTC |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **France** | TVA | $20{,}0\,\%$ | $10{,}0\,\%$, $5{,}5\,\%$, $2{,}1\,\%$ | $1{,}200$ | $16{,}67\,\%$ |
-| **Belgique** | TVA | $21{,}0\,\%$ | $12{,}0\,\%$, $6{,}0\,\%$ | $1{,}210$ | $17{,}36\,\%$ |
-| **Suisse** | TVA | $8{,}1\,\%$ | $3{,}8\,\%$ (héberg.), $2{,}6\,\%$ | $1{,}081$ | $7{,}49\,\%$ |
-| **Luxembourg** | TVA | $17{,}0\,\%$ | $14{,}0\,\%$, $8{,}0\,\%$, $3{,}0\,\%$ | $1{,}170$ | $14{,}53\,\%$ |
-| **Québec (Canada)** | TPS + TVQ | $14{,}975\,\%$ | $0\,\%$ (détaxés) | $1{,}14975$ | $13{,}02\,\%$ |
-| **Ontario (Canada)** | TVH | $13{,}0\,\%$ | $0\,\%$ (détaxés) | $1{,}130$ | $11{,}50\,\%$ |
-
-La **TVA européenne** est un impôt multi-stades à paiements fractionnés (déductible entre professionnels, affiché TTC pour les particuliers), tandis que la **taxe de vente nord-américaine** s'ajoute généralement en caisse sur des prix affichés HT, avec détaxation des produits essentiels.
-
-## Pièges comptables et fiscaux à éviter
-
-* **Soustraire le pourcentage d'un total TTC** : Mémorisez les diviseurs exacts ($1{,}20$ en France, $1{,}21$ en Belgique, $1{,}081$ en Suisse, $1{,}14975$ au Québec) plutôt que le taux facial.
-* **Appliquer un taux unique sur un ticket mixte** : Un reçu de restauration mêle souvent des plats (taux réduit ou intermédiaire) et des boissons alcoolisées (taux normal). Ventilez chaque sous-total par taux avant d'extraire la TVA.
-* **Calculer la taxe avant remise commerciale** : La base imposable correspond au **net commercial** (après rabais, remises et ristournes), augmenté des frais accessoires soumis au même taux.
-* **Mélanger les règles d'arrondi multilignes** : Arrondir la TVA ligne par ligne plutôt que sur le sous-total HT par taux peut créer un écart de quelques centimes ; conservez une règle unique sur toute la facture pour garantir HT + TVA = TTC.
+### Quelle réforme fiscale européenne majeure concerne la restauration en 2026 ?
+Depuis le `1`er janvier `2026`, l'Allemagne a abaissé de manière permanente sa TVA (*Umsatzsteuer*) sur tous les repas en restauration (sur place et à emporter) à `7 %`, tandis que les boissons restent soumises au taux normal de `19 %`.

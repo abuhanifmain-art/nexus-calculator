@@ -1,96 +1,86 @@
 ---
-title: "Umsatzsteuer- / Mehrwertsteuerrechner"
-metaTitle: "Mehrwertsteuerrechner: Brutto, Netto & MwSt. berechnen"
-description: "Berechnen Sie die Umsatzsteuer oder Mehrwertsteuer präzise für Deutschland, Österreich und die Schweiz – vom Nettopreis zum Bruttopreis oder rückwärts."
-metaDescription: "Fügen Sie einfach die Mehrwertsteuer zu einem Preis hinzu oder rechnen Sie rückwärts (Brutto-zu-Netto), um Netto- und Steuerbetrag zu extrahieren."
-metaKeywords: "Mehrwertsteuerrechner, umsatzsteuerrechner, brutto netto rechner, mwst rechner, steuer berechnen, 19 prozent mwst berechnen, 7 prozent mwst, ust rechner"
+title: "Umsatzsteuerrechner"
+metaTitle: "Umsatzsteuerrechner 2026: Netto, Brutto & 7 %/19 %"
+description: "Berechnen Sie Umsatzsteuer 2026 vorwärts (Netto zu Brutto) und rückwärts (Brutto zu Netto) inkl. 7 % Gastronomie-Speisen ab 2026, 19 % Regelsatz und Mischbeleg."
+metaDescription: "Umsatzsteuerrechner 2026: Netto-Brutto-Rechner & Rückwärtsrechnung inkl. 7 % Gastronomie-Speisen seit 2026, 19 % Getränke/Regelsatz, Mischbeleg & CSV."
+metaKeywords: "umsatzsteuerrechner 2026, umsatzsteuer herausrechnen, netto brutto rechner, 7 prozent gastronomie 2026, ust 19 prozent, mischbeleg umsatzsteuer"
 faqs:
-  - question: "Was ist der Unterschied zwischen Umsatzsteuer, Mehrwertsteuer und Vorsteuer?"
-    answer: "Steuerrechtlich bezeichnet die Umsatzsteuer (USt) im deutschen und österreichischen Gesetz die Steuer auf Lieferungen und Leistungen. Im Alltag und auf Kassenbons wird sie meist Mehrwertsteuer (MwSt.) genannt; in der Schweiz ist Mehrwertsteuer (MWST) auch der offizielle Gesetzesbegriff. Als Vorsteuer bezeichnet man dieselbe Steuer aus Sicht eines vorsteuerabzugsberechtigten Unternehmens, wenn es Waren oder Dienstleistungen einkauft und sich die gezahlte Umsatzsteuer vom Finanzamt erstatten lässt."
-  - question: "Warum darf man bei der Rückwärtsrechnung von Brutto auf Netto nicht einfach 19 % vom Bruttopreis abziehen?"
-    answer: "Weil der Bruttopreis nicht 100 %, sondern 119 % des ursprünglichen Nettowerts darstellt (bei 19 % Regelsteuersatz). Zieht man pauschal 19 % vom Bruttopreis ab, berechnet man die Steuer fälschlicherweise auf eine bereits versteuerte Basis. Bei 100,00 € Brutto ergäbe ein Abzug von 19 % genau 81,00 € statt des korrekten Nettopreises von 84,03 € (100,00 € geteilt durch 1,19)."
-  - question: "Welche Mehrwertsteuersätze gelten aktuell in Deutschland, Österreich und der Schweiz?"
-    answer: "In Deutschland gilt ein Regelsteuersatz von 19 % sowie ein ermäßigter Satz von 7 % (etwa für Grundnahrungsmittel, Bücher und den öffentlichen Nahverkehr). Österreich erhebt 20 % Normalsteuersatz sowie ermäßigte Sätze von 10 % und 13 %. In der Schweiz gelten seit dem 1. Januar 2024 ein Normalsatz von 8,1 %, ein reduzierter Satz von 2,6 % für Güter des täglichen Bedarfs und ein Sondersatz von 3,8 % für Beherbergungsleistungen."
-  - question: "Müssen Kleinunternehmer Umsatzsteuer auf ihren Rechnungen ausweisen?"
-    answer: "Nein. Wer in Deutschland die Kleinunternehmerregelung nach § 19 UStG nutzt (oder die entsprechenden Umsatzgrenzen in Österreich und der Schweiz einhält), weist auf Ausgangsrechnungen keine Umsatzsteuer aus. Bei solchen Rechnungen entsprechen sich Rechnungssumme und Zahlbetrag ohne Steueraufschlag, allerdings entfällt im Gegenzug auch das Recht auf Vorsteuerabzug bei betrieblichen Einkäufen."
-  - question: "Wie unterscheidet sich die europäische Mehrwertsteuer von der US-amerikanischen Sales Tax?"
-    answer: "In Europa wird die Mehrwertsteuer über alle Wertschöpfungsstufen hinweg erhoben (Allphasen-Netto-Umsatzsteuer mit Vorsteuerabzug) und gegenüber Privatkunden gemäß Preisangabenverordnung stets im ausgeschriebenen Endpreis (Bruttopreis) inkludiert. Die US-amerikanische Sales Tax hingegen ist eine reine Einzelhandelssteuer auf Bundesstaaten- und Kommunalebene: Preise im Regal sind dort Nettopreise, und der jeweilige Steuersatz wird erst an der Kasse aufgeschlagen."
+  - question: "Wie rechne ich die Umsatzsteuer aus einem Bruttobetrag korrekt heraus?"
+    answer: "Teilen Sie den Bruttobetrag durch (1 + Steuersatz als Dezimalzahl), um den genauen Nettobetrag zu ermitteln, und ziehen Sie diesen vom Brutto ab. Bei 250,00 € brutto und 19 % USt ergibt 250,00 ÷ 1,19 exakt 210,08 € netto und 39,92 € Umsatzsteuer."
+  - question: "Warum darf man beim Herausrechnen nicht einfach 19 % vom Brutto abziehen?"
+    answer: "Weil die 19 % Umsatzsteuer ursprünglich auf den Nettopreis aufgeschlagen wurden und im Brutto 119 % stecken. Wer pauschal 19 % von 250,00 € brutto abzieht, erhält 202,50 € statt 210,08 € netto – ein Buchungsfehler von 7,58 €."
+  - question: "Welcher Umsatzsteuersatz gilt seit 2026 in der deutschen Gastronomie?"
+    answer: "Seit dem 1. Januar 2026 gilt in Deutschland dauerhaft der ermäßigte Umsatzsteuersatz von 7 % für sämtliche Speisen in der Gastronomie – unabhängig davon, ob sie im Restaurant verzehrt oder mitgenommen werden. Getränke bleiben weiterhin einheitlich mit 19 % besteuert."
+  - question: "Wie berechne ich einen gemischten Bewirtungs- oder Einkaufsbeleg mit 7 % und 19 % USt?"
+    answer: "Im Modus Mischbeleg erfassen Sie Speisen (7 %) und Getränke (19 %) zeilenweise. Ein Beleg über 117,00 € brutto (65 € Speisen + 28 € Buch à 7 %, 24 € Getränke à 19 %) ergibt 107,08 € netto und exakt 9,92 € USt (6,08 € aus 7 % und 3,83 € aus 19 %; Mischsatz 9,26 %)."
+  - question: "Wann gilt in Deutschland der Nullsteuersatz (0 % USt)?"
+    answer: "Nach § 12 Abs. 3 UStG gilt der Nullsteuersatz (0 %) unter anderem für Lieferung und Installation von Photovoltaikanlagen und Stromspeichern auf oder in der Nähe von Wohngebäuden sowie für bestimmte innergemeinschaftliche B2B-Lieferungen und Exporte in Drittländer."
+  - question: "Wie unterscheiden sich Umsatzsteuer in Deutschland, Österreich und der Schweiz 2026?"
+    answer: "Deutschland erhebt 19 % Regel- und 7 % ermäßigten Satz (inkl. Restaurant-Speisen ab 2026), Österreich 20 % Regel- und 10 %/13 % ermäßigte Sätze, und die Schweiz 8,1 % Normalsatz sowie 2,6 % reduziert (3,8 % Beherbergung)."
+  - question: "Wie wirken sich Rabatte vor Steuer gegenüber Wertgutscheinen nach Steuer aus?"
+    answer: "Ein direkter Preisnachlass oder Skonto vor Rechnungsabschluss senkt die Bemessungsgrundlage (Netto) und reduziert damit die Umsatzsteuer proportional. Ein Mehrzweck-Wertgutschein bei Zahlung mindert dagegen nur den zu zahlenden Endbetrag."
+  - question: "Worin liegt der Unterschied zwischen US Sales Tax und deutscher Umsatzsteuer?"
+    answer: "Die US Sales Tax fällt erst beim Endverkauf an, wird auf Nettopreise an der Kasse aufgeschlagen und kombiniert Bundesstaats- sowie Lokalsteuern (2026 bis zu 10,11 % in Louisiana bzw. 0 % in Oregon). Die deutsche Umsatzsteuer ist eine Allphasen-Nettoumsatzsteuer mit Vorsteuerabzug für Unternehmer."
 ---
 
-## Grundlagen der Umsatzsteuer- und Mehrwertsteuerberechnung im DACH-Raum
+Ob Rechnungsstellung im B2B-Geschäft, Prüfung eines gemischten Bewirtungsbelegs oder internationale Preisprüfung mit US-Sales-Tax: Eine präzise **Umsatzsteuer-Berechnung** (Vorwärtsrechnung Netto → Brutto und exakte Rückwärtsrechnung Brutto → Netto) verhindert Buchungsfehler und Umsatzsteuer-Nachzahlungen.
 
-Ob bei der Erstellung einer rechtskonformen Ausgangsrechnung, der Prüfung von Lieferantenbelegen für die Buchhaltung oder beim Einkauf im Einzelhandel: Die präzise Umrechnung zwischen **Nettobetrag**, **Umsatzsteuer (Mehrwertsteuer)** und **Bruttobetrag** gehört zu den wichtigsten kaufmännischen Kalkulationen. Während im Geschäftsverkehr zwischen Unternehmen (B2B) fast ausschließlich mit Nettopreisen kalkuliert wird, da die Umsatzsteuer über den Vorsteuerabzug einen durchlaufenden Posten darstellt, verlangt die Preisangabenverordnung gegenüber privaten Endverbrauchern (B2C) die Ausweisung des vollständigen Bruttopreises inklusive sämtlicher Steuern.
+Dieser **Umsatzsteuerrechner 2026** kombiniert vier Werkzeuge für Unternehmer und Verbraucher: **Netto ↔ Brutto** inkl. Rabatt- & Gutscheinlogik, **Mischbeleg-Rechner** für die **2026 gültige `7 %`-Speisen / `19 %`-Getränke-Aufteilung**, **Steuersatz-Finder** sowie einen **Länder- & US-50-Staaten-Vergleich**.
 
-Unser **Umsatzsteuer- und Mehrwertsteuerrechner** beherrscht beide Berechnungsrichtungen: das Aufschlagen der Steuer auf einen Nettopreis (**Netto zu Brutto**) sowie das Herausrechnen der enthaltenen Steuer aus einem Endpreis (**Brutto zu Netto**). Darüber hinaus eignet sich das Werkzeug für internationale Kalkulationen – etwa für die US-amerikanische *Sales Tax*, bei der lokale Steuersätze erst beim Bezahlvorgang auf den ausgeschriebenen Nettowarenwert addiert werden.
+## Formeln für Aufschlag, Rückwärtsrechnung & Effektiven Satz
 
-## Mathematische Formeln für Brutto, Netto und Steuerbetrag
+Für einen Nettobetrag `N`, einen Gesamtsteuersatz `s = s_staat + s_lokal` (als Dezimalzahl, z. B. `0,19` für `19 %`) und einen Bruttobetrag `B` gelten:
 
-Für die kaufmännisch exakte Berechnung definiert man den prozentualen Steuersatz als $p$ (beispielsweise $19$ für $19\text{ \%}$). Daraus ergibt sich der Dezimalfaktor des Steuersatzes als $s = \frac{p}{100}$ (also $0{,}19$) sowie der Brutto-Multiplikator als $1 + s$ (also $1{,}19$).
+$$B = N \cdot (1 + s), \qquad N = \frac{B}{1 + s}, \qquad \text{USt} = B - N = \frac{B \cdot s}{1 + s}, \qquad s_{\text{eff}} = \frac{B - N}{N}$$
 
-### 1. Vorwärtskalkulation: Mehrwertsteuer aufschlagen (Netto zu Brutto)
+Dabei bezeichnen:
+* **N**: steuerpflichtige Bemessungsgrundlage nach Abzug direkter Rabatte oder Skonti.
+* **s**: gesetzlicher Umsatzsteuersatz (`19 %`, `7 %`, `0 %` nach `§ 12 Abs. 3 UStG` oder kombinierter US-Sales-Tax-Satz).
+* **B / (1 + s)**: einzig korrekte Rückwärtsformel – niemals pauschal `19 %` vom Brutto abziehen.
 
-Ist der **Nettobetrag** ($N$) bekannt – was den Basiswert von $100\text{ \%}$ darstellt –, werden der **Steuerbetrag** ($USt$) und der **Bruttobetrag** ($B$) mit folgenden Gleichungen ermittelt:
+## Praxisbeispiele 2026: Deutschland (`19 %` & `7 %` Gastronomie-Reform)
 
-$$USt = N \times \frac{p}{100}$$
+Anhand von **`250,00 €`** beim Regelsatz (`19 %`) sowie einem typischen **2026er Mischbeleg** (seit **1. Januar 2026** dauerhaft **`7 %` USt auf alle Restaurant-Speisen**, `19 %` auf Getränke):
 
-$$B = N + USt = N \times \left(1 + \frac{p}{100}\right)$$
+| Rechenfall (2026) | Nettobetrag | Steuersatz / Aufteilung | Umsatzsteuer | Bruttobetrag |
+| :--- | :--- | :--- | :--- | :--- |
+| **USt aufschlagen (`250,00 €` netto, `19 %`)** | `250,00 €` | `19,00 %` Regelsatz | **`47,50 €`** | **`297,50 €`** |
+| **USt herausrechnen (`250,00 €` brutto, `19 %`)** | **`210,08 €`** | Division `250 ÷ 1,19` | **`39,92 €`** | `250,00 €` *(vermeidet `7,58 €` Fehler)* |
+| **Mischbeleg (`65 €` Speisen + `28 €` Buch à `7 %`, `24 €` Getränke à `19 %`)** | `107,08 €` | `6,08 €` (`7 %`) + `3,83 €` (`19 %`) | **`9,92 €`** | **`117,00 €`** (`9,26 %` Mischsatz) |
+| **DACH-Vergleich (`250,00 €` netto in CH `8,1 %`)** | `250,00 €` | `8,10 %` Schweiz Normal | **`20,25 €`** | **`270,25 €`** (`27,25 €` günstiger) |
 
-* **$N$ (Nettobetrag):** Waren- oder Dienstleistungswert ohne Umsatzsteuer in Euro ($\text{€}$) oder Schweizer Franken ($\text{CHF}$).
-* **$p$ (Steuersatz):** Geltender Umsatzsteuersatz in Prozent ($\text{\%}$), z. B. $19\text{ \%}$, $7\text{ \%}$, $20\text{ \%}$ oder $8{,}1\text{ \%}$.
-* **$USt$ (Umsatzsteuerbetrag):** Absoluter Steueranteil in Währungseinheiten ($\text{€}$ / $\text{CHF}$), auf zwei Nachkommastellen kaufmännisch gerundet.
-* **$B$ (Bruttobetrag):** Zu zahlender Gesamtpreis inklusive Umsatzsteuer ($100\text{ \%} + p\text{ \%}$).
+Bei einem einheitlichen Nettobetrag von `250,00 €` zahlen Kunden in der Schweiz (`8,1 %`) **`270,25 €`**, in Deutschland (`19 %`) **`297,50 €`**, in Frankreich (`20 %`) **`300,00 €`** und in Spanien (`21 %`) **`302,50 €`**.
 
-### 2. Rückwärtskalkulation: Mehrwertsteuer herausrechnen (Brutto zu Netto)
+## Verwandte Steuer-, Preis- & Unternehmensrechner
 
-Liegt ein **Bruttobetrag** ($B$) etwa auf einem Kassenbon, einer Bewirtungsquittung oder einem Hotelbeleg vor, repräsentiert dieser Betrag bereits $100\text{ \%} + p\text{ \%}$ des Grundwertes. Um den ursprünglichen **Nettobetrag** ($N$) zu isolieren, muss durch den Faktor $\left(1 + \frac{p}{100}\right)$ dividiert werden:
+Für detaillierte Mehrwertsteuer-Szenarien nutzen Sie auch den [Mehrwertsteuer-Rechner](/de/rechner/mehrwertsteuer-rechner), kalkulieren Sie saubere Verkaufspreise im [Margenrechner](/de/rechner/margenrechner) und [Break-Even-Rechner](/de/rechner/break-even-rechner), und ermitteln Sie Vertriebsvergütungen im [Provisionsrechner](/de/rechner/provisionsrechner).
 
-$$N = \frac{B}{1 + \frac{p}{100}}$$
+Planen Sie Ihre laufende Steuerlast und Kaufkraft mit dem [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner), [Budgetrechner](/de/rechner/budgetrechner), [Inflationsrechner](/de/rechner/inflationsrechner) und [Währungsrechner](/de/rechner/waehrungsrechner).
 
-$$USt = B - N = B \times \frac{p}{100 + p}$$
+Für geschäftliche und private Finanzierungen vergleichen Sie Konditionen im [Firmenkredit-Rechner](/de/rechner/firmenkredit-rechner), [Kreditrechner](/de/rechner/kreditrechner), [Zahlungsrechner](/de/rechner/zahlungsrechner), [Effektivzins-Rechner](/de/rechner/effektivzins-rechner) und [Zinssatzrechner](/de/rechner/zinssatzrechner). Prüfen Sie Investitionen und Abschreibungen über den [ROI-Rechner](/de/rechner/roi-rechner), [IRR-Rechner](/de/rechner/irr-rechner), [CAGR-Rechner](/de/rechner/cagr-rechner), [Abschreibungsrechner](/de/rechner/abschreibungsrechner) und [Finanzrechner](/de/rechner/finanzrechner). Behalten Sie Gehalt und Vermögen im Blick mit dem [Gehaltsrechner](/de/rechner/gehaltsrechner), [Stundenlohn-in-Jahresgehalt-Rechner](/de/rechner/stundenlohn-in-jahresgehalt-rechner), [Sparrechner](/de/rechner/spar-rechner) und [Nettovermögen-Rechner](/de/rechner/nettovermoegen-rechner).
 
-## Übersicht der Mehrwertsteuersätze in Deutschland, Österreich und der Schweiz
+## Häufig Gestellte Fragen
 
-Im deutschsprachigen Wirtschaftsraum (DACH) unterscheiden sich sowohl die Höhe der Steuersätze als auch die Zuordnung einzelner Warengruppen erheblich. Die folgende Referenztabelle zeigt die aktuellen gesetzlichen Vorgaben samt den zugehörigen Umrechnungsfaktoren für die tägliche Rechnungskontrolle:
+### Wie rechne ich die Umsatzsteuer aus einem Bruttobetrag korrekt heraus?
+Teilen Sie den Bruttobetrag durch `(1 + Steuersatz als Dezimalzahl)`, um den genauen Nettobetrag zu ermitteln, und ziehen Sie diesen vom Brutto ab. Bei `250,00 €` brutto und `19 %` USt ergibt `250,00 ÷ 1,19` exakt `210,08 €` netto und `39,92 €` Umsatzsteuer.
 
-| Land | Steuerkategorie | Steuersatz ($p$) | Multiplikator ($1+s$) | Typische Anwendungsbereiche | $1.000{,}00$ Netto ergibt Brutto | Aus $1.000{,}00$ Brutto enthaltene Steuer |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Deutschland** | Regelsteuersatz | $19{,}0\text{ \%}$ | $1{,}190$ | Dienstleistungen, Elektronik, Kleidung, Fahrzeuge, Gastronomie | $1.190{,}00\text{ €}$ | $159{,}66\text{ €}$ (Netto: $840{,}34\text{ €}$) |
-| **Deutschland** | Ermäßigter Satz | $7{,}0\text{ \%}$ | $1{,}070$ | Grundnahrungsmittel, Bücher, Zeitungen, Hotellerie, ÖPNV | $1.070{,}00\text{ €}$ | $65{,}42\text{ €}$ (Netto: $934{,}58\text{ €}$) |
-| **Österreich** | Normalsteuersatz | $20{,}0\text{ \%}$ | $1{,}200$ | Gewerbliche Lieferungen, Konsumgüter, Beratungsleistungen | $1.200{,}00\text{ €}$ | $166{,}67\text{ €}$ (Netto: $833{,}33\text{ €}$) |
-| **Österreich** | Ermäßigter Satz I | $10{,}0\text{ \%}$ | $1{,}100$ | Lebensmittel, Bücher, Medikamente, Wohnungsvermietung, Hotellerie | $1.100{,}00\text{ €}$ | $90{,}91\text{ €}$ (Netto: $909{,}09\text{ €}$) |
-| **Österreich** | Ermäßigter Satz II | $13{,}0\text{ \%}$ | $1{,}130$ | Schnittblumen, Kunstgegenstände, Kultur, Inlandflüge | $1.130{,}00\text{ €}$ | $115{,}04\text{ €}$ (Netto: $884{,}96\text{ €}$) |
-| **Schweiz** | Normalsatz | $8{,}1\text{ \%}$ | $1{,}081$ | Alle steuerbaren Güter und Dienstleistungen (seit 01.01.2024) | $1.081{,}00\text{ CHF}$ | $74{,}93\text{ CHF}$ (Netto: $925{,}07\text{ CHF}$) |
-| **Schweiz** | Reduzierter Satz | $2{,}6\text{ \%}$ | $1{,}026$ | Nahrungsmittel, Leitungswasser, Medikamente, Bücher | $1.026{,}00\text{ CHF}$ | $25{,}34\text{ CHF}$ (Netto: $974{,}66\text{ CHF}$) |
-| **Schweiz** | Sondersatz Logis | $3{,}8\text{ \%}$ | $1{,}038$ | Beherbergungsleistungen inklusive Frühstück im Hotelgewerbe | $1.038{,}00\text{ CHF}$ | $36{,}61\text{ CHF}$ (Netto: $963{,}39\text{ CHF}$) |
+### Warum darf man beim Herausrechnen nicht einfach 19 % vom Brutto abziehen?
+Weil die `19 %` Umsatzsteuer ursprünglich auf den Nettopreis aufgeschlagen wurden und im Brutto `119 %` stecken. Wer pauschal `19 %` von `250,00 €` brutto abzieht, erhält `202,50 €` statt `210,08 €` netto – ein Buchungsfehler von `7,58 €`.
 
-## Schritt-für-Schritt-Rechenbeispiele aus der Praxis
+### Welcher Umsatzsteuersatz gilt seit 2026 in der deutschen Gastronomie?
+Seit dem `1`. Januar `2026` gilt in Deutschland dauerhaft der ermäßigte Umsatzsteuersatz von `7 %` für sämtliche Speisen in der Gastronomie – unabhängig davon, ob sie im Restaurant verzehrt oder mitgenommen werden. Getränke bleiben weiterhin einheitlich mit `19 %` besteuert.
 
-### Beispiel 1: Angebotserstellung vom Nettopreis zum Bruttopreis (Deutschland, $19\text{ \%}$)
+### Wie berechne ich einen gemischten Bewirtungs- oder Einkaufsbeleg mit 7 % und 19 % USt?
+Im Modus **Mischbeleg** erfassen Sie Speisen (`7 %`) und Getränke (`19 %`) zeilenweise. Ein Beleg über `117,00 €` brutto (`65 €` Speisen + `28 €` Buch à `7 %`, `24 €` Getränke à `19 %`) ergibt `107,08 €` netto und exakt `9,92 €` USt (`6,08 €` aus `7 %` und `3,83 €` aus `19 %`; Mischsatz `9,26 %`).
 
-Eine IT-Agentur in München kalkuliert für die Entwicklung einer Unternehmenswebsite ein Netto-Honorar von $2.450{,}00\text{ €}$. Da es sich um eine reguläre Dienstleistung handelt, greift der deutsche Regelsteuersatz von $19\text{ \%}$.
+### Wann gilt in Deutschland der Nullsteuersatz (0 % USt)?
+Nach `§ 12 Abs. 3 UStG` gilt der Nullsteuersatz (`0 %`) unter anderem für Lieferung und Installation von Photovoltaikanlagen und Stromspeichern auf oder in der Nähe von Wohngebäuden sowie für bestimmte innergemeinschaftliche B2B-Lieferungen und Exporte in Drittländer.
 
-1. **Gegebene Größen:** Nettobetrag $N = 2.450{,}00\text{ €}$, Steuersatz $p = 19\text{ \%}$.
-2. **Berechnung der Umsatzsteuer:**
-   $$USt = 2.450{,}00\text{ €} \times \frac{19}{100} = 2.450{,}00\text{ €} \times 0{,}19 = 465{,}50\text{ €}$$
-3. **Berechnung des Rechnungsbetrags (Brutto):**
-   $$B = 2.450{,}00\text{ €} + 465{,}50\text{ €} = 2.915{,}50\text{ €}$$
+### Wie unterscheiden sich Umsatzsteuer in Deutschland, Österreich und der Schweiz 2026?
+Deutschland erhebt `19 %` Regel- und `7 %` ermäßigten Satz (inkl. Restaurant-Speisen ab `2026`), Österreich `20 %` Regel- und `10 %`/`13 %` ermäßigte Sätze, und die Schweiz `8,1 %` Normalsatz sowie `2,6 %` reduziert (`3,8 %` Beherbergung).
 
-Auf der Rechnung weist die Agentur $2.450{,}00\text{ €}$ Netto, $465{,}50\text{ €}$ Umsatzsteuer und $2.915{,}50\text{ €}$ Gesamtsumme aus.
+### Wie wirken sich Rabatte vor Steuer gegenüber Wertgutscheinen nach Steuer aus?
+Ein direkter Preisnachlass oder Skonto vor Rechnungsabschluss senkt die Bemessungsgrundlage (Netto) und reduziert damit die Umsatzsteuer proportional. Ein Mehrzweck-Wertgutschein bei Zahlung mindert dagegen nur den zu zahlenden Endbetrag.
 
-### Beispiel 2: Steuerextraktion aus einem Bruttobeleg (Rückwärtsrechnung)
-
-Ein Außendienstmitarbeiter reicht eine Hotelrechnung für eine reine Übernachtung in Frankfurt über $374{,}50\text{ €}$ (Brutto) für die Reisekostenabrechnung ein. Auf Hotelübernachtungen ohne Nebenleistungen wie Frühstück oder Parkplatz entfällt in Deutschland der ermäßigte Steuersatz von $7\text{ \%}$.
-
-1. **Gegebene Größen:** Bruttobetrag $B = 374{,}50\text{ €}$, Steuersatz $p = 7\text{ \%}$ (Divisor $= 1{,}07$).
-2. **Ermittlung des Nettobetrags:**
-   $$N = \frac{374{,}50\text{ €}}{1{,}07} = 350{,}00\text{ €}$$
-3. **Ermittlung der abziehbaren Vorsteuer:**
-   $$USt = 374{,}50\text{ €} - 350{,}00\text{ €} = 24{,}50\text{ €}$$
-
-Die Buchhaltung verbucht $350{,}00\text{ €}$ als betrieblichen Reisekostenaufwand und macht $24{,}50\text{ €}$ als Vorsteuer geltend.
-
-## Praxistipps und häufige Fehlerquellen bei der Steuerberechnung
-
-* **Der klassische Denkfehler beim Prozentabzug von Brutto:** Der häufigste Fehler in der Praxis besteht darin, bei der Rückwärtsrechnung von $1.000{,}00\text{ €}$ Brutto einfach $19\text{ \%}$ ($190{,}00\text{ €}$) abzuziehen und $810{,}00\text{ €}$ als Nettopreis anzunehmen. Prüft man dieses Ergebnis durch Aufschlagen von $19\text{ \%}$ auf $810{,}00\text{ €}$, erhält man jedoch nur $963{,}90\text{ €}$ statt $1.000{,}00\text{ €}$. Bei $19\text{ \%}$ Umsatzsteuer macht der Steueranteil am Bruttopreis exakt $\frac{19}{119} \approx 15{,}9664\text{ \%}$ aus.
-* **Gemischte Steuersätze auf Kombi-Rechnungen:** Ein klassischer Stolperstein ist die Hotelrechnung mit Frühstück in Deutschland. Während die Übernachtung mit $7\text{ \%}$ besteuert wird, unterliegen Frühstück, Minibar und Hotelparkplatz dem Regelsteuersatz von $19\text{ \%}$. Solche Rechnungen müssen stets positionsweise nach Steuersätzen getrennt erfasst werden.
-* **Cent-Differenzen durch Zeilen- vs. Summenrundung:** In Warenwirtschaftssystemen tritt häufig eine Differenz von $0{,}01\text{ €}$ bis $0{,}02\text{ €}$ auf, je nachdem, ob die Umsatzsteuer pro Rechnungsposition auf volle Cent gerundet und dann addiert wird (Zeilenmethode im B2C-Handel) oder ob erst alle Nettopositionen summiert und die Steuer einmalig auf die Gesamtsumme berechnet wird (Summenmethode nach § 14 UStG im B2B-Bereich).
+### Worin liegt der Unterschied zwischen US Sales Tax und deutscher Umsatzsteuer?
+Die US Sales Tax fällt erst beim Endverkauf an, wird auf Nettopreise an der Kasse aufgeschlagen und kombiniert Bundesstaats- sowie Lokalsteuern (`2026` bis zu `10,11 %` in Louisiana bzw. `0 %` in Oregon). Die deutsche Umsatzsteuer ist eine Allphasen-Nettoumsatzsteuer mit Vorsteuerabzug für Unternehmer.

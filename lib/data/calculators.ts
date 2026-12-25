@@ -945,14 +945,58 @@ const baseCalculators: CalculatorDef[] = [
     },
     title: "Sales Tax Calculator",
     category: "Financial",
-    description: "Calculate sales tax, GST, or VAT to find the total cost or pre-tax price of an item.",
+    description: "Calculate sales tax forward or reverse across all 50 US states (2026 rates), state/local splits, pre-tax discounts vs. coupons, mixed-rate receipts, and EU USt/TVA/IVA.",
     meta: {
-      title: "Sales Tax / VAT Calculator | Add & Reverse Tax",
-      description: "Quickly add sales tax to a price, or reverse-calculate to extract the pre-tax net amount and total tax paid. Works for VAT and GST globally.",
-      keywords: "sales tax calculator, vat calculator, reverse sales tax, calculate gst, gross price, net price",
-      lastUpdated: "2025-03-01"
+      title: "Sales Tax Calculator 2026: Add, Reverse & 50 States",
+      description: "2026 Sales Tax Calculator: add or reverse-extract sales tax with 50 US state + local rates, pre-tax discounts vs. coupons, mixed-rate receipt builder & CSV.",
+      keywords: "sales tax calculator 2026, reverse sales tax calculator, 50 state sales tax rates 2026, louisiana 5 percent sales tax, pre tax discount vs coupon, receipt tax calculator",
+      lastUpdated: "2026-12-25"
     },
-    fields: [], // Handled by custom view
+    translations: {
+      es: {
+        title: "Calculadora de Impuesto sobre Ventas",
+        description: "Calcula el impuesto sobre ventas o IVA (21 %, 10 %, 4 % e IGIC 7 %) de forma directa o inversa, separa tipos mixtos en facturas, descuentos previos y tasa efectiva.",
+        meta: {
+          title: "Calculadora Impuesto Ventas 2026: Sumar y Extraer",
+          description: "Calculadora de impuesto sobre ventas e IVA 2026: suma o extrae impuestos al instante, tipos 21 %/10 %/4 % e IGIC 7 %, 50 estados EE. UU., ticket mixto y CSV.",
+          keywords: "calculadora impuesto ventas 2026, extraer iva precio bruto, impuesto inverso, tipos iva espana 2026, alimentos basicos 4 por ciento, igic canarias"
+        }
+      },
+      fr: {
+        title: "Calculatrice de Taxe de Vente",
+        description: "Calculez taxe de vente et TVA (20 %, 10 %, 5,5 %, 2,1 % et TPS/TVQ Québec) en HT vers TTC ou inversé TTC vers HT, ticket multi-taux, remises et taux effectif.",
+        meta: {
+          title: "Calculatrice Taxe de Vente 2026 : HT, TTC & TVA",
+          description: "Calculatrice taxe de vente et TVA 2026 : calcul HT vers TTC et inversé TTC vers HT, taux France 20 %/10 %/5,5 %, 50 États US, ticket multi-taux et CSV.",
+          keywords: "calculatrice taxe de vente 2026, calcul ht ttc tva, extraire tva montant ttc, taux tva france 2026, tps tvq quebec, taxe vente etats unis"
+        }
+      },
+      de: {
+        title: "Umsatzsteuerrechner",
+        description: "Berechnen Sie Umsatzsteuer 2026 vorwärts (Netto zu Brutto) und rückwärts (Brutto zu Netto) inkl. 7 % Gastronomie-Speisen ab 2026, 19 % Regelsatz und Mischbeleg.",
+        meta: {
+          title: "Umsatzsteuerrechner 2026: Netto, Brutto & 7 %/19 %",
+          description: "Umsatzsteuerrechner 2026: Netto-Brutto-Rechner & Rückwärtsrechnung inkl. 7 % Gastronomie-Speisen seit 2026, 19 % Getränke/Regelsatz, Mischbeleg & CSV.",
+          keywords: "umsatzsteuerrechner 2026, umsatzsteuer herausrechnen, netto brutto rechner, 7 prozent gastronomie 2026, ust 19 prozent, mischbeleg umsatzsteuer"
+        }
+      }
+    },
+    defaultValues: {
+      amount: 250,
+      stateRatePct: 6.25,
+      localRatePct: 1.95,
+      preTaxDiscountPct: 0,
+      postTaxCoupon: 0,
+      knownGrossPaid: 108.2
+    },
+    fields: [
+      { id: "amount", label: "Price / Subtotal Amount", type: "currency", defaultValue: 250, min: 0 },
+      { id: "stateRatePct", label: "State / National Tax Rate (%)", type: "percent", defaultValue: 6.25, min: 0, max: 50, step: 0.05 },
+      { id: "localRatePct", label: "Local / County Tax Rate (%)", type: "percent", defaultValue: 1.95, min: 0, max: 25, step: 0.05 },
+      { id: "preTaxDiscountPct", label: "Pre-Tax Store Discount (%)", type: "percent", defaultValue: 0, min: 0, max: 100, step: 1 },
+      { id: "postTaxCoupon", label: "Post-Tax Manufacturer Coupon", type: "currency", defaultValue: 0, min: 0 },
+      { id: "knownGrossPaid", label: "Total Paid (Rate Finder)", type: "currency", defaultValue: 108.2, min: 0 }
+    ],
     logicModule: "financial"
   },
   {
