@@ -1,73 +1,79 @@
 ---
-title: "30-Year Mortgage Calculator"
-metaTitle: "30-Year Mortgage Calculator — Fixed Payment & Rate Guide"
-description: "Calculate monthly principal, interest, taxes, and insurance for a standard 30-year fixed-rate conventional mortgage and stress-test interest rates."
-metaDescription: "Compute 30-year fixed mortgage PITI payments, total interest, and rate sensitivity. Compare amortization milestones, extra payments, and point break-even."
-metaKeywords: "30 year mortgage calculator, 30 year fixed mortgage, monthly mortgage payment calculator, mortgage amortization schedule, piti calculator, conventional loan 2026"
-faqs:
-  - question: "What is the 2026 conventional conforming loan limit for a 30-year fixed mortgage?"
-    answer: "For 2026, the Federal Housing Finance Agency (FHFA) baseline conforming loan limit for a single-family home is $832,750 across most U.S. counties, rising to $1,249,125 in designated high-cost metropolitan areas. Mortgages at or below your county cap qualify for standard Fannie Mae and Freddie Mac conforming guidelines."
-  - question: "Why does almost my entire early payment go toward interest on a 30-year mortgage?"
-    answer: "Each month, interest is calculated on your full remaining balance before any dollar touches principal. On a $340,000 loan at 6.50%, Month 1 interest alone is $1,841.67—absorbing 85.7% of the $2,149.03 payment. On this schedule, principal does not surpass interest in a single monthly payment until Month 233 (nearly 19.5 years into the loan)."
-  - question: "Will my 30-year fixed monthly mortgage payment ever change?"
-    answer: "Your contractual principal and interest (P&I) amount is locked for all 360 months. However, if your lender collects property taxes and homeowners insurance through an escrow account, your total monthly bill will adjust annually whenever county tax assessments, millage rates, or insurance premiums change."
-  - question: "When can I cancel PMI if I put less than 20% down on a 30-year conventional loan?"
-    answer: "Under the federal Homeowners Protection Act, you can request Private Mortgage Insurance (PMI) cancellation once your loan balance reaches 80% of the home's original value (through scheduled payments or extra principal), provided you have a clean payment history. Servicers must terminate PMI automatically when the balance reaches 78% of original value."
-  - question: "Is buying mortgage discount points worth it on a 30-year loan?"
-    answer: "Paying 1 discount point (1% of your loan amount) typically lowers your rate by about 0.25%. On a $340,000 loan, paying $3,400 to reduce your rate from 6.50% to 6.25% saves $55.59 per month, meaning you must keep the mortgage for 61.2 months (5.1 years) without selling or refinancing just to break even."
+metaTitle: "30-Year Mortgage Calculator (2026) – PITI & Rates"
+metaDescription: "Calculate 2026 30-year fixed mortgage PITI & PMI payments, HPA 78% cancellation, 30 vs 15-year comparison, extra principal savings, and discount points."
+metaKeywords: "30 year mortgage calculator, 30 year fixed mortgage, piti mortgage calculator, pmi drop off calculator, 2026 fhfa loan limit, mortgage amortization schedule"
 ---
 
-Roughly nine out of ten U.S. homebuyers choose a **30-year fixed-rate mortgage** because it offers an unmatched one-sided financial hedge. Your contractual principal and interest (P&I) stays locked in nominal dollars for all **360 months**—protecting your budget if inflation or interest rates climb—while giving you the unilateral right to refinance whenever market rates drop materially below your note rate.
+# 30-Year Mortgage Calculator: PITI, PMI Drop-Off, Rate Sensitivity & Payoff (2026)
 
-In 2026, single-family loans up to the **$832,750 FHFA baseline conforming limit** (and up to **$1,249,125** in designated high-cost counties) qualify for standard Fannie Mae and Freddie Mac guidelines. Keep in mind that while P&I never moves, your complete monthly housing cost—**PITI plus HOA**—adds escrowed property taxes, homeowners insurance, and association dues, which typically rise gradually over three decades.
+Roughly nine out of ten U.S. homebuyers choose a **30-year fixed-rate mortgage** because it locks principal and interest (`P&I`) in nominal dollars for all **360 months** while preserving the right to refinance if rates decline. For 2026, the Federal Housing Finance Agency (`FHFA`) baseline conforming loan limit is **`$832,750`** (rising to **`$1,249,125`** in designated high-cost counties).
 
-## How a 360-Month Payment Is Calculated
+Our interactive calculator above models your complete monthly housing cost (**PITI + PMI + HOA**), automatic **Homeowners Protection Act (`HPA`) 78% / 80% PMI cancellation**, **extra monthly principal & annual lump-sum acceleration**, **30 vs. 20 vs. 15-year term comparisons**, **rate sensitivity (`-1.0%` to `+1.0%`)**, **fixed-rate lock refinancing stress tests**, and **discount-point break-even**. Compare shorter payoff horizons and full loan schedules using our [15-Year Mortgage Calculator](/en/calculators/15-year-mortgage-calculator), [Mortgage Calculator](/en/calculators/mortgage-calculator), and [Mortgage Amortization Calculator](/en/calculators/mortgage-amortization-calculator).
 
-Fixed-rate 30-year loans determine equal monthly installments through the present-value annuity formula:
+## 30-Year Fixed Mortgage Payment & Remaining Balance Formula
 
-```
-M = P × [ r(1 + r)^360 ] / [ (1 + r)^360 - 1 ]
-Total Monthly Housing Cost = M + (Annual Property Tax / 12) + (Annual Home Insurance / 12) + Monthly HOA
-```
+For loan principal `P`, monthly interest rate `r = APR / 12`, and `360` monthly payments, contractual monthly principal and interest (`M`) and exact remaining balance after `k` months (`B_k`) follow the standard annuity identities:
 
-- **P (Loan Principal):** Home Price minus Down Payment. Putting 20% down produces an 80% loan-to-value (LTV) ratio and eliminates Private Mortgage Insurance (PMI).
-- **r (Monthly Interest Rate):** Annual APR divided by 12 (`6.50% / 12 = 0.00541667`).
-- **360 (Total Payments):** Thirty years of monthly compounding (`30 × 12`).
+$$
+M = P \cdot \frac{r(1 + r)^{360}}{(1 + r)^{360} - 1}, \qquad B_{k} = P \cdot \frac{(1 + r)^{360} - (1 + r)^{k}}{(1 + r)^{360} - 1}
+$$
 
-Because interest is billed each month on the entire unpaid balance first, a 30-year schedule is heavily **front-loaded**. Equity builds sluggishly during Years 1 through 10 before accelerating steeply in the final decade.
+Because interest is charged each month on your full unpaid principal first, early 30-year payments are heavily front-loaded. On a `$340,000` loan at `6.50%`, Month 1 interest alone takes **`$1,841.67` (`85.7%`)** of the `$2,149.03` P&I payment, leaving just `$307.36` (`14.3%`) for principal—and principal does not overtake interest until **Month 233 (`19.4` years)**. Explore generic schedules and rate conversions with our [Amortization Calculator](/en/calculators/amortization-calculator), [Loan Calculator](/en/calculators/loan-calculator), [Interest Rate Calculator](/en/calculators/interest-rate-calculator), and [APR Calculator](/en/calculators/apr-calculator).
 
-### Worked Walkthrough: $425,000 Home at 6.50% Fixed
+## Verified 2026 Benchmarks: PITI, PMI, Extra Payments & Rate Sensitivity
 
-Follow the calculator's pre-loaded inputs step by step: **$425,000 home price, $85,000 down payment (20%, creating a $340,000 loan), 30-year term, 6.50% APR, $4,800/year property tax ($400/mo), $1,200/year homeowners insurance ($100/mo), and $0 HOA**.
+Every figure below is computed directly from our 360-month mortgage engine on a **`$425,000` home** (`$4,800/yr` property tax + `$1,200/yr` home insurance = `$500/mo` escrow):
 
-1. **Monthly rate & factor:** `r = 0.065 / 12 = 0.00541667`, and `(1 + 0.00541667)^360 = 6.991798`.
-2. **Monthly Principal & Interest (`M`):** `M = 340,000 × (0.00541667 × 6.991798) / (6.991798 - 1) = $2,149.03`.
-3. **Total monthly PITI:** `$2,149.03 + $400.00 property tax + $100.00 insurance = $2,649.03`.
-4. **Month 1 split:** Interest claims `$340,000 × 0.00541667 = $1,841.67` (**85.7%** of P&I), leaving just **$307.36 (14.3%)** to reduce principal.
-5. **The Crossover Point & Lifetime Cost:** Principal does not overtake interest in a single payment until **Month 233 (Year 19, Month 5)**. Carried to Year 30, total interest reaches **$433,651.26**—more than **127%** of the original `$340,000` borrowed—for **$773,651.26** in cumulative P&I.
+| 2026 Scenario | Loan Principal (`LTV`) | Monthly P&I | Total Monthly PITI | Year-10 Balance | Lifetime Interest | Key Payoff / Savings Metric |
+| :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| **Standard 20% Down (`6.50%`)** | `$340,000` (`80%`) | **`$2,149.03`** | **`$2,649.03`** | `$288,238.83` | `$433,651.26` | Crossover at **Month 233** (`0` PMI) |
+| **Same Loan + `$250/mo` Extra** | `$340,000` (`80%`) | `$2,149.03` | `$2,899.03` w/ extra | **`$246,138.04`** | **`$308,204.59`** | Saves **`$125,446.67`** & **`89` mos (`7.4` yrs)** |
+| **10% Down + `0.85%` PMI (`6.65%`, `$150` HOA)** | `$382,500` (`90%`) | `$2,455.52` | **`$3,376.45`** (`$270.94` PMI) | `$325,479.47` | `$501,485.63` | PMI auto-drops **Month 111** (`$30,074` total PMI) |
+| **Rate Sensitivity: `5.50%` (`-1.0%`)** | `$340,000` (`80%`) | `$1,930.48` | `$2,430.48` | `$280,639` | `$354,974` | Saves **`$78,678`** vs. `6.50%` |
+| **Rate Sensitivity: `6.00%` (`-0.5%`)** | `$340,000` (`80%`) | `$2,038.47` | `$2,538.47` | `$284,531` | `$393,850` | Saves **`$39,801`** vs. `6.50%` |
+| **Rate Sensitivity: `7.00%` (`+0.5%`)** | `$340,000` (`80%`) | `$2,262.03` | `$2,762.03` | `$291,762` | `$474,330` | Costs **`+$40,679`** vs. `6.50%` |
+| **Rate Sensitivity: `7.50%` (`+1.0%`)** | `$340,000` (`80%`) | `$2,377.33` | `$2,877.33` | `$295,103` | `$515,839` | Costs **`+$82,187`** vs. `6.50%` |
 
-## What Half a Percentage Point Really Costs Over 30 Years
+Test how much home your household income supports and weigh alternative loan programs with our [House Affordability Calculator](/en/calculators/house-affordability-calculator), [Down Payment Calculator](/en/calculators/down-payment-calculator), [FHA Loan Calculator](/en/calculators/fha-loan-calculator), [VA Mortgage Calculator](/en/calculators/va-mortgage-calculator), and [Debt-to-Income Ratio Calculator](/en/calculators/debt-to-income-ratio-calculator).
 
-Over 360 payments, minor quote differences multiply into tens of thousands of dollars. Here is how the same **$340,000 mortgage** (with `$500/mo` combined tax and insurance) shifts across realistic 2026 rate tiers:
+## 30-Year vs. 20-Year vs. 15-Year Comparison & Discount Points Break-Even
 
-| Annual Interest Rate | Monthly P&I | Total Monthly PITI | Balance Remaining at Year 10 | Total 30-Year Interest | Interest Difference vs. 6.50% |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **5.50%** | $1,930.48 | $2,430.48 | $280,639 | $354,974 | **-$78,678** |
-| **6.00%** | $2,038.47 | $2,538.47 | $284,531 | $393,850 | **-$39,801** |
-| **6.50% (Baseline)** | **$2,149.03** | **$2,649.03** | **$288,239** | **$433,651** | **$0** |
-| **7.00%** | $2,262.03 | $2,762.03 | $291,762 | $474,330 | **+$40,679** |
-| **7.50%** | $2,377.33 | $2,877.33 | $295,103 | $515,839 | **+$82,187** |
+Shorter fixed mortgages carry lower market rates (typically `-0.25%` on 20-year and `-0.65%` on 15-year loans) and crush lifetime interest, at the expense of higher mandatory cash outflow:
 
-Every **0.50% increment** moves monthly cash flow by roughly **$110** and lifetime interest by roughly **$40,000**. Gathering Loan Estimates from at least three competing lenders—and clearing the **760–780+ FICO tier** to minimize Fannie Mae/Freddie Mac Loan-Level Price Adjustments—regularly delivers one of the largest guaranteed savings available in household finance. Under traditional **28/36 affordability rules**, a `$2,649` PITI payment fits comfortably at roughly `$9,460/month` (`$113,500/year`) in gross household income, though automated underwriting systems (AUS) frequently approve back-end debt-to-income ratios up to **45%–50%** for strong credit profiles.
+| Mortgage Term (`$340,000` Loan) | Typical Rate | Monthly P&I | Monthly Delta vs. 30-Yr | Balance at Year 10 | Total Lifetime Interest | Interest Saved vs. 30-Yr |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **30-Year Fixed** | `6.50%` | **`$2,149.03`** | Baseline | `$288,239` | `$433,651` | Baseline |
+| **20-Year Fixed** | `6.25%` | `$2,485.16` | `+$336.13/mo` | `$221,335` | `$256,437` | **`$177,214`** |
+| **15-Year Fixed** | `5.85%` | `$2,841.63` | `+$692.60/mo` | `$147,517` | `$171,494` | **`$262,157`** |
 
-## Four Ways to Optimize a 30-Year Mortgage
+**Discount Points Math:** Paying `1` discount point (`$3,400`, or `1%` of a `$340,000` loan) to cut your rate from `6.50%` to `6.25%` drops P&I to `$2,093.44` (**`$55.59/month`** saved). Your exact break-even horizon is **`61.2` months (`5.1` years)**—and holding the loan all 30 years nets **`$16,613`** after recouping upfront fees. Evaluate payoff strategies, renting vs. buying, and investment properties with our [Mortgage Payoff Calculator](/en/calculators/mortgage-payoff-calculator), [Rent vs. Buy Calculator](/en/calculators/rent-vs-buy-calculator), [Rent Calculator](/en/calculators/rent-calculator), [Real Estate Calculator](/en/calculators/real-estate-calculator), [Rental Property Calculator](/en/calculators/rental-property-calculator), and [Cap Rate Calculator](/en/calculators/cap-rate-calculator).
 
-### Extra Principal and Mortgage Recasting
-Adding just **$200/month** toward principal on our `$340,000` loan at 6.50% cuts payoff from 360 months down to **284 months**—eliminating **6 years and 4 months** of debt and saving **$107,244.08** in interest while preserving your lower required payment as an emergency cushion. Confirm in writing that your servicer applies extra funds strictly to *principal curtailment*, not future payment advances. If you later receive a large lump sum (such as proceeds from selling a prior home), ask about a **mortgage recast**: for a modest `$250–$500` fee, most conventional servicers re-amortize your lower balance across the remaining term, permanently lowering your monthly payment without refinancing fees or a credit pull.
+## Protecting Your Cash Flow, Home Equity & Long-Term Net Worth
 
-### Discount Points Break-Even Math
-Paying 1 discount point (`1%` = `$3,400`) to lower 6.50% to 6.25% trims P&I to `$2,093.44` (`$55.59/month` saved). That requires **61.2 months (5.1 years)** to break even—avoid points if you expect to move or refinance inside five years.
+Remember that while fixed P&I shrinks in real terms whenever consumer prices rise, property taxes and homeowners insurance climb over time. Balance your mortgage budget, home equity lines, and inflation hedge using our [HELOC Calculator](/en/calculators/heloc-calculator), [Budget Calculator](/en/calculators/budget-calculator), [Net Worth Calculator](/en/calculators/net-worth-calculator), and [Inflation Calculator](/en/calculators/inflation-calculator).
 
-### Escrow Reassessments and PMI Cancellation
-- **Budget for Year 2 Escrow Shock:** On new construction or long-held homes, Year 1 tax escrows often mirror outdated assessments. Once the county updates taxable value to the `$425,000` purchase price, monthly payments can jump sharply alongside a Year 2 escrow shortage bill.
-- **Drop PMI at 80% LTV:** If you buy with less than 20% down, track both principal paydown and neighborhood appreciation—federal law lets you request PMI cancellation at 80% original LTV (with automatic termination at 78%).
+## Frequently Asked Questions
+
+### 1. What is the 2026 FHFA conforming loan limit for a 30-year fixed mortgage?
+For 2026, the baseline FHFA conforming limit for a single-family home is **`$832,750`** across most U.S. counties and **`$1,249,125`** in designated high-cost areas. Loans above your local cap are classified as Jumbo mortgages. Our calculator badges your loan tier automatically.
+
+### 2. Why does `85.7%` of my first 30-year mortgage payment go to interest?
+Each month, interest accrues on the entire unpaid balance before principal is reduced. On a `$340,000` loan at `6.50%`, Month 1 interest equals `$340,000 × (0.065 / 12) = $1,841.67` (`85.7%` of the `$2,149.03` payment), leaving only `$307.36` for principal. Principal does not surpass interest until **Month 233**.
+
+### 3. How much does paying `$250` extra per month save on a 30-year mortgage?
+On a `$340,000` loan at `6.50%`, adding `$250/month` straight to principal cuts **`89` months (`7` years and `5` months)** off the payoff timeline, shrinks your Year-10 balance from `$288,239` to `$246,138`, and saves **`$125,446.67`** in lifetime interest—while keeping your lower required payment as a safety net.
+
+### 4. When does PMI automatically drop off a 30-year conventional loan?
+Under the federal **Homeowners Protection Act (`HPA`)**, you can request PMI removal once your balance hits `80%` of original home value, and servicers must auto-cancel PMI at **`78%`**. On our `$425,000` home with `10%` down (`$382,500` loan at `6.65%`, `0.85%` PMI = `$270.94/mo`), `80%` arrives at **Month `97`** and auto-drop occurs at **Month `111`** (`$30,074` cumulative PMI).
+
+### 5. How much difference does `0.50%` in interest rate make over 30 years?
+On a `$340,000` mortgage, dropping from `6.50%` to `6.00%` cuts monthly P&I by **`$110.56/month`** (`$2,149.03 → $2,038.47`) and saves **`$39,801`** in total interest. Conversely, rising to `7.00%` adds **`$113.00/month`** and **`$40,679`** in lifetime interest.
+
+### 6. Is it worth buying mortgage discount points on a 30-year loan?
+At `$340,000` (`6.50%`), buying `1` point (`$3,400`) to cut your rate by `0.25%` saves `$55.59/month`, reaching break-even at **`61.2` months (`5.1` years)**. Points pay off if you expect to keep the loan longer than 5.1 years without selling or refinancing; otherwise, keeping the cash or applying it directly to principal is safer.
+
+### 7. Why do European 30-year mortgages differ from U.S. 30-year fixed loans?
+In the U.S., the interest rate is locked for all 30 years. In Germany/DACH (`Baufinanzierung`), a 30-year amortization schedule is commonly paired with a **10- or 15-year fixed rate (`Zinsbindung`)**. Mode 3 stress-tests your remaining balance (`Restschuld`) and monthly rate jump when that fixed period expires.
+
+### 8. Should I choose a 30-year fixed or a 15-year fixed mortgage?
+On a `$340,000` loan, a 15-year fixed at `5.85%` saves **`$262,157`** in lifetime interest compared with a 30-year at `6.50%`, but raises the mandatory monthly payment by **`+$692.60/month`** (`$2,841.63` vs. `$2,149.03`). Choose 15-year only if the higher required payment comfortably fits your budget alongside retirement investing and emergency savings.

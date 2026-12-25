@@ -1,95 +1,78 @@
 ---
-title: "Calculadora de Hipoteca a 30 Años"
-metaTitle: "Calculadora de Hipoteca a 30 Años: Cuota y Amortización"
-description: "Calcula la cuota mensual de una hipoteca fija a 30 años con desglose completo de capital, intereses, impuestos inmobiliarios, seguro de hogar y tabla de amortización."
-metaDescription: "Calcula tu cuota mensual en una hipoteca fija a 30 años. Analiza el desglose de capital, intereses, impuestos, seguro y estrategias de pago anticipado."
-metaKeywords: "calculadora hipoteca 30 anos, cuota hipoteca fija 30 anos, tabla de amortizacion 30 anos, calcular intereses hipoteca 30 anos, pago mensual hipoteca"
-faqs:
-  - question: "¿En qué momento de una hipoteca a 30 años se empieza a pagar más capital que intereses?"
-    answer: "En una hipoteca fija a 30 años con un tipo de interés del 6,50 %, el punto de inflexión (cuando la porción de capital supera por primera vez a la de intereses dentro del recibo mensual) no se alcanza hasta el mes 233, es decir, a mediados del año 20 del préstamo. Durante la primera década, la mayor parte de tu pago mensual cubre intereses bancarios."
-  - question: "¿Por qué puede subir mi pago mensual con los años si mi hipoteca a 30 años es de tasa fija?"
-    answer: "Aunque la cuota bancaria de capital e intereses permanece inalterable durante los 360 meses, el recibo total incluye las partidas de impuestos sobre la propiedad, seguro anual del hogar y cuotas de comunidad (HOA). Si el ayuntamiento revisa al alza el valor catastral o la aseguradora incrementa la prima por inflación, tu cuota mensual total aumentará en proporción."
-  - question: "¿Cuánto ahorra añadir un pago extra al año o abonar las cuotas de forma quincenal?"
-    answer: "En una hipoteca de 340.000 $ al 6,50 % a 30 años, realizar el equivalente a una cuota mensual extra cada año (o dividir el pago mensual en 26 medios pagos quincenales) recorta el plazo real del préstamo en casi 6 años (unos 68 meses menos) y genera un ahorro directo superior a los 98.000 $ en intereses acumulados."
-  - question: "¿Cuándo desaparece el seguro hipotecario privado (PMI) si aporté menos del 20 % de entrada?"
-    answer: "En préstamos convencionales a 30 años en EE. UU., puedes solicitar por escrito la cancelación del PMI en cuanto el capital pendiente baje al 80 % del valor original de compra (o mediante una nueva tasación que acredite esa plusvalía). Por ley federal, el banco está obligado a eliminarlo automáticamente cuando el saldo vivo alcanza el 78 % del valor inicial."
-  - question: "¿Es mejor amortizar anticipadamente reduciendo plazo o reduciendo cuota en un préstamo a 30 años?"
-    answer: "Matemáticamente, amortizar reduciendo plazo ahorra muchos más intereses porque recorta los meses finales de devengo compuesto. Sin embargo, amortizar reduciendo cuota disminuye tu obligación mensual fija de inmediato, lo que aporta un colchón de seguridad adicional ante posibles caídas de ingresos en un horizonte tan largo como tres décadas."
+metaTitle: "Calculadora Hipoteca 30 Años (2026) – Cuota y Plan"
+metaDescription: "Calcule cuotas de hipoteca a 30 años 2026, amortización anticipada, comparativa 30 vs 20 vs 15 años, sensibilidad de tipos y revisión de tramo fijo."
+metaKeywords: "hipoteca 30 anos, calculadora hipoteca 30 anos, simulador hipoteca 30 anos, cuadro amortizacion hipoteca, amortizacion anticipada, tipos interes 2026"
 ---
 
-## Por Qué la Hipoteca a 30 Años es el Estándar del Mercado Residencial
+# Calculadora de Hipoteca a 30 Años: Cuota Mensual, Amortización y Tipos (2026)
 
-La **hipoteca de tasa fija a 30 años** (360 cuotas mensuales) constituye la columna vertebral del mercado inmobiliario residencial en Estados Unidos y gran parte de Europa y Latinoamérica. Su popularidad se explica por una ventaja decisiva: al distribuir la devolución del principal a lo largo de tres décadas, **minimiza la cuota mensual exigible** y maximiza la capacidad de compra familiar sin superar los límites bancarios de endeudamiento (situados entre el 30 % y el 36 % de los ingresos brutos).
+El plazo de **30 años (`360` mensualidades)** es el estándar preferido por compradores de primera vivienda que buscan una cuota mensual asumible sin ahogar la economía familiar. Al repartir el capital en tres décadas, la cuota baja sensiblemente respecto a préstamos de 15 o 20 años, aunque los intereses acumulados crecen de forma notable por la amortización progresiva del sistema francés.
 
-Además, un contrato a tipo fijo durante 30 años actúa como cobertura natural frente a la inflación. Mientras los salarios y alquileres tienden a subir década tras década, la partida de capital e intereses de tu hipoteca queda congelada en términos nominales desde el primer día, conservando siempre la opción de refinanciar si los tipos de interés del mercado bajan.
+Nuestra calculadora superior integra tres módulos avanzados: **Cuota Completa y Acelerador de Amortización** (incluyendo IBI, seguro de hogar, comunidad, seguro PMI si la financiación supera el `80%`, cuotas extra mensuales y amortizaciones anuales), **Comparativa 30 vs. 20 vs. 15 Años + Matriz de Tipos (`-1,0%` a `+1,0%`)**, y **Test de Estrés al Fin del Tramo Fijo + Puntos de Descuento**. Compare horizontes más cortos con nuestra [Calculadora de Hipoteca a 15 Años](/es/calculadoras/calculadora-de-hipoteca-a-15-anos), la [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas) y la [Calculadora de Amortización de Hipoteca](/es/calculadoras/calculadora-amortizacion-hipoteca).
 
----
+## Fórmula del Sistema Francés y Capital Pendiente a 360 Meses
 
-## Modelo Matemático del Sistema de Amortización Francés a 360 Meses
+Para un capital prestado `P`, un tipo mensual `r = TIN / 12` y `360` cuotas mensuales constantes (`M`), la mensualidad y el capital pendiente exacto tras `k` meses (`B_k`) se obtienen mediante:
 
-Para calcular la cuota mensual constante de un préstamo hipotecario a 30 años e integrar los costes recurrentes del inmueble, se emplea la ecuación general de anualidades junto con el saldo vivo remanente ($B_k$) tras $k$ meses pagados:
+$$
+M = P \cdot \frac{r(1 + r)^{360}}{(1 + r)^{360} - 1}, \qquad B_{k} = P \cdot \frac{(1 + r)^{360} - (1 + r)^{k}}{(1 + r)^{360} - 1}
+$$
 
-$$M_{\text{total}} = P \cdot \frac{r(1 + r)^{360}}{(1 + r)^{360} - 1} + \frac{T_{\text{anual}}}{12} + \frac{S_{\text{anual}}}{12} + C_{\text{HOA}}$$
+En el sistema francés los intereses se calculan cada mes sobre toda la deuda viva. En una hipoteca europea de `280.000 €` al `3,60%`, el primer mes dedica **`840,00 €` (`66,0%`) a intereses** y solo `433,01 €` a amortizar capital (`1,86%` anual inicial), sin cruzar el punto donde el capital supera al interés hasta el **Mes `130` (`10,8` años)**. Verifique tablas y tipos efectivos con nuestra [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion), la [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos), la [Calculadora de Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes) y la [Calculadora TAE](/es/calculadoras/calculadora-tae).
 
-$$B_k = P \cdot \frac{(1 + r)^{360} - (1 + r)^k}{(1 + r)^{360} - 1}$$
+## Benchmarks Verificados 2026: Escenarios Europa, DACH y EE.UU.
 
-Donde los términos de la ecuación corresponden a:
-* **$P$ (Principal del préstamo)**: El **precio de la vivienda** menos el **pago inicial (enganche)** aportado.
-* **$r$ (Tasa mensual)**: El cociente de dividir la **tasa de interés anual** en tanto por uno entre 12 meses ($r = \text{TIN} / 12$).
-* **$n = 360$**: Número total de pagos mensuales (**plazo del préstamo** de 30 años $\times 12$).
-* **$B_k$ (Capital pendiente en el mes $k$)**: Deuda viva por amortizar tras abonar el recibo número $k$.
-* **$T_{\text{anual}}$, $S_{\text{anual}}$ y $C_{\text{HOA}}$**: El **impuesto anual sobre la propiedad**, el **seguro anual del hogar** y las **cuotas mensuales de asociación de propietarios (HOA)**.
+Todos los cálculos siguientes están verificados directamente con nuestro motor de amortización mes a mes:
 
----
+| Escenario Hipoteca 30 Años | Capital (`LTV`) | Cuota Hipoteca | Coste Mensual Total | Saldo Año 10 | Intereses 30 Años | Impacto Amortización / Tipo |
+| :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| **Europa Fija `3,60%` (`350k`, `20%` entrada)** | `280.000 €` (`80%`) | **`1.273,01 €`** | `1.383,01 €` | `217.566,58 €` | `178.282,51 €` | Cruce en **Mes 130** (`66,0%` int. Mes 1) |
+| **Europa `3,60%` + `150 €/mes` extra** | `280.000 €` (`80%`) | `1.273,01 €` | `1.533,01 €` c/ extra | **`195.938,72 €`** | **`143.897,94 €`** | Ahorra **`34.384,57 €`** y **`62` meses (`5,2` años)** |
+| **DACH `4,00%` (`425k`, `20%` entrada)** | `340.000 €` (`80%`) | **`1.623,21 €`** | `1.713,21 €` | `267.865,46 €` | `244.356,32 €` | Con `3.000 €/año` extra ahorra **`59.372,54 €`** |
+| **EE.UU. `6,50%` (`425k`, `20%` entrada)** | `340.000 €` (`80%`) | **`2.149,03 €`** | `2.649,03 €` | `288.238,83 €` | `433.651,26 €` | Con `+250 €/mes` ahorra **`125.446,67 €`** (`89` m) |
+| **Sensibilidad `6,00%` (`-0,50%` vs `6,50%`)** | `340.000 €` (`80%`) | `2.038,47 €` | `2.538,47 €` | `284.531 €` | `393.850 €` | Ahorra **`39.801 €`** frente al `6,50%` |
+| **Sensibilidad `7,00%` (`+0,50%` vs `6,50%`)** | `340.000 €` (`80%`) | `2.262,03 €` | `2.762,03 €` | `291.762 €` | `474.330 €` | Cuesta **`+40.679 €`** frente al `6,50%` |
 
-## Ejemplo Numérico Resuelto: Vivienda de 425.000 $ con 20 % de Entrada al 6,50 %
+Compruebe su capacidad de compra y la entrada necesaria con nuestra [Calculadora de Asequibilidad de Vivienda](/es/calculadoras/calculadora-asequibilidad-vivienda), la [Calculadora de Pago Inicial](/es/calculadoras/calculadora-pago-inicial), la [Calculadora Préstamo FHA](/es/calculadoras/calculadora-prestamo-fha), la [Calculadora Hipoteca VA](/es/calculadoras/calculadora-de-hipotecas-va) y la [Calculadora Ratio Deuda-Ingreso](/es/calculadoras/calculadora-ratio-deuda-ingreso).
 
-Veamos el desglose aritmético exacto para un comprador que adquiere una propiedad familiar con los parámetros base de referencia:
-* **Precio de la vivienda**: 425.000 $ (o €)
-* **Pago inicial (20 %)**: 85.000 $ $\implies$ **Capital financiado ($P$)**: 340.000 $
-* **Plazo del préstamo**: 30 años ($n = 360$ meses)
-* **Tasa de interés anual**: 6,50 % ($r = 0,065 / 12 \approx 0,00541667$)
-* **Impuesto anual sobre la propiedad**: 4.800 $ (400,00 $ mensuales)
-* **Seguro anual del hogar**: 1.200 $ (100,00 $ mensuales)
-* **Cuotas mensuales de HOA**: 0 $
+## Comparativa 30 vs. 20 vs. 15 Años y Revisión de Hipoteca Mixta
 
-### 1. Cálculo de la cuota bancaria de capital e intereses
-Elevamos el factor mensual a las 360 mensualidades del contrato:
+En la pestaña **30 vs 20 vs 15 Años** puede comprobar cómo acortar plazo desploma el coste financiero (ejemplo sobre `340.000 €` al `6,50%` base):
 
-$$(1 + 0,00541667)^{360} \approx 6,991798$$
+| Plazo Hipotecario (`340.000 €`) | Tipo Estimado | Cuota Mensual | Diferencia vs. 30A | Saldo Año 10 | Intereses Totales | Ahorro frente a 30A |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **30 Años** | `6,50%` | **`2.149,03 €`** | Base | `288.239 €` | `433.651 €` | Base |
+| **20 Años** | `6,25%` | `2.485,16 €` | `+336,13 €/mes` | `221.335 €` | `256.437 €` | **`177.214 €`** |
+| **15 Años** | `5,85%` | `2.841,63 €` | `+692,60 €/mes` | `147.517 €` | `171.494 €` | **`262.157 €`** |
 
-Aplicamos la fórmula sobre el principal de 340.000 $:
+**Test de Hipoteca Mixta (Tramo Fijo a 10 años):** Si contrata `340.000 €` al `4,00%` fijo durante los primeros `10` años, al vencer el tramo fijo restan **`267.865,46 €`**. Si el tipo pasa al `5,50%` para los `20` años restantes, la cuota sube **`+219,40 €/mes`** (de `1.623,21 €` a **`1.842,61 €`**). Sin embargo, amortizando `3.000 €` extra cada año, la deuda al año 10 cae a **`231.723,04 €`** y la nueva cuota incluso baja a **`1.593,99 €`**. Explore amortización anticipada e inversión inmobiliaria con la [Calculadora de Pago de Hipoteca](/es/calculadoras/calculadora-pago-hipoteca), [Alquilar vs. Comprar](/es/calculadoras/calculadora-alquilar-vs-comprar), [Calculadora de Alquiler](/es/calculadoras/calculadora-de-alquiler), [Calculadora de Bienes Raíces](/es/calculadoras/calculadora-bienes-raices), [Propiedad en Alquiler](/es/calculadoras/calculadora-propiedad-alquiler) y [Calculadora de Cap Rate](/es/calculadoras/calculadora-de-cap-rate).
 
-$$M_{\text{capital+intereses}} = 340.000 \cdot \frac{0,00541667 \times 6,991798}{6,991798 - 1} = 340.000 \cdot 0,00632068 = 2.149,03\text{ \$/mes}$$
+## Planificación Financiera, Patrimonio Neto e Inflación
 
-En el **primer mes**, los intereses absorben $340.000 \times 0,00541667 = 1.841,67\text{ \$}$ (el 85,7 % de la cuota bancaria), mientras que solo **$307,36\text{ \$}$** reducen la deuda principal.
+Recuerde que una cuota fija se abarata en términos reales con la inflación mientras los impuestos locales y seguros tienden a subir. Integre su hipoteca en su presupuesto global con la [Calculadora HELOC](/es/calculadoras/calculadora-heloc), la [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto), la [Calculadora de Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto) y la [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion).
 
-### 2. Cuota mensual total (PITI) y coste acumulado a 30 años
-Al incorporar los $400,00\text{ \$}$ mensuales de impuestos territoriales y los $100,00\text{ \$}$ del seguro del hogar, la cuota total es de **$2.649,03\text{ \$}$ al mes**. Si el prestatario mantiene el préstamo durante los 360 meses sin pagos anticipados, abonará $773.651,26\text{ \$}$ al banco, compuestos por los $340.000,00\text{ \$}$ de capital original y **$433.651,26\text{ \$}$ en intereses totales** (un 127,5 % del capital prestado).
+## Preguntas Frecuentes
 
----
+### 1. ¿Por qué pago tantos intereses durante los primeros años de una hipoteca a 30 años?
+En el sistema de amortización francés los intereses se calculan cada mes sobre todo el capital pendiente. Con `280.000 €` al `3,60%`, el primer mes destina el `66,0%` (`840,00 €`) a intereses; al `6,50%`, el interés inicial absorbe el **`85,7%`** de la cuota.
 
-## Radiografía de la Curva de Amortización a lo Largo de 30 Años
+### 2. ¿Cuánto ahorro aportando `150 €` extra cada mes en una hipoteca europea a 30 años?
+Sobre `280.000 €` al `3,60%`, sumar `150 €/mes` directos a capital recorta el plazo en **`62` meses (`5` años y `2` meses)**, rebaja el saldo del Año 10 a `195.938,72 €` y ahorra **`34.384,57 €`** en intereses.
 
-La siguiente tabla muestra la evolución real del ejemplo anterior ($340.000\text{ \$}$ al 6,50 %) a través de las tres décadas del préstamo:
+### 3. ¿Conviene amortizar reduciendo plazo o reduciendo cuota?
+Matemáticamente, **reducir plazo** siempre ahorra más intereses totales porque acorta el número de meses que genera interés compuesto. Reducir cuota solo conviene cuando necesita aliviar el flujo de caja mensual de inmediato.
 
-| Hito Temporal del Préstamo | Mes ($k$) | Intereses en Cuota | Capital en Cuota | Capital Pendiente ($B_k$) | % Amortizado |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Mes 1 (Inicio)** | Mes 1 | 1.841,67 $ | 307,36 $ | 339.692,64 $ | 0,09 % |
-| **Fin del Año 1** | Mes 12 | 1.822,78 $ | 326,25 $ | 336.200,28 $ | 1,12 % |
-| **Fin del Año 5** | Mes 60 | 1.728,37 $ | 420,66 $ | 318.274,22 $ | 6,39 % |
-| **Fin del Año 10** | Mes 120 | 1.566,94 $ | 582,09 $ | 288.236,04 $ | 15,22 % |
-| **Fin del Año 15 (Mitad)** | Mes 180 | 1.343,66 $ | 805,37 $ | **246.698,60 $** | **27,44 %** |
-| **Fin del Año 20 (Inflexión)** | Mes 240 | 1.030,90 $ | 1.118,13 $ | 189.259,67 $ | 44,34 % |
-| **Fin del Año 25** | Mes 300 | 602,97 $ | 1.546,06 $ | 109.833,04 $ | 67,70 % |
-| **Fin del Año 30 (Cierre)** | Mes 360 | 11,58 $ | 2.137,45 $ | **0,00 $** | **100,00 %** |
+### 4. ¿Cuánto encarece la hipoteca una subida de `0,50%` en el tipo de interés?
+En un préstamo de `340.000 €` a 30 años, pasar del `6,50%` al `7,00%` eleva la cuota en **`+113,00 €/mes`** y dispara los intereses totales en **`+40.679 €`**.
 
-En el **Año 15 (Mes 180)**, a mitad de la vida de la hipoteca, todavía se debe el **72,56 % del préstamo original** ($246.698,60\text{ \$}$). Recién en el vigésimo año la amortización de capital supera a los intereses dentro del recibo mensual.
+### 5. ¿Cómo evaluar el riesgo de una hipoteca mixta a 10 años fijos?
+Use el **Modo 3 (Revisión y Puntos)** para conocer su capital pendiente exacto al finalizar el tramo fijo y simular subidas de `+1,5%` o `+2,0%` en el Euríbor más diferencial antes de firmar.
 
----
+### 6. ¿Qué porcentaje máximo de ingresos debería destinar a la cuota hipotecaria?
+La banca europea y estadounidense recomienda que la cuota total de vivienda no supere el **`28%`–`35%`** de los ingresos netos mensuales del hogar para mantener margen ante imprevistos y gastos de mantenimiento.
 
-## Estrategias Prácticas para Optimizar tu Hipoteca a 30 Años
+### 7. ¿Cuándo deja de pagarse el seguro PMI en hipotecas con menos del `20%` de entrada?
+En hipotecas convencionales estadounidenses bajo la ley federal `HPA`, el PMI se cancela a solicitud al bajar al `80%` LTV y automáticamente al **`78%`**. En una casa de `425.000` con `10%` de entrada (`6,65%`, `0,85%` PMI), el fin automático llega en el **Mes `111`**.
 
-1. **Inyectar amortizaciones parciales en los primeros 7 años**: Redondear el pago de $2.149,03\text{ \$}$ a $2.350,00\text{ \$}$ mensuales (+200,97 $ de capital puro al mes) recorta el plazo total en **5 años y 11 meses** y ahorra más de **101.400 $ en intereses**.
-2. **Calcular el punto de equilibrio en puntos de descuento (*Mortgage Points*)**: Rebajar un 0,25 % la tasa pagando un 1 % del préstamo al cierre solo compensa si mantienes la hipoteca sin vender ni refinanciar durante al menos 4 o 5 años.
-3. **Auditar impuestos y seguro anualmente**: Comparar ofertas de seguro del hogar cada dos años e impugnar tasaciones catastrales infladas mantiene controlada la partida de depósito (*escrow*).
+### 8. ¿Es mejor hipoteca a 30 años o a 15 años?
+Una hipoteca a 15 años puede ahorrar más de `260.000 €` en intereses sobre `340.000 €` al `6,50%`, pero exige una cuota obligatoria casi `700 €` más alta cada mes. Muchos compradores optan por 30 años para proteger su liquidez y realizan amortizaciones parciales voluntarias cuando tienen excedente.
