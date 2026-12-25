@@ -72,6 +72,7 @@ export const SLUG_TO_NAMESPACE: Record<string, string[]> = {
   'cap-rate-calculator': ['CapRateCalculator'],
   'mortgage-refinance-calculator': ['MortgageRefinanceCalculator'],
   'down-payment-calculator': ['DownPaymentCalculator'],
+  'fha-loan-calculator': ['FhaLoanCalculator'],
   'commission-calculator': ['CommissionCalculator'],
   'mortgage-payoff-calculator': ['MortgagePayoffCalculator'],
   'social-security-calculator': ['SocialSecurityCalculator'],

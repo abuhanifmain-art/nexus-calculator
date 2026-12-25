@@ -3684,28 +3684,54 @@ If your DTI is higher than you'd like, you have two primary levers to improve it
     },
     title: "FHA Loan Calculator",
     category: "Financial",
-    description: "Calculate your estimated FHA mortgage payments, including upfront and annual mortgage insurance premiums.",
+    description: "Calculate 2026 FHA mortgage payments with official HUD ML 2023-05 auto-MIP (0.15%–0.75%), 1.75% UFMIP, 2026 1–4 unit loan limits ($541,287–$1,249,125), FHA vs. Conventional comparator, and 31%/43% DTI.",
     meta: {
-      title: "FHA Loan Calculator | Estimate FHA Mortgage & MIP",
-      description: "Free online FHA Loan Calculator. Estimate your monthly mortgage payments, including upfront and annual Mortgage Insurance Premiums (MIP), property taxes, and insurance.",
-      keywords: "fha loan calculator, fha mortgage calculator, fha mip calculator, fha loan payment",
-      lastUpdated: "2025-06-01"
+      title: "FHA Loan Calculator 2026 — MIP, Limits & DTI",
+      description: "Free 2026 FHA Loan Calculator with official HUD auto-MIP (0.15%–0.75%), 1.75% UFMIP, 11-year drop-off, 2026 FHA limits (541k–1.25M), Conventional vs. FHA & DTI.",
+      keywords: "fha loan calculator 2026, 2026 fha loan limits 541287, fha mip calculator 0.55 0.50 0.15, fha vs conventional loan calculator, fha 3.5 down payment, fha 31 43 dti",
+      lastUpdated: "2026-12-25"
     },
-    fields: [],
-    logicModule: "financial",
-    seoContent: `
-## How to Use the FHA Loan Calculator
-
-This FHA Loan Calculator helps first-time homebuyers and existing owners estimate their monthly payments under the Federal Housing Administration (FHA) loan program. FHA loans are popular because they require lower minimum down payments and credit scores than many conventional loans.
-
-### Key FHA Loan Components
-
-* **Purchase Price:** The total cost of the home you plan to buy.
-* **Down Payment:** FHA loans allow for down payments as low as 3.5% if your credit score is at least 580.
-* **Interest Rate:** Your expected mortgage interest rate. Rates can vary by lender and based on your credit profile.
-* **Upfront MIP:** FHA loans require an Upfront Mortgage Insurance Premium (UFMIP), currently standard at 1.75% of the base loan amount. This can be paid in cash or rolled into your loan balance.
-* **Annual MIP:** A yearly mortgage insurance premium (usually around 0.55% of the loan amount, depending on the term and down payment fraction), normally divided by 12 and paid monthly.    
-    `
+    translations: {
+      es: {
+        title: "Calculadora de Préstamo FHA",
+        description: "Calcula tu hipoteca FHA en 2026 con tabla oficial HUD MIP (0,15%–0,75%), 1,75% UFMIP, límites FHA 2026 (541.287–1.249.125 USD), FHA vs. Convencional y DTI.",
+        meta: {
+          title: "Calculadora Préstamo FHA 2026 — MIP, Cuota y DTI",
+          description: "Calcula gratis tu hipoteca FHA en 2026: cuota mensual, prima UFMIP del 1,75% y MIP anual HUD (0,15%–0,75%), límites 2026, comparador FHA vs. Convencional y DTI.",
+          keywords: "calculadora prestamo fha 2026, limites fha 2026 541287, seguro mip hipoteca fha, fha vs convencional, 3.5 por ciento enganche fha, ratio dti 31 43",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculateur de Prêt FHA",
+        description: "Simulez un prêt immobilier FHA en 2026 : grille officielle HUD MIP (0,15%–0,75%), UFMIP 1,75%, plafonds 2026 (541k–1,25M USD), FHA vs Conventionnel & DTI.",
+        meta: {
+          title: "Calculateur Prêt FHA 2026 — MIP, Limites & DTI",
+          description: "Calculez gratuitement votre prêt FHA en 2026 : mensualité PITI, UFMIP 1,75% et MIP annuel HUD (0,15%–0,75%), plafonds 2026, comparatif Conventionnel & DTI.",
+          keywords: "calculateur pret fha 2026, limites pret fha 2026, assurance mip fha 1.75 0.55, fha vs pret conventionnel, apport 3.5 pourcent usa, ratio dti 31 43",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "FHA-Kreditrechner (US-Hypothek)",
+        description: "Berechne 2026 US-FHA-Hypotheken mit offizieller HUD-MIP-Tabelle (0,15%–0,75%), 1,75% UFMIP, 2026 FHA-Limits (541.287–1.249.125 USD), Vergleich & DTI.",
+        meta: {
+          title: "FHA-Kreditrechner 2026 — Rate, MIP & US-Limits",
+          description: "Berechne 2026 gratis US-FHA-Darlehen: Monatsrate, 1,75% UFMIP, automatische HUD-MIP (0,15%–0,75%), 2026 FHA-Grenzen, FHA vs. Konventionell & 31%/43%-DTI.",
+          keywords: "fha kredit rechner 2026, fha hypothek usa rechner, fha mip versicherung 1.75 0.55, fha limits 2026 541287, us immobilienfinanzierung 3.5 anzahlung, dti 31 43",
+          lastUpdated: "2026-12-25"
+        }
+      }
+    },
+    fields: [
+      { id: "homePrice", label: "Home Price", type: "number", defaultValue: 375000 },
+      { id: "downPaymentPct", label: "Down Payment (%)", type: "number", defaultValue: 3.5 },
+      { id: "interestRatePct", label: "Interest Rate (%)", type: "number", defaultValue: 6.125 },
+      { id: "loanTermYears", label: "Loan Term (Years)", type: "number", defaultValue: 30 },
+      { id: "annualPropertyTax", label: "Annual Property Tax", type: "number", defaultValue: 4200 },
+      { id: "annualHomeInsurance", label: "Annual Home Insurance", type: "number", defaultValue: 1500 }
+    ],
+    logicModule: "financial"
   },
   {
     slug: "down-payment-calculator",
