@@ -255,7 +255,7 @@ const registry: Record<string, ComponentType<CalcComponentProps>> = {
   'cagr-calculator': HighRpmCalculator,
   'net-worth-calculator': dynamic(() => import('@/app/components/NetWorthCalculatorView').then(m => ({ default: m.NetWorthCalculatorView as ComponentType<CalcComponentProps> }))),
   'break-even-calculator': HighRpmCalculator,
-  'mortgage-refinance-calculator': HighRpmCalculator,
+  'mortgage-refinance-calculator': dynamic(() => import('@/app/components/MortgageRefinanceCalculatorView').then(m => ({ default: m.MortgageRefinanceCalculatorView as ComponentType<CalcComponentProps> }))),
   'cap-rate-calculator': dynamic(() => import('@/app/components/CapRateCalculatorView').then(m => ({ default: m.CapRateCalculatorView as ComponentType<CalcComponentProps> }))),
   'take-home-pay-calculator': HighRpmCalculator,
   'overtime-pay-calculator': HighRpmCalculator,

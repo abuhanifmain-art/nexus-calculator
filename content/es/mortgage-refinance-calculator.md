@@ -1,81 +1,102 @@
 ---
-title: "Calculadora de Refinanciación Hipotecaria"
-description: "Calcule el punto de equilibrio, el ahorro mensual y los intereses totales al refinanciar o subrogar su hipoteca considerando gastos notariales y comisiones."
+title: "Calculadora de Refinanciamiento Hipotecario"
+description: "Calcula ahorro mensual, punto de equilibrio de cuota y patrimonio neto, gastos financiados, Ley 5/2019 y comparativa de 4 estrategias al refinanciar o subrogar tu hipoteca."
+metaTitle: "Refinanciar Hipoteca 2026 — Ahorro y Equilibrio"
+metaDescription: "Calculadora de refinanciación hipotecaria 2026: ahorro mensual, equilibrio de cuota y patrimonio neto, Ley 5/2019, trampa de reinicio de plazo, cash-out y CSV."
 faqs:
-  - question: "¿Cuándo compensa realmente refinanciar o subrogar una hipoteca?"
-    answer: "Compensa cuando la reducción del tipo de interés permite recuperar todos los gastos de cierre y comisiones antes de vender o amortizar la vivienda, manteniendo además un ahorro neto positivo en intereses totales. Un recorte mínimo de entre 0,75 y 1,00 punto porcentual suele justificar la operación si restan más de diez años."
-  - question: "¿Qué gastos de cierre debo incluir en el cálculo del punto de equilibrio?"
-    answer: "Debe sumar tasación homologada, comisión por amortización anticipada o subrogación de la entidad de origen, honorarios de notaría, inscripción registral, gestoría e impuestos aplicables según su jurisdicción. En España, la Ley 5/2019 atribuye al banco la mayoría de los aranceles notariales y registrales, por lo que el cliente asume principalmente tasación y comisión pactada."
-  - question: "¿En qué consiste la trampa del reinicio de plazo al refinanciar?"
-    answer: "Consiste en reducir la cuota mensual alargando de nuevo el calendario de pagos hasta 25 o 30 años cuando ya había amortizado varios ejercicios de su hipoteca original. Aunque el alivio de tesorería inmediato resulta atractivo, reiniciar el cuadro francés genera un volumen acumulado de intereses mucho mayor al final del préstamo."
-  - question: "¿Es mejor optar por una novación, una subrogación de acreedor o una cancelación y apertura?"
-    answer: "La novación modifica las condiciones con su propio banco con menor coste; la subrogación traslada el préstamo a otra entidad manteniendo la hipoteca viva; y la cancelación con nueva apertura permite ampliar capital o cambiar garantías con mayores gastos. Conviene solicitar ofertas vinculantes en las tres vías y comparar la TAE resultante."
-  - question: "¿Cómo influye el sistema de amortización francés en el momento óptimo para refinanciar?"
-    answer: "En el sistema francés, las cuotas de los primeros años destinan una proporción elevada al pago de intereses y menor a devolver capital. Por ello, refinanciar durante la primera mitad de la vida del préstamo maximiza el ahorro financiero, mientras que hacerlo en los últimos años ofrece un margen mucho más reducido."
+  - question: "¿Cuándo compensa realmente refinanciar o subrogar una hipoteca en 2026?"
+    answer: "Compensa cuando tu equilibrio patrimonial se alcanza antes de vender la vivienda y genera ahorro neto positivo. Sobre 180 000 € a 20 años, bajar del 4,50 % al 2,85 % con 2 150 € de gastos alcanza el equilibrio patrimonial en 9 meses (14 meses en cuota) y ahorra 34 799,24 € netos."
+  - question: "¿Cuál es la diferencia entre equilibrio de cuota y equilibrio patrimonial neto?"
+    answer: "El equilibrio de cuota divide los gastos iniciales entre la rebaja mensual, ignorando la velocidad de amortización. El equilibrio patrimonial suma la reducción de capital pendiente y los intereses evitados frente a los gastos totales, reflejando la ganancia real incluso si acortas el plazo."
+  - question: "¿Qué es la trampa del reinicio de plazo al refinanciar la hipoteca?"
+    answer: "Ocurre al ampliar una hipoteca con 20 años pendientes de nuevo a 30 años. En nuestro ejemplo de 180 000 € al 2,85 %, reiniciar a 30 años baja la cuota a 744,40 € mensuales, pero desploma el ahorro neto total desde 34 799 € hasta apenas 3 169 €."
+  - question: "¿Qué gastos de subrogación asume el cliente bajo la Ley 5/2019 en España?"
+    answer: "En España, la Ley 5/2019 asigna al banco los aranceles notariales, registrales, gestoría e IAJD de constitución, mientras el cliente paga la tasación homologada (~350 €) y la comisión pactada por reembolso anticipado o subrogación (topada en tipo fijo y muy reducida o exenta al pasar a tipo fijo)."
+  - question: "¿Conviene pagar los gastos de cierre al contado o financiarlos dentro de la hipoteca?"
+    answer: "Pagarlos al contado evita abonar intereses compuestos durante décadas. Financiar 2 150 € dentro del préstamo a 20 años al 2,85 % eleva la cuota de 984,81 € a 996,58 € y añade 673,13 € de intereses extra."
+  - question: "¿Es mejor una novación con mi banco, una subrogación de acreedor o una cancelación y apertura?"
+    answer: "La novación suele tener menores gastos; la subrogación traslada el préstamo a otra entidad manteniendo viva la hipoteca; y la cancelación con nueva apertura permite ampliar capital (cash-out) o reunificar deudas asumiendo gastos de cancelación registral."
+  - question: "¿Cómo funciona una hipoteca sin gastos iniciales con tipo algo mayor?"
+    answer: "Aceptar un 3,225 % sin gastos frente al 2,85 % con 2 150 € de gastos ofrece equilibrio inmediato en el mes 1 y 14 731 € de ganancia patrimonial a 7 años, resultando ventajoso si prevés vender la vivienda en menos de 2 años."
+  - question: "¿Cuándo conviene una refinanciación con liquidez para reunificar deudas?"
+    answer: "La mayoría de entidades limitan la financiación al 80 % de tasación (LTV). Consolidar 25 000 € al 14,50 % dentro de una hipoteca al 2,85 % alivia la tesorería en 637,18 €/mes, pero vincula tu vivienda como garantía; conviene amortizar capital extra para no alargar el coste."
 ---
 
-La refinanciación hipotecaria —mediante subrogación a otra entidad, novación o cancelación y apertura de un nuevo préstamo— permite sustituir una deuda costosa por otra con un tipo de interés inferior o un calendario adaptado a su liquidez. Para tomar una decisión racional no basta con mirar la rebaja de la cuota mensual: resulta imprescindible calcular el punto de equilibrio exacto en meses y comprobar si la operación genera ahorro neto tras descontar todos los gastos de formalización.
+Refinanciar o subrogar una hipoteca sustituye tu préstamo vigente por una nueva oferta con menor tipo de interés, plazo más corto o mayor liquidez. Evaluar la operación fijándose solo en la rebaja de la cuota mensual es un error frecuente: alargar de nuevo el cuadro francés hasta 30 años genera una **trampa de reinicio de plazo** que dispara los intereses acumulados y erosiona tu patrimonio.
 
-Nuestra calculadora compara la estructura de su préstamo vigente frente a la nueva oferta hipotecaria, integrando la variación de la Tasa Anual Equivalente (TAE), las comisiones de salida, los costes notariales o de tasación y el impacto del plazo restante. Así evita decisiones impulsivas basadas únicamente en el alivio inmediato de tesorería y protege su patrimonio frente al coste oculto de alargar la deuda.
+Nuestra **Calculadora de Refinanciamiento Hipotecario 2026** mide simultáneamente el **equilibrio de cuota** y el **equilibrio patrimonial neto**, compara pagar gastos al contado frente a financiarlos, detecta la trampa de plazo y ofrece una comparativa en 4 estrategias junto al análisis de liquidez y reunificación. Puedes contrastar la nueva cuota con nuestra [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas) o simular escenarios de amortización acelerada en la [Calculadora de Hipoteca a 15 Años](/es/calculadoras/calculadora-de-hipoteca-a-15-anos).
 
-## Fórmula matemática, variables y marco regulatorio
+## Metodología del Equilibrio Patrimonial y Marco Ley 5/2019
 
-El indicador central para evaluar la viabilidad de una refinanciación es el punto de equilibrio, es decir, los meses necesarios para que el ahorro acumulado en cuotas compense el desembolso inicial:
+Para valorar con rigor una refinanciación o subrogación hipotecaria no basta con la regla simplista de gastos divididos entre rebaja mensual. La ganancia patrimonial real en cualquier mes `m` integra flujo de caja, gastos iniciales y diferencia de capital pendiente:
 
-`Meses de equilibrio = Gastos totales de cierre ÷ (Cuota mensual anterior − Cuota mensual nueva)`
+$$
+\text{GananciaPatrimonial}(m) = \bigl[\text{Desembolso}_{\text{ant}}(m) - \text{Desembolso}_{\text{nvo}}(m) - G_{\text{contado}}\bigr] + \bigl[C_{\text{ant}}(m) - C_{\text{nvo}}(m)\bigr]
+$$
 
-Cada cuota mensual bajo el sistema de amortización francés —estándar en España, Europa y gran parte de Latinoamérica— se calcula mediante:
+- **Equilibrio de Cuota (Flujo de Caja):** Primer mes en que la suma de ahorros mensuales cubre el desembolso inicial al contado `G_contado`. Si financias los gastos dentro del préstamo, el equilibrio de cuota parece inmediato aunque tu deuda inicial sea mayor.
+- **Equilibrio Patrimonial Neto:** Primer mes donde `GananciaPatrimonial(m) >= 0`, es decir, los intereses y seguros ahorrados superan el total de gastos de cierre (al contado o financiados) teniendo en cuenta la velocidad de amortización del capital `C_ant(m) - C_nvo(m)`.
+- **TAE Efectiva Real:** Incorpora comisiones de apertura, subrogación y tasación en el coste anual equivalente para comparar ofertas vinculantes (FEIN) en igualdad de condiciones con nuestra [Calculadora TAE](/es/calculadoras/calculadora-tae).
+- **Marco Regulatorio (España y LATAM):** En España, la **Ley 5/2019** atribuye a la entidad los aranceles de notaría, registro, gestoría e IAJD en la constitución, reduciendo el coste del cliente a tasación y comisión pactada. En México, Colombia o Chile, el cliente suele asumir escritura, avalúo y registro.
 
-`Cuota = Capital × [r × (1 + r)^n] ÷ [(1 + r)^n − 1]`
+## Ejemplo Práctico 2026: `180 000 €` al `4,50 %` vs. `2,85 %`
 
-Donde:
+Supón una hipoteca fija con **`180 000 €`** pendientes al **`4,50 %`** TIN y **20 años (`240` meses)** restantes sobre una vivienda tasada en **`260 000 €`** (`69,2 %` LTV). Otra entidad ofrece subrogar al **`2,85 %`** TIN con **`2 150 €`** de gastos totales y un horizonte previsto de permanencia de **7 años (`84` meses)**:
 
-- **Capital (`P`)**: saldo pendiente de amortizar en la fecha de la operación.
-- **Tipo mensual (`r`)**: Tipo de Interés Nominal (TIN) anual dividido entre `12`, expresado en tanto por uno.
-- **Plazo (`n`)**: número total de mensualidades restantes del préstamo actual o de la nueva hipoteca.
-- **Gastos totales de cierre**: suma de tasación oficial, comisiones por reembolso anticipado o subrogación, notaría, registro, gestoría y tributos locales.
+1. **Situación Actual:** La cuota mensual es de **`1 138,77 €`**, con **`93 304,53 €`** de intereses pendientes hasta vencimiento (consulta el desglose completo en la [Calculadora de Amortización de Hipoteca](/es/calculadoras/calculadora-amortizacion-hipoteca)).
+2. **Subrogación a Mismo Plazo (20 años, gastos al contado):** La cuota desciende a **`984,81 €`**, generando **`153,96 €`** de ahorro mensual, una **TAE efectiva del `2,98 %`** y **`56 355,29 €`** de intereses totales.
+3. **Punto de Equilibrio y Ganancia a 7 Años:** El **equilibrio de cuota** llega en el **mes 14**, pero el **equilibrio patrimonial neto** se cruza en el **mes 9** porque el menor tipo amortiza capital más deprisa desde el primer recibo. Al cabo de 7 años acumulas **`10 782,23 €`** en liquidez neta más **`6 052,21 €`** de menor capital pendiente —**`16 834,44 €`** de ganancia patrimonial— y **`34 799,24 €`** de ahorro neto total.
+4. **Coste de Financiar los Gastos en la Hipoteca:** Si sumas los **`2 150 €`** al capital (`182 150 €`), la cuota sube a **`996,58 €`** y pagas **`673,13 €`** adicionales en intereses, reduciendo el ahorro neto a **`34 126,11 €`**.
 
-En España, la Ley 5/2019 limita las comisiones por reembolso anticipado en préstamos a tipo fijo (hasta un `2 %` durante los diez primeros años y un `1,5 %` después, con el límite de la pérdida financiera) y asigna al banco los aranceles notariales, registrales y de gestoría en la constitución. En otros mercados hispanohablantes, como México, Colombia o Chile, el prestatario suele asumir escritura, registro y avalúo, elevando el umbral de equilibrio.
+## Comparativa de 4 Estrategias de Refinanciación (`180 000 €` Base)
 
-## Ejemplo práctico paso a paso en euros
+La siguiente tabla contrasta cuatro estructuras reales frente a mantener la hipoteca actual (`4,50 %`, 20 años, `1 138,77 €/mes`):
 
-Suponga una hipoteca a tipo fijo con capital pendiente de `180 000 €` y `20 años` (`240 meses`) restantes al `4,50 %` TIN anual (`r = 0,045 ÷ 12 = 0,00375`).
+| Estrategia | Tipo / Plazo | Cuota Mensual | Dif. Mensual | Equil. Cuota | Equil. Patrim. | Ganancia 7 Años | Ahorro Neto Total |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Mismo Plazo Restante** | `2,850 %` / 20 años | `984,81 €` | `+153,96 €` | 14 meses | 9 meses | `+16 834 €` | `+34 799 €` |
+| **Reinicio a 30 Años** | `2,850 %` / 30 años | `744,40 €` | `+394,37 €` | 6 meses | 9 meses | `+14 708 €` | **`+3 169 €`** |
+| **Plazo Acortado 15 Años** | `2,350 %` / 15 años | `1 187,55 €` | `-48,78 €` | 190 meses | **7 meses** | **`+24 224 €`** | **`+57 395 €`** |
+| **Sin Gastos (`0 €`)** | `3,225 %` / 20 años | `1 018,67 €` | `+120,10 €` | **1 mes** | **1 mes** | `+14 731 €` | `+28 823 €` |
 
-1. **Cuota actual**:
-   `Cuota anterior = 180 000 × [0,00375 × (1,00375)^240] ÷ [(1,00375)^240 − 1] = 1 138,77 €` al mes.
-   Hasta el vencimiento abonará `93 304,53 €` en intereses pendientes.
+Observa el contraste decisivo: **reiniciar a 30 años** te hace perder **`31 630 €`** en intereses frente a mantener los 20 años restantes, mientras que **acortar a 15 años** exige solo `48,78 €/mes` más pero alcanza el equilibrio patrimonial en **7 meses** y eleva el ahorro total hasta **`57 395 €`**!
 
-2. **Nueva cuota sin ampliar plazo**:
-   Otra entidad ofrece subrogar al `2,85 %` TIN (`r = 0,002375`) manteniendo exactamente los mismos `20 años` (`240 meses`) para evitar el reinicio de plazo:
-   `Cuota nueva = 180 000 × [0,002375 × (1,002375)^240] ÷ [(1,002375)^240 − 1] = 984,81 €` al mes.
-   El ahorro mensual bruto asciende a `1 138,77 € − 984,81 € = 153,96 €`.
+## Liquidez, Reunificación de Deudas y Claves Estratégicas
 
-3. **Gastos de cierre y punto de equilibrio**:
-   Sume `350 €` de tasación, `450 €` de comisión de subrogación (`0,25 %`), `950 €` entre notaría y registro asumidos y `400 €` de gestoría, totalizando `2 150 €`:
-   `Meses de equilibrio = 2 150 ÷ 153,96 = 13,96 meses` (aproximadamente `14 meses`).
+- **Controla el Umbral del 80 % LTV:** Sobre una vivienda de **`260 000 €`**, ampliar **`25 000 €`** para liquidar préstamos al consumo al `14,50 %` (`620 €/mes`) lleva el principal a **`205 000 €`** (`78,8 %` LTV, dentro del límite convencional). La cuota combinada baja de **`1 758,77 €`** a **`1 121,59 €`** (`+637,18 €/mes` de liquidez), aunque debes comparar siempre esta vía con nuestra [Calculadora de Consolidación de Deuda](/es/calculadoras/calculadora-de-consolidacion-de-deuda) y la [Calculadora de Préstamos Personales](/es/calculadoras/calculadora-prestamos-personales).
+- **Neutraliza el Reinicio de Plazo con Amortizaciones Parciales:** Si eliges una cuota más baja por seguridad presupuestaria, planifica aportaciones extraordinarias en la [Calculadora de Pago de Hipoteca](/es/calculadoras/calculadora-pago-hipoteca) para conservar el ahorro de intereses.
+- **Aviso Informativo:** Los resultados reflejan fórmulas financieras estándar de amortización francesa y no constituyen oferta vinculante (FEIN), asesoramiento jurídico ni fiscal.
 
-4. **Ahorro neto total en intereses**:
-   La nueva hipoteca acumula `56 355,29 €` en intereses, frente a `93 304,53 €` de la original. Tras descontar los `2 150,00 €` de gastos de cierre, el ahorro patrimonial neto alcanza los `34 799,24 €`.
+## Preguntas Frecuentes
 
-## Escenarios comparativos de refinanciación (`180 000 €` al `4,50 %`, `20 años` restantes)
+### ¿Cuándo compensa realmente refinanciar o subrogar una hipoteca en 2026?
+Compensa cuando tu equilibrio patrimonial se alcanza antes de vender la vivienda y genera ahorro neto positivo. Sobre 180 000 € a 20 años, bajar del 4,50 % al 2,85 % con 2 150 € de gastos alcanza el equilibrio patrimonial en 9 meses (14 meses en cuota) y ahorra 34 799,24 € netos.
 
-La tabla compara alternativas de tipo, plazo y costes para ilustrar cómo cambia el beneficio financiero neto:
+### ¿Cuál es la diferencia entre equilibrio de cuota y equilibrio patrimonial neto?
+El equilibrio de cuota divide los gastos iniciales entre la rebaja mensual, ignorando la velocidad de amortización. El equilibrio patrimonial suma la reducción de capital pendiente y los intereses evitados frente a los gastos totales, reflejando la ganancia real incluso si acortas el plazo.
 
-| Escenario | Nuevo TIN | Plazo nuevo | Cuota mensual | Ahorro mensual | Gastos cierre | Equilibrio | Ahorro neto total |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Hipoteca vigente | 4,50 % | 20 años | 1 138,77 € | 0,00 € | 0 € | — | 0,00 € |
-| Subrogación moderada | 3,50 % | 20 años | 1 043,93 € | 94,84 € | 2 150 € | 22,7 meses | 20 611,93 € |
-| Subrogación óptima | 2,85 % | 20 años | 984,81 € | 153,96 € | 2 150 € | 14,0 meses | 34 799,24 € |
-| Recorte con comisión alta | 2,50 % | 20 años | 953,83 € | 184,94 € | 4 500 € | 24,3 meses | 39 886,48 € |
-| Trampa reinicio de plazo | 3,25 % | 30 años | 783,37 € | 355,40 € | 2 800 € | 7,9 meses | −11 509,16 € |
-| Reducción de plazo | 2,85 % | 15 años | 1 230,10 € | −91,33 € | 2 150 € | No aplica | 49 736,06 € |
+### ¿Qué es la trampa del reinicio de plazo al refinanciar la hipoteca?
+Ocurre al ampliar una hipoteca con 20 años pendientes de nuevo a 30 años. En nuestro ejemplo de 180 000 € al 2,85 %, reiniciar a 30 años baja la cuota a 744,40 € mensuales, pero desploma el ahorro neto total desde 34 799 € hasta apenas 3 169 €.
 
-Al reiniciar el plazo a `30 años`, la cuota cae en `355,40 €` mensuales, pero los intereses totales suben a `102 013,69 €`, provocando una pérdida neta de `11 509,16 €`. En cambio, acortar el plazo a `15 años` eleva ligeramente el pago mensual, pero dispara el ahorro neto por encima de `49 700 €`.
+### ¿Qué gastos de subrogación asume el cliente bajo la Ley 5/2019 en España?
+En España, la Ley 5/2019 asigna al banco los aranceles notariales, registrales, gestoría e IAJD de constitución, mientras el cliente paga la tasación homologada (~350 €) y la comisión pactada por reembolso anticipado o subrogación (topada en tipo fijo y muy reducida o exenta al pasar a tipo fijo).
 
-## Perspectiva estratégica, errores frecuentes y advertencias
+### ¿Conviene pagar los gastos de cierre al contado o financiarlos dentro de la hipoteca?
+Pagarlos al contado evita abonar intereses compuestos durante décadas. Financiar 2 150 € dentro del préstamo a 20 años al 2,85 % eleva la cuota de 984,81 € a 996,58 € y añade 673,13 € de intereses extra.
 
-El fallo más habitual es evaluar solo la caída del TIN ignorando vinculaciones comerciales que encarecen la TAE real, como seguros de vida de prima única o comisiones de cuenta. Exija siempre la Ficha Europea de Información Normalizada (FEIN) o documento equivalente y recalcule el punto de equilibrio con esos costes incluidos.
+### ¿Es mejor una novación con mi banco, una subrogación de acreedor o una cancelación y apertura?
+La novación suele tener menores gastos; la subrogación traslada el préstamo a otra entidad manteniendo viva la hipoteca; y la cancelación con nueva apertura permite ampliar capital (cash-out) o reunificar deudas asumiendo gastos de cancelación registral.
 
-Igualmente crítico es olvidar su horizonte de permanencia. Si planea vender la vivienda en menos de dos años y su equilibrio tarda `24 meses`, perderá dinero. Evite también sumar los gastos de cierre al nuevo capital salvo necesidad estricta, pues pagará intereses durante décadas sobre comisiones iniciales.
+### ¿Cómo funciona una hipoteca sin gastos iniciales con tipo algo mayor?
+Aceptar un 3,225 % sin gastos frente al 2,85 % con 2 150 € de gastos ofrece equilibrio inmediato en el mes 1 y 14 731 € de ganancia patrimonial a 7 años, resultando ventajoso si prevés vender la vivienda en menos de 2 años.
 
-*Nota informativa: contenido exclusivamente divulgativo que no constituye asesoramiento financiero ni jurídico personalizado. Verifique comisiones y condiciones contractuales con su entidad o asesor independiente.*
+### ¿Cuándo conviene una refinanciación con liquidez para reunificar deudas?
+La mayoría de entidades limitan la financiación al 80 % de tasación (LTV). Consolidar 25 000 € al 14,50 % dentro de una hipoteca al 2,85 % alivia la tesorería en 637,18 €/mes, pero vincula tu vivienda como garantía; conviene amortizar capital extra para no alargar el coste.
+
+## Calculadoras Relacionadas de Hipotecas, Deudas e Inversión
+
+Explora herramientas complementarias para optimizar tu financiación inmobiliaria y presupuesto familiar:
+
+- **Hipotecas y Cuadros de Amortización:** [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas), [Calculadora de Hipoteca a 30 Años](/es/calculadoras/calculadora-de-hipoteca-a-30-anos), [Calculadora de Hipoteca a 15 Años](/es/calculadoras/calculadora-de-hipoteca-a-15-anos), [Calculadora de Amortización de Hipoteca](/es/calculadoras/calculadora-amortizacion-hipoteca), [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion), [Calculadora de Pago de Hipoteca](/es/calculadoras/calculadora-pago-hipoteca), [Calculadora HELOC](/es/calculadoras/calculadora-heloc) y [Calculadora de Hipotecas VA](/es/calculadoras/calculadora-de-hipotecas-va).
+- **Inversión Inmobiliaria y Vivienda:** [Calculadora de Bienes Raíces](/es/calculadoras/calculadora-bienes-raices), [Calculadora de Propiedad de Alquiler](/es/calculadoras/calculadora-propiedad-alquiler), [Calculadora de Cap Rate](/es/calculadoras/calculadora-de-cap-rate), [Calculadora Alquilar vs. Comprar](/es/calculadoras/calculadora-alquilar-vs-comprar) y [Calculadora de Alquiler](/es/calculadoras/calculadora-de-alquiler).
+- **Tipos de Interés, Deudas y Patrimonio:** [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos), [Calculadora de Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes), [Calculadora TAE](/es/calculadoras/calculadora-tae), [Calculadora de Pagos](/es/calculadoras/calculadora-de-pagos), [Calculadora de Consolidación de Deuda](/es/calculadoras/calculadora-de-consolidacion-de-deuda), [Calculadora de Préstamos Personales](/es/calculadoras/calculadora-prestamos-personales), [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto), [Calculadora de Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto) y [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion).

@@ -1,78 +1,101 @@
 ---
-title: "Calculateur de Rachat de Crédit Immobilier et Point Mort"
-description: "Calculez le point mort d'un rachat de crédit immobilier en mois, comparez la baisse du TAEG et évitez le piège de l'allongement de durée sur vos intérêts."
+title: "Calculateur de Rachat de Crédit Immobilier"
+description: "Simulez votre rachat de crédit immobilier : point mort de trésorerie et patrimonial, plafond légal des IRA (6 mois / 3 %), frais intégrés, comparatif 4 options et CSV."
+metaTitle: "Rachat de Crédit Immobilier 2026 — Seuil & Gain"
+metaDescription: "Simulateur de rachat de crédit immobilier 2026 : économie mensuelle, point mort patrimonial, plafond IRA (6 mois / 3 %), frais intégrés, comparatif 4 options et CSV."
 faqs:
-  - question: "Quel écart de taux justifie financièrement un rachat de crédit immobilier ?"
-    answer: "En pratique, un écart d'au moins 0,70 à 1,00 point sur le taux nominal reste nécessaire pour absorber les frais de clôture, à condition de vous trouver dans la première moitié du prêt et de conserver le bien au-delà du point mort."
-  - question: "Quels frais doivent être intégrés dans les frais de clôture du calcul ?"
-    answer: "Additionnez les indemnités de remboursement anticipé (plafonnées en France à six mois d'intérêts ou 3 % du capital restant dû), les frais de dossier de la nouvelle banque, le coût de la nouvelle garantie ainsi que d'éventuels frais de mainlevée et d'acte notarié."
-  - question: "Pourquoi le rachat de crédit est-il moins rentable en fin de prêt ?"
-    answer: "Dans un prêt amortissable, la part des intérêts dans chaque mensualité décroît avec le temps. Passé les deux tiers de la durée initiale, vous remboursez surtout du capital : baisser le taux génère alors un gain trop faible pour couvrir les frais initiaux."
-  - question: "Quelle est la différence entre baisse du taux nominal et baisse du TAEG ?"
-    answer: "Le taux nominal calcule uniquement les intérêts purs du capital, tandis que le TAEG (taux annuel effectif global) intègre l'assurance emprunteur, les frais de dossier et les frais de garantie. Un TAEG plus bas confirme que l'économie dépasse les coûts annexes."
-  - question: "Vaut-il mieux renégocier avec sa banque actuelle ou faire racheter le prêt ailleurs ?"
-    answer: "La renégociation interne évite les indemnités de remboursement anticipé et les frais de garantie ou de notaire, abaissant fortement le point mort. La concurrence offre toutefois souvent un taux inférieur : comparez le coût total net sur votre durée de détention prévue."
+  - question: "Quel écart de taux justifie un rachat de crédit immobilier en 2026 ?"
+    answer: "En pratique, un écart de 0,70 à 1,00 point suffit généralement si vous êtes dans la première moitié du prêt et détenez le bien au-delà du point mort patrimonial. Sur 240 000 € sur 18 ans, passer de 4,20 % à 3,10 % avec 6 400 € de frais atteint le seuil patrimonial en 31 mois et génère 22 586,49 € de gain net."
+  - question: "Comment fonctionne le plafond légal des indemnités de remboursement anticipé (IRA) en France ?"
+    answer: "L'article R313-25 du Code de la consommation plafonne les IRA au plus faible montant entre 6 mois d'intérêts au taux moyen du prêt et 3 % du capital restant dû. Sur 240 000 € à 4,20 %, le plafond légal est donc de 5 040 € (6 mois d'intérêts), inférieur aux 7 200 € correspondant à 3 %."
+  - question: "Quelle est la différence entre point mort de trésorerie et point mort patrimonial ?"
+    answer: "Le point mort de trésorerie divise les frais payés comptant par le gain mensuel, sans tenir compte de l'amortissement du capital. Le point mort patrimonial mesure le mois où les intérêts économisés dépassent l'ensemble des frais : sur notre exemple à 3,10 %, il tombe à 31 mois contre 48 mois en trésorerie."
+  - question: "Pourquoi le réétalement sur 30 ans est-il un piège financier ?"
+    answer: "Allonger un prêt de 18 ans restants sur 30 ans à 3,10 % fait chuter la mensualité de 560,55 €, mais les 12 années d'intérêts supplémentaires provoquent une perte nette totale de -32 899 € par rapport au maintien du contrat initial à 4,20 %."
+  - question: "Vaut-il mieux payer les frais de rachat comptant ou les intégrer au nouveau prêt ?"
+    answer: "Payer les frais comptant évite de payer des intérêts sur des frais. Intégrer 6 400 € dans un prêt à 3,10 % sur 18 ans fait grimper la mensualité de 1 451,19 € à 1 489,89 € et crée 1 958,86 € d'intérêts supplémentaires."
+  - question: "Renégociation interne ou rachat par une banque concurrente : que choisir ?"
+    answer: "Une renégociation interne (option sans frais d'IRA ni nouvelle garantie) à 3,475 % procure un point mort immédiat dès le 1er mois et un gain patrimonial à 7 ans de 10 917 €, supérieur aux 10 093 € d'un rachat externe à 3,10 % avec 6 400 € de frais si vous revendez sous 7 ans."
+  - question: "Pourquoi comparer le TAEG plutôt que le seul taux nominal ?"
+    answer: "Le TAEG intègre les frais de dossier, les frais de garantie (caution Crédit Logement ou hypothèque) et l'assurance emprunteur. Sur 240 000 € à 3,10 % nominal avec 6 400 € de frais sur 18 ans, le TAEG effectif hors assurance ressort à 3,43 %."
+  - question: "Un regroupement de crédits consommation dans le prêt immobilier est-il toujours avantageux ?"
+    answer: "Intégrer 30 000 € de crédits conso à 12,50 % dans un rachat à 3,10 % sur 18 ans allège la mensualité globale de 632,80 €, mais transforme une dette courte non garantie en dette hypothécaire longue et impose de respecter le plafond habituel de 80 % de ratio LTV."
 ---
 
-Un rachat de crédit immobilier devient rentable dès que l'économie mensuelle générée par le nouveau taux rembourse l'ensemble des frais d'entrée avant la revente du bien. Ce délai d'équilibre s'appelle le point mort : il s'obtient en divisant les frais de clôture par la réduction de mensualité obtenue à durée restante identique.
+Un rachat de crédit immobilier (ou une renégociation auprès de votre banque actuelle) consiste à solder votre prêt en cours par un nouveau financement à taux inférieur ou durée adaptée. Se fier uniquement à la baisse de mensualité expose toutefois au **piège de l'allongement de durée** : réétaler un capital déjà amorti sur 25 ou 30 ans fait fondre l'échéance mensuelle mais alourdit fortement le coût total d'intérêts.
 
-L'analyse rigoureuse d'un refinancement exige toutefois de dépasser la seule baisse de mensualité en comparant le TAEG (taux annuel effectif global) et le total des intérêts restants. Allonger la durée du prêt pour alléger l'échéance mensuelle masque souvent un surcoût global d'intérêts.
+Notre **Calculateur de Rachat de Crédit Immobilier 2026** évalue à la fois le **point mort de trésorerie** et le **point mort patrimonial réel**, applique automatiquement le plafond légal des **IRA** en France, compare le paiement comptant vs l'intégration des frais au capital et juxtapose 4 stratégies complètes. Vous pouvez vérifier votre tableau d'amortissement détaillé dans le [Calculateur d'Amortissement Hypothécaire](/fr/calculatrices/calculateur-amortissement-hypothecaire) ou comparer un scénario court sur la [Calculatrice Hypothécaire 15 Ans](/fr/calculatrices/calculatrice-hypothecaire-15-ans).
 
-## Formule mathématique, variables et cadre réglementaire
+## Formule du Point Mort Patrimonial et Plafond Légal des IRA
 
-La rentabilité immédiate d'un rachat repose sur l'équation du point mort mensuel :
+La rentabilité exacte d'un rachat à un horizon de `m` mois repose sur le **gain patrimonial net**, qui additionne la trésorerie cumulée économisée et l'avance d'amortissement du capital restant dû :
 
-`Mois d'amortissement = Frais de clôture ÷ (Ancienne mensualité − Nouvelle mensualité)`
+$$
+\text{GainPatrimonial}(m) = \bigl[\text{Sortie}_{\text{anc}}(m) - \text{Sortie}_{\text{nouv}}(m) - F_{\text{comptant}}\bigr] + \bigl[\text{CRD}_{\text{anc}}(m) - \text{CRD}_{\text{nouv}}(m)\bigr]
+$$
 
-Trois paramètres déterminent la précision du résultat :
+- **Plafond Légal des IRA (Code de la consommation, Art. R313-25) :** Les indemnités de remboursement anticipé ne peuvent excéder le plus petit montant entre **6 mois d'intérêts** sur le capital remboursé au taux moyen du prêt et **3 % du capital restant dû (CRD)**.
+- **Point Mort de Trésorerie vs Point Mort Patrimonial :** Le premier mesure le remboursement comptant des frais via la baisse d'échéance ; le second indique le mois précis où les intérêts évités surpassent l'ensemble des frais (IRA + garantie + dossier), même si les frais sont financés dans le crédit ou si vous raccourcissez la durée.
+- **TAEG Effectif :** Mesure le taux annuel global incluant frais annexes — vérifiez le taux tout compris de votre fiche FISE grâce à notre [Calculateur TAEG](/fr/calculatrices/calculateur-taeg).
 
-- **Ancienne et nouvelle mensualités** : échéances hors assurance calculées sur le même capital restant dû et la même durée résiduelle, en tenant compte de l'amortissement progressif du capital.
-- **Frais de clôture** : total des coûts de sortie et d'entrée. En France, le Code de la consommation plafonne les indemnités de remboursement anticipé (IRA) au plus bas montant entre six mois d'intérêts au taux moyen du prêt et 3 % du capital restant dû. S'y ajoutent les frais de dossier bancaire, le coût d'une nouvelle caution mutuelle ou garantie hypothécaire et d'éventuels frais notariés de mainlevée.
-- **Durée résiduelle du crédit** : plus vous êtes proche du début du tableau d'amortissement, plus la part des intérêts dans chaque mensualité est élevée et plus la baisse du taux produit un effet massif sur le coût final.
+## Exemple Chiffré 2026 : `240 000 €` à `4,20 %` vs `3,10 %`
 
-Pour mesurer le gain réel sur toute la durée du prêt, comparez le **coût net d'intérêts** :
+Prenons un prêt amortissable présentant **`240 000 €`** de capital restant dû à **`4,20 %`** sur **18 ans (`216` mois)** pour un bien estimé à **`340 000 €`** (`70,6 %` LTV). Une banque concurrente propose **`3,10 %`** sur 18 ans avec **`6 400 €`** de frais totaux (IRA négociées, nouvelle caution et dossier ; le plafond légal d'IRA seul s'élève ici à `min(5 040 € ; 7 200 €) = 5 040 €`) et un horizon de détention de **7 ans** :
 
-`Économie nette totale = Intérêts restants initiaux − Nouveaux intérêts − Frais de clôture`
+1. **Prêt Actuel :** La mensualité hors assurance est de **`1 585,39 €`**, pour **`102 443,65 €`** d'intérêts restants (vérifiable sur notre [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire)).
+2. **Rachat à Durée Identique (18 ans, frais payés comptant) :** La nouvelle mensualité recule à **`1 451,19 €`** (`+134,20 €/mois`), ramenant les intérêts totaux à **`73 457,16 €`** avec un **TAEG effectif de `3,43 %`**.
+3. **Seuil d'Amortissement et Horizon 7 Ans :** Le **point mort de trésorerie** survient au **48e mois**, mais le **point mort patrimonial** est atteint dès le **31e mois** grâce à l'amortissement accéléré du capital. À 7 ans, vous gagnez **`4 872,52 €`** de trésorerie nette plus **`5 220,35 €`** de capital amorti en plus — soit **`10 092,87 €`** de gain patrimonial — et **`22 586,49 €`** sur la durée totale.
+4. **Impact des Frais Intégrés au Prêt :** Financer les **`6 400 €`** dans le nouveau capital (`246 400 €`) porte la mensualité à **`1 489,89 €`** et génère **`1 958,86 €`** d'intérêts supplémentaires, réduisant le gain net total à **`20 627,63 €`**.
 
-Le TAEG du nouveau contrat, assurance emprunteur incluse, doit impérativement rester inférieur au TAEG initial pour valider l'opération. Un taux nominal séduisant accompagné de frais annexes élevés peut en effet produire un TAEG supérieur au contrat d'origine et annuler l'avantage financier espéré.
+## Comparatif de 4 Stratégies de Rachat (`240 000 €` Base)
 
-## Exemple chiffré étape par étape
+Le tableau suivant compare quatre offres face au maintien du prêt initial (`4,20 %`, 18 ans, `1 585,39 €/mois`) :
 
-Supposons un crédit immobilier présentant un capital restant dû de `240 000 €` à `4,20 %` sur `18 ans` (`216 mois`). Vous étudiez un rachat concurrentiel à `3,10 %` sur la même durée restante de `18 ans`.
+| Stratégie | Taux / Durée | Mensualité | Écart Mensuel | Seuil Tréso. | Seuil Patrim. | Gain à 7 Ans | Gain Net Total |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Durée Résiduelle Identique** | `3,100 %` / 18 ans | `1 451,19 €` | `+134,20 €` | 48 mois | 31 mois | `+10 093 €` | `+22 586 €` |
+| **Réétalement 30 Ans (Piège)** | `3,100 %` / 30 ans | `1 024,84 €` | `+560,55 €` | 12 mois | 34 mois | `+5 967 €` | **`-32 899 €`** |
+| **Durée Raccourcie 15 Ans** | `2,600 %` / 15 ans | `1 611,62 €` | `-26,23 €` | 188 mois | **21 mois** | **`+19 206 €`** | **`+45 953 €`** |
+| **Renégociation Sans Frais** | `3,475 %` / 18 ans | `1 496,16 €` | `+89,23 €` | **1 mois** | **1 mois** | `+10 917 €` | `+19 273 €` |
 
-1. **Ancienne mensualité et intérêts** : à `4,20 %` sur `216 mois`, la mensualité hors assurance s'établit à `1 585,39 €`, pour un total de `342 443,65 €` dont `102 443,65 €` d'intérêts.
-2. **Nouvelle mensualité** : à `3,10 %` sur `216 mois`, l'échéance recule à `1 451,19 €`, soit `73 457,16 €` d'intérêts totaux.
-3. **Gain mensuel brut** : `1 585,39 € − 1 451,19 € = 134,20 €` par mois.
-4. **Frais de clôture** : avec `3 800 €` d'IRA négociées, `1 800 €` de garantie et actes notariés et `800 €` de dossier, le total atteint `6 400 €`.
-5. **Point mort** : `6 400 € ÷ 134,20 € = 47,69 mois`, soit environ `48 mois` (`4 ans`).
-6. **Économie nette totale** : `102 443,65 € − 73 457,16 € − 6 400 € = 22 586,49 €`.
+Résultat remarquable : pour une revente prévue dans **7 ans**, une **renégociation interne sans frais à `3,475 %`** bat même un rachat externe à `3,10 %` grevé de `6 400 €` de frais (`+10 917 €` contre `+10 093 €`), tandis qu'un **réétalement sur 30 ans** détruit **`32 899 €`** de patrimoine malgré une baisse apparente de `560,55 €` par mois !
 
-En revanche, réinitialiser la durée sur `20 ans` (`240 mois`) à `3,10 %` abaisse la mensualité à `1 343,08 €` (`242,31 €` d'écart apparent), mais porte les intérêts à `82 339,33 €`, soit `8 882,17 €` de surcoût par rapport au maintien sur `18 ans`.
+## Regroupement de Crédits, Assurance Emprunteur et Précautions
 
-## Tableau comparatif des scénarios de refinancement
+- **Regroupement de Crédits Conso et Quotité de 80 % :** Sur un bien de **`340 000 €`**, racheter **`30 000 €`** de crédits consommation à `12,50 %` (`680 €/mois`) porte le prêt à **`270 000 €`** (`79,4 %` LTV) et abaisse la charge mensuelle totale de **`2 265,39 €`** à **`1 632,59 €`** (`+632,80 €/mois`). Comparez toujours cette opération avec notre [Calculateur de Consolidation de Dettes](/fr/calculatrices/calculateur-de-consolidation-de-dettes) et le [Calculateur de Prêt Personnel](/fr/calculatrices/calculateur-pret-personnel).
+- **Pensez à la Loi Lemoine :** En France, vous pouvez résilier et substituer votre assurance emprunteur à tout moment sans attendre un rachat bancaire complet.
+- **Avertissement :** Ces simulations constituent des estimations pédagogiques basées sur l'amortissement constant et ne remplacent pas une offre de prêt réglementée (FISE) ni un conseil fiscal ou notarial.
 
-Ce tableau compare cinq taux sur `18 ans` face au piège d'un allongement sur `20 ans` (capital `240 000 €`, frais `6 400 €`, base `1 585,39 €/mois` à `4,20 %`).
+## Foire Aux Questions
 
-| Scénario | Mensualité (€) | Gain mensuel (€) | Point mort | Intérêts totaux (€) | Gain net total (€) |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| `3,50 %` / `18 ans` | `1 499,19` | `86,20` | `74,2 mois` | `83 825,65` | `12 219,17` |
-| `3,30 %` / `18 ans` | `1 475,07` | `110,31` | `58,0 mois` | `78 015,12` | `17 427,75` |
-| `3,10 %` / `18 ans` | `1 451,19` | `134,20` | `47,7 mois` | `73 457,16` | `22 586,49` |
-| `2,90 %` / `18 ans` | `1 427,54` | `157,85` | `40,5 mois` | `68 349,60` | `27 695,16` |
-| `2,70 %` / `18 ans` | `1 404,12` | `181,27` | `35,3 mois` | `63 290,08` | `32 753,57` |
-| `3,10 %` / `20 ans` (piège) | `1 343,08` | `242,31` | `26,4 mois` | `82 339,33` | `13 704,32` |
+### Quel écart de taux justifie un rachat de crédit immobilier en 2026 ?
+En pratique, un écart de 0,70 à 1,00 point suffit généralement si vous êtes dans la première moitié du prêt et détenez le bien au-delà du point mort patrimonial. Sur 240 000 € sur 18 ans, passer de 4,20 % à 3,10 % avec 6 400 € de frais atteint le seuil patrimonial en 31 mois et génère 22 586,49 € de gain net.
 
-Le rééchelonnement sur `20 ans` affiche un point mort flatteur (`26,4 mois`), mais détruit `8 882,17 €` d'économie nette face au même taux conservé sur `18 ans`. C'est pourquoi vous devez toujours neutraliser l'effet durée lorsque vous comparez plusieurs propositions bancaires concurrentes avant de vous engager.
+### Comment fonctionne le plafond légal des indemnités de remboursement anticipé (IRA) en France ?
+L'article R313-25 du Code de la consommation plafonne les IRA au plus faible montant entre 6 mois d'intérêts au taux moyen du prêt et 3 % du capital restant dû. Sur 240 000 € à 4,20 %, le plafond légal est donc de 5 040 € (6 mois d'intérêts), inférieur aux 7 200 € correspondant à 3 %.
 
-## Conseils stratégiques, erreurs fréquentes et avertissements
+### Quelle est la différence entre point mort de trésorerie et point mort patrimonial ?
+Le point mort de trésorerie divise les frais payés comptant par le gain mensuel, sans tenir compte de l'amortissement du capital. Le point mort patrimonial mesure le mois où les intérêts économisés dépassent l'ensemble des frais : sur notre exemple à 3,10 %, il tombe à 31 mois contre 48 mois en trésorerie.
 
-L'erreur la plus coûteuse consiste à comparer deux mensualités sans aligner la durée restante. Repartir sur `20` ou `25 ans` étale le remboursement du capital et recrée de la charge d'intérêts. À l'inverse, conserver une échéance proche de l'actuelle pour réduire la durée maximise l'économie finale.
+### Pourquoi le réétalement sur 30 ans est-il un piège financier ?
+Allonger un prêt de 18 ans restants sur 30 ans à 3,10 % fait chuter la mensualité de 560,55 €, mais les 12 années d'intérêts supplémentaires provoquent une perte nette totale de -32 899 € par rapport au maintien du contrat initial à 4,20 %.
 
-Avant de signer une offre de rachat, vérifiez quatre points clés :
+### Vaut-il mieux payer les frais de rachat comptant ou les intégrer au nouveau prêt ?
+Payer les frais comptant évite de payer des intérêts sur des frais. Intégrer 6 400 € dans un prêt à 3,10 % sur 18 ans fait grimper la mensualité de 1 451,19 € à 1 489,89 € et crée 1 958,86 € d'intérêts supplémentaires.
 
-- **Horizon de détention** : revendre ou rembourser par anticipation avant le `48e mois` transforme les frais non amortis en perte nette pour votre patrimoine.
-- **Délégation d'assurance** : grâce à la loi Lemoine, vous pouvez changer d'assurance emprunteur sans frais à tout moment ; ne confondez jamais gain d'assurance et baisse du taux bancaire.
-- **Renégociation interne** : un avenant dans votre banque évite les IRA et les frais de garantie ; même un taux supérieur de `0,15` point peut rester plus rentable au bilan global.
-- **Financement des frais** : intégrer les `6 400 €` de frais dans le nouveau capital emprunté génère des intérêts supplémentaires sur toute la durée résiduelle du contrat.
+### Renégociation interne ou rachat par une banque concurrente : que choisir ?
+Une renégociation interne (option sans frais d'IRA ni nouvelle garantie) à 3,475 % procure un point mort immédiat dès le 1er mois et un gain patrimonial à 7 ans de 10 917 €, supérieur aux 10 093 € d'un rachat externe à 3,10 % avec 6 400 € de frais si vous revendez sous 7 ans.
 
-Ces calculs sont fournis à titre indicatif hors fiscalité foncière et variations d'assurance emprunteur. Ils constituent un repère pédagogique fiable pour préparer votre dossier bancaire et ne remplacent pas le conseil personnalisé d'un courtier agréé ou d'un conseiller patrimonial.
+### Pourquoi comparer le TAEG plutôt que le seul taux nominal ?
+Le TAEG intègre les frais de dossier, les frais de garantie (caution Crédit Logement ou hypothèque) et l'assurance emprunteur. Sur 240 000 € à 3,10 % nominal avec 6 400 € de frais sur 18 ans, le TAEG effectif hors assurance ressort à 3,43 %.
+
+### Un regroupement de crédits consommation dans le prêt immobilier est-il toujours avantageux ?
+Intégrer 30 000 € de crédits conso à 12,50 % dans un rachat à 3,10 % sur 18 ans allège la mensualité globale de 632,80 €, mais transforme une dette courte non garantie en dette hypothécaire longue et impose de respecter le plafond habituel de 80 % de ratio LTV.
+
+## Calculateurs Immobiliers, Crédits et Patrimoine Associés
+
+Approfondissez votre plan de financement immobilier et budgétaire grâce à nos outils spécialisés :
+
+- **Prêts Immobiliers et Amortissement :** [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire), [Calculatrice Hypothécaire 30 Ans](/fr/calculatrices/calculatrice-hypothecaire-30-ans), [Calculatrice Hypothécaire 15 Ans](/fr/calculatrices/calculatrice-hypothecaire-15-ans), [Calculateur d'Amortissement Hypothécaire](/fr/calculatrices/calculateur-amortissement-hypothecaire), [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement), [Calculateur de Remboursement Hypothécaire](/fr/calculatrices/calculateur-remboursement-hypothecaire), [Calculateur HELOC](/fr/calculatrices/calculateur-heloc) et [Calculateur de Prêt Hypothécaire VA](/fr/calculatrices/calculateur-de-pret-hypothecaire-va).
+- **Investissement Immobilier et Logement :** [Calculatrice Immobilier](/fr/calculatrices/calculatrice-immobilier), [Calculateur de Propriété Locative](/fr/calculatrices/calculateur-propriete-locative), [Calculateur de Taux de Capitalisation](/fr/calculatrices/calculateur-de-taux-de-capitalisation), [Calculateur Louer vs Acheter](/fr/calculatrices/calculateur-louer-vs-acheter) et [Calculateur de Loyer](/fr/calculatrices/calculateur-de-loyer).
+- **Taux, Crédits et Budget :** [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret), [Calculatrice de Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet), [Calculateur TAEG](/fr/calculatrices/calculateur-taeg), [Calculatrice de Paiement](/fr/calculatrices/calculatrice-de-paiement), [Calculateur de Consolidation de Dettes](/fr/calculatrices/calculateur-de-consolidation-de-dettes), [Calculateur de Prêt Personnel](/fr/calculatrices/calculateur-pret-personnel), [Calculateur de Budget](/fr/calculatrices/calculateur-budget), [Calculateur de Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net) et [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation).

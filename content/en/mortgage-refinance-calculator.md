@@ -1,67 +1,105 @@
 ---
 title: "Mortgage Refinance Calculator"
-description: "Calculate your mortgage refinance break-even point, monthly payment savings, and lifetime interest impact. Compare APR drops, closing costs, and term resets."
+description: "Calculate mortgage refinance monthly savings, Cash-Flow vs. True Net-Worth Break-Even, rolled-in closing fees, PMI removal, and 4-way term comparisons."
+metaTitle: "Mortgage Refinance Calculator 2026 — Break-Even"
+metaDescription: "2026 Mortgage Refinance Calculator: compare old vs. new APR, Cash-Flow & True Net-Worth break-even, rolled-in fees, PMI elimination, term-reset trap & CSV."
 faqs:
-  - question: "How much does an interest rate need to drop for a mortgage refinance to make sense?"
-    answer: "Modern refinancing depends on your break-even horizon rather than an arbitrary 1% rule. On a $350,000 balance, even a 0.75% APR drop can pay back $5,000 in closing costs within 30 months, whereas a 1.50% drop on a $120,000 loan may take far longer if fixed title and origination fees stay high."
-  - question: "What is the term reset trap in mortgage refinancing?"
-    answer: "The term reset trap occurs when you replace a seasoned loan—such as a 30-year mortgage with 22 or 25 years left—with a brand-new 30-year loan. Your monthly payment falls sharply, creating the illusion of savings, while extra years of front-loaded interest can wipe out the rate reduction entirely."
-  - question: "What closing costs and notary fees should I include in the break-even formula?"
-    answer: "Include only true transaction fees: lender origination and underwriting charges, discount points, appraisal, credit report, title search, lender title insurance, and government recording or European notary fees. Exclude prepaid property taxes, homeowners insurance escrow deposits, and daily per-diem interest, which you owe regardless of refinancing."
-  - question: "Is a no-closing-cost refinance actually free?"
-    answer: "No. Lenders fund no-closing-cost refinances either by rolling fees into a higher loan principal or by charging a higher note rate (typically 0.25% to 0.50% above par) to generate a lender credit. It lowers upfront cash and eliminates break-even risk if you move soon, but costs more over the long run."
-  - question: "How do CFPB disclosures protect borrowers during a refinance?"
-    answer: "Under the CFPB TILA-RESPA Integrated Disclosure (TRID) rules, lenders must deliver a standardized Loan Estimate within three business days of application and a Closing Disclosure at least three business days before signing. Comparing Total Interest Percentage (TIP), APR, and Section A origination charges side by side prevents hidden fee inflation."
+  - question: "How much does an interest rate need to drop for a refinance to make sense in 2026?"
+    answer: "Rather than relying on an outdated 1% rule, measure your True Net-Worth Break-Even against your planned holding horizon. On a `$350,000` balance, dropping from 7.00% to 5.75% with `$7,500` in closing costs recovers all fees in 21 months on a net-worth basis (28 months on cash flow) and saves `$74,056.43` over 25 years."
+  - question: "What is the difference between Cash-Flow Break-Even and True Net-Worth Break-Even?"
+    answer: "Cash-Flow Break-Even divides upfront closing costs by monthly payment savings, ignoring how quickly each loan pays down principal. True Net-Worth Break-Even tracks cumulative interest and PMI saved minus total fees—showing that a 15-year refinance with a higher payment can break even on wealth in just 15 months."
+  - question: "What is the term-reset trap when refinancing a mortgage?"
+    answer: "The term-reset trap happens when you replace a seasoned loan (such as 25 years remaining) with a fresh 30-year mortgage. On `$350,000` dropping from 7.00% to 5.75%, resetting to 30 years cuts the payment by `$431.22` per month yet produces a `-$684` net lifetime loss compared to never refinancing."
+  - question: "Should I pay refinance closing costs upfront or roll them into the new loan?"
+    answer: "Paying closing costs upfront avoids paying compound interest on transaction fees. Rolling `$7,500` into a `$350,000` refinance at 5.75% over 25 years raises your monthly payment from `$2,201.87` to `$2,249.06` and adds `$6,654.89` in extra lifetime interest."
+  - question: "How much faster do I break even if refinancing removes PMI or FHA MIP?"
+    answer: "Eliminating `$180` per month in private mortgage insurance when home equity reaches 20% (LTV at or below 80%) lifts monthly savings on our `$350,000` benchmark from `$271.85` to `$451.85`, cutting Cash-Flow Break-Even from 28 months to 17 months and True Net-Worth Break-Even to 14 months."
+  - question: "Is a no-closing-cost refinance actually better if I plan to move soon?"
+    answer: "Yes for short horizons. Taking a lender credit at 6.125% instead of paying `$7,500` at 5.75% yields immediate month-1 break-even and `$21,252` in 7-year net-worth gain. If you sell or refinance again within 2 to 3 years, zero upfront fees beat a lower par rate."
+  - question: "Which closing costs belong in the refinance break-even calculation?"
+    answer: "Include non-recurring transaction costs from CFPB Loan Estimate Sections A, B, and C: origination charges, discount points, appraisal, credit report, lender title insurance, and recording fees. Exclude prepaid property taxes, homeowners insurance escrow deposits, and per-diem interest."
+  - question: "When does a cash-out refinance for debt consolidation backfire?"
+    answer: "Most conventional lenders cap cash-out refinances at 80% Loan-to-Value (LTV). Even when consolidating 21.99% credit cards lowers combined monthly payments by `$1,001.67`, stretching short-term consumer debt over 25 or 30 years secures unsecured debt with your home and can increase total interest unless you prepay principal."
 ---
 
-Refinancing a mortgage replaces your existing home loan with a new note carrying a different interest rate, amortization schedule, or principal balance. The single most reliable decision metric is your **break-even point**: the exact number of months it takes for your monthly principal-and-interest savings to recover the upfront closing costs required to originate the new loan.
+Refinancing replaces your current home loan with a new mortgage carrying a lower interest rate, shorter payoff clock, eliminated mortgage insurance, or tapped home equity. Evaluating an offer strictly by monthly payment reduction is a costly mistake: extending your amortization schedule back to 30 years can create a **term-reset trap** that lowers monthly cash outflow while destroying tens of thousands of dollars in lifetime wealth.
 
-If you plan to keep the property and hold the new mortgage past the break-even month without resetting your payoff clock unnecessarily, refinancing generates net positive wealth. If you expect to sell, pay off the home, or refinance again before crossing that threshold—or if extending back to a fresh 30-year term adds more interest than the lower APR saves—refinancing destroys value despite lower monthly payments.
+Our **2026 Mortgage Refinance Calculator** pairs standard monthly amortization with **True Net-Worth Break-Even** analysis, upfront vs. rolled-in fee modeling, PMI elimination, 4-way strategy comparison, and cash-out LTV verification. Whether you are testing a rate drop after a [30-Year Mortgage Calculator](/calculators/30-year-mortgage-calculator) purchase or accelerating into a [15-Year Mortgage Calculator](/calculators/15-year-mortgage-calculator) schedule, every output reflects exact CFPB Regulation Z amortization math.
 
-## Break-Even Formula and CFPB Disclosure Methodology
+## Refinance Break-Even & Net-Worth Methodology
 
-A rigorous refinance evaluation pairs monthly cash-flow math with full-term amortization under **CFPB Truth in Lending Act (TILA)** and **TRID** standards:
+Two distinct thresholds govern every refinance decision under **CFPB TILA-RESPA Integrated Disclosure (TRID)** rules:
 
-```
-Break-Even Months = Refinance Closing Costs ÷ (Old Monthly P&I − New Monthly P&I)
-Monthly P&I = P × [ r(1 + r)^n ] ÷ [ (1 + r)^n − 1 ]
-Net Lifetime Savings = (Old Remaining P&I Total − New Total P&I) − Closing Costs
-```
+$$
+\text{NetWorthGain}(m) = \bigl[\text{Outlay}_{\text{old}}(m) - \text{Outlay}_{\text{new}}(m) - C_{\text{upfront}}\bigr] + \bigl[B_{\text{old}}(m) - B_{\text{new}}(m)\bigr]
+$$
 
-- **Refinance Closing Costs:** Total non-recurring transaction expenses shown on your CFPB **Loan Estimate** (Boxes A, B, and C: origination fees, discount points, appraisal, title insurance, and recording fees—or statutory notary and land-registry fees in civil-law markets like Germany, France, and Spain). Typical US refinance closing costs run **2% to 5%** of loan principal.
-- **Old vs. New Monthly P&I:** Contractual principal and interest only. Exclude property taxes and homeowners insurance escrows because tax assessments and insurance premiums do not change when you switch lenders.
-- **APR vs. Note Rate:** Under CFPB Regulation Z, the **Annual Percentage Rate (APR)** amortizes lender fees, origination charges, and discount points into the effective borrowing cost, making it far more accurate than the headline note rate when comparing competing lender quotes.
-- **Prepaid Items Exclusion:** Daily prepaid interest and initial escrow reserves are cash-flow timing transfers rather than transaction costs, because your existing servicer refunds your old escrow balance within 20 to 30 days of payoff.
+Where:
+- **Cash-Flow Break-Even** is the first month `m` where cumulative payment savings recover upfront cash outlay `C_upfront`. When fees are rolled into principal (`C_upfront = 0`), cash-flow break-even occurs immediately if the new payment is lower—masking the higher starting debt!
+- **True Net-Worth Break-Even** is the first month `m` where `NetWorthGain(m) >= 0`, meaning cumulative interest and PMI avoided exceed **total closing fees** (whether paid upfront or rolled into the loan) plus any difference in remaining loan balances `B_old(m) - B_new(m)`.
+- **Effective Refinance APR** amortizes origination charges, third-party fees, and discount points across the loan life using the same internal-rate-of-return standard required on your official Loan Estimate and [APR Calculator](/calculators/apr-calculator).
+- **Prepaid Items Exclusion:** Initial tax and insurance escrow funding and daily prepaid interest are timing transfers refunded by your old servicer within 20 to 30 days, not transaction costs.
 
-## Step-by-Step Worked Example: $350,000 Balance at 7.00% vs. 5.75%
+## Worked 2026 Example: `$350,000` Balance at 7.00% vs. 5.75%
 
-Consider a homeowner carrying a **$350,000** remaining principal balance at a **7.00%** fixed note rate with **25 years (300 months)** left on their current mortgage. A lender quotes **5.75%** with **$7,500** in total closing costs (about **2.14%** of principal). Compare keeping the **25-year** remaining timeline against resetting to a new **30-year (360-month)** loan.
+Suppose you carry a **`$350,000`** remaining balance at **7.00%** fixed with **25 years (300 months)** left, valued at **`$480,000`** (`72.9%` LTV). A lender quotes **5.75%** with **`$7,500`** in non-recurring closing costs (`2.14%` of principal) and a planned **7-year (84-month)** holding horizon:
 
-1. **Calculate Current Monthly P&I (`7.00%`, `300` months):** Using monthly rate `r = 0.07 ÷ 12 = 0.00583333`, the current monthly payment is **$2,473.73**. Over the remaining 300 months, total payments equal `$742,119.00`, meaning **$392,119.00** in remaining interest.
-2. **Calculate Matched-Term Refinance P&I (`5.75%`, `300` months):** Using `r = 0.0575 ÷ 12 = 0.00479167`, a matched 25-year refinance lowers the monthly payment to **$2,201.87**.
-3. **Compute Break-Even Horizon:** Monthly savings equal `$2,473.73 − $2,201.87 = $271.86`. Dividing `$7,500 ÷ $271.86` yields **27.6 months** (roughly 2 years and 4 months).
-4. **Verify Lifetime Interest Savings:** Over 300 months at `5.75%`, total payments drop to `$660,561.00`, or **$310,561.00** in total interest. Subtracting the `$7,500` closing costs leaves **$74,058.00** in net lifetime savings.
-5. **Test the Term Reset Trap (`5.75%`, `360` months):** Extending back to 30 years cuts the payment further to **$2,042.50** (`$431.23/month` lower, 17.4-month cash-flow break-even). However, 360 payments total `$735,300.00`—generating **$385,300.00** in interest. Adding the `$7,500` closing costs brings total cost to `$742,800.00`, resulting in a **$681.00 net loss** compared to never refinancing at all.
+1. **Current Mortgage Baseline:** Monthly P&I is **`$2,473.73`**, leaving **`$392,118.16`** in remaining interest over 300 months (verify the full schedule in our [Mortgage Amortization Calculator](/calculators/mortgage-amortization-calculator)).
+2. **Matched 25-Year Refinance (Fees Paid Upfront):** At **5.75%** over 300 months, monthly P&I falls to **`$2,201.87`**, saving **`$271.85`** per month with a **5.98%** Effective APR and **`$310,561.72`** in total interest.
+3. **Break-Even & 7-Year Horizon Wealth:** **Cash-Flow Break-Even** arrives in **Month 28**, whereas **True Net-Worth Break-Even** occurs earlier in **Month 21** because lower interest lets more of each payment reduce principal. By Year 7, you capture **`$15,335.80`** in net cash flow plus **`$7,454.74`** in extra home equity—a **`$22,790.54`** True Net-Worth Gain—and **`$74,056.43`** in net lifetime savings.
+4. **Impact of Rolling Closing Costs Into Principal:** Financing the **`$7,500`** fee into a **`$357,500`** loan lifts the payment to **`$2,249.06`** and adds **`$6,654.89`** in compound lifetime interest, trimming net lifetime savings to **`$67,401.54`**.
+5. **Adding PMI Removal (`$180`/mo Dropped):** If your existing loan still carries **`$180`** per month in PMI or FHA MIP and refinancing eliminates it at `72.9%` LTV, monthly savings surge to **`$451.85`**, cutting Cash-Flow Break-Even to **17 months**, True Net-Worth Break-Even to **14 months**, and boosting lifetime savings to **`$128,056`**.
 
-## Refinance Scenario Benchmarks on a $350,000 Balance
+## 4-Way Refinance Structure Benchmarks (`$350,000` Baseline)
 
-The table below benchmarks five realistic refinance structures against the same **$350,000** baseline loan (`7.00%`, 25 years remaining, `$2,473.73/month`, `$392,119` remaining interest), assuming **$7,500** in standard closing costs unless noted:
+The table below compares four real-world refinance options against keeping the `7.00%` 25-year loan (`$2,473.73`/mo, `$392,118` remaining interest), assuming **`$7,500`** closing costs unless noted:
 
-| Refinance Scenario | New Rate | New Term | New Monthly P&I | Monthly Savings | Break-Even Months | Lifetime Net Savings (After Fees) |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Matched 25-Yr (-0.75%)** | 6.25% | 25 yrs | $2,308.84 | $164.89 | 45.5 mo | $41,967 |
-| **Matched 25-Yr (-1.25%)** | 5.75% | 25 yrs | $2,201.87 | $271.86 | 27.6 mo | $74,058 |
-| **Term Reset 30-Yr (-1.25%)** | 5.75% | 30 yrs | $2,042.50 | $431.23 | 17.4 mo* | -$681 |
-| **Accelerated 20-Yr (-1.50%)** | 5.50% | 20 yrs | $2,407.61 | $66.12 | 113.4 mo* | $156,793 |
-| **Zero-Cost 25-Yr (-0.875%)** | 6.125% | 25 yrs | $2,281.79 | $191.94 | Immediate | $57,582 |
-| **Deep Drop 15-Yr (-1.75%)** | 5.25% | 15 yrs | $2,813.57 | -$339.84 | N/A | $228,176 |
+| Refinance Strategy | New Rate / Term | Monthly P&I | Monthly Diff | Cash-Flow B/E | Net-Worth B/E | 7-Yr Net-Worth Gain | Lifetime Net Savings |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Matched Remaining Term** | 5.750% / 25 yrs | `$2,201.87` | `+$271.85` | 28 mo | 21 mo | `+$22,791` | `+$74,056` |
+| **Reset to 30-Year (Trap)** | 5.750% / 30 yrs | `$2,042.50` | `+$431.22` | 18 mo | 22 mo | `+$19,743` | **`-$684`** |
+| **Accelerated 15-Year** | 5.250% / 15 yrs | `$2,813.57` | `-$339.84` | 208 mo | **15 mo** | **`+$47,124`** | **`+$228,175`** |
+| **No-Closing-Cost (`$0` Fees)** | 6.125% / 25 yrs | `$2,281.87` | `+$191.85` | **1 mo** | **1 mo** | `+$21,252` | `+$57,556` |
 
-*Cash-flow break-even ignores extra amortization years; accelerated 15- and 20-year loans build equity immediately despite higher or modestly lower monthly payments.*
+Notice how **Accelerated 15-Year** breaks even on net worth in just **15 months** even though the monthly payment rises by `$339.84`, whereas **Reset to 30-Year** shows an attractive 18-month cash-flow break-even while costing **`$74,740`** more in lifetime interest than matching your remaining 25-year term!
 
-## Strategic Insights, Common Mistakes, and Regulatory Caveats
+## Cash-Out Refinance, LTV Caps & Strategic Rules
 
-- **Avoid the Term Reset Trap:** Whenever you refinance into a 30-year note for cash-flow flexibility, set an automatic extra principal payment equal to the monthly savings (or match your remaining months directly via a custom-term lender) so you capture the lower APR without stretching debt into retirement.
-- **Never Roll Closing Costs Blindly Into Principal:** Financing `$7,500` of fees into a `$357,500` loan means you pay compound interest on your closing costs for decades. At `5.75%` over 25 years, that `$7,500` fee balance generates an extra **$6,655** in interest charges.
-- **Evaluate PMI Elimination and LTV Thresholds:** If home appreciation or principal paydown has pushed your loan-to-value (LTV) ratio to **80% or below**, refinancing out of an FHA loan (which often carries permanent Mortgage Insurance Premiums) or a high-LTV conventional loan can add `$150–$300` in monthly insurance savings to your break-even calculation.
-- **Watch Prepayment Penalties and European Notary Costs:** Standard U.S. Fannie Mae, Freddie Mac, and FHA mortgages carry zero prepayment penalties, whereas European fixed-rate mortgages may impose statutory early-repayment fees (*Vorfälligkeitsentschädigung* in Germany or *indemnités de remboursement anticipé* capped at 6 months' interest / 3% principal in France) plus notary deed registration fees.
-- **Tax and Financial Disclaimer:** Mortgage interest deductibility varies by jurisdiction and filing status (for example, the U.S. `$750,000` acquisition-debt cap under IRC Section 163(h) when itemizing above the 2026 standard deduction). Planning a British remortgage at the end of a 2-year or 5-year fixed deal? Use our [UK Mortgage Calculator](/en/tools/mortgage-calculator-uk) to model your remaining balance, projected LTV band, and Standard Variable Rate (SVR) payment shock. Figures shown are educational estimates and do not constitute mortgage underwriting, legal, or tax advice.
+- **Respect the 80% Cash-Out LTV Ceiling:** On a **`$480,000`** home with a **`$350,000`** mortgage (`72.9%` LTV), borrowing **`$35,000`** to pay off `21.99%` credit cards (`$950`/mo) pushes the new loan to **`$385,000`** (`80.2%` LTV), slightly above conventional Fannie Mae / Freddie Mac 80% cash-out limits. Even though combined monthly cash outflow drops by **`$1,001.67`** (`$3,423.73` down to `$2,422.06`), compare a cash-out refinance against keeping your first mortgage intact and using a [HELOC Calculator](/calculators/heloc-calculator) or [Debt Consolidation Calculator](/calculators/debt-consolidation-calculator).
+- **Avoid the Term-Reset Illusion:** If you select a 30-year note for budget flexibility, automate an extra monthly principal payment equal to the payment drop—test the exact payoff shortcut in our [Mortgage Payoff Calculator](/calculators/mortgage-payoff-calculator).
+- **Check VA IRRRL & Streamline Options:** Eligible service members can refinance with reduced funding fees and no appraisal via a VA Interest Rate Reduction Refinance Loan—model veteran benefits with our [VA Mortgage Calculator](/calculators/va-mortgage-calculator).
+- **Tax & Disclaimer Notice:** Under IRC Section 163(h), mortgage interest deductibility applies to acquisition indebtedness up to **`$750,000`** (`$375,000` married filing separately) when itemizing above the standard deduction; cash-out proceeds not used to buy, build, or substantially improve the home are generally not deductible. Figures are educational estimates and not underwriting or tax advice.
+
+## Frequently Asked Questions
+
+### How much does an interest rate need to drop for a refinance to make sense in 2026?
+Rather than relying on an outdated 1% rule, measure your True Net-Worth Break-Even against your planned holding horizon. On a `$350,000` balance, dropping from 7.00% to 5.75% with `$7,500` in closing costs recovers all fees in 21 months on a net-worth basis (28 months on cash flow) and saves `$74,056.43` over 25 years.
+
+### What is the difference between Cash-Flow Break-Even and True Net-Worth Break-Even?
+Cash-Flow Break-Even divides upfront closing costs by monthly payment savings, ignoring how quickly each loan pays down principal. True Net-Worth Break-Even tracks cumulative interest and PMI saved minus total fees—showing that a 15-year refinance with a higher payment can break even on wealth in just 15 months.
+
+### What is the term-reset trap when refinancing a mortgage?
+The term-reset trap happens when you replace a seasoned loan (such as 25 years remaining) with a fresh 30-year mortgage. On `$350,000` dropping from 7.00% to 5.75%, resetting to 30 years cuts the payment by `$431.22` per month yet produces a `-$684` net lifetime loss compared to never refinancing.
+
+### Should I pay refinance closing costs upfront or roll them into the new loan?
+Paying closing costs upfront avoids paying compound interest on transaction fees. Rolling `$7,500` into a `$350,000` refinance at 5.75% over 25 years raises your monthly payment from `$2,201.87` to `$2,249.06` and adds `$6,654.89` in extra lifetime interest.
+
+### How much faster do I break even if refinancing removes PMI or FHA MIP?
+Eliminating `$180` per month in private mortgage insurance when home equity reaches 20% (LTV at or below 80%) lifts monthly savings on our `$350,000` benchmark from `$271.85` to `$451.85`, cutting Cash-Flow Break-Even from 28 months to 17 months and True Net-Worth Break-Even to 14 months.
+
+### Is a no-closing-cost refinance actually better if I plan to move soon?
+Yes for short horizons. Taking a lender credit at 6.125% instead of paying `$7,500` at 5.75% yields immediate month-1 break-even and `$21,252` in 7-year net-worth gain. If you sell or refinance again within 2 to 3 years, zero upfront fees beat a lower par rate.
+
+### Which closing costs belong in the refinance break-even calculation?
+Include non-recurring transaction costs from CFPB Loan Estimate Sections A, B, and C: origination charges, discount points, appraisal, credit report, lender title insurance, and recording fees. Exclude prepaid property taxes, homeowners insurance escrow deposits, and per-diem interest.
+
+### When does a cash-out refinance for debt consolidation backfire?
+Most conventional lenders cap cash-out refinances at 80% Loan-to-Value (LTV). Even when consolidating 21.99% credit cards lowers combined monthly payments by `$1,001.67`, stretching short-term consumer debt over 25 or 30 years secures unsecured debt with your home and can increase total interest unless you prepay principal.
+
+## Related Mortgage, Debt & Real Estate Calculators
+
+Plan every dimension of your housing equity, borrowing costs, and household cash flow with our verified calculators:
+
+- **Home Loans & Schedules:** [Mortgage Calculator](/calculators/mortgage-calculator), [30-Year Mortgage Calculator](/calculators/30-year-mortgage-calculator), [15-Year Mortgage Calculator](/calculators/15-year-mortgage-calculator), [Mortgage Amortization Calculator](/calculators/mortgage-amortization-calculator), [Amortization Calculator](/calculators/amortization-calculator), [Mortgage Payoff Calculator](/calculators/mortgage-payoff-calculator), [HELOC Calculator](/calculators/heloc-calculator), and [VA Mortgage Calculator](/calculators/va-mortgage-calculator).
+- **Property Valuation & Housing Decisions:** [Real Estate Calculator](/calculators/real-estate-calculator), [Rental Property Calculator](/calculators/rental-property-calculator), [Cap Rate Calculator](/calculators/cap-rate-calculator), [Rent vs. Buy Calculator](/calculators/rent-vs-buy-calculator), and [Rent Calculator](/calculators/rent-calculator).
+- **Rates, Debt Consolidation & Household Planning:** [Loan Calculator](/calculators/loan-calculator), [Interest Rate Calculator](/calculators/interest-rate-calculator), [APR Calculator](/calculators/apr-calculator), [Payment Calculator](/calculators/payment-calculator), [Debt Consolidation Calculator](/calculators/debt-consolidation-calculator), [Personal Loan Calculator](/calculators/personal-loan-calculator), [Budget Calculator](/calculators/budget-calculator), [Net Worth Calculator](/calculators/net-worth-calculator), and [Inflation Calculator](/calculators/inflation-calculator).
