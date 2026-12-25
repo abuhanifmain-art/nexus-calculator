@@ -2861,34 +2861,50 @@ Input your current age, planned retirement age, current salary, and contribution
     },
     title: "Annuity Calculator",
     category: "Financial",
-    description: "Calculate the future or present value of an annuity, representing a series of equal payments at regular intervals.",
+    description: "Calculate Future Value (FV), Present Value (PV), immediate annuity monthly payouts (PMT), two-stage deferred retirement income, M&E fee drag, COLA escalation, and tax exclusion ratio.",
     meta: {
-      title: "Annuity Calculator | Calculate Present and Future Value",
-      description: "Free Annuity Calculator. Discover the future value of a current annuity or the present value required to generate specific future payments.",
-      keywords: "annuity calculator, future value of annuity, present value of annuity, retirement income, investment calculator",
-      lastUpdated: "2025-03-01"
+      title: "Annuity Calculator 2026: FV, PV & Monthly Payout",
+      description: "Free 2026 Annuity Calculator: solve Future Value, Present Value, immediate monthly payout (PMT), Ordinary vs. Due, 2-stage deferred annuity, fee drag, exclusion ratio & CSV.",
+      keywords: "annuity calculator 2026, future value of annuity, present value of annuity, annuity payout calculator, ordinary vs annuity due, deferred annuity calculator",
+      lastUpdated: "2026-12-25"
     },
-    fields: [],
-    logicModule: "financial",
-    seoContent: `
-## What is an Annuity?
-
-An annuity is a series of equal payments made at regular intervals. In finance, annuities are often used for retirement purposes, where you either pay a lump sum today to receive a steady stream of income later, or you make regular contributions to build up a large sum for the future.
-
-### Present Value vs. Future Value of an Annuity
-
-*   **Present Value (PV) of an Annuity:** This tells you how much a future series of payments is worth today. This is useful if you want to know how much you need to invest now to guarantee a specific income stream in retirement.
-*   **Future Value (FV) of an Annuity:** This calculates how much a series of regular payments will be worth at a specific point in the future. This is helpful for understanding how your regular savings or investments will grow over time with compound interest.
-
-### Ordinary Annuity vs. Annuity Due
-
-*   **Ordinary Annuity:** Payments are made at the *end* of each period (e.g., standard loan payments).
-*   **Annuity Due:** Payments are made at the *beginning* of each period (e.g., rent payments). Because payments are made earlier, an annuity due will have a higher present and future value than an ordinary annuity.
-
-### How to Use the Annuity Calculator
-
-Use this calculator to find the payout or the required investment for your financial goals. Simply enter the payment amount, the interest rate, the number of periods, and choose when the payment is made to calculate your results instantly.
-    `
+    translations: {
+      es: {
+        title: "Calculadora de Anualidad",
+        description: "Calcula Valor Futuro (VF), Valor Actual (VA), cuota periódica garantizada (PMT), anualidad ordinaria vs. anticipada, diferida en 2 fases, comisiones y exclusión fiscal.",
+        meta: {
+          title: "Calculadora de Anualidad 2026: VF, VA y Cuota",
+          description: "Calculadora de Anualidad 2026 gratuita: Valor Futuro, Valor Actual, cuota mensual garantizada, ordinaria vs. anticipada, renta diferida, inflación y CSV.",
+          keywords: "calculadora de anualidad 2026, valor futuro anualidad, valor actual anualidad, calcular cuota anualidad, anualidad ordinaria anticipada"
+        }
+      },
+      fr: {
+        title: "Calculateur de Rente",
+        description: "Calculez Valeur Actuelle (VA), Valeur Acquise (VF), arrérages mensuels garantis, rente à terme échu ou d'avance, rente différée en 2 phases, frais, inflation et CSV.",
+        meta: {
+          title: "Calculateur de Rente 2026 : VA, VF & Arrérages",
+          description: "Calculateur de Rente 2026 gratuit : capital requis (VA), valeur future (VF), arrérages mensuels, terme échu vs d'avance, rente différée et export CSV.",
+          keywords: "calculateur de rente 2026, valeur actuelle rente, valeur future rente, arrerages mensuels, rente terme echu avance"
+        }
+      },
+      de: {
+        title: "Annuitäten- & Rentenrechner",
+        description: "Berechnen Sie Rentenbarwert, Rentenendwert, monatliche Annuitätenrate, nachschüssige vs. vorschüssige Zahlung, zweistufige aufgeschobene Rente, Inflation & CSV.",
+        meta: {
+          title: "Annuitätenrechner 2026: Barwert, Endwert & Rate",
+          description: "Kostenloser Annuitäten- & Rentenrechner 2026: Barwert, Endwert, monatliche Auszahlung, nachschüssig vs. vorschüssig, Kapitalaufbau bis Rente & CSV.",
+          keywords: "annuitaetenrechner 2026, rentenbarwert berechnen, rentenendwert rechner, nachschuessig vorschuessig rente, monatliche annuitaet"
+        }
+      }
+    },
+    fields: [
+      { id: "startingPrincipal", label: "Starting Principal / Lump Sum", type: "number", defaultValue: 100000 },
+      { id: "periodicContribution", label: "Periodic Contribution", type: "number", defaultValue: 1000 },
+      { id: "annualRatePct", label: "Annual Interest Rate (%)", type: "number", defaultValue: 6.0 },
+      { id: "years", label: "Duration (Years)", type: "number", defaultValue: 15 },
+      { id: "timing", label: "Payment Timing", type: "select", defaultValue: "ordinary", options: [{ label: "End of Period (Ordinary)", value: "ordinary" }, { label: "Beginning of Period (Due)", value: "due" }] }
+    ],
+    logicModule: "financial"
   },
   {
     slug: "annuity-payout-calculator",

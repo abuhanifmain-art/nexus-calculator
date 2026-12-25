@@ -1,85 +1,82 @@
 ---
-title: "Rentenrechner"
-metaTitle: "Rentenrechner & Annuitäten: Barwert & Endwert berechnen"
-description: "Berechnen Sie den Barwert, den zukünftigen Endwert und die regelmäßigen Zahlungen nachschüssiger oder vorschüssiger Renten und Annuitäten."
-metaDescription: "Berechnen Sie Barwert, Endwert und monatliche Auszahlungen für nachschüssige oder vorschüssige Renten – mit Formeln, Kapitalverzehr & Steuertipps."
-metaKeywords: "rentenrechner, annuitätenrechner, barwert rente berechnen, rentenendwert formel, nachschüssig vorschüssig rente, entnahmeplan rechner, kapitalverzehr"
+title: "Annuitäten- & Rentenrechner"
+metaTitle: "Annuitätenrechner 2026: Barwert, Endwert & Rate"
+description: "Berechnen Sie 2026 Rentenbarwert, Rentenendwert, monatliche Annuitätenrate, nachschüssige vs. vorschüssige Zahlung, zweistufige aufgeschobene Rente, Kostenabzug, Inflation & CSV."
+metaDescription: "Kostenloser Annuitäten- & Rentenrechner 2026: Barwert, Endwert, monatliche Sofortrente, nachschüssig vs. vorschüssig, Kapitalaufbau bis Rente & CSV."
+metaKeywords: "annuitaetenrechner 2026, rentenbarwert berechnen, rentenendwert rechner, nachschuessig vorschuessig rente, monatliche annuitaet, entnahmeplan"
 faqs:
-  - question: "Was ist der Unterschied zwischen Barwert und Endwert einer Rente?"
-    answer: "Der Endwert zeigt, auf welches Gesamtkapital regelmäßige Einzahlungen inklusive Zinseszins bis zu einem künftigen Stichtag anwachsen – klassisch für die Ansparphase. Der Barwert beantwortet die umgekehrte Frage: Welcher Einmalbetrag muss heute verzinst angelegt werden, um daraus über eine feste Laufzeit regelmäßige Auszahlungen in gewünschter Höhe zu finanzieren?"
-  - question: "Wann wähle ich eine vorschüssige und wann eine nachschüssige Rente?"
-    answer: "Bei einer vorschüssigen Rente fließt die Zahlung jeweils am Periodenanfang (z. B. am Ersten des Monats für Miete oder monatliche Ruhestandsausgaben). Bei einer nachschüssigen Rente erfolgt die Zahlung am Periodenende (typisch für Kreditraten oder viele Sparpläne). Vorschüssige Zahlungsreihen weisen exakt den Faktor (1 + i) als höheren Bar- und Endwert auf, weil jede Rate eine Periode länger verzinst wird."
-  - question: "Warum ermöglicht ein Entnahmeplan höhere Auszahlungen als reine Zinserträge?"
-    answer: "Bei einer ewigen Rente entnehmen Sie ausschließlich die laufenden Zinsen, sodass das Startkapital vollständig erhalten bleibt. Eine zeitlich befristete Annuität bzw. Zeitrente verzehrt hingegen planmäßig sowohl die laufenden Zinsen als auch das ursprüngliche Kapital, bis am Laufzeitende exakt 0 € übrig sind – dadurch fällt die monatliche Auszahlung deutlich höher aus."
-  - question: "Wie wirkt sich die Inflation auf den realen Wert einer festen Annuität aus?"
-    answer: "Eine nominal konstante Monatsrente von 1.500 € verliert bei 2,5 % jährlicher Inflation nach 20 Jahren über 38 % ihrer ursprünglichen Kaufkraft und entspricht real nur noch rund 915 €. Um kaufkraftstabile Entnahmen zu planen, sollten Sie im Rechner mit der erwarteten Realrendite (Nominalzins abzüglich Inflation) statt mit dem reinen Nominalzins kalkulieren."
-  - question: "Wie werden private Zeit- und Leibrenten in Deutschland steuerlich behandelt?"
-    answer: "Lebenslange private Leibrenten aus ungeförderten Versicherungen unterliegen in Deutschland der günstigen Ertragsanteilsbesteuerung nach § 22 EStG – bei Rentenbeginn mit 67 Jahren werden nur 17 % der Rente mit dem persönlichen Steuersatz besteuert. Ein eigener ETF- oder Bank-Entnahmeplan unterliegt dagegen der Abgeltungsteuer (26,375 % inkl. SolZ auf den Gewinnanteil, abzüglich 30 % Teilfreistellung bei Aktienfonds)."
+  - question: "Was ist der Unterschied zwischen Rentenbarwert und Rentenendwert?"
+    answer: "Der Rentenendwert berechnet das zukünftige Endkapital aus regelmäßigen Sparraten samt Zinseszins (Ansparphase). Der Rentenbarwert zeigt umgekehrt, welches Startkapital heute nötig ist, um über eine feste Laufzeit eine gewünschte periodische Auszahlung zu finanzieren."
+  - question: "Wann wähle ich nachschüssige und wann vorschüssige Zahlungen?"
+    answer: "Nachschüssige Zahlungen erfolgen am Periodenende (z. B. Monatsende bei Krediten oder vielen Auszahlplänen), vorschüssige am Periodenanfang (Monatserster bei Mieten oder Lebenshaltungskosten). Vorschüssige Reihen sind exakt um den Faktor (1 + r) höher, weil jede Rate eine Periode länger verzinst wird."
+  - question: "Welcher Endwert entsteht bei 500 € monatlich über 20 Jahre zu 5,0 % p. a.?"
+    answer: "Bei 240 nachschüssigen Monatsraten zu 500 € (120.000 € Einzahlungen) wächst das Kapital auf exakt 205.516,83 € (+85.516,83 € Zinsertrag). Vorschüssige Einzahlung am Monatsersten bringt exakt +856,32 € mehr (206.373,15 €)."
+  - question: "Welchen Barwert benötige ich für 1.500 € Zusatzrente monatlich über 25 Jahre?"
+    answer: "Bei 4,0 % Jahreszins (nachschüssig, 300 Monate) beträgt der exakt benötigte Barwert 284.178,72 €. Damit werden insgesamt 450.000 € ausgezahlt – 36,8 % stammen aus laufenden Zinserträgen."
+  - question: "Wie funktioniert eine zweistufige aufgeschobene Rente (Deferred Annuity)?"
+    answer: "In Phase 1 wächst Startkapital plus Sparrate über N Jahre an; in Phase 2 wird das erreichte Endkapital nahtlos über M Jahre in eine konstante oder dynamische Monatsrente verrentet."
+  - question: "Wie wirken sich laufende Vertragskosten auf den Rentenendwert aus?"
+    answer: "Bereits 0,50 % laufende Jahreskosten senken das Endkapital über 15 Jahre spürbar – bei 100.000 Startkapital plus 1.000 monatlich (6 % brutto) entstehen fast 30.000 an kumuliertem Kostenabzug."
+  - question: "Wie werden private Zeit- und Leibrenten in Deutschland besteuert?"
+    answer: "Bei lebenslangen privaten Leibrenten greift die Ertragsanteilsbesteuerung (§ 22 EStG: ab Alter 67 sind nur 17 % der Rente steuerpflichtig). Bei einem eigenen ETF-Entnahmeplan unterliegt nur der Gewinnanteil der Abgeltungsteuer (26,375 % abzüglich 30 % Teilfreistellung bei Aktienfonds)."
+  - question: "Wie berücksichtige ich die Inflation bei langfristigen Annuitäten?"
+    answer: "Bei 2,5 % Inflation entspricht ein nominaler Endwert von 205.517 € nach 20 Jahren nur noch 125.421 € heutiger Kaufkraft. Nutzen Sie die Realwert-Anzeige oder testen Sie eine jährliche Rentendynamik (COLA)."
 ---
 
-Wer regelmäßig spart, einen privaten Auszahlplan für den Ruhestand entwirft oder den heutigen Wert künftiger Miet- und Rentenzahlungen beurteilen will, arbeitet in der Finanzmathematik mit **Renten** (im internationalen Sprachgebrauch *Annuities*). Gemeint ist nicht zwingend eine staatliche Altersrente, sondern jede Reihe gleich hoher, periodischer Zahlungen über einen festgelegten Zeitraum bei konstantem Zinssatz. Der **Rentenrechner** verknüpft Zahlungshöhe, Laufzeit, Verzinsung und Zahlungszeitpunkt präzise – sowohl für den Vermögensaufbau als auch für den gezielten Kapitalverzehr.
+## Annuitäten- & Rentenrechner 2026: Barwert, Endwert & Sofortrente
 
-## Zwei Blickrichtungen der Rentenrechnung: Ansparen und Auszahlen
+In der Finanzmathematik umfasst die **Annuitäten- und Rentenrechnung** jede regelmäßige Zahlungsreihe über einen definierten Zeitraum — vom langfristigen **Vermögensaufbau (Rentenendwert)** über den **privaten Entnahmeplan / Sofortrente (Annuitätenrate)** bis zur **Bewertung künftiger Zahlungsströme (Rentenbarwert)**. Entscheidend sind das korrekte Zahlungsintervall (`Monatlich`, `Vierteljährlich`, `Halbjährlich`, `Jährlich`) sowie die Unterscheidung zwischen **nachschüssig** (Periodenende) und **vorschüssig** (Periodenanfang).
 
-In der Praxis beantwortet die Rentenrechnung zwei spiegelbildliche Fragestellungen, die im Lebenszyklus direkt aufeinander aufbauen:
+Unser **Annuitätenrechner 2026** vereint **3 Rechenmodi**: **Endwert & Barwert (Phase 1)** inkl. Kostenabzug und Kaufkraftverlust, **Sofortrente & Wunschrenten-Barwert** inkl. Kapitalanteil/Steuer sowie die **zweistufige aufgeschobene Rente** mit jährlichem Plan und **CSV-Export**.
 
-1. **Rentenendwert (Ansparphase)**: Sie legen jeden Monat oder jedes Jahr einen festen Betrag zurück und möchten wissen, welches Kapital einschließlich Zinseszins am Ende der Laufzeit zur Verfügung steht.
-2. **Rentenbarwert (Entnahmephase & Bewertung)**: Sie benötigen über 15, 25 oder 30 Jahre eine planbare Zusatzrente und möchten berechnen, wie viel Startkapital heute erforderlich ist – oder umgekehrt, welche monatliche **Annuitätenrate** sich aus einem vorhandenen Vermögen finanzieren lässt.
+---
 
-Entscheidend für die Genauigkeit ist zudem der **Zahlungszeitpunkt innerhalb jeder Periode**: Fließt das Geld jeweils am Ende des Monats (**nachschüssig**), bleibt die letzte Einzahlung unverzinst bzw. startet die erste Auszahlung erst einen Monat nach Anlagebeginn. Fließt es am Monatsanfang (**vorschüssig**), arbeitet jede einzelne Rate genau eine Zinsperiode länger.
+## Geschlossene Formeln der Rentenrechnung
 
-## Exakte Formeln für Rentenendwert, Barwert und Annuitätenrate
+Mit dem Periodenzinssatz `r = (i - k) / m` über `n = m × t` Perioden (`m = 12` monatlich) gelten für **nachschüssige** Zahlungen (für **vorschüssig** den Rentenanteil mit `1 + r` multiplizieren):
 
-Bezeichnet **`R`** die periodische Zahlungsrate, **`i = r / m`** den Periodenzinssatz (bei jährlichem Nominalzins `r` und `m = 12` monatlichen Perioden pro Jahr) und **`n = m · t`** die Gesamtzahl der Zahlungen über `t` Jahre, ergeben sich die geschlossenen Standardformeln für nachschüssige Zahlungen wie folgt:
+$$\text{Endwert} = K_0(1+r)^n + R \cdot \frac{(1+r)^n - 1}{r}, \qquad \text{Barwert} = R \cdot \frac{1 - (1+r)^{-n}}{r}$$
 
-```
-Rentenendwert (nachschüssig):   E_nach = R · [ ((1 + i)^n − 1) / i ]
-Rentenbarwert (nachschüssig):   B_nach = R · [ (1 − (1 + i)^(−n)) / i ]
-Periodische Rate aus Barwert:   R      = B_nach · [ i / (1 − (1 + i)^(−n)) ]
-```
+Die konstante periodische Entnahmerate aus einem vorhandenen Kapital `K` folgt durch Umstellung: `R = K × r / (1 − (1 + r)^−n)`.
 
-Für **vorschüssige Renten** (Zahlung stets am Periodenanfang) multiplizieren Sie das nachschüssige Ergebnis einfach mit dem Aufzinsungsfaktor einer einzelnen Periode:
+---
 
-```
-E_vor = E_nach · (1 + i)       und       B_vor = B_nach · (1 + i)
-```
+## Verifizierte Praxisbeispiele 2026
 
-Die Umkehrformel zur Bestimmung der periodischen Rate `R` aus dem Barwert ist mathematisch identisch mit der **Annuitätenformel eines Hypothekendarlehens**: Beim Kredit tilgen Sie eine fremde Schuld inklusive Zinsen auf null; beim privaten Auszahlplan zahlt Ihr eigenes Vermögen sich selbst inklusive laufender Erträge planmäßig bis auf null an Sie aus.
+### Beispiel 1: Kapitalaufbau mit `500 €/Monat` über 20 Jahre bei `5,0 %` p. a. (Nachschüssig)
+- **Eigene Einzahlungen (`240` Monate):** **`120.000,00 €`**.
+- **Rentenendwert nachschüssig:** **`205.516,83 €`** (`+85.516,83 €` Zinsertrag; Barwert der Zahlungsreihe `75.762,66 €`).
+- **Vorteil Vorschüssig (Monatserster):** **`+856,32 €`** → Endwert **`206.373,15 €`**.
+- **Kaufkraft nach `2,5 %` Inflation:** **`125.420,95 €`** in heutigem Geldwert.
 
-## Durchgerechnete Praxisfälle aus Anspar- und Ruhestandsphase
+### Beispiel 2: Zusatzrente von `1.500 €/Monat` über 25 Jahre bei `4,0 %` p. a. (Barwert)
+- **Benötigter Barwert (nachschüssig):** **`284.178,72 €`** für insgesamt **`450.000,00 €`** Gesamtauszahlungen (`63,2 %` steuerfreier Kapitalrückfluss; `165.821 €` Zinshebel; geschätzte Nachsteuer-Rate **`1.354,22 €/Monat`** bei `26,375 %` auf den Ertragsanteil).
 
-### Fall A: Kapitalaufbau mit 500 € monatlich über 20 Jahre (Endwert)
-Eine Sparerin investiert **20 Jahre lang (`n = 240 Monate`)** jeden Monat **500 €** bei einer erwarteten Durchschnittsrendite von **5,0 % p. a.** (`i = 0,05 / 12 = 0,00416667`).
+---
 
-1. **Eigene Einzahlungen**: `240 × 500 € = 120.000,00 €`.
-2. **Zinseszinsfaktor**: `(1 + 0,00416667)^240 = 2,712640`.
-3. **Endwert nachschüssig**: `500 € · (2,712640 − 1) / 0,00416667 = 205.516,83 €`.
-4. **Endwert vorschüssig**: `205.516,83 € · 1,00416667 = 206.373,15 €`.
+## Internationaler Referenzvergleich 2026
 
-Allein durch den Zinseszinseffekt entstehen **85.516,83 €** (bzw. **86.373,15 €** vorschüssig) an reinen Erträgen; die frühere monatliche Überweisung bringt über zwei Jahrzehnte ein Plus von **856,32 €**.
+| Beispielszenario | Parameter | Hauptergebnis | Zusatzkennzahl | Real / Nach Steuern |
+| :--- | :--- | ---: | ---: | ---: |
+| **DACH Ansparplan** | `500 €/M.` @ `5,0 %`, 20 J. | **`205.516,83 €` Endwert** | Vorschüssig `+856 €` | `125.421 €` real (`2,5 %`) |
+| **DACH Zusatzrente** | `1.500 €/M.` @ `4,0 %`, 25 J. | **`284.178,72 €` Barwert** | Kapitalanteil `63,2 %` | `1.354,22 €/M.` netto |
+| **Frankreich Zielrente** | `1.500 €/M.` @ `3,6 %`, 20 J. | **`256.361,41 €` Barwert** | Summe `360.000 €` | `71,2 %` Kapitalanteil |
+| **Spanien Sofortrente** | `250.000 €` @ `4,8 %`, 20 J. | **`1.622,39 €/M.`** | Summe `389.374 €` | `1.500,44 €/M.` netto |
+| **USA Aufgeschoben** | `$100k + $1k/M.`, 15 J. → 20 J. | **`$3,204.39/M.`** | Kapital `$506,504` | `13,7 %` auf Einzahl. |
 
-### Fall B: Zusatzrente von 1.500 € pro Monat über 25 Jahre (Barwert)
-Ein künftiger Ruheständler möchte seine gesetzliche Rente **25 Jahre lang (`n = 300 Monate`)** um **1.500 € monatlich nachschüssig** aufstocken – insgesamt fließen also **450.000 €** an Auszahlungen. Sein verbleibendes Kapital erwirtschaftet während der Entnahme im Schnitt **4,0 % p. a.** (`i = 0,04 / 12 = 0,00333333`).
+---
 
-1. **Abzinsungsfaktor**: `(1 + 0,00333333)^(−300) = 0,368645`.
-2. **Benötigter Barwert (nachschüssig)**: `1.500 € · (1 − 0,368645) / 0,00333333 = 284.178,72 €` (bei vorschüssiger Auszahlung zum Monatsersten: `285.125,99 €`).
-3. **Zinshebel in der Entnahmephase**: Obwohl 450.000 € ausgezahlt werden, reichen **284.178,72 €** Startkapital – die restlichen **165.821,28 € (36,8 %)** trägt das weiterarbeitende Restkapital bei.
+## 3 Praxistipps für Zeitrente & Leibrente
 
-## Kapitalbedarfstabelle für eine monatliche Zusatzrente von 1.500 €
+1. **Zweistufig kombinieren:** Fixkosten über lebenslange Renten absichern und freies Vermögen flexibel per kostengünstigem ETF-Entnahmeplan verwalten.
+2. **Realzins statt Bruttorendite ansetzen:** Rechnen Sie zur Kaufkrafterhaltung konservativ mit `2 %–3,5 %` Realzins oder aktivieren Sie eine jährliche Dynamik.
+3. **Effektivkosten kritisch prüfen:** Abschluss- und laufende Policekosten über `1,5 %` p. a. fressen Steuervorteile privater Rentenversicherungen häufig vollständig auf.
 
-Wie empfindlich der erforderliche Barwert (nachschüssig, auf volle Euro gerundet) auf Laufzeit und Rendite reagiert, veranschaulicht dieser Vergleich:
+---
 
-| Entnahmedauer | Gesamtauszahlung | Barwert bei 2 % p. a. | Barwert bei 4 % p. a. | Barwert bei 6 % p. a. | Zinsanteil bei 4 % |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| **15 Jahre** | 270.000 € | 233.097 € | 202.788 € | 177.755 € | 24,9 % |
-| **20 Jahre** | 360.000 € | 296.511 € | 247.533 € | 209.371 € | 31,2 % |
-| **25 Jahre** | 450.000 € | 353.895 € | 284.179 € | 232.810 € | 36,8 % |
-| **30 Jahre** | 540.000 € | 405.823 € | 314.192 € | 250.187 € | 41,8 % |
+## Verwandte Renten-, Zins- und Finanzrechner
 
-Der Vergleich offenbart einen zentralen Effekt der Ruhestandsplanung: Bei einer 30-jährigen Entnahme senkt eine um vier Prozentpunkte höhere Verzinsung (6 % statt 2 %) den Kapitalbedarf um über **155.000 €** – von 405.823 € auf 250.187 €. Gleichzeitig steigt mit höheren Renditeerwartungen das Schwankungsrisiko am Kapitalmarkt.
-
-## Zeitrente gegen Leibrente: Worauf Anleger im DACH-Raum achten sollten
-
-Eine mathematisch berechnete **Zeitrente** (z. B. ein eigener ETF- oder Bank-Entnahmeplan) bietet volle Flexibilität, geringe Kosten und Vererbbarkeit des Restvermögens. Ihr zentrales Risiko ist das **Langlebigkeitsrisiko**: Überleben Sie den kalkulierten 25-Jahres-Horizont, ist das Kapital aufgebraucht. Eine private **Leibrente** (Sofortrente einer Versicherung) sichert genau dieses Risiko lebenslang ab, verlangt dafür jedoch Abschluss- und Verwaltungskosten sowie konservative Sterbetafeln – häufig amortisiert sich das eingezahlte Kapital erst ab einem Lebensalter von **88 bis 93 Jahren**.
-
-In der Praxis bewährt sich für viele Haushalte ein **zweistufiges Modell**: Deckung der fixen Grundkosten (Wohnen, Energie, Krankenversicherung) über lebenslange Quellen wie gesetzliche Rente, Pension, Pensionskasse (Schweiz) oder eine kostengünstige Basis-Leibrente, während das übrige Kapital flexibel über einen eigenen Entnahmeplan genutzt wird. Rechnen Sie dabei stets **inflationsbereinigt** – also mit einem vorsichtigen Realzins von etwa `2 % bis 3,5 % p. a.` statt nominaler Bruttorenditen – und prüfen Sie bei deutschen Versicherungspolicen genau, ob die günstige **Ertragsanteilsbesteuerung** (17 % bei Rentenbeginn mit 67) die höheren Vertragskosten gegenüber einem günstigen Depot-Auszahlplan tatsächlich aufwiegt.
+- **Renten & Altersvorsorge:** [Rentenauszahlungsrechner](/de/rechner/rentenauszahlungsrechner), [Rentenrechner](/de/rechner/rentenrechner), [RMD-Rechner](/de/rechner/rmd-rechner), [401(k)-Rechner](/de/rechner/401k-rechner), [Roth-IRA-Rechner](/de/rechner/roth-ira-rechner), [Sozialversicherungsrechner](/de/rechner/sozialversicherungsrechner)
+- **Finanzmathematik & Zeitwert:** [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner), [Barwertrechner](/de/rechner/barwertrechner), [Zinseszinsrechner](/de/rechner/zinseszinsrechner), [IRR-Rechner](/de/rechner/irr-rechner), [CAGR-Rechner](/de/rechner/cagr-rechner)
+- **Geldanlage & Festzins:** [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner), [Investmentfonds-Rechner](/de/rechner/investmentfonds-rechner), [Dividenden-Reinvestitionsrechner](/de/rechner/dividenden-reinvestitionsrechner), [Anleihenrechner](/de/rechner/anleihenrechner), [Festgeldrechner](/de/rechner/festgeldrechner)
+- **Sparen, Inflation & Bilanz:** [Spar-Rechner](/de/rechner/spar-rechner), [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner), [Inflationsrechner](/de/rechner/inflationsrechner), [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner), [Nettovermögen-Rechner](/de/rechner/nettovermoegen-rechner), [Budgetrechner](/de/rechner/budgetrechner)

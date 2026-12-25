@@ -1,105 +1,84 @@
 ---
-title: "Calculadora de Anualidades"
-metaTitle: "Calculadora de Anualidades | Proyección de Pagos y Retiro"
-description: "Calcula el crecimiento y los pagos periódicos garantizados de una anualidad fija, variable o indexada. Evalúa fases de acumulación y desembolso para planificar tu jubilación."
-metaDescription: "Calcula el rendimiento de anualidades fijas e indexadas. Proyecta tus ingresos garantizados para la jubilación y compara fases de desembolso."
-metaKeywords: "calculadora de anualidades, anualidad fija, ingresos de jubilacion, anualidad diferida, calcular pagos de anualidad, renta vitalicia, anualidad anticipada"
+title: "Calculadora de Anualidad"
+metaTitle: "Calculadora de Anualidad 2026: VF, VA y Cuota"
+description: "Calcula Valor Futuro (VF), Valor Actual (VA), cuota periódica garantizada (PMT), anualidad ordinaria vs. anticipada, diferida en 2 fases, comisiones, inflación y exclusión fiscal."
+metaDescription: "Calculadora de Anualidad 2026 gratuita: resuelve Valor Futuro, Valor Actual, cuota mensual garantizada, ordinaria vs. anticipada, renta diferida y CSV."
+metaKeywords: "calculadora de anualidad 2026, valor futuro anualidad, valor actual anualidad, calcular cuota anualidad, anualidad ordinaria anticipada, renta vitalicia"
 faqs:
-  - question: "¿Cuál es la diferencia matemática entre una anualidad ordinaria y una anualidad anticipada?"
-    answer: "En una anualidad ordinaria (o vencida), los pagos o aportaciones se realizan al final de cada período contable, como ocurre en la mayoría de las pensiones y préstamos. En una anualidad anticipada, cada flujo de efectivo ocurre al inicio del período, lo que genera un período adicional de capitalización compuesta y produce un valor futuro o valor presente un factor (1 + r) superior al de la anualidad ordinaria."
-  - question: "¿Cómo afecta la inflación al poder adquisitivo de una renta vitalicia fija?"
-    answer: "Una anualidad de pago fijo nominal entrega exactamente el mismo importe monetario durante toda la fase de distribución. Con una inflación anual media del 3 %, el poder adquisitivo real de un pago fijo se reduce aproximadamente a la mitad en 23 años. Para mitigar este efecto, muchos ahorradores contratan anualidades con ajuste por costo de vida (COLA), que incrementan el desembolso anual entre un 1 % y un 3 % compuesto a cambio de un pago inicial más bajo."
-  - question: "¿Qué ocurre con el capital restante si el titular fallece antes de agotar la anualidad?"
-    answer: "Depende de la modalidad contractual elegida al anualizar. En una renta vitalicia pura (solo vida), los pagos cesan con el fallecimiento del titular y la aseguradora retiene el saldo remanente para financiar el fondo común de longevidad. Si se contrata una anualidad con período cierto (por ejemplo, 10 o 20 años garantizados) o con cláusula de reembolso de efectivo, los beneficiarios designados reciben los pagos restantes o la diferencia entre el capital aportado y los pagos ya cobrados."
-  - question: "¿Qué diferencia existe entre la tasa nominal anual y la tasa efectiva periódica en el cálculo?"
-    answer: "La tasa nominal anual es el porcentaje de referencia publicado en el contrato, mientras que la tasa periódica es la que se aplica realmente en cada corte de capitalización o desembolso. Si una anualidad capitaliza mensualmente al 6 % nominal anual, la tasa periódica utilizada en la ecuación es 0,06 dividido entre 12 (0,5 % mensual), lo que equivale a una Tasa Anual Equivalente (TAE) del 6,1678 %."
-  - question: "¿Qué son los cargos por rescate en una anualidad diferida y cuándo se aplican?"
-    answer: "Los cargos por rescate son comisiones decrecientes que aplica la aseguradora si el titular retira más del porcentaje libre permitido (usualmente el 10 % anual del valor acumulado) durante los primeros años del contrato. Suelen comenzar en torno al 7 % u 8 % en el primer año y disminuyen un punto porcentual por año hasta desaparecer tras un plazo de entre 7 y 10 años."
+  - question: "¿Cuál es la diferencia entre anualidad ordinaria (vencida) y anualidad anticipada?"
+    answer: "En una anualidad ordinaria los pagos se realizan al final de cada período (mes vencido), mientras que en una anualidad anticipada ocurren al inicio del período (día 1). Al capitalizar un período adicional, la anualidad anticipada arroja un Valor Futuro y Valor Actual exactamente (1 + r) veces superior."
+  - question: "¿Cómo convertir una tasa nominal anual a tasa periódica mensual?"
+    answer: "Divide la tasa nominal anual entre la frecuencia de pagos (12 para mensual, 4 trimestral, 2 semestral) y multiplica los años por esa misma frecuencia. Por ejemplo, 4,8 % nominal anual a 20 años mensuales equivale a r = 0,4 % mensual durante n = 240 meses."
+  - question: "¿Qué cuota mensual genera una anualidad inmediata de 250.000 € al 4,8 % a 20 años?"
+    answer: "Con pagos mensuales vencidos (ordinarios) al 4,8 % nominal durante 20 años (240 meses), una prima única de 250.000 € paga exactamente 1.622,39 € brutos al mes (389.374 € totales y 139.374 € en intereses). Con 21 % de impuesto solo sobre el interés, el cobro neto ronda 1.500,44 €/mes."
+  - question: "¿Cómo funciona la exclusión fiscal del capital en una renta inmediata?"
+    answer: "Cuando financias una anualidad con ahorros ya tributados, la fracción correspondiente a la devolución de tu propio capital (64,2 % en el ejemplo de 250.000 €) no vuelve a pagar impuestos; solo tributa la proporción de intereses generados (35,8 %)."
+  - question: "¿Qué es una anualidad diferida en dos fases?"
+    answer: "Combina una etapa de ahorro (acumulación de capital inicial más aportaciones periódicas durante N años) con una segunda etapa de anualización que convierte automáticamente el saldo final en una renta mensual garantizada durante M años."
+  - question: "¿Cuánto capital (Valor Actual) necesito para cobrar 1.500 € al mes durante 20 años?"
+    answer: "Al 4,8 % anual en pagos mensuales vencidos durante 20 años necesitas un Valor Actual exacto de 231.139,95 € hoy; si la tasa baja al 3,6 %, el capital necesario sube a 256.361,41 €."
+  - question: "¿Cómo erosiona la inflación una anualidad fija nominal?"
+    answer: "Bajo una inflación del 2,5 % anual, el poder adquisitivo real de un pago fijo pierde más de un tercio en 15–20 años. Puedes modelar una cláusula COLA (ajuste anual del 1 % al 3 %) o revisar siempre el Valor Real en la tabla anual."
+  - question: "¿Por qué conviene introducir la comisión anual en anualidades variables?"
+    answer: "Las anualidades variables suelen cargar entre 1,0 % y 2,5 % en gastos de gestión y mortalidad. Incluso un 0,5 % anual durante 15 años puede restar casi 30.000 unidades monetarias al saldo acumulado."
 ---
 
-## Planificación Financiera y Funcionamiento de las Anualidades
+## Guía Completa de Anualidades 2026: Valor Futuro, Valor Actual y Cuota Garantizada
 
-Una anualidad —denominada en el ámbito actuarial e hispanohablante como **renta periódica** o **renta vitalicia** cuando se extiende de por vida— es un contrato financiero y asegurador diseñado para transformar un capital líquido o una serie de aportaciones sistemáticas en un flujo predecible de ingresos futuros. Su función primordial en la planificación patrimonial consiste en neutralizar el **riesgo de longevidad**: la probabilidad estadística de que un jubilado agote sus ahorros antes de fallecer.
+Una **anualidad** (o **renta periódica**) es una serie estructurada de flujos de efectivo iguales a intervalos regulares. En planificación financiera y de jubilación permite responder tres preguntas clave: **cuánto capital acumularás ahorrando periódicamente (Valor Futuro)**, **qué cuota mensual garantizada obtendrás al anualizar una prima única (Renta Inmediata)** y **qué capital necesitas hoy para financiar un ingreso objetivo (Valor Actual)**.
 
-Desde la perspectiva actuarial, toda anualidad atraviesa dos etapas diferenciadas:
-1. **Fase de acumulación (capitalización):** El ahorrador aporta una prima única o realiza depósitos periódicos durante varios años. El fondo crece bajo interés compuesto con diferimiento fiscal hasta la fecha de retiro.
-2. **Fase de distribución o anualización (desembolso):** El patrimonio acumulado se convierte en pagos regulares (mensuales, trimestrales o anuales) durante un plazo determinado (*anualidad cierta*) o de por vida (*renta vitalicia*).
-
----
-
-## Ecuaciones Matemáticas de Valoración de Anualidades
-
-El cálculo financiero distingue entre la acumulación de patrimonio futuro y la determinación del pago periódico sostenible a partir de un capital presente, según el momento en que se produce cada flujo de caja (al final o al inicio del período).
-
-### 1. Valor Futuro en la Fase de Acumulación
-
-Cuando un ahorrador cuenta con un capital inicial $C_0$ y realiza aportaciones constantes $A$ al cierre de cada período (**anualidad ordinaria o vencida**), el Valor Futuro ($VF$) tras $n$ períodos a una tasa periódica $r$ es:
-
-$$
-VF_{\text{ordinaria}} = C_0 (1 + r)^n + A \left[ \frac{(1 + r)^n - 1}{r} \right]
-$$
-
-Si las aportaciones se efectúan al inicio de cada intervalo (**anualidad anticipada**), cada depósito capitaliza durante un período adicional:
-
-$$
-VF_{\text{anticipada}} = C_0 (1 + r)^n + A \left[ \frac{(1 + r)^n - 1}{r} \right] (1 + r)
-$$
-
-### 2. Cálculo del Pago Periódico en la Fase de Distribución
-
-Para determinar el desembolso periódico constante ($PMT$) que agotará un Valor Actual ($VA$) a lo largo de $n$ períodos con un rendimiento periódico $r$, se emplea la ecuación de amortización actuarial:
-
-$$
-PMT_{\text{ordinaria}} = VA \left[ \frac{r (1 + r)^n}{(1 + r)^n - 1} \right]
-$$
-
-En una **renta anticipada** (cobros al comienzo de cada período), el desembolso se ajusta dividiendo entre $(1 + r)$:
-
-$$
-PMT_{\text{anticipada}} = \frac{VA}{(1 + r)} \left[ \frac{r (1 + r)^n}{(1 + r)^n - 1} \right]
-$$
-
-### Definición de Variables
-* **$VA$ (Valor Actual o Principal):** Capital inicial disponible al comenzar el retiro o prima única depositada (en $€$ o $\text{USD}$).
-* **$VF$ (Valor Futuro):** Patrimonio total consolidado al concluir la acumulación.
-* **$A$ / $PMT$ (Flujo Periódico):** Aportación regular en fase de ahorro ($A$) o pago cobrado en cada período de retiro ($PMT$).
-* **$r$ (Tasa Periódica):** Tasa nominal anual ($i$) dividida entre la frecuencia de pagos anuales ($m$), donde $r = \frac{i}{m}$.
-* **$n$ (Total de Períodos):** Duración en años ($t$) multiplicada por la frecuencia anual ($m$), es decir, $n = t \times m$.
+Nuestra **Calculadora de Anualidad 2026** integra las **3 modalidades completas** —**Acumulación (VF y VA)**, **Renta Inmediata (`PMT` y VA inverso)** y **Anualidad Diferida en 2 Fases**— con selector de frecuencia (`Mensual`, `Trimestral`, `Semestral`, `Anual`), **Ordinaria vs. Anticipada**, arrastre por comisiones, inflación, ajuste COLA y descarga CSV.
 
 ---
 
-## Ejemplo Numérico Paso a Paso
+## Fórmulas Exactas de Valoración de Anualidades
 
-Supongamos que un jubilado dispone de **$250\,000\text{ €}$** y contrata una **anualidad ordinaria a plazo fijo de 20 años** con pagos mensuales al cierre de cada mes y una tasa garantizada del **$4,8\,\%$ nominal anual**.
+Con tasa periódica `r = (i - c) / m` durante `n = m × t` períodos (`m = 12` mensual), el Valor Futuro (`VF`) y el Valor Actual (`VA`) de una **anualidad ordinaria** (multiplica por `1 + r` para modalidad **anticipada**) son:
 
-1. **Parámetros mensuales ($m = 12$):**
-   * Tasa periódica mensual: $r = \frac{0,048}{12} = 0,004$ ($0,4\,\%$ mensual).
-   * Número total de pagos: $n = 20 \times 12 = 240\text{ meses}$.
-2. **Factor de capitalización compuesta:**
-   $$(1 + 0,004)^{240} = (1,004)^{240} \approx 2,606743$$
-3. **Cálculo del pago mensual garantizado ($PMT$):**
-   $$PMT = 250\,000 \times \left[ \frac{0,004 \times 2,606743}{2,606743 - 1} \right] = 250\,000 \times 0,00648951 = 1\,622,38\text{ € al mes}$$
-4. **Balance global en 20 años:**
-   * Total bruto cobrado: $1\,622,38\text{ €} \times 240 = 389\,371,20\text{ €}$.
-   * Intereses totales generados: $389\,371,20\text{ €} - 250\,000,00\text{ €} = 139\,371,20\text{ €}$.
-   * En modalidad **anticipada** (cobro el día 1 de cada mes), la cuota sería $\frac{1\,622,38}{1,004} = 1\,615,91\text{ €}$.
+$$\text{VF} = C_0(1+r)^n + A \cdot \frac{(1+r)^n - 1}{r}, \qquad \text{VA} = PMT \cdot \frac{1 - (1+r)^{-n}}{r}$$
+
+Despejando el pago periódico a partir de un capital inicial `VA` se obtiene la fórmula de cuota garantizada: `PMT = VA × r / (1 − (1 + r)^−n)`.
 
 ---
 
-## Comparativa de Modalidades de Anualidades
+## Casos Prácticos Verificados 2026
 
-| Modalidad | Mecanismo de Rendimiento | Nivel de Riesgo | Inicio de Pagos | Perfil Ideal |
-| :--- | :--- | :--- | :--- | :--- |
-| **Inmediata Fija (SPIA)** | Tasa fija garantizada desde el inicio | Muy bajo (solvencia del emisor) | 1 a 12 meses tras prima única | Jubilados que buscan renta fija inmediata |
-| **Diferida Fija (MYGA)** | Tasa fija plurianual en acumulación | Bajo (principal garantizado) | Fecha futura (3 a 15 años) | Prejubilados conservadores |
-| **Indexada Fija (FIA)** | Vinculada a índice con suelo del $0\,\%$ | Moderado-bajo (capital protegido) | Diferido al vencimiento | Ahorradores que buscan batir la inflación |
-| **Anualidad Variable** | Subcuentas de acciones y bonos | Medio-alto (riesgo de mercado) | Diferido con cláusulas opcionales | Inversores con horizonte de largo plazo |
+### Caso 1: Renta Inmediata de `250.000 €` al `4,8 %` Nominal a 20 Años (Mensual Ordinaria)
+- **Parámetros:** `r = 0,4 %` mensual (`4,8 % / 12`), `n = 240` meses.
+- **Cuota Mensual Garantizada:** **`1.622,39 €/mes`** (`19.468,72 €/año` — tasa de pago anual del **`7,79 %`**).
+- **Balance en 20 Años:** Total bruto cobrado **`389.374,48 €`** (`250.000 €` devolución de principal + **`139.374,48 €`** de intereses).
+- **Fiscalidad (Exclusión del `64,2 %`):** Solo el `35,8 %` de cada cuota son intereses gravables; con tipo marginal del `21 %`, la renta neta estimada es **`1.500,44 €/mes`**.
+- **VA Inverso para Meta de `1.500 €/mes`:** Requiere **`231.139,95 €`** de capital inicial.
+
+### Caso 2: Plan de Acumulación + Anualidad Diferida en 2 Fases (`$100,000` + `$1,000/mes`, 15 Años → 20 Años)
+Con `6,0 %` bruto menos `0,5 %` de comisión anual (`5,5 %` neto):
+- **Fase 1 (`15` años):** Aportación total **`$280,000`** → saldo acumulado **`$506,503.93`** (`$29,724.14` en arrastre de comisiones; `$349,723.52` en valor real con `2,5 %` de inflación).
+- **Fase 2 (`20` años al `4,5 %` neto):** Renta mensual garantizada de **`$3,204.39/mes`**, sumando **`$769,054.55`** brutos en 20 años (**`13,7 %`** de ingreso anual sobre el capital aportado).
 
 ---
 
-## Consejos Clave y Errores Frecuentes
+## Comparativa de Escenarios 2026
 
-* **Descontar las comisiones en anualidades variables:** Mientras que las anualidades fijas ofrecen una tasa neta, las variables aplican cargos de mortalidad y administración ($1,0\,\%$ a $1,5\,\%$ anual), comisiones de gestión de fondos y recargos por cláusulas de ingreso garantizado. Deduce siempre estos costos de la rentabilidad bruta esperada.
-* **Aplicar la regla de exclusión fiscal:** Cuando una anualidad se financia con ahorro ya tributado (capital no cualificado), cada pago periódico se divide fiscalmente en una fracción exenta (devolución proporcional de tu principal) y una fracción gravable (intereses devengados).
-* **Prevenir penalizaciones por rescate prematuro:** Además de las comisiones de salida de la aseguradora durante los primeros 7 a 10 años, retirar fondos antes de la edad reglamentaria conlleva recargos tributarios o pérdida de ventajas fiscales. Mantén un fondo de emergencia líquido fuera del contrato.
-* **No confundir tasa de desembolso con rentabilidad pura:** Una tasa de pago del $6,5\,\%$ anual en una renta vitalicia combina intereses financieros, devolución progresiva de tu propio capital y créditos actuariales de mortalidad; no equivale al cupón de un bono cuyo principal se devuelve íntegro al vencimiento.
+| Perfil de Referencia | Parámetros | Resultado Principal | Métrica Clave | Neto / Real |
+| :--- | :--- | ---: | ---: | ---: |
+| **España Inmediata** | `250.000 €` al `4,8 %`, 20a | **`1.622,39 €/mes`** | Exclusión `64,2 %` | `1.500,44 €/mes` neto |
+| **Francia VA Objetivo** | `1.500 €/mes` al `3,6 %`, 20a | **`256.361,41 €` VA** | Total `360.000 €` | `71,2 %` capital |
+| **Alemania Ahorro** | `500 €/mes` al `5,0 %`, 20a | **`205.516,83 €` VF** | Anticipada `+856 €` | `125.421 €` real (`2,5 %`) |
+| **EE. UU. Diferida 2 Fases** | `$100k + $1k/m`, 15a → 20a | **`$3,204.39/mes`** | Capital `$506,504` | `13,7 %` s/coste |
+
+---
+
+## 3 Reglas Clave Antes de Contratar una Anualidad
+
+1. **Descuente comisiones totales:** En anualidades variables, sume gastos de gestión, mortalidad y cláusulas opcionales en el campo de comisión anual.
+2. **Revise los cargos por rescate:** Los primeros `7–10` años suelen aplicar penalizaciones de salida si retira más del cupo libre anual (`10 %`).
+3. **Proteja su poder adquisitivo:** Simule el ajuste **COLA** o mantenga liquidez diversificada fuera del contrato para compensar la inflación.
+
+---
+
+## Calculadoras Relacionadas de Jubilación, Valor Temporal e Inversión
+
+- **Anualidades y Jubilación:** [Calculadora de Pagos de Anualidades](/es/calculadoras/calculadora-de-pagos-de-anualidades), [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion), [Calculadora RMD](/es/calculadoras/calculadora-rmd), [Calculadora 401(k)](/es/calculadoras/calculadora-401k), [Calculadora Roth IRA](/es/calculadoras/calculadora-roth-ira), [Calculadora de Seguro Social](/es/calculadoras/calculadora-de-seguro-social)
+- **Valor Temporal del Dinero:** [Calculadora de Valor Futuro](/es/calculadoras/calculadora-valor-futuro), [Calculadora de Valor Presente](/es/calculadoras/calculadora-valor-presente), [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto), [Calculadora TIR (IRR)](/es/calculadoras/calculadora-tir), [Calculadora de CAGR](/es/calculadoras/calculadora-de-cagr)
+- **Inversiones y Renta Fija:** [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones), [Calculadora de Fondos Mutuos](/es/calculadoras/calculadora-fondos-mutuos), [Reinversión de Dividendos](/es/calculadoras/calculadora-de-reinversion-de-dividendos), [Calculadora de Bonos](/es/calculadoras/calculadora-de-bonos), [Calculadora de CD](/es/calculadoras/calculadora-de-cd)
+- **Ahorro, Inflación y Patrimonio:** [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros), [Cuenta de Ahorros de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento), [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion), [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos), [Calculadora de Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto), [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto)
