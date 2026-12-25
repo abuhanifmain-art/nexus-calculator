@@ -1,73 +1,87 @@
 ---
-title: "Calculateur de Remboursement de Prêt Hypothécaire"
-metaTitle: "Calculateur de Remboursement Anticipé Crédit Immobilier"
-description: "Simulez le remboursement anticipé de votre crédit immobilier : calculez la réduction de durée, les économies d'intérêts et l'impact de versements supplémentaires."
-metaDescription: "Simulez le remboursement anticipé ou la hausse de mensualité de votre prêt immobilier : calculez la durée gagnée, les intérêts économisés et les IRA."
-metaKeywords: "calculateur remboursement prêt hypothécaire, remboursement anticipé crédit immobilier, modulation échéance prêt, indemnités remboursement anticipé IRA, capital restant dû"
+title: "Calculateur de Remboursement Anticipé Crédit Immobilier"
+metaTitle: "Calculateur Remboursement Anticipé Crédit 2026"
+description: "Simulez le remboursement anticipé de votre prêt immobilier : versements extra, réduction de durée vs mensualité, plafond IRA Art. R313-25 et économie d'assurance."
+metaDescription: "Calculateur remboursement anticipé crédit immobilier 2026 : simulez versements extra, réduction durée vs mensualité, plafond IRA Art. R313-25 et CSV."
+metaKeywords: "calculateur remboursement anticipe credit immobilier 2026, indemnite remboursement anticipe ira r313-25, reduire duree ou mensualite, modulation echeance pret"
 faqs:
-  - question: "Lors d'un remboursement anticipé partiel, vaut-il mieux réduire la durée ou réduire la mensualité ?"
-    answer: "Sur le plan strictement financier, réduire la durée résiduelle en conservant la même mensualité est beaucoup plus rentable. En raccourcissant le prêt de plusieurs années, vous stoppez l'accumulation des intérêts composés et vous supprimez autant de mois de cotisations d'assurance emprunteur. Réduire la mensualité ne se justifie que si vous souhaitez alléger immédiatement votre taux d'endettement pour dégager du reste à vivre ou réemprunter."
-  - question: "Comment sont plafonnées les Indemnités de Remboursement Anticipé (IRA) ?"
-    answer: "En France (article R313-25 du Code de la consommation), l'indemnité ne peut jamais dépasser le plus faible des deux plafonds suivants : 6 mois d'intérêts sur le capital remboursé par anticipation au taux moyen du prêt, ou 3 % du capital restant dû avant le remboursement. En Belgique, l'indemnité de remploi sur un crédit hypothécaire aux particuliers est légalement limitée à 3 mois d'intérêts sur le montant remboursé."
-  - question: "Dans quelles situations est-on légalement exonéré de pénalités de remboursement anticipé ?"
-    answer: "En droit français (article L313-48 du Code de la consommation), aucune indemnité d'IRA n'est due pour les contrats conclus depuis le 1er juillet 1999 lorsque le remboursement anticipé est motivé par la vente du logement faisant suite à un changement du lieu d'activité professionnelle de l'emprunteur ou de son conjoint, par le décès ou par la cessation forcée de l'activité professionnelle (licenciement) de ces derniers."
-  - question: "Pourquoi la modulation d'échéance à la hausse est-elle souvent préférable à un remboursement partiel ?"
-    answer: "La plupart des contrats de prêt immobilier à taux fixe comportent une clause de modulation d'échéance permettant d'augmenter sa mensualité de 10 % à 30 % une fois par an après la première ou la deuxième année. Contrairement au remboursement anticipé par apport de capital, l'augmentation de la mensualité via cette clause contractuelle réduit automatiquement la durée du prêt sans déclencher aucune indemnité de remboursement anticipé (0 € d'IRA)."
-  - question: "La banque peut-elle refuser un remboursement anticipé partiel de faible montant ?"
-    answer: "En France, le prêteur a le droit d'interdire dans le contrat les remboursements anticipés partiels inférieurs ou égaux à 10 % du montant initial du prêt, sauf s'il s'agit de solder définitivement le reliquat du crédit (article L313-47 du Code de la consommation). Au Canada, les prêts hypothécaires fermés prévoient généralement un privilège annuel de remboursement anticipé sans pénalité compris entre 10 % et 20 % du capital initial."
+  - question: "Vaut-il mieux réduire la durée ou réduire la mensualité lors d'un remboursement anticipé partiel ?"
+    answer: "Réduire la durée résiduelle en conservant la même mensualité est toujours beaucoup plus rentable, car cela stoppe plus tôt les intérêts composés et supprime autant de mois d'assurance emprunteur. Sur un CRD de 215 000 € à 3,55 % sur 20 ans, un apport de 25 000 € au 12e mois économise 12 051,24 € d'intérêts supplémentaires en réduisant la durée plutôt que la mensualité, tandis que baisser la mensualité libère 150,91 €/mois."
+  - question: "Comment sont légalement plafonnées les IRA en France en 2026 (Art. R313-25) ?"
+    answer: "L'article R313-25 du Code de la consommation plafonne l'Indemnité de Remboursement Anticipé (IRA) au plus faible des deux montants suivants : 6 mois d'intérêts sur le capital remboursé par anticipation au taux moyen du prêt, ou 3 % du capital restant dû avant l'opération. Sur 25 000 € remboursés à 3,55 %, le plafond de 6 mois d'intérêts limite les IRA à 443,75 €."
+  - question: "Dans quels cas est-on légalement exonéré d'IRA selon l'article L313-48 ?"
+    answer: "Pour tout prêt immobilier conclu depuis le 1er juillet 1999, aucune indemnité d'IRA ne peut être facturée si le remboursement anticipé résulte de la vente du bien suite à un changement du lieu d'activité professionnelle de l'emprunteur ou de son conjoint, du décès ou de la cessation forcée d'activité professionnelle (licenciement)."
+  - question: "Pourquoi la modulation d'échéance à la hausse échappe-t-elle souvent aux IRA ?"
+    answer: "La plupart des contrats de prêt immobilier prévoient une clause de modulation permettant d'augmenter sa mensualité de 10 % à 30 % par an. Contrairement à un apport ponctuel en capital, activer cette clause raccourcit automatiquement la durée du crédit et réduit l'assurance emprunteur avec 0 € d'IRA."
+  - question: "La banque peut-elle refuser un petit remboursement anticipé partiel ?"
+    answer: "Oui. Selon l'article L313-47 du Code de la consommation, le contrat de prêt peut interdire les remboursements anticipés partiels inférieurs ou égaux à 10 % du montant initial emprunté, sauf s'il s'agit de solder définitivement le reliquat du crédit."
+  - question: "Quel rendement brut doit offrir un placement pour battre un remboursement anticipé ?"
+    answer: "Rembourser un crédit immobilier procure un gain garanti et exonéré d'impôt égal au taux nominal du prêt (plus l'économie d'assurance emprunteur). Pour battre un emprunt à 3,55 % avec un placement soumis au PFU de 30 %, le placement doit rapporter au minimum 5,07 % brut par an (3,55 % divisé par 0,70)."
+  - question: "Un rachat de crédit est-il préférable à une hausse de mensualité ?"
+    answer: "Le rachat de crédit n'est gagnant que si l'écart de taux (souvent 0,70 à 1,00 point) compense les IRA sur le solde total, les frais de garantie et de dossier, et dépasse même le gain de votre plan de modulation. Notre onglet Rachat vs Extra compare automatiquement le rachat au calendrier initial et à votre scénario accéléré."
+  - question: "Comment l'assurance emprunteur influence-t-elle le gain net d'un remboursement anticipé ?"
+    answer: "Chaque mois de durée supprimé annule une cotisation mensuelle d'assurance emprunteur. Avec une cotisation de 62,50 €/mois, gagner 65 mois de durée ajoute 4 062,50 € d'économie directe en plus de la baisse des intérêts bancaires."
 ---
 
-Accélérer l'extinction d'un crédit immobilier ou d'un prêt hypothécaire constitue l'un des placements sans risque les plus efficaces lorsqu'on détient un emprunt souscrit à un taux supérieur à $3\text{ \%}$. Dans un tableau d'amortissement classique à échéances constantes, les intérêts mensuels sont calculés sur le **capital restant dû** ($\text{CRD}$). Par conséquent, chaque euro ou dollar versé en supplément de l'échéance normale vient amputer directement le capital principal : ce montant ne produira plus jamais d'intérêts jusqu'à la fin du contrat et supprime également les dernières mensualités d'assurance emprunteur lorsque la durée du prêt est raccourcie.
+Accélérer l'extinction d'un crédit immobilier constitue un placement garanti, totalement net d'impôt, dont le rendement équivaut au taux nominal du prêt majoré des cotisations d'assurance emprunteur évitées. Comme les intérêts mensuels sont recalculés chaque mois sur le **capital restant dû (CRD)**, tout euro versé en supplément raccourcit durablement le tableau d'amortissement.
 
-## Mécanique actuarielle : comment un versement supplémentaire réduit la durée résiduelle
+Ce **Calculateur de Remboursement Anticipé 2026** réunit quatre moteurs actuariels dans une seule interface : **Versements Extra & Bihebdomadaire**, **Réduction de Durée vs Baisse de Mensualité**, **Rembourser vs Placer à Effort Égal (PFU 30 %)** et **Rachat de Crédit vs Plan Accéléré**, avec intégration automatique des plafonds légaux **IRA (Art. R313-25)** et du seuil minimal de `10 %` (**Art. L313-47**).
 
-À chaque échéance mensuelle $k$, la mensualité constante hors assurance ($M$) se décompose entre la part d'intérêts ($I_k$) et la part de capital amorti ($C_k$) selon le taux mensuel $i = \frac{r_{\text{annuel}}}{12}$ :
+## Mécanique Actuarielle, Plafond IRA et Seuil de Rendement
 
-$$I_k = \text{CRD}_{k-1} \times i \quad \text{et} \quad C_k = M - I_k$$
+Pour un capital restant dû `CRD`, un taux mensuel `i = t / 12`, une mensualité hors assurance `M` et une modulation mensuelle supplémentaire `E`, la nouvelle durée `n_nouveau` et le plafond légal d'Indemnité de Remboursement Anticipé `IRA_max` (Art. `R313-25`) sont définis par :
 
-Lorsque l'emprunteur décide, à un instant où le capital restant dû est $\text{CRD}$, d'injecter un remboursement anticipé partiel unique ($V_{\text{unique}}$) et/ou d'augmenter sa mensualité récurrente d'un montant $\Delta M$, le nouveau solde de dette devient $\text{CRD} - V_{\text{unique}}$ et la nouvelle échéance s'élève à $M + \Delta M$.
+$$n_{\text{nouveau}} = \frac{-\ln\!\left(1 - \frac{\text{CRD} \cdot i}{M + E}\right)}{\ln(1 + i)}, \qquad \text{IRA}_{\max} = \min\!\left(V \cdot \frac{t}{2},\; 0{,}03 \cdot \text{CRD}\right), \qquad r_{\text{seuil}} = \frac{t}{1 - \tau_{\text{PFU}}}$$
 
-Le nouveau nombre de mois restants ($n_{\text{nouveau}}$) nécessaire pour éteindre totalement la dette s'obtient en inversant la formule d'annuité par le logarithme népérien :
+Où :
+* **CRD** : capital restant dû avant le versement anticipé `V`.
+* **M + E** : nouvelle mensualité hors assurance après modulation à la hausse.
+* **IRA_max** : plafond légal français (`6` mois d'intérêts sur le montant remboursé `V`, sans jamais excéder `3 %` du `CRD` avant opération).
+* **r_seuil** : rendement brut annuel requis sur un support fiscalisé au PFU (`30 %`) pour égaler l'économie sans risque du crédit.
 
-$$n_{\text{nouveau}} = \frac{\ln\left( \frac{M + \Delta M}{(M + \Delta M) - (\text{CRD} - V_{\text{unique}}) \times i} \right)}{\ln(1 + i)}$$
+## Exemple Chiffré 2026 : `215 000 €` de CRD à `3,55 %` sur `20` Ans
 
-L'économie nette générée ($\text{Gain}_{\text{net}}$) cumule la réduction des intérêts et les mois d'assurance emprunteur économisés ($A_{\text{mensuelle}}$), diminués de l'éventuelle Indemnité de Remboursement Anticipé ($\text{IRA}$) :
+Prenons un prêt initial de **`250 000 €`** souscrit il y a `5` ans (`14,0 %` déjà amorti), présentant un **`CRD` de `215 000 €`** au taux fixe de **`3,55 %`** sur **`20` ans (`240` mois)**, avec **`62,50 €/mois`** d'assurance emprunteur. La mensualité hors assurance s'élève à **`1 252,44 €`** et les intérêts restants de référence atteignent **`85 586,67 €`**.
 
-$$\text{Gain}_{\text{net}} = (\text{Intérêts}_{\text{initiaux}} - \text{Intérêts}_{\text{nouveaux}}) + (n_{\text{ancien}} - n_{\text{nouveau}}) \times A_{\text{mensuelle}} - \text{IRA}$$
-
-## Exemple chiffré : prêt de 250 000 € à 3,60 % sur 25 ans
-
-Prenons un emprunteur ayant souscrit un prêt immobilier de **250 000 €** sur **25 ans** ($300\text{ mois}$) au taux nominal fixe de **3,60 %** (taux mensuel $i = 0,003$), assorti d'une assurance emprunteur de $0,30\text{ \%}$ sur le capital initial (**$62,50\text{ €/mois}$**).
-
-- **Référence sans remboursement anticipé** :
-  - Mensualité hors assurance : $M = 250\,000 \times \frac{0,003 \times (1,003)^{300}}{(1,003)^{300} - 1} = \mathbf{1\,265,01\text{ €}}$.
-  - Total des intérêts sur 300 mois : **$129\,503,00\text{ €}$** (plus **$18\,750,00\text{ €}$** d'assurance = **$148\,253,00\text{ €}$** de coût total).
-
-### Option 1 : Modulation de la mensualité de +150 €/mois (sans apport de capital)
-Si l'emprunteur active sa clause de modulation pour ajouter **$150,00\text{ €/mois}$** à son échéance ($M_{\text{nouvelle}} = 1\,415,01\text{ €}$) :
-1. **Nouvelle durée** : $n_{\text{nouveau}} = \frac{\ln(1\,415,01 / (1\,415,01 - 750))}{\ln(1,003)} \approx \mathbf{252,1\text{ mois}}$ (soit **21 ans**).
-2. **Gain financier** : le crédit s'achève **48 mois (4 ans) plus tôt**. Les intérêts descendent à $106\,685\text{ €}$ (gain de **$22\,818\text{ €}$**) et les 48 mois d'assurance supprimés économisent **$3\,000\text{ €}$**, soit un gain net total de **$25\,818\text{ €}$** avec **$0\text{ €}$ d'IRA**.
-
-### Option 2 : Versement unique de 25 000 € au bout de 5 ans (60e mois)
-Au terme de la 5e année ($60\text{ mois}$), le capital restant dû s'élève à **$216\,619,12\text{ €}$**. L'emprunteur injecte **$25\,000\text{ €}$** en choisissant de **maintenir sa mensualité à $1\,265,01\text{ €}$ pour réduire la durée** :
-1. **Nouveau solde et durée** : le capital restant dû tombe à $191\,619,12\text{ €}$ et la durée résiduelle chute de $240\text{ mois}$ à **$199,1\text{ mois}$** (**41 mois supprimés**).
-2. **Pénalité légale (IRA)** : plafonnée à 6 mois d'intérêts sur le montant remboursé ($25\,000 \times 0,036 / 2 = \mathbf{450,00\text{ €}}$).
-3. **Bilan net** : économie de $26\,611\text{ €}$ d'intérêts + 41 mois d'assurance ($2\,562,50\text{ €}$) - $450\text{ €}$ d'IRA = **$28\,723,50\text{ €}$ d'économie nette**.
-
-## Comparatif des stratégies d'accélération (250 000 € à 3,60 % sur 25 ans)
-
-| Stratégie de Remboursement | Mensualité (Hors Assurance) | Durée Totale | Mois Gagnés | Intérêts Totaux | Économie Nette (Intérêts + Assurance - IRA) |
+| Stratégie de Remboursement (2026) | Mensualité Hors Ass. | Durée Finale | Mois Gagnés | Intérêts Restants | Gain Net (Intérêts + Ass. - IRA) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Calendrier initial** | $1\,265,01\text{ €}$ | $300\text{ mois}$ | $0\text{ mois}$ | $129\,503\text{ €}$ | **$0\text{ €}$ (Référence)** |
-| **Modulation $+100\text{ €/mois}$** | $1\,365,01\text{ €}$ | $266\text{ mois}$ | $34\text{ mois}$ | $113\,332\text{ €}$ | **$+18\,296\text{ €}$** (0 € d'IRA) |
-| **Modulation $+200\text{ €/mois}$** | $1\,465,01\text{ €}$ | $239\text{ mois}$ | $61\text{ mois}$ | $100\,736\text{ €}$ | **$+32\,580\text{ €}$** (0 € d'IRA) |
-| **Apport $25\,000\text{ €}$ à 5 ans (Baisse mensualité)** | $1\,119,02\text{ €}$ | $300\text{ mois}$ | $0\text{ mois}$ | $120\,804\text{ €}$ | **$+8\,249\text{ €}$** (dont $450\text{ €}$ d'IRA) |
-| **Apport $25\,000\text{ €}$ à 5 ans (Baisse durée)** | $1\,265,01\text{ €}$ | $259\text{ mois}$ | $41\text{ mois}$ | $102\,892\text{ €}$ | **$+28\,724\text{ €}$** (dont $450\text{ €}$ d'IRA) |
+| **Calendrier initial (référence)** | `1 252,44 €` | `20a 0m` (`240` mois) | `0` mois | `85 586,67 €` | `0,00 €` |
+| **Apport `25 000 €` mois 12 (Baisse mensualité)** | `1 101,53 €` (`-150,91 €`) | `20a 0m` (`240` mois) | `0` mois | `76 179,12 €` | `8 963,80 €` *(IRA `443,75 €`)* |
+| **Apport `25 000 €` mois 12 (Baisse durée)** | `1 252,44 €` | `16a 11m` (`203` mois) | `37` mois | `64 127,88 €` | **`23 327,54 €`** *(incl. `2 312,50 €` ass.)* |
+| **Combiné (`+150 €/mois` modulation + `25 000 €` M12)** | `1 402,44 €` | `14a 7m` (`175` mois) | **`65` mois** | `54 605,03 €` | **`34 600,39 €`** *(incl. `4 062,50 €` ass.)* |
 
-Choisir la **réduction de durée** plutôt que la **réduction de mensualité** lors de l'apport de $25\,000\text{ €}$ à 5 ans procure **$20\,475\text{ €}$ d'économies supplémentaires**.
+Choisir la **réduction de durée** plutôt que la baisse de mensualité pour l'apport de `25 000 €` génère **`12 051,24 €` d'économies d'intérêts supplémentaires** plus `37` mois d'assurance supprimés. En arbitrage patrimonial face à un placement fiscalisé au PFU de `30 %`, un prêt à `3,55 %` impose un **rendement brut seuil de `5,07 %`** (hors économie d'assurance), rendant le remboursement anticipé très compétitif face aux supports sécurisés.
 
-## Arbitrage patrimonial : solder son prêt ou placer sa trésorerie ?
+## Calculatrices Immobilières et Patrimoniales Associées
 
-1. **Crédit à taux bas ($0,90\text{ \%}$ à $2,00\text{ \%}$)** : ne remboursez pas par anticipation. Un placement sans risque (fonds en euros, Livret A, compte à terme) offre un rendement net supérieur au coût du prêt tout en conservant la protection décès-invalidité de l'assurance emprunteur sur la totalité du capital.
-2. **Crédit à taux supérieur à $3,50\text{ \%}$** : le remboursement anticipé agit comme un placement sans risque et totalement net d'impôt dont le rendement équivaut au taux nominal du prêt majoré de l'économie d'assurance.
-3. **Agissez dans le premier tiers du prêt** : plus de $60\text{ \%}$ des intérêts d'un crédit sur 25 ans sont prélevés durant les 9 premières années.
+Comparez votre plan avec notre [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire), testez les durées de référence sur la [Calculatrice Hypothécaire 15 Ans](/fr/calculatrices/calculatrice-hypothecaire-15-ans) et la [Calculatrice Hypothécaire 30 Ans](/fr/calculatrices/calculatrice-hypothecaire-30-ans), ou détaillez chaque échéance dans le [Calculateur d'Amortissement Hypothécaire](/fr/calculatrices/calculateur-amortissement-hypothecaire) et la [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement).
+
+Pour arbitrer un changement de banque ou un nouveau projet, explorez le [Calculateur de Rachat de Crédit Immobilier](/fr/calculatrices/calculateur-de-rachat-de-credit-immobilier), le [Calculateur d'Apport Initial](/fr/calculatrices/calculateur-apport-initial), le [Calculateur d'Abordabilité Maison](/fr/calculatrices/calculateur-abordabilite-maison), le [Calculateur Louer vs Acheter](/fr/calculatrices/calculateur-louer-vs-acheter), le [Calculateur HELOC](/fr/calculatrices/calculateur-heloc), le [Calculateur Prêt FHA](/fr/calculatrices/calculateur-pret-fha), le [Calculateur Prêt Hypothécaire VA](/fr/calculatrices/calculateur-de-pret-hypothecaire-va) et la [Calculatrice Hypothécaire Jumbo](/fr/calculatrices/calculatrice-hypothecaire-jumbo).
+
+Soldez en priorité vos crédits renouvelables via le [Calculateur Remboursement Cartes de Crédit](/fr/calculatrices/remboursement-cartes-de-credit), le [Calculateur de Consolidation de Dettes](/fr/calculatrices/calculateur-de-consolidation-de-dettes), la [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret), le [Calculateur TAEG](/fr/calculatrices/calculateur-taeg) et la [Calculatrice Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet). Comparez enfin le coût d'opportunité boursier avec la [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement), la [Calculatrice de Rendement S&P 500](/fr/calculatrices/calculatrice-de-rendement-sp500), le [Calculateur 401(k)](/fr/calculatrices/calculateur-401k) et la [Calculatrice Roth IRA](/fr/calculatrices/calculatrice-roth-ira).
+
+## Questions Fréquentes
+
+### Vaut-il mieux réduire la durée ou réduire la mensualité lors d'un remboursement anticipé partiel ?
+Réduire la durée résiduelle en conservant la même mensualité est toujours beaucoup plus rentable, car cela stoppe plus tôt les intérêts composés et supprime autant de mois d'assurance emprunteur. Sur un `CRD` de `215 000 €` à `3,55 %` sur `20` ans, un apport de `25 000 €` au `12`e mois économise `12 051,24 €` d'intérêts supplémentaires en réduisant la durée plutôt que la mensualité, tandis que baisser la mensualité libère `150,91 €/mois`.
+
+### Comment sont légalement plafonnées les IRA en France en 2026 (Art. R313-25) ?
+L'article `R313-25` du Code de la consommation plafonne l'Indemnité de Remboursement Anticipé (`IRA`) au plus faible des deux montants suivants : `6` mois d'intérêts sur le capital remboursé par anticipation au taux moyen du prêt, ou `3 %` du capital restant dû avant l'opération. Sur `25 000 €` remboursés à `3,55 %`, le plafond de `6` mois d'intérêts limite les IRA à `443,75 €`.
+
+### Dans quels cas est-on légalement exonéré d'IRA selon l'article L313-48 ?
+Pour tout prêt immobilier conclu depuis le `1`er juillet `1999`, aucune indemnité d'IRA ne peut être facturée si le remboursement anticipé résulte de la vente du bien suite à un changement du lieu d'activité professionnelle de l'emprunteur ou de son conjoint, du décès ou de la cessation forcée d'activité professionnelle (licenciement).
+
+### Pourquoi la modulation d'échéance à la hausse échappe-t-elle souvent aux IRA ?
+La plupart des contrats de prêt immobilier prévoient une clause de modulation permettant d'augmenter sa mensualité de `10 %` à `30 %` par an. Contrairement à un apport ponctuel en capital, activer cette clause raccourcit automatiquement la durée du crédit et réduit l'assurance emprunteur avec `0 €` d'IRA.
+
+### La banque peut-elle refuser un petit remboursement anticipé partiel ?
+Oui. Selon l'article `L313-47` du Code de la consommation, le contrat de prêt peut interdire les remboursements anticipés partiels inférieurs ou égaux à `10 %` du montant initial emprunté, sauf s'il s'agit de solder définitivement le reliquat du crédit.
+
+### Quel rendement brut doit offrir un placement pour battre un remboursement anticipé ?
+Rembourser un crédit immobilier procure un gain garanti et exonéré d'impôt égal au taux nominal du prêt (plus l'économie d'assurance emprunteur). Pour battre un emprunt à `3,55 %` avec un placement soumis au PFU de `30 %`, le placement doit rapporter au minimum `5,07 %` brut par an (`3,55 % / 0,70`).
+
+### Un rachat de crédit est-il préférable à une hausse de mensualité ?
+Le rachat de crédit n'est gagnant que si l'écart de taux (souvent `0,70` à `1,00` point) compense les IRA sur le solde total, les frais de garantie et de dossier, et dépasse même le gain de votre plan de modulation. Notre onglet **Rachat vs Extra** compare automatiquement le rachat au calendrier initial et à votre scénario accéléré.
+
+### Comment l'assurance emprunteur influence-t-elle le gain net d'un remboursement anticipé ?
+Chaque mois de durée supprimé annule une cotisation mensuelle d'assurance emprunteur. Avec une cotisation de `62,50 €/mois`, gagner `65` mois de durée ajoute `4 062,50 €` d'économie directe en plus de la baisse des intérêts bancaires.

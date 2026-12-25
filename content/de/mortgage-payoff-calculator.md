@@ -1,74 +1,87 @@
 ---
 title: "Hypotheken-Tilgungsrechner"
-metaTitle: "Hypotheken-Tilgungsrechner: Sondertilgung & Zinsersparnis"
-description: "Berechnen Sie Restschuld, verkürzte Kreditlaufzeit und Zinsersparnis durch monatliche Mehrleistungen, jährliche Sondertilgungen, Einmalzahlungen oder Zwei-Wochen-Rhythmus."
-metaDescription: "Berechnen Sie Restschuld, verkürzte Laufzeit und Zinsersparnis Ihrer Baufinanzierung durch Sondertilgungen, höhere Raten oder Zwei-Wochen-Rhythmus."
-metaKeywords: "hypotheken tilgungsrechner, sondertilgung rechner, restschuld berechnen, baufinanzierung schneller abbezahlen, zinsersparnis tilgung, tilgungsplan hypothek, umschuldung rechner"
+metaTitle: "Hypotheken-Tilgungsrechner 2026: Sondertilgung"
+description: "Berechnen Sie Restschuld, Zeitgewinn und Zinsersparnis Ihrer Baufinanzierung mit Sondertilgung (5-%-Limit & § 489 BGB), Mehrtilgung, Tilgen vs. Anlegen & Umschuldung."
+metaDescription: "Hypotheken-Tilgungsrechner 2026: Sondertilgung (5 %-Limit & § 489 BGB), monatliche Mehrtilgung, Tilgen vs. Anlegen, Umschuldung & CSV-Tilgungsplan."
+metaKeywords: "hypotheken tilgungsrechner 2026, sondertilgung rechner, baufinanzierung schneller abbezahlen, paragraph 489 bgb, tilgen oder anlegen, umschuldung rechner"
 faqs:
-  - question: "Warum spart eine frühe Sondertilgung so viel mehr Zinsen als derselbe Betrag in späteren Jahren?"
-    answer: "Bei einem Annuitätendarlehen wird jeder getilgte Euro dauerhaft aus der Zinsberechnung genommen. Die dadurch eingesparten Monatszinsen erhöhen im Folgemonat automatisch den regulären Tilgungsanteil, sodass ein Schneeballeffekt entsteht. Eine Sondertilgung im ersten Jahr wirkt über die gesamte Restlaufzeit – derselbe Betrag kurz vor Laufzeitende spart nur noch wenige Monate Zinsen."
-  - question: "Wie funktioniert die zweiwöchentliche Rückzahlung – und bieten Banken im DACH-Raum das an?"
-    answer: "Bei der im nordamerikanischen Raum verbreiteten Zwei-Wochen-Zahlung (Biweekly) überweisen Sie alle 14 Tage genau die Hälfte Ihrer Monatsrate. Da ein Jahr 52 Wochen hat, leisten Sie 26 halbe Raten – also exakt 13 statt 12 volle Monatsraten pro Jahr. Deutsche Banken buchen standardmäßig monatlich ab, doch erzielen Sie exakt denselben Effekt, indem Sie Ihre Monatsrate um ein Zwölftel erhöhen oder jährlich eine 13. Rate als Sondertilgung überweisen."
-  - question: "Wie viel Sondertilgung darf ich bei einer deutschen oder österreichischen Baufinanzierung kostenfrei leisten?"
-    answer: "In Deutschland gewähren die meisten Baufinanzierungsverträge eine kostenfreie Sondertilgungsoption von 5 % der ursprünglichen Darlehenssumme pro Kalenderjahr; höhere Quoten kosten meist einen kleinen Zinsaufschlag. Zusätzlich erlaubt § 489 Abs. 1 Nr. 2 BGB nach zehn Jahren Zinsbindung eine komplett kostenfreie Teil- oder Vollablösung. In Österreich sind bei Fixzinskrediten nach § 20 HIKrG in der Regel 10.000 € pro Jahr pönalefrei."
-  - question: "Wann ist Sondertilgen finanziell sinnvoller als Geld am Kapitalmarkt anzulegen?"
-    answer: "Jede Sondertilgung bringt eine risikofreie, steuerfreie Rendite exakt in Höhe Ihres Darlehenszinssatzes. Bei 4,25 % Sollzins müsste eine sichere Geldanlage in Deutschland vor Abgeltungsteuer und Solidaritätszuschlag (26,375 %) mindestens 5,77 % p. a. erzielen, um netto gleichzuziehen. Nur wenn Ihr Altvertrag noch zu 1 % bis 2 % verzinst ist, sind sichere Festgelder oder Anleihen oft lukrativer."
-  - question: "Welche Besonderheit gilt für Sondertilgungen bei einer vermieteten Immobilie?"
-    answer: "Bei vermieteten Objekten mindern Schuldzinsen als Werbungskosten Ihre steuerpflichtigen Mieteinkünfte. Wer ein Vermietungsdarlehen mit 4,25 % Zins vorzeitig tilgt, spart bei einem persönlichen Grenzsteuersatz von 42 % effektiv nur rund 2,47 % nach Steuern. Darum sollten freie Mittel steuerlich fast immer zuerst in die Entschuldung des selbstgenutzten Eigenheims fließen."
+  - question: "Wie viel Sondertilgung darf ich bei einer deutschen Baufinanzierung kostenfrei leisten?"
+    answer: "Die meisten deutschen Annuitätendarlehen enthalten eine vertragliche Sondertilgungsoption von 5 % der ursprünglichen Darlehenssumme pro Kalenderjahr ohne Vorfälligkeitsentschädigung. Bei 320.000 € Ausgangskredit entspricht das 16.000 € pro Jahr; höhere Beträge vor Ablauf der Zinsbindung lösen meist eine Vorfälligkeitsgebühr oder Bankzustimmung aus."
+  - question: "Wann greift das kostenfreie Sonderkündigungsrecht nach § 489 Abs. 1 Nr. 2 BGB?"
+    answer: "Nach § 489 Abs. 1 Nr. 2 BGB darf jeder Darlehensnehmer einen gebundenen Immobilienkredit exakt zehn Jahre nach vollständigem Empfang des Darlehens ganz oder teilweise kostenfrei kündigen – mit einer gesetzlichen Kündigungsfrist von sechs Monaten. Eine Vorfälligkeitsentschädigung entfällt vollständig, auch bei 15- oder 20-jährigen Zinsbindungen."
+  - question: "Spart eine Laufzeitverkürzung mehr Zinsen als eine Ratenabsenkung nach einer Einmalzahlung?"
+    answer: "Ja, deutlich. Bei 265.000 € Restschuld zu 3,85 % Sollzins (22 Jahre Restlaufzeit) spart eine Einmalzahlung von 12.000 € im 12. Monat rund 8.674,75 € mehr Gesamtzinsen, wenn die Monatsrate von 1.489,71 € konstant bleibt und sich die Laufzeit verkürzt. Eine Ratenabsenkung senkt dagegen die Pflichtrate sofort auf 1.420,21 € (+69,51 €/Monat Luft)."
+  - question: "Welche Vorsteuerrendite braucht eine Geldanlage, um eine Sondertilgung zu schlagen?"
+    answer: "Jeder gesparte Zinseuro bei einem selbstgenutzten Eigenheim ist eine risikofreie, steuerfreie Nettorendite in Höhe Ihres Sollzinses. Bei 3,85 % Sollzins und 26,375 % Abgeltungssteuer inkl. Solidaritätszuschlag muss eine jährlich besteuerte Anlage mindestens 5,23 % p. a. vor Steuern erwirtschaften (3,85 % geteilt durch 0,73625)."
+  - question: "Warum ist Sondertilgen bei einer vermieteten Immobilie steuerlich oft weniger attraktiv?"
+    answer: "Bei vermieteten Objekten setzen Sie Darlehenszinsen als Werbungskosten ab. Bei 3,85 % Sollzins und 42 % persönlichem Grenzsteuersatz liegt Ihre effektive Nachsteuer-Zinslast nur bei 2,23 %. Freie Liquidität fließt daher steuerlich fast immer zuerst in die Tilgung des selbstgenutzten Eigenheims."
+  - question: "Funktionieren 14-tägige Zahlungen (Biweekly) auch bei deutschen Banken?"
+    answer: "Deutsche Banken buchen Annuitäten standardmäßig monatlich ab. Sie erzielen jedoch praktisch denselben Zinseszinseffekt wie 26 halbe Raten (13 Monatsraten pro Jahr), indem Sie Ihre monatliche Rate per Tilgungssatzwechsel um ein Zwölftel aufstocken oder jährlich eine 13. Rate als Sondertilgung überweisen."
+  - question: "Wann lohnt sich eine Umschuldung mehr als laufende Sondertilgungen?"
+    answer: "Eine Umschuldung nach Zinsbindungsablauf oder gemäß § 489 BGB rechnet sich nur, wenn der Zinsvorteil die Notar- und Grundbuchkosten für die Grundschuldabtretung (ca. 0,2 % bis 0,5 %) sowie eine eventuelle Vorfälligkeitsentschädigung klar übersteigt – und Ihr laufendes Sondertilgungskonzept übertrifft."
+  - question: "Wie unterscheidet sich die Sondertilgungsregel in Österreich, Frankreich und Spanien?"
+    answer: "In Österreich sind bei Fixzinskrediten nach § 20 HIKrG in der Regel 10.000 € binnen zwölf Monaten pönalefrei. Frankreich deckelt die Entschädigung (IRA) nach Art. R313-25 auf maximal 6 Monatszinsen bzw. 3 % der Restschuld. Spanien wendet 2026 wieder die Ley-5/2019-Obergrenzen an (2 % bzw. 1,5 % bei Fixzins; 0,25 % bzw. 0,15 % bei variablem Zins)."
 ---
 
-## Restschuld gezielt abbauen: Wie Sondertilgungen die Kreditlaufzeit verkürzen
+Bei einer langfristigen Baufinanzierung verschlingen Zinsen über 20 bis 30 Jahre häufig nahezu die Hälfte der ursprünglichen Darlehenssumme. Durch eine gezielte **monatliche Mehrtilgung**, eine **jährliche Sondertilgung** im Rahmen des vertraglichen `5 %`-Kontingents oder eine frühe **Einmalzahlung** drücken Sie Ihre Restschuld dauerhaft nach unten und verkürzen den Tilgungsplan um viele Jahre.
 
-Bei einer klassischen Immobilienfinanzierung fressen die Zinsen in den ersten Jahren den Großteil Ihrer monatlichen Belastung auf. Wer sich schlicht auf die vertragliche Pflichtrate verlässt, zahlt über 25 oder 30 Jahre häufig mehr als die Hälfte der ursprünglichen Kreditsumme allein an Zinsen. Der **Hypotheken-Tilgungsrechner** macht den stärksten Gegenhebel transparent: Mit überschaubaren **monatlichen Aufstockungen**, **jährlichen Sondertilgungen** aus Bonus oder Steuerrückerstattung, einer **Einmalzahlung** aus Erbschaft oder einem **13-Raten-Jahresrhythmus** schmilzt die Restschuld spürbar schneller – und Sie rücken das Datum der kompletten Schuldenfreiheit um Jahre nach vorn.
+Dieser **Hypotheken-Tilgungsrechner 2026** vereint vier spezialisierte Analyse-Modi: **Sondertilgung & 14-Tage-Rhythmus**, **Laufzeitverkürzung vs. Ratenabsenkung**, **Tilgen vs. Anlegen bei identischem Budget** (inkl. `26,375 %` Abgeltungssteuer-Hürde) sowie **Umschuldung vs. Sondertilgung** – inklusive automatischer Prüfung des `5 %`-Limits und des **`§ 489 Abs. 1 Nr. 2 BGB`** Sonderkündigungsrechts.
 
-## Mathematik der beschleunigten Entschuldung
+## Mathematik der beschleunigten Tilgung und Vorsteuer-Hürde
 
-Solange Sie ausschließlich eine feste Monatsrate `R` zahlen, folgt der Tilgungsplan einem starren Rhythmus. Fließen dagegen zusätzliche Beträge direkt in die Kapitalrückführung, schrumpft die Restschuld `S_t` Monat für Monat schrittweise nach der rekursiven Tilgungsgleichung:
+Für eine aktuelle Restschuld `S`, einen monatlichen Sollzins `i = p / 12`, eine reguläre Annuität `R` und eine laufende monatliche Mehrtilgung `E` berechnen sich die verkürzte Restlaufzeit `n_neu` sowie die erforderliche Vorsteuerrendite `r_huerde` einer steuerpflichtigen Alternativanlage wie folgt:
 
-```text
-Monatlicher Zinsanteil:  Z_t = S_(t−1) × i
-Reguläre Tilgung:        T_t = R − Z_t
-Neue Restschuld:         S_t = S_(t−1) − (T_t + E_t)
+$$R = S \cdot \frac{i(1 + i)^n}{(1 + i)^n - 1}, \qquad n_{\text{neu}} = \frac{-\ln\!\left(1 - \frac{S \cdot i}{R + E}\right)}{\ln(1 + i)}, \qquad r_{\text{Hürde}} = \frac{p \cdot (1 - \tau_{\text{Verm}})}{1 - \tau_{\text{Abg}}}$$
 
-Restlaufzeit bei konstant erhöhter Monatsrate (R_gesamt = R + E):
-n_neu = −ln(1 − (S_0 × i) / R_gesamt) / ln(1 + i)
-```
+Dabei bedeuten:
+* **S**: verbleibende Restschuld zu Beginn Ihrer Berechnung.
+* **R + E**: kombinierte monatliche Zahlung aus regulärer Rate und laufender Aufstockung.
+* **n_neu**: neue Restlaufzeit in Monaten bis zur kompletten Entschuldung (`0 €` Restschuld).
+* **r_Hürde**: erforderliche Bruttorendite einer Geldanlage bei `26,375 %` Abgeltungssteuer inkl. Soli (`tau_Verm = 0` beim Eigenheim, bzw. Ihr persönlicher Grenzsteuersatz bei steuerlich absetzbarer Vermietung).
 
-Die Variablen bedeuten:
-- **S_0**: aktuelle Restschuld zu Beginn Ihrer Simulation
-- **i**: monatlicher Sollzins (`gebundener Jahreszins / 12`)
-- **R**: bisherige vertragliche Monatsrate aus Zins und Tilgung
-- **E_t**: freiwillige Extraleistung im Monat `t` (monatliche Aufstockung, anteilige 13. Rate, jährliche Sondertilgung oder Einmalbetrag)
-- **n_neu**: neue Restlaufzeit in Monaten bis zur vollständigen Entschuldung
+## Durchgerechnetes Beispiel 2026: `265.000 €` Restschuld zu `3,85 %` (`22` Jahre)
 
-Die geschlossene Logarithmusformel zeigt eindrucksvoll, warum der Effekt überproportional ausfällt: Da `R_gesamt` im Nenner steht und jeder zusätzliche Euro die Zinsbasis aller künftigen Monate dauerhaft verkleinert, verkürzt schon eine moderate Ratensteigerung die Laufzeit dramatisch.
+Ausgangspunkt ist ein Annuitätendarlehen über ursprünglich **`320.000 €`** (vor `4` Jahren gestartet, **`17,2 %`** bereits getilgt) mit **`265.000 €` Restschuld**, **`3,85 %` gebundenem Sollzins** und **`22` Jahren (`264` Monaten)** Restlaufzeit. Die reguläre Monatsrate beträgt **`1.489,71 €`**, die Basis-Restzinsen belaufen sich auf **`128.284,43 €`**. Die typische kostenfreie `5 %`-Sondertilgungsgrenze liegt bei **`16.000 €/Jahr`**, und das gesetzliche **`§ 489 BGB`**-Sonderkündigungsrecht greift in **`6` Jahren**.
 
-## Durchgerechnetes Beispiel: 280.000 € Restschuld gezielt entschlacken
-
-Ausgangspunkt sei eine bestehende Baufinanzierung mit **280.000 € Restschuld**, einem Sollzins von **4,25 % p. a.** (`i = 0,0425 / 12 = 0,00354167`) und **25 Jahren Restlaufzeit** (`n = 300 Monate`).
-
-1. **Basis-Szenario ohne Sondertilgung:** Die reguläre Monatsrate beträgt **1.516,87 €**. Über 300 Monate entstehen noch **175.060,00 €** an reinen Zinskosten (Gesamtzahlung **455.060,00 €**).
-2. **Dauerhafte Aufstockung um 250 € pro Monat:** Erhöht der Kreditnehmer seine Leistung per Tilgungssatzwechsel oder Dauerauftrag auf **1.766,87 €**, verkürzt sich die Restlaufzeit gemäß Logarithmusformel auf **233,03 Monate** (233 volle Raten plus eine kleine Schlussrate im 234. Monat, also **19 Jahre und 6 Monate**).
-3. **Konkrete Zins- und Zeitersparnis:** Das Darlehen ist **5 Jahre und 6 Monate (66 Monate)** früher vollständig abbezahlt. Die gesamten Restzinsen sinken von **175.060,00 €** auf **131.725,73 €** – eine garantierte, steuerfreie Ersparnis von **43.334,27 €**.
-
-## Strategievergleich: Fünf Tilgungshebel auf 280.000 € im direkten Test
-
-Welche Methode bringt pro eingesetztem Euro den größten Hebel? Die folgende Übersicht vergleicht fünf praxistaugliche Rückzahlungsstrategien für dasselbe Darlehen (**280.000 €**, **4,25 % Sollzins**, **25 Jahre Ausgangslaufzeit**):
-
-| Tilgungsstrategie | Zusätzlicher Aufwand | Neue Restlaufzeit | Verkürzung | Gesamtzinsen | Zinsersparnis |
+| Tilgungsstrategie (2026) | Monatliche Rate / Extra | Neue Restlaufzeit | Zeitgewinn | Restzinsen | Netto-Ersparnis |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Regulärer Tilgungsplan** | 0 € | 25 J. 0 M. (300 M.) | 0 M. | 175.060,00 € | 0,00 € |
-| **Zweiwöchentlich (13. Rate/Jahr)** | +126,41 €/Monat | 21 J. 10 M. (262 M.) | **3 J. 2 M.** | 149.946,78 € | **25.113,23 €** |
-| **Einmal-Sondertilgung (Monat 12)** | 15.000 € einmalig | 22 J. 10 M. (274 M.) | **2 J. 2 M.** | 150.358,74 € | **24.701,27 €** |
-| **Jährliche Sondertilgung** | 3.000 € pro Jahr | 19 J. 8 M. (236 M.) | **5 J. 4 M.** | 133.471,44 € | **41.588,57 €** |
-| **Monatliche Mehrtilgung** | +250 €/Monat | 19 J. 6 M. (234 M.) | **5 J. 6 M.** | 131.725,73 € | **43.334,27 €** |
-| **Kombination (+250 €/M. + 3.000 €/J.)** | 6.000 €/Jahr gesamt | 16 J. 1 M. (193 M.) | **8 J. 11 M.** | 107.343,69 € | **67.716,31 €** |
+| **Regulärer Tilgungsplan** | `1.489,71 €/Monat` | `22 J. 0 M.` (`264` M.) | `0 M.` | `128.284,43 €` | `0,00 €` |
+| **Einmalzahlung `12.000 €` M12 (Rate senken)** | `1.420,21 €/Monat` (`-69,51 €`) | `22 J. 0 M.` (`264` M.) | `0 M.` | `122.768,55 €` | `5.515,89 €` |
+| **Einmalzahlung `12.000 €` M12 (Laufzeit kürzen)** | `1.489,71 €/Monat` | `20 J. 7 M.` (`247` M.) | `1 J. 5 M.` | `114.093,80 €` | **`14.190,63 €`** |
+| **Kombi (`+200 €/M.`, `+5.000 €/J.`, `12.000 €` M12)** | `1.689,71 €/M.` + Sondertilg. | `13 J. 0 M.` (`156` M.) | **`9 J. 0 M.`** | `69.235,54 €` | **`59.014,89 €`** *(brutto `59.048,89 €`)* |
 
-Bemerkenswert ist der Vergleich zwischen **250 € pro Monat** und **3.000 € am Jahresende**: Obwohl beide Varianten exakt **3.000 € pro Jahr** erfordern, spart die monatliche Variante **1.745,70 € mehr Zinsen** und zwei zusätzliche Monate, weil das Geld unterjährig sofort zinsmindernd wirkt. Noch deutlicher beeindruckt die **frühe Einmalzahlung**: 15.000 € im ersten Jahr vernichten durch den Zinseszinseffekt **24.701,27 €** künftige Zinsen – jeder eingesetzte Euro spart **1,65 €** Zinskosten.
+In Jahr 1 summieren sich die Extraleistungen der Kombi-Strategie auf `19.400 €` und überschreiten damit das typische `5 %`-Limit (`16.000 €`) um `3.400 €` – unser Rechner warnt Sie automatisch vor einer potenziellen Gebühr (`34 €` Schätzung) und zeigt, dass das Verschieben von `3.400 €` in Jahr 2 die volle `0 €`-Kostenfreiheit wahrt. Beim Vergleich **Tilgen vs. Anlegen** erfordert ein `3,85 %`-Eigenheimkredit bei `26,375 %` Abgeltungssteuer eine sichere Vorsteuerrendite von **`5,23 %` p. a.**
 
-## Tilgen, Umschulden oder Anlegen? Entscheidungskriterien im DACH-Raum
+## Verwandte Baufinanzierungs- & Vermögensrechner
 
-- **Vorsteuer-Hürde richtig berechnen:** Bei einem Eigenheimkredit wirkt jeder ersparte Zinseuro steuerfrei. Um 4,25 % Sollzins mit einer zinspflichtigen Geldanlage in Deutschland (26,375 % Abgeltungsteuer inkl. Soli) zu schlagen, benötigt die Anlage mindestens **5,77 % Vorsteuerrendite** – in Österreich bei 27,5 % KESt sogar **5,86 %**. Bei alten Niedrigzinsdarlehen (etwa 1,20 % aus 2021) dreht sich die Logik um: Hier lohnt es sich oft mehr, Überschüsse sicher auf Tages- oder Festgeld bis zum Ablauf der Zinsbindung anzusparen und die Restschuld erst bei der Anschlussfinanzierung auf einen Schlag zu drücken.
-- **Tilgungssatzwechsel statt starrer Überweisung nutzen:** Viele deutsche Banken erlauben während der Zinsbindung zwei bis drei kostenfreie Anpassungen des laufenden Tilgungssatzes (meist zwischen 1 % und 5 %). Ein höherer Tilgungssatz automatisiert die schnellere Entschuldung ohne jährliche Stichtagsfrist, während die jährliche Sondertilgung bei Einkommensschwankungen maximale Freiheit bewahrt.
-- **Länderregeln in AT und CH beachten:** In Österreich dürfen Fixzinskredite nach § 20 HIKrG in der Regel bis **10.000 € innerhalb von zwölf Monaten** pönalefrei vorzeitig getilgt werden; darüber hinaus ist die Vorfälligkeitsentschädigung auf maximal 1 % begrenzt. In der Schweiz vergleichen Eigentümer die direkte Tilgung häufig mit der **indirekten Amortisation** über die steuerbegünstigte Säule 3a, weil Hypothekarzinsen dort weiterhin vom steuerbaren Einkommen abziehbar bleiben.
-- **Amortisationsdauer einer Umschuldung und Liquidität prüfen:** Eine Umschuldung nach Zinsbindungsablauf oder gemäß § 489 BGB nach zehn Jahren rechnet sich nur, wenn die monatliche Zinsersparnis die Notar- und Grundbuchkosten für die Grundschuldabtretung (ca. **0,2 % bis 0,5 %**) deutlich vor einem möglichen Verkauf einspielt. Bewahren Sie zudem vor jeder Sondertilgung mindestens drei bis sechs Nettomonatsgehälter plus Instandhaltungsrücklage liquide auf.
+Prüfen Sie Ihre Grundfinanzierung im [Hypothekenrechner](/de/rechner/hypothekenrechner), vergleichen Sie feste Laufzeiten im [15-Jahre-Hypothekenrechner](/de/rechner/15-jahre-hypothekenrechner) und [30-Jahre-Hypothekenrechner](/de/rechner/30-jahre-hypothekenrechner), oder analysieren Sie jeden Monat im [Hypothekentilgung-Rechner](/de/rechner/hypothekentilgung-rechner) und [Tilgungsrechner](/de/rechner/tilgungsrechner).
+
+Für Anschlussfinanzierung und Kaufentscheidung nutzen Sie den [Hypothek-Umschulden-Rechner](/de/rechner/hypothek-umschulden-rechner), den [Anzahlung-Rechner](/de/rechner/anzahlung-rechner), den [Haus-Erschwinglichkeits-Rechner](/de/rechner/haus-erschwinglichkeits-rechner), den [Mieten-vs.-Kaufen-Rechner](/de/rechner/mieten-vs-kaufen-rechner), den [HELOC-Rechner](/de/rechner/heloc-rechner), den [FHA-Kredit-Rechner](/de/rechner/fha-kredit-rechner), den [VA-Hypothekenrechner](/de/rechner/va-hypothekenrechner) und den [Jumbo-Hypothekenrechner](/de/rechner/jumbo-hypothekenrechner).
+
+Tilgen Sie teurere Konsumschulden stets vorrangig über den [Kreditkarten-Abbezahlen-Rechner](/de/rechner/kreditkarten-abbezahlen), den [Schuldenkonsolidierungsrechner](/de/rechner/schuldenkonsolidierungsrechner), den [Kreditrechner](/de/rechner/kreditrechner), den [Effektivzins-Rechner](/de/rechner/effektivzins-rechner) und den [Zinssatzrechner](/de/rechner/zinssatzrechner). Vergleichen Sie anschließend die Opportunitätskosten am Kapitalmarkt im [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner), im [S&P-500-Renditerechner](/de/rechner/sp500-renditerechner), im [401(k)-Rechner](/de/rechner/401k-rechner) und im [Roth-IRA-Rechner](/de/rechner/roth-ira-rechner).
+
+## Häufig Gestellte Fragen
+
+### Wie viel Sondertilgung darf ich bei einer deutschen Baufinanzierung kostenfrei leisten?
+Die meisten deutschen Annuitätendarlehen enthalten eine vertragliche Sondertilgungsoption von `5 %` der ursprünglichen Darlehenssumme pro Kalenderjahr ohne Vorfälligkeitsentschädigung. Bei `320.000 €` Ausgangskredit entspricht das `16.000 €` pro Jahr; höhere Beträge vor Ablauf der Zinsbindung lösen meist eine Vorfälligkeitsgebühr oder Bankzustimmung aus.
+
+### Wann greift das kostenfreie Sonderkündigungsrecht nach § 489 Abs. 1 Nr. 2 BGB?
+Nach `§ 489 Abs. 1 Nr. 2 BGB` darf jeder Darlehensnehmer einen gebundenen Immobilienkredit exakt zehn Jahre nach vollständigem Empfang des Darlehens ganz oder teilweise kostenfrei kündigen – mit einer gesetzlichen Kündigungsfrist von sechs Monaten. Eine Vorfälligkeitsentschädigung entfällt vollständig, auch bei `15`- oder `20`-jährigen Zinsbindungen.
+
+### Spart eine Laufzeitverkürzung mehr Zinsen als eine Ratenabsenkung nach einer Einmalzahlung?
+Ja, deutlich. Bei `265.000 €` Restschuld zu `3,85 %` Sollzins (`22` Jahre Restlaufzeit) spart eine Einmalzahlung von `12.000 €` im `12`. Monat rund `8.674,75 €` mehr Gesamtzinsen, wenn die Monatsrate von `1.489,71 €` konstant bleibt und sich die Laufzeit verkürzt. Eine Ratenabsenkung senkt dagegen die Pflichtrate sofort auf `1.420,21 €` (`+69,51 €/Monat` Luft).
+
+### Welche Vorsteuerrendite braucht eine Geldanlage, um eine Sondertilgung zu schlagen?
+Jeder gesparte Zinseuro bei einem selbstgenutzten Eigenheim ist eine risikofreie, steuerfreie Nettorendite in Höhe Ihres Sollzinses. Bei `3,85 %` Sollzins und `26,375 %` Abgeltungssteuer inkl. Solidaritätszuschlag muss eine jährlich besteuerte Anlage mindestens `5,23 %` p. a. vor Steuern erwirtschaften (`3,85 % / 0,73625`).
+
+### Warum ist Sondertilgen bei einer vermieteten Immobilie steuerlich oft weniger attraktiv?
+Bei vermieteten Objekten setzen Sie Darlehenszinsen als Werbungskosten ab. Bei `3,85 %` Sollzins und `42 %` persönlichem Grenzsteuersatz liegt Ihre effektive Nachsteuer-Zinslast nur bei `2,23 %`. Freie Liquidität fließt daher steuerlich fast immer zuerst in die Tilgung des selbstgenutzten Eigenheims.
+
+### Funktionieren 14-tägige Zahlungen (Biweekly) auch bei deutschen Banken?
+Deutsche Banken buchen Annuitäten standardmäßig monatlich ab. Sie erzielen jedoch praktisch denselben Zinseszinseffekt wie `26` halbe Raten (`13` Monatsraten pro Jahr), indem Sie Ihre monatliche Rate per Tilgungssatzwechsel um ein Zwölftel aufstocken oder jährlich eine `13`. Rate als Sondertilgung überweisen.
+
+### Wann lohnt sich eine Umschuldung mehr als laufende Sondertilgungen?
+Eine Umschuldung nach Zinsbindungsablauf oder gemäß `§ 489 BGB` rechnet sich nur, wenn der Zinsvorteil die Notar- und Grundbuchkosten für die Grundschuldabtretung (ca. `0,2 %` bis `0,5 %`) sowie eine eventuelle Vorfälligkeitsentschädigung klar übersteigt – und Ihr laufendes Sondertilgungskonzept übertrifft.
+
+### Wie unterscheidet sich die Sondertilgungsregel in Österreich, Frankreich und Spanien?
+In Österreich sind bei Fixzinskrediten nach `§ 20 HIKrG` in der Regel `10.000 €` binnen zwölf Monaten pönalefrei. Frankreich deckelt die Entschädigung (*IRA*) nach `Art. R313-25` auf maximal `6` Monatszinsen bzw. `3 %` der Restschuld. Spanien wendet `2026` wieder die `Ley-5/2019`-Obergrenzen an (`2 %` bzw. `1,5 %` bei Fixzins; `0,25 %` bzw. `0,15 %` bei variablem Zins).

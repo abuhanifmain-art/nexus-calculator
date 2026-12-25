@@ -4142,14 +4142,60 @@ Lenders use specific criteria to determine the maximum loan they will offer you.
     },
     title: "Mortgage Payoff Calculator",
     category: "Financial",
-    description: "Calculate remaining loan balance, monthly payments, payoff date, interest savings, and biweekly or extra payoff plans.",
+    description: "Calculate early mortgage payoff savings with extra payments, true biweekly schedules, term reduction vs. recast, invest hurdle rates, and 2026 prepayment rules.",
     meta: {
-      title: "Mortgage Payoff Calculator | Extra Payments & Refinance",
-      description: "Free online Mortgage Payoff Calculator. Estimate early payoff schedules, biweekly payments, extra monthly principal savings, and refinancing comparisons.",
-      keywords: "mortgage payoff calculator, pay off mortgage early, extra payments calculator, biweekly mortgage, early payoff schedule, home loan payoff, refinance break-even",
-      lastUpdated: "2026-05-26"
+      title: "Mortgage Payoff Calculator 2026: Extra & Biweekly",
+      description: "2026 Mortgage Payoff Calculator: model extra payments, true biweekly plans, recast vs. term reduction, invest hurdle rate, refinance break-even & CSV.",
+      keywords: "mortgage payoff calculator 2026, extra mortgage payments calculator, true biweekly mortgage, mortgage recast vs payoff, payoff vs invest calculator, refinance break-even",
+      lastUpdated: "2026-12-25"
     },
-    fields: [],
+    translations: {
+      es: {
+        title: "Calculadora de Pago Anticipado de Hipoteca",
+        description: "Calcula cuánto tiempo e intereses ahorras al amortizar capital extra, pagar quincenalmente, reducir plazo vs. cuota o subrogar tu hipoteca bajo la Ley 5/2019 LCCI.",
+        meta: {
+          title: "Calculadora Pago Anticipado Hipoteca 2026: Ahorro",
+          description: "Calculadora de pago anticipado de hipoteca 2026: simula pagos extra, quincenal, reducir plazo vs. cuota, límites Ley 5/2019 LCCI, subrogación y CSV.",
+          keywords: "calculadora pago anticipado hipoteca 2026, amortizacion anticipada hipoteca, reducir plazo o cuota, comision amortizacion ley 5/2019 lcci, amortizar o invertir"
+        }
+      },
+      fr: {
+        title: "Calculateur de Remboursement Anticipé Crédit Immobilier",
+        description: "Simulez le remboursement anticipé de votre prêt immobilier : versements extra, réduction de durée vs mensualité, plafond IRA Art. R313-25 et économie d'assurance.",
+        meta: {
+          title: "Calculateur Remboursement Anticipé Crédit 2026",
+          description: "Calculateur remboursement anticipé crédit immobilier 2026 : simulez versements extra, réduction durée vs mensualité, plafond IRA Art. R313-25 et CSV.",
+          keywords: "calculateur remboursement anticipe credit immobilier 2026, indemnite remboursement anticipe ira r313-25, reduire duree ou mensualite, modulation echeance pret"
+        }
+      },
+      de: {
+        title: "Hypotheken-Tilgungsrechner",
+        description: "Berechnen Sie Restschuld, Zeitgewinn und Zinsersparnis Ihrer Baufinanzierung mit Sondertilgung (5-%-Limit & § 489 BGB), Mehrtilgung, Tilgen vs. Anlegen & Umschuldung.",
+        meta: {
+          title: "Hypotheken-Tilgungsrechner 2026: Sondertilgung",
+          description: "Hypotheken-Tilgungsrechner 2026: Sondertilgung (5 %-Limit & § 489 BGB), monatliche Mehrtilgung, Tilgen vs. Anlegen, Umschuldung & CSV-Tilgungsplan.",
+          keywords: "hypotheken tilgungsrechner 2026, sondertilgung rechner, baufinanzierung schneller abbezahlen, paragraph 489 bgb, tilgen oder anlegen, umschuldung rechner"
+        }
+      }
+    },
+    defaultValues: {
+      remainingBalance: 280000,
+      originalLoanAmount: 350000,
+      interestRate: 6.5,
+      remainingYears: 25,
+      extraMonthly: 250,
+      extraAnnual: 2000,
+      lumpSum: 15000
+    },
+    fields: [
+      { id: "remainingBalance", label: "Remaining Balance", type: "currency", defaultValue: 280000, min: 1000 },
+      { id: "originalLoanAmount", label: "Original Loan Amount", type: "currency", defaultValue: 350000, min: 1000 },
+      { id: "interestRate", label: "Annual Interest Rate (%)", type: "percent", defaultValue: 6.5, min: 0, max: 25, step: 0.05 },
+      { id: "remainingYears", label: "Remaining Term (Years)", type: "years", defaultValue: 25, min: 1, max: 45, step: 1 },
+      { id: "extraMonthly", label: "Extra Monthly Payment", type: "currency", defaultValue: 250, min: 0 },
+      { id: "extraAnnual", label: "Extra Annual Payment", type: "currency", defaultValue: 2000, min: 0 },
+      { id: "lumpSum", label: "One-Time Lump Sum", type: "currency", defaultValue: 15000, min: 0 }
+    ],
     logicModule: "financial"
   },
   {
