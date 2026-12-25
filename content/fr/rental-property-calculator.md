@@ -1,75 +1,66 @@
 ---
-title: "Calculateur de Propriété Locative"
-metaTitle: "Calculateur de Propriété Locative : Rendement et Flux"
-description: "Évaluez la rentabilité réelle d'un investissement locatif en calculant le revenu net d'exploitation, le flux de trésorerie mensuel, le taux de capitalisation et le rendement sur fonds propres."
-metaDescription: "Analysez la rentabilité de votre investissement locatif : revenu net d'exploitation, flux de trésorerie mensuel, taux de capitalisation et fonds propres."
-metaKeywords: "calculateur de propriété locative, investissement locatif, rentabilité locative, flux de trésorerie immobilier, revenu net d'exploitation, taux de capitalisation, rendement sur fonds propres, tableau d'amortissement"
-faqs:
-  - question: "Quelle différence distingue le rendement brut, le taux de capitalisation et le rendement sur fonds propres ?"
-    answer: "Le rendement brut divise simplement le loyer annuel par le prix d'achat, sans aucune charge. Le taux de capitalisation rapporte le revenu net d'exploitation (loyers encaissés moins vacance et charges d'exploitation) au prix du bien, ce qui permet de comparer deux biens indépendamment du crédit. Le rendement sur fonds propres divise enfin le flux de trésorerie annuel net de crédit par votre apport engagé afin de mesurer l'efficacité réelle de l'effet de levier."
-  - question: "Pourquoi le revenu net d'exploitation exclut-il la mensualité du crédit immobilier ?"
-    answer: "Le revenu net d'exploitation évalue la performance intrinsèque de l'immeuble, indépendamment de la manière dont l'acquéreur le finance. Deux investisseurs achetant le même appartement — l'un au comptant, l'autre avec 80 % d'emprunt — obtiennent exactement le même revenu net d'exploitation et le même taux de capitalisation, mais des flux de trésorerie mensuels très différents."
-  - question: "Comment estimer de façon réaliste la vacance locative et le budget d'entretien annuel ?"
-    answer: "En zone tendue, une vacance locative de 3 % à 5 % (environ deux semaines par an pour les changements de locataire) constitue un socle prudent, contre 7 % à 10 % dans les marchés moins liquides ou étudiants. Pour l'entretien courant et les remplacements d'équipements, provisionnez entre 0,5 % et 1 % de la valeur du bien par an pour un appartement récent, et jusqu'à 1,5 % pour un immeuble ancien."
-  - question: "Faut-il intégrer les frais de notaire et travaux initiaux dans le capital réellement investi ?"
-    answer: "Oui. Le calculateur rapporte par défaut le flux annuel à votre apport initial sur le prix du bien, mais dans la réalité vos liquidités mobilisées incluent aussi les frais d'acquisition (7 % à 8 % dans l'ancien en France, droits d'enregistrement en Belgique, droits de mutation au Québec) ainsi que les travaux de remise en état et l'ameublement. Ajouter ces sommes au capital investi évite de surestimer votre rentabilité."
-  - question: "Un flux de trésorerie légèrement négatif signifie-t-il que l'investissement locatif est perdant ?"
-    answer: "Pas nécessairement. Un flux mensuel négatif (effort d'épargne) indique uniquement que les loyers nets ne couvrent pas à eux seuls la mensualité de crédit. Or chaque échéance du tableau d'amortissement rembourse une part croissante de capital qui enrichit votre patrimoine net. L'essentiel est de vérifier que cet effort mensuel reste soutenable sur toute la durée du prêt et cohérent avec le potentiel de valorisation du secteur."
+metaTitle: "Calculateur Propriété Locative (2026) – Cashflow"
+metaDescription: "Calculez cashflow locatif 2026, NOI, rentabilité nette, Cash-on-Cash frais de notaire inclus, DSCR, TRI 10–30 ans, amortissement LMNP et BRRRR."
+metaKeywords: "calculateur propriete locative, rentabilite locative 2026, cashflow immobilier, lmnp amortissement, frais de notaire tri, dscr locatif"
 ---
 
-Évaluer un bien locatif à partir de son seul rendement brut conduit presque toujours à surestimer sa rentabilité réelle. Entre la **vacance locative**, la taxe foncière, l'assurance propriétaire non occupant, les provisions d'entretien, les frais de gestion déléguée et les charges de copropriété non récupérables, **25 % à 35 % des loyers bruts** s'évaporent avant le paiement de la première échéance bancaire.
+# Calculateur de Propriété Locative : Cashflow, NOI, LMNP & TRI 10 Ans (2026)
 
-Notre **Calculateur de Propriété Locative** croise vos paramètres d'emprunt et l'ensemble des flux d'exploitation pour restituer quatre indicateurs décisifs : le **revenu net d'exploitation (RNE)**, le **flux de trésorerie mensuel**, le **taux de capitalisation** et le **rendement sur fonds propres**.
+Analyser un investissement locatif ne se résume jamais à comparer loyer brut et mensualité bancaire. Négliger les **frais de notaire (`7,5 %–8 %` dans l'ancien)**, les **travaux**, la **vacance locative**, la **taxe foncière**, la **PNO** et les provisions **CapEx** transforme un rendement affiché séduisant en effort d'épargne imprévu.
 
-## Équations Financières de la Rentabilité Locative
+Notre calculateur ci-dessus combine trois moteurs professionnels : **Cashflow Année 1, NOI, Rendement Net, Cash-on-Cash & DSCR** (intégrant frais de notaire et travaux dans l'apport engagé), **Projection 10–30 Ans & TRI Exact** (incluant les 4 moteurs de richesse immobilière et l'amortissement comptable **LMNP au réel**) ainsi qu'un **Module BRRRR** de refinancement. Comparez vos rendements avec notre [Calculateur de Taux de Capitalisation](/fr/calculatrices/calculateur-de-taux-de-capitalisation), la [Calculatrice Immobilier](/fr/calculatrices/calculatrice-immobilier) et la [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire).
 
-L'analyse d'un actif locatif suit trois blocs mathématiques exprimés en **euros (€)**. Pour un prix d'acquisition $P$, un apport initial $E$, un emprunt $C = \max(0,\, P - E)$, un taux annuel $t_{\text{ann}}$ ($r = t_{\text{ann}}/12$) et $A$ années ($n = 12A$ mois), la mensualité fixe vaut :
+## Formules Clés : NOI, Rendement Net, Cash-on-Cash & DSCR
 
-$$M_{\text{crédit}} = C \times \frac{r(1 + r)^n}{(1 + r)^n - 1} \qquad \text{(ou } M_{\text{crédit}} = \frac{C}{n} \text{ si } r = 0\text{)}$$
+À partir du **Revenu Brut Effectif (`EGI = Loyer Brut × (1 − Vacance)`)**, le **Revenu Net d'Exploitation (`NOI = EGI − Charges Non Récupérables`)** et le service annuel de la dette (`ADS`) donnent les ratios bancaires de référence :
 
-À partir du loyer mensuel brut ($L$) et du taux de vacance ($v$), le revenu encaissé effectif ($R_{\text{eff}}$) et les charges d'exploitation mensuelles ($D_{\text{exp}}$) s'écrivent :
+$$
+\text{Cap Rate} = \frac{\text{NOI}}{\text{Prix d'Achat}}, \qquad \text{CoC} = \frac{\text{NOI} - \text{ADS}}{\text{Apport} + \text{Frais Notaire} + \text{Travaux}}, \qquad \text{DSCR} = \frac{\text{NOI}}{\text{ADS}}
+$$
 
-$$R_{\text{eff}} = L \times (1 - v), \qquad D_{\text{exp}} = \frac{T_{\text{fonc}} + A_{\text{PNO}} + M_{\text{ent}}}{12} + (L \times g) + C_{\text{copro}}$$
+Un **DSCR `>= 1,25×`** signifie que les loyers nets couvrent les échéances bancaires avec `25 %` de marge. Simulez vos durées d'emprunt via la [Calculatrice Hypothécaire 30 Ans](/fr/calculatrices/calculatrice-hypothecaire-30-ans), la [Calculatrice Hypothécaire 15 Ans](/fr/calculatrices/calculatrice-hypothecaire-15-ans), le [Calculateur d'Amortissement Hypothécaire](/fr/calculatrices/calculateur-amortissement-hypothecaire) et la [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement).
 
-On en déduit le revenu net d'exploitation annuel, le flux mensuel net de crédit, le taux de capitalisation et le rendement des liquidités engagées :
+## Benchmarks Vérifiés 2026 : France LMNP, DACH AfA, US Locatif & BRRRR
 
-$$\text{RNE}_{\text{ann}} = 12 \times (R_{\text{eff}} - D_{\text{exp}}), \qquad F_m = (R_{\text{eff}} - D_{\text{exp}}) - M_{\text{crédit}}$$
+Chaque chiffre ci-dessous est calculé exactement par notre moteur :
 
-$$\tau_{\text{cap}} = \frac{\text{RNE}_{\text{ann}}}{P} \times 100, \qquad \tau_{\text{fp}} = \frac{12 \times F_m}{E} \times 100$$
+| Scénario Locatif 2026 | Apport Total Engagé | NOI Annuel | Cashflow / mois | Cap Rate (Frais incl.) | Cash-on-Cash | DSCR (`GRM`) | TRI 10 Ans (`Mult.`) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **France LMNP** (`240k €`, `8 %` notaire, `8k €` trav., `3,6 %` 25a, `1 350 €/m`) | `75 200 €` | `11 003,68 €` | `-54,55 €` | `4,58 %` (`4,12 %`) | `-0,87 %` | `0,94×` (`14,8×`) | **`8,14 %`** (`2,18×`) |
+| **Allemagne Kapitalanlage** (`320k €`, `10 %` frais, `3,85 %`, `1 700 €/m`) | `101 000 €` | `15 943,44 €` | **`+128,47 €`** | `4,98 %` (`4,47 %`) | `1,53 %` | `1,11×` (`15,7×`) | **`9,19 %`** (`2,27×`) |
+| **US Maison Locative** (`300k`, `3 %` frais, `6,5 %`, `2 600/m`) | `74 000` | `19 304,80` | **`+91,77`** | `6,43 %` (`6,15 %`) | `1,49 %` | `1,06×` (`9,6×`) | **`13,27 %`** (`3,17×`) |
+| **US BRRRR Travaux** (`200k` + `45k` trav., `7,0 %`, `2 500/m`) | `91 000` | `19 170,00` | **`+533,02`** | `9,59 %` (`7,64 %`) | **`7,03 %`** | **`1,50×`** (`6,7×`) | **`11,89 %`** (`2,43×`) |
 
-### Définition des paramètres d'exploitation
+Regardez l'exemple **France LMNP (`240 000 €`)** : malgré un léger effort d'épargne initial de `54,55 €/mois`, l'amortissement comptable LMNP (`7 067 €/an` sur le bâti et le mobilier) gomme l'imposition locative dès l'Année 1 (`+869 €` de bouclier fiscal). Sur `10` ans, les locataires amortissent **`57 029 €` de capital**, la valorisation ajoute `67 220 €` et le gain net total atteint **`88 906 €`** — soit un **TRI annualisé de `8,14 %`** (`2,18×` la mise). Approfondissez vos calculs avec la [Calculatrice de TRI](/fr/calculatrices/calculatrice-tri), le [Calculateur de ROI](/fr/calculatrices/calculateur-de-roi), le [Calculateur d'Amortissement Comptable](/fr/calculatrices/calculateur-amortissement), le [Calculateur de Rendement Moyen](/fr/calculatrices/calculateur-rendement-moyen) et la [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement).
 
-* **$T_{\text{fonc}}$, $A_{\text{PNO}}$ et $M_{\text{ent}}$** : taxe foncière annuelle, assurance propriétaire non occupant et budget annuel d'entretien courant.
-* **$g$ et $C_{\text{copro}}$** : honoraires d'agence appliqués au loyer brut et quote-part mensuelle de charges de copropriété non récupérables.
-* **$\tau_{\text{cap}}$ et $\tau_{\text{fp}}$** : rendement net avant financement et rendement annuel sur fonds propres mobilisés.
+## Arbitrage Louer vs Acheter, Capacité d'Emprunt & Patrimoine
 
-## Exemple Chiffré Pas à Pas : Bien Locatif à 200 000 €
+En **Mode 3 (BRRRR Refi)**, une opération avec travaux portant la valeur d'un bien de `200 000` (`+45 000` travaux) à `325 000` permet de libérer **`78 875` nets** lors du refinancement à `75 %` LTV, ne laissant que **`12 125` bloqués** tout en conservant un cashflow positif (`+56,83/mois`).
 
-Prenons un lot divisé en deux studios meublés acquis **200 000 €** avec **40 000 € d'apport** (**20 %**), financé par un emprunt de **160 000 €** à **3,60 %** sur **20 ans** ($n = 240$). Le loyer brut atteint **1 500 €/mois** (**9,00 %** brut), avec **5 %** de vacance, **1 200 €/an** de taxe foncière, **240 €/an** d'assurance PNO, **1 200 €/an** d'entretien, **8 %** de gestion déléguée et **60 €/mois** de copropriété non récupérable.
+Pilotez votre projet complet avec [Louer vs Acheter](/fr/calculatrices/calculateur-louer-vs-acheter), le [Calculateur de Loyer](/fr/calculatrices/calculateur-de-loyer), l'[Abordabilité Maison](/fr/calculatrices/calculateur-abordabilite-maison), l'[Apport Initial](/fr/calculatrices/calculateur-apport-initial), le [Calculateur HELOC](/fr/calculatrices/calculateur-heloc), le [Ratio d'Endettement](/fr/calculatrices/calculateur-ratio-endettement), le [Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net), l'[Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu), la [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation) et le [Calculateur de Budget](/fr/calculatrices/calculateur-budget).
 
-1. **Mensualité du crédit** : avec $r = 0{,}003$ et $(1{,}003)^{240} \approx 2{,}052220$,
-   $$M_{\text{crédit}} = 160\,000 \times \frac{0{,}003 \times 2{,}052220}{2{,}052220 - 1} = \mathbf{936{,}18\text{ €/mois}}$$
-2. **Revenu effectif après vacance** : $1\,500 - 75 = \mathbf{1\,425{,}00\text{ €/mois}}$.
-3. **Charges d'exploitation** : taxe foncière (100 €) + assurance (20 €) + entretien (100 €) + gestion (120 €) + copropriété (60 €) $= \mathbf{400{,}00\text{ €/mois}}$.
-4. **RNE et taux de capitalisation** : $\text{RNE}_m = 1\,425 - 400 = 1\,025\text{ €/mois}$, soit **12 300 €/an**, d'où $\tau_{\text{cap}} = 12\,300 / 200\,000 = \mathbf{6{,}15\,\%}$ (un recul de 2,85 points par rapport au brut).
-5. **Flux de trésorerie et enrichissement patrimonial** : $F_m = 1\,025{,}00 - 936{,}18 = \mathbf{+88{,}82\text{ €/mois}}$ (+1 065,86 €/an exact), soit $\tau_{\text{fp}} = 1\,065{,}86 / 40\,000 = \mathbf{2{,}66\,\%}$. De plus, dès la première année du **tableau d'amortissement**, les loyers remboursent **5 565,37 €** de capital, portant l'enrichissement annuel total avant impôt à **6 631,23 €**.
+## Foire Aux Questions (FAQ)
 
-## Comparatif de Scénarios de Financement et d'Exploitation
+### 1. Quelle différence entre rentabilité brute, rentabilité nette (Cap Rate) et Cash-on-Cash ?
+La rentabilité brute divise le loyer annuel par le prix d'achat. La **rentabilité nette (`Cap Rate`)** retranche la vacance et toutes les charges non récupérables (`NOI ÷ Prix`). Le **Cash-on-Cash** intègre le crédit et divise le cashflow annuel par votre apport réel total (apport + frais de notaire + travaux).
 
-Sur ce bien de **200 000 €** loué **1 500 €/mois**, chaque paramètre modifie sensiblement la trésorerie :
+### 2. Comment fonctionne le bouclier fiscal LMNP au réel en 2026 ?
+En Location Meublée Non Professionnelle au régime réel, vous déduisez les intérêts d'emprunt, les charges et l'**amortissement comptable** du bâti (hors terrain) et du mobilier (`7 067 €/an` dans notre exemple à `240 000 €`), ramenant souvent l'impôt locatif à zéro pendant 8 à 12 ans.
 
-|Scénario d'Investissement|RNE Annuel|Mensualité|Flux Mensuel|Taux Cap.|Rend. Fonds Propres|
-|:---|:---|:---|:---|:---|:---|
-|**Référence (gestion 8 %, 20 ans, 3,60 %)**|12 300 €|936,18 €|**+88,82 €**|6,15 %|**2,66 %**|
-|**Autogestion (frais de gestion 0 %)**|13 740 €|936,18 €|**+208,82 €**|6,87 %|**6,26 %**|
-|**Crédit allongé à 25 ans (taux 3,80 %)**|12 300 €|826,97 €|**+198,03 €**|6,15 %|**5,94 %**|
-|**Apport porté à 30 % (60 000 €)**|12 300 €|819,16 €|**+205,84 €**|6,15 %|**4,12 %**|
-|**Vacance 10 % et taux relevé à 4,50 %**|11 400 €|1 012,24 €|**-62,24 €**|5,70 %|**-1,87 %**|
+### 3. Pourquoi un bien avec un cashflow négatif de `-55 €/mois` peut-il dégager `8,14 %` de TRI ?
+Grâce à l'effet de levier du crédit : vos locataires remboursent **`57 029 €` de capital** en 10 ans pendant que le bien entier (`240 000 €`, et non seulement vos `75 200 €` d'apport) s'apprécie avec l'inflation.
 
-Le taux de capitalisation demeure identique (6,15 %) quelles que soient la durée ou la mise de fonds. En revanche, porter l'apport à **60 000 €** abaisse le rendement sur fonds propres à **4,12 %** face au crédit sur 25 ans (**5,94 %**), illustrant la dilution de l'effet de levier bancaire.
+### 4. Pourquoi inclure les frais de notaire dans le calcul de rentabilité ?
+Dans l'ancien, les frais de notaire représentent environ `8 %` (`19 200 €` sur `240 000 €`). Les omettre gonfle artificiellement le rendement net de `4,12 %` à `4,58 %` et fausse complètement le Cash-on-Cash.
 
-## Pièges Fréquents et Spécificités Fiscales Francophones
+### 5. Quel taux d'occupation d'équilibre (Break-Even Occupancy) viser ?
+Plus il est bas, plus votre marge de sécurité est élevée : notre exemple BRRRR équilibre ses charges dès **`73,7 %`** d'occupation, tandis que le scénario LMNP exige `100 %` pour couvrir mensualité et provisions sans effort d'épargne.
 
-* **Intégrer le TAEG complet et les frais d'acquisition** : Ajoutez au taux nominal l'assurance emprunteur et les garanties du **TAEG**, puis additionnez aux liquidités engagées les **frais de notaire** (7 % à 8 % dans l'ancien en France), les **droits d'enregistrement** régionaux en Belgique ou la taxe de bienvenue au Québec afin de mesurer votre rendement sur capital réellement immobilisé.
-* **Mesurer la fiscalité après exploitation** : Tous les ratios affichés s'entendent avant impôt. En **France**, l'écart entre location nue (micro-foncier ou régime réel soumis au barème plus 17,2 % de prélèvements sociaux) et location meublée (LMNP au réel avec amortissement comptable) transforme radicalement le flux net. En **Belgique**, l'imposition s'appuie sur le revenu cadastral indexé et le précompte immobilier ; en **Suisse**, les loyers nets s'intègrent au revenu cantonal et fédéral ; au **Canada**, les intérêts et frais d'exploitation demeurent déductibles.
-* **Isoler les charges propriétaires et le risque énergétique** : Ne saisissez en copropriété que la fraction non récupérable (syndic, assurance immeuble, fonds travaux) et vérifiez les obligations de performance énergétique (**DPE** en France, certificat **PEB** en Belgique) avant toute offre. Prévoyez également une garantie loyers impayés si votre trésorerie reste tendue et testez toujours un scénario dégradé (vacance à 10 % et hausse de taux) pour valider la solidité de votre projet.
+### 6. Les frais de gestion locative s'appliquent-ils en période de vacance ?
+Non : les agences prélèvent `6 %–8 %` uniquement sur les **loyers effectivement encaissés (`EGI`)**. Notre moteur applique fidèlement gestion, entretien et CapEx sur l'EGI.
+
+### 7. Que mesure le ratio DSCR dans un dossier bancaire ?
+Le **DSCR (`NOI ÷ Annuité d'emprunt`)** vérifie l'autofinancement : `>= 1,25×` rassure immédiatement les banques et limite l'impact sur votre taux d'endettement HCSF de `35 %`.
+
+### 8. Comment la stratégie BRRRR crée-t-elle un rendement « infini » ?
+Si la valeur après travaux (`ARV`) permet un refinancement qui rembourse `100 %` de votre apport et travaux tout en maintenant un cashflow positif, votre capital résiduel tombe à zéro et le Cash-on-Cash devient mathématiquement infini.

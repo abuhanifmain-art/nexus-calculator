@@ -1,88 +1,66 @@
 ---
-title: "Calculadora de Propiedades de Alquiler"
-metaTitle: "Calculadora de Propiedad de Alquiler | Flujo de Caja y ROI"
-description: "Analiza la rentabilidad de una propiedad en alquiler calculando el Ingreso Operativo Neto, el flujo de caja mensual, la tasa de capitalización y el ROI sobre efectivo."
-metaDescription: "Analiza propiedades de alquiler: calcula Ingreso Operativo Neto, flujo de caja mensual, tasa de capitalización y ROI sobre el capital invertido."
-metaKeywords: "calculadora de propiedades de alquiler, inversión inmobiliaria, flujo de caja alquiler, tasa de capitalización, ingreso operativo neto, retorno sobre inversión inmobiliaria"
-faqs:
-  - question: "¿Qué diferencia existe entre la tasa de capitalización y el retorno sobre efectivo (ROI)?"
-    answer: "La tasa de capitalización divide el Ingreso Operativo Neto entre el precio de compra del inmueble y evalúa su rendimiento intrínseco como si se adquiriera al contado, sin hipoteca. El retorno sobre el efectivo invertido divide el flujo de caja anual después de hipoteca entre todo el dinero desembolsado de tu bolsillo (entrada, gastos de cierre y reforma)."
-  - question: "¿Qué porcentaje de la renta conviene reservar para vacancia, mantenimiento y reformas mayores?"
-    answer: "Un modelo prudente destina entre un 5 % y un 8 % de la renta bruta a periodos de desocupación o rotación de inquilinos, un 5 % adicional a reparaciones rutinarias y otro 5 % a un fondo de reposición para gastos de capital mayores como cubierta, caldera, electrodomésticos o climatización."
-  - question: "¿Qué es la relación de cobertura del servicio de la deuda y qué umbral exigen los bancos?"
-    answer: "La relación de cobertura del servicio de la deuda divide el Ingreso Operativo Neto anual entre el total anual de cuotas hipotecarias. La mayoría de las entidades que financian propiedades de inversión exigen un mínimo de 1,20 a 1,25, lo que garantiza que el alquiler neto cubre holgadamente la hipoteca incluso ante imprevistos."
-  - question: "¿Cuándo genera ventaja financiera apalancarse con hipoteca en lugar de comprar al contado?"
-    answer: "Existe apalancamiento financiero positivo cuando la tasa de capitalización del inmueble supera la constante anual de la deuda (cuotas anuales divididas entre el capital hipotecado). Si el interés hipotecario eleva dicha constante por encima de la tasa de capitalización, el endeudamiento reduce tu rentabilidad sobre el capital propio."
-  - question: "¿Por qué el flujo de caja mensual no captura toda la rentabilidad real de un alquiler?"
-    answer: "Además del flujo de caja libre mensual, un inmueble alquilado genera riqueza por otras tres vías: la amortización gradual del capital hipotecado que paga el propio inquilino con su renta, la plusvalía o revalorización histórica del activo y las deducciones fiscales sobre intereses, gastos operativos y depreciación del edificio."
+metaTitle: "Calculadora Propiedad Alquiler (2026) – ROI y NOI"
+metaDescription: "Calcule flujo de caja mensual de alquiler 2026, NOI, Cap Rate, Cash-on-Cash con ITP y reforma, DSCR, TIR a 10–30 años, amortización fiscal y BRRRR."
+metaKeywords: "calculadora propiedad alquiler, rentabilidad alquiler 2026, flujo de caja inmueble, cap rate cash on cash, tir inmobiliaria, dscr alquiler"
 ---
 
-Invertir en inmuebles de alquiler constituye una estrategia sólida para crear patrimonio y renta recurrente, pero castiga con dureza las estimaciones optimistas. Comprar una vivienda fijándose solo en el alquiler bruto anunciado oculta impuestos locales, periodos vacíos, reparaciones mayores y costes hipotecarios que pueden volver deficitaria la operación.
+# Calculadora de Propiedad de Alquiler: Flujo de Caja, NOI, DSCR y TIR a 10 Años (2026)
 
-Nuestra **Calculadora de Propiedades de Alquiler** (compatible con euros € o dólares USD) condensa el análisis inmobiliario profesional en cinco métricas esenciales: **Ingreso Operativo Neto (ION)**, **flujo de caja mensual**, **tasa de capitalización**, **retorno sobre el efectivo invertido (ROI)** y **cobertura del servicio de la deuda**.
+Analizar una inversión inmobiliaria en alquiler exige incluir todos los costes reales de compra y explotación: **gastos de escritura e impuestos (`ITP` / `IVA`)**, **reforma inicial**, **vacancia**, **mantenimiento**, **fondo `CapEx`** y **gestión**. Ignorar los gastos de compra infla artificialmente la rentabilidad Cash-on-Cash y oculta operaciones con flujo de caja negativo.
 
-## Ecuaciones Fundamentales del Análisis Inmobiliario
+Nuestra calculadora superior integra tres módulos institucionales: **Flujo de Caja Año 1, NOI, Cap Rate, Cash-on-Cash y DSCR** (calculando el capital total aportado con impuestos y reforma), **Proyección 10–30 Años y TIR Exacta** (sumando flujo de caja, amortización de hipoteca, revalorización y amortización fiscal) y **Refinanciación BRRRR**. Complemente su análisis con nuestra [Calculadora de Cap Rate](/es/calculadoras/calculadora-de-cap-rate), la [Calculadora de Bienes Raíces](/es/calculadoras/calculadora-bienes-raices) y la [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas).
 
-Una evaluación rigurosa distingue entre la rentabilidad propia del inmueble y el efecto de la hipoteca.
+## Fórmulas Clave: NOI, Cap Rate, Cash-on-Cash y DSCR
 
-### 1. Ingreso Efectivo Bruto e Ingreso Operativo Neto (ION)
-A partir del alquiler mensual ($R_{\text{mensual}}$), otros ingresos ($O_{\text{mensual}}$, como garaje) y la tasa de vacancia esperada ($v$, en tanto por uno), se calcula el **Ingreso Efectivo Bruto ($IEB$)** y, tras deducir los gastos operativos anuales ($G_{\text{operativos}}$), el **Ingreso Operativo Neto ($ION$)**:
+A partir de los **Ingresos Brutos Efectivos (`EGI = Alquiler Bruto × (1 − Vacancia)`)** y los gastos operativos (`OpEx`), el **Ingreso Operativo Neto (`NOI = EGI − OpEx`)** y la cuota anual de hipoteca (`ADS`) determinan los tres ratios esenciales:
 
-$$IEB = (R_{\text{mensual}} + O_{\text{mensual}}) \times 12 \times (1 - v), \qquad ION = IEB - G_{\text{operativos}}$$
+$$
+\text{Cap Rate} = \frac{\text{NOI}}{\text{Precio Compra}}, \qquad \text{CoC} = \frac{\text{NOI} - \text{ADS}}{\text{Entrada} + \text{Gastos/ITP} + \text{Reforma}}, \qquad \text{DSCR} = \frac{\text{NOI}}{\text{ADS}}
+$$
 
-El $ION$ excluye siempre las cuotas hipotecarias para medir la generación pura de caja del inmueble.
+Un **DSCR `>= 1,25×`** demuestra que las rentas cubren la hipoteca con un colchón del `25%`. Compare plazos de financiación con nuestra [Calculadora de Hipoteca a 30 Años](/es/calculadoras/calculadora-de-hipoteca-a-30-anos), [Hipoteca a 15 Años](/es/calculadoras/calculadora-de-hipoteca-a-15-anos), [Amortización de Hipoteca](/es/calculadoras/calculadora-amortizacion-hipoteca) y [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion).
 
-### 2. Servicio de la Deuda y Flujo de Caja Neto
-Para un capital hipotecado $P$, tipo nominal mensual $r = \frac{\text{TIN anual}}{12 \times 100}$ y $n$ cuotas, la mensualidad fija ($M$), el **Servicio de la Deuda Anual ($SDA$)** y el **Flujo de Caja Anual ($FC_{\text{anual}}$)** son:
+## Benchmarks Verificados 2026: Europa, Alemania y EE.UU.
 
-$$M = P \times \frac{r(1 + r)^n}{(1 + r)^n - 1}, \qquad SDA = 12M, \qquad FC_{\text{anual}} = ION - SDA$$
+Todos los escenarios están verificados directamente con nuestro motor financiero:
 
-### 3. Tasa de Capitalización, ROI sobre Efectivo y Cobertura de Deuda
-Con $V_{\text{compra}}$ como precio de adquisición y $E_{\text{total}} = E_{\text{inicial}} + G_{\text{cierre}} + G_{\text{reforma}}$ como capital propio desembolsado (entrada, impuestos de transmisión, notaría y reforma inicial):
+| Perfil de Inversión Inmobiliaria 2026 | Capital Total Invertido | NOI Anual | Flujo Mensual | Cap Rate (Total) | Cash-on-Cash | DSCR (`GRM`) | TIR 10 Años (`Múlt.`) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Europa / Francia LMNP** (`240k €`, `8%` gastos, `3,6%` 25a, `1.350 €/m`) | `75.200 €` | `11.003,68 €` | `-54,55 €` | `4,58%` (`4,12%`) | `-0,87%` | `0,94×` (`14,8×`) | **`8,14%`** (`2,18×`) |
+| **Alemania Kapitalanlage** (`320k €`, `10%` gastos, `3,85%`, `1.700 €/m`) | `101.000 €` | `15.943,44 €` | **`+128,47 €`** | `4,98%` (`4,47%`) | `1,53%` | `1,11×` (`15,7×`) | **`9,19%`** (`2,27×`) |
+| **EE.UU. Vivienda Alquiler** (`300k`, `3%` gastos, `6,5%`, `2.600/m`) | `74.000` | `19.304,80` | **`+91,77`** | `6,43%` (`6,15%`) | `1,49%` | `1,06×` (`9,6×`) | **`13,27%`** (`3,17×`) |
+| **EE.UU. BRRRR Reforma** (`200k` + `45k` ref., `7,0%`, `2.500/m`) | `91.000` | `19.170,00` | **`+533,02`** | `9,59%` (`7,64%`) | **`7,03%`** | **`1,50×`** (`6,7×`) | **`11,89%`** (`2,43×`) |
 
-$$TC = \frac{ION}{V_{\text{compra}}} \times 100, \qquad ROI_{\text{efectivo}} = \frac{FC_{\text{anual}}}{E_{\text{total}}} \times 100, \qquad RCSD = \frac{ION}{SDA}$$
+En el ejemplo **Europeo de `240.000 €`**, aunque el flujo de caja del Año 1 requiere un pequeño esfuerzo de `54,55 €/mes`, a lo largo de 10 años el inquilino amortiza **`57.029 €` de hipoteca** y la vivienda gana `67.220 €` de valor, produciendo **`88.906 €` de beneficio neto** y una **TIR anualizada del `8,14%`** (`2,18×` capital). Evalúe rentabilidad compuesta y amortizaciones con la [Calculadora de TIR](/es/calculadoras/calculadora-tir), [Calculadora de ROI](/es/calculadoras/calculadora-de-roi), [Calculadora de Depreciación](/es/calculadoras/calculadora-depreciacion), [Rendimiento Promedio](/es/calculadoras/calculadora-rendimiento-promedio) y [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones).
 
-## Ejemplo Práctico Resuelto Paso a Paso
+## Estrategia BRRRR y Planificación Patrimonial
 
-Analicemos la compra de un apartamento urbano de **78 m²** por **200.000 €** ($V_{\text{compra}}$). Aportas un **20 % de entrada** (**40.000 €**), pagas **14.000 €** de impuestos y escrituración (7 %) y destinas **6.000 €** a adecuación inicial, sumando **60.000 €** de capital propio ($E_{\text{total}}$).
+En el **Modo 3 (BRRRR Refi)**, comprar por `200.000` con `45.000` de reforma hasta un valor tasado de **`325.000`** permite refinanciar al `75%` (`243.750`), recuperando **`78.875` netos** y dejando solo **`12.125` invertidos** con flujo positivo (`+56,83/mes`).
 
-Hipotecas **160.000 €** a **30 años** ($n = 360$ meses) al **4,80 % TIN anual** ($r = 0,048 / 12 = 0,004$). La renta bruta es de **2.000 €/mes** (24.000 €/año) con un **5 %** de vacancia.
+Complete su análisis con nuestras herramientas de [Alquilar vs. Comprar](/es/calculadoras/calculadora-alquilar-vs-comprar), [Calculadora de Alquiler](/es/calculadoras/calculadora-de-alquiler), [Asequibilidad de Vivienda](/es/calculadoras/calculadora-asequibilidad-vivienda), [Pago Inicial](/es/calculadoras/calculadora-pago-inicial), [Calculadora HELOC](/es/calculadoras/calculadora-heloc), [Ratio Deuda-Ingreso](/es/calculadoras/calculadora-ratio-deuda-ingreso), [Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto), [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos), [Inflación](/es/calculadoras/calculadora-de-inflacion) y [Presupuesto](/es/calculadoras/calculadora-presupuesto).
 
-1. **Ingreso Efectivo Bruto ($IEB$):** $24.000 \times (1 - 0,05) = 22.800,00\text{ €/año}$.
-2. **Gastos operativos anuales ($G_{\text{operativos}}$):**
-   * Fijos: impuesto inmobiliario (900 €), seguro de hogar e impago (540 €) y comunidad (960 €) = **2.400,00 €**.
-   * Variables sobre $IEB$: gestión inmobiliaria al 8 % (1.824,00 €), mantenimiento al 5 % (1.140,00 €) y fondo de reformas mayores al 5 % (1.140,00 €) = **4.104,00 €**.
-   * Total operativo: $2.400,00 + 4.104,00 = 6.504,00\text{ €/año}$.
-3. **Ingreso Operativo Neto ($ION$) y Tasa de Capitalización ($TC$):**
-   $$ION = 22.800,00 - 6.504,00 = 16.296,00\text{ €/año}, \qquad TC = \frac{16.296,00}{200.000} \times 100 = 8,15\text{ \%}$$
-4. **Cuota hipotecaria ($M$) y flujo de caja neto:**
-   Con $(1,004)^{360} \approx 4,20858993$:
-   $$M = 160.000 \times \frac{0,004 \times 4,20858993}{4,20858993 - 1} = 160.000 \times 0,00524665 = 839,46\text{ €/mes}$$
-   * **Servicio de la deuda ($SDA$):** $839,46 \times 12 = 10.073,52\text{ €/año}$.
-   * **Flujo de caja neto:** $16.296,00 - 10.073,52 = \mathbf{6.222,48\text{ €/año}}$ (**518,54 €/mes**).
-5. **ROI sobre efectivo y cobertura de deuda ($RCSD$):**
-   $$ROI_{\text{efectivo}} = \frac{6.222,48}{60.000} \times 100 = 10,37\text{ \%}, \qquad RCSD = \frac{16.296,00}{10.073,52} = 1,62$$
+## Preguntas Frecuentes
 
-## Comparativa de Escenarios: Apalancamiento y Estrés
+### 1. ¿Cuál es una buena rentabilidad neta (Cap Rate) y Cash-on-Cash en 2026?
+En capitales europeas, una rentabilidad neta (`Cap Rate`) del `4,5%–5,5%` con gastos incluidos es habitual; en mercados de alto flujo o reformas integrales se busca `7%–9%` Cap Rate y Cash-on-Cash superior al `6%`.
 
-Esta tabla contrasta cuatro escenarios sobre la misma vivienda de **200.000 €** (más 20.000 € de cierre y reforma):
+### 2. ¿Por qué debo incluir ITP, notaría y reforma en el cálculo Cash-on-Cash?
+En España los gastos de compra (`ITP 6%–10%` + notaría y registro) suman entre `8%` y `12%` del precio. Omitirlos en el denominador sobrestima el Cash-on-Cash en más de un `30%`.
 
-| Escenario | Capital Propio | ION Anual | Cuota ($M$) | Flujo Mensual | Tasa Cap. | ROI Efectivo | Cobertura |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Al contado (0 % deuda)** | 220.000 € | 16.296,00 € | 0,00 € | 1.358,00 € | 8,15 % | 7,41 % | Sin deuda |
-| **Base (20 % entrada, 4,80 %)** | 60.000 € | 16.296,00 € | 839,46 € | 518,54 € | 8,15 % | **10,37 %** | 1,62 |
-| **Tipo alto (6,60 % TIN)** | 60.000 € | 16.296,00 € | 1.021,85 € | 336,15 € | 8,15 % | **6,72 %** | 1,33 |
-| **Vacancia alta (12 %, 4,80 %)** | 60.000 € | 14.918,40 € | 839,46 € | 403,74 € | 7,46 % | 8,07 % | 1,48 |
+### 3. ¿Qué indica el ratio DSCR en un inmueble en alquiler?
+El **DSCR (`NOI / Cuota Hipoteca Anual`)** mide cuántas veces el beneficio operativo cubre el préstamo. Por encima de `1,25×` el inmueble se autofinancia con holgura; por debajo de `1,00×` requiere aportación mensual del propietario.
 
-Al 4,80 % TIN la deuda genera **apalancamiento positivo**, elevando el ROI del 7,41 % al **10,37 %**. En cambio, al 6,60 % TIN el ROI cae al **6,72 %**, por debajo de la compra al contado (apalancamiento negativo).
+### 4. ¿Sobre qué importe se calculan mantenimiento, CapEx y gestión?
+Sobre los **Ingresos Brutos Efectivos (`EGI`)** realmente cobrados tras descontar vacancia, evitando cobrar comisión de gestión en meses sin inquilino.
 
-## Errores Críticos que Destruyen la Rentabilidad
+### 5. ¿Cómo reduce la amortización del inmueble los impuestos del alquiler?
+En España el IRPF permite deducir el `3%` anual del valor de construcción (excluido el suelo) más la reducción sobre vivienda habitual; en EE.UU. se amortiza en `27,5` años y en Alemania al `2%–3%` anual (*AfA*).
 
-### 1. Omitir Vacancia y Reservas para Reformas Estructurales
-Restar solo hipoteca e impuestos al alquiler crea un beneficio ficticio. Una caldera averiada o una derrama de 6.000 € pueden borrar un año entero de caja si no aprovisionas un fondo mensual separado.
+### 6. ¿Qué es el multiplicador de alquiler bruto (GRM)?
+El **GRM (`Precio Compra ÷ Alquiler Anual Bruto`)** indica cuántos años de renta bruta equivale el precio: `9,6×` en el ejemplo de EE.UU. frente a `14,8×–15,7×` en Europa.
 
-### 2. Excluir Impuestos y Reforma del Capital Invertido
-Dividir el flujo anual únicamente entre los 40.000 € de entrada —ignorando los 20.000 € de impuestos y obra— inflaría artificialmente el ROI del 10,37 % al 15,56 %, distorsionando la comparación frente a otras inversiones.
+### 7. ¿Cómo puede dar un `8%–13%` de TIR una vivienda con poco flujo de caja inicial?
+Porque el patrimonio crece simultáneamente por cuatro vías: flujo acumulado, deuda pagada por el inquilino (`57.029 €` en 10 años), revalorización sobre todo el valor apalancado y ahorro fiscal por amortización.
 
-### 3. No Presupuestar Gestión Profesional al Autogestionar
-Aunque atiendas tú mismo al inquilino al principio, incluye siempre entre un **8 % y 10 % de gestión** en la calculadora. Si el piso solo rinde cuando tu tiempo vale cero, no podrás delegar ni escalar tu cartera.
+### 8. ¿Cuándo conviene la estrategia BRRRR?
+Cuando logra comprar y reformar por debajo del `75%` del valor final tasado (`ARV`), permitiendo recuperar casi todo el capital propio en la refinanciación y reinvertirlo en el siguiente inmueble.

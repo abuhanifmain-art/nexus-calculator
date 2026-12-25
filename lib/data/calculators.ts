@@ -3518,31 +3518,54 @@ If your DTI is higher than you'd like, you have two primary levers to improve it
     },
     title: "Rental Property Calculator",
     category: "Financial",
-    description: "Evaluate your real estate investment by calculating cash flow, cap rate, ROI, and mortgage payments.",
+    description: "Analyze rental property monthly cash flow, NOI, Cap Rate, Cash-on-Cash Return, DSCR, 10–30 year IRR, depreciation tax shields, and BRRRR refinance velocity.",
     meta: {
-      title: "Rental Property Calculator | Cash Flow & ROI Estimator",
-      description: "Free online Rental Property Calculator. Analyze real estate investments by calculating monthly cash flow, cap rate, return on investment (ROI), and more.",
-      keywords: "rental property calculator, real estate investment calculator, ROI calculator real estate, cap rate calculator, cash flow calculator",
-      lastUpdated: "2025-03-01"
+      title: "Rental Property Calculator (2026) – ROI & DSCR",
+      description: "Free 2026 Rental Property Calculator: compute monthly cash flow, NOI, Cap Rate, Cash-on-Cash ROI with closing costs, DSCR, 10-year IRR, AfA/IRS depreciation & BRRRR.",
+      keywords: "rental property calculator, cash on cash return calculator, rental cash flow calculator, dscr calculator, brrrr calculator, cap rate noi irr 2026",
+      lastUpdated: "2026-12-25"
     },
-    fields: [],
+    fields: [
+      { id: "purchasePrice", label: "Purchase Price", type: "currency", defaultValue: 300000, unit: "$", min: 10000 },
+      { id: "downPaymentPct", label: "Down Payment (%)", type: "percent", defaultValue: 20, unit: "%", min: 0, max: 100 },
+      { id: "interestRatePct", label: "Mortgage Interest Rate", type: "percent", defaultValue: 6.5, unit: "%", min: 0, max: 25 },
+      { id: "monthlyRent", label: "Gross Monthly Rent", type: "currency", defaultValue: 2600, unit: "$", min: 0 },
+      { id: "vacancyRatePct", label: "Vacancy Rate (%)", type: "percent", defaultValue: 5, unit: "%", min: 0, max: 50 },
+      { id: "closingCostsPct", label: "Closing Costs (%)", type: "percent", defaultValue: 3, unit: "%", min: 0, max: 25 }
+    ],
     logicModule: "financial",
-    seoContent: `
-## How to Use the Rental Property Calculator
-
-Investing in real estate can be a lucrative endeavor, but success depends on solid financial analysis. This Rental Property Calculator is designed to aid property investors in quickly estimating the potential return on a rental property.
-
-### Essential Real Estate Metrics
-
-When evaluating a rental property, focus on these key figures:
-
-*   **Cash Flow:** The net amount of cash moving in and out of the investment each month. Positive cash flow means your rental income exceeds all expenses.
-*   **Capitalization Rate (Cap Rate):** Indicates the rate of return on the real estate investment property based on the income the property is expected to generate. It is calculated by dividing Net Operating Income (NOI) by the property's current market value.
-*   **Cash on Cash Return (ROI):** Measures the annual return the investor makes on the property in relation to the amount of mortgage paid during the same year. It is considered one of the most important metrics for real estate investors.
-
-### Key Factors to Consider
-When entering data, do not forget variables such as vacancy rates, property management fees, maintenance costs, property taxes, and home insurance. Accurately assessing these operating expenses is the key to identifying profitable real estate investments.
-    `
+    translations: {
+      es: {
+        title: "Calculadora de Propiedad de Alquiler",
+        description: "Analice flujo de caja mensual, NOI, Cap Rate, Cash-on-Cash con gastos de compra, DSCR, TIR a 10–30 años y refinanciación BRRRR en viviendas en alquiler.",
+        meta: {
+          title: "Calculadora Propiedad Alquiler (2026) – ROI y NOI",
+          description: "Calculadora gratuita 2026 de alquiler: flujo de caja mensual, NOI, Cap Rate, Cash-on-Cash con ITP/gastos, DSCR, TIR a 10 años, amortización fiscal y BRRRR.",
+          keywords: "calculadora propiedad alquiler, rentabilidad alquiler 2026, flujo de caja inmueble, cap rate cash on cash, tir inmobiliaria, dscr",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculateur de Propriété Locative",
+        description: "Calculez cashflow mensuel, NOI, rendement net, Cash-on-Cash avec frais de notaire, DSCR, TRI sur 10–30 ans, amortissement LMNP et refinancement BRRRR.",
+        meta: {
+          title: "Calculateur Propriété Locative (2026) – Cashflow",
+          description: "Calculateur gratuit 2026 d'investissement locatif : cashflow mensuel, NOI, rentabilité nette, Cash-on-Cash avec frais de notaire, DSCR, TRI 10 ans et LMNP.",
+          keywords: "calculateur propriete locative, rentabilite locative 2026, cashflow immobilier, lmnp amortissement, frais de notaire tri, dscr locatif",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Mietobjekt-Rechner",
+        description: "Berechnen Sie monatlichen Cashflow, Netto-Mietrendite, Eigenkapitalrendite inkl. Kaufnebenkosten, DSCR, 10-Jahres-IRR, 2 %/3 % AfA-Steuervorteil und BRRRR.",
+        meta: {
+          title: "Mietobjekt-Rechner (2026) – Cashflow & Rendite",
+          description: "Kostenloser 2026 Mietobjekt-Rechner: Cashflow, Netto-Rendite, Eigenkapitalrendite inkl. Kaufnebenkosten, DSCR, 10-Jahres-IRR nach Spekulationsfrist & AfA.",
+          keywords: "mietobjekt rechner 2026, immobilien rendite rechner, cashflow vermietung, eigenkapitalrendite kaufnebenkosten, afa steuervorteil, irr immobilie",
+          lastUpdated: "2026-12-25"
+        }
+      }
+    }
   },
   {
     slug: "fha-loan-calculator",
