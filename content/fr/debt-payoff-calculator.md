@@ -1,86 +1,101 @@
 ---
-title: "Calculateur de Remboursement de Dette"
-metaTitle: "Calculateur de Remboursement de Dette et Désendettement"
-description: "Déterminez la durée exacte pour solder vos crédits, calculez le coût total des intérêts et comparez les méthodes avalanche et boule de neige."
-metaDescription: "Planifiez votre sortie d'endettement : calculez le délai de remboursement, l'économie d'intérêts par versement anticipé et optimisez vos mensualités."
-metaKeywords: "calculateur remboursement dette, plan de desendettement, methode avalanche dette, methode boule de neige, remboursement anticipe credit, calcul duree credit"
+title: "Calculateur de Remboursement de Dette — Avalanche vs. Boule de Neige 2026"
+metaTitle: "Remboursement Dette 2026 : Avalanche vs Boule"
+description: "Comparez Avalanche vs. Boule de Neige vs. Rachat de Crédits 2026 sur jusqu’à 8 dettes : date de libération, intérêts économisés, premier gain, graphique & CSV."
+metaDescription: "Comparez Avalanche vs. Boule de Neige vs. Rachat de Crédits 2026 sur jusqu’à 8 dettes : date de libération, intérêts économisés, premier gain, graphique & CSV."
+metaKeywords: "calculateur remboursement dette 2026, methode avalanche boule de neige, desendettement credit renouvelable, rachat de credits vs avalanche"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Quelle est la différence entre la méthode de l'avalanche et la méthode boule de neige ?"
-    answer: "La méthode de l'avalanche classe vos dettes du taux d'intérêt (TAEG) le plus élevé au plus faible : c'est la stratégie mathématiquement optimale qui minimise le total des intérêts payés. La méthode boule de neige cible en priorité la dette ayant le plus petit capital restant dû, quel que soit son taux, afin de supprimer rapidement des lignes de crédit et de renforcer la motivation psychologique."
-  - question: "Y a-t-il des pénalités lors du remboursement anticipé d'un crédit à la consommation ?"
-    answer: "En France et dans l'Union européenne, le remboursement anticipé d'un crédit renouvelable ou d'un découvert est toujours gratuit. Pour un prêt personnel amortissable à taux fixe, aucune indemnité (IRA) ne peut être exigée si le montant remboursé par anticipation est inférieur à 10 000 € sur une période de 12 mois ; au-delà, la pénalité est plafonnée à 1 % du capital remboursé (ou 0,5 % s'il reste moins d'un an)."
-  - question: "Pourquoi le paiement minimum d'une carte de crédit ou d'un crédit renouvelable prolonge-t-il la dette sur des années ?"
-    answer: "Les cartes de crédit nord-américaines (souvent facturées entre 19 % et 22 % d'intérêt annuel) et les crédits renouvelables européens appliquent des mensualités minimales très proches du montant des intérêts mensuels. Si votre dette génère 140 € d'intérêts par mois et que vous ne versez que 160 €, seuls 20 € réduisent le capital restant dû, étalant l'amortissement sur plus d'une décennie."
-  - question: "Faut-il vider toute son épargne de précaution pour rembourser ses dettes plus vite ?"
-    answer: "Non, il est recommandé de conserver un fonds d'urgence incompressible équivalent à un ou deux mois de dépenses courantes (par exemple 1 500 € à 3 000 € sur un livret liquide) avant d'affecter tout surplus au désendettement. Sans ce matelas de sécurité, la moindre dépense imprévue (panne automobile, soin médical) vous obligerait à souscrire un nouveau crédit à taux élevé."
-  - question: "Le rachat ou regroupement de crédits est-il toujours avantageux pour se désendetter ?"
-    answer: "Un rachat de crédits n'est financièrement gagnant que s'il remplace plusieurs dettes à taux très élevés (12 % à 20 %) par un prêt unique à taux nettement inférieur sans allonger excessivement la durée. Si le regroupement abaisse la mensualité uniquement en doublant la durée de remboursement, le coût total des intérêts cumulés augmentera malgré un taux facial plus bas."
+  - question: "Quelle est la différence exacte entre la méthode Avalanche et la Boule de Neige ?"
+    answer: "Les deux méthodes conservent un budget mensuel fixe en reportant automatiquement chaque mensualité libérée sur la dette suivante. L'Avalanche cible d'abord le TAEG le plus élevé (crédit renouvelable à 19,8%) pour minimiser le coût total ; la Boule de Neige solde d'abord le plus petit capital pour obtenir une victoire rapide."
+  - question: "Combien l'Avalanche économise-t-elle face à la Boule de Neige et aux Minimums en 2026 ?"
+    answer: "Sur notre profil France 2026 (28 000 € répartis sur 4 crédits à 10,35% TAEG moyen, 660 € minimums + 250 € effort extra = 910 €/mois), payer les minimums seuls prend 58 mois et coûte 7 425 € d'intérêts. L'Avalanche efface tout en 35 mois pour 3 810 € — économisant 3 615 € et 23 mois face aux minimums, et 852 € face à la Boule de Neige (36 mois, 4 662 €)."
+  - question: "Pourquoi la Boule de Neige reste-t-elle efficace malgré 852 € d'intérêts en plus ?"
+    answer: "Parce qu'elle élimine la première petite dette (1 600 € Carte Magasin) dès le Mois 6 — soit 15 mois plus tôt que le premier crédit soldé par l'Avalanche (Mois 21) — renforçant la discipline de désendettement."
+  - question: "Le rachat de crédits est-il toujours plus avantageux que la méthode Avalanche ?"
+    answer: "Non. Regrouper 28 000 € à 7,2% TAEG + 1% de frais sur 48 mois abaisse la mensualité à 680 €/mois, mais totalise 4 632 € d'intérêts et frais — soit 822 € de plus que l'Avalanche en 35 mois."
+  - question: "Comment le report automatique des mensualités libérées accélère-t-il le désendettement ?"
+    answer: "Dès qu'un crédit renouvelable (210 €/mois) tombe à zéro, sa mensualité s'ajoute intégralement à vos 250 € d'effort extra sur la dette suivante, ramenant la durée totale de 58 mois à 35 mois."
+  - question: "Quel est l'impact d'un apport ponctuel (prime ou 13e mois) sur votre date sans dette ?"
+    answer: "Injecter un versement exceptionnel au Mois 0 réduit immédiatement la dette prioritaire et coupe plusieurs mois de remboursement ainsi que des centaines d'euros d'intérêts composés."
+  - question: "Combien de crédits puis-je simuler dans ce calculateur 2026 ?"
+    answer: "Jusqu'à 8 lignes de dettes modifiables (crédits renouvelables, cartes magasin, crédit auto, prêt personnel) avec export CSV RFC-4180 mois par mois."
+  - question: "Faut-il rembourser un crédit renouvelable (19,8%) avant d'épargner en bourse ?"
+    answer: "Oui : rembourser une dette à 19,8% garantit un rendement net d'impôt et sans risque de 19,8%, nettement supérieur à l'espérance de gain d'un portefeuille actions."
 ---
 
-## Planifier l'extinction de ses crédits et réduire le coût total des intérêts
+## Comment fonctionne le Calculateur de Remboursement de Dette 2026
 
-Lorsqu'un ménage cumule un prêt personnel, un crédit automobile, un solde de carte de crédit ou une réserve de crédit renouvelable, une part importante de son budget mensuel est absorbée par les frais financiers. Tant que l'emprunteur se contente des échéances minimales prévues au contrat, l'amortissement du **capital restant dû** demeure très lent, surtout sur les lignes à taux révisable ou à deux chiffres.
+Sortir rapidement du surendettement ou de plusieurs crédits à la consommation (**crédit renouvelable `19,8%`**, carte magasin, crédit auto, prêt personnel) repose sur le **report automatique des mensualités** : chaque crédit soldé libère sa mensualité qui vient frapper le compte suivant.
 
-Ce calculateur de remboursement de dette modélise avec précision votre trajectoire de désendettement. Il détermine le nombre exact de mois nécessaires pour ramener votre solde à zéro, chiffre le montant cumulé des intérêts débiteurs et mesure instantanément le gain de temps et d'argent généré par un effort de remboursement mensuel supplémentaire.
+Ce **Calculateur de Remboursement de Dette 2026** compare en temps réel jusqu’à **8 dettes** sur quatre stratégies — **Méthode Avalanche (TAEG le plus élevé)**, **Boule de Neige (Plus petit solde)**, **Minimums Seuls** et **Rachat de Crédits** — avec **apport ponctuel**, **ordre de paiement**, **graphiques SVG** et **export CSV**.
 
-## L'équation du délai de remboursement et du coût d'amortissement
+### Formule de Récurrence Mensuelle avec Report de Mensualités
 
-Dans un crédit amortissable ou renouvelable à intérêts composés mensuellement, chaque mensualité $M$ se divise en deux fractions : elle paie d'abord les intérêts du mois écoulé (calculés sur le capital restant dû au taux périodique $r$), puis seul le reliquat vient diminuer le capital.
+Pour les soldes actifs `B_{k,t}`, taux mensuels `r_k = \text{TAEG}_k / 12`, minimums `m_k` et budget mensuel constant `M = \sum m_k + E` :
 
-Pour déterminer le nombre exact de mensualités $n$ nécessaires à l'extinction complète d'une dette initiale $C_0$, on résout l'équation d'actualisation à l'aide du logarithme népérien ($\ln$) :
+$$B_{k,t+1} = \max\!\left(0,\; B_{k,t}(1 + r_k) - m_k - \Delta_{k,t}\right), \qquad \sum_{k} \Delta_{k,t} = M - \sum_{k:\,B_{k,t}>0} \min\!\bigl(m_k,\, B_{k,t}(1+r_k)\bigr)$$
 
-$$n = -\frac{\ln\left(1 - \frac{C_0 \times r}{M}\right)}{\ln(1 + r)}$$
+Arbitrez un regroupement de prêts et vérifiez votre taux d’endettement grâce à notre [Calculateur de Consolidation de Dettes](/fr/calculatrices/calculateur-de-consolidation-de-dettes), notre [Remboursement Cartes de Crédit](/fr/calculatrices/remboursement-cartes-de-credit) et notre [Calculateur de Ratio d’Endettement](/fr/calculatrices/calculateur-ratio-endettement).
 
-Une fois la durée $n$ connue, le **coût total des intérêts** ($I_{\text{total}}$) payés au prêteur sur toute la vie de la dette s'obtient par différence entre la somme des flux décaissés et le capital initial :
+---
 
-$$I_{\text{total}} = (n \times M) - C_0$$
+## Exemple Chiffré France 2026 (`28 000 €` sur 4 Crédits, `+250 €/mois` Extra)
 
-**Définition des paramètres :**
-* $C_0$ : Capital restant dû aujourd'hui (solde exact de la dette en $€$, $\$$ ou $\text{CHF}$).
-* $r$ : Taux d'intérêt périodique mensuel, soit le taux débiteur annuel divisé par 12 ($r = \frac{T_{\text{annuel}}}{12}$).
-* $M$ : Mensualité totale fixe consacrée au remboursement chaque mois.
-* **Condition mathématique de solvabilité :** La mensualité $M$ doit impérativement être strictement supérieure aux intérêts du premier mois ($M > C_0 \times r$). Si $M \le C_0 \times r$, l'argument du logarithme devient nul ou négatif : la dette ne diminue jamais et entre en amortissement négatif.
+Avec notre **profil France 2026** (`1 600 €` Carte Magasin à `15,5%`, `7 800 €` Crédit Renouvelable à `19,8%`, `12 500 €` Crédit Auto à `6,2%` et `6 100 €` Prêt Personnel à `5,4%` = `28 000 €`, TAEG moyen `10,35%`, `660 €` minimums + `250 €` extra = `910 €/mois`) :
 
-## Méthode de l'avalanche contre méthode boule de neige : quelle stratégie choisir ?
+| Stratégie (`28 000 €` Dettes) | Durée Totale | 1re Dette Soldée | Intérêts + Frais | Gain vs. Minimums |
+| :--- | :---: | :---: | :---: | :---: |
+| **Méthode Avalanche (TAEG Max)** | **`35 mois`** (`2,9 a.`) | Mois `21` | **`3 810 €`** | **`+3 615 €`** (`−23 mois`) |
+| **Boule de Neige (Solde Min)** | `36 mois` (`3,0 a.`) | **Mois `6`** | `4 662 €` | `+2 763 €` (`−22 mois`) |
+| **Rachat Crédits (`7,2%` + `1%`, `48` m.)** | `48 mois` (`4,0 a.`) | Mois `48` | `4 632 €` | `+2 793 €` *(coûte `822 €` > Avalanche)* |
+| **Minimums Seuls (Sans Report)** | `58 mois` (`4,8 a.`) | Mois `32` | `7 425 €` | Référence |
 
-Lorsque vous devez solder plusieurs crédits simultanément, la règle de base consiste à payer l'échéance minimale obligatoire sur chaque contrat, puis à concentrer **100 % de votre capacité de remboursement supplémentaire** sur une seule dette prioritaire. Deux méthodes s'opposent pour choisir cette cible :
+### Ordre de Remboursement : Avalanche vs. Boule de Neige
 
-1. **La méthode de l'avalanche (priorité au taux le plus coûteux) :** Vous classez vos dettes par taux annuel effectif global (TAEG) décroissant. Tout votre surplus mensuel attaque la dette au taux le plus élevé (souvent une carte de crédit à $19{,}9\,\%$ ou un crédit renouvelable à $15\,\%$). Dès que cette première ligne est soldée, vous reportez l'intégralité de son ancienne mensualité sur la deuxième dette la plus chère. C'est la stratégie **mathématiquement imbattable** : elle garantit le coût d'intérêts le plus bas possible et la date de libération finale la plus proche.
-2. **La méthode boule de neige (priorité au plus petit solde) :** Vous classez vos dettes du plus petit capital restant dû au plus grand, sans tenir compte du taux d'intérêt. En éliminant une petite dette de $600\text{ €}$ dès le deuxième ou troisième mois, vous réduisez immédiatement le nombre de créanciers et créez une victoire psychologique rapide qui évite le découragement sur les plans longs.
+| Rang | Séquence Avalanche (`3 810 €` Intérêts) | Séquence Boule de Neige (`4 662 €` Intérêts) |
+| :---: | :--- | :--- |
+| **1er Soldé** | Crédit Renouvelable (`19,8%`) — **Mois `21`** (`1 425 €`) | Carte Magasin (`1 600 €`) — **Mois `6`** (`67 €`) |
+| **2e Soldé** | Carte Magasin (`15,5%`) — **Mois `22`** (`321 €`) | Prêt Personnel (`6 100 €`) — **Mois `19`** (`318 €`) |
+| **3e Soldé** | Crédit Auto (`6,2%`) — **Mois `33`** (`1 401 €`) | Crédit Renouvelable (`19,8%`) — **Mois `29`** (`2 707 €`) |
+| **4e Soldé** | Prêt Personnel (`5,4%`) — **Mois `35`** (`662 €`) | Crédit Auto (`6,2%`) — **Mois `36`** (`1 569 €`) |
 
-## Cas pratique chiffré : accélérer le remboursement d'une dette de 12 000 €
+Détaillez chaque financement séparément avec notre [Calculatrice Paiement Minimum Carte](/fr/calculatrices/calculatrice-de-paiement-minimum-carte-de-credit), notre [Calculateur Prêt Personnel](/fr/calculatrices/calculateur-pret-personnel), notre [Calculatrice Prêt Auto](/fr/calculatrices/calculatrice-pret-auto), notre [Calculatrice Prêt Étudiant](/fr/calculatrices/calculatrice-pret-etudiant), notre [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret), notre [Calculatrice de Paiement](/fr/calculatrices/calculatrice-de-paiement), notre [Calculateur TAEG](/fr/calculatrices/calculateur-taeg) et notre [Calculatrice d’Amortissement](/fr/calculatrices/calculatrice-amortissement).
 
-Prenons l'exemple d'un emprunteur détenant un encours de **$12\,000\text{ €}$** sur un crédit à la consommation facturé au taux débiteur annuel de **$9{,}60\,\%$**, soit un taux mensuel $r = \frac{0{,}096}{12} = 0{,}008$ ($0{,}80\,\%$ par mois).
+Optimisez ensuite votre capacité d’épargne et votre patrimoine avec notre [Calculateur de Budget](/fr/calculatrices/calculateur-budget), notre [Calculatrice d’Épargne](/fr/calculatrices/calculatrice-epargne), notre [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire), notre [Calculateur de Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net), notre [Calculateur HELOC](/fr/calculatrices/calculateur-heloc), notre [Calculateur de Remboursement Hypothécaire](/fr/calculatrices/calculateur-remboursement-hypothecaire), notre [Calculateur d’Abordabilité Immobilière](/fr/calculatrices/calculateur-abordabilite-maison), notre [Calculateur de Prêt Hypothécaire VA](/fr/calculatrices/calculateur-de-pret-hypothecaire-va), notre [Calculatrice FIRE Retraite Anticipée](/fr/calculatrices/calculatrice-fire-retraite-anticipee), notre [Calculateur de ROI](/fr/calculatrices/calculateur-de-roi) et notre [Calculateur de TCAC / CAGR](/fr/calculatrices/calculateur-de-cagr).
 
-### Scénario A : maintien de la mensualité standard de 250 €
-* Le premier mois, les intérêts s'élèvent à $12\,000 \times 0{,}008 = 96\text{ €}$. Seuls $250 - 96 = 154\text{ €}$ remboursent effectivement le capital.
-* Calcul de la durée :
-  $$\frac{C_0 \times r}{M_1} = \frac{96}{250} = 0{,}384 \implies 1 - 0{,}384 = 0{,}616$$
-  $$n_1 = -\frac{\ln(0{,}616)}{\ln(1{,}008)} = \frac{0{,}484508}{0{,}007968} \approx 60{,}81\text{ mois (soit 61 mois)}$$
-* Coût total des intérêts : $(60{,}81 \times 250) - 12\,000 = \mathbf{3\,202\text{ €}}$.
+---
 
-### Scénario B : ajout d'un versement complémentaire de 150 € par mois ($M_2 = 400\text{ €}$)
-* En portant le remboursement mensuel à $400\text{ €}$, la part consacrée au capital dès le premier mois grimpe à $400 - 96 = 304\text{ €}$ (presque le double).
-* Nouvelle durée d'amortissement :
-  $$\frac{C_0 \times r}{M_2} = \frac{96}{400} = 0{,}24 \implies 1 - 0{,}24 = 0{,}76$$
-  $$n_2 = -\frac{\ln(0{,}76)}{\ln(1{,}008)} = \frac{0{,}274437}{0{,}007968} \approx 34{,}44\text{ mois (soit 35 mois)}$$
-* Nouveau coût total des intérêts : $(34{,}44 \times 400) - 12\,000 = \mathbf{1\,777\text{ €}}$.
+## Foire Aux Questions
 
-**Bilan de l'opération :** L'ajout de $150\text{ €}$ par mois permet d'être libre de toute dette **26 mois plus tôt** (plus de deux ans gagnés) et d'économiser **$1\,425\text{ €}$** d'intérêts nets.
+### Quelle est la différence exacte entre la méthode Avalanche et la Boule de Neige ?
 
-## Tableau comparatif : effet d'un surplus mensuel sur une dette de 15 000 € à 12 %
+Les deux méthodes conservent un budget mensuel fixe en reportant automatiquement chaque mensualité libérée sur la dette suivante. L’**Avalanche** cible d’abord le TAEG le plus élevé (crédit renouvelable à `19,8%`) pour minimiser le coût total ; la **Boule de Neige** solde d’abord le plus petit capital pour obtenir une victoire rapide.
 
-Ce tableau illustre comment l'augmentation de la mensualité transforme radicalement la durée et la facture d'intérêts d'un solde de **$15\,000\text{ €}$** soumis à un taux annuel de **$12{,}00\,\%$** ($1\,\%$ par mois, soit $150\text{ €}$ d'intérêts initiaux) :
+### Combien l'Avalanche économise-t-elle face à la Boule de Neige et aux Minimums en 2026 ?
 
-| Mensualité versée | Surplus mensuel | Durée de remboursement | Total des intérêts payés | Économie d'intérêts réalisée |
-| :--- | :--- | :--- | :--- | :--- |
-| **250 € / mois** | 0 € (minimum) | 92 mois (7 ans et 8 mois) | 8 022 € | — (Référence) |
-| **350 € / mois** | + 100 € / mois | 56 mois (4 ans et 8 mois) | 4 684 € | **3 338 € économisés** |
-| **450 € / mois** | + 200 € / mois | 41 mois (3 ans et 5 mois) | 3 337 € | **4 685 € économisés** |
-| **600 € / mois** | + 350 € / mois | 29 mois (2 ans et 5 mois) | 2 347 € | **5 675 € économisés** |
+Sur notre profil France 2026 (`28 000 €` répartis sur `4` crédits à `10,35%` TAEG moyen, `660 €` minimums + `250 €` effort extra = `910 €/mois`), payer les minimums seuls prend `58` mois et coûte `7 425 €` d’intérêts. L’**Avalanche** efface tout en **`35` mois** pour **`3 810 €`** — économisant **`3 615 €`** et **`23` mois** face aux minimums, et **`852 €`** face à la Boule de Neige (`36` mois, `4 662 €`).
 
-## Règles pratiques et erreurs à éviter lors d'un plan de désendettement
+### Pourquoi la Boule de Neige reste-t-elle efficace malgré 852 € d'intérêts en plus ?
 
-* **Exiger la réduction de durée plutôt que la baisse de mensualité :** Lorsque vous effectuez un remboursement anticipé partiel ponctuel (par exemple grâce à une prime annuelle ou un treizième mois), précisez toujours à votre établissement prêteur que vous souhaitez **maintenir la même mensualité et réduire la durée résiduelle**. C'est la réduction de durée qui comprime le coût des intérêts et l'assurance emprunteur.
-* **Clôturer les réserves de crédit renouvelable soldées :** Un crédit renouvelable ou une carte de crédit à solde nul reste juridiquement ouvert et continue souvent d'être comptabilisé dans votre taux d'endettement potentiel lors d'une demande de prêt immobilier, tout en exposant à une rechute d'utilisation. Demandez par écrit la clôture définitive de la ligne dès le dernier euro remboursé.
-* **Rester vigilant sur l'assurance emprunteur facultative :** Sur de nombreux prêts personnels et crédits renouvelables, une assurance facultative facturée chaque mois sur le capital initial ou restant dû gonfle le coût réel de $0{,}40\,\%$ à $1{,}20\,\%$ par an. Vérifiez si ces garanties font doublon avec votre prévoyance d'entreprise.
+Parce qu’elle élimine la première petite dette (`1 600 €` Carte Magasin) dès le **Mois `6`** — soit **`15` mois plus tôt** que le premier crédit soldé par l’Avalanche (Mois `21`) — renforçant la discipline de désendettement.
+
+### Le rachat de crédits est-il toujours plus avantageux que la méthode Avalanche ?
+
+Non. Regrouper `28 000 €` à `7,2%` TAEG + `1%` de frais sur `48` mois abaisse la mensualité à `680 €/mois`, mais totalise `4 632 €` d’intérêts et frais — soit **`822 €` de plus** que l’Avalanche en `35` mois.
+
+### Comment le report automatique des mensualités libérées accélère-t-il le désendettement ?
+
+Dès qu’un crédit renouvelable (`210 €/mois`) tombe à zéro, sa mensualité s’ajoute intégralement à vos `250 €` d’effort extra sur la dette suivante, ramenant la durée totale de `58` mois à **`35` mois**.
+
+### Quel est l'impact d'un apport ponctuel (prime ou 13e mois) sur votre date sans dette ?
+
+Injecter un versement exceptionnel au Mois 0 réduit immédiatement la dette prioritaire et coupe plusieurs mois de remboursement ainsi que des centaines d’euros d’intérêts composés.
+
+### Combien de crédits puis-je simuler dans ce calculateur 2026 ?
+
+Jusqu’à **`8` lignes de dettes modifiables** (crédits renouvelables, cartes magasin, crédit auto, prêt personnel) avec export CSV RFC-4180 mois par mois.
+
+### Faut-il rembourser un crédit renouvelable (19,8%) avant d'épargner en bourse ?
+
+Oui : rembourser une dette à `19,8%` garantit un rendement net d’impôt et sans risque de `19,8%`, nettement supérieur à l’espérance de gain d’un portefeuille actions.

@@ -3384,30 +3384,52 @@ Simple interest values are "nominal." Over long periods, the purchasing power of
     },
     title: "Debt Payoff Calculator",
     category: "Financial",
-    description: "Determine how long it will take to pay off your debt and how much interest you will pay.",
+    description: "Compare Debt Avalanche vs. Debt Snowball vs. Consolidation Loan across up to 8 debts with freed-minimum rollover, one-time windfalls, exact debt-free date, and CSV export.",
     meta: {
-      title: "Debt Payoff Calculator | Calculate Debt Freedom Date",
-      description: "Free Debt Payoff Calculator. See how fast you can become debt-free and how much interest you can save by making extra payments.",
-      keywords: "debt payoff calculator, debt free date, credit card payoff, loan payoff calculator, interest savings",
-      lastUpdated: "2025-03-01"
+      title: "Debt Payoff Calculator 2026: Snowball vs Avalanche",
+      description: "Compare 2026 Debt Avalanche vs. Snowball vs. Consolidation Loan across up to 8 debts: exact debt-free date, interest saved, windfall impact, burn-down SVG & CSV.",
+      keywords: "debt payoff calculator 2026, debt snowball vs avalanche, debt free date calculator, credit card debt payoff, debt consolidation vs avalanche",
+      lastUpdated: "2026-12-25"
     },
-    fields: [],
-    logicModule: "financial",
-    seoContent: `
-## Strategies to Pay Off Debt
-
-Paying off debt effectively requires a plan. Using a Debt Payoff Calculator helps you visualize your timeline and see the impact of making extra payments.
-
-### The Debt Snowball vs. Debt Avalanche
-
-If you have multiple debts, you might consider one of these popular approaches:
-1.  **Debt Snowball:** Pay off debts from smallest balance to largest balance, regardless of interest rate. This builds momentum and psychological wins.
-2.  **Debt Avalanche:** Pay off debts from highest interest rate to lowest interest rate. This saves you the most money mathematically over time.
-
-### Why Extra Payments Matter
-
-Making just the minimum payment on a loan or credit card mostly covers the interest, meaning your principal balance shrinks very slowly. By making an extra payment each month, you attack the principal directly. This not only shortens the time it takes to become debt-free but also significantly reduces the total amount of interest you will pay over the life of the debt. Use this calculator to see exactly how much you could save!
-    `
+    translations: {
+      es: {
+        title: "Calculadora de Pago de Deudas (Avalancha vs. Bola de Nieve)",
+        description: "Compara el método Avalancha, Bola de Nieve y Reunificación de Deudas hasta en 8 préstamos o tarjetas revolving con fecha exacta libre de deudas, ahorro real en intereses y CSV.",
+        meta: {
+          title: "Calculadora Pago Deudas 2026: Avalancha vs Nieve",
+          description: "Compara método Avalancha vs. Bola de Nieve vs. Reunificación 2026 en hasta 8 deudas (tarjetas revolving, préstamos): fecha libre de deudas, ahorro real y CSV.",
+          keywords: "calculadora pago deudas 2026, metodo avalancha vs bola de nieve, pagar tarjetas revolving, reunificacion de deudas, fecha libre de deudas"
+        }
+      },
+      fr: {
+        title: "Calculateur de Remboursement de Dette (Avalanche vs. Boule de Neige)",
+        description: "Comparez les méthodes Avalanche, Boule de Neige et Rachat de Crédits sur jusqu’à 8 dettes avec report automatique des mensualités, date de libération et export CSV.",
+        meta: {
+          title: "Remboursement Dette 2026 : Avalanche vs Boule",
+          description: "Comparez Avalanche vs. Boule de Neige vs. Rachat de Crédits 2026 sur jusqu’à 8 dettes : date de libération, intérêts économisés, premier gain, graphique & CSV.",
+          keywords: "calculateur remboursement dette 2026, methode avalanche boule de neige, desendettement credit renouvelable, rachat de credits vs avalanche"
+        }
+      },
+      de: {
+        title: "Schuldenabbau-Rechner (Schuldenlawine vs. Schneeball)",
+        description: "Vergleichen Sie Schuldenlawine, Schneeballmethode und Umschuldung für bis zu 8 Kredite (Dispo, Kreditkarte, Ratenkredit) mit exaktem Schuldenfrei-Datum, Zinsersparnis und CSV.",
+        meta: {
+          title: "Schuldenabbau-Rechner 2026: Lawine vs. Schneeball",
+          description: "Vergleichen Sie 2026 Schuldenlawine vs. Schneeball vs. Umschuldung für bis zu 8 Kredite (Dispo, Ratenkredit): Schuldenfrei-Datum, Zinsersparnis, Grafik & CSV.",
+          keywords: "schuldenabbau rechner 2026, schuldenlawine vs schneeballmethode, dispokredit abbauen, umschuldung vergleich, schuldenfrei datum"
+        }
+      }
+    },
+    fields: [
+      { id: "debt1Balance", label: "High-APR Credit Card Balance", type: "number", defaultValue: 9500 },
+      { id: "debt1Apr", label: "High-APR Interest Rate (%)", type: "number", defaultValue: 24.9 },
+      { id: "debt2Balance", label: "Retail / Smallest Debt Balance", type: "number", defaultValue: 1800 },
+      { id: "debt3Balance", label: "Auto / Personal Loan Balance", type: "number", defaultValue: 14000 },
+      { id: "extraMonthlyPayment", label: "Extra Monthly Budget", type: "number", defaultValue: 300 },
+      { id: "oneTimeWindfall", label: "One-Time Windfall Payment", type: "number", defaultValue: 0 },
+      { id: "consolidationAprPct", label: "Consolidation Loan APR (%)", type: "number", defaultValue: 10.9 }
+    ],
+    logicModule: "financial"
   },
   {
     slug: "college-cost-calculator",
