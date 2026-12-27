@@ -1,76 +1,126 @@
 ---
-title: "Calculateur de TCAC (CAGR) : Taux de Croissance Annuel Composé"
-description: "Estimez le taux de croissance annuel composé (TCAC / CAGR) de vos placements, ETF ou revenus SaaS en euros. Formule, exemple détaillé et tableau comparatif."
+title: "Calculateur de TCAC / CAGR (Taux de Croissance Annuel Composé) — 2026"
+metaTitle: "Calculateur TCAC / CAGR 2026 : Rendement Réel"
+description: "Calculez gratuitement le TCAC (CAGR) nominal, réel (inflation) et net d’impôt 2026, temps de doublement, coût de volatilité, solver inversé, 5 indices et CSV."
+metaDescription: "Calculez gratuitement le TCAC (CAGR) nominal, réel (inflation) et net d’impôt 2026, temps de doublement, coût de volatilité, solver inversé, 5 indices et CSV."
+metaKeywords: "calculateur cagr 2026, calculateur tcac, taux de croissance annuel compose, tcac reel inflation, cout volatilite moyenne geometrique"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Pourquoi le TCAC est-il préférable à la moyenne arithmétique des rendements ?"
-    answer: "La moyenne arithmétique surestime presque toujours la performance réelle d'un portefeuille volatil. Une baisse de 50 % suivie d'une hausse de 50 % donne une moyenne arithmétique de 0 %, mais votre capital a perdu 25 % de sa valeur. Le TCAC mesure la croissance géométrique effective qui relie réellement la valeur de départ à la valeur d'arrivée."
-  - question: "Comment interpréter le TCAC d'un revenu annuel récurrent (ARR) en SaaS ?"
-    answer: "Pour un éditeur de logiciel par abonnement (SaaS), le TCAC de l'ARR traduit la vitesse de croissance composée de l'activité récurrente d'une année sur l'autre, indépendamment des à-coups trimestriels. Les investisseurs en capital-risque l'utilisent pour évaluer la trajectoire d'expansion sur trois à cinq ans et calibrer les multiples de valorisation."
-  - question: "Le TCAC tient-il compte des versements ou retraits effectués en cours de période ?"
-    answer: "Non, la formule classique du TCAC suppose qu'aucun apport ni retrait intermédiaire n'a lieu entre la date initiale et la date finale. Si vous alimentez régulièrement un plan d'épargne en ETF chaque mois, utilisez plutôt le taux de rendement interne (TRI) ou le rendement pondéré par le temps pour éviter de fausser votre analyse."
-  - question: "Que représente la règle de 72 associée au TCAC ?"
-    answer: "La règle de 72 est une approximation rapide permettant d'estimer le nombre d'années nécessaires pour doubler un capital ou un chiffre d'affaires à taux composé constant : il suffit de diviser 72 par le TCAC exprimé en pourcentage. À 8 % par an, un portefeuille double approximativement tous les 9 ans."
-  - question: "Peut-on calculer un TCAC sur une durée inférieure à un an ou supérieure à dix ans ?"
-    answer: "Mathématiquement oui, en utilisant une fraction d'année pour les périodes courtes, mais l'annualisation d'une performance réalisée sur quelques mois est trompeuse car elle extrapole une tendance passagère sur douze mois. Le TCAC révèle toute sa pertinence sur des horizons pluriannuels compris entre 3 et 20 ans."
+  - question: "Quelle est la formule exacte du TCAC (CAGR) et du TCAC Réel (Fisher) ?"
+    answer: "Le TCAC nominal vaut (Valeur Finale / Valeur Initiale)^(1 / n) moins 1, où n est la durée en années. Pour mesurer le gain réel de pouvoir d'achat, l'équation exacte de Fisher divise (1 + TCAC nominal) par (1 + inflation annuelle) puis retranche 1. Un TCAC nominal de 8,50% avec 2,0% d'inflation correspond à 6,37% de TCAC réel."
+  - question: "Pourquoi le TCAC géométrique est-il toujours inférieur à la moyenne arithmétique (Coût de Volatilité) ?"
+    answer: "La capitalisation est multiplicative : une baisse de 20% nécessite un rebond de 25% pour revenir à l'équilibre. Sur notre séquence type de 5 ans (+25%, -20%, +25%, +28%, +25%), la moyenne arithmétique atteint 16,60% alors que le TCAC géométrique réel n'est que de 14,87%, soit un coût de volatilité de -1,73% (écart-type de 20,5%)."
+  - question: "Quel est l'impact du PEA (17,2%) ou du PFU (30%) sur le TCAC net d'impôt en France 2026 ?"
+    answer: "Sur un PEA détenu plus de 5 ans, seuls les prélèvements sociaux (17,2%) s'appliquent sur la plus-value à la sortie. Passer de 100 000 € à 226 098 € sur 10 ans (8,50% nominal) entraîne 21 689 € de prélèvements, laissant 204 409 € nets — un TCAC net d'impôt de 7,41% et réel net de 5,31%. Sur CTO au PFU (30%), l'impôt monte à 37 829 €."
+  - question: "La Règle de 72 est-elle fiable par rapport au temps de doublement logarithmique exact ?"
+    answer: "Le temps exact de doublement vaut ln(2) / ln(1 + TCAC). À 8,50% de TCAC, le doublement exact demande 8,50 ans contre 8,47 ans avec la Règle de 72 (écart infime de 0,03 an). Au-delà de 20%, la Règle de 72 sous-estime la durée réelle : notre outil affiche les deux valeurs."
+  - question: "Comment calculer un TCAC entre deux dates calendaires précises ?"
+    answer: "Basculez sur le mode dates exactes pour calculer le nombre réel de jours divisé par 365,25. Par exemple, du 15/01/2021 au 15/07/2026 représente 2 007 jours soit 5,495 ans, évitant tout biais d'arrondi sur vos relevés de PEA, assurance-vie ou KPI SaaS."
+  - question: "À quoi servent les trois solveurs inversés de TCAC ?"
+    answer: "Ils permettent d'estimer le capital final projeté, le capital initial requis aujourd'hui (221 143 € à 8,50% pour atteindre 500 000 € en 10 ans), ou le nombre exact d'années nécessaires pour atteindre votre cible (19,73 ans de 100 000 € à 500 000 € à 8,50%)."
+  - question: "Quelle différence entre TCAC (CAGR), ROI et TRI (IRR) ?"
+    answer: "Le ROI exprime la performance cumulée totale sans intégrer le temps (+126,1% sur 10 ans). Le TCAC annualise un placement unique du début à la fin. Le TRI (Taux de Rendement Interne) est indispensable dès qu'il y a des versements programmés ou retraits intermédiaires."
+  - question: "Que donne le TCAC en cas de perte totale (-100%) ?"
+    answer: "Lorsque la valeur finale tombe à 0 € pour une mise initiale positive, le TCAC géométrique exact est de -100,00%, reflétant la perte totale du capital sans plancher artificiel."
 ---
 
-Le **taux de croissance annuel composé (TCAC)**, souvent désigné par le sigle **CAGR**, indique le rythme de progression annuel constant qui aurait permis à un capital, un portefeuille d'actions ou un revenu d'entreprise de passer de sa valeur initiale à sa valeur finale sur une période donnée.
+## Comment fonctionne le Calculateur de TCAC / CAGR 2026
 
-Contrairement à une variation cumulée ou à une moyenne arithmétique trompeuse, le TCAC lisse les fluctuations intermédiaires et intègre l'effet des intérêts composés. C'est l'étalon utilisé par les gérants de fonds indiciels cotés (ETF), les analystes financiers et les dirigeants de logiciels par abonnement (SaaS) pour comparer des trajectoires pluriannuelles.
+Le **Taux de Croissance Annuel Composé (TCAC)** — appelé **CAGR** (*Compound Annual Growth Rate*) en finance internationale — mesure le taux de croissance annuel lissé permettant de passer d'une valeur initiale à une valeur finale sur un horizon donné. Il constitue la métrique de référence pour comparer un ETF MSCI World, un portefeuille actions PEA ou la croissance d'un chiffre d'affaires sur des durées différentes.
 
-## Formule mathématique, variables et méthodologie
+Ce **Calculateur TCAC / CAGR 2026** réunit quatre modules experts : **TCAC Nominal, Réel (Équation de Fisher) et Net d'Impôt**, **durée par dates calendaires exactes** (`jours / 365,25`), **Solveurs Inversés** (capital futur, mise requise, années jusqu'à la cible), **Analyse du Coût de Volatilité** (moyenne arithmétique vs. géométrique), **5 indices de référence** et **export CSV**.
 
-La formule du TCAC repose sur une moyenne géométrique calculée entre les deux bornes temporelles :
+### Formules Exactes : TCAC Nominal, Réel (Fisher) et Net d'Impôt
 
-`TCAC (%) = [(Valeur finale ÷ Valeur initiale)^(1 ÷ n) − 1] × 100`
+Pour un capital initial `V_0`, une valeur finale `V_n`, une durée `n` en années, une inflation annuelle `i` et un taux d'imposition sur la plus-value `tau` :
 
-Chaque variable répond à une définition précise :
+$$\text{TCAC}_{\text{nom}} = \left(\frac{V_n}{V_0}\right)^{\!\frac{1}{n}} - 1, \qquad \text{TCAC}_{\text{réel}} = \frac{1 + \text{TCAC}_{\text{nom}}}{1 + i} - 1, \qquad \text{TCAC}_{\text{net}} = \left(\frac{V_n - \tau\max(0,\,V_n - V_0)}{V_0}\right)^{\!\frac{1}{n}} - 1$$
 
-- **Valeur initiale (`V₀`)** : capital investi au départ, cours initial d'un ETF dividendes réinvestis, ou revenu annuel récurrent (ARR) au début de l'exercice observé.
-- **Valeur finale (`Vₙ`)** : valorisation constatée au terme de la période étudiée, nette des frais de gestion courants.
-- **Durée (`n`)** : nombre d'années exact séparant les deux mesures (par exemple `n = 3,5` pour 42 mois).
+Complétez votre analyse de performance avec notre [Calculateur de ROI](/fr/calculatrices/calculateur-de-roi), notre [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes) et notre [Calculatrice TRI (IRR)](/fr/calculatrices/calculatrice-tri) en cas de flux multiples.
 
-Sur le plan méthodologique, le TCAC exprime un **taux théorique constant**. Il ne signifie pas que votre portefeuille a progressé de manière linéaire chaque année, mais que le résultat composé équivaut à ce rythme annuel régulier. En Europe, les performances des ETF capitalisants sont présentées sur 3, 5 et 10 ans afin d'assurer la comparabilité réglementaire.
+---
 
-## Exemple pratique chiffré étape par étape
+## Exemple Chiffré France 2026 (`100 000 €` à `226 098 €` sur 10 Ans en PEA)
 
-Considérons un épargnant français qui investit `12 000 €` dans un ETF actions mondial au sein d'un plan d'épargne en actions (PEA), sans apport ni retrait pendant `5 ans`. Les performances annuelles varient fortement :
+Avec notre **profil France 2026** — un ETF actions monde passant de `100 000 €` à `226 098 €` sur `10` ans, `2,0%` d'inflation cible BCE et `17,2%` de prélèvements sociaux sur **PEA de plus de 5 ans** :
 
-- **Année 1 (`+18 %`)** : `12 000 € × 1,18 = 14 160,00 €`
-- **Année 2 (`−10 %`)** : `14 160,00 € × 0,90 = 12 744,00 €`
-- **Année 3 (`+22 %`)** : `12 744,00 € × 1,22 = 15 547,68 €`
-- **Année 4 (`+15 %`)** : `15 547,68 € × 1,15 = 17 879,83 €`
-- **Année 5 (`+8 %`)** : `17 879,83 € × 1,08 = 19 310,22 €`
+| Indicateur de Performance | Taux Annualisé | Capital Final | Lecture Patrimoniale |
+| :--- | :---: | :---: | :--- |
+| **TCAC Nominal** | **`8,50%`** | **`226 098 €`** | Multiple `2,26×` (`+126,1%` cumulés) |
+| **TCAC Net d'Impôt (`17,2%` PEA)** | **`7,41%`** | **`204 409 €`** | `21 689 €` de prélèvements (`−1,09%` d'écart fiscal) |
+| **TCAC Réel (Fisher, `2,0%` IPC)** | **`6,37%`** | **`185 479 €`** | Pouvoir d'achat en euros constants d'aujourd'hui |
+| **TCAC Réel Net d'Impôt** | **`5,31%`** | **`167 687 €`** | Enrichissement net disponible réel |
+| **Temps Exact de Doublement** | **`8,50 ans`** | `2,00×` | Règle de 72 : `8,47 ans` |
 
-Comparons maintenant les deux mesures :
+Pour viser **`500 000 €`** à `8,50%` de TCAC, le **Calcul Inversé** indique soit **`19,73 ans`** en partant de `100 000 €`, soit **`221 143 €`** à placer dès aujourd'hui sur `10` ans. Simulez vos versements mensuels avec notre [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement), notre [Calculatrice FIRE Retraite Anticipée](/fr/calculatrices/calculatrice-fire-retraite-anticipee) et notre [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite).
 
-1. **Moyenne arithmétique trompeuse** : `(18 − 10 + 22 + 15 + 8) ÷ 5 = 53 ÷ 5 = 10,60 %` par an.
-2. **Calcul exact du TCAC** : `TCAC = (19 310,22 ÷ 12 000)^(1 ÷ 5) − 1 = (1,609185)^0,20 − 1 = 9,98 %` par an.
+---
 
-L'écart de `0,62 point` par an illustre l'érosion liée à la volatilité : après une perte de `10 %`, une hausse de `10 %` ne suffit pas pour revenir au capital précédent. Seul le TCAC traduit la croissance réelle en euros.
+## Moyenne Arithmétique vs. TCAC Géométrique (Le Coût de Volatilité)
 
-## Tableau comparatif : puissance de la capitalisation selon le TCAC
+Confondre la **moyenne arithmétique** des rendements annuels avec le **TCAC géométrique** surestime systématiquement le patrimoine final. Parce qu'une perte de `20%` demande un gain de `25%` pour être effacée, la variance réduit la capitalisation selon l'approximation `TCAC ≈ Moyenne − (σ² / 2)`.
 
-Ce tableau met en parallèle six profils d'actifs ou d'entreprises SaaS pour visualiser l'effet multiplicateur sur `5 ans` et `10 ans`, ainsi que le temps exact de doublement :
+Sur notre séquence de **5 ans** (`+25%`, `−20%`, `+25%`, `+28%`, `+25%`) avec `100 000 €` investis :
 
-| Profil de placement ou d'activité | TCAC annuel | Facteur à 5 ans | Facteur à 10 ans | Capital pour 10 000 € (10 ans) | Délai de doublement |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| Fonds monétaire / Livret prudent | 2,50 % | 1,13 × | 1,28 × | 12 801 € | 28,1 ans |
-| Immobilier locatif net | 5,50 % | 1,31 × | 1,71 × | 17 081 € | 12,9 ans |
-| ETF actions monde diversifié | 8,50 % | 1,50 × | 2,26 × | 22 610 € | 8,5 ans |
-| Portefeuille croissance sectoriel | 12,00 % | 1,76 × | 3,11 × | 31 058 € | 6,1 ans |
-| Entreprise SaaS mature (ARR) | 18,00 % | 2,29 × | 5,23 × | 52 338 € | 4,2 ans |
-| Éditeur SaaS en hypercroissance (ARR) | 40,00 % | 5,38 × | 28,93 × | 289 255 € | 2,1 ans |
+| Indicateur de Séquence | Valeur | Effet sur la Capitalisation |
+| :--- | :---: | :--- |
+| **Moyenne Arithmétique** | `16,60%` | Somme divisée par `5` — surestime la performance réelle |
+| **TCAC Géométrique Exact** | **`14,87%`** | Taux réel menant `100 000 €` à `200 000 €` (`2,00×`) |
+| **Coût de Volatilité (Drag)** | **`−1,73%`** | Érosion annuelle due à `20,5%` d'écart-type |
+| **Perte Maximale (Drawdown)** | **`−20,0%`** | Creux de l'Année 2 de `125 000 €` à `100 000 €` |
 
-Passer d'un TCAC de `5,50 %` à `8,50 %` sur dix ans fait grimper le capital final de `17 081 €` à `22 610 €` pour `10 000 €` investis, soit `5 529 €` de différence grâce à la capitalisation composée.
+Anticipez le risque de séquence en phase de rente grâce à notre [Calculateur de Rente](/fr/calculatrices/calculateur-rente), notre [Calculateur 401(k)](/fr/calculatrices/calculateur-401k) et notre [Calculatrice Roth IRA](/fr/calculatrices/calculatrice-roth-ira).
 
-## Enseignements stratégiques, limites et précautions d'usage
+---
 
-Pour interpréter un TCAC avec discernement, gardez quatre limites essentielles à l'esprit :
+## Matrice Comparative de 5 Classes d'Actifs (`100 000 €` sur 10 Ans)
 
-- **Le TCAC masque la volatilité intermédiaire** : deux ETF affichant `8,50 %` de TCAC sur dix ans peuvent avoir connu des baisses maximales historiques très différentes (`-18 %` contre `-45 %`). Analysez toujours la volatilité et le recul maximal en parallèle.
-- **La sensibilité aux bornes de date** : commencer au creux d'une crise ou s'arrêter au sommet d'un cycle gonfle artificiellement le taux. Privilégiez les fenêtres glissantes sur plusieurs périodes.
-- **L'impact des versements réguliers** : si vous alimentez un PEA ou une assurance-vie chaque mois, n'appliquez pas la formule brute du TCAC sur le solde total ; calculez plutôt le taux de rendement interne (TRI).
-- **L'effet des frais et de l'inflation** : des frais annuels de `1,5 %` amputent directement votre TCAC net à long terme. Raisonnez également en TCAC réel, net d'inflation, pour mesurer votre gain de pouvoir d'achat.
+Comparez la capitalisation de `100 000 €` sur `10` ans (avec `2,0%` d'inflation annuelle) à travers cinq grandes classes d'actifs :
 
-*Avertissement : les taux et simulations présentés ont une portée strictement informative et ne préjugent pas des performances futures des marchés ou d'une entreprise. Ils ne constituent pas un conseil en investissement ; consultez un professionnel habilité avant toute décision.*
+| Actif / Indice de Référence | TCAC Nominal | Capital Nominal (10 Ans) | Capital Réel (Auj.) | Multiple |
+| :--- | :---: | :---: | :---: | :---: |
+| **Livrets / Fonds Monétaire** | `3,5%` | `141 060 €` | `115 718 €` | `1,41×` |
+| **Obligations Agrégées** | `4,5%` | `155 297 €` | `127 398 €` | `1,55×` |
+| **ETF MSCI World** | `8,5%` | `226 098 €` | `185 479 €` | `2,26×` |
+| **S&P 500 Historique** | `10,0%` | `259 374 €` | `212 777 €` | `2,59×` |
+| **ARR SaaS Top Quartile** | `25,0%` | `931 323 €` | `764 009 €` | `9,31×` |
+
+Mesurez l'érosion monétaire avec notre [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation), comparez les placements sécurisés via notre [Calculateur de Compte de Dépôt](/fr/calculatrices/calculateur-de-compte-de-depot), notre [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne) et notre [Calculateur d'Intérêt Simple](/fr/calculatrices/calculateur-d-interet-simple), ou actualisez vos flux avec notre [Calculateur de Valeur Actuelle](/fr/calculatrices/calculateur-valeur-actuelle), notre [Calculateur de Valeur Future](/fr/calculatrices/calculateur-valeur-future) et notre [Calculatrice de Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet).
+
+Dirigeants et investisseurs immobiliers peuvent également croiser le TCAC avec notre [Calculatrice de Marge](/fr/calculatrices/calculatrice-de-marge), notre [Calculateur de Seuil de Rentabilité](/fr/calculatrices/calculateur-de-seuil-de-rentabilite), notre [Calculateur d'Amortissement](/fr/calculatrices/calculateur-amortissement), notre [Calculateur de Propriété Locative](/fr/calculatrices/calculateur-propriete-locative), notre [Calculateur Louer vs. Acheter](/fr/calculatrices/calculateur-louer-vs-acheter) et notre [Calculateur de Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net).
+
+---
+
+## Foire Aux Questions
+
+### Quelle est la formule exacte du TCAC (CAGR) et du TCAC Réel (Fisher) ?
+
+Le TCAC nominal vaut `(Valeur Finale / Valeur Initiale)^(1 / n) − 1`, où `n` est la durée en années. Pour mesurer le gain réel de pouvoir d'achat, l'équation exacte de Fisher divise `(1 + TCAC nominal)` par `(1 + inflation annuelle)` puis retranche `1`. Un TCAC nominal de `8,50%` avec `2,0%` d'inflation correspond à **`6,37%` de TCAC réel**.
+
+### Pourquoi le TCAC géométrique est-il toujours inférieur à la moyenne arithmétique (Coût de Volatilité) ?
+
+La capitalisation est multiplicative : une baisse de `20%` nécessite un rebond de `25%` pour revenir à l'équilibre. Sur notre séquence type de `5` ans (`+25%, −20%, +25%, +28%, +25%`), la moyenne arithmétique atteint `16,60%` alors que le TCAC géométrique réel n'est que de **`14,87%`**, soit un **coût de volatilité de `−1,73%`** (écart-type de `20,5%`).
+
+### Quel est l'impact du PEA (17,2%) ou du PFU (30%) sur le TCAC net d'impôt en France 2026 ?
+
+Sur un PEA détenu plus de `5` ans, seuls les prélèvements sociaux (`17,2%`) s'appliquent sur la plus-value à la sortie. Passer de `100 000 €` à `226 098 €` sur `10` ans (`8,50%` nominal) entraîne `21 689 €` de prélèvements, laissant `204 409 €` nets — un **TCAC net d'impôt de `7,41%`** et **réel net de `5,31%`**. Sur CTO au PFU (`30%`), l'impôt monte à `37 829 €`.
+
+### La Règle de 72 est-elle fiable par rapport au temps de doublement logarithmique exact ?
+
+Le temps exact de doublement vaut `ln(2) / ln(1 + TCAC)`. À `8,50%` de TCAC, le doublement exact demande **`8,50 ans`** contre `8,47 ans` avec la Règle de 72 (écart infime de `0,03` an). Au-delà de `20%`, la Règle de 72 sous-estime la durée réelle : notre outil affiche les deux valeurs.
+
+### Comment calculer un TCAC entre deux dates calendaires précises ?
+
+Basculez sur le mode dates exactes pour calculer le nombre réel de jours divisé par `365,25`. Par exemple, du `15/01/2021` au `15/07/2026` représente `2 007` jours soit **`5,495 ans`**, évitant tout biais d'arrondi sur vos relevés de PEA, assurance-vie ou KPI SaaS.
+
+### À quoi servent les trois solveurs inversés de TCAC ?
+
+Ils permettent d'estimer le capital final projeté, le capital initial requis aujourd'hui (**`221 143 €`** à `8,50%` pour atteindre `500 000 €` en `10` ans), ou le nombre exact d'années nécessaires pour atteindre votre cible (**`19,73 ans`** de `100 000 €` à `500 000 €` à `8,50%`).
+
+### Quelle différence entre TCAC (CAGR), ROI et TRI (IRR) ?
+
+Le ROI exprime la performance cumulée totale sans intégrer le temps (`+126,1%` sur `10` ans). Le TCAC annualise un placement unique du début à la fin. Le TRI (Taux de Rendement Interne) est indispensable dès qu'il y a des versements programmés ou retraits intermédiaires.
+
+### Que donne le TCAC en cas de perte totale (-100%) ?
+
+Lorsque la valeur finale tombe à `0 €` pour une mise initiale positive, le TCAC géométrique exact est de **`−100,00%`**, reflétant la perte totale du capital sans plancher artificiel.

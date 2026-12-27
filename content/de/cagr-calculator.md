@@ -1,74 +1,126 @@
 ---
-title: "CAGR-Rechner: Jährliche Wachstumsrate präzise berechnen"
-description: "Berechnen Sie den CAGR (durchschnittliche jährliche Wachstumsrate) für Aktiendepots, ETFs, Immobilien und SaaS-Umsätze – inklusive Volatilitätsvergleich."
+title: "CAGR-Rechner (Durchschnittliche jährliche Wachstumsrate) — 2026"
+metaTitle: "CAGR-Rechner 2026: Rendite, Real-CAGR & Volatilität"
+description: "Berechnen Sie 2026 Nominal-, Real- und Nachsteuer-CAGR (inkl. 18,46 % ETF-Steuer), Verdopplungszeit, Volatilitäts-Drag, Rückwärts-Prognose, 5 Benchmarks & CSV."
+metaDescription: "Berechnen Sie 2026 Nominal-, Real- und Nachsteuer-CAGR (inkl. 18,46 % ETF-Steuer), Verdopplungszeit, Volatilitäts-Drag, Rückwärts-Prognose, 5 Benchmarks & CSV."
+metaKeywords: "cagr rechner 2026, jaehrliche wachstumsrate berechnen, realer cagr inflation, volatilitaets drag geometrisches mittel, verdopplungszeit"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Warum ist der CAGR aussagekräftiger als die durchschnittliche jährliche Rendite?"
-    answer: "Das arithmetische Mittel addiert einzelne Jahresrenditen und teilt sie durch die Anzahl der Jahre, wodurch Kursverluste systematisch zu optimistisch bewertet werden. Der CAGR bildet als geometrisches Mittel den tatsächlichen Zinseszinseffekt ab und liefert exakt jene konstante Jahresrate, die vom Startwert zum realen Endwert führt."
-  - question: "Kann man den CAGR auch bei monatlichen ETF-Sparplänen verwenden?"
-    answer: "Für reine Einmalanlagen ist der CAGR exakt. Bei laufenden Einzahlungen oder Entnahmen – etwa einem monatlichen ETF-Sparplan – verfälscht die einfache Anfangs-Endwert-Formel das Ergebnis, da frisches Kapital unterschiedlich lange arbeitet. In diesem Fall sollten Sie auf den internen Zinsfuß (XIRR) zurückgreifen."
-  - question: "Wie wird der CAGR bei SaaS-Unternehmen für den ARR angewendet?"
-    answer: "Im SaaS-Controlling misst der CAGR das mehrjährige Wachstum des jährlich wiederkehrenden Umsatzes (ARR). Indem Sie den ARR des aktuellen Geschäftsjahres durch den ARR eines früheren Basisjahres teilen und mit dem Kehrwert der Jahresdifferenz potenzieren, glätten Sie saisonale Großaufträge und erkennen die strukturelle Wachstumsdynamik."
-  - question: "Was passiert, wenn der Endwert niedriger ist als der Anfangswert?"
-    answer: "Liegt der Endwert unter dem Ausgangswert, liefert die CAGR-Formel ein negatives Vorzeichen. Eine jährliche Schrumpfungsrate von beispielsweise minus 5,00 % p. a. bedeutet, dass das betrachtete Vermögen oder der Umsatz über den Gesamtzeitraum rechnerisch um durchschnittlich fünf Prozent pro Jahr abgenommen hat."
-  - question: "Wie wirken sich Steuern und Vorabpauschale auf den Netto-CAGR eines Depots aus?"
-    answer: "In Deutschland schmälern realisierte Gewinne über dem Sparer-Pauschbetrag (Abgeltungsteuer) sowie die jährliche Vorabpauschale bei thesaurierenden Fonds den verbleibenden Zinseszinseffekt. Für einen realistischen Netto-CAGR sollten Sie daher stets mit den Nachsteuer-Endwerten kalkulieren und bei Aktien-ETFs die Teilfreistellung von 30 % berücksichtigen."
+  - question: "Wie lautet die exakte CAGR-Formel und wie berechnet man den realen CAGR (Fisher)?"
+    answer: "Der nominale CAGR lautet (Endwert / Anfangswert)^(1 / n) minus 1, wobei n die Anlagedauer in Jahren ist. Für die reale Kaufkraftrendite teilt die exakte Fisher-Gleichung (1 + Nominal-CAGR) durch (1 + Inflationsrate) und zieht 1 ab. Ein nominaler CAGR von 8,50% bei 2,0% Inflation ergibt exakt 6,37% realen CAGR."
+  - question: "Warum liegt der echte CAGR immer unter dem arithmetischen Mittel (Volatilitäts-Drag)?"
+    answer: "Zinseszins wirkt multiplikativ statt additiv: Nach einem Verlust von 20% braucht ein Depot +25% Gewinn, um wieder bei null zu stehen. In unserer 5-Jahres-Reihe (+25%, -20%, +25%, +28%, +25%) beträgt das arithmetische Mittel 16,60%, der echte geometrische CAGR aber nur 14,87% — ein Volatilitäts-Drag von -1,73% bei 20,5% Standardabweichung."
+  - question: "Wie wirkt sich die 18,46 % Aktien-ETF-Steuer (Teilfreistellung) in Deutschland 2026 auf den CAGR aus?"
+    answer: "Auf Aktien-ETFs (mind. 51% Aktienquote) greift in Deutschland eine 30% Teilfreistellung nach InvStG, sodass effektiv 70% x 26,375% = 18,4625% Abgeltungsteuer plus Soli anfallen (ohne Kirchensteuer). Steigen 100.000 € in 10 Jahren auf 226.098 € (8,50% nominal), fließen 23.278 € Steuer ab — bleiben 202.820 € netto, also 7,33% Nachsteuer-CAGR und 5,22% realer Nachsteuer-CAGR."
+  - question: "Wie genau ist die 72er-Regel im Vergleich zur exakten Verdopplungszeit?"
+    answer: "Die exakte Verdopplungszeit berechnet sich über ln(2) / ln(1 + CAGR). Bei 8,50% CAGR verdoppelt sich das Kapital exakt nach 8,50 Jahren, während die 72er-Regel 8,47 Jahre schätzt (nur 0,03 Jahre Abweichung). Über 20% CAGR unterschätzt die 72er-Regel die Dauer deutlich — unser Rechner zeigt beide Werte."
+  - question: "Wie berechne ich den CAGR zwischen zwei exakten Kalenderdaten?"
+    answer: "Schalten Sie den Zeitraum auf exakte Daten um: Der Rechner teilt die tatsächlichen Kalendertage durch 365,25. Vom 15.01.2021 bis 15.07.2026 sind es 2.007 Tage bzw. 5,495 Jahre — ideal für Depotauszüge, Anleihen oder SaaS-Quartalsberichte."
+  - question: "Was leisten die drei Rückwärts-CAGR-Rechner?"
+    answer: "Durch Umstellen der Formel ermitteln Sie Endvermögen bei Zielrendite, benötigtes Startkapital heute (221.143 € bei 8,50% für 500.000 € in 10 Jahren) oder exakte Jahre bis zum Zielvermögen (19,73 Jahre von 100.000 € auf 500.000 € bei 8,50%)."
+  - question: "Worin unterscheiden sich CAGR, ROI und interner Zinsfuß (IRR)?"
+    answer: "Der ROI zeigt die Gesamtrendite ohne Zeitbezug (+126,1% über 10 Jahre). Der CAGR annualisiert eine einmalige Anlage von Start- bis Endwert. Der interne Zinsfuß (IRR) wird benötigt, sobald regelmäßige Sparraten, Dividendenentnahmen oder unregelmäßige Cashflows dazwischenliegen."
+  - question: "Welchen CAGR zeigt der Rechner bei einem Totalverlust (-100%)?"
+    answer: "Fällt der Endwert bei positivem Startkapital auf 0 €, beträgt der mathematisch exakte CAGR -100,00% — ohne verfälschende Mindestwerte."
 ---
 
-Die **Compound Annual Growth Rate (CAGR)** – auf Deutsch **durchschnittliche jährliche Wachstumsrate** – gibt an, mit welchem konstanten Prozentsatz ein Kapitalbetrag, ein Wertpapierdepot oder ein Unternehmensumsatz pro Jahr gewachsen wäre, wenn der Wertzuwachs über die gesamte Laufzeit völlig gleichmäßig erfolgt wäre. Sie macht den Zinseszinseffekt über mehrjährige Zeiträume sichtbar und eliminiert kurzfristige Marktschwankungen aus der Betrachtung.
+## So funktioniert der CAGR-Rechner 2026
 
-Im Gegensatz zu einfachen Durchschnittswerten zeigt der CAGR die **tatsächliche geometrische Wertentwicklung** zwischen Start- und Endpunkt. Dadurch lassen sich ein dreijähriges Wachstumsprojekt, ein achtjähriges ETF-Portfolio und die fünfjährige Umsatzentwicklung eines Softwareunternehmens direkt auf einer gemeinsamen Jahresbasis vergleichen.
+Die **Compound Annual Growth Rate (CAGR)** — auf Deutsch **durchschnittliche jährliche Wachstumsrate** — gibt die geglättete Jahresrendite p. a. an, mit der ein Startkapital, ein ETF-Depot oder ein Unternehmensumsatz über einen mehrjährigen Zeitraum gewachsen ist. Anders als die reine Gesamtrendite macht der CAGR unterschiedliche Anlagezeiträume unmittelbar vergleichbar.
 
-## Formel, Variablen und Zinseszins-Methodik
+Dieser **CAGR-Rechner 2026** kombiniert vier Profi-Module: **Nominal-, Real- (Fisher-Gleichung) und Nachsteuer-CAGR** (inkl. deutscher `18,46%` Aktien-ETF-Steuer mit `30%` Teilfreistellung), **exakte Datumsberechnung** (`Tage / 365,25`), **Rückwärts-Zielrechner**, **Volatilitäts-Drag-Analyse** (arithmetisches vs. geometrisches Mittel), **5 Anlageklassen-Benchmarks** und **CSV-Export**.
 
-Die mathematische Definition der durchschnittlichen jährlichen Wachstumsrate lautet:
+### Exakte Formeln für Nominal-, Real- (Fisher) und Nachsteuer-CAGR
 
-`CAGR = (Endwert ÷ Anfangswert)^(1 ÷ n) − 1`
+Für Anfangswert `V_0`, Endwert `V_n`, Laufzeit `n` in Jahren, jährliche Inflation `i` und Kapitalertragsteuersatz `tau` auf Gewinne:
 
-Um das Ergebnis als Prozentwert darzustellen, wird das Resultat mit `100` multipliziert. Die Formel basiert auf drei eindeutig definierten Eingangsgrößen:
+$$\text{CAGR}_{\text{nom}} = \left(\frac{V_n}{V_0}\right)^{\!\frac{1}{n}} - 1, \qquad \text{CAGR}_{\text{real}} = \frac{1 + \text{CAGR}_{\text{nom}}}{1 + i} - 1, \qquad \text{CAGR}_{\text{net}} = \left(\frac{V_n - \tau\max(0,\,V_n - V_0)}{V_0}\right)^{\!\frac{1}{n}} - 1$$
 
-- **Anfangswert:** Der Vermögensstand, Depotwert oder Jahresumsatz zu Beginn des Betrachtungszeitraums (`t = 0`), stets in einheitlicher Währung (z. B. Euro).
-- **Endwert:** Der Wert derselben Position am Ende des Beobachtungszeitraums (`t = n`), idealerweise bereits um Transaktionskosten oder Entnahmen bereinigt.
-- **Laufzeit (`n`):** Die Anzahl der Jahre zwischen Anfangs- und Endzeitpunkt. Bei unterjährigen oder krummen Zeiträumen – etwa 42 Monaten – wird `n` als Dezimalzahl eingesetzt (`42 ÷ 12 = 3,5` Jahre).
+Nutzen Sie ergänzend unseren [ROI-Rechner](/de/rechner/roi-rechner), unseren [Zinseszinsrechner](/de/rechner/zinseszinsrechner) sowie bei unterjährigen Ein- und Auszahlungen den [IRR-Rechner (Interner Zinsfuß)](/de/rechner/irr-rechner).
 
-Methodisch entspricht der CAGR dem **geometrischen Mittel** der periodischen Wachstumsfaktoren. Während die einfache Gesamtrendite nur den prozentualen Abstand zwischen Start und Ziel angibt, berücksichtigt der CAGR die laufende Wiederanlage erzielter Erträge. Genau darin liegt sein Wert für die Kapitalmarkt- und Unternehmensanalyse: Er übersetzt schwankende Jahresergebnisse in eine glatte, vergleichbare Wachstumsrate.
+---
 
-## Schritt-für-Schritt-Berechnung: Depot- und SaaS-ARR-Beispiel
+## Rechenbeispiel Deutschland 2026 (`100.000 €` auf `226.098 €` in 10 Jahren)
 
-Betrachten wir zunächst ein mehrjähriges Wertpapierdepot ohne zwischenzeitliche Ein- oder Auszahlungen. Sie investieren am 1. Januar eines Basisjahres `40.000,00 €` in ein global diversifiziertes Aktien-ETF-Portfolio. Nach genau `n = 6` Jahren beträgt der Depotwert `68.500,00 €`.
+In unserem **Deutschland-Profil 2026** wächst ein globaler Aktien-ETF über `10` Jahre von `100.000 €` auf `226.098 €` bei `2,0%` EZB-Zielinflation und `18,46%` effektiver Abgeltungsteuer inkl. Soli nach `30%` Aktien-ETF-Teilfreistellung (ohne Kirchensteuer und Sparer-Pauschbetrag):
 
-1. **Wachstumsfaktor berechnen:** `68.500,00 € ÷ 40.000,00 € = 1,7125` (ein Gesamtzuwachs von `+71,25 %`).
-2. **Jahresexponent bilden:** `1 ÷ 6 ≈ 0,166667`
-3. **Potenzieren:** `1,7125^(1 ÷ 6) ≈ 1,09380`
-4. **Eins abziehen und in Prozent umrechnen:** `1,09380 − 1 = 0,09380`, entsprechend einem **CAGR von 9,38 % p. a.**
+| Rendite-Kennzahl | Jahresrate p. a. | Endvermögen | Bedeutung für Anleger |
+| :--- | :---: | :---: | :--- |
+| **Nominaler CAGR** | **`8,50%`** | **`226.098 €`** | Faktor `2,26×` (`+126,1%` Gesamtwachstum) |
+| **Nachsteuer-CAGR (`18,46%` ETF)** | **`7,33%`** | **`202.820 €`** | `23.278 €` Steuerabzug (`−1,17%` Steuer-Drag) |
+| **Realer CAGR (Fisher, `2,0%` CPI)** | **`6,37%`** | **`185.479 €`** | Heutige Kaufkraft ohne Geldentwertung |
+| **Realer Nachsteuer-CAGR** | **`5,22%`** | **`166.384 €`** | Reales verfügbares Netto-Wachstum |
+| **Exakte Verdopplungszeit** | **`8,50 Jahre`** | `2,00×` | 72er-Regel: `8,47 Jahre` |
 
-Die Gegenprobe bestätigt die Rechnung: `40.000,00 € × 1,09380^6 ≈ 68.499,52 €` (Rundungsdifferenz durch Nachkommastellen).
+Wer bei `8,50%` CAGR ein Zielvermögen von **`500.000 €`** anstrebt, benötigt laut **Rückwärts-Rechner** entweder **`19,73 Jahre`** ab `100.000 €` Startkapital oder **`221.143 €`** Einmalanlage heute für `10` Jahre Laufzeit. Planen Sie monatliche ETF-Sparpläne und Ruhestandsziele mit unserem [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner), dem [FIRE-Rechner für frühe Rente](/de/rechner/fire-rechner-fruhe-rente) und dem [Rentenrechner](/de/rechner/rentenrechner).
 
-Dasselbe Prinzip nutzt das Management eines B2B-SaaS-Anbieters zur Bewertung seines wiederkehrenden Jahresumsatzes (Annual Recurring Revenue, kurz ARR): Steigt der ARR innerhalb von `4` Geschäftsjahren von `1.200.000,00 €` auf `3.450.000,00 €`, ergibt sich ein Faktor von `2,875`. Die vierte Wurzel (`2,875^0,25 − 1`) liefert einen **Umsatz-CAGR von 30,21 % p. a.**
+---
 
-Noch deutlicher wird die Stärke des CAGR beim Blick auf die sogenannte **Volatilitätsbremse**. Steigt ein Depot im ersten Jahr um `+50,00 %` (von `10.000 €` auf `15.000 €`) und fällt im zweiten Jahr um `−30,00 %` (von `15.000 €` auf `10.500 €`), beträgt die arithmetische Durchschnittsrendite irreführende `+10,00 %` (`(+50 % − 30 %) ÷ 2`). Der reale CAGR liegt dagegen bei `(10.500 ÷ 10.000)^(1 ÷ 2) − 1 = 1,05^0,5 − 1 ≈ 2,47 % p. a.`
+## Arithmetisches Mittel vs. Geometrischer CAGR (Volatilitäts-Drag)
 
-## Szenario- und Benchmark-Tabelle: Langfristiges Wachstum im Vergleich
+Wer einen Fonds nach dem **arithmetischen Durchschnitt** seiner Jahresrenditen bewertet, überschätzt systematisch das Endvermögen. Weil Kursrückgänge asymmetrisch wirken (`−20%` erfordern `+25%` zum Ausgleich), schmälert hohe Schwankung den echten Zinseszins näherungsweise um `CAGR ≈ Mittel − (σ² / 2)`.
 
-Wie stark bereits geringe Unterschiede beim CAGR über den Zinseszinseffekt auf das Endvermögen durchschlagen, zeigt ein Vergleich bei einem Startkapital von `50.000,00 €` über `10` Jahre sowie typische Branchenkorridore:
+Unsere **5-Jahres-Renditefolge** (`+25%`, `−20%`, `+25%`, `+28%`, `+25%`) auf `100.000 €` verdeutlicht den Effekt:
 
-| Anlageform / Geschäftsmodell | Typischer CAGR-Korridor | Endwert aus 50.000 € (10 J., Mittelwert) | Gesamtwachstum (10 J.) | Charakteristische Treiber & Schwankung |
-| --- | --- | --- | --- | --- |
-| Konservatives Zins- und Anleiheportfolio | 2,5 % – 4,0 % p. a. | 68.845 € (bei 3,25 %) | +37,7 % | Niedrige Volatilität, hohe Zinssensitivität |
-| Mischportfolio (60 % Aktien / 40 % Renten) | 4,5 % – 6,5 % p. a. | 85.407 € (bei 5,50 %) | +70,8 % | Ausbalanciertes Rendite-Risiko-Profil |
-| Globales Aktien-ETF-Portfolio (nominal) | 6,5 % – 9,0 % p. a. | 105.473 € (bei 7,75 %) | +110,9 % | Breite Diversifikation, zwischenzeitliche Rückschläge |
-| Qualitätsaktien / Nebenwerte-Fokus | 8,0 % – 11,0 % p. a. | 123.911 € (bei 9,50 %) | +147,8 % | Höheres Konjunktur- und Selektionsrisiko |
-| Etablierter Mittelstand (Umsatzwachstum) | 4,0 % – 8,0 % p. a. | 89.542 € (bei 6,00 %) | +79,1 % | Organisches Wachstum, Preisdurchsetzung |
-| Wachstumsstarkes SaaS-Unternehmen (ARR) | 20,0 % – 40,0 % p. a. | 689.292 € (bei 30,00 %) | +1.278,6 % | Hohe Bruttomargen, Abwanderungsrate (Churn) kritisch |
+| Sequenz-Kennzahl | Ergebnis | Auswirkung im Depot |
+| :--- | :---: | :--- |
+| **Arithmetisches Mittel** | `16,60%` | Einfacher Durchschnitt — zu optimistisch |
+| **Echter Geometrischer CAGR** | **`14,87%`** | Exakte Rate für `100.000 € → 200.000 €` (`2,00×`) |
+| **Volatilitäts-Drag (Variance Drain)** | **`−1,73%`** | Jährlicher Renditeverlust durch `20,5%` Volatilität |
+| **Maximaler Drawdown** | **`−20,0%`** | Rückgang im 2. Jahr von `125.000 €` auf `100.000 €` |
 
-Bei `3,25 %` wächst ein Vermögen von `50.000 €` in zehn Jahren auf gut `68.800 €`; bei `7,75 %` verdoppelt es sich auf knapp `105.500 €`. Gleichzeitig belegt die Tabelle, weshalb hochprozentige SaaS-Wachstumsraten über ein ganzes Jahrzehnt nur selten gehalten werden können: Mit steigender Umsatzbasis sinkt der prozentuale CAGR naturgemäß ab.
+Prüfen Sie Entnahmephasen und Altersvorsorge-Bausteine zusätzlich mit unserem [Annuitätenrechner](/de/rechner/annuitaetenrechner), dem [401(k)-Rechner](/de/rechner/401k-rechner) und dem [Roth-IRA-Rechner](/de/rechner/roth-ira-rechner).
 
-## Strategische Praxis-Tipps, Fehlerquellen und steuerliche Aspekte
+---
 
-In der Finanz- und Unternehmenspraxis führt die blinde Anwendung des CAGR gelegentlich zu Fehlinterpretationen. Achten Sie bei der Auswertung auf vier zentrale Punkte:
+## 5-Anlageklassen-Benchmark-Matrix (`100.000 €` über 10 Jahre)
 
-- **Endpunkt-Sensitivität („Cherry-Picking“):** Weil ausschließlich der Start- und Endwert in die Gleichung eingehen, lässt sich der CAGR durch geschickte Wahl des Stichtags optisch aufwerten. Prüfen Sie bei Fondsvergleichen oder Unternehmenspräsentationen stets rollierende Zeiträume (z. B. über 5 und 10 Jahre), um Ausreißer am Periodenbeginn oder -ende zu erkennen.
-- **Ausblendung von Zwischenschwankungen:** Zwei Portfolios können denselben CAGR von `7,00 %` erreichen, während eines ruhig wächst und das andere zwischenzeitlich um `45 %` einbricht. Ergänzen Sie den CAGR daher immer um den maximalen Wertverlust (Maximum Drawdown) oder die jährliche Volatilität.
-- **Unberücksichtigte Cashflows und Inflation:** Bei regelmäßigen Sparraten aus dem laufenden Nettoeinkommen – etwa abhängig von Steuerklasse I oder III und nach Abzug der Sozialversicherung – bildet der CAGR keine korrekte interne Verzinsung ab. Zudem sollten Sie langfristige Vermögensziele stets real, also abzüglich der erwarteten Inflation, bewerten.
-- **Steuerliche Einflüsse im DACH-Raum:** In Deutschland unterliegen Kapitalerträge grundsätzlich der Abgeltungsteuer (25 % plus Solidaritätszuschlag, ggf. Kirchensteuer), wobei qualifizierte Aktienfonds von einer 30-prozentigen Teilfreistellung profitieren; bei thesaurierenden ETFs reduziert die jährliche Vorabpauschale zudem den unversteuerten Zinseszinshebel geringfügig. In Österreich greift die KESt in Höhe von 27,5 %, in der Schweiz bleiben private Kursgewinne im Regelfall steuerfrei, während Dividenden der Einkommensteuer unterliegen.
+Vergleichen Sie Ihren CAGR direkt gegen fünf zentrale Anlageklassen über `10` Jahre bei `2,0%` jährlicher Inflation:
 
-**Hinweis:** Die dargestellten Berechnungen, Beispiele und Benchmark-Korridore dienen ausschließlich der Information und Finanzbildung und stellen keine Anlage-, Steuer- oder Unternehmensberatung dar.
+| Anlageklasse / Benchmark | Nominal-CAGR | Endwert Nominal (10 J.) | Endwert Real (Heute) | Faktor |
+| :--- | :---: | :---: | :---: | :---: |
+| **Tagesgeld / Geldmarkt** | `3,5%` | `141.060 €` | `115.718 €` | `1,41×` |
+| **Anleihen Gesamtmarkt** | `4,5%` | `155.297 €` | `127.398 €` | `1,55×` |
+| **MSCI World ETF** | `8,5%` | `226.098 €` | `185.479 €` | `2,26×` |
+| **S&P 500 Historisch** | `10,0%` | `259.374 €` | `212.777 €` | `2,59×` |
+| **Top-Quartil SaaS ARR** | `25,0%` | `931.323 €` | `764.009 €` | `9,31×` |
+
+Analysieren Sie Kaufkraftverlust und Zinsalternativen mit unserem [Inflationsrechner](/de/rechner/inflationsrechner), [Festgeldrechner](/de/rechner/festgeldrechner), [Spar-Rechner](/de/rechner/spar-rechner) und [Einfachen Zinsrechner](/de/rechner/einfacher-zinsrechner) sowie Bar- und Endwerte über den [Barwertrechner](/de/rechner/barwertrechner), [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner) und [Zinssatzrechner](/de/rechner/zinssatzrechner).
+
+Für Unternehmen, Gründer und Immobilieninvestoren runden der [Margenrechner](/de/rechner/margenrechner), [Break-Even-Rechner](/de/rechner/break-even-rechner), [Abschreibungsrechner](/de/rechner/abschreibungsrechner), [Mietobjekt-Rechner](/de/rechner/mietobjekt-rechner), [Mieten-vs.-Kaufen-Rechner](/de/rechner/mieten-vs-kaufen-rechner) und [Nettovermögen-Rechner](/de/rechner/nettovermoegen-rechner) Ihre Wachstumsanalyse ab.
+
+---
+
+## Häufig gestellte Fragen (FAQ)
+
+### Wie lautet die exakte CAGR-Formel und wie berechnet man den realen CAGR (Fisher)?
+
+Der nominale CAGR lautet `(Endwert / Anfangswert)^(1 / n) − 1`, wobei `n` die Anlagedauer in Jahren ist. Für die reale Kaufkraftrendite teilt die exakte Fisher-Gleichung `(1 + Nominal-CAGR)` durch `(1 + Inflationsrate)` und zieht `1` ab. Ein nominaler CAGR von `8,50%` bei `2,0%` Inflation ergibt exakt **`6,37%` realen CAGR**.
+
+### Warum liegt der echte CAGR immer unter dem arithmetischen Mittel (Volatilitäts-Drag)?
+
+Zinseszins wirkt multiplikativ statt additiv: Nach einem Verlust von `20%` braucht ein Depot `+25%` Gewinn, um wieder bei null zu stehen. In unserer 5-Jahres-Reihe (`+25%, −20%, +25%, +28%, +25%`) beträgt das arithmetische Mittel `16,60%`, der echte geometrische CAGR aber nur **`14,87%`** — ein **Volatilitäts-Drag von `−1,73%`** bei `20,5%` Standardabweichung.
+
+### Wie wirkt sich die 18,46 % Aktien-ETF-Steuer (Teilfreistellung) in Deutschland 2026 auf den CAGR aus?
+
+Auf Aktien-ETFs (mind. `51%` Aktienquote) greift in Deutschland eine `30%` Teilfreistellung nach InvStG, sodass effektiv `70% × 26,375% = 18,4625%` Abgeltungsteuer plus Soli anfallen (ohne Kirchensteuer). Steigen `100.000 €` in `10` Jahren auf `226.098 €` (`8,50%` nominal), fließen `23.278 €` Steuer ab — bleiben `202.820 €` netto, also **`7,33%` Nachsteuer-CAGR** und **`5,22%` realer Nachsteuer-CAGR**.
+
+### Wie genau ist die 72er-Regel im Vergleich zur exakten Verdopplungszeit?
+
+Die exakte Verdopplungszeit berechnet sich über `ln(2) / ln(1 + CAGR)`. Bei `8,50%` CAGR verdoppelt sich das Kapital exakt nach **`8,50 Jahren`**, während die 72er-Regel `8,47 Jahre` schätzt (nur `0,03` Jahre Abweichung). Über `20%` CAGR unterschätzt die 72er-Regel die Dauer deutlich — unser Rechner zeigt beide Werte.
+
+### Wie berechne ich den CAGR zwischen zwei exakten Kalenderdaten?
+
+Schalten Sie den Zeitraum auf exakte Daten um: Der Rechner teilt die tatsächlichen Kalendertage durch `365,25`. Vom `15.01.2021` bis `15.07.2026` sind es `2.007` Tage bzw. **`5,495 Jahre`** — ideal für Depotauszüge, Anleihen oder SaaS-Quartalsberichte.
+
+### Was leisten die drei Rückwärts-CAGR-Rechner?
+
+Durch Umstellen der Formel ermitteln Sie Endvermögen bei Zielrendite, benötigtes Startkapital heute (**`221.143 €`** bei `8,50%` für `500.000 €` in `10` Jahren) oder exakte Jahre bis zum Zielvermögen (**`19,73 Jahre`** von `100.000 €` auf `500.000 €` bei `8,50%`).
+
+### Worin unterscheiden sich CAGR, ROI und interner Zinsfuß (IRR)?
+
+Der ROI zeigt die Gesamtrendite ohne Zeitbezug (`+126,1%` über `10` Jahre). Der CAGR annualisiert eine einmalige Anlage von Start- bis Endwert. Der interne Zinsfuß (IRR) wird benötigt, sobald regelmäßige Sparraten, Dividendenentnahmen oder unregelmäßige Cashflows dazwischenliegen.
+
+### Welchen CAGR zeigt der Rechner bei einem Totalverlust (-100%)?
+
+Fällt der Endwert bei positivem Startkapital auf `0 €`, beträgt der mathematisch exakte CAGR **`−100,00%`** — ohne verfälschende Mindestwerte.

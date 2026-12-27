@@ -1,77 +1,126 @@
 ---
-title: "Calculadora de CAGR (Tasa de Crecimiento Anual Compuesta)"
-description: "Calcule la tasa de crecimiento anual compuesta (CAGR) de acciones, fondos cotizados o ingresos SaaS. Fórmula paso a paso, ejemplos en euros y comparativas."
+title: "Calculadora de CAGR (Tasa de Crecimiento Anual Compuesto) — 2026"
+metaTitle: "Calculadora CAGR 2026: Tasa Real y Proyección"
+description: "Calcula la CAGR nominal, real tras inflación y neta tras impuestos 2026, tiempo de duplicación, arrastre de volatilidad, solver inverso, 5 benchmarks y CSV."
+metaDescription: "Calcula la CAGR nominal, real tras inflación y neta tras impuestos 2026, tiempo de duplicación, arrastre de volatilidad, solver inverso, 5 benchmarks y CSV."
+metaKeywords: "calculadora cagr 2026, tasa crecimiento anual compuesto, cagr real inflacion, solver inverso cagr, arrastre volatilidad media geometrica"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "¿Por qué el CAGR es más fiable que la media aritmética de rentabilidades anuales?"
-    answer: "La media aritmética ignora el efecto multiplicativo de la capitalización compuesta y sobreestima el rendimiento real cuando existen caídas intermedias. El CAGR refleja exactamente el ritmo anual constante al que habría crecido el capital desde el punto inicial hasta el final."
-  - question: "¿Qué ocurre si el valor inicial o el valor final es cero o negativo?"
-    answer: "La fórmula estándar del CAGR requiere valores estrictamente positivos tanto al inicio como al cierre. Si una empresa parte de pérdidas operativas o de ingresos nulos, el cociente resulta indefinido o matemáticamente inválido, por lo que deben emplearse métricas de variación absoluta."
-  - question: "¿El CAGR tiene en cuenta la volatilidad intermedia de una cartera?"
-    answer: "No. El CAGR suaviza la trayectoria entre el primer y el último dato como si el crecimiento hubiera sido uniforme cada año. Por ello, dos carteras con el mismo CAGR pueden haber sufrido caídas máximas muy distintas durante el periodo."
-  - question: "¿Cómo se aplica el CAGR a los ingresos recurrentes anuales (ARR) de un negocio SaaS?"
-    answer: "En empresas de software como servicio, el CAGR del ARR mide la velocidad sostenida de expansión comercial entre ejercicios cerrados, eliminando distorsiones estacionales y facilitando la comparación entre empresas de distinto tamaño."
-  - question: "¿Pueden calcularse tasas compuestas para periodos inferiores a un año o no enteros?"
-    answer: "Sí. Basta con expresar el parámetro temporal en fracción de año, por ejemplo 2,5 años para treinta meses. Sin embargo, anualizar tramos muy cortos de pocos meses suele proyectar crecimientos poco representativos a largo plazo."
+  - question: "¿Cuál es la fórmula exacta de la CAGR y cómo se calcula la CAGR Real (Fisher)?"
+    answer: "La CAGR nominal equivale a (Valor Final / Valor Inicial)^(1 / n) menos 1, donde n son los años del horizonte. Para medir el crecimiento real del poder adquisitivo, la ecuación exacta de Fisher divide (1 + CAGR nominal) entre (1 + inflación anual) y resta 1. Un 8,50% nominal con 2,0% de inflación produce un 6,37% de CAGR real."
+  - question: "¿Por qué la CAGR geométrica es siempre inferior a la media aritmética (Arrastre de Volatilidad)?"
+    answer: "La capitalización es multiplicativa, no aditiva: una caída del 20% exige subir un 25% solo para volver al punto inicial. En nuestra secuencia base de 5 años (+25%, -20%, +25%, +28%, +25%), la media aritmética es 16,60%, pero la CAGR real compuesta es 14,87% (-1,73% de arrastre de volatilidad con 20,5% de desviación típica)."
+  - question: "¿Cómo afecta el IRPF de la Base del Ahorro en España 2026 a la CAGR tras impuestos?"
+    answer: "Al liquidar plusvalías patrimoniales, la Base del Ahorro en España tributa por tramos (19% hasta 6.000 €, 21% de 6.000 € a 50.000 €, 23% hasta 200.000 €, 27% hasta 300.000 € y 30% por encima). Con nuestro tipo efectivo base del 21%, pasar de 100.000 € a 226.098 € en 10 años (8,50% nominal) genera 26.481 € de impuesto, dejando 199.617 € netos: una CAGR tras impuestos del 7,16% y real neta del 5,06%."
+  - question: "¿Qué precisión tiene la Regla del 72 frente al tiempo exacto de duplicación?"
+    answer: "El tiempo exacto para duplicar el capital es ln(2) / ln(1 + CAGR). Con un 8,50% de CAGR, la duplicación exacta toma 8,50 años frente a 8,47 años según la Regla del 72 (una desviación mínima de 0,03 años). Por encima del 20%, la Regla del 72 subestima el plazo y conviene usar el cálculo logarítmico exacto."
+  - question: "¿Cómo calculo la CAGR entre dos fechas exactas del calendario?"
+    answer: "Activa el selector de fechas exactas para dividir los días transcurridos entre 365,25. Por ejemplo, mantener un fondo del 15/01/2021 al 15/07/2026 equivale a 2.007 días o 5,495 años, eliminando sesgos por años incompletos en extractos de bróker o informes de ventas."
+  - question: "¿Qué calcula el Solver Inverso de CAGR?"
+    answer: "Despejando la fórmula obtienes tres proyecciones clave: valor final proyectado a una CAGR objetivo, capital inicial necesario hoy (221.143 € al 8,50% para alcanzar 500.000 € en 10 años) y años exactos hasta la meta (19,73 años desde 100.000 € hasta 500.000 € al 8,50%)."
+  - question: "¿En qué se diferencian CAGR, ROI y TIR?"
+    answer: "El ROI mide la rentabilidad acumulada total sin considerar el tiempo (+126,1% en 10 años). La CAGR anualiza una inversión única de principio a fin. La TIR (Tasa Interna de Retorno) es obligatoria cuando existen aportaciones periódicas, dividendos retirados o flujos de caja intermedios."
+  - question: "¿Qué resultado ofrece la CAGR ante una pérdida total (-100%)?"
+    answer: "Si el valor final llega a 0 € partiendo de un capital positivo, la tasa CAGR exacta es -100,00%, reflejando pérdida íntegra del capital sin distorsiones artificiales."
 ---
 
-La **Tasa de Crecimiento Anual Compuesta (CAGR)** mide el ritmo promedio geométrico al que crece una inversión, una cartera de valores o una magnitud empresarial cada año durante un periodo superior a un ejercicio, asumiendo que todos los rendimientos intermedios se reinvierten de forma continua. A diferencia de la rentabilidad media simple, este indicador captura con exactitud el efecto del interés compuesto.
+## Cómo funciona la Calculadora de CAGR 2026
 
-Esta herramienta permite calcular el CAGR a partir del valor inicial, el valor final y el horizonte en años. Es el estándar de referencia utilizado por gestores de fondos cotizados (ETF), analistas bursátiles y directivos de empresas de software como servicio (SaaS) para evaluar la progresión real de carteras y de ingresos recurrentes anuales (ARR).
+La **Tasa de Crecimiento Anual Compuesto (CAGR)** mide el ritmo anual uniforme al que habría crecido una cartera de fondos indexados, una acción o la facturación de una empresa si hubiera capitalizado de forma constante desde el valor inicial hasta el valor final. Es el estándar financiero para comparar inversiones con plazos distintos sobre una misma base anual.
 
-## Fórmula matemática, variables y metodología financiera
+Esta **Calculadora de CAGR 2026** integra cuatro modos profesionales: **CAGR Nominal, Real (Ecuación de Fisher) y Neta tras Impuestos**, **cálculo por fechas exactas** (`días / 365,25`), **Solver Inverso de patrimonio y ventas**, **Analizador de Arrastre de Volatilidad** (media aritmética frente a media geométrica), **matriz de 5 clases de activos** y **exportación CSV**.
 
-La expresión matemática de la tasa de crecimiento anual compuesta se obtiene despejando la tasa constante de la ecuación de capitalización compuesta:
+### Fórmula Exacta de CAGR Nominal, Real (Fisher) y Tras Impuestos
 
-`CAGR = (Valor Final ÷ Valor Inicial)^(1 ÷ n) − 1`
+Para un capital inicial `V_0`, valor final `V_n`, plazo `n` años, inflación anual `i` y tipo impositivo sobre plusvalías `tau`:
 
-Para expresar el resultado en porcentaje basta con multiplicar el valor obtenido por `100`. Sus tres componentes son:
+$$\text{CAGR}_{\text{nom}} = \left(\frac{V_n}{V_0}\right)^{\!\frac{1}{n}} - 1, \qquad \text{CAGR}_{\text{real}} = \frac{1 + \text{CAGR}_{\text{nom}}}{1 + i} - 1, \qquad \text{CAGR}_{\text{net}} = \left(\frac{V_n - \tau\max(0,\,V_n - V_0)}{V_0}\right)^{\!\frac{1}{n}} - 1$$
 
-- **Valor Inicial (`V₀`):** Capital invertido al comienzo del periodo o métrica base en el año cero (por ejemplo, patrimonio de partida o facturación recurrente inicial).
-- **Valor Final (`Vₙ`):** Valor total alcanzado al término del periodo, incluyendo dividendos o rendimientos reinvertidos si se evalúa el retorno total.
-- **Número de periodos (`n`):** Duración exacta medida en años entre ambas observaciones. Si se analizan datos de cierre anual desde 2021 hasta 2026, existen `5` intervalos anuales (`2026 − 2021 = 5`).
+Combina la tasa CAGR con nuestra [Calculadora de ROI](/es/calculadoras/calculadora-de-roi), [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto) y [Calculadora TIR](/es/calculadoras/calculadora-tir) cuando haya flujos de caja intermedios.
 
-En los informes financieros auditados y folletos informativos supervisados por organismos como la CNMV en España o la ESMA en la Unión Europea, la rentabilidad histórica a medio y largo plazo se presenta mediante tasas anualizadas compuestas (CAGR o TAE equivalente), ya que la media aritmética induce a sobrevalorar la acumulación real cuando la serie presenta volatilidad.
+---
 
-## Ejemplo práctico paso a paso en euros
+## Caso Práctico España 2026 (`100.000 €` a `226.098 €` en 10 Años)
 
-Considere dos casos habituales en el análisis financiero y corporativo: la expansión de los ingresos recurrentes anuales (ARR) de una empresa tecnológica europea y la evolución de una cartera bursátil expuesta a fluctuaciones intermedias.
+En nuestro **perfil base España 2026** —una inversión global MSCI World que pasa de `100.000 €` a `226.098 €` en `10` años, con `2,0%` de inflación objetivo del BCE y `21,0%` de tipo efectivo medio en la *Base del ahorro* del IRPF:
 
-**Caso 1: Expansión de ARR en una empresa SaaS.** Suponga que una compañía de software B2B cierra el ejercicio 2020 con un ARR de `100.000 €` y alcanza `248.832 €` al cierre de 2025 (`n = 5` años):
+| Indicador de Rentabilidad | Tasa Anualizada | Patrimonio Final | Interpretación Financiera |
+| :--- | :---: | :---: | :--- |
+| **CAGR Nominal** | **`8,50%`** | **`226.098 €`** | Multiplicador `2,26×` (`+126,1%` acumulado) |
+| **CAGR Tras Impuestos (`21%` IRPF)** | **`7,16%`** | **`199.617 €`** | `26.481 €` de impuestos (`−1,34%` carga fiscal) |
+| **CAGR Real (Fisher, `2,0%` IPC)** | **`6,37%`** | **`185.479 €`** | Poder adquisitivo real a precios de hoy |
+| **CAGR Real Neta tras Impuestos** | **`5,06%`** | **`163.755 €`** | Crecimiento gastable neto real |
+| **Tiempo Exacto de Duplicación** | **`8,50 años`** | `2,00×` | Regla del 72: `8,47 años` |
 
-1. **Cociente entre valor final e inicial:** `248.832 € ÷ 100.000 € = 2,48832`.
-2. **Exponente de anualización:** `1 ÷ 5 = 0,20`.
-3. **Cálculo de la raíz quinta:** `(2,48832)^0,20 = 1,20`.
-4. **Conversión a tasa porcentual:** `(1,20 − 1) × 100 = 20,00 %` de CAGR anual.
+Si tu objetivo patrimonial es alcanzar **`500.000 €`** al mismo `8,50%` anual, el **Solver Inverso** indica que necesitarás **`19,73 años`** partiendo de `100.000 €`, o bien invertir **`221.143 €`** hoy para lograrlo en `10` años. Simula aportaciones mensuales y planes de largo plazo con nuestra [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones), [Calculadora FIRE de Retiro Anticipado](/es/calculadoras/calculadora-fire-retiro-anticipado) y [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion).
 
-**Caso 2: Efecto de la volatilidad en una cartera de acciones o ETF.** Imagine una inversión inicial de `10.000 €` que sube un `+25 %` durante el primer año (alcanzando `12.500 €`) y cae un `−20 %` en el segundo año (regresando exactamente a `10.000 €`).
+---
 
-- **Media aritmética engañosa:** `(+25 % − 20 %) ÷ 2 = +2,50 %` anual aparente.
-- **CAGR real:** `(10.000 € ÷ 10.000 €)^(1 ÷ 2) − 1 = (1)^0,5 − 1 = 0,00 %` anual.
+## Media Aritmética vs. CAGR Geométrica (Arrastre de Volatilidad)
 
-El CAGR demuestra sin ambigüedad que la cartera no generó ganancia acumulada alguna tras dos años, pese a mostrar una media aritmética positiva.
+Evaluar un fondo por su **media aritmética** lleva a sobreestimar sistemáticamente la riqueza futura. Como las pérdidas y ganancias son asimétricas (`−20%` requiere `+25%` para recuperarse), la volatilidad reduce el rendimiento compuesto real según la aproximación `CAGR ≈ Media − (σ² / 2)`.
 
-## Referencias de crecimiento compuesto según horizonte y activo
+En nuestra secuencia de **5 años** (`+25%`, `−20%`, `+25%`, `+28%`, `+25%`) sobre `100.000 €`:
 
-La tabla siguiente compara distintos perfiles de crecimiento compuesto durante un horizonte de cinco años tomando como referencia una base inicial común de `50.000 €`:
+| Métrica de Secuencia | Valor | Impacto en Cartera |
+| :--- | :---: | :--- |
+| **Media Aritmética Simple** | `16,60%` | Promedio lineal engañoso (`+83% / 5`) |
+| **CAGR Geométrica Real** | **`14,87%`** | Tasa exacta que lleva `100.000 €` a `200.000 €` (`2,00×`) |
+| **Arrastre de Volatilidad** | **`−1,73%`** | Penalización anual causada por `20,5%` de volatilidad |
+| **Caída Máxima (Drawdown)** | **`−20,0%`** | Retroceso del Año 2 desde `125.000 €` a `100.000 €` |
 
-| Perfil analizado | Base inicial | Valor a 5 años | Múltiplo | CAGR | Lectura financiera |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| Liquidez conservadora | 50.000 € | 56.570 € | 1,13x | 2,50 % | Cobertura parcial de inflación |
-| Cartera mixta defensiva | 50.000 € | 66.911 € | 1,34x | 6,00 % | Crecimiento con baja volatilidad |
-| ETF global diversificado | 50.000 € | 76.931 € | 1,54x | 9,00 % | Media histórica de bolsa amplia |
-| Cartera de crecimiento | 50.000 € | 96.271 € | 1,93x | 14,00 % | Exige alta tolerancia al riesgo |
-| SaaS consolidado (ARR) | 50.000 € | 124.416 € | 2,49x | 20,00 % | Expansión sólida en etapa madura |
-| Tecnológica en hipercrecimiento | 50.000 € | 268.912 € | 5,38x | 40,00 % | Difícil de sostener a largo plazo |
+Controla el riesgo de secuencia en fases de retirada con nuestra [Calculadora de Anualidad](/es/calculadoras/calculadora-anualidad), [Calculadora 401(k)](/es/calculadoras/calculadora-401k) y [Calculadora Roth IRA](/es/calculadoras/calculadora-roth-ira).
 
-Observe cómo duplicar la tasa compuesta anual del `9,00 %` al `20,00 %` no duplica el capital final en cinco años, sino que eleva la ganancia neta acumulada de `26.931 €` a `74.416 €` gracias al efecto exponencial continuo del interés compuesto sobre los rendimientos ya consolidados en cada ejercicio.
+---
 
-## Limitaciones del indicador, errores habituales y consideraciones fiscales
+## Matriz Comparativa de 5 Clases de Activos (`100.000 €` a 10 Años)
 
-Aunque el CAGR es insustituible para resumir trayectorias plurianuales, su uso aislado conlleva riesgos analíticos que conviene vigilar:
+Compara la evolución de `100.000 €` durante `10` años con `2,0%` de inflación en cinco referencias clave:
 
-- **Ignorar los flujos de caja intermedios:** El cálculo básico presupone que no hubo aportaciones ni retiradas adicionales entre la fecha inicial y la final. Si un inversor realiza aportaciones mensuales periódicas a un ETF, el indicador adecuado para medir su desempeño personal es la Tasa Interna de Retorno (TIR o rendimiento ponderado por el dinero), no el CAGR simple.
-- **Enmascarar el riesgo de trayectoria:** Un fondo con un CAGR del `10 %` puede haber perdido un `45 %` en un ejercicio intermedio antes de recuperarse. Evaluar únicamente el CAGR sin revisar la volatilidad anualizada o la caída máxima puede llevar a asumir más riesgo del tolerable.
-- **Efecto de la fecha de corte:** Seleccionar el inicio justo tras un mínimo de mercado o el cierre en un pico eufórico altera artificialmente el resultado. Conviene contrastar ventanas móviles de cinco o diez años.
-- **Tributación e inflación:** El CAGR bruto calculado sobre precios de mercado no descuenta la erosión del poder adquisitivo ni los impuestos devengados al reembolsar fondos o percibir dividendos, que en España tributan en la base del ahorro del IRPF y reducen la tasa compuesta neta disponible.
+| Activo / Benchmark | CAGR Nominal | Capital Nominal (10 A.) | Capital Real (Hoy) | Multiplicador |
+| :--- | :---: | :---: | :---: | :---: |
+| **Liquidez / Letras del Tesoro** | `3,5%` | `141.060 €` | `115.718 €` | `1,41×` |
+| **Bonos Agregados** | `4,5%` | `155.297 €` | `127.398 €` | `1,55×` |
+| **ETF MSCI World Global** | `8,5%` | `226.098 €` | `185.479 €` | `2,26×` |
+| **S&P 500 Histórico** | `10,0%` | `259.374 €` | `212.777 €` | `2,59×` |
+| **SaaS ARR Cuartil Superior** | `25,0%` | `931.323 €` | `764.009 €` | `9,31×` |
 
-*Aviso informativo: los cálculos, tablas y supuestos expuestos tienen carácter estrictamente educativo y no suponen recomendación de compra o venta de activos ni asesoramiento financiero o tributario.*
+Profundiza en la pérdida de poder adquisitivo con nuestra [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion), compara depósitos en la [Calculadora de CD / Depósitos](/es/calculadoras/calculadora-de-cd), [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros) y [Calculadora de Interés Simple](/es/calculadoras/calculadora-de-interes-simple), o actualiza flujos mediante nuestra [Calculadora de Valor Presente](/es/calculadoras/calculadora-valor-presente), [Calculadora de Valor Futuro](/es/calculadoras/calculadora-valor-futuro) y [Calculadora de Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes).
+
+Para empresas, startups e inversión inmobiliaria, complementa tu análisis con nuestra [Calculadora de Margen](/es/calculadoras/calculadora-de-margen), [Calculadora de Punto de Equilibrio](/es/calculadoras/calculadora-de-punto-de-equilibrio), [Calculadora de Depreciación](/es/calculadoras/calculadora-depreciacion), [Calculadora de Propiedad en Alquiler](/es/calculadoras/calculadora-propiedad-alquiler), [Calculadora Alquilar vs. Comprar](/es/calculadoras/calculadora-alquilar-vs-comprar) y [Calculadora de Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto).
+
+---
+
+## Preguntas Frecuentes
+
+### ¿Cuál es la fórmula exacta de la CAGR y cómo se calcula la CAGR Real (Fisher)?
+
+La CAGR nominal equivale a `(Valor Final / Valor Inicial)^(1 / n) − 1`, donde `n` son los años del horizonte. Para medir el crecimiento real del poder adquisitivo, la ecuación exacta de Fisher divide `(1 + CAGR nominal)` entre `(1 + inflación anual)` y resta `1`. Un `8,50%` nominal con `2,0%` de inflación produce un **`6,37%` de CAGR real**.
+
+### ¿Por qué la CAGR geométrica es siempre inferior a la media aritmética (Arrastre de Volatilidad)?
+
+La capitalización es multiplicativa, no aditiva: una caída del `20%` exige subir un `25%` solo para volver al punto inicial. En nuestra secuencia base de `5` años (`+25%, −20%, +25%, +28%, +25%`), la media aritmética es `16,60%`, pero la CAGR real compuesta es **`14,87%`** (**`−1,73%`** de arrastre de volatilidad con `20,5%` de desviación típica).
+
+### ¿Cómo afecta el IRPF de la Base del Ahorro en España 2026 a la CAGR tras impuestos?
+
+Al liquidar plusvalías patrimoniales, la Base del Ahorro en España tributa por tramos (`19%` hasta `6.000 €`, `21%` hasta `50.000 €`, `23%` hasta `200.000 €`, `27%` hasta `300.000 €` y `30%` por encima). Con nuestro tipo efectivo base del `21%`, pasar de `100.000 €` a `226.098 €` en `10` años (`8,50%` nominal) genera `26.481 €` de impuesto, dejando `199.617 €` netos: una **CAGR tras impuestos del `7,16%`** y **real neta del `5,06%`**.
+
+### ¿Qué precisión tiene la Regla del 72 frente al tiempo exacto de duplicación?
+
+El tiempo exacto para duplicar el capital es `ln(2) / ln(1 + CAGR)`. Con un `8,50%` de CAGR, la duplicación exacta toma **`8,50 años`** frente a `8,47 años` según la Regla del 72 (una desviación mínima de `0,03` años). Por encima del `20%`, la Regla del 72 subestima el plazo y conviene usar el cálculo logarítmico exacto.
+
+### ¿Cómo calculo la CAGR entre dos fechas exactas del calendario?
+
+Activa el selector de fechas exactas para dividir los días transcurridos entre `365,25`. Por ejemplo, mantener un fondo del `15/01/2021` al `15/07/2026` equivale a `2.007` días o **`5,495 años`**, eliminando sesgos por años incompletos en extractos de bróker o informes de ventas.
+
+### ¿Qué calcula el Solver Inverso de CAGR?
+
+Despejando la fórmula obtienes tres proyecciones clave: valor final proyectado a una CAGR objetivo, capital inicial necesario hoy (**`221.143 €`** al `8,50%` para alcanzar `500.000 €` en `10` años) y años exactos hasta la meta (**`19,73 años`** desde `100.000 €` hasta `500.000 €` al `8,50%`).
+
+### ¿En qué se diferencian CAGR, ROI y TIR?
+
+El ROI mide la rentabilidad acumulada total sin considerar el tiempo (`+126,1%` en `10` años). La CAGR anualiza una inversión única de principio a fin. La TIR (Tasa Interna de Retorno) es obligatoria cuando existen aportaciones periódicas, dividendos retirados o flujos de caja intermedios.
+
+### ¿Qué resultado ofrece la CAGR ante una pérdida total (-100%)?
+
+Si el valor final llega a `0 €` partiendo de un capital positivo, la tasa CAGR exacta es **`−100,00%`**, reflejando pérdida íntegra del capital sin distorsiones artificiales.

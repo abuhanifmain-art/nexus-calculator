@@ -254,7 +254,7 @@ const registry: Record<string, ComponentType<CalcComponentProps>> = {
 
   // ─── High-RPM Finance, EU Payroll & Fitness Calculators (12) ───
   'roi-calculator': HighRpmCalculator,
-  'cagr-calculator': HighRpmCalculator,
+  'cagr-calculator': dynamic(() => import('@/app/components/CagrCalculatorView').then(m => ({ default: m.CagrCalculatorView as ComponentType<CalcComponentProps> }))),
   'net-worth-calculator': dynamic(() => import('@/app/components/NetWorthCalculatorView').then(m => ({ default: m.NetWorthCalculatorView as ComponentType<CalcComponentProps> }))),
   'break-even-calculator': dynamic(() => import('@/app/components/BreakEvenCalculatorView').then(m => ({ default: m.BreakEvenCalculatorView as ComponentType<CalcComponentProps> }))),
   'mortgage-refinance-calculator': dynamic(() => import('@/app/components/MortgageRefinanceCalculatorView').then(m => ({ default: m.MortgageRefinanceCalculatorView as ComponentType<CalcComponentProps> }))),
