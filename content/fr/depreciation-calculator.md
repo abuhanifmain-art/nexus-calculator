@@ -1,76 +1,101 @@
 ---
-title: "Calculateur d'Amortissement"
-metaTitle: "Calculateur d'Amortissement : Linéaire, Dégressif et VNC"
-description: "Calculez l'amortissement comptable et fiscal de vos immobilisations en mode linéaire, dégressif ou variable et générez le plan de valeur nette comptable."
-metaDescription: "Simulez l'amortissement linéaire ou dégressif de vos actifs professionnels, calculez les annuités au prorata temporis et suivez la valeur nette comptable."
-metaKeywords: "calculateur amortissement comptable, amortissement linéaire, amortissement dégressif, valeur nette comptable VNC, prorata temporis immobilisation, dotation aux amortissements, coefficient fiscal dégressif"
+title: "Calculateur d'Amortissement Comptable & Fiscal — 2026"
+metaTitle: "Calculateur Amortissement 2026 : Linéaire & VNC"
+description: "Simulez vos amortissements 2026 : linéaire, dégressif CGI (1,25/1,75/2,25) avec bascule automatique, prorata temporis, VNC, VAN bouclier IS et CSV."
+metaDescription: "Simulez vos amortissements 2026 : linéaire, dégressif CGI (1,25/1,75/2,25) avec bascule automatique, prorata temporis, VNC, VAN bouclier IS et CSV."
+metaKeywords: "calculateur amortissement 2026, amortissement lineaire degressif cgi 39a, tableau amortissement vnc, prorata temporis, bascule lineaire"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Quelle est la différence entre l'amortissement et la dépréciation en comptabilité française ?"
-    answer: "Selon le Plan Comptable Général (PCG), l'amortissement constate la consommation irréversible des avantages économiques d'une immobilisation au fil de sa durée d'utilisation prévue. À l'inverse, une dépréciation (provision) constate une perte de valeur ponctuelle et réversible lorsque la valeur actuelle du bien devient inférieure à sa Valeur Nette Comptable (VNC)."
-  - question: "Comment calcule-t-on le prorata temporis de la première annuité d'amortissement ?"
-    answer: "En amortissement linéaire, le prorata temporis se calcule en jours à compter de la date exacte de mise en service du bien, sur la base d'une année fiscale de 360 jours (12 mois de 30 jours). En amortissement dégressif, le décompte s'effectue en mois complets à partir du premier jour du mois d'acquisition, même si le bien est acheté le 28 du mois."
-  - question: "Quand faut-il basculer de l'amortissement dégressif vers le linéaire ?"
-    answer: "À l'ouverture de chaque exercice, on compare le taux dégressif avec le taux linéaire résiduel (égal à 1 divisé par le nombre d'années restantes à courir). Dès que l'annuité calculée en divisant la VNC par le nombre d'années restantes dépasse l'annuité dégressive, l'entreprise bascule obligatoirement sur des annuités constantes pour solder la VNC à zéro."
-  - question: "La valeur résiduelle doit-elle être déduite de la base amortissable ?"
-    answer: "En comptabilité (normes PCG et IFRS IAS 16), la base amortissable est égale au coût d'acquisition hors taxes diminué de la valeur résiduelle de revente si celle-ci est significative et mesurable dès l'origine. En revanche, l'administration fiscale française n'admet pas la déduction de la valeur résiduelle : l'écart donne alors lieu à la comptabilisation d'un amortissement dérogatoire."
-  - question: "Quels sont les coefficients fiscaux applicables à l'amortissement dégressif ?"
-    answer: "En France (article 39 A du CGI), le taux dégressif s'obtient en multipliant le taux linéaire par un coefficient dépendant de la durée normale d'utilisation du bien neuf : 1,25 pour une durée de 3 ou 4 ans ; 1,75 pour une durée de 5 ou 6 ans ; et 2,25 pour une durée strictement supérieure à 6 ans."
+  - question: "Quelle est la formule exacte de l'amortissement linéaire, dégressif CGI et de la VAN fiscale ?"
+    answer: "L'amortissement linéaire divise (Coût HT moins Valeur Résiduelle) par la durée d'usage. L'amortissement dégressif français (CGI Art. 39 A) applique (Coefficient / Durée) à la VNC de début d'exercice puis bascule automatiquement en linéaire dès que le taux linéaire restant devient supérieur. La VAN du bouclier fiscal actualise chaque économie d'IS (Dotation fois Taux IS) au taux d'actualisation."
+  - question: "Quels sont les coefficients officiels de l'amortissement dégressif en France en 2026 ?"
+    answer: "Selon l'article 39 A du Code Général des Impôts (CGI), les coefficients multiplicateurs applicables aux biens d'équipement neufs sont de 1,25 pour une durée de 3 ou 4 ans, 1,75 pour 5 ou 6 ans, et 2,25 au-delà de 6 ans."
+  - question: "Comment fonctionne la bascule automatique du dégressif vers le linéaire ?"
+    answer: "Chaque année, l'entreprise compare le taux dégressif fixe au taux linéaire sur les années restantes (100% / années restantes). Sur un bien de 50 000 € amorti sur 5 ans (taux dégressif 35% = 20% fois 1,75), la bascule s'opère exactement en Année 4 (50% linéaire > 35%), soldant la VNC à 0,00 € en Année 5."
+  - question: "Comment calculer le prorata temporis pour un achat en cours d'exercice ?"
+    answer: "En sélectionnant votre mois d'acquisition (1 à 12), la première annuité est proratisée sur (13 moins mois d'achat) / 12 mois, et le reliquat de mois est reporté sur l'exercice N+1 afin d'amortir 100% de la base."
+  - question: "Quel avantage de trésorerie (VAN) procure le dégressif par rapport au linéaire ?"
+    answer: "Sur un matériel de 50 000 € amorti sur 5 ans (IS à 25%, actualisation 6%), l'amortissement dégressif CGI fait passer la dotation de l'An 1 de 10 000 € à 17 500 € (+1 875 € d'économie d'IS immédiate) et porte la VAN du bouclier fiscal de 10 531 € à 10 852 €."
+  - question: "Quels biens sont éligibles à l'amortissement dégressif fiscal en France ?"
+    answer: "Sont éligibles les biens d'équipement acquis neufs d'une durée d'utilisation d'au moins 3 ans : matériels industriels, machines de manutention, équipements informatiques et bureautiques, installations de sécurité ou de stockage. Les véhicules de tourisme et biens d'occasion en sont exclus."
+  - question: "Quand utiliser l'amortissement par unités d'œuvre (PCG) ?"
+    answer: "Le Plan Comptable Général privilégie les unités d'œuvre (heures machine, kilomètres, pièces produites) dès que la consommation réelle des avantages économiques dépend directement du niveau d'activité plutôt que du temps écoulé."
+  - question: "Quelle est la différence entre amortissement comptable et amortissement dérogatoire ?"
+    answer: "Si l'entreprise retient le linéaire en comptabilité mais applique le dégressif fiscalement, l'excédent d'amortissement fiscal constitue une provision réglementée appelée amortissement dérogatoire, permettant de capter l'économie d'IS dès les premières années."
 ---
 
-Lorsqu'une entreprise acquiert une immobilisation corporelle ou incorporelle — machine-outil, parc informatique, véhicule utilitaire, brevet ou agencement commercial — elle ne déduit pas l'intégralité de la dépense en charge l'année de l'achat. Elle répartit ce coût d'investissement sur la durée d'utilisation probable du bien à travers les **dotations aux amortissements**.
+## Comment fonctionne le Calculateur d'Amortissement 2026
 
-Ce calculateur d'amortissement génère le plan complet de vos immobilisations en méthode **linéaire**, **dégressive** ou **par unités d'œuvre**, tout en déterminant l'annuité de chaque exercice et l'évolution de la **Valeur Nette Comptable (VNC)** au bilan.
+L'**amortissement d'une immobilisation** traduit la perte de valeur économique d'un actif (machine, parc informatique, véhicule, bâtiment) tout en réduisant votre résultat imposable à l'Impôt sur les Sociétés (`25%` taux normal en France).
 
-## Les Trois Méthodes d'Amortissement Comptable et Fiscal
+Ce **Calculateur d'Amortissement 2026** gère nativement le **prorata temporis**, l'**amortissement dégressif officiel CGI Art. 39 A (`1,25 / 1,75 / 2,25`) avec bascule automatique en linéaire**, le calcul de la **VNC (Valeur Nette Comptable)**, la **VAN du bouclier fiscal IS** et l'export comptable CSV.
 
-Le choix du mode d'amortissement influence directement le résultat imposable de l'entreprise (IS ou BIC) et la valorisation de son actif immobilisé :
+### Formule Linéaire, Dégressif CGI Art. 39 A et VAN du Bouclier Fiscal
 
-### 1. L'amortissement linéaire (régime de droit commun)
-Méthode de référence du Plan Comptable Général (PCG) et des normes IFRS (IAS 16), l'amortissement linéaire répartit de manière constante la perte de valeur du bien sur sa durée réelle d'utilisation.
-- **Point de départ** : la **date de mise en service** effective de l'actif.
-- **Règle du prorata temporis** : en cas de mise en service en cours d'exercice, la première dotation est réduite proportionnellement au nombre de jours d'utilisation sur une année conventionnelle de **360 jours** (12 mois de 30 jours), et le reliquat est reporté sur un exercice supplémentaire en fin de plan.
+Pour un coût d'acquisition HT `C`, une valeur résiduelle `S`, une durée `L`, un coefficient dégressif `c_CGI` (`1,25 / 1,75 / 2,25`), un taux d'IS `tau` et un taux d'actualisation `k` :
 
-### 2. L'amortissement dégressif (incitation fiscale à l'investissement)
-Autorisé par l'article 39 A du Code général des impôts (et comparable à la *Déduction pour amortissement - DPA* sur solde dégressif au Canada), ce mécanisme accéléré permet de déduire des annuités plus élevées durant les premières années de détention d'un équipement neuf amortissable sur au moins 3 ans.
-- **Point de départ** : le **1er jour du mois d'acquisition** (indépendamment de la date de mise en service).
-- **Mécanisme de bascule** : chaque année, le taux dégressif s'applique à la **VNC d'ouverture**. Dès que le taux dégressif devient inférieur au taux linéaire résiduel ($1 / \text{Années restantes}$), le plan bascule en annuités constantes sur la VNC restante afin de solder le bien à zéro au terme de la durée initiale.
+$$D_{\text{lin}} = \frac{C - S}{L}, \qquad D_{\text{dég},t} = \max\!\left(\frac{c_{\text{CGI}}}{L}\,\text{VNC}_{t-1},\;\frac{\text{VNC}_{t-1}}{L - t + 1}\right), \qquad \text{VAN}_{\text{IS}} = \sum_{t=1}^{N} \frac{\tau\,D_t}{(1 + k)^t}$$
 
-### 3. L'amortissement variable (par unités d'œuvre)
-Lorsque l'usure économique dépend de l'intensité d'exploitation plutôt que du temps écoulé (moule d'injection conçu pour $500\,000$ pièces, véhicule utilitaire amorti sur $300\,000\text{ km}$, turbine en heures-machine), la dotation annuelle est proportionnelle au volume d'unités consommées durant l'exercice.
+Intégrez vos dotations dans vos plans de financement grâce à notre [Calculatrice TRI](/fr/calculatrices/calculatrice-tri), [Calculateur de Valeur Actuelle](/fr/calculatrices/calculateur-valeur-actuelle) et [Calculateur Prêt Professionnel](/fr/calculatrices/calculateur-pret-professionnel).
 
-## Formules Mathématiques du Plan d'Amortissement
+---
 
-La **base amortissable** $B$ correspond à la valeur brute d'entrée au bilan $V_0$ (prix d'achat HT majoré des frais accessoires de transport et d'installation) diminuée de la valeur résiduelle prévisionnelle $V_R$ ($B = V_0 - V_R$) :
+## Exemple Chiffré France 2026 (`50 000 €` HT sur 5 Ans — Coeff. `1,75`)
 
-- **Taux linéaire annuel ($t_L$)** sur $N$ années : $t_L = 1 / N$, avec première annuité réduite sur $j$ jours :
-  $$A_1 = B \times t_L \times \frac{j}{360}$$
-- **Taux dégressif annuel ($t_D$)** avec coefficient fiscal $k$ ($1,25$ pour 3-4 ans ; $1,75$ pour 5-6 ans ; $2,25$ au-delà de 6 ans) : $t_D = t_L \times k$, avec première annuité sur $m$ mois entiers :
-  $$A_1 = B \times t_D \times \frac{m}{12}$$
-- **Valeur Nette Comptable ($VNC_t$)** à la clôture de l'exercice $t$ :
-  $$VNC_t = V_0 - \sum_{i=1}^{t} A_i$$
+Sur notre **scénario France 2026 par défaut** — matériel neuf de `50 000 €` HT, durée d'usage `5` ans (`20%` linéaire × `1,75` = **`35,0%` dégressif CGI**), achat en janvier, IS à `25%` et taux d'actualisation `6,0%` — voici le plan d'amortissement dégressif avec bascule automatique :
 
-## Exemple Chiffré Comparé : Machine Industrielle de 60 000 € HT sur 5 Ans
+| Année | VNC Début | Taux Appliqué | Dotation Annuelle | Amort. Cumulé | VNC Fin | Économie IS (`25%`) |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **An 1** | `50 000,00 €` | `35,0%` Dégressif | **`17 500,00 €`** | `17 500,00 €` | `32 500,00 €` | **`4 375,00 €`** |
+| **An 2** | `32 500,00 €` | `35,0%` Dégressif | `11 375,00 €` | `28 875,00 €` | `21 125,00 €` | `2 843,75 €` |
+| **An 3** | `21 125,00 €` | `35,0%` Dégressif | `7 393,75 €` | `36 268,75 €` | `13 731,25 €` | `1 848,44 €` |
+| **An 4** | `13 731,25 €` | **`50,0%` Bascule Lin.** | **`6 865,63 €`** | `43 134,38 €` | `6 865,63 €` | `1 716,41 €` |
+| **An 5** | `6 865,63 €` | `100%` Linéaire | `6 865,63 €` | `50 000,00 €` | **`0,00 €`** | `1 716,41 €` |
 
-Une PME (clôture au 31 décembre) acquiert et met en service un centre d'usinage neuf le **1er avril de l'Année 1** pour **$60\,000\text{ € HT}$** ($V_R = 0\text{ €}$), amortissable sur **$5\text{ ans}$** (taux linéaire $t_L = 20\text{ \%}$, coefficient $k = 1,75$, soit un taux dégressif $t_D = \mathbf{35\text{ \%}}$).
+### Comparatif de 4 Méthodes et VAN Fiscale (`50 000 €`, 5 Ans, IS `25%`, WACC `6%`)
 
-1. **Année 1 (9 mois, d'avril à décembre)** : $A_1 = 60\,000 \times 0,35 \times (9 / 12) = \mathbf{15\,750,00\text{ €}}$, d'où $VNC_1 = 44\,250,00\text{ €}$.
-2. **Année 2 (12 mois, taux résiduel $25\text{ \%} < 35\text{ \%}$)** : $A_2 = 44\,250 \times 0,35 = \mathbf{15\,487,50\text{ €}}$, d'où $VNC_2 = 28\,762,50\text{ €}$.
-3. **Année 3 (12 mois, taux résiduel $33,33\text{ \%} < 35\text{ \%}$)** : $A_3 = 28\,762,50 \times 0,35 = \mathbf{10\,066,88\text{ €}}$, d'où $VNC_3 = 18\,695,62\text{ €}$.
-4. **Années 4 et 5 (2 ans restants : taux linéaire résiduel de $50\text{ \%} > 35\text{ \%}$, bascule en linéaire)** : $A_4 = A_5 = 18\,695,62 / 2 = \mathbf{9\,347,81\text{ €}}$, soldant la $VNC_5$ à $0,00\text{ €}$.
+| Méthode | Dotation An 1 | 3 Premiers Ans | VAN Bouclier IS | Année Bascule |
+| :--- | :---: | :---: | :---: | :---: |
+| **Linéaire (`20%`)** | `10 000 €` | `30 000 €` | `10 531 €` | Aucune |
+| **Dégressif CGI France (`35%`)** | **`17 500 €`** | **`36 269 €`** | **`10 852 €`** | **An `4`** |
+| **Somme des Années (SYD)** | `16 667 €` | `40 000 €` | `10 939 €` | Aucune |
+| **Double Dégressif (`40%`)** | `20 000 €` | `39 200 €` | `10 976 €` | An `4` |
 
-### Tableau Comparatif du Plan d'Amortissement (60 000 € HT sur 5 Ans)
+Comparez achat amortissable et crédit-bail sur notre [Calculatrice de Location / Leasing](/fr/calculatrices/calculatrice-de-location), vérifiez la TVA avec le [Calculateur TVA](/fr/calculatrices/calculateur-tva) et votre rentabilité via le [Seuil de Rentabilité](/fr/calculatrices/calculateur-de-seuil-de-rentabilite).
 
-| Exercice | VNC Début (Dégr.) | Dotation Dégressive | VNC Fin (Dégr.) | Dotation Linéaire | VNC Fin (Linéaire) |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Année 1 (9 mois)** | 60 000,00 € | 15 750,00 € | 44 250,00 € | 9 000,00 € | 51 000,00 € |
-| **Année 2** | 44 250,00 € | 15 487,50 € | 28 762,50 € | 12 000,00 € | 39 000,00 € |
-| **Année 3** | 28 762,50 € | 10 066,88 € | 18 695,62 € | 12 000,00 € | 27 000,00 € |
-| **Année 4 (Bascule)** | 18 695,62 € | 9 347,81 € | 9 347,81 € | 12 000,00 € | 15 000,00 € |
-| **Année 5 (Bascule)** | 9 347,81 € | 9 347,81 € | 0,00 € | 12 000,00 € | 3 000,00 € |
-| **Année 6 (3 mois)** | 0,00 € | 0,00 € | 0,00 € | 3 000,00 € | 0,00 € |
+---
 
-## Règles de Vigilance Fiscale et Comptable
+## Calculatrices Connexes Gestion d'Entreprise & Fiscalité
 
-- **Comptabilisation des amortissements dérogatoires** : lorsque l'entreprise pratique l'amortissement dégressif fiscal alors que l'usure économique réelle est linéaire, seul l'amortissement linéaire figure à l'actif en diminution du bien. Le surplus fiscal ($+6\,750,00\text{ €}$ en Année 1) s'enregistre au passif en provision réglementée (compte 145 *Amortissements dérogatoires*), puis fait l'objet d'une reprise à partir de l'Année 3.
-- **Plafonnement des véhicules de tourisme** : en France (article 39-4 du CGI), les voitures particulières sont exclues du dégressif et leur base fiscalement déductible est plafonnée selon leurs émissions de $\text{CO}_2$ (de $9\,900\text{ €}$ à $30\,000\text{ €}$ pour les modèles électriques).
-- **Approche par composants** : pour un actif complexe (bâtiment industriel, navire), chaque élément ayant une durée de vie propre (gros œuvre sur 40 ans, toiture sur 20 ans, ascenseur sur 15 ans) doit faire l'objet d'un plan d'amortissement distinct.
+- **Finance d'Entreprise :** [Prêt Professionnel](/fr/calculatrices/calculateur-pret-professionnel), [Seuil de Rentabilité](/fr/calculatrices/calculateur-de-seuil-de-rentabilite), [Calculatrice de Marge](/fr/calculatrices/calculatrice-de-marge), [Calculatrice TRI](/fr/calculatrices/calculatrice-tri), [Calculatrice Financière](/fr/calculatrices/calculatrice-financiere)
+- **Fiscalité :** [Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu), [Calculateur TVA](/fr/calculatrices/calculateur-tva), [Taxe de Vente](/fr/calculatrices/calculatrice-taxe-de-vente)
+- **Actualisation & Capital :** [Valeur Actuelle](/fr/calculatrices/calculateur-valeur-actuelle), [Valeur Future](/fr/calculatrices/calculateur-valeur-future), [Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes), [Investissement](/fr/calculatrices/calculatrice-investissement), [Inflation](/fr/calculatrices/calculatrice-inflation), [Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net)
+- **Véhicules, Leasing & Immobilier :** [Location / Leasing](/fr/calculatrices/calculatrice-de-location), [Prêt Auto](/fr/calculatrices/calculatrice-pret-auto), [Auto d'Occasion](/fr/calculatrices/calculatrice-de-pret-auto-d-occasion), [Calculatrice Immobilier](/fr/calculatrices/calculatrice-immobilier), [Propriété Locative](/fr/calculatrices/calculateur-propriete-locative), [Taux de Capitalisation](/fr/calculatrices/calculateur-de-taux-de-capitalisation), [Amortissement Emprunt](/fr/calculatrices/calculatrice-amortissement), [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret)
+
+---
+
+## Foire Aux Questions
+
+### Quelle est la formule exacte de l'amortissement linéaire, dégressif CGI et de la VAN fiscale ?
+L'amortissement linéaire divise `(Coût HT - Valeur Résiduelle) / Durée`. L'amortissement dégressif français (CGI Art. 39 A) applique `(Coefficient / Durée)` à la VNC de début d'exercice puis bascule automatiquement en linéaire dès que le taux linéaire restant devient supérieur. La VAN du bouclier fiscal actualise chaque économie d'IS `(Dotation × Taux IS)` au taux d'actualisation.
+
+### Quels sont les coefficients officiels de l'amortissement dégressif en France en 2026 ?
+Selon l'article 39 A du Code Général des Impôts (CGI), les coefficients multiplicateurs applicables aux biens d'équipement neufs sont de **`1,25`** pour une durée de `3` ou `4` ans, **`1,75`** pour `5` ou `6` ans, et **`2,25`** au-delà de `6` ans.
+
+### Comment fonctionne la bascule automatique du dégressif vers le linéaire ?
+Chaque année, l'entreprise compare le taux dégressif fixe au taux linéaire sur les années restantes (`100% / années restantes`). Sur un bien de `50 000 €` amorti sur `5` ans (taux dégressif `35% = 20% × 1,75`), la bascule s'opère exactement en **Année `4`** (`50%` linéaire > `35%`), soldant la VNC à `0,00 €` en Année `5`.
+
+### Comment calculer le prorata temporis pour un achat en cours d'exercice ?
+En sélectionnant votre mois d'acquisition (`1` à `12`), la première annuité est proratisée sur `(13 - mois d'achat) / 12` mois, et le reliquat de mois est reporté sur l'exercice `N+1` afin d'amortir `100%` de la base.
+
+### Quel avantage de trésorerie (VAN) procure le dégressif par rapport au linéaire ?
+Sur un matériel de `50 000 €` amorti sur `5` ans (IS à `25%`, actualisation `6%`), l'amortissement dégressif CGI fait passer la dotation de l'An 1 de `10 000 €` à **`17 500 €`** (`+1 875 €` d'économie d'IS immédiate) et porte la VAN du bouclier fiscal de `10 531 €` à **`10 852 €`**.
+
+### Quels biens sont éligibles à l'amortissement dégressif fiscal en France ?
+Sont éligibles les biens d'équipement acquis neufs d'une durée d'utilisation d'au moins `3` ans : matériels industriels, machines de manutention, équipements informatiques et bureautiques, installations de sécurité ou de stockage. Les véhicules de tourisme et biens d'occasion en sont exclus.
+
+### Quand utiliser l'amortissement par unités d'œuvre (PCG) ?
+Le Plan Comptable Général privilégie les unités d'œuvre (heures machine, kilomètres, pièces produites) dès que la consommation réelle des avantages économiques dépend directement du niveau d'activité plutôt que du temps écoulé.
+
+### Quelle est la différence entre amortissement comptable et amortissement dérogatoire ?
+Si l'entreprise retient le linéaire en comptabilité mais applique le dégressif fiscalement, l'excédent d'amortissement fiscal constitue une provision réglementée appelée amortissement dérogatoire, permettant de capter l'économie d'IS dès les premières années.

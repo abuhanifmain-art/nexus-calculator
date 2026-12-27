@@ -2649,35 +2649,55 @@ Body Mass Index (BMI) is the standardized clinical screening ratio of body weigh
     },
     title: "Depreciation Calculator",
     category: "Financial",
-    description: "Calculate asset depreciation over time using straight-line and declining balance methods.",
+    description: "Calculate 2026 asset depreciation: Straight-Line, 200% DDB with switch, SYD, IRS MACRS, OBBBA 100% Bonus & Section 179, Tax-Shield NPV & CSV.",
     meta: {
-      title: "Depreciation Calculator | Straight-Line & Declining Balance",
-      description: "Free depreciation calculator. Calculate the depreciation of business assets using the straight-line method, declining balance method, or sum of the years' digits.",
-      keywords: "depreciation calculator, straight-line depreciation, declining balance, asset depreciation, accounting calculator, salvage value",
-      lastUpdated: "2025-03-01"
+      title: "Depreciation Calculator 2026: MACRS, Sec 179 & SL",
+      description: "Calculate 2026 asset depreciation: Straight-Line, 200% DDB with switch, SYD, IRS MACRS, OBBBA 100% Bonus & Section 179, Tax-Shield NPV & CSV.",
+      keywords: "depreciation calculator 2026, macrs depreciation calculator, section 179 limit 2026, 100 percent bonus depreciation obbba, double declining balance switch, tax shield npv",
+      lastUpdated: "2026-12-25"
     },
-    fields: [],
-    logicModule: "financial",
-    seoContent: `
-## How to Use the Depreciation Calculator
-
-Depreciation is an accounting method used to allocate the cost of a tangible or physical asset over its useful life. This calculator helps businesses and accountants determine how much of an asset's value has been used up.
-
-### Common Depreciation Methods
-
-1. **Straight-Line Depreciation:** The most common and simplest method. It distributes the cost of the asset evenly over its useful life.
-2. **Declining Balance Depreciation:** An accelerated depreciation method that records larger depreciation expenses during the earlier years of an asset's useful life.
-3. **Double-Declining Balance:** Similar to declining balance but at twice the straight-line rate. This highlights the rapid loss of value some assets (like vehicles or tech equipment) experience initially.
-4. **Sum-of-the-Years' Digits (SYD):** Another accelerated method that applies a decreasing fraction to the depreciable base each year.
-
-### Key Terms Explained
-
-- **Asset Cost:** The initial purchase price of the asset, including any additional costs for installation or transportation.
-- **Salvage Value:** The estimated residual value of the asset at the end of its useful life.
-- **Useful Life:** The estimated number of years the asset will remain productive.
-
-By using this calculator, you can effectively plan for tax deductions, manage capital expenditures, and maintain accurate financial records conforming to international accounting standards.
-    `
+    translations: {
+      es: {
+        title: "Calculadora de Depreciación y Amortización",
+        description: "Calcula la depreciación 2026: método lineal, doble decreciente con cambio óptimo, SYD, tablas AEAT LIS Art. 12, Pyme 2x, VAN escudo fiscal y CSV.",
+        meta: {
+          title: "Calculadora Depreciación 2026: Lineal, LIS y VNC",
+          description: "Calcula la depreciación 2026: método lineal, doble decreciente con cambio óptimo, SYD, tablas AEAT LIS Art. 12, Pyme 2x, VAN escudo fiscal y CSV.",
+          keywords: "calculadora depreciacion 2026, amortizacion lineal degresiva, tablas amortizacion aeat lis, amortizacion acelerada pyme 2x, valor neto contable vnc",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculateur d'Amortissement Comptable et Fiscal",
+        description: "Simulez vos amortissements 2026 : linéaire, dégressif CGI (1,25/1,75/2,25) avec bascule automatique, prorata temporis, VNC, VAN bouclier IS et CSV.",
+        meta: {
+          title: "Calculateur Amortissement 2026 : Linéaire & VNC",
+          description: "Simulez vos amortissements 2026 : linéaire, dégressif CGI (1,25/1,75/2,25) avec bascule automatique, prorata temporis, VNC, VAN bouclier IS et CSV.",
+          keywords: "calculateur amortissement 2026, amortissement lineaire degressif cgi 39a, tableau amortissement vnc, prorata temporis, bascule lineaire",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Abschreibungsrechner (AfA)",
+        description: "AfA-Rechner 2026: Lineare & 30% degressive AfA (Investitionsbooster), 75% E-Auto-AfA, 800-€-GWG, optimaler Wechsel auf linear, Steuer-Barwert & CSV.",
+        meta: {
+          title: "Abschreibungsrechner (AfA) 2026: 30% Degressiv",
+          description: "AfA-Rechner 2026: Lineare & 30% degressive AfA (Investitionsbooster), 75% E-Auto-AfA, 800-€-GWG, optimaler Wechsel auf linear, Steuer-Barwert & CSV.",
+          keywords: "abschreibungsrechner 2026, afa rechner degressiv 30 prozent, investitionsbooster estg, 75 prozent e auto afa, gwg grenze 800 euro, wechsel lineare afa",
+          lastUpdated: "2026-12-25"
+        }
+      }
+    },
+    fields: [
+      { id: "assetCost", label: "Asset Purchase Cost", type: "currency", defaultValue: 50000, min: 100, step: 500 },
+      { id: "salvageValue", label: "Salvage / Residual Value", type: "currency", defaultValue: 5000, min: 0, step: 250 },
+      { id: "usefulLifeYears", label: "Useful Life (Years)", type: "years", defaultValue: 5, min: 1, max: 50, step: 1 },
+      { id: "purchaseMonth", label: "Purchase Month (1–12)", type: "number", defaultValue: 1, min: 1, max: 12, step: 1 },
+      { id: "corporateTaxRatePct", label: "Tax Rate (%)", type: "percent", defaultValue: 25, min: 0, max: 55, step: 1 },
+      { id: "discountRatePct", label: "Discount Rate / WACC (%)", type: "percent", defaultValue: 7, min: 0, max: 25, step: 0.5 },
+      { id: "macrsClassYears", label: "IRS MACRS Property Class", type: "number", defaultValue: 5, min: 3, max: 15, step: 1 }
+    ],
+    logicModule: "financial"
   },
   {
     slug: "business-loan-calculator",

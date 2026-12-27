@@ -1,78 +1,104 @@
 ---
-title: "Abschreibungsrechner (AfA): Lineare & Degressive Abschreibung"
-metaTitle: "Abschreibungsrechner (AfA): Linear & Degressiv berechnen"
-description: "Berechnen Sie die steuerliche und bilanzielle Absetzung für Abnutzung (AfA) nach linearer, degressiver und leistungsbezogener Methode inklusive Abschreibungsplan."
-metaDescription: "Kostenloser Abschreibungsrechner (AfA) für Unternehmen und Selbstständige: Lineare, degressive und leistungsbezogene AfA samt Buchwertverlauf berechnen."
-metaKeywords: "abschreibungsrechner, afa rechner, lineare abschreibung, degressive abschreibung, buchwert berechnen, nutzungsdauer afa tabelle, wirtschaftsgut abschreiben, gwg grenze"
+title: "Abschreibungsrechner (AfA) — 2026"
+metaTitle: "Abschreibungsrechner (AfA) 2026: 30% Degressiv"
+description: "AfA-Rechner 2026: Lineare & 30% degressive AfA (Investitionsbooster), 75% E-Auto-AfA, 800-€-GWG, optimaler Wechsel auf linear, Steuer-Barwert & CSV."
+metaDescription: "AfA-Rechner 2026: Lineare & 30% degressive AfA (Investitionsbooster), 75% E-Auto-AfA, 800-€-GWG, optimaler Wechsel auf linear, Steuer-Barwert & CSV."
+metaKeywords: "abschreibungsrechner 2026, afa rechner degressiv 30 prozent, investitionsbooster estg, 75 prozent e auto afa, gwg grenze 800 euro, wechsel lineare afa"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Wie berechnet sich die Abschreibung bei einem Kauf mitten im Geschäftsjahr?"
-    answer: "In Deutschland gilt das monatsgenaue Pro-rata-temporis-Prinzip nach § 7 Abs. 1 Satz 4 EStG: Für jeden angefangenen Monat ab dem Zeitpunkt der Lieferung oder Fertigstellung wird ein Zwölftel der Jahres-AfA angesetzt, während die restlichen Monate am Ende der Nutzungsdauer in ein weiteres Kalenderjahr rücken. In Österreich greift hingegen nach § 7 Abs. 2 EStG die Halbjahres-AfA mit voller Jahresabschreibung im ersten Halbjahr und halber Jahresabschreibung ab Juli."
-  - question: "Wann ist der optimale Zeitpunkt für den Wechsel von der degressiven zur linearen AfA?"
-    answer: "Da die geometrisch-degressive Abschreibung prozentual vom fallenden Restbuchwert rechnet, erreicht sie mathematisch niemals null. Der steuerlich optimale Übergang zur linearen AfA erfolgt genau in dem Wirtschaftsjahr, in dem die lineare Verteilung des verbleibenden Restbuchwerts auf die Restnutzungsdauer erstmals höher ausfällt als der degressive Abschreibungsbetrag."
-  - question: "Welche Grenzen gelten für geringwertige Wirtschaftsgüter (GWG) in Deutschland und Österreich?"
-    answer: "In Deutschland dürfen selbstständig nutzbare, abnutzbare bewegliche Wirtschaftsgüter bis 800 € netto im Anschaffungsjahr sofort voll abgeschrieben werden (§ 6 Abs. 2 EStG); alternativ steht für Güter zwischen 250,01 € und 1.000 € netto der fünfjährige Sammelposten offen. In Österreich liegt die Sofortabschreibungsgrenze für GWG bei 1.000 € netto (§ 13 EStG). In beiden Ländern ist der Nettopreis auch für Kleinunternehmer ohne Vorsteuerabzug für die Grenzwertprüfung maßgeblich."
-  - question: "Was bedeutet der steuerliche Erinnerungswert von 1 € am Ende der Nutzungsdauer?"
-    answer: "Wird ein vollständig abgeschriebenes Anlagegut weiterhin im Betrieb genutzt, bleibt es mit einem symbolischen Restbuchwert von 1,00 € im Anlagenverzeichnis stehen. Dieser Erinnerungswert verhindert, dass noch vorhandene Maschinen, Fahrzeuge oder Möbel aus der Buchhaltung verschwinden; erst beim Verkauf, bei Verschrottung oder Entnahme wird dieser letzte Euro ausgebucht."
-  - question: "Welche Kosten gehören zu den abschreibungsfähigen Anschaffungskosten eines Anlageguts?"
-    answer: "Nach § 255 Abs. 1 HGB zählen neben dem reinen Kaufpreis sämtliche Anschaffungsnebenkosten wie Fracht, Transportversicherung, Zoll, Montage, Fundamentarbeiten und Vermittlungsgebühren zur Bemessungsgrundlage. Preisnachlässe wie Skonti, Rabatte und Boni müssen davon abgezogen werden. Laufende Wartung, Reparaturen und Schulungen sind hingegen sofort abzugsfähige Betriebsausgaben."
+  - question: "Wie lautet die exakte AfA-Formel für lineare, 30% degressive AfA und Steuer-Barwert?"
+    answer: "Die lineare AfA teilt die Netto-Anschaffungskosten durch die Nutzungsdauer. Die degressive AfA 2026 (§ 7 Abs. 2 EStG) multipliziert den Restbuchwert mit dem Satz min(30%, 3 mal linear) und wechselt automatisch auf lineare AfA, sobald der Restbuchwert geteilt durch die Restlaufzeit höher ist. Der Steuer-Barwert zinst jede jährliche Steuerersparnis (AfA mal Steuersatz) mit dem Kalkulationszins ab."
+  - question: "Wie funktioniert der 2026 Investitionsbooster (30% degressive AfA nach § 7 Abs. 2 EStG)?"
+    answer: "Für bewegliche Wirtschaftsgüter, die zwischen dem 1. Juli 2025 und dem 31. Dezember 2027 angeschafft werden, erlaubt das EStG eine degressive AfA von bis zu 30% (maximal das Dreifache der linearen AfA). Bei einer 50.000-€-Maschine (8 Jahre) steigt die Jahr-1-AfA von 6.250 € linear auf 15.000 € degressiv."
+  - question: "Wie hoch ist die Sonder-AfA für betriebliche Elektroautos (E-Auto-AfA) im Jahr 2026?"
+    answer: "Für rein elektrische betriebliche Fahrzeuge, die zwischen Juli 2025 und Dezember 2027 angeschafft werden, gilt eine Turbo-Abschreibung von 75% bereits im Anschaffungsjahr, gefolgt von 10% (Jahr 2), 5% (Jahr 3), 5% (Jahr 4), 3% (Jahr 5) und 2% (Jahr 6) — bei 50.000 € netto sind das 37.500 € AfA im ersten Jahr."
+  - question: "Wo liegt die GWG-Grenze für Sofortabschreibungen im Jahr 2026?"
+    answer: "Geringwertige Wirtschaftsgüter (§ 6 Abs. 2 EStG) bis maximal 800 € netto (auch für Kleinunternehmer maßgeblich netto!) dürfen im Anschaffungsjahr zu 100% sofort abgeschrieben werden. Alternativ steht zwischen 250,01 € und 1.000 € netto der 5-jährige Sammelposten (§ 6 Abs. 2a EStG) zur Wahl."
+  - question: "Wann lohnt sich der Wechsel von der degressiven zur linearen AfA (§ 7 Abs. 3 EStG)?"
+    answer: "Der Wechsel ist steuerlich immer in jenem Jahr optimal, in dem die lineare Rest-AfA (Restbuchwert / Restlaufzeit) den degressiven Betrag erstmals übersteigt. Bei 30% degressiver AfA über 8 Jahre erfolgt der optimale Wechsel exakt in Jahr 6 (2.801,17 € pro Jahr in den Jahren 6 bis 8 bis auf 0,00 €)."
+  - question: "Wie wird die monatsgenaue AfA (pro rata temporis) bei unterjährigem Kauf berechnet?"
+    answer: "Nach § 7 Abs. 1 S. 4 EStG wird im Anschaffungsjahr jeder angefangene Monat gezählt: Kauf im Juli ergibt 6/12 der Jahres-AfA im ersten Jahr, und die verbleibenden 6/12 folgen im Anschlussjahr N+1 — es geht kein Cent Abschreibung verloren."
+  - question: "Kann die 30% degressive AfA mit der 40% Sonder-AfA (§ 7g EStG) kombiniert werden?"
+    answer: "Ja. Unternehmen mit Vorjahresgewinn bis 200.000 € können den Investitionsbooster (30% degressiv) mit der erhöhten 40% Sonderabschreibung (§ 7g Abs. 5 EStG) kombinieren — bei 50.000 € Investition ergibt allein die 40% Sonder-AfA 20.000 € zusätzlichen Spielraum."
+  - question: "Wie hoch ist der echte Barwertvorteil der 30% degressiven AfA gegenüber linear?"
+    answer: "Bei 50.000 € Investition (8 Jahre, 30% Steuersatz, 6% Kalkulationszins) steigt der abgezinste Barwert der Steuerersparnis von 11.643 € (linear) auf 12.609 € (30% degressiv) — ein echter Liquiditäts-Barwertgewinn von +966 € ohne höhere Gesamtkosten."
 ---
 
-Schaffen Unternehmen oder Selbstständige Maschinen, Fahrzeuge, IT-Systeme oder Betriebsgebäude an, mindern diese Ausgaben den steuerpflichtigen Gewinn nicht sofort im Kaufjahr. Stattdessen verteilen die steuerliche **Absetzung für Abnutzung (AfA)** (§ 7 EStG in Deutschland und Österreich; eidgenössische und kantonale Abschreibungssätze in der Schweiz) sowie die handelsrechtliche Abschreibung (§ 253 HGB, UGB, OR) die Anschaffungskosten planmäßig über die betriebsgewöhnliche Nutzungsdauer. Der **Abschreibungsrechner (AfA)** berechnet jährliche Abschreibungsbeträge, Restbuchwerte zum Bilanzstichtag und den optimalen Methodenwechsel.
+## So funktioniert der Abschreibungsrechner (AfA) 2026 für Deutschland
 
-## Die drei zentralen Abschreibungsmethoden und ihre Formeln
+Im Jahr **2026** stehen deutschen Unternehmen, Selbstständigen und Vermietern dank des **Investitionsboosters** historisch starke Abschreibungshebel zur Verfügung: **bis zu `30%` degressive AfA (`§ 7 Abs. 2 EStG`)**, **`75%` E-Auto-Turbo-AfA** im ersten Jahr, **`800 €` GWG-Sofortabschreibung** und **`40%` § 7g Sonder-AfA**.
 
-Je nach Rechtslage, Anlageklasse und tatsächlicher Beanspruchung gelten drei maßgebliche Berechnungsgleichungen:
+Dieser **Abschreibungsrechner (AfA) 2026** rechnet exakt **monatsgenau (`§ 7 Abs. 1 S. 4 EStG`)**, führt automatisch den steuerlich optimalen **Wechsel zur linearen AfA (`§ 7 Abs. 3 EStG`)** durch (ohne Restbuchwert-Lücken!) und ermittelt den echten **Barwert (NPV) Ihres Steuervorteils** inklusive CSV-Export.
 
-```text
-Lineare AfA:                  A_lin = (AK − RW) ÷ N
-Zeitanteilige AfA (Jahr 1):   A_1   = A_lin × (M ÷ 12)
-Geometrisch-degressive AfA:   A_t   = BW_(t−1) × p        mit BW_t = BW_(t−1) − A_t
-Leistungsbezogene AfA:        A_t   = (AK − RW) × (L_t ÷ L_ges)
-```
+### Exakte AfA-Formel, 30%-Investitionsbooster & Steuer-Barwert (NPV)
 
-Die Parameter sind eindeutig abgegrenzt:
+Für Netto-Anschaffungskosten `K`, Restwert `S`, Nutzungsdauer `L`, Unternehmenssteuersatz `tau` und Kalkulationszins `k` gilt:
 
-- **`AK` (Anschaffungs- oder Herstellungskosten):** Nettokaufpreis plus Anschaffungsnebenkosten (Fracht, Zoll, Montage) minus Skonti und Rabatte in Euro (`€`). Ohne Vorsteuerabzugsberechtigung gilt der Bruttobetrag.
-- **`RW` (Erwarteter Restwert):** Geschätzter Veräußerungserlös am Nutzungsende; im deutschen Steuerrecht regelmäßig `0 €` (bei Weiternutzung `1,00 €` Erinnerungswert im Schlussjahr).
-- **`N` (Betriebsgewöhnliche Nutzungsdauer):** Richtwerte liefern die amtlichen AfA-Tabellen (etwa 6 Jahre für Pkw, 13 Jahre für Büromöbel oder 1 Jahr für qualifizierte Computerhardware).
-- **`M` (Nutzungsmonate im Kaufjahr):** Anzahl voller und angefangener Monate ab Lieferdatum im deutschen Pro-rata-temporis-Verfahren.
-- **`BW_(t−1)` und `p`:** Restbuchwert zu Jahresbeginn und degressiver Prozentsatz. Sobald `BW_(t−1) ÷ Restjahre ≥ BW_(t−1) × p` gilt, liefert der **Wechsel zur linearen AfA** den höheren Abzug und führt den Buchwert exakt auf null.
-- **`L_t` und `L_ges`:** Nachgewiesene Jahresleistung (Kilometer oder Maschinenstunden) geteilt durch die geschätzte Gesamtleistung bei stark schwankendem Verschleiß.
+$$A_{\text{lin}} = \frac{K - S}{L}, \qquad A_{\text{deg},t} = \max\!\left(\min\!\left(0{,}30,\,\frac{3}{L}\right) BW_{t-1},\;\frac{BW_{t-1}}{L - t + 1}\right), \qquad \text{NPV}_{\text{Steuer}} = \sum_{t=1}^{N} \frac{\tau\,A_t}{(1 + k)^t}$$
 
-## Durchgerechnetes Praxisbeispiel: CNC-Fräsmaschine für 60.000 €
+Integrieren Sie Abschreibungs-Steuervorteile in Ihre Investitionsrechnung mit dem [IRR-Rechner](/de/rechner/irr-rechner), [Barwertrechner](/de/rechner/barwertrechner) und [Firmenkredit-Rechner](/de/rechner/firmenkredit-rechner).
 
-Ein vorsteuerabzugsberechtigter Metallbaubetrieb kauft am 2. Januar eine CNC-Fräsmaschine für **`56.500,00 €`** netto zuzüglich **`3.500,00 €`** netto für Transport und Montage (`AK = 60.000,00 €`). Bei **`N = 5 Jahren`** Nutzungsdauer und **`RW = 0,00 €`** vergleicht der Betrieb die **lineare AfA (20 % p. a.)** mit einer **geometrisch-degressiven AfA von 30 %** (je nach geltender steuerrechtlicher Obergrenze im Anschaffungsjahr oder schweizerischer Buchwertabschreibung).
+---
 
-1. **Lineare Jahres-AfA:** `A_lin = 60.000,00 € ÷ 5 = 12.000,00 €` konstant in jedem Jahr.
-2. **Degressive AfA Jahr 1:** `A_1 = 60.000,00 € × 30 % = 18.000,00 €`; Restbuchwert `BW_1 = 42.000,00 €`.
-3. **Degressive AfA Jahr 2:** Degressiv fallen `42.000,00 € × 30 % = 12.600,00 €` an; linear auf 4 Restjahre wären es nur `10.500,00 €`. Der Betrieb bleibt degressiv (`BW_2 = 29.400,00 €`).
-4. **Methodenwechsel Jahr 3:** Degressiv ergäben sich nur noch `29.400,00 € × 30 % = 8.820,00 €`, während der Wechsel zur linearen AfA über 3 Restjahre **`29.400,00 € ÷ 3 = 9.800,00 €`** jährlich freisetzt. In den Jahren 3, 4 und 5 werden jeweils `9.800,00 €` abgeschrieben, bis `BW_5 = 0,00 €` erreicht ist.
+## Rechenbeispiel Deutschland 2026 (`50.000 €` Maschine, 8 Jahre — `30%` Degressive AfA)
 
-### Unterjähriger Kauf und leistungsbezogene AfA in der Praxis
-Erfolgt die Lieferung erst am **12. Oktober**, verkürzt sich die lineare AfA im 1. Jahr in **Deutschland** auf `3 ÷ 12` (Oktober bis Dezember): `12.000,00 € × (3 ÷ 12) = 3.000,00 €`; die verbleibenden `9.000,00 €` folgen im 6. Kalenderjahr. In **Österreich** greift stattdessen die **Halbjahres-AfA**: Bei Inbetriebnahme im zweiten Halbjahr sind pauschal **`6.000,00 €`** (50 % einer Jahresrate) absetzbar.
+Für unser **Deutschland-Standardprofil 2026** — bewegliche Maschine für `50.000 €` netto, `8` Jahre Nutzungsdauer (`12,5%` linear; `3×` linear = `37,5%`, gedeckelt bei **`30%` degressiv**), Kauf im Januar, `30%` Steuersatz und `6,0%` Kalkulationszins — verläuft der vollständige AfA-Plan mit automatischem Wechsel in **Jahr 6**:
 
-Wird stattdessen ein Liefertransporter für **`45.000,00 €`** netto mit einer dokumentierten Gesamtlaufleistung von `250.000 km` (`0,18 €` je Kilometer) im 1. Jahr exakt `42.500 km` gefahren, erlaubt die **leistungsbezogene AfA** einen abnutzungsgerechten Abzug von **`45.000,00 € × (42.500 ÷ 250.000) = 7.650,00 €`**.
+| Jahr | Buchwert Anfang | AfA-Methode | AfA-Betrag | Kumulierte AfA | Buchwert Ende | Steuerersparnis (`30%`) |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Jahr 1** | `50.000,00 €` | `30%` Degressiv | **`15.000,00 €`** | `15.000,00 €` | `35.000,00 €` | **`4.500,00 €`** |
+| **Jahr 2** | `35.000,00 €` | `30%` Degressiv | `10.500,00 €` | `25.500,00 €` | `24.500,00 €` | `3.150,00 €` |
+| **Jahr 3** | `24.500,00 €` | `30%` Degressiv | `7.350,00 €` | `32.850,00 €` | `17.150,00 €` | `2.205,00 €` |
+| **Jahr 4** | `17.150,00 €` | `30%` Degressiv | `5.145,00 €` | `37.995,00 €` | `12.005,00 €` | `1.543,50 €` |
+| **Jahr 5** | `12.005,00 €` | `30%` Degressiv | `3.601,50 €` | `41.596,50 €` | `8.403,50 €` | `1.080,45 €` |
+| **Jahr 6** | `8.403,50 €` | **Wechsel Linear** | **`2.801,17 €`** | `44.397,67 €` | `5.602,33 €` | `840,35 €` |
+| **Jahr 7** | `5.602,33 €` | Linear | `2.801,17 €` | `47.198,83 €` | `2.801,17 €` | `840,35 €` |
+| **Jahr 8** | `2.801,17 €` | Linear | `2.801,17 €` | `50.000,00 €` | **`0,00 €`** | `840,35 €` |
 
-## Abschreibungsplan im Vergleich: Linear gegen Degressiv mit Wechsel
+### 4-Methoden- & Barwertvergleich (`50.000 €`, 8 Jahre, `30%` Steuer, `6%` Zins)
 
-Die Übersicht vergleicht beide Verfahren für die `60.000-€`-Maschine inklusive des kumulierten steuerlichen Stundungseffekts bei `30 %` Unternehmenssteuersatz:
+| Abschreibungsmethode | Jahr-1-AfA | Erste 3 Jahre | Barwert Steuervorteil | Wechsel Linear |
+| :--- | :---: | :---: | :---: | :---: |
+| **Lineare AfA (`12,5%`)** | `6.250 €` | `18.750 €` | `11.643 €` | Keiner |
+| **200% Degressiv (`25%`)** | `12.500 €` | `28.906 €` | `12.322 €` | Jahr `5` |
+| **Digital / SYD** | `11.111 €` | `29.167 €` | `12.432 €` | Keiner |
+| **DE 2026 `30%` Investitionsbooster** | **`15.000 €`** | **`32.850 €`** | **`12.609 €`** | **Jahr `6`** |
 
-| Geschäftsjahr | Lineare AfA | Buchwert linear | Degressive AfA (30 %, m. Wechsel) | Buchwert degressiv | Kumulierter Steuervorteil (30 %) |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Jahr 1** | 12.000,00 € | 48.000,00 € | 18.000,00 € (degressiv) | 42.000,00 € | +1.800,00 € |
-| **Jahr 2** | 12.000,00 € | 36.000,00 € | 12.600,00 € (degressiv) | 29.400,00 € | +1.980,00 € |
-| **Jahr 3** | 12.000,00 € | 24.000,00 € | 9.800,00 € (Wechsel linear) | 19.600,00 € | +1.320,00 € |
-| **Jahr 4** | 12.000,00 € | 12.000,00 € | 9.800,00 € (linear) | 9.800,00 € | +660,00 € |
-| **Jahr 5** | 12.000,00 € | 0,00 € | 9.800,00 € (linear) | 0,00 € | 0,00 € |
-| **Summe** | **60.000,00 €** | **—** | **60.000,00 €** | **—** | **0,00 €** |
+Berechnen Sie auch die Netto-Kaufpreise im [Mehrwertsteuer-Rechner](/de/rechner/mehrwertsteuer-rechner), vergleichen Sie Kauf vs. Leasing im [Leasingrechner](/de/rechner/leasingrechner) und prüfen Sie Ihre Gewinnschwelle im [Break-Even-Rechner](/de/rechner/break-even-rechner).
 
-Über fünf Jahre bleibt das Abschreibungsvolumen mit `60.000,00 €` identisch. Der Nutzen der degressiven AfA liegt im **Steuerstundungseffekt**: In den ersten beiden Jahren verbleiben bis zu **`1.980,00 €`** länger als zinsfreie Liquidität im Unternehmen.
+---
 
-## Typische Fehler in der steuerlichen Abschreibungspraxis
+## Verwandte Unternehmens-, Steuer- & Investitionsrechner
 
-- **Rechnungsdatum statt Lieferdatum ansetzen:** Maßgeblich für den AfA-Beginn ist die Übergabe beziehungsweise Betriebsbereitschaft. Eine im Dezember bezahlte, aber im Januar gelieferte Anlage zählt erst im neuen Geschäftsjahr.
-- **Anschaffungsnebenkosten sofort als Aufwand buchen:** Fracht, Montage und Fundamentarbeiten gehören zwingend zu den aktivierten Anschaffungskosten (`AK`) und dürfen nicht direkt im Kaufjahr abgezogen werden.
-- **Selbstständige Nutzbarkeit bei GWG übersehen:** Ein Monitor für `450 €` netto liegt unter der deutschen `800-€`-Grenze (Österreich: `1.000 €`), ist allein ohne Rechner jedoch nicht selbstständig nutzbar und zählt daher nicht als klassisches GWG (Ausnahme: gesonderte Regelungen für digitale Wirtschaftsgüter).
-- **Grund und Boden versehentlich mitabschreiben:** Bei betrieblichen Immobilien nutzt sich nur das Gebäude ab; der Bodenanteil muss vorab über eine saubere Kaufpreisaufteilung abgetrennt werden.
-- **Unzulässigen Methodenwechsel ansetzen:** Der Wechsel von degressiv zu linear ist zulässig, der umgekehrte Wechsel von linear zu degressiv jedoch nach § 7 Abs. 3 EStG ausgeschlossen.
-- **Umsatzsteuer falsch behandeln:** Regelbesteuerte Betriebe schreiben stets den Nettowert ab; nur Kleinunternehmer (§ 19 UStG) oder steuerbefreite Berufsgruppen ohne Vorsteuerabzug setzen Bruttobeträge an.
+- **Unternehmensfinanzen:** [Firmenkredit-Rechner](/de/rechner/firmenkredit-rechner), [Break-Even-Rechner](/de/rechner/break-even-rechner), [Margenrechner](/de/rechner/margenrechner), [IRR-Rechner](/de/rechner/irr-rechner), [Finanzrechner](/de/rechner/finanzrechner)
+- **Steuern:** [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner), [Mehrwertsteuer-Rechner](/de/rechner/mehrwertsteuer-rechner), [Umsatzsteuerrechner](/de/rechner/umsatzsteuerrechner)
+- **Barwert & Kapital:** [Barwertrechner](/de/rechner/barwertrechner), [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner), [Zinseszinsrechner](/de/rechner/zinseszinsrechner), [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner), [Inflationsrechner](/de/rechner/inflationsrechner), [Nettovermögen-Rechner](/de/rechner/nettovermoegen-rechner)
+- **Fuhrpark, Leasing & Immobilien:** [Leasingrechner](/de/rechner/leasingrechner), [Autokreditrechner](/de/rechner/autokreditrechner), [Gebrauchtwagen-Kreditrechner](/de/rechner/gebrauchtwagen-kreditrechner), [Immobilienrechner](/de/rechner/immobilienrechner), [Mietobjekt-Rechner](/de/rechner/mietobjekt-rechner), [Mietrendite-Rechner](/de/rechner/mietrendite-rechner), [Tilgungsrechner](/de/rechner/tilgungsrechner), [Kreditrechner](/de/rechner/kreditrechner)
+
+---
+
+## Häufig Gestellte Fragen (FAQ)
+
+### Wie lautet die exakte AfA-Formel für lineare, 30% degressive AfA und Steuer-Barwert?
+Die lineare AfA teilt die Netto-Anschaffungskosten durch die Nutzungsdauer. Die degressive AfA 2026 (`§ 7 Abs. 2 EStG`) multipliziert den Restbuchwert mit dem Satz `min(30%, 3 × linear)` und wechselt automatisch auf lineare AfA, sobald der Restbuchwert geteilt durch die Restlaufzeit höher ist. Der Steuer-Barwert zinst jede jährliche Steuerersparnis (`AfA × Steuersatz`) mit dem Kalkulationszins ab.
+
+### Wie funktioniert der 2026 Investitionsbooster (30% degressive AfA nach § 7 Abs. 2 EStG)?
+Für bewegliche Wirtschaftsgüter, die zwischen dem **1. Juli 2025 und dem 31. Dezember 2027** angeschafft werden, erlaubt das EStG eine degressive AfA von bis zu **`30%`** (maximal das Dreifache der linearen AfA). Bei einer `50.000-€`-Maschine (`8` Jahre) steigt die Jahr-1-AfA von `6.250 €` linear auf **`15.000 €`** degressiv.
+
+### Wie hoch ist die Sonder-AfA für betriebliche Elektroautos (E-Auto-AfA) im Jahr 2026?
+Für rein elektrische betriebliche Fahrzeuge, die zwischen Juli 2025 und Dezember 2027 angeschafft werden, gilt eine Turbo-Abschreibung von **`75%`** bereits im Anschaffungsjahr, gefolgt von `10%` (Jahr 2), `5%` (Jahr 3), `5%` (Jahr 4), `3%` (Jahr 5) und `2%` (Jahr 6) — bei `50.000 €` netto sind das **`37.500 €`** AfA im ersten Jahr.
+
+### Wo liegt die GWG-Grenze für Sofortabschreibungen im Jahr 2026?
+Geringwertige Wirtschaftsgüter (`§ 6 Abs. 2 EStG`) bis maximal **`800 €` netto** (auch für Kleinunternehmer maßgeblich netto!) dürfen im Anschaffungsjahr zu `100%` sofort abgeschrieben werden. Alternativ steht zwischen `250,01 €` und `1.000 €` netto der 5-jährige Sammelposten (`§ 6 Abs. 2a EStG`) zur Wahl.
+
+### Wann lohnt sich der Wechsel von der degressiven zur linearen AfA (§ 7 Abs. 3 EStG)?
+Der Wechsel ist steuerlich immer in jenem Jahr optimal, in dem die lineare Rest-AfA (`Restbuchwert / Restlaufzeit`) den degressiven Betrag erstmals übersteigt. Bei `30%` degressiver AfA über `8` Jahre erfolgt der optimale Wechsel exakt in **Jahr `6`** (`2.801,17 €` pro Jahr in den Jahren 6 bis 8 bis auf `0,00 €`).
+
+### Wie wird die monatsgenaue AfA (pro rata temporis) bei unterjährigem Kauf berechnet?
+Nach `§ 7 Abs. 1 S. 4 EStG` wird im Anschaffungsjahr jeder angefangene Monat gezählt: Kauf im Juli ergibt `6/12` der Jahres-AfA im ersten Jahr, und die verbleibenden `6/12` folgen im Anschlussjahr `N+1` — es geht kein Cent Abschreibung verloren.
+
+### Kann die 30% degressive AfA mit der 40% Sonder-AfA (§ 7g EStG) kombiniert werden?
+Ja. Unternehmen mit Vorjahresgewinn bis `200.000 €` können den Investitionsbooster (`30%` degressiv) mit der erhöhten **`40%` Sonderabschreibung (`§ 7g Abs. 5 EStG`)** kombinieren — bei `50.000 €` Investition ergibt allein die `40%` Sonder-AfA `20.000 €` zusätzlichen Spielraum.
+
+### Wie hoch ist der echte Barwertvorteil der 30% degressiven AfA gegenüber linear?
+Bei `50.000 €` Investition (`8` Jahre, `30%` Steuersatz, `6%` Kalkulationszins) steigt der abgezinste Barwert der Steuerersparnis von `11.643 €` (linear) auf **`12.609 €`** (`30%` degressiv) — ein echter Liquiditäts-Barwertgewinn von **`+966 €`** ohne höhere Gesamtkosten.
