@@ -253,7 +253,7 @@ const registry: Record<string, ComponentType<CalcComponentProps>> = {
   'psi-to-bar': UnitPairConverter,
 
   // ─── High-RPM Finance, EU Payroll & Fitness Calculators (12) ───
-  'roi-calculator': HighRpmCalculator,
+  'roi-calculator': dynamic(() => import('@/app/components/RoiCalculatorView').then(m => ({ default: m.RoiCalculatorView as ComponentType<CalcComponentProps> }))),
   'cagr-calculator': dynamic(() => import('@/app/components/CagrCalculatorView').then(m => ({ default: m.CagrCalculatorView as ComponentType<CalcComponentProps> }))),
   'net-worth-calculator': dynamic(() => import('@/app/components/NetWorthCalculatorView').then(m => ({ default: m.NetWorthCalculatorView as ComponentType<CalcComponentProps> }))),
   'break-even-calculator': dynamic(() => import('@/app/components/BreakEvenCalculatorView').then(m => ({ default: m.BreakEvenCalculatorView as ComponentType<CalcComponentProps> }))),

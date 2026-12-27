@@ -1,76 +1,119 @@
 ---
-title: "Calculadora de ROI (Retorno de la Inversión) y Rentabilidad Anualizada"
-description: "Calcule el retorno de la inversión (ROI) y la tasa anualizada con nuestra calculadora gratuita. Ejemplos en euros, fórmulas exactas y comparativa sectorial."
+title: "Calculadora de ROI (Retorno de Inversión) — Guía 2026"
+metaTitle: "Calculadora ROI 2026: Rentabilidad Neta y ROAS"
+description: "Calcula tu ROI total y anualizado (CAGR) 2026 neto tras comisiones, IRPF e inflación, ROAS vs. beneficio real, comparador de 3 proyectos, cascada de valor y CSV."
+metaDescription: "Calcula tu ROI total y anualizado (CAGR) 2026 neto tras comisiones, IRPF e inflación, ROAS vs. beneficio real, comparador de 3 proyectos, cascada de valor y CSV."
+metaKeywords: "calculadora roi 2026, retorno de inversion, roi anualizado cagr, roas vs roi marketing, rentabilidad neta tras impuestos"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "¿Cuál es la diferencia entre el ROI simple y la rentabilidad anualizada (CAGR)?"
-    answer: "El ROI simple mide el beneficio porcentual acumulado entre el capital inicial y el valor final sin considerar el tiempo transcurrido. La rentabilidad anualizada o CAGR distribuye ese crecimiento de forma compuesta año tras año, lo que permite comparar con rigor inversiones de distinta duración."
-  - question: "¿Qué costes deben incluirse en la inversión inicial al calcular el ROI?"
-    answer: "Para obtener un ROI realista deben sumarse todos los desembolsos vinculados a la operación: precio de adquisición, comisiones de intermediación, impuestos indirectos no deducibles, gastos notariales, costes de adecuación y honorarios de gestión o campaña."
-  - question: "¿Un ROI positivo garantiza que la inversión haya sido rentable?"
-    answer: "No necesariamente. Si la rentabilidad obtenida queda por debajo de la inflación acumulada o del coste de oportunidad frente a activos sin riesgo, como las Letras del Tesoro o bonos soberanos, el inversor habrá perdido poder adquisitivo en términos reales."
-  - question: "¿Cómo se interpreta un ROI negativo?"
-    answer: "Un ROI negativo indica que el valor final de la inversión, incluidos los flujos netos generados, es inferior al capital total desembolsado. Cuanto más cercano sea a -100 %, mayor habrá sido la pérdida proporcional de capital."
-  - question: "¿Sirve la fórmula del ROI para campañas publicitarias o proyectos empresariales?"
-    answer: "Sí. En el ámbito corporativo y comercial, el ROI evalúa si el margen neto atribuible a una campaña, maquinaria o software supera su coste total de implantación. No obstante, en campañas comerciales debe emplearse el beneficio bruto atribuible y no únicamente la facturación bruta."
+  - question: "¿Cuál es la fórmula exacta del ROI neto incluyendo comisiones, dividendos y tasa anualizada?"
+    answer: "El ROI neto antes de impuestos divide (Valor Final + Dividendos/Flujos - Inversión Inicial - Gastos) entre (Inversión Inicial + Gastos). Para comparar horizontes distintos, el ROI Anualizado (CAGR) aplica (Retorno Total / Capital Total Invertido)^(1 / Años) - 1. En nuestro perfil España 2026 (50.000 € + 1.500 € gastos -> 78.500 € + 3.500 € flujos en 4 años), el ROI es +59,22% y el anualizado 12,33%."
+  - question: "¿Por qué un ROAS de 4,0x en campañas publicitarias puede generar solo un 48,65% de ROI real?"
+    answer: "El ROAS (Ingresos / Gasto en Anuncios) ignora el coste del producto (COGS) y los honorarios de agencia o herramientas. Convertir 25.000 € de anuncios en 100.000 € de ventas parece un ROAS de 4,00x (+300% ROI bruto), pero con un 55% de margen bruto (55.000 €) menos 25.000 € de anuncios y 12.000 € de agencia, el beneficio neto real es 18.000 €: un 48,65% de ROI real con un ROAS de equilibrio completo de 2,69x."
+  - question: "¿Cómo afectan el IRPF de la Base del Ahorro (21%) y la inflación al ROI real en España 2026?"
+    answer: "Sobre 30.500 € de beneficio pre-impuestos en 4 años, el tipo efectivo del 21% de la Base del Ahorro retiene 6.405 €, reduciendo el ROI del 59,22% al 46,79% (10,07% anual). Restar un 2,0% anual de inflación erosiona otros 5.757 €, dejando 69.838 € en poder adquisitivo actual: un ROI Real Neto del 35,61% (7,91% anual)."
+  - question: "¿Por qué la Opción C (+52,0% ROI total) supera a la Opción B (+65,3% ROI total)?"
+    answer: "El ROI acumulado ignora el factor tiempo. La Opción B logra +65,3% en 5 años (10,58% anual, payback 7,65 años), mientras que la Opción C obtiene +52,0% en solo 2,5 años: una rentabilidad anualizada del 18,23% y payback de 4,81 años, liberando capital el doble de rápido."
+  - question: "¿Qué es el Alfa frente al activo sin riesgo y por qué medirlo?"
+    answer: "Todo proyecto asume un coste de oportunidad frente a Letras del Tesoro o depósitos (3,0% base = 6.464 € sin riesgo en 4 años). Restarlo de tus 30.500 € revela +24.036 € de exceso de rentabilidad real (+9,33% de alfa anual)."
+  - question: "¿Cómo calculo el ROI entre dos fechas exactas del calendario?"
+    answer: "Activa el modo de fechas exactas para dividir los días transcurridos entre 365,25. Del 01/03/2022 al 01/09/2026 transcurren exactamente 4,504 años, logrando precisión financiera en operaciones bursátiles o inmobiliarias."
+  - question: "¿En qué se diferencian ROI, MOIC, CAGR y TIR?"
+    answer: "El ROI muestra el beneficio neto porcentual (+59,22%); el MOIC expresa el múltiplo de capital recuperado (1,59x); la CAGR anualiza la tasa compuesta (12,33% anual); y la TIR contempla flujos irregulares intermedios."
+  - question: "¿Cómo refleja la calculadora una pérdida total (-100%)?"
+    answer: "Si el valor final y los flujos adicionales caen a 0 €, tanto el ROI total como el ROI anualizado muestran exactamente -100,00% sin distorsiones."
 ---
 
-El **Retorno de la Inversión (ROI)** mide el rendimiento porcentual neto generado por un capital en relación con su coste total de adquisición. Cuando una operación se extiende durante varios ejercicios, el análisis debe completarse con la **rentabilidad anualizada (CAGR)** para evitar distorsiones derivadas del horizonte temporal y comparar alternativas financieras en igualdad de condiciones.
+## Cómo funciona la Calculadora de ROI 2026
 
-Esta calculadora determina de forma simultánea el ROI acumulado y su equivalente anual compuesto a partir del valor inicial, el valor final y el número de años. De este modo, resulta igual de útil para evaluar carteras bursátiles, adquisiciones inmobiliarias, proyectos empresariales o presupuestos de captación comercial en euros o dólares estadounidenses.
+El **Retorno de Inversión (ROI)** mide cuánto beneficio neto genera cada euro invertido en bolsa, inmuebles, campañas publicitarias o proyectos empresariales. Sin embargo, las calculadoras básicas omiten factores decisivos como **comisiones**, **plazo de tenencia**, **IRPF de la Base del Ahorro**, **inflación**, **margen bruto de producto** y **coste de oportunidad sin riesgo**.
 
-## Fórmula matemática, variables y metodología de cálculo
+Esta **Calculadora de ROI 2026** ofrece cuatro módulos avanzados: **ROI de Inversión** (Bruto, Neto de gastos, Tras impuestos y Real + Alfa sin riesgo), **ROAS vs. ROI Neto de Marketing**, **Comparador de 3 Proyectos** por ROI anualizado y payback, **Gráfico de Cascada de Capital SVG** y **exportación CSV**.
 
-El cálculo estándar del retorno acumulado compara la ganancia neta frente al desembolso inicial mediante una expresión directa:
+### Fórmulas Exactas de ROI Neto, ROI Anualizado (CAGR) y ROI de Marketing
 
-`ROI = [(Valor Final − Inversión Inicial) ÷ Inversión Inicial] × 100`
+Para capital inicial `I_0`, gastos `F`, valor final `V_n`, flujos recibidos `CF`, horizonte `n` años, gasto en anuncios `A`, ingresos atribuidos `R`, margen bruto `m` y gastos de agencia `O`:
 
-En esta ecuación, la `Inversión Inicial` representa la suma íntegra de capital comprometido, incluyendo comisiones de compra, impuestos de transmisión y costes de puesta en marcha. El `Valor Final` recoge el importe recuperado al liquidar la posición más cualquier flujo neto percibido durante la tenencia, como dividendos o rentas de alquiler netas de gastos.
+$$\text{ROI}_{\text{net}} = \frac{(V_n + CF) - (I_0 + F)}{I_0 + F}, \qquad \text{ROI}_{\text{ann}} = \left(\frac{V_n + CF}{I_0 + F}\right)^{\!\frac{1}{n}} - 1, \qquad \text{ROI}_{\text{mkt}} = \frac{mR - (A + O)}{A + O}$$
 
-Cuando el periodo supera los doce meses, la métrica anterior resulta insuficiente porque un 40 % logrado en dos años equivale a una eficiencia muy superior a un 40 % obtenido en ocho años. Para homogeneizar plazos se aplica la tasa de crecimiento anual compuesta:
+Complementa el análisis con nuestra [Calculadora de CAGR](/es/calculadoras/calculadora-de-cagr), [Calculadora TIR](/es/calculadoras/calculadora-tir) y [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto).
 
-`CAGR = (Valor Final ÷ Inversión Inicial)^(1 ÷ n) − 1`
+---
 
-Aquí `n` corresponde al número exacto de años transcurridos entre la aportación inicial y la valoración final. En el entorno normativo europeo (como exige la directiva MiFID II sobre información financiera clara y no engañosa) y en las prácticas de información corporativa en España y Latinoamérica, los rendimientos superiores a un año se expresan preferentemente en términos anualizados y netos de comisiones recurrentes.
+## Caso Práctico España 2026 (`50.000 €` + `1.500 €` Gastos → `82.000 €` en 4 Años)
 
-## Ejemplo práctico paso a paso en euros
+En nuestro **perfil base España 2026** (`50.000 €` iniciales + `1.500 €` gastos = `51.500 €` totales, `78.500 €` valor final + `3.500 €` dividendos = `82.000 €` recuperados en `4` años, `21%` IRPF Base del Ahorro, `2,0%` inflación y `3,0%` referencia sin riesgo):
 
-Suponga que un inversor en España evalúa dos alternativas independientes con horizonte plurianual: una inversión inmobiliaria o patrimonial (Proyecto A) y una modernización operativa en su empresa (Proyecto B).
+| Etapa de Rentabilidad | Importe | ROI Acumulado | ROI Anualizado | Detalle / Impacto |
+| :--- | :---: | :---: | :---: | :--- |
+| **Capital Total Invertido** | `51.500 €` | — | — | `50.000 €` principal + `1.500 €` comisiones |
+| **Retorno Neto Pre-Impuestos** | **`82.000 €`** (`+30.500 €`) | **`+59,22%`** | **`12,33%`** | `1,59×` MOIC · `6,75 años` payback |
+| **Tras Impuestos (`21%` IRPF)** | **`75.595 €`** (`+24.095 €`) | **`+46,79%`** | **`10,07%`** | `−6.405 €` tributación plusvalía |
+| **Real Tras Impuestos (Hoy)** | **`69.838 €`** (`+18.338 €`) | **`+35,61%`** | **`7,91%`** | `−5.757 €` erosión inflacionaria (`2,0%/año`) |
+| **Exceso Alfa vs. `3,0%` Base** | **`+24.036 €`** | — | **`+9,33%`** | Ganancia sin riesgo: `6.464 €` |
 
-Para el **Proyecto A**, el desembolso inicial asciende a `50.000 €` (incluidos gastos de formalización y comisiones). Transcurridos `n = 4` años, el valor neto total recuperado alcanza `73.205 €`:
+---
 
-1. **Cálculo del beneficio neto absoluto:** `73.205 € − 50.000 € = 23.205 €`.
-2. **Cálculo del ROI acumulado:** `(23.205 ÷ 50.000) × 100 = 0,4641 × 100 = 46,41 %`.
-3. **Cálculo de la rentabilidad anualizada (CAGR):** `(73.205 ÷ 50.000)^(1 ÷ 4) − 1 = (1,4641)^0,25 − 1 = 1,10 − 1 = 0,10` (`10,00 %` anual).
+## ROAS de Marketing vs. ROI Neto Real (La Trampa del ROAS `4,0×`)
 
-Por su parte, el **Proyecto B** requiere una inversión inicial de `20.000 €` y genera un valor neto final de `26.450 €` al cabo de `n = 2` años:
+En nuestra campaña de ejemplo (`25.000 €` en anuncios, `100.000 €` en ventas, `55%` margen bruto y `12.000 €` en agencia/software):
 
-1. **Beneficio neto absoluto:** `26.450 € − 20.000 € = 6.450 €`.
-2. **ROI acumulado:** `(6.450 ÷ 20.000) × 100 = 32,25 %`.
-3. **Rentabilidad anualizada (CAGR):** `(26.450 ÷ 20.000)^(1 ÷ 2) − 1 = (1,3225)^0,5 − 1 = 1,15 − 1 = 0,15` (`15,00 %` anual).
+| Métrica de Campaña | Resultado 2026 | Interpretación Financiera |
+| :--- | :---: | :--- |
+| **ROAS Plataforma (`ROI Bruto`)** | **`4,00×`** (`+300%`) | Oculta el coste del producto y honorarios |
+| **Beneficio Bruto (`55%` Margen)** | **`55.000 €`** | `45.000 €` absorbidos por coste de mercancía |
+| **Coste Total de Marketing** | **`37.000 €`** | `25.000 €` anuncios + `12.000 €` agencia/herramientas |
+| **ROAS Equilibrio Margen / Completo** | **`1,82×`** / **`2,69×`** | Por debajo de `2,69×` ROAS la campaña pierde dinero |
+| **Beneficio Neto y ROI Real** | **`+18.000 €`** (**`+48,65%`**) | Rentabilidad neta real sobre presupuesto total |
 
-Aunque el Proyecto A exhibe un ROI total más elevado (`46,41 %` frente a `32,25 %`), el Proyecto B multiplica el capital a un ritmo anual considerablemente mayor (`15,00 %` frente a `10,00 %`).
+Controla tus márgenes unitarios y punto muerto con nuestra [Calculadora de Margen](/es/calculadoras/calculadora-de-margen), [Calculadora de Punto de Equilibrio](/es/calculadoras/calculadora-de-punto-de-equilibrio) y [Calculadora de Depreciación](/es/calculadoras/calculadora-depreciacion).
 
-## Escenarios comparativos de ROI frente a rentabilidad anualizada
+---
 
-La siguiente tabla ilustra cómo el horizonte temporal y el ámbito de aplicación modifican la lectura entre retorno acumulado y rendimiento anual compuesto en distintos activos:
+## Comparativa de 3 Proyectos (Por Qué Manda el ROI Anualizado)
 
-| Clase de activo o proyecto | Inversión inicial | Valor final | Plazo (`n`) | ROI acumulado | Anualizado |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| Renta fija soberana | 25.000 € | 26.523 € | 2 años | 6,09 % | 3,00 % |
-| Fondos indexados globales | 30.000 € | 48.315 € | 6 años | 61,05 % | 8,26 % |
-| Inmueble en alquiler neto | 120.000 € | 163.259 € | 5 años | 36,05 % | 6,35 % |
-| Campaña comercial B2B | 12.000 € | 16.800 € | 1 año | 40,00 % | 40,00 % |
-| Automatización industrial | 80.000 € | 121.670 € | 3 años | 52,09 % | 15,00 % |
-| Empresa emergente deteriorada | 15.000 € | 9.600 € | 4 años | -36,00 % | -10,57 % |
+| Opción | Coste Total | Retorno Total | Plazo | Beneficio Neto | ROI Total | ROI Anualizado | Payback |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Opción A (Actual)** | `51.500 €` | `82.000 €` | `4,0 años` | `30.500 €` | `+59,2%` | `12,33%` | `6,75 años` |
+| **Opción B (Largo Plazo)** | `75.000 €` | `124.000 €` | `5,0 años` | `49.000 €` | **`+65,3%`** | `10,58%` | `7,65 años` |
+| **Opción C (Rápida — Ganadora)** | `30.000 €` | `45.600 €` | `2,5 años` | `15.600 €` | `+52,0%` | **`18,23%`** | **`4,81 años`** |
 
-Esta comparativa evidencia que utilizar el ROI simple para ordenar proyectos con plazos dispares induce a errores de asignación de capital, ya que premia sistemáticamente las operaciones largas aunque su eficiencia anual sea inferior. Por ello, los comités de inversión exigen cotejar la rentabilidad anualizada con el coste de capital de la empresa antes de aprobar cualquier desembolso relevante.
+Evalúa el valor temporal del dinero y vehículos de ahorro con nuestra [Calculadora de Valor Presente](/es/calculadoras/calculadora-valor-presente), [Calculadora de Valor Futuro](/es/calculadoras/calculadora-valor-futuro), [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones), [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion), [Calculadora de Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes), [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros) y [Calculadora de CD / Depósitos](/es/calculadoras/calculadora-de-cd).
 
-## Claves estratégicas, errores frecuentes y advertencias fiscales
+Para patrimonio inmobiliario y jubilación, integra el ROI con nuestra [Calculadora de Propiedad en Alquiler](/es/calculadoras/calculadora-propiedad-alquiler), [Calculadora de Bienes Raíces](/es/calculadoras/calculadora-bienes-raices), [Calculadora Alquilar vs. Comprar](/es/calculadoras/calculadora-alquilar-vs-comprar), [Calculadora de Asequibilidad de Vivienda](/es/calculadoras/calculadora-asequibilidad-vivienda), [Calculadora de Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto), [Calculadora FIRE de Retiro Anticipado](/es/calculadoras/calculadora-fire-retiro-anticipado), [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion), [Calculadora 401(k)](/es/calculadoras/calculadora-401k) y [Calculadora Roth IRA](/es/calculadoras/calculadora-roth-ira).
 
-Un análisis riguroso exige evitar tres errores habituales en la práctica financiera y empresarial:
+---
 
-- **Confundir ingresos brutos con beneficio neto en campañas comerciales:** Calcular el ROI dividiendo la facturación generada entre el gasto publicitario ignora el coste de mercancía vendida, la logística y las devoluciones. En ventas digitales, ese indicador corresponde al retorno sobre inversión publicitaria bruta, no al ROI financiero real.
-- **Omitir el apalancamiento y el riesgo asumido:** Dos inversiones con idéntico ROI del `12 %` anual presentan perfiles opuestos si una opera sin deuda y la otra utiliza un préstamo hipotecario al `70 %`, pues la segunda amplifica tanto las ganancias como las pérdidas ante caídas de valoración.
-- **Ignorar la inflación y la carga tributaria:** En España, las ganancias patrimoniales y rendimientos del capital mobiliario tributan en la base del ahorro del IRPF (con tipos progresivos entre el `19 %` y el `28 %` o superiores según la normativa vigente del ejercicio), mientras que las sociedades liquidan el Impuesto sobre Sociedades sobre el beneficio contable ajustado. En países de Latinoamérica rigen impuestos cedulares o sobre la renta específicos según jurisdicción.
+## Preguntas Frecuentes
 
-*Aviso informativo: el contenido, las fórmulas y los ejemplos de esta página tienen finalidad exclusivamente educativa e informativa y no constituyen asesoramiento financiero, fiscal ni de inversión personalizado. Antes de comprometer capital, contraste el impacto impositivo y el riesgo de liquidez con un asesor cualificado.*
+### ¿Cuál es la fórmula exacta del ROI neto incluyendo comisiones, dividendos y tasa anualizada?
+
+El ROI neto antes de impuestos divide `(Valor Final + Dividendos/Flujos − Inversión Inicial − Gastos)` entre `(Inversión Inicial + Gastos)`. Para comparar horizontes distintos, el ROI Anualizado (CAGR) aplica `(Retorno Total / Capital Total Invertido)^(1 / Años) − 1`. En nuestro perfil España 2026 (`50.000 €` + `1.500 €` gastos → `78.500 €` + `3.500 €` flujos en `4` años), el ROI es **`+59,22%`** y el anualizado **`12,33%`**.
+
+### ¿Por qué un ROAS de 4,0x en campañas publicitarias puede generar solo un 48,65% de ROI real?
+
+El ROAS (`Ingresos / Gasto en Anuncios`) ignora el coste del producto (COGS) y los honorarios de agencia o herramientas. Convertir `25.000 €` de anuncios en `100.000 €` de ventas parece un ROAS de `4,00×` (`+300%` ROI bruto), pero con un `55%` de margen bruto (`55.000 €`) menos `25.000 €` de anuncios y `12.000 €` de agencia, el beneficio neto real es **`18.000 €`**: un **`48,65%`** de ROI real con un ROAS de equilibrio completo de **`2,69×`**.
+
+### ¿Cómo afectan el IRPF de la Base del Ahorro (21%) y la inflación al ROI real en España 2026?
+
+Sobre `30.500 €` de beneficio pre-impuestos en `4` años, el tipo efectivo del `21%` de la Base del Ahorro retiene `6.405 €`, reduciendo el ROI del `59,22%` al **`46,79%`** (`10,07%` anual). Restar un `2,0%` anual de inflación erosiona otros `5.757 €`, dejando `69.838 €` en poder adquisitivo actual: un **ROI Real Neto del `35,61%`** (`7,91%` anual).
+
+### ¿Por qué la Opción C (+52,0% ROI total) supera a la Opción B (+65,3% ROI total)?
+
+El ROI acumulado ignora el factor tiempo. La Opción B logra `+65,3%` en `5` años (`10,58%` anual, payback `7,65` años), mientras que la Opción C obtiene `+52,0%` en solo `2,5` años: una rentabilidad anualizada del **`18,23%`** y payback de **`4,81` años**, liberando capital el doble de rápido.
+
+### ¿Qué es el Alfa frente al activo sin riesgo y por qué medirlo?
+
+Todo proyecto asume un coste de oportunidad frente a Letras del Tesoro o depósitos (`3,0%` base = `6.464 €` sin riesgo en `4` años). Restarlo de tus `30.500 €` revela **`+24.036 €`** de exceso de rentabilidad real (`+9,33%` de alfa anual).
+
+### ¿Cómo calculo el ROI entre dos fechas exactas del calendario?
+
+Activa el modo de fechas exactas para dividir los días transcurridos entre `365,25`. Del `01/03/2022` al `01/09/2026` transcurren exactamente **`4,504 años`**, logrando precisión financiera en operaciones bursátiles o inmobiliarias.
+
+### ¿En qué se diferencian ROI, MOIC, CAGR y TIR?
+
+El ROI muestra el beneficio neto porcentual (`+59,22%`); el MOIC expresa el múltiplo de capital recuperado (`1,59×`); la CAGR anualiza la tasa compuesta (`12,33%` anual); y la TIR contempla flujos irregulares intermedios.
+
+### ¿Cómo refleja la calculadora una pérdida total (-100%)?
+
+Si el valor final y los flujos adicionales caen a `0 €`, tanto el ROI total como el ROI anualizado muestran exactamente **`−100,00%`** sin distorsiones.

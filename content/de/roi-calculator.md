@@ -1,77 +1,119 @@
 ---
-title: "ROI-Rechner: Kapitalrendite und jährliche Rendite berechnen"
-description: "Berechnen Sie den Return on Investment (ROI) und die annualisierte Rendite präzise für Aktien, Immobilien, Betrieb und Marketing mit DACH-Praxisbeispielen."
+title: "ROI-Rechner (Return on Investment) — 2026 Leitfaden"
+metaTitle: "ROI-Rechner 2026: Rendite p. a., Steuer & ROAS"
+description: "Berechnen Sie 2026 Gesamt- und Jahres-ROI (p. a.) nach Kosten, 26,38% Abgeltungsteuer & Inflation, ROAS vs. Nettogewinn, 3-Projekte-Vergleich, Wasserfall & CSV."
+metaDescription: "Berechnen Sie 2026 Gesamt- und Jahres-ROI (p. a.) nach Kosten, 26,38% Abgeltungsteuer & Inflation, ROAS vs. Nettogewinn, 3-Projekte-Vergleich, Wasserfall & CSV."
+metaKeywords: "roi rechner 2026, return on investment berechnen, jahresrendite p a, roas vs roi marketing, nachsteuer rendite abgeltungsteuer"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Worin liegt der Unterschied zwischen dem einfachen ROI und der annualisierten Rendite?"
-    answer: "Der einfache ROI misst die gesamte prozentuale Wertentwicklung über die komplette Haltedauer, unabhängig davon, ob das Kapital zwei oder zehn Jahre gebunden war. Die annualisierte Rendite (CAGR) rechnet diesen Gesamtertrag auf ein einheitliches Jahresniveau herunter, sodass Anlagen mit unterschiedlichen Laufzeiten direkt vergleichbar werden."
-  - question: "Wie berechne ich die Netto-Mietrendite bei einer Immobilieninvestition realistisch?"
-    answer: "Für eine belastbare Netto-Mietrendite addieren Sie zum Kaufpreis sämtliche Erwerbsnebenkosten wie Grunderwerbsteuer, Notar- und Maklergebühren. Von den jährlichen Kaltmieteinnahmen ziehen Sie anschließend alle nicht umlagefähigen Bewirtschaftungs- und Instandhaltungskosten ab, bevor Sie den Reinertrag ins Verhältnis zur Gesamtinvestition setzen."
-  - question: "Wann sollte der Return on Investment durch weitere Kennzahlen ergänzt werden?"
-    answer: "Immer dann, wenn Zahlungsströme zu unterschiedlichen Zeitpunkten anfallen, ein hoher Fremdkapitalhebel im Spiel ist oder erhebliche Risiken bestehen. In solchen Fällen liefern der interne Zinsfuß (IRR), der Kapitalwert oder die risikoadjustierte Sharpe Ratio präzisere Entscheidungsgrundlagen als der statische ROI allein."
-  - question: "Wie wirken sich Steuern und Umschuldungen auf den tatsächlichen ROI aus?"
-    answer: "Steuern schmälern die Nettorendite spürbar: In Deutschland unterliegen Kapitalerträge grundsätzlich der Abgeltungsteuer zuzüglich Solidaritätszuschlag, während in Österreich die Kapitalertragsteuer greift. Eine gezielte Umschuldung hochverzinster Darlehen auf günstigere Konditionen senkt wiederum die Finanzierungskosten und steigert so den Eigenkapital-ROI."
-  - question: "Welcher ROI gilt bei Unternehmens- oder Marketinginvestitionen als solide?"
-    answer: "Bei betrieblichen Sachinvestitionen erwarten mittelständische Unternehmen im DACH-Raum meist eine Kapitalrendite deutlich oberhalb ihrer Kapitalkosten, häufig zwischen 10 % und 20 % pro Jahr. Im Performance-Marketing hängt die Zielgröße stark von der Deckungsbeitragsmarge ab, wobei ein Netto-ROI oberhalb von 100 % auf Kampagnenebene häufig als Wachstumsziel dient."
+  - question: "Wie lautet die exakte ROI-Formel inkl. Gebühren, Dividenden und Jahresrendite p. a.?"
+    answer: "Der Vorsteuer-Netto-ROI teilt (Endwert + Dividenden/Zuflüsse - Anfangsinvestition - Gebühren) durch (Anfangsinvestition + Gebühren). Für unterschiedliche Laufzeiten berechnet der Jahres-ROI (CAGR) (Gesamtrückfluss / Gesamtkapitaleinsatz)^(1 / Jahre) - 1. Im Deutschland-Profil 2026 (50.000 € + 1.500 € Kosten -> 78.500 € + 3.500 € Zuflüsse in 4 Jahren) beträgt der Vorsteuer-ROI +59,22% und der ROI p. a. 12,33%."
+  - question: "Warum liefert ein Marketing-ROAS von 4,0x oft nur 48,65% echten Netto-ROI?"
+    answer: "Der Werbe-ROAS (Umsatz / Ad Spend) blendet Wareneinsatz (COGS) sowie Agentur- und Toolkosten aus. 25.000 € Werbebudget für 100.000 € Umsatz wirken wie 4,00x ROAS (+300% naiver ROI), aber bei 55% Bruttomarge (55.000 € Rohertrag) abzüglich 25.000 € Ads und 12.000 € Agentur bleiben exakt 18.000 € Nettogewinn — 48,65% echter Marketing-ROI bei einem Vollkosten-Break-Even-ROAS von 2,69x."
+  - question: "Wie stark schmälern 26,375% Abgeltungsteuer (inkl. Soli) und Inflation den realen ROI 2026?"
+    answer: "Auf 30.500 € Vorsteuergewinn über 4 Jahre entfallen 8.044 € Abgeltungsteuer plus Solidaritätszuschlag (ohne Kirchensteuer), was den ROI von 59,22% auf 43,60% (9,47% p. a.) senkt. Bei 2,0% Inflation schmelzen weitere 5.632 € Kaufkraft ab — es bleiben 68.324 € realer Endwert bzw. 32,67% realer Nachsteuer-ROI (7,32% p. a.). Bei Aktien-ETFs (30% Teilfreistellung = 18,46%) liegt der Netto-ROI deutlich höher."
+  - question: "Warum schlägt Option C (+52,0% Gesamt-ROI) die Option B (+65,3% Gesamt-ROI)?"
+    answer: "Der Gesamt-ROI ignoriert die Kapitalbindungsdauer. Option B erzielt +65,3% in 5 Jahren (10,58% p. a., 7,65 Jahre Amortisation), während Option C +52,0% in nur 2,5 Jahren schafft — 18,23% Jahresrendite p. a. und 4,81 Jahre Amortisationszeit."
+  - question: "Was misst das Alpha gegenüber risikofreiem Tagesgeld?"
+    answer: "Jede risikobehaftete Anlage trägt Opportunitätskosten gegenüber sicheren Zinsen (3,0% Basis = 6.464 € risikofreier Gewinn in 4 Jahren). Zieht man dies von 30.500 € Gewinn ab, bleibt ein echtes Überschuss-Alpha von +24.036 € (+9,33% p. a.)."
+  - question: "Wie berechne ich den ROI zwischen zwei exakten Kalenderdaten?"
+    answer: "Aktivieren Sie exakte Daten: Der Rechner teilt die verstrichenen Kalendertage durch 365,25. Vom 01.03.2022 bis 01.09.2026 sind es exakt 4,504 Jahre — ideal für Aktienverkäufe, Immobilien-Flips oder Unternehmensprojekte."
+  - question: "Worin unterscheiden sich ROI, MOIC, CAGR und interner Zinsfuß (IRR)?"
+    answer: "Der ROI nennt den prozentualen Nettogewinn (+59,22%), der MOIC den Kapitalfaktor (1,59x), der CAGR die geglättete Jahresrendite (12,33% p. a.) und der IRR berücksichtigt unregelmäßige Zwischenzahlungen."
+  - question: "Welchen ROI zeigt der Rechner bei einem Totalverlust (-100%)?"
+    answer: "Fallen Endwert und Zuflüsse auf 0 €, weisen sowohl Gesamt-ROI als auch ROI p. a. mathematisch exakt -100,00% aus."
 ---
 
-Der **Return on Investment (ROI)** – im Deutschen meist als **Kapitalrendite** oder **Anlagenrendite** bezeichnet – zeigt auf einen Blick, wie viel Prozent Gewinn oder Verlust eine Investition im Verhältnis zum eingesetzten Kapital erzielt hat. Ob Aktiendepot, vermietete Eigentumswohnung, neue Produktionsanlage oder digitale Werbekampagne: Ein positiver ROI signalisiert, dass die Erträge die ursprünglichen Anschaffungskosten übersteigen.
+## So funktioniert der ROI-Rechner 2026
 
-Da der klassische ROI jedoch keinen Zeitfaktor berücksichtigt, täuscht ein hoher Gesamtwert bei langen Laufzeiten schnell über eine schwache Jahresperformance hinweg. Deshalb kombiniert dieser Rechner den **gesamten ROI** unmittelbar mit der **annualisierten Rendite (CAGR)**, sodass Sie Investitionen über verschiedene Zeiträume, Anlageklassen und Risikoprofile hinweg sauber vergleichen können.
+Der **Return on Investment (ROI)** zeigt, wie viel Nettogewinn eine Geldanlage, Werbekampagne oder Unternehmensinvestition pro eingesetztem Euro erwirtschaftet. Einfache 2-Feld-Rechner liefern jedoch verzerrte Werte, weil sie **Nebenkosten**, **Haltedauer**, **26,375% Abgeltungsteuer inkl. Soli**, **Inflation**, **Wareneinsatz (COGS)** und **Tagesgeld-Opportunitätskosten** ausblenden.
 
-## Mathematische Formel, Variablen und Methodik
+Dieser **ROI-Rechner 2026** vereint vier Analyse-Module: **Kapital- & Projekt-ROI** (Brutto, Nach Gebühren, Nach Steuer & Real + Alpha), **Marketing-ROAS vs. echter Netto-ROI**, **3-Projekte-Vergleich** nach Jahresrendite p. a. und Amortisationsdauer, **Kapital-Wasserfall-Grafik (SVG)** und **CSV-Export**.
 
-Die klassische ROI-Formel setzt den erzielten Nettoertrag ins Verhältnis zum ursprünglich eingesetzten Gesamtkapital:
+### Exakte Formeln für Netto-ROI, Jahres-ROI (CAGR) und Marketing-ROI
 
-`ROI (%) = [(Endwert − Anfangsinvestition) ÷ Anfangsinvestition] × 100`
+Für Anfangsinvestition `I_0`, Nebenkosten `F`, Endwert `V_n`, Dividenden/Zuflüsse `CF`, Laufzeit `n` Jahre, Werbebudget `A`, Umsatz `R`, Bruttomarge `m` und Agenturkosten `O`:
 
-Dabei stehen die Variablen für folgende Größen:
+$$\text{ROI}_{\text{net}} = \frac{(V_n + CF) - (I_0 + F)}{I_0 + F}, \qquad \text{ROI}_{\text{ann}} = \left(\frac{V_n + CF}{I_0 + F}\right)^{\!\frac{1}{n}} - 1, \qquad \text{ROI}_{\text{mkt}} = \frac{mR - (A + O)}{A + O}$$
 
-- **Anfangsinvestition:** Die gesamte ursprüngliche Kapitalbindung in Euro, einschließlich sämtlicher Anschaffungsnebenkosten wie Ordergebühren, Maklerprovision, Notarkosten oder Grunderwerbsteuer.
-- **Endwert:** Der aktuelle Marktwert oder Verkaufserlös zuzüglich aller zwischenzeitlich zugeflossenen Nettoerträge (etwa Dividenden nach Quellensteuer, Ausschüttungen oder bereinigte Mieteinnahmen) und abzüglich laufender Haltekosten.
-- **Haltedauer (`n`):** Der Zeitraum zwischen Kapitaleinsatz und Bewertung in Jahren.
+Vertiefen Sie Mehrjahresrenditen und Zahlungsreihen direkt mit unserem [CAGR-Rechner](/de/rechner/cagr-rechner), dem [IRR-Rechner](/de/rechner/irr-rechner) und dem [Zinseszinsrechner](/de/rechner/zinseszinsrechner).
 
-Um Projekte oder Geldanlagen mit unterschiedlicher Kapitalbindungsdauer objektiv gegenüberzustellen, wird die **annualisierte Rendite** berechnet:
+---
 
-`Annualisierte Rendite = (Endwert ÷ Anfangsinvestition)^(1 ÷ n) − 1`
+## Rechenbeispiel Deutschland 2026 (`50.000 €` + `1.500 €` Kosten → `82.000 €` in 4 Jahren)
 
-Im DACH-Unternehmenscontrolling wird der ROI häufig auch aus dem Verhältnis von Umsatzrendite und Kapitalumschlag abgeleitet (DuPont-Schema). Für private wie gewerbliche Investitionsentscheidungen gilt jedoch stets das Bruttoprinzip gegenüber dem Nettoprinzip abzugrenzen: Während Finanzportale oft mit Bruttorenditen vor Steuern und Kosten werben, entscheidet über den realen Vermögenszuwachs ausschließlich die **Nettorendite nach Transaktions-, Verwaltungs- und Finanzierungskosten**.
+Im **Deutschland-Profil 2026** (`50.000 €` Einsatz + `1.500 €` Kauf-/Verwaltungskosten = `51.500 €`, `78.500 €` Endwert + `3.500 €` Dividenden = `82.000 €` Rückfluss nach `4` Jahren, `26,375%` Abgeltungsteuer inkl. Soli, `2,0%` Inflation und `3,0%` risikofreier Vergleichszins):
 
-## Schritt-für-Schritt-Praxisbeispiel: Immobilien- vs. Kapitalmarktanlage
+| Rendite-Stufe | Betrag | Gesamt-ROI | ROI p. a. | Abzug / Vergleichswert |
+| :--- | :---: | :---: | :---: | :--- |
+| **Gesamtkapitaleinsatz** | `51.500 €` | — | — | `50.000 €` Anlage + `1.500 €` Gebühren |
+| **Vorsteuer-Rückfluss** | **`82.000 €`** (`+30.500 €`) | **`+59,22%`** | **`12,33%`** | `1,59×` MOIC · `6,75 J.` Amortisation |
+| **Nach Steuer (`26,38%` AbgSt)** | **`73.956 €`** (`+22.456 €`) | **`+43,60%`** | **`9,47%`** | `−8.044 €` Kapitalertragsteuer + Soli |
+| **Real nach Steuer (Heute)** | **`68.324 €`** (`+16.824 €`) | **`+32,67%`** | **`7,32%`** | `−5.632 €` Kaufkraftverlust (`2,0%/J.`) |
+| **Alpha vs. `3,0%` Tagesgeld** | **`+24.036 €`** | — | **`+9,33%`** | Risikofreier Vergleichsgewinn: `6.464 €` |
 
-Angenommen, Sie erwerben als Kapitalanleger in Deutschland eine vermietete Eigentumswohnung. Der reine Kaufpreis beträgt `225.000,00 €`. Hinzu kommen Kaufnebenkosten (Grunderwerbsteuer, Notar, Grundbuchamt und Makler) in Höhe von `25.000,00 €`, sodass sich Ihre **Anfangsinvestition** auf exakt `250.000,00 €` beläuft.
+---
 
-Nach einer Haltedauer von `n = 5` Jahren verkaufen Sie das Objekt. Der Netto-Verkaufserlös nach Abzug der Verkaufsnebenkosten beträgt `285.000,00 €`. Über die fünf Jahre haben Sie zudem kumulierte Nettomieteinnahmen (Kaltmiete abzüglich nicht umlagefähiger Hausgeldanteile und Instandhaltungsrücklage) von `38.000,00 €` vereinnahmt.
+## Marketing-ROAS vs. echter Netto-ROI (Die `4,0×`-ROAS-Falle)
 
-1. **Endwert bestimmen:** `285.000,00 € + 38.000,00 € = 323.000,00 €`
-2. **Absoluten Nettogewinn ermitteln:** `323.000,00 € − 250.000,00 € = 73.000,00 €`
-3. **Gesamt-ROI berechnen:** `(73.000,00 € ÷ 250.000,00 €) × 100 = 29,20 %`
-4. **Annualisierte Rendite (CAGR) berechnen:** `(323.000,00 € ÷ 250.000,00 €)^(1 ÷ 5) − 1 = 1,292^0,2 − 1 ≈ 0,05257`, also **5,26 % p. a.**
+In unserer Beispielkampagne (`25.000 €` Ad Spend, `100.000 €` Umsatz, `55%` Bruttomarge, `12.000 €` Agentur- & Softwarekosten):
 
-Zum Vergleich: Hätten Sie dieselben `250.000,00 €` über denselben Zeitraum von 5 Jahren in ein breit gestreutes Aktien-ETF-Portfolio mit einer jährlichen Nettorendite von `7,00 %` investiert, läge der Endwert bei `250.000,00 € × 1,07^5 = 350.637,93 €` – entsprechend einem Gesamt-ROI von `40,26 %`. Erst durch die Umrechnung auf die Jahresrate wird transparent, dass ein Gesamt-ROI von `29,20 %` über fünf Jahre eine solide, aber keineswegs außergewöhnliche Verzinsung darstellt.
+| Kampagnen-Kennzahl | Ergebnis 2026 | Betriebswirtschaftliche Bewertung |
+| :--- | :---: | :--- |
+| **Plattform-ROAS (`Naiver ROI`)** | **`4,00×`** (`+300%`) | Ignoriert Wareneinsatz und Agentur-Fixkosten |
+| **Rohertrag (`55%` Marge)** | **`55.000 €`** | `45.000 €` fließen in Wareneinsatz & Versand |
+| **Marketing-Gesamtkosten** | **`37.000 €`** | `25.000 €` Media + `12.000 €` Agentur/Tools |
+| **Break-Even- / Vollkosten-ROAS** | **`1,82×`** / **`2,69×`** | Unter `2,69×` ROAS verbrennt die Kampagne Geld |
+| **Echter Nettogewinn & ROI** | **`+18.000 €`** (**`+48,65%`**) | Tatsächliche Kapitalrendite auf Gesamtbudget |
 
-## Branchen-Benchmarks: Typische ROI-Korridore im DACH-Kontext
+Prüfen Sie Produktmargen, Gewinnschwelle und Abschreibungen ergänzend mit unserem [Margenrechner](/de/rechner/margenrechner), dem [Break-Even-Rechner](/de/rechner/break-even-rechner) und dem [Abschreibungsrechner](/de/rechner/abschreibungsrechner).
 
-Die folgende Übersicht zeigt realitätsnahe Orientierungswerte für unterschiedliche Anlageformen und betriebliche Einsatzfelder. Alle Werte verstehen sich als langfristige Erfahrungskorridore vor individuellen Steuern.
+---
 
-| Anlageklasse / Einsatzbereich | Typischer ROI (Gesamt bei 5 J.) | Annualisierte Rendite (p. a.) | Liquidität & Kapitalbindung | Wesentliche Kostentreiber & Risiken |
-| --- | --- | --- | --- | --- |
-| Tages- und Festgeld (Euro-Raum) | 10,4 % – 18,8 % | 2,0 % – 3,5 % | Sehr hoch / kurzfristig | Inflationsrisiko, sinkende Zinsen bei Wiederanlage |
-| Wohnimmobilie (Netto-Mietrendite + Wert) | 21,7 % – 37,0 % | 4,0 % – 6,5 % | Gering / langfristig | Kaufnebenkosten, Instandhaltung, Mietausfall, Zinsänderung |
-| Weltweites Aktien-ETF-Portfolio | 33,8 % – 53,9 % | 6,0 % – 9,0 % | Hoch (börsentäglich) | Kursschwankungen, vorübergehende Buchverluste |
-| Betriebliche Prozess- / Maschineninvestition | 61,1 % – 128,8 % | 10,0 % – 18,0 % | Gering / zweckgebunden | Auslastungsrisiko, Wartung, technischer Wandel |
-| Performance-Marketing (SEA / Social Ads) | 50,0 % – 250,0 % (pro Kampagne) | Nicht sinnvoll annualisierbar | Sehr hoch (kurzzyklisch) | Steigende Klickpreise, Retourenquote, Attributionsfehler |
-| Unternehmensbeteiligung / Wagniskapital | −100 % bis > 300 % | Stark gestreut (Ausfallrisiko) | Sehr gering (7–10 Jahre) | Totalverlustrisiko, Verwässerung, fehlende Handelbarkeit |
+## 3-Projekte-Vergleich (Warum der ROI p. a. entscheidet)
 
-Bei Marketingmaßnahmen ist eine Jahresrechnung meist ungeeignet, weil Budgets wöchentlich oder monatlich neu allokiert werden. Hier zählt der Abgleich mit dem Deckungsbeitrag: Wer lediglich den Brutto-Umsatz durch die Werbeausgaben teilt (ROAS), ignoriert Wareneinsatz, Retouren und Zahlungsgebühren und überschätzt den tatsächlichen ROI systematisch.
+| Projekt-Option | Gesamtkosten | Rückfluss | Laufzeit | Nettogewinn | Gesamt-ROI | ROI p. a. | Amortisation |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Option A (Aktuell)** | `51.500 €` | `82.000 €` | `4,0 J.` | `30.500 €` | `+59,2%` | `12,33%` | `6,75 J.` |
+| **Option B (Langfristig)** | `75.000 €` | `124.000 €` | `5,0 J.` | `49.000 €` | **`+65,3%`** | `10,58%` | `7,65 J.` |
+| **Option C (Schnell — Sieger)** | `30.000 €` | `45.600 €` | `2,5 J.` | `15.600 €` | `+52,0%` | **`18,23%`** | **`4,81 J.`** |
 
-## Strategische Einordnung, häufige Fehler und steuerliche Hinweise
+Vergleichen Sie Barwerte, Inflation und sichere Zinsalternativen über unseren [Barwertrechner](/de/rechner/barwertrechner), [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner), [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner), [Inflationsrechner](/de/rechner/inflationsrechner), [Zinssatzrechner](/de/rechner/zinssatzrechner), [Spar-Rechner](/de/rechner/spar-rechner) und [Festgeldrechner](/de/rechner/festgeldrechner).
 
-Um Fehlallokationen von Kapital zu vermeiden, sollten Sie bei jeder ROI-Kalkulation fünf typische Fallstricke ausschließen:
+Für Immobilien- und Altersvorsorge-Entscheidungen verbinden Sie den ROI mit unserem [Mietobjekt-Rechner](/de/rechner/mietobjekt-rechner), [Immobilienrechner](/de/rechner/immobilienrechner), [Mieten-vs.-Kaufen-Rechner](/de/rechner/mieten-vs-kaufen-rechner), [Haus-Budgetrechner](/de/rechner/haus-erschwinglichkeits-rechner), [Nettovermögen-Rechner](/de/rechner/nettovermoegen-rechner), [FIRE-Rechner für frühe Rente](/de/rechner/fire-rechner-fruhe-rente), [Rentenrechner](/de/rechner/rentenrechner), [401(k)-Rechner](/de/rechner/401k-rechner) und [Roth-IRA-Rechner](/de/rechner/roth-ira-rechner).
 
-- **Fehlende Vollkostenbetrachtung:** Bei Aktien drücken Transaktionskosten und Geld-Brief-Spannen die Rendite; bei Immobilien werden Instandhaltungsrücklagen, Leerstand und Verwaltungskosten häufig zu niedrig angesetzt. Im Betrieb müssen zudem Lohnnebenkosten – inklusive der Arbeitgeberanteile zur Sozialversicherung – vollständig in den Projektkosten erfasst werden.
-- **Verwechslung von Eigenkapital- und Gesamtkapital-ROI:** Wird eine Immobilie oder ein Unternehmenskauf teilweise fremdfinanziert, hebelt das Darlehen die Eigenkapitalrendite, solange der Objektertrag über dem Kreditzins liegt. Bei steigenden Anschlusszinsen kann eine rechtzeitige Umschuldung entscheidend sein, um eine negative Hebelwirkung zu verhindern.
-- **Ignorierte Opportunitätskosten:** Jede Kapitalbindung blockiert Alternativen. Vergleichen Sie den erwarteten ROI stets mit einer risikoarmen Benchmark wie Bundesanleihen oder Tagesgeld sowie der voraussichtlichen Inflationsrate.
-- **Steuerliche Effekte nach Wohnsitzland:** In Deutschland fällt auf realisierte Kursgewinne und Dividenden grundsätzlich die Abgeltungsteuer (25 % zuzüglich Solidaritätszuschlag und gegebenenfalls Kirchensteuer) oberhalb des Sparer-Pauschbetrags an; bei vermieteten Immobilien greift hingegen die Einkommensteuer, während private Veräußerungsgewinne nach zehnjähriger Haltefrist steuerfrei bleiben können. In Österreich unterliegen Wertpapiererträge der Kapitalertragsteuer (27,5 %), während bei Immobilien die Immobilienertragsteuer gilt. Im Gehalts- und Vergütungskontext spielt für die Netto-Sparfähigkeit zudem die Einordnung nach Brutto-Netto und Steuerklasse (etwa Steuerklasse I gegenüber Steuerklasse III) eine spürbare Rolle.
-- **Unbeachtete Zahlungszeitpunkte:** Fließt Kapital gestaffelt zu oder ab (etwa bei einem monatlichen Sparplan oder bei gestaffelten Baukosten), bildet der statische ROI die zeitgewichtete Verzinsung nur verzerrt ab.
+---
 
-**Hinweis:** Sämtliche Berechnungen und Beispiele dienen der allgemeinen finanzmathematischen Orientierung und ersetzen keine individuelle Steuer-, Rechts- oder Anlageberatung durch zugelassene Fachberater.
+## Häufig gestellte Fragen (FAQ)
+
+### Wie lautet die exakte ROI-Formel inkl. Gebühren, Dividenden und Jahresrendite p. a.?
+
+Der Vorsteuer-Netto-ROI teilt `(Endwert + Dividenden/Zuflüsse − Anfangsinvestition − Gebühren)` durch `(Anfangsinvestition + Gebühren)`. Für unterschiedliche Laufzeiten berechnet der Jahres-ROI (CAGR) `(Gesamtrückfluss / Gesamtkapitaleinsatz)^(1 / Jahre) − 1`. Im Deutschland-Profil 2026 (`50.000 €` + `1.500 €` Kosten → `78.500 €` + `3.500 €` Zuflüsse in `4` Jahren) beträgt der Vorsteuer-ROI **`+59,22%`** und der ROI p. a. **`12,33%`**.
+
+### Warum liefert ein Marketing-ROAS von 4,0x oft nur 48,65% echten Netto-ROI?
+
+Der Werbe-ROAS (`Umsatz / Ad Spend`) blendet Wareneinsatz (COGS) sowie Agentur- und Toolkosten aus. `25.000 €` Werbebudget für `100.000 €` Umsatz wirken wie `4,00×` ROAS (`+300%` naiver ROI), aber bei `55%` Bruttomarge (`55.000 €` Rohertrag) abzüglich `25.000 €` Ads und `12.000 €` Agentur bleiben exakt **`18.000 €`** Nettogewinn — **`48,65%`** echter Marketing-ROI bei einem Vollkosten-Break-Even-ROAS von **`2,69×`**.
+
+### Wie stark schmälern 26,375% Abgeltungsteuer (inkl. Soli) und Inflation den realen ROI 2026?
+
+Auf `30.500 €` Vorsteuergewinn über `4` Jahre entfallen `8.044 €` Abgeltungsteuer plus Solidaritätszuschlag (ohne Kirchensteuer), was den ROI von `59,22%` auf **`43,60%`** (`9,47% p. a.`) senkt. Bei `2,0%` Inflation schmelzen weitere `5.632 €` Kaufkraft ab — es bleiben `68.324 €` realer Endwert bzw. **`32,67%` realer Nachsteuer-ROI** (`7,32% p. a.`). Bei Aktien-ETFs (`30%` Teilfreistellung = `18,46%`) liegt der Netto-ROI deutlich höher.
+
+### Warum schlägt Option C (+52,0% Gesamt-ROI) die Option B (+65,3% Gesamt-ROI)?
+
+Der Gesamt-ROI ignoriert die Kapitalbindungsdauer. Option B erzielt `+65,3%` in `5` Jahren (`10,58% p. a.`, `7,65` Jahre Amortisation), während Option C `+52,0%` in nur `2,5` Jahren schafft — **`18,23%` Jahresrendite p. a.** und **`4,81` Jahre** Amortisationszeit.
+
+### Was misst das Alpha gegenüber risikofreiem Tagesgeld?
+
+Jede risikobehaftete Anlage trägt Opportunitätskosten gegenüber sicheren Zinsen (`3,0%` Basis = `6.464 €` risikofreier Gewinn in `4` Jahren). Zieht man dies von `30.500 €` Gewinn ab, bleibt ein echtes Überschuss-Alpha von **`+24.036 €`** (`+9,33% p. a.`).
+
+### Wie berechne ich den ROI zwischen zwei exakten Kalenderdaten?
+
+Aktivieren Sie exakte Daten: Der Rechner teilt die verstrichenen Kalendertage durch `365,25`. Vom `01.03.2022` bis `01.09.2026` sind es exakt **`4,504 Jahre`** — ideal für Aktienverkäufe, Immobilien-Flips oder Unternehmensprojekte.
+
+### Worin unterscheiden sich ROI, MOIC, CAGR und interner Zinsfuß (IRR)?
+
+Der ROI nennt den prozentualen Nettogewinn (`+59,22%`), der MOIC den Kapitalfaktor (`1,59×`), der CAGR die geglättete Jahresrendite (`12,33% p. a.`) und der IRR berücksichtigt unregelmäßige Zwischenzahlungen.
+
+### Welchen ROI zeigt der Rechner bei einem Totalverlust (-100%)?
+
+Fallen Endwert und Zuflüsse auf `0 €`, weisen sowohl Gesamt-ROI als auch ROI p. a. mathematisch exakt **`−100,00%`** aus.

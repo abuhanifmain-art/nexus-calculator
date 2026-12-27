@@ -19,6 +19,7 @@ export const SLUG_TO_NAMESPACE: Record<string, string[]> = {
   'margin-calculator': ['MarginCalculator'],
   'break-even-calculator': ['BreakEvenCalculator'],
   'cagr-calculator': ['CagrCalculator'],
+  'roi-calculator': ['RoiCalculator'],
   'real-estate-calculator': ['RealEstateCalculator'],
   'rental-property-calculator': ['RentalPropertyCalculator'],
   'lease-calculator': ['LeaseCalculator'],
