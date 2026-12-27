@@ -1,85 +1,108 @@
 ---
-title: "Calculadora de Asequibilidad de Vivienda"
-metaTitle: "Calculadora de Asequibilidad de Vivienda | Hipoteca y DTI"
-description: "Estima el precio máximo de la vivienda que puedes financiar según tus ingresos brutos, deudas mensuales, entrada disponible, tipo de interés (TIN), plazo y ratio DTI."
-metaDescription: "Calcula el precio máximo de vivienda que puedes comprar según ingresos, deudas, entrada, TIN y ratio DTI. Estima tu cuota hipotecaria real al instante."
-metaKeywords: "calculadora de asequibilidad de vivienda, cuanta casa puedo comprar, asequibilidad de hipoteca, capacidad de endeudamiento, ratio DTI, cuota hipotecaria, entrada vivienda"
+title: "Calculadora de Asequibilidad de Vivienda — 2026"
+metaTitle: "Calculadora Asequibilidad Vivienda 2026: Hipoteca"
+description: "Calcula en 2026 qué vivienda puedes permitirte: regla del 35% de ingresos netos, límite 80% LTV y 30% de ahorros (ITP y gastos), estrés de tipos y CSV."
+metaDescription: "Calcula en 2026 qué vivienda puedes permitirte: regla del 35% de ingresos netos, límite 80% LTV y 30% de ahorros (ITP y gastos), estrés de tipos y CSV."
+metaKeywords: "calculadora asequibilidad vivienda 2026, que casa puedo comprar, regla 35 hipoteca, ahorros 30 vivienda itp, capacidad compra casa"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "¿Cómo calcula un banco el precio máximo de vivienda que puedo pagar?"
-    answer: "Las entidades aplican un límite de esfuerzo financiero (ratio DTI) sobre tus ingresos mensuales, restan tus cuotas de deuda vigentes y reservan el margen restante para cubrir capital, intereses del cuadro de amortización, impuestos sobre la propiedad, seguro de hogar y cuota de comunidad. A partir de ese presupuesto mensual despejan el capital financiable y le suman tu entrada disponible."
-  - question: "¿Qué relación deuda-ingreso (DTI) suele exigirse en España y Latinoamérica?"
-    answer: "En España y Europa, los criterios prudenciales recomiendan que el conjunto de deudas no supere el 30 % al 35 % de los ingresos disponibles, mientras que el referente hipotecario internacional fija el 36 % de los ingresos brutos totales. Algunos bancos admiten hasta el 40 % o 43 % con perfiles de alta estabilidad laboral y ahorro elevado, aunque con menor colchón de seguridad."
-  - question: "¿Debo introducir todo mi ahorro en el campo de entrada o enganche?"
-    answer: "No. Antes de asignar tu entrada debes apartar los gastos de compraventa y escrituración —como el Impuesto de Transmisiones Patrimoniales (ITP) o IVA, notaría, registro de la propiedad, tasación y gestoría—, que suelen absorber entre un 8 % y un 12 % adicional en España y entre un 4 % y un 8 % en muchos países de Latinoamérica."
-  - question: "¿Por qué una pequeña deuda de coche o tarjeta reduce tanto el presupuesto de compra?"
-    answer: "Porque cada euro o dólar comprometido en deudas de corto plazo resta capacidad directa a la cuota mensual hipotecaria durante los próximos 20 o 30 años. Por ejemplo, con una hipoteca al 3,60 % a 30 años, eliminar una cuota mensual de 350 € amplía el precio máximo asequible de la vivienda en cerca de 69.356 €."
-  - question: "¿Cuál es la diferencia entre el TIN y la TAE al estimar la asequibilidad?"
-    answer: "El Tipo de Interés Nominal (TIN) determina la cuota pura mensual del cuadro de amortización francés, mientras que la Tasa Anual Equivalente (TAE) incorpora además comisiones de apertura, tasación y productos vinculados exigidos por el banco. Para comparar ofertas hipotecarias de forma fiable conviene revisar siempre la TAE junto con el gasto mensual total de tenencia."
+  - question: "¿Por qué la regla del 30% de ahorros suele ser el verdadero límite en España 2026?"
+    answer: "Porque los bancos en España financian como máximo el 80% del valor de compraventa o tasación (LTV 80%), exigiendo un 20% de entrada más aproximadamente un 10% para ITP (o IVA 10% en obra nueva), notaría, registro y gestoría. Con 90.000 € de ahorros, tu tope por liquidez es exactamente 300.000 € (60.000 € entrada + 30.000 € gastos), aunque tus ingresos permitan 362.117 €."
+  - question: "¿Cómo aplica el Banco de España la regla del 35% de tasa de esfuerzo?"
+    answer: "El Banco de España recomienda que la suma de la cuota hipotecaria y todas tus deudas previas (préstamos de coche, tarjetas o créditos personales) no supere el 35% de los ingresos netos mensuales del hogar. Con 4.500 €/mes netos y 250 € de deudas, la cuota máxima permitida es 1.325 €/mes."
+  - question: "¿Qué gastos fijos de vivienda debo sumar además de la cuota hipotecaria?"
+    answer: "Aunque el banco evalúa principalmente la cuota hipotecaria (1.031 €/mes en nuestro ejemplo de 300.000 € al 3,15% a 30 años), tu coste real mensual incluye IBI (88 €/mes), seguro de hogar (40 €/mes) y gastos de comunidad (100 €/mes), sumando 1.259 €/mes totales y dejando 2.991 €/mes libres."
+  - question: "¿Qué diferencia hay entre estar limitado por ingresos o limitado por ahorros?"
+    answer: "Cada compra tiene dos techos simultáneos: el tope por ingresos (regla del 35% menos deudas) y el tope por ahorros (ahorros disponibles divididos entre entrada mínima + impuestos de compra). Tu precio máximo real siempre es el menor de ambos."
+  - question: "¿Cómo varía mi presupuesto si elijo hipoteca a 15, 20, 25 o 30 años?"
+    answer: "Con 54.000 € netos/año y 90.000 € de ahorros, una hipoteca a 15 años queda limitada por renta en 257.464 € y a 20 años en 298.034 €. A 25 y 30 años alcanzas el techo exacto de ahorros de 300.000 €, reduciendo la cuota mensual aunque pagando más intereses totales."
+  - question: "¿Cuánto ITP o IVA se paga al comprar vivienda en España en 2026?"
+    answer: "En vivienda de segunda mano se paga el Impuesto de Transmisiones Patrimoniales (ITP), que oscila entre el 6% (Madrid) y el 10% (Cataluña, Comunidad Valenciana, Galicia), más un 1%-2% en notaría y registro. En obra nueva se aplica 10% de IVA más 0,5%-1,5% de AJD."
+  - question: "¿Cómo afecta una subida de tipos de interés de +1% o +2% a mi capacidad de compra?"
+    answer: "Cuando el factor limitante son los ingresos (como en hipotecas al 90% o menor renta), cada subida de +1% en el tipo hipotecario reduce el precio máximo financiable entre un 8% y un 11%. Si estás limitado por ahorros (regla del 30%), tu precio máximo no cambia, pero sube tu cuota mensual."
+  - question: "¿Puedo comprar casa en España con menos del 20% de entrada (hipotecas jóvenes o aval ICO)?"
+    answer: "Sí. Los avales ICO y líneas autonómicas para menores de 35 años o familias con menores permiten financiar hasta el 90%-95% del precio. Puedes simularlo reduciendo el campo Entrada Mínima de 20% a 5% o 10% para ver cómo desaparece el techo de ahorros."
 ---
 
-Comprar una vivienda exige alinear dos límites concretos: tu **capacidad de pago mensual** y el **ahorro líquido** reservado para la entrada o enganche. Fijarse solo en un múltiplo del salario anual ignora que las deudas vigentes, los impuestos locales, la comunidad y cada medio punto en el tipo de interés modifican de forma decisiva el precio que un banco financiará.
+## Cómo funciona la Calculadora de Asequibilidad de Vivienda 2026
 
-Esta **Calculadora de Asequibilidad de Vivienda** reproduce el filtro bancario real en `EUR €` o `USD $`. A partir de tus ingresos brutos anuales, deudas mensuales, entrada, tipo de interés nominal (TIN), plazo, impuesto anual sobre la propiedad (IBI o predial), seguro de hogar y cuota de comunidad, determina el **precio máximo de compra**, el capital financiable y el desglose exacto de tu cuota.
+Saber **qué casa puedes comprar** en España o en el extranjero exige evaluar dos barreras al mismo tiempo: tu **tasa de esfuerzo mensual** (regla del `35%` de ingresos netos recomendada por el Banco de España) y tu **liquidez a la firma** (la famosa **regla del `30%` de ahorros**: `20%` de entrada mínima por límite `80%` LTV más `~10%` de ITP, notaría y registro).
 
-## Ecuación de Asequibilidad y Cuadro de Amortización Francés
+Esta **Calculadora de Asequibilidad de Vivienda 2026** resuelve ambos techos de forma exacta con perfiles adaptados a **España (`80%` LTV / `35%`)**, **Estados Unidos (`28/36` Convencional, FHA y VA)**, **Alemania (*Nettoeinkommen* y *Kaufnebenkosten*)** y **Francia (norma HCSF `35%`)**, incluyendo **3 niveles de comodidad**, **comparativa por plazos**, **test de estrés de tipos** y **exportación CSV**.
 
-El cálculo enlaza el tope de endeudamiento (**ratio DTI**) con el factor mensual del **cuadro de amortización** de cuota constante (sistema francés) para despejar directamente el valor máximo del inmueble.
+### Fórmula Simultánea de Tasa de Esfuerzo y Techo de Ahorros
 
-### 1. Presupuesto Mensual Máximo de Vivienda
+Para ingresos netos mensuales `Y`, deudas previas `D`, ahorros disponibles `C`, límites de esfuerzo `f` y `b`, entrada mínima `d_{\min}`, gastos e impuestos de compra `c` y cuota mensual `H(P)`:
 
-Sea $Y_m = Y_{\text{anual}} / 12$ el ingreso bruto mensual, $L$ el límite máximo de endeudamiento en decimal (como `0,35` o `0,36`) y $D_{\text{exist}}$ la suma de cuotas mensuales vigentes (coche, tarjetas o préstamos personales):
+$$P_{\max} = \min\!\left(\sup\bigl\{P : H(P) \le \min(fY,\, bY - D)\bigr\},\;\frac{C}{d_{\min} + c}\right)$$
 
-$$H_{\text{máx}} = \max\!\left(0,\; L \cdot Y_m - D_{\text{exist}}\right)$$
+Valida tus cuotas exactas y endeudamiento junto a nuestra [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas), [Calculadora de Ratio Deuda-Ingreso](/es/calculadoras/calculadora-ratio-deuda-ingreso) y [Calculadora de Pago Inicial](/es/calculadoras/calculadora-pago-inicial).
 
-### 2. Factor de Cuota y Precio Máximo Financiable
+---
 
-Con tasa mensual $r = \text{TIN} / 12$ y $n = 12t$ pagos en $t$ años, el factor mensual $f$ del sistema francés es:
+## Caso Práctico España 2026 (`54.000 €` Netos/Año, `90.000 €` Ahorros, `3,15%`)
 
-$$f = \frac{r(1 + r)^n}{(1 + r)^n - 1} \qquad \left(\text{si } r = 0,\; f = \frac{1}{n}\right)$$
+Con nuestro **perfil base España 2026** (`54.000 €` netos anuales del hogar = `4.500 €/mes`, `250 €/mes` en deudas previas, `90.000 €` ahorrados, tipo fijo `3,15%` a `30` años, `20%` entrada mínima y `10%` de ITP y gastos):
 
-Dado que $H_{\text{máx}}$ cubre capital e intereses sobre el préstamo ($P = V - E$), impuesto mensual ($V \cdot \tau_m$), seguro ($S_m$) y comunidad ($C_m$), se cumple $H_{\text{máx}} = (V - E)f + V\tau_m + S_m + C_m$. Despejando el precio máximo $V_{\text{máx}}$:
+| Indicador de Asequibilidad | Resultado Motor 2026 | Clave Financiera |
+| :--- | :---: | :--- |
+| **Precio Máximo de Vivienda** | **`300.000 €`** | Limitado por **Ahorros (`30%`)** (Tope por ingresos: `362.117 €`) |
+| **Hipoteca Máxima (`LTV`)** | **`240.000 €`** (`80,0%` LTV) | Financiación estándar sin avales adicionales |
+| **Reparto de Ahorros a la Firma** | **`60.000 €` entrada** + **`30.000 €` ITP/gastos** | Un tercio de tus ahorros se destina a impuestos y notaría |
+| **Cuota Hipotecaria / Coste Total** | **`1.031 €` cuota** / **`1.259 €/mes` total** | `1.031 €` hipoteca + `88 €` IBI + `40 €` seguro + `100 €` comunidad |
+| **Esfuerzo y Sobrante Mensual** | **`22,9%` / `28,5%`** (`2.991 €/mes` libres) | Holgura sólida bajo el límite del `35%` |
 
-$$V_{\text{máx}} = \frac{H_{\text{máx}} - S_m - C_m + E \cdot f}{f + \tau_m}$$
+### Comparativa por Plazo Hipotecario (`15` a `30` Años)
 
-Donde:
+| Plazo Hipotecario | Tipo Estimado | Precio Máximo | Cuota / Coste Mensual | Factor Límite |
+| :--- | :---: | :---: | :---: | :--- |
+| **Hipoteca `15` Años (Rápida)** | `2,90%` | **`257.464 €`** | `1.539 €` | **Tasa de Esfuerzo (`35%`)** |
+| **Hipoteca `20` Años (Estándar)** | `3,05%` | **`298.034 €`** | `1.552 €` | **Tasa de Esfuerzo (`35%`)** |
+| **Hipoteca `25` Años (Equilibrio)** | `3,15%` | **`300.000 €`** | `1.384 €` | **Ahorros (`30%`)** |
+| **Hipoteca `30` Años (Cuota Baja)** | `3,30%` | **`300.000 €`** | `1.278 €` | **Ahorros (`30%`)** |
 
-* **$V_{\text{máx}}$ y $P = V_{\text{máx}} - E$:** precio máximo asequible y capital hipotecario financiado.
-* **$E$:** entrada o enganche neto disponible tras apartar impuestos y gastos de escrituración.
-* **$f$:** cuota mensual de amortización e intereses por cada unidad monetaria prestada.
-* **$\tau_m = \tau_{\text{anual}} / 12$:** tasa mensual del impuesto inmobiliario (IBI o impuesto predial).
-* **$S_m$ y $C_m$:** prima mensual del seguro de hogar y cuota mensual de comunidad.
+Compara comprar frente a vivir de alquiler o hipotecas especiales con nuestra [Calculadora Alquilar vs. Comprar](/es/calculadoras/calculadora-alquilar-vs-comprar), [Calculadora de Alquiler](/es/calculadoras/calculadora-de-alquiler), [Calculadora de Hipotecas Jumbo](/es/calculadoras/calculadora-de-hipotecas-jumbo), [Calculadora Préstamo FHA](/es/calculadoras/calculadora-prestamo-fha) y [Calculadora de Hipotecas VA](/es/calculadoras/calculadora-de-hipotecas-va).
 
-## Ejemplo Práctico Paso a Paso: Hogar con 60.000 € Anuales
+---
 
-Evaluemos un hogar con **$Y_{\text{anual}} = 60.000\text{ €}$** (`5.000 €/mes`), préstamo de coche de **$D_{\text{exist}} = 350\text{ €/mes}$** y **$E = 60.000\text{ €}$** para entrada. Aplicamos un techo **$L = 35\,\%$**, hipoteca fija al **$\text{TIN} = 3{,}60\,\%$** a **30 años** (`360` cuotas), IBI del **$0{,}60\,\%$** ($\tau_m = 0{,}0005$), seguro de `480 €/año` ($S_m = 40\text{ €}$) y comunidad de $C_m = 80\text{ €/mes}$.
+## Planificación Integral de Cuotas, Amortización y Liquidez
 
-1. **Cuota máxima de vivienda:** $H_{\text{máx}} = 0{,}35 \times 5.000 - 350 = \mathbf{1.400{,}00\text{ €/mes}}$.
-2. **Factor mensual ($f$):** con $r = 0{,}003$ y $(1{,}003)^{360} \approx 2{,}939923$:
-   $$f = \frac{0{,}003 \times 2{,}939923}{2{,}939923 - 1} \approx \mathbf{0{,}00454645}$$
-3. **Precio máximo de compra ($V_{\text{máx}}$):**
-   $$V_{\text{máx}} = \frac{1.400 - 40 - 80 + 60.000 \times 0{,}00454645}{0{,}00454645 + 0{,}0005} = \frac{1.552{,}79}{0{,}00504645} \approx \mathbf{307.698{,}71\text{ €}}$$
-4. **Desglose mensual exacto:** con un préstamo de **$P = 247.698{,}71\text{ €}$**, la cuota de capital e intereses asciende a `1.126,15 €`, el IBI mensual a `153,85 €`, el seguro a `40,00 €` y la comunidad a `80,00 €`, sumando exactamente **`1.400,00 €/mes`** (`35,00 %` de DTI).
+Estudia el cuadro completo de intereses, amortización anticipada y refinanciación con nuestra [Calculadora de Amortización de Hipoteca](/es/calculadoras/calculadora-amortizacion-hipoteca), [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion), [Calculadora de Pago de Hipoteca](/es/calculadoras/calculadora-pago-hipoteca), [Calculadora de Refinanciamiento Hipotecario](/es/calculadoras/calculadora-de-refinanciamiento-hipotecario), [Calculadora HELOC](/es/calculadoras/calculadora-heloc) y [Calculadora TAE](/es/calculadoras/calculadora-tae).
 
-Destacan dos conclusiones prácticas: el préstamo equivale al **`80,5 %`** del precio (si el banco limita la financiación al `80 %`, tu entrada fijará un tope real de `300.000 €`), y cancelar el préstamo de `350 €/mes` elevaría tu presupuesto máximo a **`377.054,34 €`** (**`+69.355,64 €`**).
+Equilibra la compra de vivienda con tu presupuesto familiar e inversión inmobiliaria mediante nuestra [Calculadora de Propiedad en Alquiler](/es/calculadoras/calculadora-propiedad-alquiler), [Calculadora de Bienes Raíces](/es/calculadoras/calculadora-bienes-raices), [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto), [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros), [Calculadora de Salario](/es/calculadoras/calculadora-de-salario), [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos), [Calculadora de Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto) y [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos).
 
-## Tabla de Sensibilidad: Impacto del TIN y el Plazo
+---
 
-Con el mismo perfil (`60.000 €` anuales, `350 €` de deudas, `60.000 €` de entrada, `35 %` de DTI y `0,60 %` de IBI), la tabla muestra la caída del presupuesto cuando sube el interés o se reduce el plazo:
+## Preguntas Frecuentes
 
-| TIN Anual | Precio Máximo (30 años) | Préstamo (30 años) | Capital e Intereses | % Financiado | Precio Máximo (20 años) |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **2,50 %** | 340.822,58 € | 280.822,58 € | 1.109,59 € | 82,4 % | 275.553,33 € |
-| **3,60 %** | 307.698,71 € | 247.698,71 € | 1.126,15 € | 80,5 % | 256.815,84 € |
-| **4,50 %** | 284.543,38 € | 224.543,38 € | 1.137,73 € | 78,9 % | 243.110,11 € |
-| **5,50 %** | 262.334,45 € | 202.334,45 € | 1.148,83 € | 77,1 % | 229.402,56 € |
-| **6,50 %** | 243.266,18 € | 183.266,18 € | 1.158,37 € | 75,3 % | 217.119,43 € |
+### ¿Por qué la regla del 30% de ahorros suele ser el verdadero límite en España 2026?
 
-Subir del `2,50 %` al `6,50 %` a 30 años recorta la capacidad de compra en **97.556,40 €** (`-28,6 %`), un efecto idéntico al operar en hipotecas en `USD $`.
+Porque los bancos en España financian como máximo el `80%` del valor de compraventa o tasación (`LTV 80%`), exigiendo un `20%` de entrada más aproximadamente un `10%` para ITP (o IVA `10%` en obra nueva), notaría, registro y gestoría. Con `90.000 €` de ahorros, tu tope por liquidez es exactamente **`300.000 €`** (`60.000 €` entrada + `30.000 €` gastos), aunque tus ingresos permitan `362.117 €`.
 
-## Errores Habituales al Estimar tu Presupuesto Hipotecario
+### ¿Cómo aplica el Banco de España la regla del 35% de tasa de esfuerzo?
 
-* **Confundir la entrada con el ahorro total:** en España el ITP o IVA, notaría, registro y tasación rondan el `10 %`; comprar una vivienda de `300.000 €` con `20 %` de entrada exige unos `90.000 €` líquidos, no solo `60.000 €`.
-* **Comparar préstamos solo por TIN y no por TAE:** comisiones de apertura y seguros vinculados elevan el coste efectivo por encima de la rebaja nominal.
-* **Agotar el DTI en hipotecas variables:** calcular al límite con el tipo inicial expone tu liquidez si repunta el Euríbor o la tasa de referencia local.
-* **Olvidar el límite del 80 % sobre tasación:** aunque los ingresos permitan mayor cuota, la banca suele financiar hasta el `80 %` del menor valor entre compraventa y tasación.
-* **Ignorar el mantenimiento anual:** reserva al menos un `1 %` del valor del inmueble cada año para reparaciones y derramas.
+El Banco de España recomienda que la suma de la cuota hipotecaria y todas tus deudas previas (préstamos de coche, tarjetas o créditos personales) no supere el `35%` de los ingresos netos mensuales del hogar. Con `4.500 €/mes` netos y `250 €` de deudas, la cuota máxima permitida es **`1.325 €/mes`**.
+
+### ¿Qué gastos fijos de vivienda debo sumar además de la cuota hipotecaria?
+
+Aunque el banco evalúa principalmente la cuota hipotecaria (`1.031 €/mes` en nuestro ejemplo de `300.000 €` al `3,15%` a `30` años), tu coste real mensual incluye IBI (`88 €/mes`), seguro de hogar (`40 €/mes`) y gastos de comunidad (`100 €/mes`), sumando **`1.259 €/mes`** totales y dejando **`2.991 €/mes`** libres.
+
+### ¿Qué diferencia hay entre estar limitado por ingresos o limitado por ahorros?
+
+Cada compra tiene dos techos simultáneos: el **tope por ingresos** (regla del `35%` menos deudas) y el **tope por ahorros** (ahorros disponibles divididos entre entrada mínima + impuestos de compra). Tu precio máximo real siempre es el menor de ambos.
+
+### ¿Cómo varía mi presupuesto si elijo hipoteca a 15, 20, 25 o 30 años?
+
+Con `54.000 €` netos/año y `90.000 €` de ahorros, una hipoteca a `15` años queda limitada por renta en **`257.464 €`** y a `20` años en **`298.034 €`**. A `25` y `30` años alcanzas el techo exacto de ahorros de **`300.000 €`**, reduciendo la cuota mensual aunque pagando más intereses totales.
+
+### ¿Cuánto ITP o IVA se paga al comprar vivienda en España en 2026?
+
+En vivienda de segunda mano se paga el Impuesto de Transmisiones Patrimoniales (ITP), que oscila entre el `6%` (Madrid) y el `10%` (Cataluña, Comunidad Valenciana, Galicia), más un `1%–2%` en notaría y registro. En obra nueva se aplica `10%` de IVA más `0,5%–1,5%` de AJD.
+
+### ¿Cómo afecta una subida de tipos de interés de +1% o +2% a mi capacidad de compra?
+
+Cuando el factor limitante son los ingresos (como en hipotecas al `90%` o menor renta), cada subida de `+1%` en el tipo hipotecario reduce el precio máximo financiable entre un `8%` y un `11%`. Si estás limitado por ahorros (regla del `30%`), tu precio máximo no cambia, pero sube tu cuota mensual.
+
+### ¿Puedo comprar casa en España con menos del 20% de entrada (hipotecas jóvenes o aval ICO)?
+
+Sí. Los avales ICO y líneas autonómicas para menores de `35` años o familias con menores permiten financiar hasta el `90%–95%` del precio. Puedes simularlo reduciendo el campo Entrada Mínima de `20%` a `5%` o `10%` para ver cómo desaparece el techo de ahorros.

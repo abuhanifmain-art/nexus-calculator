@@ -1,77 +1,119 @@
 ---
-title: "Calculateur d'Abordabilité Immobilière"
-metaTitle: "Calculateur d'Abordabilité Immobilière : Capacité d'Achat"
-description: "Estimez le prix maximal du logement que vous pouvez financer selon vos revenus, vos dettes mensuelles, votre apport personnel et les charges de propriété."
-metaDescription: "Estimez le prix maximal de votre futur logement selon vos revenus, dettes mensuelles, apport personnel, taux d'emprunt et charges de propriété."
-metaKeywords: "calculateur abordabilité immobilière, capacité d'achat immobilier, capacité d'emprunt, taux d'endettement HCSF, budget achat maison, mensualité immobilière, apport personnel"
+title: "Calculateur de Capacité d’Achat Immobilier — 2026"
+metaTitle: "Capacité d’Achat Immobilier 2026 : Règle HCSF 35%"
+description: "Calculez votre capacité d’achat immobilier 2026 : plafond HCSF 35%, durée max 25 ans, assurance emprunteur, frais de notaire, reste à vivre, stress taux & CSV."
+metaDescription: "Calculez votre capacité d’achat immobilier 2026 : plafond HCSF 35%, durée max 25 ans, assurance emprunteur, frais de notaire, reste à vivre, stress taux & CSV."
+metaKeywords: "capacite achat immobilier 2026, calculateur abordabilite maison, regle hcsf 35, frais de notaire apport, reste a vivre pret immobilier"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Quelle est la différence entre la règle des 35 % en France et les plafonds en Belgique, en Suisse et au Canada ?"
-    answer: "En France, le Haut Conseil de Stabilité Financière (HCSF) limite le taux d'endettement à 35 % assurance emprunteur incluse sur 25 ans au plus. En Suisse, les banques plafonnent les charges théoriques à 33 % du revenu brut avec un taux fictif de 5 % et 1 % d'entretien. Au Canada, les ratios ABD (39 % pour le logement) et ATD (44 % toutes dettes comprises) s'ajoutent au test de résistance du BSIF, tandis que la Belgique privilégie le reste à vivre et une quotité financée souvent plafonnée à 90 %."
-  - question: "Pourquoi faut-il déduire les frais de notaire et droits de mutation avant de saisir son apport ?"
-    answer: "L'apport personnel saisi vient directement diminuer le capital emprunté sur le prix du bien. Or, les prêteurs exigent presque toujours de régler comptant les frais d'acquisition annexes (7 % à 8 % de frais de notaire dans l'ancien en France, droits d'enregistrement régionaux en Belgique, taxe de bienvenue au Québec). Retranchez ces frais de votre épargne disponible pour obtenir votre apport net réel."
-  - question: "Quel impact a un crédit automobile ou personnel en cours sur la capacité d'achat immobilier ?"
-    answer: "Chaque euro consacré à une dette existante ampute directement votre mensualité immobilière autorisée. Sur un prêt à 3,80 % sur 25 ans avec 0,80 % de taxe foncière, une mensualité de crédit automobile de 300 € réduit le prix maximal finançable de 51 412 €, soit plus de 171 fois la mensualité en cours."
-  - question: "Pourquoi ajouter 30 000 € d'apport augmente-t-il parfois le prix maximal de moins de 30 000 € ?"
-    answer: "Lorsque l'impôt foncier est calculé en pourcentage du prix du bien, un logement plus cher entraîne une taxe foncière mensuelle plus élevée. Votre mensualité logement restant plafonnée par votre taux d'endettement, cette hausse fiscale absorbe une petite part de capacité d'emprunt, si bien que 30 000 € d'apport supplémentaires génèrent un gain légèrement inférieur sur le prix maximal."
-  - question: "Qu'est-ce que le « reste à vivre » et peut-il bloquer un dossier même sous 35 % d'endettement ?"
-    answer: "Le reste à vivre désigne le revenu mensuel disponible après paiement de l'ensemble des mensualités de crédit. Une banque peut refuser un prêt pourtant inférieur au plafond de 35 % ou 36 % si ce solde, évalué par adulte et par enfant à charge, est jugé insuffisant pour assumer les dépenses courantes, l'énergie et les impôts."
+  - question: "Comment fonctionne la norme HCSF 35% et la limite des 25 ans en France en 2026 ?"
+    answer: "Les normes contraignantes du Haut Conseil de Stabilité Financière (HCSF) plafonnent le taux d'endettement à 35% des revenus nets mensuels — assurance emprunteur impérativement incluse — et limitent la durée du crédit à 25 ans (27 ans avec différé dans le neuf/VEFA). Avec 5 500 €/mois nets et 250 € de crédits en cours, la mensualité maximale banque est exactement 1 675 €/mois."
+  - question: "Pourquoi déduire les frais de notaire (8% ancien) de votre apport personnel avant le calcul ?"
+    answer: "Les banques exigent presque toujours que l'apport couvre d'abord les frais de notaire et de garantie (~8% dans l'ancien, ~2,5% dans le neuf). Avec 80 000 € d'apport sur un bien à 368 770 €, 29 502 € paient les frais de notaire et 50 498 € réduisent réellement le capital emprunté (318 272 €, quotité 86,3%)."
+  - question: "L'assurance emprunteur (0,34%) est-elle incluse dans les 35% HCSF ?"
+    answer: "Oui, obligatoirement. Sur un prêt de 318 272 € au taux moyen de 0,34%, l'assurance emprunteur représente 90 €/mois directement comptabilisés dans votre mensualité HCSF de 1 675 €/mois (1 585 € capital+intérêts + 90 € assurance)."
+  - question: "Quelle différence entre mensualité HCSF et budget mensuel global du logement ?"
+    answer: "La banque vérifie 1 675 €/mois (crédit + assurance emprunteur), soit exactement 35% avec vos 250 € d'autres crédits. Votre coût de détention réel inclut aussi taxe foncière (138 €/mois), assurance habitation (45 €/mois) et charges de copropriété (180 €/mois), soit 2 038 €/mois et 3 212 €/mois de reste à vivre."
+  - question: "Quel impact a une variation de +1% ou -1% des taux immobiliers sur la capacité d'achat ?"
+    answer: "Au taux de référence de 3,45% sur 25 ans, votre budget maximal atteint 368 770 €. Une hausse de +1,0% à 4,45% ampute votre capacité d'achat de -27 908 € (340 863 €), et +2,0% à 5,45% la réduit de -52 151 € (316 619 €). À l'inverse, -1,0% à 2,45% ajoute +32 202 € (400 973 €)."
+  - question: "Comment la durée du prêt (15, 20 ou 25 ans) modifie-t-elle mon prix d'achat maximum ?"
+    answer: "Avec 66 000 €/an nets et 80 000 € d'apport, passer de 15 ans (286 945 €) à 20 ans (332 297 €) puis 25 ans (368 770 €) augmente votre budget de +81 825 €, au prix d'un coût total des intérêts plus élevé."
+  - question: "Qu'est-ce que le reste à vivre exigé par les banques françaises ?"
+    answer: "Au-delà des 35% HCSF, les banques vérifient le reste à vivre mensuel après paiement de toutes les charges financières (souvent au moins 1 000 € à 1 400 € pour un couple + 300 € à 500 € par enfant). Dans notre profil type, le reste à vivre net atteint 3 212 €/mois."
+  - question: "Les banques peuvent-elles déroger au plafond de 35% HCSF en 2026 ?"
+    answer: "Oui, dans une enveloppe strictement limitée à 20% de leur production trimestrielle (dont 70% réservés à la résidence principale et 30% aux primo-accédants), illustrée par notre palier Dérogation (40%/42%) qui porte le budget à 436 507 €."
 ---
 
-## Évaluer sa Capacité d'Achat Immobilier avant de Chercher un Bien
+## Comment fonctionne le Calculateur de Capacité d’Achat Immobilier 2026
 
-Chiffrer son budget d'acquisition réel constitue le préalable indispensable de tout projet immobilier. Loin des estimations approximatives fondées sur un simple multiple du salaire annuel, les banques croisent votre **taux d'endettement maximal**, vos **dettes mensuelles en cours**, votre **apport personnel net**, les caractéristiques du prêt (taux et durée) ainsi que les **charges récurrentes de propriété** (taxe foncière, assurance habitation et copropriété).
+Connaître votre **capacité d’achat immobilier** en France repose sur deux verrous simultanés : le **plafond HCSF à `35%` des revenus nets** (assurance emprunteur incluse, sur `25` ans maximum) et votre **apport personnel net de frais de notaire** (`~8%` dans l’ancien, `~2,5%` dans le neuf).
 
-Notre **Calculateur d'Abordabilité Immobilière** modélise simultanément l'ensemble de ces contraintes afin de calculer votre prix d'achat maximal, le capital empruntable et la décomposition exacte de votre mensualité globale.
+Ce **Calculateur d’Abordabilité Immobilière 2026** résout simultanément contrainte de revenus et contrainte d’apport pour la **France (HCSF `35%`)**, l’**Allemagne (*Nettoeinkommen* + `10,5%` *Kaufnebenkosten*)**, l’**Espagne (`80%` LTV / `30%` d’apport)** et les **États-Unis (`28/36` Conv., FHA, VA)**, avec **3 paliers d’endettement**, **comparatif 15–30 ans**, **stress-test de taux** et **export CSV**.
 
-## Modèle Mathématique du Prix Maximal Finançable
+### Formule Simultanée : Plafond HCSF 35% et Plafond d’Apport Personnel
 
-À partir de votre revenu annuel ($R_{\text{ann}}$), du taux d'endettement retenu ($\tau_{\text{end}}$) et de vos dettes mensuelles existantes ($D_{\text{ex}}$), l'outil détermine l'enveloppe mensuelle maximale dédiée au logement ($M_{\text{log}}$) :
+Pour des revenus nets mensuels `Y`, crédits en cours `D`, apport total `C`, plafonds d’endettement `f` et `b`, apport minimal hors frais `d_{\min}`, frais de notaire `c` et mensualité bancaire `H(P)` (crédit + assurance emprunteur) :
 
-$$D_{\max} = \frac{R_{\text{ann}}}{12} \times \tau_{\text{end}}, \qquad M_{\text{log}} = \max\!\bigl(0,\; D_{\max} - D_{\text{ex}}\bigr)$$
+$$P_{\max} = \min\!\left(\sup\bigl\{P : H(P) \le \min(fY,\, bY - D)\bigr\},\;\frac{C}{d_{\min} + c}\right)$$
 
-Pour un taux nominal annuel $t_{\text{ann}}$ sur $A$ années ($n = 12 \times A$ mois et taux mensuel $r = t_{\text{ann}} / 12$), le facteur d'amortissement mensuel vaut :
+Affinez vos mensualités et votre taux d’endettement avec notre [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire), notre [Calculateur de Ratio d’Endettement](/fr/calculatrices/calculateur-ratio-endettement) et notre [Calculateur d’Apport Initial](/fr/calculatrices/calculateur-apport-initial).
 
-$$f = \frac{r(1 + r)^n}{(1 + r)^n - 1} \qquad \text{(ou } f = \frac{1}{n} \text{ si } r = 0\text{)}$$
+---
 
-La mensualité totale du logement additionne le prêt $(P_{\max} - E) \cdot f$, la taxe foncière mensuelle $P_{\max} \cdot \tau_{\text{fonc}} / 12$, l'assurance habitation ($A_{\text{hab}}$) et la copropriété ($C_{\text{copro}}$). En résolvant pour le prix maximal $P_{\max}$ et l'emprunt $C_{\max}$ :
+## Exemple Chiffré France 2026 (`66 000 €` Nets/An, `80 000 €` Apport, `3,45%` sur 25 Ans)
 
-$$P_{\max} = \frac{M_{\text{log}} - A_{\text{hab}} - C_{\text{copro}} + E \cdot f}{f + \dfrac{\tau_{\text{fonc}}}{12}}, \qquad C_{\max} = P_{\max} - E$$
+Selon notre **profil France 2026** (`66 000 €` nets annuels = `5 500 €/mois`, `250 €/mois` de crédits en cours, `80 000 €` d’apport, taux `3,45%` sur `25` ans, assurance emprunteur `0,34%` et `8,0%` de frais de notaire dans l’ancien) :
 
-### Définition des variables en euros (€) ou dollars canadiens (CAD)
+| Indicateur Bancaire HCSF 2026 | Résultat Moteur | Lecture Financière |
+| :--- | :---: | :--- |
+| **Prix d’Achat Immobilier Max** | **`368 770 €`** | Limité par **Plafond HCSF `35,0%`** (Plafond apport : `444 444 €`) |
+| **Montant Emprunté & Quotité** | **`318 272 €`** (`86,3%`) | Coût total des intérêts : `157 175 €` |
+| **Répartition de l’Apport (`80 000 €`)** | **`50 498 €` net** + **`29 502 €` notaire** | `37%` de votre apport finance les frais d’acquisition (`8%`) |
+| **Mensualité HCSF / Coût Global** | **`1 675 €` HCSF** / **`2 038 €/mois` total** | `1 585 €` crédit + `90 €` assur. + `138 €` taxe foncière + `45 €` MRH + `180 €` charges |
+| **Reste à Vivre Mensuel Net** | **`3 212 €/mois`** | Après `2 038 €` de logement et `250 €` d’autres crédits |
 
-* **$R_{\text{ann}}$ et $D_{\text{ex}}$** : revenu annuel du foyer et total mensuel des crédits en cours (auto, étudiant, consommation, pensions versées).
-* **$E$** : apport personnel net affecté au prix du bien, après déduction des frais de notaire ou droits de mutation.
-* **$t_{\text{ann}}$ et $A$** : taux annuel fixe du crédit (assurance emprunteur incluse en France) et durée d'amortissement en années.
-* **$\tau_{\text{fonc}}$, $A_{\text{hab}}$ et $C_{\text{copro}}$** : taux annuel d'impôt foncier rapporté à la valeur du bien, assurance habitation mensuelle et charges mensuelles de copropriété.
+### Comparatif 3 Paliers & Durées de Crédit (`15` à `30` Ans)
 
-## Exemple Chiffré Pas à Pas : Ménage à 72 000 € de Revenus Annuels
+| Scénario / Durée | Taux & Durée | Prix d’Achat Max | Assurance Empr. | Coût Mensuel Global | Facteur Limitant |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **Palier Prudent (`30%`)** | `3,45%` · `25 ans` | **`320 387 €`** | `76 €` | `1 745 €` | Endettement `30%` |
+| **Norme HCSF (`35%` Actif)** | `3,45%` · `25 ans` | **`368 770 €`** | `90 €` | `2 038 €` | **Plafond HCSF `35%`** |
+| **Palier Dérogation (`40%/42%`)** | `3,45%` · `25 ans` | **`436 507 €`** | `109 €` | `2 449 €` | Endettement `42%` |
+| **Crédit `15` Ans** | `3,20%` · `15 ans` | **`286 945 €`** | `65 €` | `1 991 €` | Plafond HCSF `35%` |
+| **Crédit `20` Ans** | `3,35%` · `20 ans` | **`332 297 €`** | `79 €` | `2 017 €` | Plafond HCSF `35%` |
+| **Crédit `30` Ans (Exception VEFA)** | `3,60%` · `30 ans` | **`395 191 €`** | `98 €` | `2 054 €` | Plafond HCSF `35%` |
 
-Prenons un couple gagnant **72 000 € par an** (**6 000 €/mois**), payant **300 €/mois** de crédit automobile et disposant de **50 000 €** d'apport net (frais de notaire mis à part). Il simule un prêt sur **25 ans** ($n = 300$) à **3,80 %** (assurance comprise), une taxe foncière de **0,80 %/an**, **600 €/an** d'assurance habitation (**50 €/mois**), **120 €/mois** de copropriété et le seuil d'endettement standard de **36 %**.
+Arbitrez entre achat et location ou comparez différents crédits avec notre [Calculateur Louer vs. Acheter](/fr/calculatrices/calculateur-louer-vs-acheter), notre [Calculateur de Loyer](/fr/calculatrices/calculateur-de-loyer), notre [Calculatrice Hypothécaire Jumbo](/fr/calculatrices/calculatrice-hypothecaire-jumbo), notre [Calculateur Prêt FHA](/fr/calculatrices/calculateur-pret-fha) et notre [Calculateur de Prêt Hypothécaire VA](/fr/calculatrices/calculateur-de-pret-hypothecaire-va).
 
-1. **Mensualité maximale du logement** :
-   $$D_{\max} = 6\,000 \times 0{,}36 = 2\,160{,}00\text{ €}, \qquad M_{\text{log}} = 2\,160{,}00 - 300{,}00 = \mathbf{1\,860{,}00\text{ € / mois}}$$
-2. **Facteur d'amortissement mensuel** :
-   Avec $r = 0{,}038 / 12 \approx 0{,}00316667$ et $(1 + r)^{300} \approx 2{,}581831$, on obtient $f \approx \mathbf{0{,}00516857}$.
-3. **Prix maximal et capital emprunté** :
-   Le taux mensuel foncier vaut $0{,}008 / 12 \approx 0{,}00066667$ (dénominateur : $0{,}00583524$). Le numérateur vaut $1\,860 - 50 - 120 + 50\,000 \times 0{,}00516857 = 1\,948{,}43\text{ €}$ :
-   $$P_{\max} = \frac{1\,948{,}43}{0{,}00583524} = \mathbf{333\,907{,}58\text{ €}}, \qquad C_{\max} = 333\,907{,}58 - 50\,000 = \mathbf{283\,907{,}58\text{ €}}$$
-4. **Contrôle de la ventilation mensuelle** :
-   Capital et intérêts (**1 467,39 €**) + taxe foncière (**222,61 €**) + assurance (**50,00 €**) + copropriété (**120,00 €**) = **1 860,00 €**. Avec les **300 €** du prêt auto, les charges atteignent **2 160 €**, soit exactement **36,0 %**.
+---
 
-## Sensibilité du Budget Selon les Leviers Financiers
+## Stress-Test des Taux Immobiliers (`2,45%` à `5,45%` sur 25 Ans)
 
-| Scénario Financier (base : 72 000 €/an) | Mensualité Logement | Capital Emprunté | Prix Maximal | Écart vs Référence |
-| :--- | :--- | :--- | :--- | :--- |
-| **Référence (36 %, 3,80 %, 25 ans)** | 1 860 € | 283 908 € | **333 908 €** | Référence (0 €) |
-| **Norme HCSF France (plafond 35 %)** | 1 800 € | 273 625 € | **323 625 €** | **- 10 282 €** |
-| **Taux relevé à 4,50 % (+0,70 pt)** | 1 860 € | 266 132 € | **316 132 €** | **- 17 776 €** |
-| **Durée ramenée à 20 ans (3,80 %)** | 1 860 € | 250 191 € | **300 191 €** | **- 33 716 €** |
-| **Crédit auto soldé (dette = 0 €)** | 2 160 € | 335 319 € | **385 319 €** | **+ 51 412 €** |
-| **Apport porté à 80 000 € (+30 000 €)** | 1 860 € | 280 480 € | **360 480 €** | **+ 26 573 €** |
+Chaque hausse de `+1,0%` des taux ampute votre capacité d’achat d’environ **`25 000 €` à `32 000 €`** à mensualité constante :
 
-## Normes Francophones et Pièges Classiques d'Acquisition
+| Taux d’Intérêt | Choc Taux | Prix d’Achat Max | Variation Budget | Coût Mensuel Global | Intérêts Totaux |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **`2,45%`** | `−1,0%` | **`400 973 €`** | **`+32 202 €`** | `2 057 €` | `117 205 €` |
+| **`3,45%` (Base)** | `0,0%` | **`368 770 €`** | `0 €` | `2 038 €` | `157 175 €` |
+| **`4,45%`** | `+1,0%` | **`340 863 €`** | **`−27 908 €`** | `2 022 €` | `191 667 €` |
+| **`5,45%`** | `+2,0%` | **`316 619 €`** | **`−52 151 €`** | `2 008 €` | `221 577 €` |
 
-* **Règles bancaires par pays** : en **France**, le HCSF plafonne l'endettement à **35 %** (assurance emprunteur comprise) et la durée à **25 ans** (27 ans en achat sur plan). En **Belgique**, la Banque nationale limite généralement la quotité empruntée à **90 %**, avec des droits d'enregistrement propres à chaque région. En **Suisse**, il faut au moins **20 %** de fonds propres (dont 10 % hors deuxième pilier) et respecter **33 %** d'endettement calculé sur un taux théorique de **5 %** plus **1 %** d'entretien. Au **Canada et au Québec**, les ratios **ABD (39 %)** et **ATD (44 %)** s'accompagnent du test de résistance fédéral (+2 points ou 5,25 %) et de la prime SCHL sous 20 % de mise de fonds.
-* **Isolez les frais d'acquisition et votre épargne de précaution** : déduisez toujours les frais de notaire (7 % à 8 % dans l'ancien en France, taxe de bienvenue au Québec) et conservez 3 à 6 mois de trésorerie avant de renseigner votre apport net.
-* **Remboursez les crédits courts en priorité** : solder **300 €/mois** de prêt auto augmente votre budget immobilier de **51 412 €**, un levier supérieur à une hausse équivalente d'apport.
-* **Intégrez l'assurance emprunteur** : ajoutez son taux (souvent 0,15 % à 0,45 % en France) au taux nominal du crédit afin d'obtenir une capacité d'achat fidèle aux critères bancaires.
+Analysez vos tableaux d’amortissement et rachats de crédit grâce à notre [Calculateur d’Amortissement Hypothécaire](/fr/calculatrices/calculateur-amortissement-hypothecaire), notre [Calculatrice d’Amortissement](/fr/calculatrices/calculatrice-amortissement), notre [Calculateur de Remboursement Hypothécaire](/fr/calculatrices/calculateur-remboursement-hypothecaire), notre [Calculateur de Rachat de Crédit Immobilier](/fr/calculatrices/calculateur-de-rachat-de-credit-immobilier), notre [Calculateur HELOC](/fr/calculatrices/calculateur-heloc) et notre [Calculateur TAEG](/fr/calculatrices/calculateur-taeg).
+
+Intégrez cet achat dans votre stratégie patrimoniale complète avec notre [Calculateur de Propriété Locative](/fr/calculatrices/calculateur-propriete-locative), notre [Calculatrice Immobilier](/fr/calculatrices/calculatrice-immobilier), notre [Calculateur de Budget](/fr/calculatrices/calculateur-budget), notre [Calculatrice d’Épargne](/fr/calculatrices/calculatrice-epargne), notre [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire), notre [Calculatrice Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu), notre [Calculateur de Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net) et notre [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret).
+
+---
+
+## Foire Aux Questions
+
+### Comment fonctionne la norme HCSF 35% et la limite des 25 ans en France en 2026 ?
+
+Les normes contraignantes du Haut Conseil de Stabilité Financière (HCSF) plafonnent le taux d'endettement à `35%` des revenus nets mensuels — assurance emprunteur impérativement incluse — et limitent la durée du crédit à `25` ans (`27` ans avec différé dans le neuf/VEFA). Avec `5 500 €/mois` nets et `250 €` de crédits en cours, la mensualité maximale banque est exactement **`1 675 €/mois`**.
+
+### Pourquoi déduire les frais de notaire (8% ancien) de votre apport personnel avant le calcul ?
+
+Les banques exigent presque toujours que l'apport couvre d'abord les frais de notaire et de garantie (`~8%` dans l'ancien, `~2,5%` dans le neuf). Avec `80 000 €` d'apport sur un bien à `368 770 €`, `29 502 €` paient les frais de notaire et `50 498 €` réduisent réellement le capital emprunté (`318 272 €`, quotité `86,3%`).
+
+### L'assurance emprunteur (0,34%) est-elle incluse dans les 35% HCSF ?
+
+Oui, obligatoirement. Sur un prêt de `318 272 €` au taux moyen de `0,34%`, l'assurance emprunteur représente **`90 €/mois`** directement comptabilisés dans votre mensualité HCSF de `1 675 €/mois` (`1 585 €` capital+intérêts + `90 €` assurance).
+
+### Quelle différence entre mensualité HCSF et budget mensuel global du logement ?
+
+La banque vérifie `1 675 €/mois` (crédit + assurance emprunteur), soit exactement `35%` avec vos `250 €` d'autres crédits. Votre coût de détention réel inclut aussi taxe foncière (`138 €/mois`), assurance habitation (`45 €/mois`) et charges de copropriété (`180 €/mois`), soit **`2 038 €/mois`** et **`3 212 €/mois`** de reste à vivre.
+
+### Quel impact a une variation de +1% ou -1% des taux immobiliers sur la capacité d'achat ?
+
+Au taux de référence de `3,45%` sur `25` ans, votre budget maximal atteint `368 770 €`. Une hausse de `+1,0%` à `4,45%` ampute votre capacité d'achat de **`−27 908 €`** (`340 863 €`), et `+2,0%` à `5,45%` la réduit de **`−52 151 €`** (`316 619 €`). À l'inverse, `−1,0%` à `2,45%` ajoute **`+32 202 €`** (`400 973 €`).
+
+### Comment la durée du prêt (15, 20 ou 25 ans) modifie-t-elle mon prix d'achat maximum ?
+
+Avec `66 000 €/an` nets et `80 000 €` d'apport, passer de `15` ans (`286 945 €`) à `20` ans (`332 297 €`) puis `25` ans (`368 770 €`) augmente votre budget de **`+81 825 €`**, au prix d'un coût total des intérêts plus élevé.
+
+### Qu'est-ce que le reste à vivre exigé par les banques françaises ?
+
+Au-delà des `35%` HCSF, les banques vérifient le reste à vivre mensuel après paiement de toutes les charges financières (souvent au moins `1 000 €` à `1 400 €` pour un couple + `300 €` à `500 €` par enfant). Dans notre profil type, le reste à vivre net atteint **`3 212 €/mois`**.
+
+### Les banques peuvent-elles déroger au plafond de 35% HCSF en 2026 ?
+
+Oui, dans une enveloppe strictement limitée à `20%` de leur production trimestrielle (dont `70%` réservés à la résidence principale et `30%` aux primo-accédants), illustrée par notre palier Dérogation (`40%/42%`) qui porte le budget à **`436 507 €`**.

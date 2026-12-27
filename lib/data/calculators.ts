@@ -4113,34 +4113,52 @@ An amortization schedule is a complete table of periodic loan payments. It provi
     },
     title: "House Affordability Calculator",
     category: "Financial",
-    description: "Determine how much house you can afford based on your income, debts, and down payment.",
+    description: "Calculate your 2026 maximum home price under US 28/36 Conventional, FHA, VA, and EU (DE Nettoeinkommen, FR HCSF 35%, ES 80% LTV) underwriting with closing costs, PMI, and rate-shock stress tests.",
     meta: {
-      title: "House Affordability Calculator | How Much House Can I Afford?",
-      description: "Free online House Affordability Calculator. Estimate your maximum home price and mortgage amount based on your income, monthly debts, and DTI ratio.",
-      keywords: "house affordability calculator, how much house can i afford, mortgage affordability, home affordability, DTI ratio",
-      lastUpdated: "2025-06-01"
+      title: "House Affordability Calculator 2026: DTI & Budget",
+      description: "Calculate 2026 maximum home price using 28/36 Conventional, 31/43 FHA & VA rules, PMI, closing costs, cash-vs-DTI limits, rate-shock stress tests & CSV.",
+      keywords: "house affordability calculator 2026, how much house can i afford, 28 36 rule calculator, mortgage affordability dti, home buying budget",
+      lastUpdated: "2026-12-25"
     },
-    fields: [],
-    logicModule: "financial",
-    seoContent: `
-## Meaning of House Affordability
-
-Buying a house is one of the most significant financial decisions you'll ever make. An essential first step is understanding your budget. A **House Affordability Calculator** provides an estimate of the maximum home price you can afford based on your financial health.
-
-### How is Affordability Calculated?
-
-Lenders use specific criteria to determine the maximum loan they will offer you. Affordability primarily comes down to your debt-to-income (DTI) ratio.
-
-*   **Gross Income:** Your total annual income before taxes.
-*   **Monthly Debts:** The total amount you pay each month for existing obligations (auto loans, student loans, minimum credit card payments).
-*   **The 28/36 Rule:** Many lenders follow the 28/36 rule. A household should spend a maximum of 28% of its gross monthly income on total housing expenses, and no more than 36% on total debt service (housing expenses plus other debt).
-
-### Crucial Variables You Should Consider
-
-1.  **Down Payment:** A larger down payment significantly increases the price of the home you can afford, reduces your monthly payment, and can help you avoid Private Mortgage Insurance (PMI).
-2.  **Interest Rate:** A seemingly small change in your interest rate dramatically shifts both your monthly payment and your maximum affordable home price.
-3.  **Property Taxes and Homeowners Insurance:** Many first-time buyers do not account for these recurring costs, which are bundled into your monthly mortgage payment and directly impact your DTI limit.
-    `
+    translations: {
+      es: {
+        title: "Calculadora de Asequibilidad de Vivienda",
+        description: "Calcula qué casa puedes comprar en 2026 según ingresos netos (regla del 35%), ahorros disponibles (20% entrada + 10% ITP y gastos), 3 niveles de esfuerzo y estrés de tipos.",
+        meta: {
+          title: "Calculadora Asequibilidad Vivienda 2026: Hipoteca",
+          description: "Calcula en 2026 qué vivienda puedes permitirte: regla del 35% de ingresos netos, límite 80% LTV y 30% de ahorros (ITP y gastos), estrés de tipos y CSV.",
+          keywords: "calculadora asequibilidad vivienda 2026, que casa puedo comprar, regla 35 hipoteca, ahorros 30 vivienda itp, capacidad compra casa"
+        }
+      },
+      fr: {
+        title: "Calculateur de Capacité d’Achat Immobilier",
+        description: "Estimez votre budget immobilier 2026 selon la règle HCSF 35% (assurance emprunteur incluse), durée max 25 ans, frais de notaire déduits de l’apport, reste à vivre et stress-test de taux.",
+        meta: {
+          title: "Capacité d’Achat Immobilier 2026 : Règle HCSF 35%",
+          description: "Calculez votre capacité d’achat immobilier 2026 : plafond HCSF 35%, durée max 25 ans, assurance emprunteur, frais de notaire, reste à vivre, stress taux & CSV.",
+          keywords: "capacite achat immobilier 2026, calculateur abordabilite maison, regle hcsf 35, frais de notaire apport, reste a vivre pret immobilier"
+        }
+      },
+      de: {
+        title: "Haus-Budgetrechner (Wie viel Haus kann ich mir leisten?)",
+        description: "Berechnen Sie Ihr 2026 Immobilienbudget nach 35%-Nettoeinkommen-Regel, 10,5% Kaufnebenkosten aus dem Eigenkapital, 3 Budgetstufen, Laufzeitvergleich und Zins-Stresstest.",
+        meta: {
+          title: "Haus-Budgetrechner 2026: Wie viel Haus leisten?",
+          description: "Berechnen Sie 2026 Ihr Haus-Budget: 35%-Nettoeinkommen-Regel, 10,5% Kaufnebenkosten, Eigenkapital-Limit, 3 Budgetstufen, Zins-Stresstest & CSV-Export.",
+          keywords: "haus budgetrechner 2026, wie viel haus kann ich mir leisten, baufinanzierung budget, kaufnebenkosten eigenkapital, 35 prozent regel immobilie"
+        }
+      }
+    },
+    fields: [
+      { id: "annualIncome", label: "Annual Household Income", type: "number", defaultValue: 120000 },
+      { id: "monthlyDebts", label: "Monthly Debt Payments", type: "number", defaultValue: 500 },
+      { id: "availableCash", label: "Total Available Cash (Down Payment + Closing)", type: "number", defaultValue: 75000 },
+      { id: "interestRatePct", label: "Mortgage Interest Rate (%)", type: "number", defaultValue: 6.35 },
+      { id: "loanTermYears", label: "Loan Term (Years)", type: "number", defaultValue: 30 },
+      { id: "frontEndDtiPct", label: "Front-End DTI Limit (%)", type: "number", defaultValue: 28 },
+      { id: "backEndDtiPct", label: "Back-End DTI Limit (%)", type: "number", defaultValue: 36 }
+    ],
+    logicModule: "financial"
   },
   {
     slug: "binary-calculator",

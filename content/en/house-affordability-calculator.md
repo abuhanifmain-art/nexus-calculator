@@ -1,120 +1,121 @@
 ---
-title: "House Affordability Calculator"
-metaTitle: "House Affordability Calculator"
-description: "The most critical financial tool you will use before calling a real estate agent or falling in love with an open house."
-metaDescription: "The most critical financial tool you will use before calling a real estate agent or falling in love with an open house."
+title: "House Affordability Calculator — 2026 DTI & Budget Guide"
+metaTitle: "House Affordability Calculator 2026: DTI & Budget"
+description: "Calculate 2026 maximum home price using 28/36 Conventional, 31/43 FHA & VA rules, PMI, closing costs, cash-vs-DTI limits, rate-shock stress tests & CSV."
+metaDescription: "Calculate 2026 maximum home price using 28/36 Conventional, 31/43 FHA & VA rules, PMI, closing costs, cash-vs-DTI limits, rate-shock stress tests & CSV."
+metaKeywords: "house affordability calculator 2026, how much house can i afford, 28 36 rule calculator, mortgage affordability dti, home buying budget"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "What is the 28/36 rule in real estate?"
-    answer: "The 28/36 rule is a financial standard used by lenders to determine housing affordability. It states that your maximum household expenses (mortgage, taxes, insurance) should not exceed 28% of your gross monthly income, and your total debt obligations (housing plus car loans, student loans, etc.) should not exceed 36% of your gross monthly income."
-  - question: "What does PITI stand for?"
-    answer: "PITI stands for Principal, Interest, Taxes, and Insurance. It represents the four components that make up your total monthly mortgage payment. Lenders use the PITI amount, not just the loan principal and interest, to calculate your debt-to-income ratio and determine your affordability."
-  - question: "Should I buy the maximum house the bank approves me for?"
-    answer: "No. Banks frequently approve borrowers for loans that push their debt-to-income ratio up to 45% or even 50%. If you spend 50% of your gross income on debt, you will likely end up 'house poor,' meaning you will not have enough disposable income left over for retirement savings, vacations, or emergencies after paying taxes."
-  - question: "How do auto loans affect how much house I can afford?"
-    answer: "Auto loans drastically reduce your housing affordability. Under the 36% rule, every dollar you spend on a car payment is a dollar you cannot spend on a mortgage. Paying off a $500/month auto loan before applying for a mortgage can often increase your maximum home purchase price by $70,000 to $80,000."
-  - question: "How much should I budget for home maintenance?"
-    answer: "A widely accepted financial rule of thumb is to budget 1% to 2% of the total purchase price of your home per year for maintenance and repairs. For a $400,000 home, you should expect to spend between $4,000 and $8,000 annually on upkeep, broken appliances, and routine repairs."
+  - question: "How does the 28/36 rule determine how much house I can afford in 2026?"
+    answer: "Under the 28/36 Conventional rule, total monthly housing costs (Principal, Interest, Property Tax, Homeowners Insurance, PMI, and HOA) should not exceed 28% of gross monthly income, and total monthly debt payments (housing plus auto, student, and credit card minimums) should not exceed 36%. On USD 120,000 gross income (USD 10,000/month) with USD 500/month debt, the 28% front-end cap limits housing to USD 2,800/month."
+  - question: "Why must closing costs be deducted from available cash before calculating your down payment?"
+    answer: "Buyers routinely forget that 3% US buyer closing costs (title, appraisal, origination, prepaid escrow) come out of the exact same cash pool as your down payment. With USD 75,000 total cash on a USD 384,080 home, USD 11,522 covers closing costs, leaving USD 63,478 (16.5%) as actual down payment—pushing LTV to 83.5% and triggering USD 187/month PMI."
+  - question: "How do FHA (31/43) and VA (0% down) loans change buying power compared to Conventional?"
+    answer: "On USD 120,000 income and USD 75,000 cash, a strict 20% down Conventional loan is cash-capped at USD 326,087 (no PMI). Standard 5%+ Conventional reaches USD 384,080 with USD 187/month PMI. FHA (3.5% down, 31/43 DTI, 0.55% MIP) lifts buying power to USD 430,106, while eligible VA buyers (0% down, no monthly PMI, 2.15% funding fee) reach USD 524,234."
+  - question: "How much buying power does a 1% mortgage rate increase destroy?"
+    answer: "At a 6.35% baseline rate, maximum home price is USD 384,080. A +1.0% jump to 7.35% cuts buying power by -USD 24,719 to USD 359,361, and a +2.0% shock to 8.35% erases -USD 46,560 down to USD 337,521. Conversely, a -1.0% rate drop to 5.35% adds +USD 27,988 (USD 412,068)."
+  - question: "What is the difference between Income-Capped and Cash-Capped affordability?"
+    answer: "Every home purchase faces two independent ceilings: your Income Cap (determined by Front-End and Back-End DTI ratios) and your Cash Cap (Total Available Cash divided by Minimum Down Payment % plus Closing Cost %). Your true maximum price is always the lower of the two."
+  - question: "When does Private Mortgage Insurance (PMI) apply, and how does it affect affordability?"
+    answer: "Conventional lenders require PMI whenever Loan-to-Value (LTV) exceeds 80% (less than 20% down). At a typical 0.70% annual rate on a USD 320,603 loan, PMI adds USD 187/month directly inside your 28% front-end DTI ceiling—reducing maximum home price by roughly USD 25,000 until LTV drops to 78%."
+  - question: "What is the 2026 US FHFA conforming loan limit before a mortgage becomes Jumbo?"
+    answer: "For 2026, the FHFA baseline conforming limit for a 1-unit home is USD 832,750 (up to USD 1,249,125 in high-cost counties). Borrowing above USD 832,750 triggers Jumbo underwriting with stricter credit scores, higher down payments, and 6-18 months of cash reserves."
+  - question: "How much existing monthly debt reduces my home buying budget?"
+    answer: "Once monthly debts exceed 8% of gross monthly income (the gap between 28% front-end and 36% back-end DTI), every additional USD 100/month in car loans or credit card payments directly crowds out USD 100/month of mortgage capacity—cutting home buying power by roughly USD 14,000-USD 16,000 at 6.35%."
 ---
 
-Welcome to the **House Affordability Calculator**, the most critical financial tool you will use before calling a real estate agent or falling in love with an open house. One of the most dangerous mistakes a prospective homebuyer can make is asking a bank, *"How much will you lend me?"* Banks are in the business of selling debt, and they will almost always approve you for a mortgage that pushes your monthly budget to its absolute breaking point. 
+## How the 2026 House Affordability Calculator Works
 
-Instead, you must ask yourself, *"How much house can I actually afford without sacrificing my lifestyle, my retirement, or my peace of mind?"* 
+Determining **how much house you can afford** requires solving two simultaneous banking constraints: **monthly cash-flow underwriting** (Front-End and Back-End Debt-to-Income ratios including Principal, Interest, Taxes, Insurance, PMI, and HOA) and **upfront cash-to-close** (splitting your savings between down payment and buyer closing costs or stamp duties).
 
-In this comprehensive, 1,500+ word guide, we will break down the true mathematics of housing affordability. We will explore how our calculator utilizes the legendary 28/36 Rule, the hidden costs of homeownership that trigger buyer's remorse, the profound impact of interest rates on your purchasing power, and how to safely budget for a home so that you end up "house proud" instead of "house poor." 
+This **2026 House Affordability Calculator** replaces simplified linear estimates with an iterative fixed-point underwriting engine covering **US (`28/36` Conventional, `31/43` FHA, VA `0%` down)**, **Germany (`35%` net + `10.5%` *Kaufnebenkosten*)**, **France (HCSF `35%` + `25`-year cap)**, and **Spain (`35%` net + `80%` LTV / `30%` cash rule)**—complete with **3 Comfort Tiers**, **Loan Program Comparison**, **Rate-Shock Stress Testing**, and **CSV Export**.
 
-## How the House Affordability Calculator Works
+### Simultaneous DTI & Cash-to-Close Underwriting Formula
 
-Our free online House Affordability Calculator reverse-engineers your finances to provide a safe, objective maximum purchase price. Instead of starting with the price of the house, we start with your income and your existing debts.
+For monthly income `Y`, monthly debts `D`, total cash `C`, front/back DTI limits `f` and `b`, minimum down payment `d_{\min}`, closing cost rate `c`, and monthly housing payment `H(P)` (including P&I, tax, insurance, PMI, and HOA):
 
-To determine your true purchasing power, input the following variables:
+$$P_{\max} = \min\!\left(\sup\bigl\{P : H(P) \le \min(fY,\, bY - D)\bigr\},\;\frac{C}{d_{\min} + c}\right)$$
 
-1.  **Gross Annual Income:** Your total household income before taxes are taken out. If you and your spouse both work, combine your gross salaries.
-2.  **Monthly Debt Payments:** The total amount you spend each month on existing obligations. This includes auto loans, student loans, minimum credit card payments, and child support. Do *not* include living expenses like groceries or Netflix subscriptions.
-3.  **Down Payment:** The amount of cash you have saved specifically to put toward the equity of the home. 
-4.  **Interest Rate:** The current average Annual Percentage Rate (APR) for a mortgage in your area. 
-5.  **Loan Term:** The duration of the mortgage (typically a 30-year or 15-year fixed).
+Verify your exact monthly amortization and qualification ratios alongside our [Mortgage Calculator](/calculators/mortgage-calculator), [Debt-to-Income (DTI) Ratio Calculator](/calculators/debt-to-income-ratio-calculator), and [Down Payment Calculator](/calculators/down-payment-calculator).
 
-Once you hit "Calculate," our engine runs your numbers through strict banking algorithms to reveal three critical figures:
-*   **Maximum Home Purchase Price:** The absolute ceiling of what you should spend.
-*   **Maximum Monthly Mortgage Payment:** The safe limit for your housing budget (including Principal, Interest, Taxes, and Insurance - PITI).
-*   **The Debt-to-Income (DTI) Ratios:** A visual breakdown of how your new mortgage will impact your overall financial health.
+---
 
-## The Golden Standard: The 28/36 Rule
+## Worked US 2026 Example (`$120,000` Gross Income, `$75,000` Cash, `6.35%`)
 
-The foundation of our calculator—and the underwriting standard used by conservative lenders nationwide—is the **28/36 Rule**. This financial rule of thumb establishes two strict boundaries that your budget should not cross.
+Using our **US 2026 Conventional `28/36` preset** (`$120,000` gross household income = `$10,000/mo`, `$500/mo` auto/student debt, `$75,000` total liquid cash, `6.35%` 30-year fixed rate, `1.15%` property tax, `$1,800/yr` insurance, `$100/mo` HOA, `3.0%` closing costs, and `0.70%` PMI above `80%` LTV):
 
-### The Front-End Ratio (The 28% Rule)
-This rule states that your total housing payment should never exceed **28% of your gross monthly income**. 
-Your "total housing payment" is not just the loan principal and the interest. It is famously known as **PITI**:
-*   **P**rincipal (paying down the loan balance)
-*   **I**nterest (the bank's profit)
-*   **T**axes (local property taxes)
-*   **I**nsurance (Homeowners insurance and mandatory Private Mortgage Insurance if you put less than 20% down, plus any HOA fees).
+| Underwriting Metric | 2026 Engine Result | Key Insight |
+| :--- | :---: | :--- |
+| **Max Affordable Home Price** | **`$384,080`** | Capped by **Front-End DTI (`28.0%`)** (Cash cap: `$937,500`) |
+| **Mortgage Loan & LTV** | **`$320,603`** (`83.5%` LTV) | Well below the `$832,750` 2026 FHFA conforming limit |
+| **Cash-to-Close Split** | **`$63,478` down** + **`$11,522` closing** | `3.0%` closing costs reduce net down payment from `19.5%` to `16.5%` |
+| **All-In Monthly Housing** | **`$2,800/mo`** (`28%` / `33%` DTI) | `$1,995` P&I + `$368` Tax + `$150` Ins + `$187` PMI + `$100` HOA |
+| **Monthly Leftover (Gross)** | **`$6,700/mo`** | After `$2,800` housing + `$500` existing debts |
 
-*Example:* If your household earns $100,000 a year gross, your monthly gross income is $8,333. 
-$8,333 × 28% = **$2,333**. 
-Therefore, your total PITI payment should not exceed $2,333 a month.
+### 3-Tier Comfort Budget vs. Loan Program Matrix
 
-### The Back-End Ratio (The 36% Rule)
-This rule states that your total housing payment *plus* all of your other monthly debt obligations should not exceed **36% of your gross monthly income**. 
+| Scenario / Loan Program | DTI / Rule | Max Home Price | Monthly PMI / MIP | All-In Monthly | Limiting Factor |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **Conservative Budget** | `25% / 33%` | **`$346,431`** | `$163` | `$2,500` | Front-End DTI |
+| **Balanced Conventional (`5%+` down)** | `28% / 36%` | **`$384,080`** | `$187` | `$2,800` | Front-End DTI |
+| **Lender Stretch Budget** | `31% / 43%` | **`$421,730`** | `$210` | `$3,100` | Front-End DTI |
+| **Conventional `20%` Down (No PMI)** | `28% / 36%` | **`$326,087`** | **`$0`** | `$2,300` | **Upfront Cash (`23%`)** |
+| **FHA `3.5%` Down (`6.10%` + `0.55%` MIP)** | `31% / 43%` | **`$430,106`** | `$169` | `$3,100` | Front-End DTI |
+| **VA `0%` Down (`6.00%`, `2.15%` FF)** | `41% / 41%` | **`$524,234`** | **`$0`** | `$3,600` | Back-End DTI |
 
-*Example:* Returning to our $8,333 gross monthly income, your total allowable debt limit is $3,000 ($8,333 × 36%). 
-If you have a $500 car payment and a $400 student loan payment, you already have $900 in monthly debt. 
-$3,000 (Maximum Debt) - $900 (Existing Debt) = **$2,100**.
-Because of your car and student loans, your maximum allowable housing payment drops from $2,333 to $2,100. 
+Explore each mortgage path in detail using our [FHA Loan Calculator](/calculators/fha-loan-calculator), [VA Mortgage Calculator](/calculators/va-mortgage-calculator), [Jumbo Mortgage Calculator](/calculators/jumbo-mortgage-calculator), and [Rent vs. Buy Calculator](/calculators/rent-vs-buy-calculator).
 
-Our calculator automatically runs both the 28% and 36% calculations and caps your affordability at whichever number is lower. 
+---
 
-## The Danger of Being "House Poor"
+## Interest-Rate Shock Sensitivity (`5.35%` to `8.35%`)
 
-During the mortgage pre-approval process, you might be shocked to find that a lender is willing to approve you for a Back-End DTI of 45% or even 50%. 
+Every `0.5%` move in 30-year mortgage rates shifts buying power by roughly **`$12,000–$14,000`** on a `$120,000` income:
 
-**Do not take the maximum loan they offer you.** 
+| Mortgage Rate | Rate Shock | Max Home Price | Buying Power Shift | All-In Monthly | Lifetime Interest |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **`5.35%`** | `−1.0%` | **`$412,068`** | **`+$27,988`** | `$2,800` | `$352,248` |
+| **`5.85%`** | `−0.5%` | **`$397,640`** | `+$13,560` | `$2,800` | `$375,204` |
+| **`6.35%` (Base)** | `0.0%` | **`$384,080`** | `$0` | `$2,800` | `$397,563` |
+| **`6.85%`** | `+0.5%` | **`$371,337`** | `−$12,743` | `$2,800` | `$419,296` |
+| **`7.35%`** | `+1.0%` | **`$359,361`** | **`−$24,719`** | `$2,800` | `$440,384` |
+| **`8.35%`** | `+2.0%` | **`$337,521`** | **`−$46,560`** | `$2,800` | `$480,582` |
 
-If you spend 50% of your gross income on debt, and the IRS takes 25% of your income for taxes, you are left with a mere 25% of your paycheck to cover groceries, utilities, health insurance, childcare, gas, clothing, and retirement savings. 
+Inspect full loan schedules and prepayment strategies with our [Mortgage Amortization Calculator](/calculators/mortgage-amortization-calculator), [Amortization Calculator](/calculators/amortization-calculator), [Mortgage Payoff Calculator](/calculators/mortgage-payoff-calculator), [Mortgage Refinance Calculator](/calculators/mortgage-refinance-calculator), [HELOC Calculator](/calculators/heloc-calculator), and [APR Calculator](/calculators/apr-calculator).
 
-This scenario is called being "house poor." You live in a beautiful house, but you have zero disposable income. You cannot afford to go on vacation, you panic when a tire goes flat, and you lose sleep over utility bills. Our calculator enforces the 28/36 rule specifically to protect you from this miserable financial trap. 
+To align homeownership with your broader financial plan, check our [Rent Calculator](/calculators/rent-calculator), [Rental Property Calculator](/calculators/rental-property-calculator), [Real Estate Calculator](/calculators/real-estate-calculator), [Budget Calculator](/calculators/budget-calculator), [Savings Calculator](/calculators/savings-calculator), [Salary Calculator](/calculators/salary-calculator), [Income Tax Calculator](/calculators/income-tax-calculator), [Net Worth Calculator](/calculators/net-worth-calculator), and [Loan Calculator](/calculators/loan-calculator).
 
-## The Hidden Costs of Homeownership
+---
 
-When calculating affordability, renters often make the mistake of comparing their current rent payment directly to a quoted mortgage payment. This is incredibly dangerous because your rent is the *maximum* you will pay for housing in a given month. Your mortgage is the *minimum* you will pay. 
+## Frequently Asked Questions
 
-When you own a home, you must budget for the hidden costs:
+### How does the 28/36 rule determine how much house I can afford in 2026?
 
-### 1. Maintenance and Repairs
-When the hot water heater explodes in a rental, you call the landlord. When it explodes in your house, you write a $2,000 check to a plumber. A standard rule of thumb is to budget 1% to 2% of the home's total value per year for maintenance. On a $400,000 home, that is $4,000 to $8,000 a year just to keep the house operational. 
+Under the `28/36` Conventional rule, total monthly housing costs (Principal, Interest, Property Tax, Homeowners Insurance, PMI, and HOA) should not exceed `28%` of gross monthly income, and total monthly debt payments (housing plus auto, student, and credit card minimums) should not exceed `36%`. On `$120,000` gross income (`$10,000/month`) with `$500/month` debt, the `28%` front-end cap limits housing to **`$2,800/month`**.
 
-### 2. Rising Property Taxes
-Your fixed-rate mortgage principal and interest will never change for 30 years. However, your property taxes and homeowners insurance absolutely will. Local municipalities re-assess home values regularly. If your home goes up in value, your property taxes go up, which means your total monthly payment goes up. You must leave breathing room in your budget for these inevitable tax hikes.
+### Why must closing costs be deducted from available cash before calculating your down payment?
 
-### 3. Closing Costs
-The cash you need to buy a house is not just the down payment. You must also pay closing costs (loan origination fees, appraisals, title insurance, etc.). Closing costs generally range from **2% to 5% of the purchase price**. If you are stretching your budget to the absolute limit just to cover the down payment, you will not have the cash required to actually close the deal.
+Buyers routinely forget that `3%` US buyer closing costs (title, appraisal, origination, prepaid escrow) come out of the exact same cash pool as your down payment. With `$75,000` total cash on a `$384,080` home, `$11,522` covers closing costs, leaving `$63,478` (`16.5%`) as actual down payment — pushing LTV to `83.5%` and triggering `$187/month` PMI.
 
-## How Interest Rates Dictate Your Purchasing Power
+### How do FHA (31/43) and VA (0% down) loans change buying power compared to Conventional?
 
-One of the most eye-opening revelations provided by our calculator is the profound impact of interest rates on your purchasing power. 
+On `$120,000` income and `$75,000` cash, a strict `20%` down Conventional loan is cash-capped at **`$326,087`** (no PMI). Standard `5%+` Conventional reaches **`$384,080`** with `$187/month` PMI. FHA (`3.5%` down, `31/43` DTI, `0.55%` MIP) lifts buying power to **`$430,106`**, while eligible VA buyers (`0%` down, no monthly PMI, `2.15%` funding fee) reach **`$524,234`**.
 
-Because affordability is dictated by your maximum monthly payment, a higher interest rate means a massive chunk of your payment goes to the bank, leaving less money to actually buy the house.
+### How much buying power does a 1% mortgage rate increase destroy?
 
-**The 1% Rule:** As a general rule of thumb, every time interest rates rise by 1%, your purchasing power drops by roughly 10%. 
+At a `6.35%` baseline rate, maximum home price is `$384,080`. A `+1.0%` jump to `7.35%` cuts buying power by **`−$24,719`** to `$359,361`, and a `+2.0%` shock to `8.35%` erases **`−$46,560`** down to `$337,521`. Conversely, a `−1.0%` rate drop to `5.35%` adds **`+$27,988`** (`$412,068`).
 
-*   *Scenario A:* You can afford a $2,000/month payment. At a **4% interest rate**, that payment buys you a **$419,000** mortgage.
-*   *Scenario B:* Interest rates spike. You can still only afford a $2,000/month payment. At a **5% interest rate**, that same payment only buys you a **$372,000** mortgage.
-*   *Scenario C:* Rates climb higher. At a **6% interest rate**, that payment only buys you a **$333,000** mortgage.
+### What is the difference between Income-Capped and Cash-Capped affordability?
 
-This is why it is so critical to use our calculator to run multiple scenarios. If experts predict interest rates will rise next year, you need to understand exactly how much purchasing power you stand to lose if you wait to buy.
+Every home purchase faces two independent ceilings: your **Income Cap** (determined by Front-End and Back-End DTI ratios) and your **Cash Cap** (Total Available Cash divided by Minimum Down Payment `%` plus Closing Cost `%`). Your true maximum price is always the lower of the two.
 
-## Strategies to Increase Your House Affordability
+### When does Private Mortgage Insurance (PMI) apply, and how does it affect affordability?
 
-If the calculator gives you a maximum purchase price that is significantly lower than the housing prices in your target neighborhood, you have four distinct levers you can pull to increase your affordability:
+Conventional lenders require PMI whenever Loan-to-Value (LTV) exceeds `80%` (less than `20%` down). At a typical `0.70%` annual rate on a `$320,603` loan, PMI adds `$187/month` directly inside your `28%` front-end DTI ceiling — reducing maximum home price by roughly `$25,000` until LTV drops to `78%`.
 
-1.  **Crush Your Existing Debt:** If you pay off your $500/month car loan, that is $500 a month of cash flow that is immediately freed up. According to the calculator, freeing up $500 a month can instantly increase your maximum home purchase price by nearly $80,000!
-2.  **Save a Massive Down Payment:** If you put 20% down, you completely eliminate Private Mortgage Insurance (PMI). Removing a $200 PMI payment from your monthly obligations allows you to shift that $200 toward buying a larger, more expensive home.
-3.  **Improve Your Credit Score:** A jump from a 650 credit score to a 750 credit score will unlock significantly lower interest rates. As we saw above, lowering your interest rate by just 1% increases your purchasing power by 10%.
-4.  **Increase Your Income:** Taking on a side hustle, negotiating a raise, or waiting for a promotion directly increases the top-line number used in the 28/36 rule, instantly unlocking a higher maximum purchase price.
+### What is the 2026 US FHFA conforming loan limit before a mortgage becomes Jumbo?
 
-## Conclusion: Let Math Guide Your Emotions
+For `2026`, the FHFA baseline conforming limit for a 1-unit home is **`$832,750`** (up to `$1,249,125` in high-cost counties). Borrowing above `$832,750` triggers Jumbo underwriting with stricter credit scores, higher down payments, and `6–18` months of cash reserves.
 
-Buying a home is arguably the most emotional financial decision you will ever make. It is incredibly easy to let the dream of a big backyard or a renovated kitchen cloud your financial judgment. 
+### How much existing monthly debt reduces my home buying budget?
 
-By utilizing the **House Affordability Calculator**, you anchor your emotions to cold, hard mathematics. You establish a definitive, uncrossable boundary before you ever step foot inside a model home. By respecting the 28/36 rule and leaving breathing room for maintenance and rising taxes, you ensure that your new home remains a place of joy, comfort, and financial security for decades to come. Buying in England, Scotland, or Wales? Check UK FCA 4.5× salary multiples, LTV brackets, and 2025/2026 Stamp Duty with our [UK Mortgage Calculator](/en/tools/mortgage-calculator-uk).
+Once monthly debts exceed `8%` of gross monthly income (the gap between `28%` front-end and `36%` back-end DTI), every additional `$100/month` in car loans or credit card payments directly crowds out `$100/month` of mortgage capacity — cutting home buying power by roughly `$14,000–$16,000` at `6.35%`.
