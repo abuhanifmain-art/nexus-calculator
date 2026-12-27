@@ -1,74 +1,85 @@
 ---
 title: "Calculatrice de Retraite"
-metaTitle: "Calculatrice de Retraite : Épargne et Capital Projeté"
-description: "Estimez votre capital retraite futur à partir de votre âge, de votre épargne initiale, de vos versements mensuels et du rendement annuel composé attendu."
-metaDescription: "Calculez votre capital retraite futur avec intérêts composés mensuels, comparez vos versements et optimisez votre stratégie PER, REER ou 3e pilier."
-metaKeywords: "calculatrice de retraite, simulation épargne retraite, capital retraite, intérêts composés mensuels, PER, REER, 3e pilier, règle des 4 %, indépendance financière, rendement réel"
+metaTitle: "Calculatrice de Retraite 2026 : Capital & Revenu"
+description: "Simulez votre capital retraite nominal et réel, la phase de décumulation jusqu'à 92+ ans, l'âge légal 2026 (64 ans), la règle des 4 %, l'effort d'épargne requis et les tests de krach."
+metaDescription: "Calculatrice de retraite 2026 : capital nominal et réel net d'inflation, décumulation 92+ ans, âge légal 64 ans, règle des 4 %, effort mensuel et CSV."
+metaKeywords: "calculatrice de retraite 2026, capital retraite reel, regle des 4 pourcent, age legal retraite 64 ans, epargne retraite per, test de krach"
 faqs:
-  - question: "Quelle est la différence entre rendement nominal et rendement réel dans une simulation de retraite ?"
-    answer: "Le rendement nominal correspond à la performance affichée par vos placements avant prise en compte de la hausse des prix. Le rendement réel mesure l'accroissement effectif de votre pouvoir d'achat selon la relation de Fisher : r_réel = (1 + r_nominal) / (1 + inflation) - 1. Saisir directement un rendement réel dans la calculatrice permet d'obtenir un capital projeté en monnaie constante d'aujourd'hui, à condition d'indexer chaque année vos versements mensuels sur l'inflation."
-  - question: "Quel capital accumuler pour générer un revenu complémentaire mensuel durable à la retraite ?"
-    answer: "Selon la règle empirique des 4 % (et sa variante prudente à 3,5 % pour des retraites dépassant 30 ans), un portefeuille diversifié permet de retirer entre 3,5 % et 4 % de sa valeur initiale la première année, puis d'ajuster ce retrait à l'inflation. Pour percevoir 1 000 € ou 1 000 $ CA bruts supplémentaires par mois (12 000 par an), il faut donc viser un capital compris entre 300 000 (taux de retrait de 4 %) et environ 343 000 (taux de 3,5 %)."
-  - question: "Quelles enveloppes d'épargne retraite privilégier en France, en Belgique, en Suisse et au Canada ?"
-    answer: "Le choix dépend de votre résidence fiscale et de votre tranche marginale d'imposition. En France, le Plan d'Épargne Retraite (PER) offre une déduction fiscale à l'entrée, tandis que le PEA et l'assurance-vie privilégient la fiscalité allégée à la sortie. En Belgique, l'épargne-pension, la PLCI et l'EIP réduisent l'impôt sur le revenu. En Suisse, les rachats de 2e pilier (LPP) et le 3e pilier lié (3a) sont déductibles. Au Canada, le REER reporte l'impôt alors que le CELI exonère définitivement les gains."
-  - question: "Quel est l'impact concret de commencer à épargner à 25 ans plutôt qu'à 35 ans ?"
-    answer: "À effort identique — 10 000 € de capital initial et 400 € versés chaque mois à 6 % par an jusqu'à 65 ans —, l'épargnant qui démarre à 25 ans cumule environ 906 171 € contre 462 032 € s'il commence à 35 ans. Dix années d'avance représentent seulement 48 000 € de cotisations supplémentaires, mais génèrent près de 444 139 € de capital final en plus grâce à l'accélération exponentielle des intérêts composés."
-  - question: "Comment articuler cette simulation par capitalisation avec les pensions publiques par répartition ?"
-    answer: "Les régimes obligatoires (retraite de base CNAV et complémentaire Agirc-Arrco en France, pension légale en Belgique, AVS en Suisse, RRQ ou RPC au Canada) couvrent une fraction variable de votre dernier revenu d'activité, souvent entre 40 % et 70 %. Consultez votre relevé individuel de droits pour estimer votre future pension publique, puis utilisez cette calculatrice pour dimensionner uniquement le capital privé nécessaire afin de combler l'écart jusqu'au niveau de vie souhaité."
+  - question: "Quel est l'âge légal de départ à la retraite en France en 2026 ?"
+    answer: "En 2026, l'âge légal de départ progresse par génération vers 64 ans (entre 62 ans 9 mois et 64 ans selon la date de naissance), avec une durée de cotisation requise évoluant vers 172 trimestres pour obtenir le taux plein sans décote."
+  - question: "Pourquoi raisonner en euros constants (pouvoir d'achat réel) plutôt qu'en capital nominal ?"
+    answer: "Une inflation de 2,1 % par an érode près de la moitié du pouvoir d'achat sur 29 ans. Un capital nominal projeté de 1 016 579 € à 64 ans correspond en réalité à 556 410 € d'euros constants d'aujourd'hui—seule mesure fiable pour estimer votre train de vie futur."
+  - question: "Comment combler l'écart entre sa pension obligatoire et son revenu cible à la retraite ?"
+    answer: "Si vous visez 3 200 €/mois nets et que vos régimes obligatoires (base + Agirc-Arrco) versent 1 850 €/mois, votre épargne personnelle (PEA, Assurance-vie après 8 ans, PER) doit générer 1 350 €/mois nets—soit 1 534 €/mois bruts sous une fiscalité moyenne de 12 % sur les retraits."
+  - question: "Quelle est la différence entre l'horizon fini (92 ans) et la règle des 4 % ?"
+    answer: "L'objectif à horizon fini calcule le capital minimal pour consommer principal et rendements jusqu'à 92 ans (377 380 € réels, soit 340 €/mois d'épargne dans notre profil français). La règle des 4 % (460 227 € réels, soit 460 €/mois) offre une marge de sécurité face aux marchés baissiers et à une longévité accrue."
+  - question: "Quel est l'effet de décaler son départ de 64 à 67 ans ?"
+    answer: "Trois années supplémentaires cumulent cotisations additionnelles, intérêts composés intacts et trois années de retraits en moins. Dans notre simulation française, passer de 64 à 67 ans fait bondir le capital réel de 556 410 € à 657 138 € et porte le revenu mensuel durable de 3 482 € à 3 778 €."
+  - question: "Comment le risque de séquence des rendements menace-t-il un capital retraite ?"
+    answer: "Un krach boursier de -20 % dès la première année de retraite oblige à vendre des actifs à bas prix pour financer ses dépenses, réduisant durablement le capital restant. Notre onglet Test de Krach mesure immédiatement la survie de votre plan face à ce choc."
+  - question: "Comment la fiscalité des retraits (Assurance-vie, PEA, PER) influence-t-elle le capital requis ?"
+    answer: "En France, les retraits sur PEA (après 5 ans) et Assurance-vie (après 8 ans, abattement annuel de 4 600 €/9 200 €) subissent essentiellement les prélèvements sociaux sur la seule part de plus-values, ce qui abaisse fortement le taux effectif sur retrait total par rapport à une sortie imposable en capital d'un PER."
+  - question: "Quelles sont les grandes règles retraite 2026 aux États-Unis, en Allemagne et en Espagne ?"
+    answer: "En 2026, les plafonds IRS américains atteignent 24 500 USD (401k) et 7 500 USD (IRA) pour une pension SSA moyenne de 2 071 USD/mois ; l'Allemagne porte sa valeur de point (Rentenwert) à 42,52 € avec un plancher de 48 % vers 67 ans ; l'Espagne fixe l'âge ordinaire à 66 ans et 10 mois."
 ---
 
-Préparer sa retraite dans l'espace francophone impose d'articuler les pensions issues des régimes par répartition (CNAV et Agirc-Arrco en France, pension légale en Belgique, AVS et LPP en Suisse, RRQ ou RPC au Canada) avec une **épargne individuelle par capitalisation**. Cette calculatrice de retraite projette votre capital accumulé à l'âge de départ visé en capitalisant mois par mois votre épargne actuelle et vos versements réguliers, tout en distinguant votre effort personnel des intérêts composés générés.
+Projeter uniquement une somme nominale à l'âge de la retraite masque l'essentiel : l'érosion due à l'**inflation**, la **fiscalité sur les retraits**, le socle de votre **pension obligatoire** et la survie réelle de votre capital durant **25 à 30 ans de décumulation**.
 
-## Formule Actuarielle de Capitalisation Retraite
+Cette **Calculatrice de Retraite 2026** intègre quatre moteurs actuariels dans une seule interface : **Cycle de Vie & Décumulation jusqu'à 92+ ans**, **Effort d'Épargne Mensuel Requis**, **Sensibilité de l'Âge de Départ** et **Tests de Krach / Inflation**, calibrés aux paramètres **2026** (`âge légal 64 ans`).
 
-L'outil applique une **capitalisation mensuelle** avec cotisations constantes en fin de mois (annuité ordinaire). Pour un rendement annuel nominal $r > 0$, la valeur future du capital retraite $VF$ combine la croissance du pécule initial et celle des versements périodiques :
+## Formules en Euros Constants, Décumulation et Règle des 4 %
 
-$$VF = C_0 \left(1 + \frac{r}{12}\right)^{12t} + V \cdot \frac{\left(1 + \frac{r}{12}\right)^{12t} - 1}{\frac{r}{12}}$$
+Pour un capital nominal `W_nom`, une inflation `i`, un rendement réel en retraite `r_reel = (1 + r_post)/(1 + i) - 1`, un écart mensuel net `E_net = Cible − Pension` et une fiscalité effective sur retrait `tau` :
 
-Si $r = 0$, la projection devient simplement $VF = C_0 + 12tV$. Les paramètres du modèle sont :
+$$W_{\text{réel}} = \frac{W_{\text{nom}}}{(1 + i)^t}, \qquad W_{\text{fini}} = \frac{E_{\text{net}}}{1 - \tau} \cdot \frac{1 - (1 + r_{\text{réel}}/12)^{-12 T}}{r_{\text{réel}}/12}, \qquad W_{\text{SWR}} = \frac{12 \cdot E_{\text{net}}}{(1 - \tau) \cdot \text{SWR}}$$
 
-* **$C_0$** : **épargne actuelle** déjà constituée à votre âge présent (en euros `€`, francs suisses `CHF` ou dollars canadiens `$ CA`).
-* **$V$** : **cotisation mensuelle** constante allouée à vos supports retraite.
-* **$t = A_{\text{retraite}} - A_{\text{actuel}}$** : **horizon temporel** en années, correspondant à $N = 12t$ mois d'accumulation.
-* **$r$** : **rendement annuel attendu** sous forme décimale ($0{,}06$ pour $6\,\%$), soit un taux mensuel périodique $i = r/12$.
-* **$C_{\text{versé}} = C_0 + 12tV$** : total de vos apports personnels, permettant d'extraire les **intérêts composés** $I = VF - C_{\text{versé}}$.
+Où :
+* **W_réel** : capital exprimé en pouvoir d'achat actuel après `t` années de capitalisation.
+* **E_net / (1 − tau)** : retrait mensuel brut nécessaire pour couvrir votre complément net d'impôt.
+* **W_fini vs W_SWR** : capital suffisant sur `T` années de retraite face à la règle prudente des `4 %` (`25×` l'écart annuel brut).
 
-Pour convertir ce capital en **revenu mensuel complémentaire** ($R_m$), on applique habituellement un taux de retrait annuel soutenable $\tau_{\text{retrait}}$ compris entre $3{,}5\,\%$ et $4\,\%$ : $R_m = (VF \times \tau_{\text{retrait}})/12$. Sous une inflation annuelle $\pi$, le rendement réel équivalent vérifie la relation de Fisher : $r_{\text{réel}} = \frac{1 + r}{1 + \pi} - 1$.
+## Exemple Chiffré 2026 : 35 Ans Vers 64 Ans (`600 €/mois`, Pension `1 850 €/mois`)
 
-## Exemple Chiffré Pas à Pas : Épargner de 32 à 65 Ans
+Prenons un actif de `35` ans disposant de **`40 000 €`** investis, épargnant **`600 €/mois`** (indexés à `2 %/an`), à `6,5 %` avant retraite et `4,5 %` après avec `2,1 %` d'inflation, pour un revenu net visé de **`3 200 €/mois`** dont **`1 850 €/mois`** de pension obligatoire (**écart `1 350 €/mois`**, `12 %` de fiscalité effective sur retraits) :
 
-Une épargnante âgée de **$32\text{ ans}$** vise un départ à **$65\text{ ans}$** ($t = 33\text{ ans}$, soit $N = 396\text{ mois}$). Elle dispose d'une épargne initiale $C_0 = 15\,000\text{ €}$ (ou `$ CA`), verse $V = 450\text{ €}$ chaque mois et retient un rendement annuel net de frais de $r = 6{,}0\,\%$.
+| Scénario de Retraite (2026) | Capital Réel (Euros Constants) | Revenu Durable / Mois | Survie du Capital | Enseignement Clé |
+| :--- | :--- | :--- | :--- | :--- |
+| **Scénario Central (Départ `64` ans)** | **`556 410 €`** (`1,02 M €` nom.) | **`3 482 €/mois`** (`4 %` SWR) | **Tient jusqu'à `92+` ans** | Solde réel `366 070 €` (`147,4 %` couvert) |
+| **Départ Anticipé (`61` ans)** | `468 092 €` | `3 223 €/mois` | **Tient jusqu'à `92+` ans** | Couvre la cible dès `61` ans |
+| **Départ Décalé (`67` ans)** | **`657 138 €`** | **`3 778 €/mois`** | **Tient jusqu'à `92+` ans** | `+100 728 €` de capital réel supplémentaire |
+| **Krach Année 1 (`-20 %` SORR)** | `556 410 €` *(avant choc)* | Absorbe le krach | **Tient jusqu'à `92+` ans** | Solde réel de `147 349 €` conservé |
+| **Marché Baissier (`-1,5 %` / an)** | Croissance réduite | Marge comprimée | **Épuisé à `90` ans** | Maintenir une poche défensive à l'approche |
 
-1. **Taux mensuel et facteur composé** :
-   $$i = \frac{0{,}06}{12} = 0{,}005\;(0{,}5\,\%/\text{mois}) \qquad \text{et} \qquad (1{,}005)^{396} \approx 7{,}207098$$
-2. **Capitalisation du pécule initial ($15\,000\text{ €}$)** :
-   $$VF_{\text{initial}} = 15\,000 \times 7{,}207098 = \mathbf{108\,106{,}48\text{ €}}$$
-3. **Accumulation des $396$ versements de $450\text{ €}$** :
-   $$VF_{\text{versements}} = 450 \times \frac{7{,}207098 - 1}{0{,}005} = \mathbf{558\,638{,}86\text{ €}}$$
-4. **Patrimoine projeté et part des intérêts** :
-   $$VF = 108\,106{,}48 + 558\,638{,}86 = \mathbf{666\,745{,}34\text{ €}}$$
-   Ses apports cumulés totalisent $15\,000 + (396 \times 450) = \mathbf{193\,200{,}00\text{ €}}$. Les intérêts composés apportent **$\mathbf{473\,545{,}34\text{ €}}$**, soit **$71{,}0\,\%$** du capital final.
-5. **Pouvoir d'achat réel (inflation à $2{,}0\,\%$)** :
-   Avec des versements figés à $450\text{ €}$ nominaux, le capital final équivaut à $666\,745{,}34 / (1{,}02)^{33} = \mathbf{346\,860{,}08\text{ €}}$ en monnaie constante d'aujourd'hui (environ **$1\,012\text{ €}/\text{mois}$** à un taux de retrait prudent de $3{,}5\,\%$). Si elle indexe ses cotisations sur l'inflation chaque année, la simulation directe au taux réel ($r_{\text{réel}} \approx 3{,}92\,\%$) porte son capital constant à **$\mathbf{418\,141{,}33\text{ €}}$**.
+## Calculatrices Retraite, Placement et Fiscalité Associées
 
-## Tableau Comparatif : Impact de l'Âge de Démarrage sur le Capital à 65 Ans
+Complétez votre bilan patrimonial avec le [Calculateur 401(k)](/fr/calculatrices/calculateur-401k), la [Calculatrice Roth IRA](/fr/calculatrices/calculatrice-roth-ira), le [Calculateur de Sécurité Sociale](/fr/calculatrices/calculateur-de-securite-sociale), le [Calculateur RMD](/fr/calculatrices/calculateur-rmd), la [Calculatrice FIRE Retraite Anticipée](/fr/calculatrices/calculatrice-fire-retraite-anticipee), le [Calculateur de Rente](/fr/calculatrices/calculateur-rente), le [Calculateur de Versement de Rente](/fr/calculatrices/calculateur-de-versement-de-rente) et le [Calculateur Droits de Succession](/fr/calculatrices/calculateur-droits-de-succession).
 
-Pour un capital initial identique de **$10\,000\text{ €}$** et un versement mensuel de **$400\text{ €}$**, le tableau suivant compare le patrimoine accumulé à **$65\text{ ans}$** selon l'âge de départ et trois profils de rendement annuel net ($4\,\%$ prudent, $6\,\%$ équilibré, $8\,\%$ dynamique) :
+Simulez la croissance long terme de vos placements dans la [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement), la [Calculatrice de Rendement S&P 500](/fr/calculatrices/calculatrice-de-rendement-sp500), la [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes), le [Calculateur Fonds Communs](/fr/calculatrices/calculateur-fonds-communs), la [Calculatrice Réinvestissement des Dividendes](/fr/calculatrices/calculatrice-de-reinvestissement-des-dividendes), le [Calculateur Rendement Moyen](/fr/calculatrices/calculateur-rendement-moyen) et le [Calculateur Valeur Future](/fr/calculatrices/calculateur-valeur-future).
 
-| Âge initial | Horizon | Total versé | Rendement 4 % | Rendement 6 % | Rendement 8 % |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **25 ans** | 40 ans | 202 000 € | 522 183 € | 906 171 € | 1 639 137 € |
-| **30 ans** | 35 ans | 178 000 € | 405 950 € | 651 120 € | 1 080 478 € |
-| **35 ans** | 30 ans | 154 000 € | 310 755 € | 462 032 € | 705 501 € |
-| **40 ans** | 25 ans | 130 000 € | 232 789 € | 321 847 € | 453 812 € |
-| **45 ans** | 20 ans | 106 000 € | 168 936 € | 217 918 € | 284 876 € |
-| **50 ans** | 15 ans | 82 000 € | 116 639 € | 140 868 € | 171 485 € |
+Sécurisez votre épargne de précaution, votre inflation et votre impôt via le [Calculateur d'Obligations](/fr/calculatrices/calculateur-d-obligations), la [Calculatrice Certificat de Dépôt](/fr/calculatrices/calculatrice-de-certificat-de-depot), la [Calculatrice Compte Épargne Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement), la [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne), la [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation), la [Calculatrice Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu) et le [Calculateur de Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net).
 
-À $6\,\%$ annuels, démarrer à $25\text{ ans}$ plutôt qu'à $40\text{ ans}$ requiert seulement $72\,000\text{ €}$ de versements supplémentaires, mais fait presque **tripler** le capital final ($906\,171\text{ €}$ contre $321\,847\text{ €}$).
+## Questions Fréquentes
 
-## Conseils Pratiques et Pièges Courants de la Planification Retraite
+### Quel est l'âge légal de départ à la retraite en France en 2026 ?
+En `2026`, l'âge légal de départ progresse par génération vers `64` ans (entre `62` ans `9` mois et `64` ans selon la date de naissance), avec une durée de cotisation requise évoluant vers `172` trimestres pour obtenir le taux plein sans décote.
 
-* **Raisonner en rendement net de frais de gestion** : Les frais récurrents des contrats d'épargne amputent silencieusement la composition. Dans l'exemple sur $33\text{ ans}$, un écart de $1{,}5\,\%$ de frais annuels abaisse le taux net de $6{,}0\,\%$ à $4{,}5\,\%$ et réduit le pécule final de **$666\,745\text{ €}$ à $474\,367\text{ €}$**, soit **$192\,378\text{ €}$** d'érosion cumulée.
-* **Intégrer la fiscalité de sortie selon votre juridiction** : Les enveloppes déductibles à l'entrée (PER en France, REER au Canada, 3e pilier 3a en Suisse, épargne-pension en Belgique) sont fiscalisées lors du déblocage en capital ou en rente. Appliquez un taux marginal anticipé à la retraite, à la différence des comptes exonérés de plus-values comme le CELI canadien ou le PEA français hors prélèvements sociaux.
-* **Maîtriser le risque de séquence des rendements** : Une correction boursière juste avant la liquidation fragilise durablement la rente. Désensibilisez progressivement votre portefeuille vers des supports sécurisés (obligations d'État, fonds en euros, certificats de placement garanti) entre $5$ et $10\text{ ans}$ avant l'échéance.
-* **Actualiser régulièrement votre trajectoire** : Révisez la simulation tous les deux à trois ans avec votre encours réel et vos relevés officiels de retraite publique pour ajuster sereinement votre effort mensuel.
+### Pourquoi raisonner en euros constants (pouvoir d'achat réel) plutôt qu'en capital nominal ?
+Une inflation de `2,1 %` par an érode près de la moitié du pouvoir d'achat sur `29` ans. Un capital nominal projeté de `1 016 579 €` à `64` ans correspond en réalité à `556 410 €` d'euros constants d'aujourd'hui—seule mesure fiable pour estimer votre train de vie futur.
+
+### Comment combler l'écart entre sa pension obligatoire et son revenu cible à la retraite ?
+Si vous visez `3 200 €/mois` nets et que vos régimes obligatoires (base + Agirc-Arrco) versent `1 850 €/mois`, votre épargne personnelle (PEA, Assurance-vie après `8` ans, PER) doit générer `1 350 €/mois` nets—soit `1 534 €/mois` bruts sous une fiscalité moyenne de `12 %` sur les retraits.
+
+### Quelle est la différence entre l'horizon fini (92 ans) et la règle des 4 % ?
+L'objectif à horizon fini calcule le capital minimal pour consommer principal et rendements jusqu'à `92` ans (`377 380 €` réels, soit `340 €/mois` d'épargne dans notre profil français). La règle des `4 %` (`460 227 €` réels, soit `460 €/mois`) offre une marge de sécurité face aux marchés baissiers et à une longévité accrue.
+
+### Quel est l'effet de décaler son départ de 64 à 67 ans ?
+Trois années supplémentaires cumulent cotisations additionnelles, intérêts composés intacts et trois années de retraits en moins. Dans notre simulation française, passer de `64` à `67` ans fait bondir le capital réel de `556 410 €` à `657 138 €` et porte le revenu mensuel durable de `3 482 €` à `3 778 €`.
+
+### Comment le risque de séquence des rendements menace-t-il un capital retraite ?
+Un krach boursier de `-20 %` dès la première année de retraite oblige à vendre des actifs à bas prix pour financer ses dépenses, réduisant durablement le capital restant. Notre onglet **Test de Krach** mesure immédiatement la survie de votre plan face à ce choc.
+
+### Comment la fiscalité des retraits (Assurance-vie, PEA, PER) influence-t-elle le capital requis ?
+En France, les retraits sur PEA (après `5` ans) et Assurance-vie (après `8` ans, abattement annuel de `4 600 €/9 200 €`) subissent essentiellement les prélèvements sociaux sur la seule part de plus-values, ce qui abaisse fortement le taux effectif sur retrait total par rapport à une sortie imposable en capital d'un PER.
+
+### Quelles sont les grandes règles retraite 2026 aux États-Unis, en Allemagne et en Espagne ?
+En `2026`, les plafonds IRS américains atteignent `$24,500` (401k) et `$7,500` (IRA) pour une pension SSA moyenne de `$2,071/mois` ; l'Allemagne porte sa valeur de point (*Rentenwert*) à `42,52 €` avec un plancher de `48 %` vers `67` ans ; l'Espagne fixe l'âge ordinaire à `66` ans et `10` mois.

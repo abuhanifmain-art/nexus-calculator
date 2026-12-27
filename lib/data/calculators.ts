@@ -458,14 +458,60 @@ const baseCalculators: CalculatorDef[] = [
     },
     title: "Retirement Calculator",
     category: "Financial",
-    description: "Calculate how much you need to save to retire comfortably.",
+    description: "Plan full-lifecycle retirement savings and drawdown to age 92+ with inflation-adjusted real purchasing power, 2026 Social Security & IRS limits, savings-gap solver, and crash stress tests.",
     meta: {
-      title: "Retirement Calculator | Plan Your Financial Future",
-      description: "Estimate your retirement savings, see the power of compound interest, and plan your financial future with our free and highly accurate Retirement Calculator.",
-      keywords: "retirement calculator, retirement planning, savings calculator, compound interest",
-      lastUpdated: "2025-03-01"
+      title: "Retirement Calculator 2026: Nest Egg, Income & Gap",
+      description: "2026 Retirement Calculator: model nominal & real nest egg, drawdown to age 92+, 2026 SSA & IRS limits, monthly savings solver, crash stress test & CSV.",
+      keywords: "retirement calculator 2026, retirement income calculator, inflation adjusted retirement savings, 4 percent rule calculator, retirement gap solver, sequence of returns",
+      lastUpdated: "2026-12-25"
     },
-    fields: [], // Handled by custom view
+    translations: {
+      es: {
+        title: "Calculadora de Jubilación",
+        description: "Planifica tu ahorro y desacumulación hasta los 92+ años ajustados por inflación, edad legal 2026 (66 años y 10 meses), brecha pensional, regla del 4 % y pruebas de estrés.",
+        meta: {
+          title: "Calculadora de Jubilación 2026: Ahorro y Pensión",
+          description: "Calculadora de jubilación 2026: proyecta capital nominal y real, desacumulación hasta 92+ años, edad legal 66a 10m, brecha pensional, regla del 4 % y CSV.",
+          keywords: "calculadora de jubilacion 2026, ahorro para el retiro, regla del 4 por ciento, edad jubilacion espana 2026, brecha pensional, plan de pensiones"
+        }
+      },
+      fr: {
+        title: "Calculatrice de Retraite",
+        description: "Simulez votre capital retraite nominal et réel, la phase de décumulation jusqu'à 92+ ans, l'âge légal 2026 (64 ans), la règle des 4 %, l'effort d'épargne requis et les tests de krach.",
+        meta: {
+          title: "Calculatrice de Retraite 2026 : Capital & Revenu",
+          description: "Calculatrice de retraite 2026 : capital nominal et réel net d'inflation, décumulation 92+ ans, âge légal 64 ans, règle des 4 %, effort mensuel et CSV.",
+          keywords: "calculatrice de retraite 2026, capital retraite reel, regle des 4 pourcent, age legal retraite 64 ans, epargne retraite per, test de krach"
+        }
+      },
+      de: {
+        title: "Rentenrechner",
+        description: "Berechnen Sie Ihre Rentenlücke 2026, reales Alterskapital nach Inflation, Entnahmephase bis 92+ Jahre, Rentenwert 42,52 € (48 % Niveau), Sparraten-Rechner & Krisen-Stresstest.",
+        meta: {
+          title: "Rentenrechner 2026: Rentenlücke & Kapitalbedarf",
+          description: "Rentenrechner 2026: Rentenlücke schließen, reales Kapital nach Inflation, Entnahme bis 92+, Rentenwert 42,52 € (48 % Niveau), 4-%-Regel, Stresstest & CSV.",
+          keywords: "rentenrechner 2026, rentenluecke berechnen, altersvorsorge rechner, rentenwert 42 52 euro, regelaltersgrenze 67, entnahmeplan 4 prozent regel"
+        }
+      }
+    },
+    defaultValues: {
+      currentAge: 35,
+      retirementAge: 67,
+      currentSavings: 65000,
+      monthlyContribution: 900,
+      preRetirementReturnPct: 7.0,
+      inflationRatePct: 2.5,
+      desiredMonthlyIncomeToday: 5500
+    },
+    fields: [
+      { id: "currentAge", label: "Current Age", type: "number", defaultValue: 35, min: 18, max: 80 },
+      { id: "retirementAge", label: "Target Retirement Age", type: "number", defaultValue: 67, min: 40, max: 88 },
+      { id: "currentSavings", label: "Current Retirement Savings", type: "currency", defaultValue: 65000, min: 0 },
+      { id: "monthlyContribution", label: "Monthly Contribution", type: "currency", defaultValue: 900, min: 0 },
+      { id: "preRetirementReturnPct", label: "Expected Annual Return (%)", type: "percent", defaultValue: 7.0, min: 0, max: 20, step: 0.25 },
+      { id: "inflationRatePct", label: "Expected Inflation Rate (%)", type: "percent", defaultValue: 2.5, min: 0, max: 12, step: 0.1 },
+      { id: "desiredMonthlyIncomeToday", label: "Target Monthly Income (Today's Money)", type: "currency", defaultValue: 5500, min: 0 }
+    ],
     logicModule: "financial"
   },
   {

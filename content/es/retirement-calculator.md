@@ -1,88 +1,85 @@
 ---
 title: "Calculadora de Jubilación"
-metaTitle: "Calculadora de Jubilación | Planifica tu Futuro Financiero"
-description: "Proyecta el patrimonio final para tu jubilación combinando ahorros actuales, aportaciones mensuales y capitalización compuesta, y estima tu renta mensual sostenible."
-metaDescription: "Calcula cuánto dinero acumularás al jubilarte según tu edad, ahorro inicial y aporte mensual. Evalúa el interés compuesto y tu renta segura."
-metaKeywords: "calculadora de jubilación, planificar retiro, ahorros para la jubilación, interés compuesto, regla del 4 por ciento, pensión privada, independencia financiera"
+metaTitle: "Calculadora de Jubilación 2026: Ahorro y Pensión"
+description: "Planifica tu ahorro y desacumulación hasta los 92+ años ajustados por inflación, edad legal 2026 (66 años y 10 meses), brecha pensional, regla del 4 % y pruebas de estrés."
+metaDescription: "Calculadora de jubilación 2026: proyecta capital nominal y real, desacumulación hasta 92+ años, edad legal 66a 10m, brecha pensional, regla del 4 % y CSV."
+metaKeywords: "calculadora de jubilacion 2026, ahorro para el retiro, regla del 4 por ciento, edad jubilacion espana 2026, brecha pensional, plan de pensiones"
 faqs:
-  - question: "¿Cuánto dinero necesito acumular para jubilarme con tranquilidad?"
-    answer: "Una referencia contrastada consiste en multiplicar por 25 el gasto anual neto que no cubrirá tu pensión pública. Por ejemplo, si prevés gastar 30.000 € al año y recibirás 18.000 € de pensión estatal, tus ahorros privados deben generar 12.000 € anuales, lo que sitúa tu capital objetivo en torno a 300.000 € en poder adquisitivo actual."
-  - question: "¿Qué tasa de rendimiento anual conviene introducir en la calculadora de jubilación?"
-    answer: "Para una cartera diversificada de renta variable a largo plazo, el rendimiento nominal histórico se mueve entre el 7 % y el 9 % anual. Sin embargo, si prefieres ver el resultado en euros de poder adquisitivo actual, resulta más prudente introducir una rentabilidad real neta de inflación y comisiones de entre el 4 % y el 5,5 % anual."
-  - question: "¿Por qué empezar a ahorrar a los 25 años produce mucho más patrimonio que empezar a los 35?"
-    answer: "Porque el crecimiento del interés compuesto es exponencial y concentra la mayor generación de riqueza en la última década de acumulación. Aportar 400 € mensuales desde los 25 hasta los 65 años requiere solo 48.000 € adicionales respecto a empezar a los 35, pero puede generar más de 690.000 € extra al vencimiento gracias a diez años adicionales de reinversión."
-  - question: "¿Cómo afecta la inflación al saldo final proyectado por la calculadora?"
-    answer: "La inflación reduce el poder de compra real de cada euro acumulado. Si tu fondo alcanza 636.920 € nominales dentro de 30 años con una inflación media del 2,5 % anual, su capacidad real de compra equivaldrá a unos 303.647 € actuales. Por ello conviene deflactar siempre la cifra nominal o simular directamente con rendimientos reales."
-  - question: "¿Qué es el riesgo de secuencia de rendimientos al aproximarse a la jubilación?"
-    answer: "Consiste en sufrir caídas bursátiles severas durante los cinco años previos o posteriores al inicio del retiro, cuando ya necesitas retirar dinero cada mes. Vender activos con pérdidas para financiar gastos corrientes reduce de forma irreversible la base de capital que debería recuperarse en el siguiente ciclo alcista."
+  - question: "¿Cuál es la edad ordinaria de jubilación en España en 2026?"
+    answer: "En 2026 la edad ordinaria legal de jubilación en España es de 66 años y 10 meses si has cotizado menos de 38 años y 3 meses, o de 65 años si acreditas 38 años y 3 meses o más de cotización. El calendario transitorio culminará en los 67 años en 2027."
+  - question: "¿Por qué es imprescindible descontar la inflación al calcular el capital para el retiro?"
+    answer: "Una inflación moderada del 2,2 % anual duplica el coste de la vida en 32 años. Un saldo nominal proyectado de 1.158.097 € a los 67 años equivale en poder adquisitivo real a 577.187 € de hoy—la única cifra fiable para planificar tus gastos mensuales."
+  - question: "¿Qué es la brecha pensional y cómo se cierra con inversión privada?"
+    answer: "La brecha pensional es la diferencia entre tus ingresos mensuales netos deseados en jubilación y tu pensión pública estimada. Si necesitas 2.900 €/mes netos y tu pensión pública cubre 1.600 €/mes, tu cartera privada debe financiar 1.300 €/mes netos (unos 1.444 €/mes brutos con un 10 % de impuesto efectivo al retirar)."
+  - question: "¿En qué se diferencian el objetivo a horizonte finito y la regla del 4 %?"
+    answer: "El objetivo a horizonte finito calcula el capital mínimo para consumir principal y rendimientos hasta la edad objetivo (92 años), exigiendo 331.177 € reales (241 €/mes de ahorro) en nuestro perfil español. La regla del 4 % (433.333 € reales, o 370 €/mes) busca preservar capital frente a crisis prolongadas o mayor longevidad."
+  - question: "¿Qué límites de aportación fiscal rigen en los planes de pensiones en España en 2026?"
+    answer: "En España la aportación individual deducible en IRPF para planes de pensiones está limitada a 1.500 € anuales (con el límite del 30 % de los rendimientos del trabajo y actividades económicas), ampliable en hasta 8.500 € adicionales mediante planes de pensiones de empleo (hasta 10.000 € totales), y los autónomos disponen de hasta 4.250 € extra en planes simplificados."
+  - question: "¿Qué impacto tiene jubilarse 3 años antes o retrasar el retiro 3 años?"
+    answer: "Cada año adicional de trabajo suma aportaciones, añade un año extra de interés compuesto y acorta un año la fase de retiros. En nuestro ejemplo español, pasar de 64 a 70 años eleva el capital real de 489.956 € a 676.333 € y sube la renta sostenible mensual de 3.070 € a 3.629 €."
+  - question: "¿Cómo afecta el riesgo de secuencia de retornos (krach inicial) al jubilarte?"
+    answer: "Sufrir una caída del -20 % en el primer año de jubilación mientras retiras dinero obliga a vender participaciones en mínimos. Nuestro simulador de estrés comprueba si tu cartera aguanta ese choque y un entorno de inflación alta (+1,5 %) hasta los 92+ años."
+  - question: "¿Cómo se comparan los sistemas de jubilación 2026 en EE. UU., Alemania y Francia?"
+    answer: "En 2026 EE. UU. fija topes de 24.500 USD en 401(k) y 7.500 USD en IRA con pensión media SSA de 2.071 USD/mes; Alemania eleva su Rentenwert a 42,52 € por punto con nivel legal del 48 % rumbo a los 67 años; y Francia avanza progresivamente hacia la edad legal de 64 años (172 trimestres)."
 ---
 
-Planificar la jubilación convierte la incertidumbre laboral y demográfica en una hoja de ruta financiera cuantificable. Ante las presiones estructurales sobre las pensiones públicas en España y Latinoamérica, construir un patrimonio complementario resulta decisivo para conservar tu nivel de vida tras el retiro.
+Planificar la jubilación mirando solo un saldo nominal futuro es engañoso: sin ajustar por **inflación**, **impuestos al reembolso**, **pensión pública estimada** y **fase de desacumulación hasta los 92+ años**, es imposible saber si tu ahorro cubrirá realmente tu nivel de vida.
 
-Esta **Calculadora de Jubilación** proyecta tu capital desde tu **edad actual** hasta tu **edad de jubilación**, combinando tus **ahorros actuales**, tu **contribución mensual** constante y el **rendimiento anual esperado**. Así separa con exactitud cuánto procede de tus aportaciones directas y cuánto aporta la capitalización compuesta mes a mes.
+Esta **Calculadora de Jubilación 2026** modela tu ciclo financiero completo en cuatro pestañas: **Ciclo y Desacumulación (Real vs. Nominal)**, **Calculador Inverso de Ahorro Mensual**, **Sensibilidad de Edad de Retiro** y **Pruebas de Estrés (Krach e Inflación)**, adaptada al calendario legal español de **2026 (`66` años y `10` meses)**.
 
-## Ecuaciones Matemáticas de Acumulación para la Jubilación
+## Ecuaciones de Poder Adquisitivo Real, Desacumulación y Regla del 4 %
 
-El modelo reproduce la acumulación de un fondo mediante capitalización mensual ordinaria: cada aportación se abona al cierre del mes y genera rendimientos desde el periodo siguiente.
+Para un capital futuro nominal `W_nom`, inflación anual `i`, rentabilidad real en jubilación `r_real = (1 + r_post)/(1 + i) - 1`, brecha mensual neta `B_neta = Meta − Pensión` e impuesto efectivo sobre retiros `tau`:
 
-### 1. Valor Futuro con Aportaciones Mensuales Constantes
+$$W_{\text{real}} = \frac{W_{\text{nom}}}{(1 + i)^t}, \qquad W_{\text{finito}} = \frac{B_{\text{neta}}}{1 - \tau} \cdot \frac{1 - (1 + r_{\text{real}}/12)^{-12 T}}{r_{\text{real}}/12}, \qquad W_{\text{SWR}} = \frac{12 \cdot B_{\text{neta}}}{(1 - \tau) \cdot \text{SWR}}$$
 
-El patrimonio final proyectado ($VF$) suma el crecimiento compuesto del saldo inicial ($P$) y el valor futuro de la serie de contribuciones mensuales ($C$) durante $n$ meses:
+Donde:
+* **W_real**: capital acumulado en euros constantes de hoy tras `t` años de ahorro.
+* **B_neta / (1 − tau)**: retirada mensual bruta necesaria para cubrir tu brecha neta después de impuestos del ahorro.
+* **W_finito vs. W_SWR**: capital exacto para agotar fondos en `T` años de retiro frente a la regla del `4 %` (`25×` brecha anual bruta).
 
-$$VF = P \cdot (1 + r_m)^n + C \cdot \frac{(1 + r_m)^n - 1}{r_m}$$
+## Ejemplo Práctico 2026: 35 Años Rumbo a los 67 (`550 €/mes`, Pensión `1.600 €/mes`)
 
-A partir de ese saldo se obtienen las contribuciones totales ($A_{\text{total}} = P + C \cdot n$) y el crecimiento compuesto neto ($I_{\text{total}} = VF - A_{\text{total}}$). Sus variables son:
+Supongamos una persona de `35` años con **`35.000 €`** ahorrados, que invierte **`550 €/mes`** (subiendo `2 %` anual) al `6,5 %` previo y `4,5 %` en jubilación con `2,2 %` de inflación, buscando **`2.900 €/mes`** netos actuales junto a una pensión pública estimada de **`1.600 €/mes`** (**brecha de `1.300 €/mes`**, `10 %` impuesto efectivo al retirar):
 
-* **$VF$ (Ahorros proyectados):** capital nominal acumulado al cumplir la edad de jubilación.
-* **$P$ (Ahorros actuales):** patrimonio invertido disponible al iniciar la simulación.
-* **$C$ (Contribución mensual):** importe constante depositado al cierre de cada mes.
-* **$r_m$ (Tasa mensual):** rendimiento nominal anual dividido entre doce ($r_{\text{anual}} / 12$), equivalente a $\text{TAE} = (1 + r_m)^{12} - 1$.
-* **$n$ (Horizonte en meses):** total de cuotas mensuales hasta el retiro, es decir, doce veces los años restantes.
+| Escenario de Jubilación (2026) | Capital Real (Euros de Hoy) | Renta Sostenible / Mes | Duración del Capital | Conclusión Práctica |
+| :--- | :--- | :--- | :--- | :--- |
+| **Plan Base (Retiro a los `67`)** | **`577.187 €`** (`1,16 M €` nom.) | **`3.332 €/mes`** (`4 %` SWR) | **Supera los `92+` años** | Legado real `450.200 €` (`174,3 %` cubierto) |
+| **Retiro Anticipado (Edad `64`)** | `489.956 €` | `3.070 €/mes` | **Supera los `92+` años** | Margen positivo de `+170 €/mes` sobre meta |
+| **Retrasar 3 Años (Edad `70`)** | **`676.333 €`** | **`3.629 €/mes`** | **Supera los `92+` años** | `+99.146 €` extra en capital real |
+| **Krach Año 1 (`-20 %` SORR)** | `577.187 €` *(previo)* | Resiste el choque | **Supera los `92+` años** | Legado real baja a `244.260 €` sin agotarse |
+| **Inflación Alta (`+1,5 %` anual)** | Menor poder real | Presión en retiros | **Se agota a los `91`** | Conviene mantener renta variable diversificada |
 
-### 2. Ajuste por Inflación y Tasa de Retiro Segura
+## Calculadoras Relacionadas de Jubilación, Inversión e Impuestos
 
-Dado que una proyección nominal a treinta años sobreestima el consumo real futuro, conviene deflactar el saldo con la inflación anual ($\pi$) y aplicar la **ecuación de Fisher**:
+Profundiza en cada pilar del retiro con la [Calculadora 401(k)](/es/calculadoras/calculadora-401k), la [Calculadora Roth IRA](/es/calculadoras/calculadora-roth-ira), la [Calculadora de Seguro Social](/es/calculadoras/calculadora-de-seguro-social), la [Calculadora RMD](/es/calculadoras/calculadora-rmd), la [Calculadora FIRE Retiro Anticipado](/es/calculadoras/calculadora-fire-retiro-anticipado), la [Calculadora de Anualidad](/es/calculadoras/calculadora-anualidad), la [Calculadora de Pagos de Anualidades](/es/calculadoras/calculadora-de-pagos-de-anualidades) y la [Calculadora de Impuestos Sucesorios](/es/calculadoras/calculadora-de-impuestos-sucesorios).
 
-$$VF_{\text{real}} = \frac{VF}{(1 + \pi)^t}, \qquad r_{\text{real}} = \frac{1 + \text{TAE}}{1 + \pi} - 1$$
+Proyecta tu cartera a largo plazo en la [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones), la [Calculadora de Rendimiento S&P 500](/es/calculadoras/calculadora-de-rendimiento-sp500), la [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto), la [Calculadora de Fondos Mutuos](/es/calculadoras/calculadora-fondos-mutuos), la [Calculadora de Reinversión de Dividendos](/es/calculadoras/calculadora-de-reinversion-de-dividendos), la [Calculadora de Rendimiento Promedio](/es/calculadoras/calculadora-rendimiento-promedio) y la [Calculadora de Valor Futuro](/es/calculadoras/calculadora-valor-futuro).
 
-Para transformar el fondo acumulado en una renta sostenible durante tres décadas sin agotar el capital, la referencia más extendida es la **Regla del 4 %** del estudio Trinity para carteras diversificadas. Según este criterio, la renta anual inicial sostenible equivale al 4 % del patrimonio final, exigiendo acumular veinticinco veces el gasto anual neto no cubierto por la pensión pública. Si deseas una seguridad adicional para retiros tempranos superiores a treinta y cinco años, conviene trabajar con tasas más conservadoras de entre el 3,25 % y el 3,50 %.
+Combina tu colchón de renta fija, inflación y fiscalidad con la [Calculadora de Bonos](/es/calculadoras/calculadora-de-bonos), la [Calculadora de Certificado de Depósito](/es/calculadoras/calculadora-de-certificado-de-deposito), la [Calculadora de Cuenta de Ahorros de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento), la [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros), la [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion), la [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos) y la [Calculadora de Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto).
 
-## Ejemplo Práctico Paso a Paso: Plan de Retiro de los 35 a los 65 Años
+## Preguntas Frecuentes
 
-Evaluemos a un ahorrador de **35 años** que fija su retiro a los **65 años** (30 años o 360 meses) con estos parámetros:
+### ¿Cuál es la edad ordinaria de jubilación en España en 2026?
+En `2026` la edad ordinaria legal de jubilación en España es de `66` años y `10` meses si has cotizado menos de `38` años y `3` meses, o de `65` años si acreditas `38` años y `3` meses o más de cotización. El calendario transitorio culminará en los `67` años en `2027`.
 
-* **Ahorros actuales:** 15.000 €
-* **Contribución mensual:** 400 €
-* **Rendimiento anual nominal:** 7,20 % (tasa mensual exacta del 0,60 % o 0,006; TAE del 7,44 %)
+### ¿Por qué es imprescindible descontar la inflación al calcular el capital para el retiro?
+Una inflación moderada del `2,2 %` anual duplica el coste de la vida en `32` años. Un saldo nominal proyectado de `1.158.097 €` a los `67` años equivale en poder adquisitivo real a `577.187 €` de hoy—la única cifra fiable para planificar tus gastos mensuales.
 
-1. **Factor compuesto a 360 meses:** elevando 1,006 a la potencia 360 resulta un multiplicador de **8,615353**.
-2. **Proyección de capital inicial y aportaciones:**
-   * Ahorro inicial capitalizado: 15.000 × 8,615353 = **129.230,29 €**.
-   * Cuotas mensuales capitalizadas: 400 × (8,615353 − 1) / 0,006 = **507.690,18 €**.
-3. **Patrimonio final y desglose:**
-   * **Ahorros proyectados:** **636.920,47 €**.
-   * **Contribuciones totales:** 15.000 + (400 × 360) = **159.000,00 €**.
-   * **Crecimiento compuesto neto:** **477.920,47 €**, demostrando que el **75,04 %** del fondo proviene únicamente de intereses reinvertidos.
-4. **Poder adquisitivo actual y renta mensual:**
-   Con una inflación media del 2,50 % anual durante 30 años (factor 2,097568), el fondo equivale a **303.647,17 €** actuales (rentabilidad real de Fisher del **4,82 %**). Bajo la Regla del 4 %, respalda una renta inicial de **2.123,07 €/mes nominales**, equivalentes a **1.012,16 €/mes en poder de compra actual**, complementarios a la pensión estatal.
+### ¿Qué es la brecha pensional y cómo se cierra con inversión privada?
+La brecha pensional es la diferencia entre tus ingresos mensuales netos deseados en jubilación y tu pensión pública estimada. Si necesitas `2.900 €/mes` netos y tu pensión pública cubre `1.600 €/mes`, tu cartera privada debe financiar `1.300 €/mes` netos (unos `1.444 €/mes` brutos con un `10 %` de impuesto efectivo al retirar).
 
-## Tabla Comparativa: El Coste de Retrasar el Inicio del Ahorro
+### ¿En qué se diferencian el objetivo a horizonte finito y la regla del 4 %?
+El objetivo a horizonte finito calcula el capital mínimo para consumir principal y rendimientos hasta la edad objetivo (`92` años), exigiendo `331.177 €` reales (`241 €/mes` de ahorro) en nuestro perfil español. La regla del `4 %` (`433.333 €` reales, o `370 €/mes`) busca preservar capital frente a crisis prolongadas o mayor longevidad.
 
-La tabla compara cinco perfiles con **10.000 € iniciales**, **400 €/mes** al **7,20 % nominal anual** y jubilación a los **65 años**:
+### ¿Qué límites de aportación fiscal rigen en los planes de pensiones en España en 2026?
+En España la aportación individual deducible en IRPF para planes de pensiones está limitada a `1.500 €` anuales (con el límite del `30 %` de los rendimientos del trabajo y actividades económicas), ampliable en hasta `8.500 €` adicionales mediante planes de pensiones de empleo (hasta `10.000 €` totales), y los autónomos disponen de hasta `4.250 €` extra en planes simplificados.
 
-| Edad (Plazo) | Aportaciones | Interés Compuesto | Patrimonio Final | Peso Interés | Renta 4 % |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **25 años (40 a.)** | 202.000,00 € | 1.085.391,52 € | **1.287.391,52 €** | 84,3 % | 4.291,31 €/mes |
-| **30 años (35 a.)** | 178.000,00 € | 701.044,43 € | **879.044,43 €** | 79,8 % | 2.930,15 €/mes |
-| **35 años (30 a.)** | 154.000,00 € | 439.843,70 € | **593.843,70 €** | 74,1 % | 1.979,48 €/mes |
-| **45 años (20 a.)** | 106.000,00 € | 149.530,68 € | **255.530,68 €** | 58,5 % | 851,77 €/mes |
-| **50 años (15 a.)** | 82.000,00 € | 76.364,73 € | **158.364,73 €** | 48,2 % | 527,88 €/mes |
+### ¿Qué impacto tiene jubilarse 3 años antes o retrasar el retiro 3 años?
+Cada año adicional de trabajo suma aportaciones, añade un año extra de interés compuesto y acorta un año la fase de retiros. En nuestro ejemplo español, pasar de `64` a `70` años eleva el capital real de `489.956 €` a `676.333 €` y sube la renta sostenible mensual de `3.070 €` a `3.629 €`.
 
-Empezar a los 25 años en lugar de a los 35 exige solo **48.000 € adicionales**, pero genera **693.547,82 € extra** al llegar a los 65 años gracias a una década adicional de capitalización.
+### ¿Cómo afecta el riesgo de secuencia de retornos (krach inicial) al jubilarte?
+Sufrir una caída del `-20 %` en el primer año de jubilación mientras retiras dinero obliga a vender participaciones en mínimos. Nuestro simulador de estrés comprueba si tu cartera aguanta ese choque y un entorno de inflación alta (`+1,5 %`) hasta los `92+` años.
 
-## Claves de Planificación y Errores Frecuentes que Conviene Evitar
-
-* **Modelar rendimientos brutos sin restar comisiones:** una comisión anual del 1,50 % frente a un fondo indexado del 0,15 % resta 1,35 puntos compuestos cada año y puede absorber más de una cuarta parte del saldo tras tres décadas. Introduce siempre la rentabilidad neta de costes.
-* **Desatender la fiscalidad del rescate:** rescatar un plan de pensiones privado en un único pago suele disparar el tipo marginal del impuesto sobre la renta. Planificar reembolsos periódicos en forma de renta y combinar vehículos con distinta fiscalidad optimiza el ingreso neto.
-* **Ignorar el riesgo de secuencia de retornos:** cinco a siete años antes de jubilarte conviene moderar gradualmente la volatilidad y crear un colchón en liquidez o renta fija a corto plazo, evitando vender renta variable durante una corrección bursátil.
-* **Congelar la aportación mensual:** actualizar la cuota anual según la inflación y tus revisiones salariales preserva el esfuerzo real de ahorro y adelanta tu independencia financiera.
+### ¿Cómo se comparan los sistemas de jubilación 2026 en EE. UU., Alemania y Francia?
+En `2026` EE. UU. fija topes de `$24,500` en 401(k) y `$7,500` en IRA con pensión media SSA de `$2,071/mes`; Alemania eleva su *Rentenwert* a `42,52 €` por punto con nivel legal del `48 %` rumbo a los `67` años; y Francia avanza progresivamente hacia la edad legal de `64` años (`172` trimestres).
