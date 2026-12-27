@@ -1,93 +1,115 @@
 ---
-title: "Calculadora de Préstamos Jumbo"
-metaTitle: "Calculadora de Préstamos Jumbo: Cuota e Hipoteca Alta"
-description: "Calcula la cuota mensual, los intereses acumulados y los requisitos de liquidez para hipotecas Jumbo que superan los límites de préstamos conformes."
-metaDescription: "Simula tu hipoteca Jumbo para viviendas de alto valor. Calcula pago mensual, enganche del 20 %, intereses, impuestos y requisitos de reservas líquidas."
-metaKeywords: "calculadora prestamos jumbo, hipoteca jumbo en espanol, limites fhfa hipoteca, prestamo hipotecario no conforme, calcular cuota hipoteca lujo"
+title: "Calculadora de Hipotecas Jumbo — 2026"
+metaTitle: "Calculadora Hipoteca Jumbo 2026: Cuota y Reservas"
+description: "Calcula hipotecas jumbo 2026: cuota PITI, reservas líquidas, tramos LTV 60%–90%, ITP progresivo de lujo en Cataluña vs Madrid y tabla de amortización."
+metaDescription: "Calcula hipotecas jumbo 2026: cuota PITI, reservas líquidas, tramos LTV 60%–90%, ITP progresivo de lujo en Cataluña vs Madrid y tabla de amortización."
+metaKeywords: "calculadora hipoteca jumbo 2026, prestamo jumbo lujo, itp progresivo cataluna 12 por ciento, hipoteca mas de un millon, reservas liquidez hipoteca"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "¿Cuándo se considera que una hipoteca entra en la categoría Jumbo?"
-    answer: "Un préstamo hipotecario se clasifica como Jumbo (o no conforme) cuando el capital financiado —es decir, el precio de compra menos el pago inicial— supera el límite máximo fijado anualmente por la Agencia Federal de Financiamiento de la Vivienda (FHFA) para ese condado. Al exceder dicho umbral, la hipoteca no puede ser adquirida ni garantizada por Fannie Mae ni Freddie Mac."
-  - question: "¿Qué reservas de liquidez adicionales exigen los bancos para aprobar un préstamo Jumbo?"
-    answer: "Además del pago inicial del 20 % y los gastos de escrituración, las entidades financieras suelen exigir que el comprador demuestre reservas líquidas posteriores al cierre equivalentes a entre 6 y 12 meses de la cuota hipotecaria completa (PITI). Parte de estas reservas puede acreditarse mediante carteras de inversión, fondos indexados o cuentas de jubilación."
-  - question: "¿Cómo funciona la estrategia de hipoteca combinada (80-10-10) para evitar un préstamo Jumbo?"
-    answer: "Si el precio de la vivienda supera por poco el límite conforme, el comprador puede aportar un 10 % de entrada, contratar una primera hipoteca conforme por el 80 % (hasta el tope legal de la FHFA) y financiar el 10 % restante con una segunda línea de crédito o préstamo complementario (HELOC). Así se aprovechan las condiciones y la tramitación más ágil de una hipoteca estándar."
-  - question: "¿Por qué algunos préstamos Jumbo requieren dos tasaciones independientes?"
-    answer: "Dado que el banco mantiene el riesgo del crédito en su propio balance o lo coloca en mercados privados sin garantía estatal, en préstamos que superan cierto umbral (habitualmente a partir de 1,5 o 2 millones de dólares) el comité de riesgos exige dos informes de tasación independientes para confirmar que el valor de mercado del inmueble de lujo no está sobreestimado."
-  - question: "¿Son siempre más altas las tasas de interés en una hipoteca Jumbo que en una convencional?"
-    answer: "No necesariamente. Aunque históricamente tenían una prima de riesgo de entre 0,25 % y 0,50 %, en determinados ciclos económicos los bancos privados compiten por captar clientes de alto patrimonio ofreciendo tipos de interés Jumbo iguales o incluso ligeramente inferiores a los préstamos conformes, ya que estos prestatarios presentan menor probabilidad estadística de impago."
+  - question: "¿Cuál es la fórmula exacta de una hipoteca jumbo y las reservas líquidas exigidas?"
+    answer: "La cuota mensual de capital e intereses aplica la amortización francesa M = P * r(1+r)^n / ((1+r)^n - 1), sumando 1/12 del IBI, seguro de hogar y comunidad. Las reservas líquidas post-cierre equivalen a esa cuota total multiplicada por 6 a 18 meses exigidos en banca privada."
+  - question: "¿A partir de qué importe se considera hipoteca jumbo en España y EE. UU. en 2026?"
+    answer: "En Estados Unidos, la FHFA fija para 2026 el umbral jumbo por encima de 832.750 USD en condados estándar (1.249.125 USD en zonas de alto coste). En España no existe límite legal, pero por encima de 750.000 € a 1.000.000 € la operación pasa a comités de riesgos de banca privada con tasaciones reforzadas."
+  - question: "¿Cuánto cuesta el ITP progresivo de lujo en Cataluña frente a Madrid en 2026?"
+    answer: "Para una vivienda usada de 1.100.000 €, el ITP progresivo de Cataluña (10% hasta 600.000 €, 11% de 600.000 € a 900.000 €, 12% de 900.000 € a 1.500.000 € y 13% por encima) asciende a 117.000 €, frente a 66.000 € en Madrid (6% fijo): una brecha fiscal de 51.000 €."
+  - question: "¿Qué liquidez total del Día 1 exige comprar una vivienda de 1.100.000 € en España?"
+    answer: "Con un 20% de entrada (220.000 €) más 11,5% de impuestos y gastos (126.500 € = 346.500 € de desembolso) y 6 meses de reservas líquidas (29.760 €), la liquidez total recomendada el Día 1 alcanza los 376.260 €."
+  - question: "¿Cuánto ahorra bajar del 80% al 60% de financiación (LTV) en una hipoteca de lujo?"
+    answer: "Aportar un 40% de entrada (60% LTV al 3,00% frente a 80% LTV al 3,25% sobre 1.100.000 € a 25 años) reduce la cuota mensual de 4.288 € a 3.130 € y ahorra 127.576 € en intereses totales."
+  - question: "¿Financian los bancos españoles el 80% en segundas residencias de lujo?"
+    answer: "Generalmente no. Para vivienda habitual de alto valor suelen financiar entre el 70% y el 80% del menor valor entre compra y tasación, mientras que para segundas residencias o compradores no residentes el techo baja al 60%–70% LTV."
+  - question: "¿Qué descuento ofrecen los bancos privados en hipotecas superiores al millón?"
+    answer: "Las unidades de banca privada suelen conceder bonificaciones de entre 0,25% y 0,50% por vinculación de patrimonio gestionado. Reducir el TIN en 0,375% (2,875% frente a 3,25%) sobre 880.000 € ahorra 51.693 € en 25 años."
+  - question: "¿Qué diferencia hay entre hipoteca fija a 25 años y a 15 años en importes jumbo?"
+    answer: "Acortar el plazo de 25 años (3,25%) a 15 años (2,70%) sobre 880.000 € eleva la cuota de 4.288 € a 5.951 €/mes, pero recorta los intereses totales a más de la mitad: de 406.515 € a 191.172 € (215.343 € ahorrados)."
 ---
 
-## Qué es una Hipoteca Jumbo y Cómo Funciona la Financiación No Conforme
+## Cómo funciona la Calculadora de Hipotecas Jumbo 2026
 
-En la financiación inmobiliaria residencial, un **préstamo Jumbo** (o hipoteca no conforme) es aquel cuyo capital principal supera los límites de préstamo estandarizados por la Agencia Federal de Financiamiento de la Vivienda (*Federal Housing Finance Agency*, FHFA). Al situarse por encima de ese techo regulatorio, el crédito no cumple los requisitos para ser adquirido ni respaldado por las agencias patrocinadas por el gobierno (**Fannie Mae** y **Freddie Mac**).
+Cuando el préstamo hipotecario supera los **`750.000 €` – `1.000.000 €`** en España (o el límite oficial **FHFA 2026 de `832.750 USD`** en EE. UU.), la operación sale del circuito hipotecario estandarizado y entra en **banca privada y comités de riesgos**: las entidades revisan liquidez post-cierre, penalizan el LTV por encima del `70%–80%` y, en España, la escala progresiva del **ITP de lujo** eleva bruscamente el desembolso inicial.
 
-En consecuencia, la entidad bancaria que concede una hipoteca Jumbo asume el riesgo directamente en su propio balance patrimonial o lo transfiere a inversores institucionales privados. Esto conlleva un análisis de solvencia más estricto: exigencias de pago inicial del 20 % al 30 %, verificación exhaustiva de declaraciones fiscales de los últimos dos años, puntuaciones crediticias elevadas y un colchón obligatorio de reservas líquidas tras la firma.
+Esta **Calculadora de Hipoteca Jumbo 2026** cubre los cuatro pilares críticos: **Cuota Total y Reservas Líquidas Día 1**, **Matriz LTV (`60%–90%`)**, **ITP Progresivo de Lujo (Cataluña vs. Madrid)** y **Comparativa de Estructuras (25 años, 15 años, Mixta y Banca Privada)**.
 
----
+### Fórmula de Cuota Francesa, Reservas Líquidas y LTV
 
-## Ecuación de Cálculo Mensual y Exigencia de Reservas Patrimoniales
+Siendo `P` el capital financiado, `r = TIN / 12` el tipo mensual, `n` el número de cuotas, `R_mo` los meses de reserva exigidos e `ITP` el impuesto autonómico sobre el precio `V`:
 
-La estructura matemática de una hipoteca Jumbo de tasa fija responde al modelo de amortización constante sobre el saldo pendiente, integrando tanto la cuota bancaria como los costes fijos del inmueble y el requisito de liquidez post-cierre ($R_{\text{liquidez}}$):
+$$M_{\text{PI}} = P \frac{r(1+r)^n}{(1+r)^n - 1}, \qquad \text{Reservas} = R_{\text{mo}}\,(M_{\text{PI}} + \text{IBI}_{\text{mes}} + \text{Seg}_{\text{mes}} + \text{Com}_{\text{mes}}), \qquad \text{LTV} = \frac{P}{V} \times 100\%$$
 
-$$M_{\text{total}} = (V_{\text{vivienda}} - E_{\text{inicial}}) \cdot \frac{r(1 + r)^n}{(1 + r)^n - 1} + \frac{T_{\text{anual}}}{12} + \frac{S_{\text{anual}}}{12} + C_{\text{HOA}}$$
-
-$$R_{\text{liquidez}} = k_{\text{meses}} \cdot M_{\text{total}}$$
-
-Definición de las variables operativas:
-* **$V_{\text{vivienda}}$ y $E_{\text{inicial}}$**: El **precio de la vivienda** y el **pago inicial (enganche)** aportado, cuya diferencia determina el capital principal financiado ($P = V_{\text{vivienda}} - E_{\text{inicial}}$).
-* **$r$**: Tipo de interés mensual efectivo, calculado al dividir la **tasa de interés anual** en tanto por uno entre 12 meses.
-* **$n$**: Número total de pagos mensuales (**plazo del préstamo en años** $\times 12$).
-* **$T_{\text{anual}}$, $S_{\text{anual}}$ y $C_{\text{HOA}}$**: El **impuesto anual sobre la propiedad**, el **seguro anual del hogar** y las **cuotas mensuales de comunidad (HOA)**.
-* **$k_{\text{meses}}$**: Número de meses de cobertura exigidos como reserva patrimonial líquida tras el cierre (entre 6 y 12 meses de cuota completa).
+Contrasta esta operación con nuestra [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas) y la [Calculadora de Amortización de Hipoteca](/es/calculadoras/calculadora-amortizacion-hipoteca).
 
 ---
 
-## Simulación Paso a Paso: Propiedad de 950.000 $ con 20 % de Entrada al 6,875 %
+## Caso Práctico España 2026 (Vivienda de `1.100.000 €`, Préstamo de `880.000 €`)
 
-Examinemos el comportamiento financiero de una operación Jumbo representativa utilizando los parámetros calibrados para una residencia de alto valor:
-* **Precio de la vivienda**: 950.000 $
-* **Pago inicial (20 %)**: 190.000 $ $\implies$ **Capital principal financiado ($P$)**: 760.000 $
-* **Plazo del préstamo**: 30 años ($n = 360$ meses)
-* **Tasa de interés anual**: 6,875 % ($r = 0,06875 / 12 \approx 0,00572917$)
-* **Impuesto anual sobre la propiedad**: 4.800 $ (400,00 $ mensuales)
-* **Seguro anual del hogar**: 1.200 $ (100,00 $ mensuales)
-* **Cuotas mensuales de HOA**: 0 $
+En nuestro **perfil base España 2026** —precio `1.100.000 €`, `20%` de entrada (`220.000 €`), **`880.000 €` de hipoteca (`80%` LTV)** a `25` años al `3,25%` fijo, `0,40%` IBI, `1.500 €/año` seguro, `180 €/mes` comunidad, `11,5%` gastos (ITP progresivo Cataluña + notaría/registro), ingresos `195.000 €/año` y `6` meses de reservas:
 
-### Paso 1: Cálculo de la cuota mensual de capital e intereses
-Obtenemos primero el factor de capitalización compuesto durante las 360 mensualidades:
+- **Cuota P+I:** **`4.288,38 €/mes`** (**`4.960,05 €/mes`** totales con IBI, seguro y comunidad; ratio deuda/ingresos `33,0%`).
+- **Desembolso + Reservas Día 1:** `220.000 €` entrada + `126.500 €` gastos = **`346.500 €`**, más **`29.760 €`** de reservas líquidas (`6` meses) = **`376.260 €`** de liquidez total. Calcula tu ahorro inicial en la [Calculadora de Pago Inicial](/es/calculadoras/calculadora-pago-inicial) y evalúa [Alquilar vs. Comprar](/es/calculadoras/calculadora-alquilar-vs-comprar).
 
-$$(1 + 0,00572917)^{360} \approx 7,819116$$
+### Matriz de Tramos LTV (`60%` a `90%` sobre `1.100.000 €` a 25 Años)
 
-Aplicamos la fórmula de amortización al principal de 760.000 $:
-
-$$M_{\text{capital+intereses}} = 760.000 \cdot \frac{0,00572917 \times 7,819116}{7,819116 - 1} = 760.000 \cdot 0,00656929 = 4.992,66\text{ \$/mes}$$
-
-En el primer recibo mensual, **$4.354,17\text{ \$}$** corresponden a intereses bancarios y **$638,49\text{ \$}$** a reducción de capital.
-
-### Paso 2: Cuota total PITI, intereses a 30 años y reservas exigidas
-Al sumar los $400,00\text{ \$}$ mensuales de impuestos a la propiedad y los $100,00\text{ \$}$ del seguro de vivienda, el pago mensual total asciende a **$5.492,66\text{ \$}$ al mes**.
-* **Coste acumulado en 30 años**: El prestatario desembolsará $1.797.357,20\text{ \$}$ entre principal e intereses, lo que supone **$1.037.357,20\text{ \$}$ en intereses totales**.
-* **Liquidez total para la aprobación**: Además de los $190.000\text{ \$}$ de entrada y gastos de cierre, una entidad que exija 9 meses de reservas PITI requerirá acreditar otros **$49.433,94\text{ \$}$** ($5.492,66 \times 9$) en activos líquidos.
+| Tramo LTV | Entrada Aportada | Capital Prestado | TIN Est. | Cuota P+I | Saldo Año 10 | Ahorro Intereses vs. 80% |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **60% LTV** | `440.000 €` (`40%`) | `660.000 €` | `3,000%` | **`3.130 €`** | `453.211 €` | **`+127.576 €`** |
+| **70% LTV** | `330.000 €` (`30%`) | `770.000 €` | `3,125%` | `3.702 €` | `531.386 €` | `+66.009 €` |
+| **80% LTV (Base)** | `220.000 €` (`20%`) | `880.000 €` | `3,250%` | `4.288 €` | `610.299 €` | `0 €` (Base) |
+| **90% LTV** | `110.000 €` (`10%`) | `990.000 €` | `3,625%` | `5.023 €` | `696.607 €` | `-110.322 €` |
 
 ---
 
-## Comparativa de Requisitos: Hipoteca Conforme vs. Jumbo Estándar vs. Super-Jumbo
+## ITP Progresivo de Lujo 2026: Cataluña (`117.000 €`) vs. Madrid (`66.000 €`)
 
-Compara cómo escalan las exigencias técnicas de suscripción bancaria según el tramo del importe financiado:
-
-| Criterio de Suscripción Bancaria | Hipoteca Conforme Estándar | Hipoteca Jumbo (Tramo Medio) | Hipoteca Super-Jumbo (> 1,5 M$) |
-| :--- | :--- | :--- | :--- |
-| **Respaldo Institucional** | Fannie Mae / Freddie Mac | Banca privada / Balance propio | Banca patrimonial (*Private Banking*) |
-| **Puntuación Crediticia Mínima** | 620 – 660 puntos | **700 – 720 puntos** | **740+ puntos** |
-| **Pago Inicial Habitual (Enganche)** | 3 % al 20 % | **20 % (mínimo 10 %–15 % selecto)** | **25 % al 35 %** |
-| **Ratio Deuda-Ingresos Máxima (DTI)** | Hasta el 45 % – 50 % | **Máximo 38 % – 43 %** | **Máximo 35 % – 38 %** |
-| **Reservas Líquidas Post-Cierre** | 0 a 2 meses de cuota PITI | **6 a 12 meses de cuota PITI** | **12 a 24 meses de cuota PITI** |
-| **Requisito de Tasación Inmobiliaria** | 1 tasación estándar | **1 tasación presencial completa** | **2 tasaciones independientes** |
+En propiedades de más de un millón de euros, el impuesto de transmisiones autonómico genera diferencias de decenas de miles de euros:
+- **Cataluña (Escala Progresiva 2026):** `10%` hasta `600.000 €` (`60.000 €`) + `11%` de `600.000 €` a `900.000 €` (`33.000 €`) + `12%` de `900.000 €` a `1.100.000 €` (`24.000 €`) = **`117.000 €`** (y `13%` por encima de `1.500.000 €`).
+- **Comunidad de Madrid (`6%` fijo):** `6% × 1.100.000 €` = **`66.000 €`** — un ahorro fiscal inmediato de **`51.000 €`**! Estima el resto de impuestos con la [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos).
 
 ---
 
-## Recomendaciones Estratégicas para Compradores de Viviendas de Alto Valor
+## Comparativa de Estructuras de Financiación (`880.000 €`)
 
-1. **Ajustar el pago inicial para no cruzar el umbral Jumbo por margen mínimo**: Lo que define una hipoteca Jumbo es el **importe prestado**, no el precio de la vivienda. Aportar una entrada ligeramente mayor para quedar dentro del límite conforme evita la exigencia de reservas líquidas de 12 meses.
-2. **Evaluar hipotecas de tasa ajustable (ARM 7/1 o 10/1) en banca privada**: Si prevés amortizar capital con bonos o vender el inmueble antes de 8 años, un tramo fijo inicial de 7 o 10 años suele ofrecer un descuento de entre 0,50 % y 0,85 %, ahorrando entre 3.500 $ y 5.800 $ anuales sobre un principal de 760.000 $.
-3. **Actualizar el impuesto predial y el seguro al valor real de escritura**: En viviendas cercanas al millón de dólares, el impuesto anual sobre la propiedad suele situarse entre el 1,0 % y el 2,2 % del precio de compra; ajusta ese parámetro en el simulador para obtener una proyección precisa.
+| Estructura Hipotecaria | TIN Est. | Plazo | Cuota P+I | Intereses Totales | Ahorro Intereses |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Fija Base (25 Años)** | `3,250%` | `25 años` | `4.288 €` | `406.515 €` | Base |
+| **Banca Privada (`−0,375%`)** | `2,875%` | `25 años` | **`4.116 €`** | `354.821 €` | **`51.693 €`** |
+| **Mixta / 7-6 ARM (`−0,50%`)** | `2,750%` | `25 años` | `4.060 €` | `337.861 €` | `68.654 €` *(inicial)* |
+| **Fija 15 Años (`−0,55%`)** | `2,700%` | `15 años` | `5.951 €` | **`191.172 €`** | **`215.343 €`** |
+
+Analiza estrategias de amortización anticipada con nuestra [Calculadora de Pago de Hipoteca](/es/calculadoras/calculadora-pago-hipoteca) y [Hipoteca a 15 Años](/es/calculadoras/calculadora-de-hipoteca-a-15-anos).
+
+---
+
+## Calculadoras Relacionadas de Hipotecas y Patrimonio
+
+- **Hipotecas y Plazos:** [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas), [Amortización de Hipoteca](/es/calculadoras/calculadora-amortizacion-hipoteca), [Pago de Hipoteca](/es/calculadoras/calculadora-pago-hipoteca), [Refinanciamiento Hipotecario](/es/calculadoras/calculadora-de-refinanciamiento-hipotecario), [Hipoteca a 15 Años](/es/calculadoras/calculadora-de-hipoteca-a-15-anos), [Hipoteca a 30 Años](/es/calculadoras/calculadora-de-hipoteca-a-30-anos)
+- **Compra y Alternativas:** [Asequibilidad de Vivienda](/es/calculadoras/calculadora-asequibilidad-vivienda), [Pago Inicial](/es/calculadoras/calculadora-pago-inicial), [Préstamo FHA](/es/calculadoras/calculadora-prestamo-fha), [Hipoteca VA](/es/calculadoras/calculadora-de-hipotecas-va), [Calculadora HELOC](/es/calculadoras/calculadora-heloc), [Alquilar vs. Comprar](/es/calculadoras/calculadora-alquilar-vs-comprar)
+- **Inversión Inmobiliaria:** [Calculadora de Alquiler](/es/calculadoras/calculadora-de-alquiler), [Bienes Raíces](/es/calculadoras/calculadora-bienes-raices), [Propiedad en Alquiler](/es/calculadoras/calculadora-propiedad-alquiler)
+- **Patrimonio, Bolsa e Impuestos:** [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones), [Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto), [Calculadora S&P 500](/es/calculadoras/calculadora-de-rendimiento-sp500), [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion), [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos), [Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto), [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto)
+
+---
+
+## Preguntas Frecuentes
+
+### ¿Cuál es la fórmula exacta de una hipoteca jumbo y las reservas líquidas exigidas?
+La cuota mensual de capital e intereses aplica la amortización francesa `M = P * r(1+r)^n / ((1+r)^n - 1)`, sumando `1/12` del IBI, seguro de hogar y comunidad. Las reservas líquidas post-cierre equivalen a esa cuota total multiplicada por `6` a `18` meses exigidos en banca privada.
+
+### ¿A partir de qué importe se considera hipoteca jumbo en España y EE. UU. en 2026?
+En Estados Unidos, la FHFA fija para 2026 el umbral jumbo por encima de `832.750 USD` en condados estándar (`1.249.125 USD` en zonas de alto coste). En España no existe límite legal, pero por encima de `750.000 €` a `1.000.000 €` la operación pasa a comités de riesgos de banca privada con tasaciones reforzadas.
+
+### ¿Cuánto cuesta el ITP progresivo de lujo en Cataluña frente a Madrid en 2026?
+Para una vivienda usada de `1.100.000 €`, el ITP progresivo de Cataluña (`10%` hasta `600.000 €`, `11%` de `600.000 €` a `900.000 €`, `12%` de `900.000 €` a `1.500.000 €` y `13%` por encima) asciende a **`117.000 €`**, frente a **`66.000 €`** en Madrid (`6%` fijo): una brecha fiscal de **`51.000 €`**.
+
+### ¿Qué liquidez total del Día 1 exige comprar una vivienda de 1.100.000 € en España?
+Con un `20%` de entrada (`220.000 €`) más `11,5%` de impuestos y gastos (`126.500 €` = `346.500 €` de desembolso) y `6` meses de reservas líquidas (`29.760 €`), la liquidez total recomendada el Día 1 alcanza los **`376.260 €`**.
+
+### ¿Cuánto ahorra bajar del 80% al 60% de financiación (LTV) en una hipoteca de lujo?
+Aportar un `40%` de entrada (`60%` LTV al `3,00%` frente a `80%` LTV al `3,25%` sobre `1.100.000 €` a 25 años) reduce la cuota mensual de `4.288 €` a **`3.130 €`** y ahorra **`127.576 €`** en intereses totales.
+
+### ¿Financian los bancos españoles el 80% en segundas residencias de lujo?
+Generalmente no. Para vivienda habitual de alto valor suelen financiar entre el `70%` y el `80%` del menor valor entre compra y tasación, mientras que para segundas residencias o compradores no residentes el techo baja al `60%–70%` LTV.
+
+### ¿Qué descuento ofrecen los bancos privados en hipotecas superiores al millón?
+Las unidades de banca privada suelen conceder bonificaciones de entre `0,25%` y `0,50%` por vinculación de patrimonio gestionado. Reducir el TIN en `0,375%` (`2,875%` frente a `3,25%`) sobre `880.000 €` ahorra **`51.693 €`** en 25 años.
+
+### ¿Qué diferencia hay entre hipoteca fija a 25 años y a 15 años en importes jumbo?
+Acortar el plazo de 25 años (`3,25%`) a 15 años (`2,70%`) sobre `880.000 €` eleva la cuota de `4.288 €` a `5.951 €/mes`, pero recorta los intereses totales a más de la mitad: de `406.515 €` a **`191.172 €`** (**`215.343 €`** ahorrados).

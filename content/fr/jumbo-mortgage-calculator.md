@@ -1,91 +1,108 @@
 ---
-title: "Calculatrice de Prêt Immobilier Jumbo"
-metaTitle: "Calculatrice Prêt Immobilier Jumbo : Crédit de Prestige"
-description: "Simulez les mensualités, l'apport requis et le coût global d'un prêt hypothécaire Jumbo pour l'acquisition de biens immobiliers de haute valeur."
-metaDescription: "Calculez vos mensualités pour un prêt immobilier Jumbo hors plafonds conventionnels. Estimez l'apport, les réserves de liquidités et le coût sur 30 ans."
-metaKeywords: "calculatrice prêt immobilier jumbo, hypothèque jumbo simulation, crédit immobilier haut de gamme, plafond prêt conventionnel FHFA, financement immobilier prestige"
+title: "Calculatrice de Prêt Immobilier Jumbo — 2026"
+metaTitle: "Calculatrice Prêt Jumbo 2026 : Taux, HCSF & Apport"
+description: "Simulez un prêt immobilier jumbo 2026 : mensualité totale, norme HCSF 35% et reste à vivre, paliers LTV 60%–90%, frais de notaire DMTO 5% et CSV."
+metaDescription: "Simulez un prêt immobilier jumbo 2026 : mensualité totale, norme HCSF 35% et reste à vivre, paliers LTV 60%–90%, frais de notaire DMTO 5% et CSV."
+metaKeywords: "calculatrice pret jumbo 2026, credit immobilier prestige, norme hcsf 35 pourcent reste a vivre, banque privee taux immobilier, dmto 5 pourcent"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Qu'est-ce qu'un prêt hypothécaire Jumbo et à partir de quel montant s'applique-t-il ?"
-    answer: "Un prêt Jumbo est un crédit immobilier dit « non conforme » car son montant dépasse les plafonds réglementaires de rachat fixés par l'Agence fédérale de financement du logement (FHFA) pour Fannie Mae et Freddie Mac (806 500 $ dans la majorité des comtés américains, et jusqu'à 1 209 750 $ dans les zones à coût élevé). En Europe et au Canada, cette catégorie correspond aux crédits patrimoniaux dépassant 750 000 € ou 1 000 000 $ CA."
-  - question: "Quel apport personnel minimum est exigé pour obtenir un prêt Jumbo ?"
-    answer: "La norme bancaire pour un prêt Jumbo exige un apport personnel d'au moins 20 % du prix d'acquisition (ratio prêt-valeur ou LTV maximal de 80 %) afin d'éviter toute assurance hypothécaire privée. Certains établissements acceptent un apport de 10 % à 15 % pour les profils à très hauts revenus, mais appliquent alors une majoration de taux nominal."
-  - question: "Quelles réserves d'épargne liquide les banques demandent-elles après l'achat ?"
-    answer: "Contrairement à un prêt conventionnel où 2 mois de réserves suffisent, les comités de crédit Jumbo exigent que l'emprunteur conserve entre 6 et 12 mois de mensualités complètes (capital, intérêts, taxes et assurances) sous forme de liquidités ou de portefeuilles titres mobilisables après le versement de l'apport."
-  - question: "Comment la technique du prêt combiné 80-10-10 permet-elle d'éviter un prêt Jumbo ?"
-    answer: "Si vous achetez un bien de 950 000 $ avec seulement 10 % d'apport (95 000 $), vous pouvez scinder l'emprunt en un prêt principal conforme plafonné à 80 % (ou au plafond FHFA) et un second prêt adossé (ligne de crédit hypothécaire HELOC) de 10 %. Ce montage évite les contraintes d'octroi du prêt Jumbo et supprime l'assurance hypothécaire privée."
-  - question: "Les taux d'intérêt des prêts Jumbo sont-ils toujours plus chers que les prêts classiques ?"
-    answer: "Pas systématiquement. Bien que la banque conserve le risque dans son propre bilan sans garantie publique, les clients Jumbo présentent d'excellents scores de solvabilité (supérieurs à 740) et confient souvent leur épargne privée à l'établissement. Les banques privées accordent fréquemment des décotes de taux relationnelles de 0,25 % à 0,50 %."
+  - question: "Quelle est la formule exacte d'un prêt jumbo et du taux d'effort HCSF 2026 ?"
+    answer: "La mensualité hors assurance suit la formule d'amortissement M = P * r(1+r)^n / ((1+r)^n - 1). En France, le taux d'effort HCSF additionne la mensualité P+I, l'assurance emprunteur et les autres crédits en cours, divisés par le revenu net mensuel (plafond réglementaire de 35% sur 25 ans maximum)."
+  - question: "À partir de quel montant parle-t-on de prêt immobilier jumbo en 2026 ?"
+    answer: "Aux États-Unis, la FHFA définit le prêt jumbo 2026 au-delà de 832 750 USD (1 249 125 USD en zone chère). En France, les banques privées traitent généralement les dossiers supérieurs à 750 000 € – 1 000 000 € comme financements patrimoniaux exigeant une épargne résiduelle post-achat substantielle."
+  - question: "Comment la marge de flexibilité HCSF de 20% profite-t-elle aux dossiers jumbo ?"
+    answer: "Bien que le plafond HCSF de 35% s'applique à tous, les banques peuvent déroger sur 20% de leur production trimestrielle. Les emprunteurs hauts revenus présentant un reste à vivre élevé (plus de 10 000 € à 12 000 €/mois après crédit) sont des candidats privilégiés pour ces dérogations."
+  - question: "Quel apport total et quelle épargne résiduelle prévoir pour un bien de 1 100 000 € en 2026 ?"
+    answer: "Avec 20% d'apport (220 000 €) et 8,2% de frais de notaire intégrant la hausse DMTO à 5,0% (90 200 €), l'apport immédiat atteint 310 200 €. En ajoutant 6 mois d'épargne de précaution (33 074 €), les liquidités totales recommandées s'élèvent à 343 274 €."
+  - question: "Combien économise-t-on en passant de 80% à 60% de quotité financée (LTV) ?"
+    answer: "Sur un bien de 1 100 000 € sur 25 ans, apporter 40% (60% LTV à 3,25%) au lieu de 20% (80% LTV à 3,50%) abaisse la mensualité P+I de 4 405 € à 3 216 € et réduit le coût total des intérêts de 136 760 €."
+  - question: "Quels rabais de taux les banques privées accordent-elles sur les prêts prestige ?"
+    answer: "En contrepartie d'un nantissement d'assurance-vie ou de placements financiers, une banque privée accorde souvent 0,25% à 0,50% de décote. Sur 880 000 € sur 25 ans, −0,375% (3,125% vs 3,50%) économise 52 497 € d'intérêts."
+  - question: "L'assurance emprunteur pèse-t-elle lourd dans le calcul HCSF d'un prêt jumbo ?"
+    answer: "Oui. À 0,34% sur un prêt de 880 000 €, l'assurance emprunteur ajoute environ 249 €/mois intégrés au calcul HCSF des 35%. Une délégation d'assurance (loi Lemoine) permet souvent de diviser ce poste par deux."
+  - question: "Vaut-il mieux emprunter sur 15 ans ou 25 ans pour un bien d'exception ?"
+    answer: "Passer de 25 ans (3,50%) à 15 ans (2,95%) sur 880 000 € augmente la mensualité de 4 405 € à 6 056 €, mais divise les intérêts totaux par deux : de 441 646 € à 210 076 € (231 570 € économisés)."
 ---
 
-## Spécificités du Prêt Hypothécaire Jumbo et du Financement Immobilier de Prestige
+## Comment fonctionne la Calculatrice de Prêt Jumbo 2026
 
-Lorsqu'une acquisition résidentielle porte sur une propriété de grande valeur, le montant à financer franchit rapidement les seuils des prêts immobiliers standardisés. Aux États-Unis, tout crédit dont le capital dépasse le plafond des prêts conformes fixé par la *Federal Housing Finance Agency* (**806 500 $** en zone standard et jusqu'à **1 209 750 $** dans les métropoles à forte tension immobilière comme New York, San Francisco ou Los Angeles) bascule dans la catégorie des **prêts hypothécaires Jumbo** (*non-conforming loans*). Un mécanisme analogue existe au Canada (au-delà du plafond d'assurance hypothécaire de la SCHL fixé à 1,5 million de dollars canadiens) ainsi qu'en France, en Suisse et en Belgique au sein des départements de banque privée pour les dossiers excédant **750 000 € à 1 000 000 €**.
+En France comme à l'international, financer un bien d'exception au-delà de **`750 000 €` – `1 000 000 €`** (ou au-dessus du plafond **FHFA 2026 de `832 750 USD`** aux États-Unis) obéit à des critères spécifiques de banque privée : respect de la **norme HCSF (`35%` d'endettement assurance comprise sur `25` ans max)**, analyse fine du ***reste à vivre***, **frais de notaire 2026 avec DMTO à `5,0%`** et épargne résiduelle post-acquisition.
 
-Ne pouvant pas être titrisés auprès des agences gouvernementales (Fannie Mae ou Freddie Mac), ces prêts demeurent inscrits directement au bilan des banques prêteuses. Cette absence de garantie publique conduit les comités des risques à appliquer des règles d'analyse patrimoniale beaucoup plus strictes portant sur la stabilité des revenus, l'endettement net et les liquidités résiduelles.
+Cette **Calculatrice Prêt Jumbo 2026** modélise quatre axes clés : **Mensualité Totale & Liquidités Jour 1**, **Paliers LTV (`60%–90%`)**, **Contrôle HCSF `35%` & Reste à Vivre** et **Comparatif de Structures (25 ans, 15 ans, Révisable, Banque Privée)**.
 
----
+### Formule d'Amortissement, Réserves & Taux d'Effort HCSF
 
-## Formulation Mathématique et Ratios de Solvabilité Bancaire
+Soit `P` le capital emprunté, `r = taux / 12` le taux mensuel, `n` le nombre de mensualités, `Ass` l'assurance emprunteur mensuelle, `D_autres` les autres crédits mensuels et `Rev_mo` le revenu net mensuel du foyer :
 
-Le calcul de l'échéance mensuelle d'un prêt Jumbo à taux fixe suit la loi d'amortissement actuariel classique, mais s'accompagne de deux équations prudentielles que le banquier vérifie simultanément :
+$$M_{\text{PI}} = P \frac{r(1+r)^n}{(1+r)^n - 1}, \qquad \text{Taux HCSF} = \frac{M_{\text{PI}} + \text{Ass} + D_{\text{autres}}}{\text{Rev}_{\text{mo}}} \le 35\%, \qquad \text{Reste à Vivre} = \text{Rev}_{\text{mo}} - (M_{\text{PI}} + \text{Ass} + D_{\text{autres}})$$
 
-### 1. Mensualité de capital et d'intérêts ($M_{CI}$)
-$$M_{CI} = C \times \frac{r(1 + r)^n}{(1 + r)^n - 1}$$
-
-Où :
-* **$C$ (Capital emprunté)** : prix d'achat de la propriété diminué de l'apport personnel ($C = \text{Prix} - \text{Apport}$).
-* **$r$ (Taux mensuel)** : taux d'intérêt nominal annuel divisé par 12 ($r = \frac{T_{annuel}}{12}$).
-* **$n$ (Nombre total de mensualités)** : durée en années multipliée par 12 (soit $360\text{ mois}$ pour un crédit sur 30 ans).
-
-### 2. Mensualité globale et réserve de liquidités post-acquisition ($R_{liquide}$)
-En intégrant la taxe foncière annuelle, l'assurance habitation et les charges de copropriété, la charge mensuelle totale vaut :
-
-$$M_{totale} = M_{CI} + \frac{\text{Taxe foncière}}{12} + \frac{\text{Assurance habitation}}{12} + \text{Charges mensuelles}$$
-
-La banque calcule alors le **capital liquide minimum requis au jour de la signature** ($L_{exige}$) en additionnant l'apport, les frais d'acte (environ 2 % à 3 % aux États-Unis, 7 % à 8 % dans l'ancien en Europe) et un matelas de sécurité de $k$ mois de mensualités complètes ($k$ variant de 6 à 18 mois selon le montant emprunté) :
-
-$$L_{exige} = \text{Apport} + \text{Frais de clôture} + (k \times M_{totale})$$
+Complétez votre plan de financement avec notre [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire) et notre [Calculateur d'Amortissement Hypothécaire](/fr/calculatrices/calculateur-amortissement-hypothecaire).
 
 ---
 
-## Exemple Chiffré Complet : Propriété de 950 000 $ Finanacée à 80 %
+## Exemple Chiffré France 2026 (Bien Prestige `1 100 000 €`, Prêt `880 000 €`)
 
-Étudions le montage financier d'un acquéreur achetant une résidence valorisée à **950 000 $** (ou `€`) avec un apport personnel de 20 %, soit **190 000 $**. Le montant du prêt Jumbo s'établit à **760 000 $** sur une durée de **30 ans (360 mois)** au taux fixe de **6,875 %**. Les charges annuelles comprennent **4 800 $** de taxe foncière et **1 200 $** d'assurance habitation.
+Sur notre **profil France 2026 par défaut** — bien ancien à `1 100 000 €`, `20%` d'apport (`220 000 €`), **`880 000 €` empruntés (`80%` LTV)** sur `25` ans à `3,50%`, `0,34%` d'assurance emprunteur (`249 €/mois`), `0,55%` taxe foncière, `1 600 €/an` assurance habitation, `220 €/mois` charges, `8,2%` frais de notaire DMTO `5,0%` (`90 200 €`) et revenus nets du foyer de `210 000 €/an` (`17 500 €/mois`) :
 
-1. **Détermination du taux périodique mensuel ($r$)** :
-   $$r = \frac{0,06875}{12} \approx 0,00572917\text{ (soit } 0,572917\,\%\text{ par mois)}$$
-2. **Coefficient de capitalisation sur 360 échéances** :
-   $$(1 + 0,00572917)^{360} \approx 7,819456$$
-3. **Calcul de la mensualité Capital + Intérêts ($M_{CI}$)** :
-   $$M_{CI} = 760\,000 \times \frac{0,00572917 \times 7,819456}{7,819456 - 1} = 760\,000 \times 0,00656929 = \mathbf{4\,992,66\text{ \$ / mois}}$$
-4. **Calcul de la mensualité globale ($M_{totale}$)** :
-   En ajoutant la taxe foncière mensuelle ($\frac{4\,800}{12} = 400,00\text{ \$}$) et l'assurance habitation ($\frac{1\,200}{12} = 100,00\text{ \$}$), l'échéance totale atteint **5 492,66 $ par mois**.
-5. **Coût total du financement et exigences patrimoniales** :
-   * Sur 30 ans, le total des paiements de crédit s'élève à $4\,992,658 \times 360 = \mathbf{1\,797\,357\text{ \$}}$, dont **1 037 357 $** d'intérêts.
-   * Pour respecter un taux d'endettement maximal de **38 %** (sans autre crédit en cours), le ménage doit justifier d'un revenu brut mensuel d'au moins $\frac{5\,492,66}{0,38} = \mathbf{14\,454\text{ \$ / mois}}$ (soit **173 450 $ par an**).
-   * Avec une exigence bancaire de **12 mois de réserves post-clôture**, l'acheteur doit présenter $12 \times 5\,492,66 = \mathbf{65\,912\text{ \$}}$ d'épargne liquide disponible après avoir versé ses 190 000 $ d'apport.
+- **Mensualité P+I :** **`4 405,49 €`** (`5 512,32 €/mois` charges, taxe foncière et assurances incluses).
+- **Contrôle HCSF 2026 :** taux d'effort de **`28,9%`** (conforme `≤ 35%` et `≤ 25` ans !) avec un ***reste à vivre* mensuel de `12 445 €`**, ouvrant la voie aux meilleures grilles banque privée.
+- **Liquidités Totales Jour 1 :** `220 000 €` apport + `90 200 €` frais de notaire = **`310 200 €`**, plus `33 074 €` d'épargne résiduelle (`6` mois) = **`343 274 €`**. Préparez votre dossier avec le [Calculateur d'Apport Initial](/fr/calculatrices/calculateur-apport-initial) et [Louer ou Acheter](/fr/calculatrices/calculateur-louer-vs-acheter).
 
----
+### Matrice des Paliers LTV (`60%` à `90%` sur `1 100 000 €`, 25 Ans)
 
-## Tableau Comparatif des Critères d'Octroi : Prêt Conforme vs Prêt Jumbo
-
-Les différences d'exigences entre un crédit standard et un financement Jumbo s'accentuent à mesure que le montant emprunté franchit le million de dollars ou d'euros :
-
-| Critère d'Analyse Bancaire | Prêt Conforme Standard (< 806 500 $) | Prêt Jumbo Classique (760 000 $ – 1,5 M$) | Super-Jumbo / Banque Privée (> 1,5 M$) |
-| :--- | :--- | :--- | :--- |
-| **Apport Personnel Minimum** | 3 % à 5 % (avec assurance PMI) | **15 % à 20 %** (20 % recommandé) | **25 % à 35 %** du prix d'acquisition |
-| **Score de Crédit Minimum (FICO)** | 620 à 660 | **700 à 720 minimum** (740+ pour taux optimal) | **740 à 760 minimum** |
-| **Taux d'Endettement Maximal (DTI)** | Jusqu'à 45 % – 50 % | **38 % à 43 % strict** (33 % à 35 % en Europe) | **35 % à 38 %** + analyse du patrimoine net |
-| **Réserves de Liquidités Exigées** | 0 à 2 mois de mensualités | **6 à 12 mois de mensualités complètes** | **12 à 24 mois** (comptes titres éligibles) |
-| **Expertise Immobilière** | 1 expertise standard (ou dispense) | **1 expertise physique approfondie obligatoire** | **2 expertises indépendantes obligatoires** |
-| **Justificatifs de Revenus** | 1 à 2 ans de fiches de paie | **2 ans complets de déclarations fiscales** | **2 à 3 ans d'audits fiscaux et bilans K-1** |
+| Palier LTV | Apport Personnel | Capital Emprunté | Taux Est. | Mensualité P+I | Capital Restant An 10 | Intérêts Économisés vs 80% |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **60% LTV** | `440 000 €` (`40%`) | `660 000 €` | `3,250%` | **`3 216 €`** | `457 724 €` | **`+136 760 €`** |
+| **70% LTV** | `330 000 €` (`30%`) | `770 000 €` | `3,375%` | `3 803 €` | `536 624 €` | `+70 634 €` |
+| **80% LTV (Base)** | `220 000 €` (`20%`) | `880 000 €` | `3,500%` | `4 405 €` | `616 253 €` | `0 €` (Base) |
+| **90% LTV** | `110 000 €` (`10%`) | `990 000 €` | `3,875%` | `5 157 €` | `703 193 €` | `-115 603 €` |
 
 ---
 
-## Stratégies d'Optimisation et Pièges à Anticiper
+## Comparatif des Structures de Crédit (`880 000 €`)
 
-Lorsqu'on emprunte des capitaux proches ou supérieurs à 760 000 $, une simple variation de 0,25 % sur le taux nominal représente plus de **44 500 $** d'écart d'intérêts sur 30 ans. Voici les meilleures pratiques pour optimiser votre montage :
+| Structure de Financement | Taux Est. | Durée | Mensualité P+I | Intérêts Totaux | Économie d'Intérêts |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Taux Fixe Base (25 Ans)** | `3,500%` | `25 ans` | `4 405 €` | `441 646 €` | Base |
+| **Banque Privée (`−0,375%`)** | `3,125%` | `25 ans` | **`4 230 €`** | `389 149 €` | **`52 497 €`** |
+| **Révisable 7/6 (`−0,50%`)** | `3,000%` | `25 ans` | `4 173 €` | `371 918 €` | `69 728 €` *(init.)* |
+| **Taux Fixe 15 Ans (`−0,55%`)** | `2,950%` | `15 ans` | `6 056 €` | **`210 076 €`** | **`231 570 €`** |
 
-* **Activez les remises de taux de banque privée (*Relationship Pricing*)** : Les grands établissements bancaires accordent des réductions de taux pérennes allant de **0,25 % à 0,625 %** si vous transférez un portefeuille d'actifs financiers (assurance-vie, compte-titres, épargne liquide) de 250 000 $ à 500 000 $ sous leur gestion avant le déblocage du prêt.
-* **Évaluez les prêts à taux révisable plafonné (ARM 7/1 ou 10/1)** : Si vous prévoyez de revendre la propriété ou de rembourser le capital par anticipation d'ici 7 à 10 ans (suite à la cession d'une entreprise ou à l'exercice de stock-options), un prêt à taux fixe pendant les 7 ou 10 premières années offre souvent un taux initial inférieur de **0,50 % à 0,85 %** à celui d'un taux fixe sur 30 ans.
-* **Anticipez la double expertise immobilière** : Pour les biens atypiques ou d'architecte dépassant 1,5 million, les banques exigent deux rapports d'évaluation distincts et retiennent systématiquement la **valeur la plus basse des deux** pour calculer le ratio prêt-valeur (LTV). Préparez un dossier de ventes comparables récentes dans votre quartier pour sécuriser la valorisation.
+Testez un remboursement anticipé ou un rachat via notre [Calculateur de Remboursement Hypothécaire](/fr/calculatrices/calculateur-remboursement-hypothecaire) et [Calculateur de Rachat de Crédit](/fr/calculatrices/calculateur-de-rachat-de-credit-immobilier).
+
+---
+
+## Calculatrices Connexes Crédit Immobilier & Patrimoine
+
+- **Prêts & Amortissement :** [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire), [Amortissement Hypothécaire](/fr/calculatrices/calculateur-amortissement-hypothecaire), [Remboursement Anticipé](/fr/calculatrices/calculateur-remboursement-hypothecaire), [Rachat de Crédit](/fr/calculatrices/calculateur-de-rachat-de-credit-immobilier), [Prêt 15 Ans](/fr/calculatrices/calculatrice-hypothecaire-15-ans), [Prêt 30 Ans](/fr/calculatrices/calculatrice-hypothecaire-30-ans)
+- **Capacité & Apport :** [Abordabilité Maison](/fr/calculatrices/calculateur-abordabilite-maison), [Apport Initial](/fr/calculatrices/calculateur-apport-initial), [Prêt FHA](/fr/calculatrices/calculateur-pret-fha), [Prêt VA](/fr/calculatrices/calculateur-de-pret-hypothecaire-va), [Calculateur HELOC](/fr/calculatrices/calculateur-heloc), [Louer ou Acheter](/fr/calculatrices/calculateur-louer-vs-acheter)
+- **Immobilier & Location :** [Calculateur de Loyer](/fr/calculatrices/calculateur-de-loyer), [Calculatrice Immobilier](/fr/calculatrices/calculatrice-immobilier), [Propriété Locative](/fr/calculatrices/calculateur-propriete-locative)
+- **Placements, Fiscalité & Budget :** [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement), [Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes), [Calculatrice S&P 500](/fr/calculatrices/calculatrice-de-rendement-sp500), [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation), [Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu), [Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net), [Calculateur de Budget](/fr/calculatrices/calculateur-budget)
+
+---
+
+## Foire Aux Questions
+
+### Quelle est la formule exacte d'un prêt jumbo et du taux d'effort HCSF 2026 ?
+La mensualité hors assurance suit la formule d'amortissement `M = P * r(1+r)^n / ((1+r)^n - 1)`. En France, le taux d'effort HCSF additionne la mensualité P+I, l'assurance emprunteur et les autres crédits en cours, divisés par le revenu net mensuel (plafond réglementaire de **`35%`** sur `25` ans maximum).
+
+### À partir de quel montant parle-t-on de prêt immobilier jumbo en 2026 ?
+Aux États-Unis, la FHFA définit le prêt jumbo 2026 au-delà de `832 750 USD` (`1 249 125 USD` en zone chère). En France, les banques privées traitent généralement les dossiers supérieurs à `750 000 €` – `1 000 000 €` comme financements patrimoniaux exigeant une épargne résiduelle post-achat substantielle.
+
+### Comment la marge de flexibilité HCSF de 20% profite-t-elle aux dossiers jumbo ?
+Bien que le plafond HCSF de `35%` s'applique à tous, les banques peuvent déroger sur `20%` de leur production trimestrielle. Les emprunteurs hauts revenus présentant un reste à vivre élevé (plus de `10 000 €` à `12 000 €/mois` après crédit) sont des candidats privilégiés pour ces dérogations.
+
+### Quel apport total et quelle épargne résiduelle prévoir pour un bien de 1 100 000 € en 2026 ?
+Avec `20%` d'apport (`220 000 €`) et `8,2%` de frais de notaire intégrant la hausse DMTO à `5,0%` (`90 200 €`), l'apport immédiat atteint `310 200 €`. En ajoutant `6` mois d'épargne de précaution (`33 074 €`), les liquidités totales recommandées s'élèvent à **`343 274 €`**.
+
+### Combien économise-t-on en passant de 80% à 60% de quotité financée (LTV) ?
+Sur un bien de `1 100 000 €` sur `25` ans, apporter `40%` (`60%` LTV à `3,25%`) au lieu de `20%` (`80%` LTV à `3,50%`) abaisse la mensualité P+I de `4 405 €` à **`3 216 €`** et réduit le coût total des intérêts de **`136 760 €`**.
+
+### Quels rabais de taux les banques privées accordent-elles sur les prêts prestige ?
+En contrepartie d'un nantissement d'assurance-vie ou de placements financiers, une banque privée accorde souvent `0,25%` à `0,50%` de décote. Sur `880 000 €` sur `25` ans, `−0,375%` (`3,125%` vs `3,50%`) économise **`52 497 €`** d'intérêts.
+
+### L'assurance emprunteur pèse-t-elle lourd dans le calcul HCSF d'un prêt jumbo ?
+Oui. À `0,34%` sur un prêt de `880 000 €`, l'assurance emprunteur ajoute environ `249 €/mois` intégrés au calcul HCSF des `35%`. Une délégation d'assurance (loi Lemoine) permet souvent de diviser ce poste par deux.
+
+### Vaut-il mieux emprunter sur 15 ans ou 25 ans pour un bien d'exception ?
+Passer de `25` ans (`3,50%`) à `15` ans (`2,95%`) sur `880 000 €` augmente la mensualité de `4 405 €` à `6 056 €`, mais divise les intérêts totaux par deux : de `441 646 €` à **`210 076 €`** (**`231 570 €`** économisés).
