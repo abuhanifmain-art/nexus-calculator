@@ -1,94 +1,142 @@
 ---
-title: "FIRE Calculator (Financial Independence, Retire Early)"
-metaTitle: "FIRE Calculator — Financial Independence & Retire Early"
-description: "Estimate your Financial Independence target using the 25x spending rule and model how savings rate and returns shrink your years to early retirement."
-metaDescription: "Calculate your FIRE number (25x to 28.6x expenses) and years to early retirement. Compare Lean, Coast, and Fat FIRE plus 3.5% vs. 4% withdrawal rates."
-metaKeywords: "fire calculator, financial independence retire early calculator, fire number calculator, 4 percent rule calculator, coast fire calculator, early retirement timeline"
+title: "FIRE Calculator (Financial Independence, Retire Early) — 2026"
+metaTitle: "FIRE Calculator 2026: Coast, Lean & Years to FI"
+description: "Calculate your 2026 FIRE number, Coast & Barista targets, savings-rate curve, 0% LTCG bracket, and 45-year sequence-of-returns survival."
+metaDescription: "Calculate your 2026 FIRE number, Coast & Barista targets, savings-rate curve, 0% LTCG bracket, and 45-year sequence-of-returns survival."
+metaKeywords: "fire calculator 2026, early retirement calculator, coast fire calculator, barista fire calculator, fire number 4 percent rule, years to financial independence"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Is the 4% rule still safe if I retire at age 40 or 45 instead of 65?"
-    answer: "The original 1994 Bengen research and 1998 Trinity Study tested 30-year retirements, not 45- or 50-year horizons. For rigid inflation-adjusted withdrawals over 40 to 50 years without spending cuts, historical backtests favor a safer 3.5% starting withdrawal rate (28.6x annual expenses). However, retirees willing to trim discretionary spending 5% to 10% during severe bear markets or earn modest part-time income can still target 3.8% to 4.0%."
-  - question: "How can I withdraw money from my 401(k) or IRA before age 59½ without paying the 10% IRS penalty?"
-    answer: "Early retirees routinely tap retirement accounts legally before age 59½ using three IRS provisions: the Rule of 55 (penalty-free withdrawals from your current employer's 401(k) if you separate from service during or after the calendar year you turn 55), a 5-year Roth Conversion Ladder (converting traditional IRA balances to Roth and withdrawing converted principal penalty-free five tax years later), or IRS Section 72(t) Substantially Equal Periodic Payments (SEPP)."
-  - question: "Why does savings rate matter more than income for reaching Financial Independence?"
-    answer: "Your savings rate attacks your retirement timeline from both ends simultaneously. Every dollar you shift from spending to investing adds fuel to your portfolio while permanently reducing the 25x target you need to sustain your lifestyle. Starting from $0 at a 6% real return, saving 15% of take-home pay takes roughly 38.6 years to reach 25x spending, whereas saving 50% cuts the timeline to just 15.7 years regardless of salary size."
-  - question: "Should I include my primary home equity or Social Security in my FIRE number?"
-    answer: "Exclude primary home equity from your investable FIRE portfolio because you cannot spend drywall without selling or borrowing against it; instead, a paid-off home shrinks your required annual living expenses (and therefore lowers your 25x target). Treat future Social Security as a valuable late-life safety margin rather than core year-one income if you are retiring in your 40s."
-  - question: "How do early retirees budget for health insurance between retiring early and Medicare at age 65?"
-    answer: "Without employer group coverage, early retirees typically purchase Marketplace policies under the Affordable Care Act (ACA) or join a health-sharing or spousal plan. Because ACA premium tax credits depend on Modified Adjusted Gross Income (MAGI) rather than net worth, drawing retirement cash from a mix of Roth contributions, taxable brokerage principal, and modest capital gains allows many FIRE households to control taxable MAGI and keep healthcare premiums manageable."
+  - question: "What is the exact FIRE formula including withdrawal taxes and Coast FIRE?"
+    answer: "Your tax-adjusted FIRE Number equals Annual Living Expenses divided by (1 minus effective withdrawal tax rate), then divided by your Safe Withdrawal Rate (SWR). Coast FIRE Today discounts that FIRE Number back to your current age using the exact Fisher real rate of return so zero new contributions are needed until statutory retirement age."
+  - question: "Why does cutting expenses accelerate FIRE much faster than earning a raise?"
+    answer: "Reducing annual spending attacks your timeline from both ends simultaneously: every dollar saved increases your monthly investment contribution AND slashes your required 25x to 28.57x FIRE Number. On our US baseline, cutting expenses by 10% shaves 1.9 full years off your FIRE date."
+  - question: "Is the 4% rule still safe for a 45-year early retirement?"
+    answer: "The original Trinity Study tested 30-year horizons. For a 45-year early retirement starting in your 40s, a Year-1 minus 20% and Year-2 minus 10% bear-market shock depletes a 4.0% SWR portfolio around age 82, whereas lowering SWR to 3.5% (28.57x) adds just 1.5 working years and survives past age 92 with a positive real surplus."
+  - question: "What is the difference between Lean, Regular, Fat, Coast, and Barista FIRE?"
+    answer: "Lean FIRE covers a frugal 75% lifestyle budget, Regular FIRE funds 100% of current spending, and Fat FIRE funds 150%. Coast FIRE means your invested portfolio can grow to your FIRE target by age 67 with zero further savings, while Barista FIRE offsets annual withdrawals with part-time income."
+  - question: "How do I access 401(k) and IRA funds penalty-free before age 59.5 in 2026?"
+    answer: "Early retirees bridge the pre-59.5 gap using four IRS-sanctioned mechanisms: taxable brokerage accounts, original Roth IRA contribution basis, the Rule of 55 for a current employer 401(k), a 5-Year Roth Conversion Ladder (requiring five years of expenses in bridge funds), or IRS Section 72(t) SEPP distributions."
+  - question: "What are the 2026 0% federal long-term capital gains brackets for FIRE?"
+    answer: "Under IRS Rev. Proc. 2025-32 for tax year 2026, the 0% federal long-term capital gains threshold reaches USD 98,900 of taxable income for Married Filing Jointly, USD 49,450 for Single filers, and USD 66,200 for Head of Household—allowing many FIRE households to pay zero federal capital gains tax."
+  - question: "How does inflation affect my FIRE Number over a 15-year accumulation window?"
+    answer: "Because our calculator runs on exact Fisher inflation-adjusted real returns, your displayed FIRE Number is expressed in today's purchasing power. Your nominal account balance at retirement will be higher, while every milestone stays comparable to today's rent, groceries, and healthcare bills."
+  - question: "Should I include Social Security or public pensions in my FIRE calculation?"
+    answer: "Conservative FIRE planners accumulate their full FIRE Number without counting Social Security, then treat benefits starting at age 67 as an anti-sequence-of-returns insurance floor. Including USD 24,000/yr of Social Security turns a failed 4.0% SWR bear-market crash into a surviving plan."
 ---
 
-Traditional retirement planning treats work as a fixed countdown to age 65. The **FIRE (Financial Independence, Retire Early)** framework flips that equation: retirement isn't an age—it is a dollar threshold where your invested assets reliably cover your annual living costs for life.
+## How the 2026 FIRE Calculator Works
 
-Two variables dominate that timeline far more than chasing hot stocks: your **savings rate** (the share of take-home pay you invest each month) and your **safe withdrawal rate** (the percentage of your portfolio you spend in Year 1 of retirement). Cutting $10,000 from recurring annual spending doesn't just free up $10,000 more to invest each year—it permanently slashes your required Financial Independence nest egg by **$250,000 to $286,000**.
+Achieving **Financial Independence, Retire Early (FIRE)** depends far more on your **savings rate**—the percentage of take-home pay you invest rather than spend—than on your raw salary. When you spend less, you simultaneously invest more every month and shrink the portfolio multiple needed to replace your lifestyle.
 
-## The Two Equations That Govern Early Retirement
+Unlike legacy calculators that ignore withdrawal taxes, early-retirement market crashes, and pre-59.5 access rules, this **2026 FIRE Calculator** runs a four-mode inflation-adjusted monthly simulation covering **FIRE Countdown**, **5 FIRE Archetypes**, **2026 Tax & Early-Access Bridge**, and **45-Year Sequence-of-Returns (SORR) Survival**.
 
-Reaching FIRE links an **asset target equation** with a **monthly compounding engine**. First, establish your **FIRE Number** from your projected retirement budget and chosen Safe Withdrawal Rate (`SWR`):
+### Core Tax-Adjusted FIRE & Coast FIRE Formula
 
-```text
-FIRE Number = Annual Retirement Spending ÷ SWR
-  At 4.0% SWR (30-year baseline):   Annual Spending × 25
-  At 3.5% SWR (45–50-year horizon): Annual Spending × 28.57
-```
+Let `E` be annual living expenses in today's purchasing power, `tau` the effective withdrawal tax rate, `SWR` the safe withdrawal rate, `r_nom` the nominal portfolio return, `i` inflation, and `n_stat = Age_stat − Age_now` the years until statutory retirement:
 
-Next, model how fast your current invested savings (`P`) plus monthly contributions (`PMT`) compound over `t = Retirement Age - Current Age` years at monthly return rate `i = r / 12`:
+$$\text{FIRE} = \frac{E}{(1 - \tau)\,\text{SWR}}, \qquad r_{\text{real}} = \frac{1 + r_{\text{nom}}}{1 + i} - 1, \qquad \text{Coast}_{\text{today}} = \frac{\text{FIRE}}{(1 + r_{\text{real}})^{n_{\text{stat}}}}$$
 
-```text
-FV = P × (1 + i)^(12 × t)  +  PMT × [ ((1 + i)^(12 × t) - 1) / i ]
-```
+Because every projection uses the exact Fisher real return (`5.37%` real on an `8.0%` nominal return with `2.5%` inflation), you never have to guess how much inflation erodes purchasing power—for a standalone look at currency erosion, pair this tool with our [Inflation Calculator](/en/calculators/inflation-calculator) and [Compound Interest Calculator](/en/calculators/compound-interest-calculator).
 
-Where:
+---
 
-- **`P` (Current Invested Savings):** Total liquid investments across 401(k)s, IRAs, HSAs, and taxable brokerage accounts (excluding primary home equity).
-- **`PMT` (Monthly Contribution):** Combined monthly dollars flowing into investments (including employer 401(k) match).
-- **`r` (Annual Expected Return):** Nominal return (~8% for an 80/20 stock-bond portfolio) or **real inflation-adjusted return** (~5.5% to 6.0%) to keep your projected balance directly comparable to today's spending budget.
-- **`t` (Accumulation Years):** Gap between your current age and target independence age.
+## 5 FIRE Archetypes Compared (2026 US Benchmark)
 
-Why does savings rate (`s`) dominate? Starting from `$0` at a **6% real return** targeting **25× expenses**, years to independence follow `ln(1 + 0.06 × 25 × (1 - s) / s) ÷ ln(1.06)`. At a **15% savings rate**, independence takes **38.6 years**; at **40%**, **20.2 years**; at **50%**, **15.7 years**; and at **65%**, just **10.2 years**.
+On our default **2026 US Preset**—age `32`, net take-home income `$110,000`, annual spending `$55,000` (`50.0%` savings rate), invested portfolio `$150,000`, `8.0%` nominal return (`5.37%` real), `4.0%` SWR (`25×`), `5%` effective withdrawal tax drag, and `$20,000/yr` Barista part-time income—here is how all five FIRE milestones compare:
 
-## Worked Scenario: Retiring at 45 Starting From Age 30
+| FIRE Archetype | Net Portfolio Spend / Yr | Required Target Capital | Years to Reach | Target Age | Strategic Role |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **Coast FIRE** | `$55,000` (at 67) | **`$232,318`** | **`1.6 yrs`** | **`33.6`** | Stop mandatory retirement saving; cover only living costs |
+| **Barista FIRE** | `$35,000` | **`$921,053`** | **`9.5 yrs`** | **`41.5`** | Leave full-time corporate work; earn `$20,000/yr` part-time |
+| **Lean FIRE (75%)** | `$41,250` | **`$1,085,526`** | **`11.0 yrs`** | **`43.0`** | Frugal full independence; zero earned income required |
+| **Regular FIRE (100%)** | `$55,000` | **`$1,447,368`** | **`14.0 yrs`** | **`46.0`** | Full current spending (includes `$72,368` tax gross-up) |
+| **Fat FIRE (150%)** | `$82,500` | **`$2,171,053`** | **`18.9 yrs`** | **`50.9`** | Expanded luxury, travel, and private healthcare cushion |
 
-Walk through a concrete early-retirement plan: a **30-year-old** with **$100,000** already invested commits **$2,500 per month** (`$30,000/year`) for **15 years** (`180` months), aiming to step away from full-time work at **age 45**.
+Notice how **Coast FIRE** arrives in just **`1.6 years`** (age `33.6`) once your invested net worth crosses **`$232,318`**—a huge psychological milestone you can track alongside our [Net Worth Calculator](/en/calculators/net-worth-calculator) and [Future Value Calculator](/en/calculators/future-value-calculator). Meanwhile, **Barista FIRE** shaves **`4.5 years`** off full independence compared to Regular FIRE.
 
-**Nominal Return Projection (`r = 8.0%`, `i = 0.08 / 12 = 0.0066667`):**
+---
 
-1. Growth of starting $100,000: `$100,000 × (1.0066667)^180 = $330,692.15`.
-2. Growth of $2,500 monthly savings: `$2,500 × [((1.0066667)^180 - 1) / 0.0066667] = $865,095.55`.
-3. **Projected Age-45 Nominal Balance:** **`$1,195,787.70`** (`$550,000` contributed + `$645,788` market growth).
-4. **Year-1 Safe Spending:** **`$47,832/year`** at 4.0% SWR, or **`$41,853/year`** at a conservative 3.5% SWR.
+## The Shockingly Simple Math of Your Savings Rate
 
-**Inflation-Adjusted Purchasing Power Reality Check (`r = 5.5%` Real Return):**
+Keeping the same `$110,000` net income, `5.37%` real return, `4.0%` SWR, and `5%` tax drag, raising your savings rate creates a dramatic nonlinear drop in working years:
 
-Because 15 years of 2.5% inflation shrinks what a dollar buys, re-running those exact same deposits at a **5.5% real return** (`i = 0.0045833`) shows what your Age-45 nest egg actually buys in **2026 dollars**:
+| Savings Rate | Annual Spending | Annual Investment | Years From `$0` | Years From `$150,000` |
+| :---: | :---: | :---: | :---: | :---: |
+| **15%** | `$93,500` | `$16,500` | `41.6 yrs` | `34.2 yrs` |
+| **25%** | `$82,500` | `$27,500` | `31.3 yrs` | `26.5 yrs` |
+| **35%** | `$71,500` | `$38,500` | `24.3 yrs` | `20.7 yrs` |
+| **50%** | `$55,000` | `$55,000` | `16.6 yrs` | **`14.0 yrs`** |
+| **65%** | `$38,500` | `$71,500` | `10.6 yrs` | `8.6 yrs` |
+| **75%** | `$27,500` | `$82,500` | `7.2 yrs` | `5.5 yrs` |
 
-- Lump sum real value: `$227,758.38`
-- Monthly contributions real value: `$696,863.88`
-- **Real Age-45 Balance:** **`$924,622.25`** — supporting **`$36,985/year`** at 4.0% SWR or **`$32,362/year`** at 3.5% SWR in today's purchasing power.
+Moving from a `50%` to a `60%` savings rate cuts **`3.7 full years`** off your career (`14.0 → 10.3 years`). Optimize household cash flow with our [Budget Calculator](/en/calculators/budget-calculator), model pay increases via our [Salary Calculator](/en/calculators/salary-calculator), and eliminate high-cost housing drag with our [Mortgage Payoff Calculator](/en/calculators/mortgage-payoff-calculator).
 
-Running both nominal and real rates side by side prevents the classic mistake of comparing a future inflated balance against today's grocery and housing bills.
+---
 
-## Comparing the Five FIRE Archetypes
+## 2026 Tax & Early-Access Bridge Rules (US & Global)
 
-Not everyone pursuing Financial Independence wants extreme frugality—or to quit working completely. Compare the five mainstream FIRE paths below in 2026 dollars:
+Retiring at age `46` creates a **`13.5-year` bridge** before standard `59.5` retirement-account access and a **`21.0-year` bridge** before full Social Security at `67`.
 
-| FIRE Path | Annual Spending Budget | Target at 4.0% SWR (25×) | Target at 3.5% SWR (28.6×) | Core Financial Strategy |
-| :--- | :--- | :--- | :--- | :--- |
-| **Lean FIRE** | $35,000 – $45,000 | $875,000 – $1,125,000 | $1,000,000 – $1,286,000 | Low fixed costs, paid-off housing, geographic arbitrage |
-| **Regular FIRE** | $60,000 – $80,000 | $1,500,000 – $2,000,000 | $1,714,000 – $2,286,000 | Middle-class lifestyle funded fully by index portfolios |
-| **Fat FIRE** | $120,000 – $200,000+ | $3,000,000 – $5,000,000+ | $3,429,000 – $5,714,000+ | High-income dual earners funding travel and full healthcare |
-| **Coast FIRE** | Varies (at age 65) | Front-loaded early base | Front-loaded early base | Save aggressively early, then stop contributing and let compounding coast to 65 |
-| **Barista FIRE** | $60,000 ($20k part-time) | $1,000,000 (covers $40k gap) | $1,143,000 (covers $40k gap) | Low-stress part-time job covers healthcare and reduces portfolio withdrawals |
+### 1. 2026 0% Federal Long-Term Capital Gains Bracket (`IRS Rev. Proc. 2025-32`)
+For tax year **2026**, federal long-term capital gains and qualified dividends are taxed at **`0%`** up to:
+- **Married Filing Jointly:** **`$98,900`** taxable income (`15%` up to `$613,700`).
+- **Head of Household:** **`$66,200`** taxable income.
+- **Single Filers:** **`$49,450`** taxable income (`15%` up to `$545,500`).
 
-## Four Blind Spots That Derail Early Retirement Plans
+On our US preset (`$57,895` gross annual withdrawal), a married couple still enjoys **`$41,005`** of remaining `0%` federal LTCG headroom—and because only the *gain* portion of taxable-brokerage sales counts as income, effective tax rates often sit near zero. Model ordinary brackets with our [Income Tax Calculator](/en/calculators/income-tax-calculator).
 
-### Sequence-of-Returns Risk in the First Decade
+### 2. Penalty-Free Access Before Age 59.5
+- **5-Year Roth Conversion Ladder:** Convert Traditional 401(k)/IRA balances into a Roth IRA each year in retirement; each converted dollar becomes penalty-free after five tax years. You need a **`5×` bridge fund (`$275,000` on `$55,000` spend)** in taxable brokerage, cash, or Roth contribution basis to fund Years 1–5. Plan contributions using our [Roth IRA Calculator](/en/calculators/roth-ira-calculator) and [401(k) Calculator](/en/calculators/401k-calculator).
+- **Rule of 55 & IRS § 72(t) SEPP:** Leaving an employer in or after the calendar year you turn `55` unlocks penalty-free withdrawals from that current 401(k), while § 72(t) SEPP allows structured withdrawals at any age.
 
-Suffering a 35% stock crash in Year 2 of a 45-year retirement does far more damage than experiencing the exact same drop in Year 25 because selling shares at depressed prices permanently shrinks your recovery base. Holding a **2-to-3-year cash and Treasury bond tent** entering retirement—and adopting flexible guardrails (skipping inflation raises after down market years)—dramatically improves survival rates.
+---
 
-### Locking Up Cash Without an Early-Access Bridge
+## 45-Year Longevity & Sequence-of-Returns Stress Test
 
-Maxing out pre-tax 401(k)s saves heavily on taxes, yet you still need penalty-free cash between age 45 and 59½. Pair your workplace plan with a **taxable brokerage bridge account** (tapped at 0% federal long-term capital gains up to $98,900 married filing jointly in 2026) and initiate a **5-year Roth Conversion Ladder** as soon as your paycheck stops.
+Early retirees face a **`45+` year drawdown horizon** (`age 46 → 92`), making early bear markets far deadlier than in a traditional 30-year retirement. Below is our engine's stress test comparing a smooth `5.37%` real return against a **Year-1 `-20%` and Year-2 `-10%` Sequence-of-Returns (SORR) crash** with zero Social Security:
 
-### Pre-Medicare Healthcare and Lumpy Expenses
+| Safe Withdrawal Rate | Multiple | Required FIRE Number | Years to FIRE | Base Balance (Age 92) | Year-1 `-20%` / Yr-2 `-10%` SORR Result |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **3.0% SWR** | `33.3×` | `$1,929,825` | `17.4 yrs` | `$8,641,983` | **Survives (`$2,490,975` left)** |
+| **3.5% SWR** | `28.6×` | `$1,654,135` | `15.5 yrs` | `$6,295,443` | **Survives (`$780,650` left)** |
+| **4.0% SWR** | `25.0×` | `$1,447,368` | `14.0 yrs` | `$4,574,743` | **Depletes at Age `82.0`** |
+| **4.5% SWR** | `22.2×` | `$1,286,550` | `12.7 yrs` | `$2,883,222` | **Depletes at Age `71.7`** |
 
-Budget explicitly for individual ACA Marketplace premiums, deductibles, and out-of-pocket maximums until Medicare begins at age 65. Equally important, amortize irregular expenses—new vehicles every 10 years, roof replacements, dental work, and rising property taxes—into your annual spending input before multiplying by 25 or 28.6.
+Dropping your target withdrawal rate from **`4.0%` to `3.5%`** adds only **`1.5` extra working years**, yet transforms a major early crash from portfolio exhaustion at age `82` into complete 45-year survival! Compare long-term market expectations using our [S&P 500 Calculator](/en/calculators/s-and-p-500-calculator), [Average Return Calculator](/en/calculators/average-return-calculator), and [Dividend Reinvestment Calculator](/en/calculators/dividend-reinvestment-calculator).
+
+---
+
+## Related Financial Independence & Retirement Calculators
+
+- **Core Retirement Planning:** [Retirement Calculator](/en/calculators/retirement-calculator), [401(k) Calculator](/en/calculators/401k-calculator), [Roth IRA Calculator](/en/calculators/roth-ira-calculator), [Social Security Calculator](/en/calculators/social-security-calculator), [RMD Calculator](/en/calculators/rmd-calculator)
+- **Portfolio Growth & Income:** [Investment Calculator](/en/calculators/investment-calculator), [Compound Interest Calculator](/en/calculators/compound-interest-calculator), [S&P 500 Calculator](/en/calculators/s-and-p-500-calculator), [Dividend Reinvestment Calculator](/en/calculators/dividend-reinvestment-calculator), [Mutual Fund Calculator](/en/calculators/mutual-fund-calculator), [Average Return Calculator](/en/calculators/average-return-calculator), [Future Value Calculator](/en/calculators/future-value-calculator)
+- **Drawdown, Cash & Annuities:** [Annuity Calculator](/en/calculators/annuity-calculator), [Annuity Payout Calculator](/en/calculators/annuity-payout-calculator), [Savings Calculator](/en/calculators/savings-calculator), [High-Yield Savings Calculator](/en/calculators/high-yield-savings-calculator)
+- **Cash Flow, Taxes & Debt Freedom:** [Budget Calculator](/en/calculators/budget-calculator), [Net Worth Calculator](/en/calculators/net-worth-calculator), [Income Tax Calculator](/en/calculators/income-tax-calculator), [Salary Calculator](/en/calculators/salary-calculator), [Inflation Calculator](/en/calculators/inflation-calculator), [Mortgage Payoff Calculator](/en/calculators/mortgage-payoff-calculator)
+
+---
+
+## Frequently Asked Questions
+
+### What is the exact FIRE formula including withdrawal taxes and Coast FIRE?
+Your tax-adjusted FIRE Number equals Annual Living Expenses divided by `(1 - withdrawal tax rate)`, then divided by your Safe Withdrawal Rate (SWR). Coast FIRE Today discounts that FIRE Number back to your current age using the exact Fisher real return so that zero new contributions are needed until statutory retirement age.
+
+### Why does cutting expenses accelerate FIRE much faster than earning a raise?
+Reducing annual spending attacks your timeline from both ends simultaneously: every dollar saved increases your monthly investment contribution AND slashes your required `25×` to `28.57×` FIRE Number. On our US baseline, cutting expenses by `10%` shaves **`1.9` full years** off your FIRE date.
+
+### Is the 4% rule still safe for a 45-year early retirement?
+The original Trinity Study tested 30-year horizons. For a 45-year early retirement starting in your 40s, a Year-1 `-20%` and Year-2 `-10%` bear-market shock depletes a `4.0%` SWR portfolio around age `82`, whereas lowering SWR to **`3.5%` (`28.57×`)** adds just `1.5` working years and survives past age `92` with a positive real surplus.
+
+### What is the difference between Lean, Regular, Fat, Coast, and Barista FIRE?
+Lean FIRE covers a frugal `75%` lifestyle budget, Regular FIRE funds `100%` of current spending, and Fat FIRE funds `150%`. Coast FIRE means your invested portfolio can grow to your FIRE target by age `67` with zero further savings, while Barista FIRE offsets annual withdrawals with part-time income.
+
+### How do I access 401(k) and IRA funds penalty-free before age 59.5 in 2026?
+Early retirees bridge the pre-`59.5` gap using four IRS-sanctioned mechanisms: taxable brokerage accounts, original Roth IRA contribution basis, the Rule of 55 for a current employer 401(k), a **5-Year Roth Conversion Ladder** (requiring five years of expenses in bridge funds), or IRS Section 72(t) SEPP distributions.
+
+### What are the 2026 0% federal long-term capital gains brackets for FIRE?
+Under **IRS Rev. Proc. 2025-32** for tax year 2026, the `0%` federal long-term capital gains threshold reaches **`$98,900`** of taxable income for Married Filing Jointly, **`$49,450`** for Single filers, and **`$66,200`** for Head of Household—allowing many FIRE households to pay zero federal capital gains tax.
+
+### How does inflation affect my FIRE Number over a 15-year accumulation window?
+Because our calculator runs on exact Fisher inflation-adjusted real returns, your displayed FIRE Number is expressed in today's purchasing power. Your nominal account balance at retirement will be higher, while every milestone stays comparable to today's rent, groceries, and healthcare bills.
+
+### Should I include Social Security or public pensions in my FIRE calculation?
+Conservative FIRE planners accumulate their full FIRE Number without counting Social Security, then treat benefits starting at age `67` as an anti-sequence-of-returns insurance floor. Including `$24,000/yr` of Social Security turns a failed `4.0%` SWR bear-market crash into a surviving plan.

@@ -1,92 +1,134 @@
 ---
-title: "FIRE-Rechner (Finanzielle Unabhängigkeit und Frührente)"
-metaTitle: "FIRE-Rechner: Finanzielle Freiheit & Frührente berechnen"
-description: "Ermitteln Sie Ihr benötigtes FIRE-Vermögen und berechnen Sie, wie Sparquote, reale Rendite und Entnahmerate die Jahre bis zur Frührente verkürzen."
-metaDescription: "Berechnen Sie Ihre FIRE-Zielsumme mit der 3,5-%- und 4-%-Regel. Vergleichen Sie Sparquote, reale Rendite, Steuern und Jahre bis zur Frührente."
-metaKeywords: "FIRE Rechner, finanzielle Unabhängigkeit berechnen, Frührente Rechner, 4 Prozent Regel, 3,5 Prozent Entnahmerate, Sparquote FIRE, Barista FIRE Deutschland, Coast FIRE"
+title: "FIRE-Rechner (Finanzielle Freiheit & Frührente) — 2026"
+metaTitle: "FIRE-Rechner 2026: Finanzielle Freiheit & Coast"
+description: "Berechnen Sie Ihre FIRE-Zielsumme 2026, Coast- & Barista-FIRE, Sparquoten-Hebel, freiwillige GKV, 603-€-Midijob-Grenze und 45-Jahre-Entnahme."
+metaDescription: "Berechnen Sie Ihre FIRE-Zielsumme 2026, Coast- & Barista-FIRE, Sparquoten-Hebel, freiwillige GKV, 603-€-Midijob-Grenze und 45-Jahre-Entnahme."
+metaKeywords: "fire rechner 2026, finanzielle freiheit rechner, coast fire rechner, barista fire, fruehrente gkv midijob 603 euro, 4 prozent regel"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Reicht die klassische 4-%-Regel auch für eine 45-jährige Frührente im DACH-Raum?"
-    answer: "Die 4-%-Regel aus der Trinity-Studie wurde für 30 Jahre Ruhestand auf Basis US-amerikanischer Bruttorenditen ohne Abgeltungsteuer entwickelt. Wer bereits mit 45 in Rente geht und 40 bis 50 Jahre vom Depot leben will, kalkuliert im DACH-Raum mit einer konservativeren Entnahmerate von 3,25 % bis 3,5 % (Faktor 28,6 bis 30,8), um Inflation, Renditereihenfolge-Risiko und Kapitalertragsteuern zuverlässig abzupuffern."
-  - question: "Wie wirken sich Abgeltungsteuer, Vorabpauschale und Grundfreibetrag im Privatier-Status aus?"
-    answer: "In Deutschland unterliegen realisierte Gewinne aus Aktien-ETFs dank 30 % Teilfreistellung effektiv 18,46 % Abgeltungsteuer (inkl. Solidaritätszuschlag, ohne Kirchensteuer), wobei stets nur der Gewinnanteil verkaufter Anteile besteuert wird. Ohne weiteres Arbeitseinkommen greift zudem die Günstigerprüfung: Bis zum Grundfreibetrag von 12.348 € (2026 für Alleinstehende) plus 1.000 € Sparer-Pauschbetrag fallen oft kaum Steuern an. Bei thesaurierenden ETFs ist jedoch die jährliche Vorabpauschale (Basiszins 2026: 3,20 %) als Liquiditätsabfluss einzuplanen."
-  - question: "Warum ist Barista FIRE mit einem Midijob in Deutschland besonders attraktiv?"
-    answer: "Als freiwillig gesetzlich versicherter Privatier ohne Erwerbseinkommen bemisst die Krankenkasse die Beiträge nach sämtlichen Kapitalerträgen bis zur Beitragsbemessungsgrenze. Ein sozialversicherungspflichtiger Teilzeitjob knapp oberhalb der 2026er Minijob-Grenze von 603 € monatlich (Übergangsbereich/Midijob) senkt die Kranken- und Pflegeversicherungsbeiträge erheblich, entlastet das Depot und lässt Kapitalerträge beitragsfrei."
-  - question: "Sollte die selbstgenutzte Immobilie in das FIRE-Zielkapital eingerechnet werden?"
-    answer: "Nein. Eine abbezahlte Eigentumswohnung oder ein Eigenheim erzeugt keinen freien Cashflow, aus dem laufende Lebenshaltungskosten bezahlt werden können. Sie wirkt jedoch indirekt als starker Hebel: Da die Kaltmiete entfällt, sinken Ihre jährlichen Fixkosten im Ruhestand – und damit schrumpft die erforderliche FIRE-Zielsumme um das 25- bis 28,6-Fache der eingesparten Jahresmiete."
-  - question: "Welche steuerlichen Unterschiede bestehen bei FIRE zwischen Deutschland, Österreich und der Schweiz?"
-    answer: "Während Deutschland Aktien-ETFs mit 30 % Teilfreistellung und rund 18,46 % effektiver Abgeltungsteuer (bzw. Günstigerprüfung) belastet, erhebt Österreich pauschal 27,5 % Kapitalertragsteuer (KESt) ohne Teilfreistellung. In der Schweiz sind private Kursgewinne grundsätzlich steuerfrei, dafür werden Dividenden regulär als Einkommen besteuert und das gesamte Depot unterliegt der jährlichen kantonalen Vermögenssteuer."
+  - question: "Wie lautet die exakte FIRE-Formel inklusive Entnahmesteuer und Coast FIRE?"
+    answer: "Ihre steuerbereinigte FIRE-Zielsumme entspricht Ihren jährlichen Nettoausgaben geteilt durch (1 minus effektive Entnahmesteuer) und anschließend geteilt durch die sichere Entnahmerate (SWR). Coast FIRE Heute diskontiert diese Zielsumme mit der exakten realen Fisher-Rendite auf Ihr aktuelles Alter."
+  - question: "Warum ist die 603-€-Minijob-Grenze 2026 entscheidend für Barista FIRE in Deutschland?"
+    answer: "Da die Minijob-Grenze 2026 bei 603 €/Monat (7.236 €/Jahr) liegt, macht ein sozialversicherungspflichtiger Midijob ab 603,01 €/Monat Sie gesetzlich pflichtversichert (GKV). Dadurch werden Ihre Kapitalerträge nicht mehr mit rund 18% freiwilligen GKV-Beiträgen belastet."
+  - question: "Wie hoch ist die freiwillige GKV für Privatiers (Voll-FIRE) im Jahr 2026?"
+    answer: "Ohne sozialversicherungspflichtigen Job zahlen freiwillig gesetzlich Versicherte rund 17% bis 19% Kranken- und Pflegeversicherungsbeiträge auf Kapitalerträge und Mieten bis zur Beitragsbemessungsgrenze 2026 von 5.812,50 €/Monat (69.750 €/Jahr). Bei 35.955 € Bruttoentnahme fallen rund 6.472 €/Jahr an."
+  - question: "Reicht die 4%-Regel für eine 45-jährige Frührente ab Mitte 40?"
+    answer: "Die ursprüngliche Trinity-Studie prüfte nur 30 Jahre. Bei 45 Entnahmejahren führt ein Börsencrash von -20% im 1. Jahr und -10% im 2. Jahr bei 4,0% SWR zur Depot-Erschöpfung mit 78,9 Jahren. Eine Senkung auf 3,5% SWR (28,57x) kostet nur 1,7 Arbeitsjahre mehr und überlebt bis Alter 92."
+  - question: "Was unterscheidet Lean, Regular, Fat, Coast und Barista FIRE?"
+    answer: "Lean FIRE deckt 75% der Ausgaben ab, Regular FIRE 100% und Fat FIRE 150%. Coast FIRE zeigt das heutige Depot, das ganz ohne neue Sparraten bis 67 zur Zielsumme wächst; Barista FIRE reduziert das Zielkapital durch ein Teilzeiteinkommen."
+  - question: "Wie stark reduziert die 30%-Teilfreistellung die Steuer auf Aktien-ETFs im FIRE?"
+    answer: "Bei Aktien-ETFs mit mindestens 51% Aktienquote bleiben 30% der Gewinne steuerfrei. Auf die übrigen 70% fallen 26,375% Abgeltungsteuer inkl. Soli an, was einem effektiven Steuersatz von 18,4625% auf realisierte Gewinne oberhalb des Sparer-Pauschbetrags (1.000 € / 2.000 €) entspricht."
+  - question: "Warum verkürzt Ausgaben-Senken den Weg zu FIRE stärker als eine Gehaltserhöhung?"
+    answer: "Niedrigere Ausgaben wirken doppelt: Jeder gesparte Euro erhöht die monatliche Sparrate und senkt gleichzeitig Ihre benötigte 25x- bis 28,57x-FIRE-Summe. 10% weniger Jahresausgaben sparen im Deutschland-Beispiel 2,2 komplette Arbeitsjahre."
+  - question: "Sollte die gesetzliche Rente ab 67 in die FIRE-Planung einbezogen werden?"
+    answer: "Konservative FIRE-Planer bauen ihr Zieldepot ohne gesetzliche Rente auf und nutzen die spätere Rente ab 67 als zusätzlichen Puffer gegen das Renditereihenfolgerisiko (SORR) und steigende Pflegekosten im hohen Alter."
 ---
 
-Klassische Ruhestandsplanung rechnet rückwärts ab dem Rentenalter von 65 oder 67 Jahren. Das **FIRE-Konzept** (finanzielle Unabhängigkeit und früher Ruhestand) dreht diese Perspektive um: Freiheit ist kein Kalenderdatum, sondern eine berechenbare Vermögensschwelle, ab der Ihr investiertes Depot dauerhaft Ihre laufenden Lebenshaltungskosten deckt.
+## So funktioniert der FIRE-Rechner 2026 für Deutschland
 
-Zwei Stellschrauben dominieren diesen Zeitplan weit stärker als die Suche nach Einzelaktien: Ihre **Sparquote** (der investierte Anteil Ihres Nettoeinkommens) und Ihre **sichere Entnahmerate** (`w`). Jeder dauerhaft eingesparte Betrag von `400 €` monatlich (`4.800 €/Jahr`) wirkt doppelt – er fließt zusätzlich ins Depot und senkt zugleich das benötigte Zielkapital um **`120.000 €` bis `137.140 €`**.
+**FIRE (Financial Independence, Retire Early)** folgt einer einfachen mathematischen Gesetzmäßigkeit: Nicht Ihr Bruttogehalt entscheidet über das Datum Ihrer finanziellen Freiheit, sondern Ihre **Sparquote** — also der Anteil Ihres Nettoeinkommens, den Sie regelmäßig investieren. Wer seine Fixkosten senkt, spart jeden Monat mehr an und verkleinert gleichzeitig das benötigte Zieldepot.
 
-## Von der Sparquote zur Zielsumme: Die Mathematik hinter FIRE
+Dieser **FIRE-Rechner 2026** kalkuliert durchgehend inflationsbereinigt (reale Kaufkraft) in vier Modi: **FIRE-Countdown**, **5 FIRE-Typen**, **Steuern & GKV 2026** (inkl. `603-€-Midijob`-Effekt und `30%`-ETF-Teilfreistellung) sowie **45-Jahre-Entnahmesicherheit** unter Crash-Stress.
 
-Die Berechnung der finanziellen Freiheit verbindet eine **Vermögenszielgleichung** mit der **monatlichen Zinseszinsformel**. Zuerst bestimmen Sie das Zieldepot aus Ihren jährlichen Ausgaben im Ruhestand (`A`) und der gewählten Entnahmerate (`w`):
+### Exakte FIRE-Formel mit Steueraufschlag und Coast FIRE
 
-```text
-FIRE-Zielkapital = Jährliche Ausgaben (A) / Sichere Entnahmerate (w)
-  Bei 4,0 % Entnahmerate (30-Jahre-Horizont):      A × 25,00
-  Bei 3,5 % Entnahmerate (40–50 Jahre Horizont):   A × 28,57
-  Bei 3,0 % Entnahmerate (sehr konservativ):       A × 33,33
-```
+Seien `E` die jährlichen Nettoausgaben in heutiger Kaufkraft, `tau` die effektive Steuerquote auf die Gesamtentnahme, `SWR` die sichere Entnahmerate, `r_nom` die Nominalrendite, `i` die Inflation und `n_stat = Rentenalter − Alter_heute` die Jahre bis zur Regelaltersgrenze (`67`):
 
-Anschließend projiziert der Rechner, wie Ihr Startkapital (`K₀`) samt monatlicher Sparrate (`R`) über `t` Ansparjahre (`N = 12 × t` Monate) bei monatlichem Renditefaktor `i = r / 12` wächst:
+$$\text{FIRE} = \frac{E}{(1 - \tau)\,\text{SWR}}, \qquad r_{\text{real}} = \frac{1 + r_{\text{nom}}}{1 + i} - 1, \qquad \text{Coast}_{\text{heute}} = \frac{\text{FIRE}}{(1 + r_{\text{real}})^{n_{\text{stat}}}}$$
 
-```text
-K_n = K₀ × (1 + i)^N + R × [ ((1 + i)^N - 1) / i ]
-```
+Bei `7,0%` Nominalrendite und `2,0%` Inflation beträgt die exakte reale Fisher-Rendite **`4,90%`**. Prüfen Sie Kaufkraftverlust und exponentielles Depotwachstum ergänzend im [Inflationsrechner](/de/rechner/inflationsrechner) und im [Zinseszinsrechner](/de/rechner/zinseszinsrechner).
 
-- **`K₀` (Startkapital):** Liquide angelegtes Vermögen in Aktien-ETFs, Anleihen und Rücklagen – ohne den Wert selbstgenutzter Immobilien.
-- **`R` (Monatliche Sparrate):** Laufend investiertes Kapital inklusive frei verfügbarer Arbeitgeberzuschüsse.
-- **`r` (Jährliche Rendite):** Wahlweise **nominal** (`7,0 % bis 8,0 % p. a.` für Welt-Aktien-ETFs) oder **real nach Inflation** (`4,5 % bis 5,5 % p. a.`), damit Ihr Endkapital direkt in heutiger Kaufkraft lesbar bleibt.
-- **`t` (Anspardauer):** Jahre bis zum angestrebten Ausstieg.
+---
 
-Bei `0 €` Startkapital bestimmt allein die Sparquote `s` die Zeit bis FIRE: `t = ln(1 + (r / w) × (1 - s) / s) / ln(1 + r)`. Bei `5,0 %` realer Rendite und `3,5 %` Entnahmerate dauert es mit `15 %` Sparquote **45,2 Jahre**, mit `30 %` **30,1 Jahre**, mit `50 %` **18,2 Jahre** und mit `65 %` nur noch **11,7 Jahre**.
+## Die 5 FIRE-Archetypen im Vergleich (Deutschland-Referenz 2026)
 
-## Rechenbeispiel: Mit 32 Jahren starten und mit 48 finanziell frei sein
+Für unser **Deutschland-Standardprofil 2026** — Alter `32`, Jahresnettoeinkommen `64.000 €`, Jahresausgaben `32.000 €` (`50,0%` Sparquote), Startdepot `100.000 €`, Nominalrendite `7,0%` (`4,90%` real), SWR **`3,5%`** (`28,57×`), effektive Entnahmesteuer `11%` und Barista-Midijob `12.000 €/Jahr` — ergeben sich folgende fünf Zielmarken:
 
-Eine 32-jährige Angestellte beginnt mit **`80.000 €`** im Welt-Aktien-ETF und investiert **`2.000 €` pro Monat** (`24.000 €/Jahr`) über **`16 Jahre`** (`192 Monate`) bis zum 48. Lebensjahr. Insgesamt fließen `464.000 €` eigenes Geld ins Depot (`80.000 € + 192 × 2.000 €`).
+| FIRE-Variante | Netto-Entnahme / Jahr | Benötigtes Zielkapital | Dauer | Zielalter | Strategischer Nutzen |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **Coast FIRE** | `32.000 €` (ab 67) | **`192.427 €`** | **`3,2 J.`** | **`35,2`** | Sparstopp ab 35,2; Depot wächst allein bis 67 zur Zielsumme |
+| **Barista FIRE** | `20.000 €` | **`642.055 €`** | **`11,2 J.`** | **`43,2`** | **`5,4 Jahre` schneller** UND GKV-Schutz via Midijob! |
+| **Lean FIRE (75%)** | `24.000 €` | **`770.465 €`** | **`13,1 J.`** | **`45,1`** | Frugale Voll-Freiheit ohne Erwerbsarbeit |
+| **Regular FIRE (100%)** | `32.000 €` | **`1.027.287 €`** | **`16,6 J.`** | **`48,6`** | Voller Lebensstandard (inkl. `+113.002 €` Steuerpuffer) |
+| **Fat FIRE (150%)** | `48.000 €` | **`1.540.931 €`** | **`22,1 J.`** | **`54,1`** | Großzügiges Reise-, Wohn- und Gesundheitsbudget |
 
-**1. Nominale Rechnung (`r = 7,5 % p. a.`, `i = 0,075 / 12 = 0,00625`):**
+Besonders bemerkenswert: **Coast FIRE (`192.427 €`)** erreichen Sie bereits nach **`3,2 Jahren`** mit `35,2` Jahren! Verfolgen Sie Ihren Vermögensaufbau im [Nettovermögen-Rechner](/de/rechner/nettovermoegen-rechner) und im [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner).
 
-1. Wachstum Startkapital: `80.000 € × (1,00625)^192 = 264.619,30 €`
-2. Wachstum Sparraten: `2.000 € × [((1,00625)^192 - 1) / 0,00625] = 738.477,20 €`
-3. **Nominales Endkapital mit 48:** **`1.003.096,50 €`** (davon `539.096,50 €` Wertzuwachs)
-4. **Bruttoentnahme Jahr 1:** **`40.123,86 €/Jahr`** (`3.343,66 €/Monat`) bei `4,0 %` oder **`35.108,38 €/Jahr`** (`2.925,70 €/Monat`) bei `3,5 %`.
+---
 
-**2. Realer Kaufkraft-Check (`r_real = 5,0 % p. a.` bei 2,5 % Inflation, `i = 0,0041667`):**
+## Steuern & Krankenversicherung (GKV) 2026 für Frührentner in Deutschland
 
-Nach 16 Jahren Inflation zählt die reale Kaufkraft in **heutigen Euro (2026)**:
+Bei einer Frührente mit `48,6` Jahren müssen **`18,4 Überbrückungsjahre`** (`590.220 €` Nettobedarf) bis zur regulären Rente ab `67` finanziert werden. Drei deutsche 2026-Regeln entscheiden über Ihre reale Entnahmelast:
 
-- Reales Startkapital: `177.747,60 €` | Reale Sparraten: `586.485,62 €`
-- **Reales Endkapital mit 48:** **`764.233,22 €`** – trägt **`30.569,33 €/Jahr`** (`2.547,44 €/Monat`) bei `4,0 %` bzw. **`26.748,16 €/Jahr`** (`2.229,01 €/Monat`) bei `3,5 %`.
+1. **Aktien-ETF Teilfreistellung (`30%`):** Auf realisierte Kursgewinne oberhalb des Sparer-Pauschbetrags (`1.000 €` / `2.000 €`) greift ein effektiver Steuersatz von **`18,4625%`** (`70% × 26,375%` Abgeltungsteuer inkl. Soli). Da ein Teil jeder Entnahme aus steuerfreiem Einzahlungskapital besteht, liegt die effektive Steuerquote auf die gesamte Entnahme meist bei `10%–12%`. Prüfen Sie Ihre Steuerlast mit dem [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner).
+2. **Freiwillige GKV für Privatiers (BBG 2026 = `69.750 €/Jahr`):** Ohne sozialversicherungspflichtige Beschäftigung werden Kapitalerträge bis zur 2026er Beitragsbemessungsgrenze von **`5.812,50 €/Monat`** mit rund `18%` GKV + Pflegeversicherung belastet — im Standardprofil rund **`6.472 €/Jahr`**.
+3. **Der 2026 Barista-Midijob-Hebel (`> 603 €/Monat`):** Die dynamische Minijob-Grenze 2026 beträgt **`603 €/Monat`** (`7.236 €/Jahr`). Ein entspannter Teilzeit-Midijob knapp darüber (z. B. `12.000 €/Jahr`) führt zurück in die **GKV-Pflichtversicherung** — Kapitalerträge bleiben für die GKV-Beiträge komplett außen vor, und Sie erreichen Barista FIRE bereits mit **`43,2` Jahren**!
 
-Dieser Parallelvergleich verhindert den häufigsten Denkfehler, künftige Nominalbeträge gegen heutige Mieten und Lebenshaltungskosten zu rechnen.
+---
 
-## Die fünf FIRE-Modelle im DACH-Vergleich
+## Sparquoten-Hebel: Wie viele Jahre Sie sparen
 
-Die Übersicht vergleicht die fünf gängigen Ausprägungen in heutiger Kaufkraft (2026):
+Bei konstantem Nettoeinkommen von `64.000 €/Jahr`, `4,90%` Realrendite und `3,5%` SWR:
 
-| FIRE-Variante | Jährliches Ausgabenbudget | Ziel bei 4,0 % (25×) | Ziel bei 3,5 % (28,6×) | Typische Umsetzung im DACH-Raum |
-| :--- | :--- | :--- | :--- | :--- |
-| **Lean FIRE** | 24.000 € – 30.000 € | 600.000 € – 750.000 € | 685.700 € – 857.100 € | Sparsamer Lebensstil, abbezahlte Wohnung oder günstige Region |
-| **Regular FIRE** | 36.000 € – 48.000 € | 900.000 € – 1.200.000 € | 1.028.600 € – 1.371.400 € | Mittelschicht-Standard, komplett aus Welt-ETFs finanziert |
-| **Barista FIRE** | 36.000 € (12.000 € Teilzeit) | 600.000 € (24.000 € Lücke) | 685.700 € (24.000 € Lücke) | Midijob deckt GKV-Beiträge und schont das Entnahmedepot |
-| **Coast FIRE** | Variabel (Ziel ab 65) | Früher Grundstock | Früher Grundstock | Z. B. 208.240 € mit 35 wachsen bei 5 % real bis 65 ohne Sparrate auf 900.000 € |
-| **Fat FIRE** | 72.000 € – 120.000 €+ | 1.800.000 € – 3.000.000 €+ | 2.057.100 € – 3.428.600 €+ | Hohes Doppel- oder Unternehmereinkommen, volle PKV- & Reise-Puffer |
+| Sparquote | Jahresausgaben | Jährliche Sparrate | Jahre ab `0 €` | Jahre ab `100.000 €` |
+| :---: | :---: | :---: | :---: | :---: |
+| **15%** | `54.400 €` | `9.600 €` | `47,5 J.` | `39,1 J.` |
+| **25%** | `48.000 €` | `16.000 €` | `36,1 J.` | `30,6 J.` |
+| **35%** | `41.600 €` | `22.400 €` | `28,2 J.` | `24,2 J.` |
+| **50%** | `32.000 €` | `32.000 €` | `19,5 J.` | **`16,6 J.`** |
+| **65%** | `22.400 €` | `41.600 €` | `12,6 J.` | `10,3 J.` |
+| **75%** | `16.000 €` | `48.000 €` | `8,7 J.` | `6,7 J.` |
 
-## Vier DACH-Stolpersteine, die US-FIRE-Modelle ausblenden
+Eine Steigerung der Sparquote von `50%` auf `60%` verkürzt Ihre Arbeitszeit um **`4,3 Jahre`**! Nutzen Sie unseren [Budgetrechner](/de/rechner/budgetrechner), prüfen Sie Ihr Netto im [Gehaltsrechner](/de/rechner/gehaltsrechner) und berechnen Sie Sondertilgungen im [Hypotheken-Tilgungsrechner](/de/rechner/hypotheken-tilgungsrechner).
 
-### Krankenversicherung als Privatier einplanen
-Wer in Deutschland ohne Erwerbseinkommen freiwillig gesetzlich versichert bleibt, zahlt Krankenkassen- und Pflegebeiträge auf Zinsen, Dividenden und realisierte Kursgewinne bis zur Beitragsbemessungsgrenze. Ein Teilzeit- oder Midijob ab **`603,01 €`** monatlich (2026) stellt die Pflichtversicherung her, senkt die GKV-Last durch den Arbeitgeberanteil drastisch und lässt Kapitalerträge beitragsfrei. Privat Versicherte müssen den steigenden Volltarif fest ins Jahresbudget aufnehmen.
+---
 
-### Abgeltungsteuer, Günstigerprüfung und Länderunterschiede
-Beim ETF-Verkauf in Deutschland wird ausschließlich der enthaltene Gewinnanteil besteuert (dank `30 %` Teilfreistellung effektiv `18,46 %` inkl. Soli). Ohne Lohneinkommen drückt die **Günstigerprüfung** samt Grundfreibetrag (`12.348 €` Ledige / `24.696 €` Ehepaare 2026) die Steuerlast oft unter 10 %; einzuplanen bleibt die Vorabpauschale (Basiszins 2026: `3,20 %`). Österreich erhebt pauschal `27,5 %` KESt, während die Schweiz private Kursgewinne steuerfrei stellt, aber kantonale Vermögenssteuer verlangt.
+## 45-Jahre-Entnahme & Renditereihenfolgerisiko (SORR-Stresstest)
 
-### Renditereihenfolge-Risiko über 40+ Jahre abfedern
-Ein Börseneinbruch von `35 %` in den ersten Ruhestandsjahren zerstört starre Entnahmepläne, weil Anteile zu Tiefstkursen verkauft werden müssen. Ein **Cash- und Anleihenpuffer über zwei bis drei Jahresausgaben** sowie flexible Entnahmekorridore (Verzicht auf Inflationsausgleich nach Verlustjahren) sichern das Depot.
+Ein vorzeitiger Ruhestand ab `48,6` Jahren erfordert **`43+` Entnahmejahre** bis Alter `92`. Unten vergleicht unsere Engine eine normale Realrendite (`4,90%`) mit einem **Börsencrash von `-20%` im 1. Jahr und `-10%` im 2. Jahr** (ohne gesetzliche Rente):
 
-### Gesetzliche Rente (GRV, Pensionskonto, AHV) als Sicherheitsnetz nutzen
-Rechnen Sie spätere Rentenansprüche nicht ins Startdepot mit 45 ein, sondern behandeln Sie GRV, österreichisches Pensionskonto oder Schweizer AHV als wertvolle Entlastung für die zweite Ruhestandsphase ab 65 bis 67 Jahren.
+| Entnahmerate (SWR) | Multiplikator | FIRE-Zielsumme | Jahre bis FIRE | Basis-Endvermögen (92) | Crash-Ergebnis (`-20% / -10%` SORR) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **3,0% SWR** | `33,3×` | `1.198.502 €` | `18,6 J.` | `3.821.895 €` | **Überlebt (`997.235 €` Rest)** |
+| **3,5% SWR** | `28,6×` | `1.027.287 €` | `16,6 J.` | `2.788.087 €` | **Überlebt (`143.112 €` Rest)** |
+| **4,0% SWR** | `25,0×` | `898.876 €` | `14,9 J.` | `1.884.566 €` | **Erschöpft mit Alter `78,9`** |
+| **4,5% SWR** | `22,2×` | `799.001 €` | `13,5 J.` | `1.036.613 €` | **Erschöpft mit Alter `70,5`** |
+
+Der Wechsel von `4,0%` auf **`3,5%` SWR** verlängert die Ansparphase um nur **`1,7 Jahre`**, verhindert jedoch zuverlässig eine vorzeitige Depot-Erschöpfung nach einem frühen Bärenmarkt. Vergleichen Sie langfristige Aktienrenditen im [S&P-500-Renditerechner](/de/rechner/sp500-renditerechner), im [Durchschnittliche-Rendite-Rechner](/de/rechner/durchschnittliche-rendite-rechner) und im [Dividenden-Reinvestitionsrechner](/de/rechner/dividenden-reinvestitionsrechner).
+
+---
+
+## Verwandte Finanz- & Ruhestandsrechner
+
+- **Ruhestand & Vorsorge:** [Rentenrechner](/de/rechner/rentenrechner), [401(k)-Rechner](/de/rechner/401k-rechner), [Roth-IRA-Rechner](/de/rechner/roth-ira-rechner), [Sozialversicherungsrechner](/de/rechner/sozialversicherungsrechner), [RMD-Rechner](/de/rechner/rmd-rechner)
+- **Depot & Rendite:** [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner), [Zinseszinsrechner](/de/rechner/zinseszinsrechner), [S&P-500-Renditerechner](/de/rechner/sp500-renditerechner), [Dividenden-Reinvestitionsrechner](/de/rechner/dividenden-reinvestitionsrechner), [Investmentfonds-Rechner](/de/rechner/investmentfonds-rechner), [Durchschnittliche-Rendite-Rechner](/de/rechner/durchschnittliche-rendite-rechner), [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner)
+- **Auszahlung & Rücklagen:** [Annuitätenrechner](/de/rechner/annuitaetenrechner), [Rentenauszahlungsrechner](/de/rechner/rentenauszahlungsrechner), [Spar-Rechner](/de/rechner/spar-rechner), [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner)
+- **Budget, Steuern & Immobilien:** [Budgetrechner](/de/rechner/budgetrechner), [Nettovermögen-Rechner](/de/rechner/nettovermoegen-rechner), [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner), [Gehaltsrechner](/de/rechner/gehaltsrechner), [Inflationsrechner](/de/rechner/inflationsrechner), [Hypotheken-Tilgungsrechner](/de/rechner/hypotheken-tilgungsrechner)
+
+---
+
+## Häufig Gestellte Fragen (FAQ)
+
+### Wie lautet die exakte FIRE-Formel inklusive Entnahmesteuer und Coast FIRE?
+Ihre steuerbereinigte FIRE-Zielsumme entspricht Ihren jährlichen Nettoausgaben geteilt durch `(1 - effektive Entnahmesteuer)` und anschließend geteilt durch die sichere Entnahmerate (SWR). Coast FIRE Heute diskontiert diese Zielsumme mit der exakten realen Fisher-Rendite auf Ihr aktuelles Alter.
+
+### Warum ist die 603-€-Minijob-Grenze 2026 entscheidend für Barista FIRE in Deutschland?
+Da die Minijob-Grenze 2026 bei **`603 €/Monat`** (`7.236 €/Jahr`) liegt, macht ein sozialversicherungspflichtiger Midijob ab `603,01 €/Monat` Sie gesetzlich pflichtversichert (GKV). Dadurch werden Ihre Kapitalerträge nicht mehr mit rund `18%` freiwilligen GKV-Beiträgen belastet.
+
+### Wie hoch ist die freiwillige GKV für Privatiers (Voll-FIRE) im Jahr 2026?
+Ohne sozialversicherungspflichtigen Job zahlen freiwillig gesetzlich Versicherte rund `17%` bis `19%` Kranken- und Pflegeversicherungsbeiträge auf Kapitalerträge und Mieten bis zur Beitragsbemessungsgrenze 2026 von **`5.812,50 €/Monat` (`69.750 €/Jahr`)**. Bei `35.955 €` Bruttoentnahme fallen rund `6.472 €/Jahr` an.
+
+### Reicht die 4%-Regel für eine 45-jährige Frührente ab Mitte 40?
+Die ursprüngliche Trinity-Studie prüfte nur `30` Jahre. Bei `45` Entnahmejahren führt ein Börsencrash von `-20%` im 1. Jahr und `-10%` im 2. Jahr bei `4,0%` SWR zur Depot-Erschöpfung mit `78,9` Jahren. Eine Senkung auf **`3,5%` SWR (`28,57×`)** kostet nur `1,7` Arbeitsjahre mehr und überlebt bis Alter `92`.
+
+### Was unterscheidet Lean, Regular, Fat, Coast und Barista FIRE?
+Lean FIRE deckt `75%` der Ausgaben ab, Regular FIRE `100%` und Fat FIRE `150%`. Coast FIRE zeigt das heutige Depot, das ganz ohne neue Sparraten bis `67` zur Zielsumme wächst; Barista FIRE reduziert das Zielkapital durch ein Teilzeiteinkommen.
+
+### Wie stark reduziert die 30%-Teilfreistellung die Steuer auf Aktien-ETFs im FIRE?
+Bei Aktien-ETFs mit mindestens `51%` Aktienquote bleiben `30%` der Gewinne steuerfrei. Auf die übrigen `70%` fallen `26,375%` Abgeltungsteuer inkl. Soli an, was einem effektiven Steuersatz von **`18,4625%`** auf realisierte Gewinne oberhalb des Sparer-Pauschbetrags (`1.000 €` / `2.000 €`) entspricht.
+
+### Warum verkürzt Ausgaben-Senken den Weg zu FIRE stärker als eine Gehaltserhöhung?
+Niedrigere Ausgaben wirken doppelt: Jeder gesparte Euro erhöht die monatliche Sparrate und senkt gleichzeitig Ihre benötigte `25×`- bis `28,57×`-FIRE-Summe. `10%` weniger Jahresausgaben sparen im Deutschland-Beispiel **`2,2` komplette Arbeitsjahre**.
+
+### Sollte die gesetzliche Rente ab 67 in die FIRE-Planung einbezogen werden?
+Konservative FIRE-Planer bauen ihr Zieldepot ohne gesetzliche Rente auf und nutzen die spätere Rente ab `67` als zusätzlichen Puffer gegen das Renditereihenfolgerisiko (SORR) und steigende Pflegekosten im hohen Alter.

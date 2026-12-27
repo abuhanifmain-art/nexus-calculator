@@ -1,80 +1,138 @@
 ---
-title: "Calculatrice FIRE (Indépendance Financière et Retraite Anticipée)"
-metaTitle: "Calculatrice FIRE : Capital Retraite Anticipée et Règle 4%"
-description: "Déterminez votre capital FIRE cible, votre taux d'épargne optimal et le nombre d'années nécessaires pour vivre de vos rentes grâce à la règle des 4 %."
-metaDescription: "Calculez votre capital FIRE selon la règle des 4 %, simulez Lean et Coast FIRE et estimez le nombre d'années exact avant votre indépendance financière."
-metaKeywords: "calculatrice FIRE, indépendance financière, retraite anticipée, règle des 4 pourcent, capital retraite, taux de retrait sûr, Coast FIRE, Lean FIRE"
+title: "Calculatrice FIRE (Indépendance Financière et Retraite Anticipée) — 2026"
+metaTitle: "Calculatrice FIRE 2026 : Capital, Coast & PUMA"
+description: "Calculez votre capital FIRE 2026, variantes Coast et Barista, taux d'épargne, Taxe PUMA (PASS 48 060 €) et survie sur 45 ans face aux krachs."
+metaDescription: "Calculez votre capital FIRE 2026, variantes Coast et Barista, taux d'épargne, Taxe PUMA (PASS 48 060 €) et survie sur 45 ans face aux krachs."
+metaKeywords: "calculatrice fire 2026, independance financiere retraite anticipee, coast fire, barista fire, taxe puma 2026, regle des 4 pourcent"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "La règle des 4 % issue de l'étude Trinity est-elle adaptée aux investisseurs en France, en Belgique, en Suisse ou au Canada ?"
-    answer: "L'étude Trinity repose sur un portefeuille américain analysé sur 30 ans. Pour une retraite anticipée de 40 à 50 ans en Europe ou au Canada, où la fiscalité sur les plus-values (PFU de 30 % en France hors PEA, précompte mobilier, impôt sur les gains en capital) réduit le rendement net, les planificateurs financiers recommandent d'abaisser le taux de retrait sûr entre 3,25 % et 3,5 % (soit 28,5 à 30 fois vos dépenses annuelles)."
-  - question: "Comment calculer mon numéro Coast FIRE si je souhaite cesser d'épargner et laisser mon capital croître jusqu'à 62 ans ?"
-    answer: "Le numéro Coast FIRE correspond au capital qu'il faut détenir aujourd'hui pour que les seuls intérêts composés atteignent votre objectif FIRE à l'âge légal de la retraite, sans aucun versement supplémentaire. Il se calcule en divisant votre capital FIRE cible par (1 + r) puissance n, où r est le rendement annuel réel net d'inflation et n le nombre d'années avant la retraite."
-  - question: "Faut-il intégrer sa résidence principale dans le patrimoine net de la calculatrice FIRE ?"
-    answer: "Non, sauf si vous prévoyez de la vendre ou de la louer lors de votre départ. Votre résidence principale ne génère pas de flux financiers mobilisables pour payer vos dépenses courantes. En revanche, rembourser intégralement votre crédit immobilier avant votre retraite anticipée réduit vos dépenses annuelles, abaissant mécaniquement votre capital FIRE requis de 25 fois vos anciennes mensualités."
-  - question: "Qu'est-ce que le risque de séquence des rendements et comment protéger son portefeuille FIRE ?"
-    answer: "Le risque de séquence survient lorsqu'un krach boursier frappe votre portefeuille durant les 3 à 5 premières années de votre retraite anticipée. Vendre des actions au plus bas pour financer votre train de vie ampute durablement la capacité de rebond du capital. Pour s'en prémunir, constituez une réserve de sécurité (fonds euros, comptes à terme ou obligations court terme) couvrant 2 à 3 années de dépenses."
-  - question: "Quel impact a un départ anticipé du salariat sur la couverture maladie et la taxe PUMA en France ?"
-    answer: "En France, cesser toute activité avant l'âge légal interrompt l'acquisition de trimestres retraite et peut déclencher la Cotisation Subsidiaire Maladie (taxe PUMA) si vos revenus du capital dépassent 50 % du Plafond Annuel de la Sécurité Sociale alors que vos revenus d'activité sont inférieurs à 20 % de ce plafond. Conserver une activité à temps partiel (Barista FIRE) permet de valider ses trimestres et d'éviter cette cotisation."
+  - question: "Quelle est la formule exacte du capital FIRE avec fiscalité et Coast FIRE ?"
+    answer: "Votre capital FIRE brut d'impôt est égal à vos dépenses annuelles divisées par (1 moins le taux d'imposition effectif sur vos retraits), puis divisées par votre taux de retrait sûr (SWR). Le seuil Coast FIRE aujourd'hui actualise ce capital à votre âge actuel via le rendement réel de Fisher."
+  - question: "Comment fonctionne la Taxe PUMA (CSM) en France en 2026 pour un rentier FIRE ?"
+    answer: "Avec un PASS 2026 fixé à 48 060 €, la cotisation subsidiaire maladie (CSM) de 6,5% s'applique uniquement si vos revenus d'activité sont inférieurs à 20% du PASS (9 612 €) ET vos revenus du capital dépassent 50% du PASS (24 030 €). Elle porte sur la fraction du capital excédant 24 030 €, jusqu'à 8 PASS."
+  - question: "Comment le Barista FIRE permet-il d'annuler totalement la Taxe PUMA en 2026 ?"
+    answer: "Dès que votre activité à temps partiel ou micro-entreprise génère au moins 9 612 € de revenu professionnel par an (801 €/mois, soit 20% du PASS 2026), la Taxe PUMA tombe à 0 €. En parallèle, ce revenu réduit fortement votre capital FIRE cible et avance votre liberté de près de 5 ans."
+  - question: "La règle des 4% est-elle suffisante pour prendre sa retraite à 45 ans en France ?"
+    answer: "L'étude Trinity a été conçue pour 30 ans. Pour un horizon de 45 ans, un krach de -20% l'année 1 suivi de -10% l'année 2 épuise un portefeuille à 4,0% vers 79,2 ans. Passer à un taux de retrait de 3,5% (28,57x) n'ajoute que 1,6 année de travail et permet de survivre au-delà de 92 ans."
+  - question: "Quelle différence entre Lean, Regular, Fat, Coast et Barista FIRE ?"
+    answer: "Lean FIRE finance 75% de vos dépenses (mode frugal), Regular FIRE 100% et Fat FIRE 150%. Coast FIRE indique le capital investi dès aujourd'hui pour atteindre l'indépendance à 64 ans sans jamais ré-épargner, tandis que Barista FIRE combine retraits modérés et revenu d'appoint."
+  - question: "Pourquoi le PEA est-il incontournable pour un plan FIRE en France ?"
+    answer: "Après 5 ans de détention, les retraits d'un PEA (plafond de 150 000 € de versements) sont exonérés d'impôt sur le revenu et soumis uniquement aux 17,2% de prélèvements sociaux sur les plus-values, contre 30% de PFU (Flat Tax) sur un compte-titres ordinaire."
+  - question: "Pourquoi réduire ses dépenses accélère-t-il le FIRE beaucoup plus qu'une augmentation ?"
+    answer: "Baisser vos dépenses agit sur deux leviers simultanés : chaque euro économisé augmente votre épargne mensuelle investie tout en réduisant votre capital FIRE cible de 25 à 28,57 euros. Réduire vos dépenses de 10% sur notre profil France fait gagner 2,2 années."
+  - question: "Faut-il intégrer la retraite publique à 64 ans dans son calcul FIRE ?"
+    answer: "Les profils FIRE prudents accumulent leur capital cible sans compter la pension publique, puis considèrent la retraite légale à 64 ans comme un filet de sécurité contre l'inflation tardive et le risque de séquence des rendements (SORR)."
 ---
 
-Le mouvement **FIRE** (*Financial Independence, Retire Early* — Indépendance Financière, Retraite Anticipée) repose sur une équation patrimoniale précise : dès que les revenus passifs et les retraits programmés de votre portefeuille financier couvrent durablement votre train de vie, le travail salarié devient optionnel. Plutôt que d'attendre l'âge légal de la retraite (64 ans en France, 65 ans en Suisse et au Canada, 66 à 67 ans en Belgique), la démarche FIRE lie directement la durée de votre carrière à votre **taux d'épargne** et au rendement réel de vos placements.
+## Comment fonctionne la Calculatrice FIRE 2026
 
-## La mathématique du numéro FIRE et du taux de retrait sûr
+Le mouvement **FIRE (Financial Independence, Retire Early)** repose sur un principe mathématique implacable : le nombre d'années avant de vivre de vos rentes dépend avant tout de votre **taux d'épargne** (part de votre revenu net investie chaque mois), bien plus que de votre salaire brut.
 
-Toute projection d'indépendance financière s'appuie sur deux formules complémentaires : la détermination du capital cible (le « numéro FIRE ») et l'équation logarithmique du temps requis pour l'atteindre.
+Spécialement calibrée pour la **France en 2026**, cette calculatrice intègre la fiscalité réelle des retraits (PEA à `17,2%` sur les gains vs CTO au PFU `30%`), le **simulateur officiel Taxe PUMA / CSM 2026 (`PASS = 48 060 €`)**, les **5 variantes FIRE (Lean, Regular, Fat, Coast, Barista)** et un test de survie sur **45 ans** face à un krach boursier dès le départ.
 
-### 1. Équation du capital FIRE cible
+### Formule du Capital FIRE Brut d'Impôt et du Seuil Coast FIRE
 
-Le patrimoine net investi nécessaire pour financer vos dépenses sans épuiser votre capital dépend de vos dépenses annuelles nettes ($D_{\text{annuelles}}$) et du **taux de retrait sûr** ($\text{TRS}$, ou *Safe Withdrawal Rate*) :
+Soit `E` vos dépenses annuelles nettes en euros constants, `tau` la charge fiscale effective sur vos retraits, `SWR` le taux de retrait sûr, `r_nom` le rendement nominal annuel, `i` l'inflation et `n_stat = Âge_retraite − Âge_actuel` les années restant avant l'âge légal (`64` ans) :
 
-$$\text{Capital FIRE} = \frac{D_{\text{annuelles}}}{\text{TRS}}$$
+$$\text{FIRE} = \frac{E}{(1 - \tau)\,\text{SWR}}, \qquad r_{\text{real}} = \frac{1 + r_{\text{nom}}}{1 + i} - 1, \qquad \text{Coast}_{\text{aujourd'hui}} = \frac{\text{FIRE}}{(1 + r_{\text{real}})^{n_{\text{stat}}}}$$
 
-Avec la célèbre **règle des 4 %** ($\text{TRS} = 0{,}04$), diviser vos charges annuelles par $0{,}04$ revient exactement à les multiplier par 25 :
+Avec un rendement nominal de `7,0%` et `2,0%` d'inflation, votre rendement réel exact de Fisher ressort à **`4,90%`**. Complétez votre simulation avec notre [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation) et notre [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes).
 
-$$\text{Capital FIRE}_{4\,\%} = 25 \times D_{\text{annuelles}}$$
+---
 
-Pour une retraite précoce avant 45 ans sur un horizon de 45 à 50 ans, un taux de retrait prudent de **3,5 %** porte ce multiplicateur à $28{,}57 \times D_{\text{annuelles}}$.
+## Comparatif des 5 Variantes FIRE (Profil France 2026)
 
-### 2. Formule du nombre d'années avant la liberté financière
+Sur notre **scénario France 2026 par défaut** — âge `32` ans, revenu net `60 000 €/an`, dépenses `30 000 €/an` (taux d'épargne `50,0%`), patrimoine investi `90 000 €`, rendement nominal `7,0%` (`4,90%` réel), SWR **`3,5%`** (`28,57×`), fiscalité effective sur retrait `12%` et activité Barista de `10 000 €/an` — voici vos 5 jalons :
 
-En partant d'un portefeuille déjà investi ($C_0$), augmenté d'une épargne annuelle constante ($E$) placée à un rendement annuel réel net d'inflation ($r = \frac{1 + r_{\text{nominal}}}{1 + i} - 1$), le nombre d'années ($N$) nécessaires pour atteindre votre objectif $\text{Capital FIRE}$ s'obtient par :
+| Variante FIRE | Retrait Net Portefeuille / An | Capital Cible | Durée | Âge Cible | Atout Stratégique |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **Coast FIRE** | `30 000 €` (à 64 ans) | **`210 618 €`** | **`4,5 ans`** | **`36,5`** | Arrêter d'épargner dès 36,5 ans ; les intérêts font le reste |
+| **Barista FIRE** | `20 000 €` | **`649 351 €`** | **`12,1 ans`** | **`44,1`** | Gagne **`4,7 ans`** ET annule la Taxe PUMA (`0 €`) |
+| **Lean FIRE (75%)** | `22 500 €` | **`730 519 €`** | **`13,4 ans`** | **`45,4`** | Indépendance totale sobre sans revenu d'activité |
+| **Regular FIRE (100%)** | `30 000 €` | **`974 026 €`** | **`16,8 ans`** | **`48,8`** | Maintien intégral du train de vie (`+116 883 €` d'ajustement fiscal) |
+| **Fat FIRE (150%)** | `45 000 €` | **`1 461 039 €`** | **`22,4 ans`** | **`54,4`** | Confort élargi, voyages et protection santé premium |
 
-$$N = \frac{\ln\left(\frac{\text{Capital FIRE} \cdot r + E}{C_0 \cdot r + E}\right)}{\ln(1 + r)}$$
+Le jalon **Coast FIRE (`210 618 €`)** est franchi en seulement **`4,5 ans`** ! Suivez la progression de vos actifs nets via notre [Calculateur de Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net) et notre [Calculateur de Valeur Future](/fr/calculatrices/calculateur-valeur-future).
 
-Raisonner en **rendement réel** (corrigé de l'inflation) exprime votre futur capital au pouvoir d'achat d'aujourd'hui, évitant toute illusion monétaire.
+---
 
-## Les cinq architectures du mouvement FIRE
+## Taxe PUMA (CSM) 2026 en France : Le Piège du Rentier et l'Astuce Barista
 
-Selon vos ambitions de niveau de vie et votre souhait de conserver ou non une activité complémentaire, cinq variantes structurent la planification patrimoniale :
+En France, quitter totalement le salariat avant `64` ans déclenche la **Cotisation Subsidiaire Maladie (Taxe PUMA)** dès que deux conditions cumulatives sont réunies avec le **PASS 2026 de `48 060 €`** (`PMSS = 4 005 €`) :
+1. Vos revenus professionnels nets sont inférieurs à **`20%` du PASS** (**`9 612 €/an`**).
+2. Vos revenus du capital (dividendes, plus-values mobilières, revenus fonciers) dépassent **`50%` du PASS** (**`24 030 €/an`**).
 
-| Variante FIRE | Budget mensuel | Dépenses annuelles | Capital à 4 % ($25\times$) | Capital à 3,5 % ($28{,}6\times$) | Philosophie et profil type |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Lean FIRE** | 1 800 € / $ | 21 600 € / $ | 540 000 € / $ | 617 140 € / $ | Minimalisme, logement payé, coût de vie modéré |
-| **Standard FIRE** | 3 200 € / $ | 38 400 € / $ | 960 000 € / $ | 1 097 140 € / $ | Maintien intégral du confort de vie sans privation |
-| **Fat FIRE** | 6 500 € / $ | 78 000 € / $ | 1 950 000 € / $ | 2 228 570 € / $ | Train de vie abondant et forte marge de sécurité |
-| **Barista FIRE** | 3 200 € (dont 1 200 € actifs) | 24 000 € du portefeuille | 600 000 € / $ | 685 710 € / $ | Quitter un poste stressant pour un mi-temps passion |
-| **Coast FIRE** | Variable à 62-65 ans | Acquis à 35 ans : 260 000 € | Atteint 960 000 € à 62 ans | Atteint 1 097 000 € à 65 ans | Les intérêts composés suffisent sans nouvel effort |
+La taxe est prélevée au taux de **`6,5%`** sur la part de capital supérieure à `24 030 €` (plafonnée à `8 × PASS = 384 480 €`), avec un abattement dégressif vers `0` à mesure que vos revenus d'activité approchent `9 612 €` :
 
-## Étude de cas chiffrée : trajectoire d'un ménage vers la retraite à 46 ans
+- **Plein FIRE (`0 €` de revenu d'activité) :** sur `34 091 €` de retraits bruts (scénario CTO), la Taxe PUMA atteint **`654 €/an`** — et grimpe à **`2 338 €/an`** pour `60 000 €` de revenus du capital.
+- **Barista FIRE (`10 000 €/an` en micro-entreprise ou temps partiel) :** comme `10 000 € ≥ 9 612 €`, la Taxe PUMA chute à **`0 €/an`**, vous validez vos trimestres de retraite et votre capital cible baisse de `974 026 €` à **`649 351 €`** !
+- **Enveloppe PEA :** privilégiez les retraits sur PEA de plus de 5 ans (`17,2%` de prélèvements sociaux uniquement sur la part de *gains*) afin de limiter l'impôt effectif autour de `10%–12%` du retrait total. Évaluez votre fiscalité globale avec notre [Calculatrice d'Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu).
 
-Prenons Camille et Thomas, âgés de 30 ans, qui perçoivent un revenu net annuel après impôt de **65 000 €**. Leurs dépenses annuelles s'élèvent à **36 000 €** (3 000 €/mois) et ils détiennent déjà un portefeuille de **80 000 €** réparti en PEA et assurance-vie (ou CELI/REER au Canada).
+---
 
-1. **Épargne annuelle et taux d'épargne** :
-   $$E = 65\,000\text{ €} - 36\,000\text{ €} = 29\,000\text{ €/an} \quad \left(\text{taux d'épargne de } \frac{29\,000}{65\,000} = 44{,}62\,\%\right)$$
-2. **Capital FIRE requis à 4 %** :
-   $$\text{Capital FIRE} = \frac{36\,000}{0{,}04} = 900\,000\text{ €}$$
-3. **Hypothèse de rendement réel** :
-   Portefeuille d'ETF actions mondiales offrant 7,5 % nominal par an pour une inflation de 2,38 %, soit un rendement réel net $r = 5{,}0\,\%$ ($0{,}05$).
-4. **Application de la formule temporelle** :
-   - Numérateur : $(900\,000 \times 0{,}05) + 29\,000 = 74\,000$
-   - Dénominateur : $(80\,000 \times 0{,}05) + 29\,000 = 33\,000$
-   - Quotient : $\frac{74\,000}{33\,000} \approx 2{,}242424$
-   - Durée : $N = \frac{\ln(2{,}242424)}{\ln(1{,}05)} = \frac{0{,}807557}{0{,}048790} \approx \mathbf{16{,}55\text{ années}}$
+## Courbe Taux d'Épargne vs Années avant FIRE
 
-Le couple atteindra l'indépendance financière dans **16 ans et 7 mois** (**46 ans et demi**). À titre de repère, en partant de zéro ($C_0 = 0$) à 5 % réel, un taux d'épargne de **20 %** exige **36,7 ans**, **35 %** demande **24,7 ans**, **50 %** ramène la durée à **16,6 ans** et **65 %** la réduit à **10,8 ans**.
+Pour un revenu net constant de `60 000 €/an`, un rendement réel de `4,90%` et une SWR de `3,5%` :
 
-## Pièges réels et optimisations fiscales à anticiper
+| Taux d'Épargne | Dépenses Annuelles | Épargne Annuelle | Années depuis `0 €` | Années depuis `90 000 €` |
+| :---: | :---: | :---: | :---: | :---: |
+| **15%** | `51 000 €` | `9 000 €` | `47,7 ans` | `39,6 ans` |
+| **25%** | `45 000 €` | `15 000 €` | `36,3 ans` | `31,0 ans` |
+| **35%** | `39 000 €` | `21 000 €` | `28,4 ans` | `24,5 ans` |
+| **50%** | `30 000 €` | `30 000 €` | `19,6 ans` | **`16,8 ans`** |
+| **65%** | `21 000 €` | `39 000 €` | `12,7 ans` | `10,5 ans` |
+| **75%** | `15 000 €` | `45 000 €` | `8,7 ans` | `6,8 ans` |
 
-- **Confondre retrait brut et pouvoir d'achat net d'impôt** : Lors d'un retrait sur compte-titres ordinaire, l'impôt frappe uniquement la **quote-part de plus-value** comprise dans le retrait. Si votre portefeuille comporte 60 % de gains, le PFU de 30 % en France prélève $60\,\% \times 30\,\% = 18\,\%$ du retrait. Majorez votre capital cible ou privilégiez les enveloppes capitalisantes (PEA après 5 ans limité à 17,2 % de prélèvements sociaux sur les gains, assurance-vie après 8 ans, ou CELI exonéré au Canada).
-- **Oublier l'amortissement des équipements durables** : Ajoutez une provision de maintenance de 8 % à 10 % à vos dépenses courantes (remplacement de véhicule, travaux, santé) avant de les multiplier par 25.
-- **Adopter une règle de retrait flexible** : Réduire vos dépenses discrétionnaires de 10 % à 15 % lors des années boursières négatives porte le taux de survie du portefeuille à près de 100 % sur 50 ans.
+Augmenter votre taux d'épargne de `50%` à `60%` retranche **`4,3 années`** de salariat ! Optimisez vos charges fixes avec notre [Calculateur de Budget](/fr/calculatrices/calculateur-budget), vérifiez votre net mensuel sur la [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire) et soldez votre crédit immobilier via le [Calculateur de Remboursement Hypothécaire](/fr/calculatrices/calculateur-remboursement-hypothecaire).
+
+---
+
+## Test de Survie sur 45 Ans et Risque de Séquence (SORR)
+
+Partir à `48,8` ans impose de financer **`43+` années** jusqu'à `92` ans. Voici l'impact d'un **krach de `-20%` l'An 1 et `-10%` l'An 2** (sans pension publique) selon quatre taux de retrait :
+
+| Taux SWR | Multiple | Capital FIRE Cible | Années avant FIRE | Solde Base (92 ans) | Résultat Krach SORR `-20% / -10%` |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **3,0% SWR** | `33,3×` | `1 136 364 €` | `18,8 ans` | `3 623 743 €` | **Survit (`945 531 €` restants)** |
+| **3,5% SWR** | `28,6×` | `974 026 €` | `16,8 ans` | `2 643 534 €` | **Survit (`135 692 €` restants)** |
+| **4,0% SWR** | `25,0×` | `852 273 €` | `15,2 ans` | `1 786 858 €` | **Épuisé à `79,2` ans** |
+| **4,5% SWR** | `22,2×` | `757 576 €` | `13,8 ans` | `982 868 €` | **Épuisé à `70,8` ans** |
+
+Choisir **`3,5%`** plutôt que `4,0%` ne retarde votre départ que de **`1,6 an`**, mais sécurise votre rente face à un krach majeur dès le premier jour. Testez la performance long terme des actions avec la [Calculatrice S&P 500](/fr/calculatrices/calculatrice-de-rendement-sp500), le [Calculateur de Rendement Moyen](/fr/calculatrices/calculateur-rendement-moyen) et la [Calculatrice de Réinvestissement des Dividendes](/fr/calculatrices/calculatrice-de-reinvestissement-des-dividendes).
+
+---
+
+## Calculatrices Connexes d'Indépendance Financière et Retraite
+
+- **Retraite & Pensions :** [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite), [Calculateur 401(k)](/fr/calculatrices/calculateur-401k), [Calculatrice Roth IRA](/fr/calculatrices/calculatrice-roth-ira), [Calculateur de Sécurité Sociale](/fr/calculatrices/calculateur-de-securite-sociale), [Calculateur RMD](/fr/calculatrices/calculateur-rmd)
+- **Croissance & Bourse :** [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement), [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes), [Calculatrice S&P 500](/fr/calculatrices/calculatrice-de-rendement-sp500), [Calculatrice de Réinvestissement des Dividendes](/fr/calculatrices/calculatrice-de-reinvestissement-des-dividendes), [Calculateur de Fonds Communs](/fr/calculatrices/calculateur-fonds-communs), [Calculateur de Rendement Moyen](/fr/calculatrices/calculateur-rendement-moyen), [Calculateur de Valeur Future](/fr/calculatrices/calculateur-valeur-future)
+- **Rentes & Épargne :** [Calculateur de Rente](/fr/calculatrices/calculateur-rente), [Calculateur de Versement de Rente](/fr/calculatrices/calculateur-de-versement-de-rente), [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne), [Calculatrice Épargne Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement)
+- **Budget, Impôts & Immobilier :** [Calculateur de Budget](/fr/calculatrices/calculateur-budget), [Calculateur de Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net), [Calculatrice d'Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu), [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire), [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation), [Calculateur de Remboursement Hypothécaire](/fr/calculatrices/calculateur-remboursement-hypothecaire)
+
+---
+
+## Foire Aux Questions
+
+### Quelle est la formule exacte du capital FIRE avec fiscalité et Coast FIRE ?
+Votre capital FIRE brut d'impôt est égal à vos dépenses annuelles divisées par `(1 - taux d'imposition effectif sur vos retraits)`, puis divisées par votre taux de retrait sûr (SWR). Le seuil Coast FIRE aujourd'hui actualise ce capital à votre âge actuel via le rendement réel de Fisher.
+
+### Comment fonctionne la Taxe PUMA (CSM) en France en 2026 pour un rentier FIRE ?
+Avec un **PASS 2026 fixé à `48 060 €`**, la cotisation subsidiaire maladie (CSM) de `6,5%` s'applique uniquement si vos revenus d'activité sont inférieurs à `20%` du PASS (**`9 612 €`**) ET vos revenus du capital dépassent `50%` du PASS (**`24 030 €`**). Elle porte sur la fraction du capital excédant `24 030 €`, jusqu'à `8 PASS`.
+
+### Comment le Barista FIRE permet-il d'annuler totalement la Taxe PUMA en 2026 ?
+Dès que votre activité à temps partiel ou micro-entreprise génère au moins **`9 612 €`** de revenu professionnel par an (`801 €/mois`, soit `20%` du PASS 2026), la Taxe PUMA tombe à **`0 €`**. En parallèle, ce revenu réduit fortement votre capital FIRE cible et avance votre liberté de près de `5` ans.
+
+### La règle des 4% est-elle suffisante pour prendre sa retraite à 45 ans en France ?
+L'étude Trinity a été conçue pour `30` ans. Pour un horizon de `45` ans, un krach de `-20%` l'année 1 suivi de `-10%` l'année 2 épuise un portefeuille à `4,0%` vers `79,2` ans. Passer à un taux de retrait de **`3,5%` (`28,57×`)** n'ajoute que `1,6` année de travail et permet de survivre au-delà de `92` ans.
+
+### Quelle différence entre Lean, Regular, Fat, Coast et Barista FIRE ?
+Lean FIRE finance `75%` de vos dépenses (mode frugal), Regular FIRE `100%` et Fat FIRE `150%`. Coast FIRE indique le capital investi dès aujourd'hui pour atteindre l'indépendance à `64` ans sans jamais ré-épargner, tandis que Barista FIRE combine retraits modérés et revenu d'appoint.
+
+### Pourquoi le PEA est-il incontournable pour un plan FIRE en France ?
+Après `5` ans de détention, les retraits d'un PEA (plafond de `150 000 €` de versements) sont exonérés d'impôt sur le revenu et soumis uniquement aux **`17,2%`** de prélèvements sociaux sur les plus-values, contre `30%` de PFU (Flat Tax) sur un compte-titres ordinaire.
+
+### Pourquoi réduire ses dépenses accélère-t-il le FIRE beaucoup plus qu'une augmentation ?
+Baisser vos dépenses agit sur deux leviers simultanés : chaque euro économisé augmente votre épargne mensuelle investie tout en réduisant votre capital FIRE cible de `25` à `28,57` euros. Réduire vos dépenses de `10%` sur notre profil France fait gagner **`2,2` années**.
+
+### Faut-il intégrer la retraite publique à 64 ans dans son calcul FIRE ?
+Les profils FIRE prudents accumulent leur capital cible sans compter la pension publique, puis considèrent la retraite légale à `64` ans comme un filet de sécurité contre l'inflation tardive et le risque de séquence des rendements (SORR).

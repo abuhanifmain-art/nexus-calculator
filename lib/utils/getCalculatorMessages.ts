@@ -11,6 +11,7 @@ export const SLUG_TO_NAMESPACE: Record<string, string[]> = {
   'interest-calculator': ['InterestCalculator'],
   'payment-calculator': ['PaymentCalculator'],
   'retirement-calculator': ['RetirementCalculator'],
+  'early-retirement-fire-calculator': ['FireCalculator'],
   'roth-ira-calculator': ['RothIraCalculator'],
   'cash-back-vs-low-interest-calculator': ['CashBackLowInterest'],
   'margin-calculator': ['MarginCalculator'],
