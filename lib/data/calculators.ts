@@ -4192,14 +4192,54 @@ Lenders use specific criteria to determine the maximum loan they will offer you.
     },
     title: "Rent vs. Buy Calculator",
     category: "Financial",
-    description: "Compare the long-term cost of renting vs. buying a home, including equity growth, investment returns, and opportunity costs.",
+    description: "Compare renting vs. buying in 2026: exact break-even rent, 5% user-cost rule, OBBBA SALT cap, deductible PMI, after-tax ETF investing, and CSV.",
     meta: {
-      title: "Rent vs Buy Calculator | Cost & Opportunity Comparison",
-      description: "Compare the total costs of renting vs buying a home. Analyze home appreciation, mortgage equity, renting costs, and stock market opportunity cost of investing your down payment.",
-      keywords: "rent vs buy calculator, renting vs buying, home ownership cost comparison, renting vs buying calculator, real estate investment, opportunity cost calculator",
-      lastUpdated: "2026-05-26"
+      title: "Rent vs Buy Calculator 2026: Break-Even & 5% Rule",
+      description: "Compare renting vs. buying in 2026: exact break-even rent, 5% user-cost rule, OBBBA SALT cap, deductible PMI, after-tax ETF investing, and CSV.",
+      keywords: "rent vs buy calculator 2026, should i rent or buy, 5 percent rule housing, break even rent calculator, OBBBA SALT cap mortgage, rent vs buy opportunity cost",
+      lastUpdated: "2026-12-25"
     },
-    fields: [],
+    translations: {
+      es: {
+        title: "Calculadora Alquilar vs. Comprar Vivienda",
+        description: "Compara alquilar vs. comprar vivienda en 2026: alquiler de equilibrio, regla del 5%, ITP Madrid 6% vs Cataluña 10%, IRPF ETF y tabla a 30 años.",
+        meta: {
+          title: "Alquilar o Comprar 2026: Punto de Equilibrio e ITP",
+          description: "Compara alquilar vs. comprar vivienda en 2026: alquiler de equilibrio, regla del 5%, ITP Madrid 6% vs Cataluña 10%, IRPF ETF y tabla a 30 años.",
+          keywords: "calculadora alquilar o comprar 2026, comprar o alquilar piso espana, itp madrid cataluna, regla del 5 por ciento vivienda, coste de oportunidad hipoteca",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculateur Louer ou Acheter Immobilier",
+        description: "Comparez louer vs acheter en 2026 : seuil de rentabilité, frais de notaire DMTO 5% vs primo-accédant, règle des 5%, ETF PEA après impôt et CSV.",
+        meta: {
+          title: "Louer ou Acheter 2026 : Rentabilité & Notaire DMTO",
+          description: "Comparez louer vs acheter en 2026 : seuil de rentabilité, frais de notaire DMTO 5% vs primo-accédant, règle des 5%, ETF PEA après impôt et CSV.",
+          keywords: "calculateur louer ou acheter 2026, seuil rentabilite achat immobilier, frais de notaire dmto 5 pourcent, primo accedant, regle des 5 pourcent immobilier",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Mieten oder Kaufen Rechner",
+        description: "Mieten vs. Kaufen 2026 exakt vergleichen: Break-Even-Miete, Kaufnebenkosten 3,5%–6,5% GrESt, Kaufpreisfaktor, ETF-Sparplan nach Steuern & CSV.",
+        meta: {
+          title: "Mieten oder Kaufen Rechner 2026: Kaufnebenkosten",
+          description: "Mieten vs. Kaufen 2026 exakt vergleichen: Break-Even-Miete, Kaufnebenkosten 3,5%–6,5% GrESt, Kaufpreisfaktor, ETF-Sparplan nach Steuern & CSV.",
+          keywords: "mieten oder kaufen rechner 2026, mieten vs kaufen etf vergleich, kaufnebenkosten grunderwerbsteuer bundeslaender, kaufpreisfaktor rechner, 5 prozent regel immobilie",
+          lastUpdated: "2026-12-25"
+        }
+      }
+    },
+    fields: [
+      { id: "homePrice", label: "Home Purchase Price", type: "currency", defaultValue: 450000, min: 25000, step: 5000 },
+      { id: "monthlyRent", label: "Monthly Rent", type: "currency", defaultValue: 2650, min: 100, step: 50 },
+      { id: "downPaymentPct", label: "Down Payment (%)", type: "percent", defaultValue: 20, min: 0, max: 100, step: 1 },
+      { id: "mortgageRatePct", label: "Mortgage Interest Rate (%)", type: "percent", defaultValue: 6.25, min: 0, max: 20, step: 0.1 },
+      { id: "buyingClosingCostPct", label: "Buying Closing Costs (%)", type: "percent", defaultValue: 3.0, min: 0, max: 25, step: 0.1 },
+      { id: "investmentReturnPct", label: "Expected ETF Return (%)", type: "percent", defaultValue: 7.5, min: 0, max: 20, step: 0.25 },
+      { id: "holdingPeriodYears", label: "Planned Holding Horizon (Years)", type: "years", defaultValue: 10, min: 1, max: 30, step: 1 }
+    ],
     logicModule: "financial"
   },
   {

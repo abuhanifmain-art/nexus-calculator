@@ -1,81 +1,122 @@
 ---
-title: "Calculadora Alquilar vs. Comprar"
-metaTitle: "Calculadora Alquilar vs. Comprar Vivienda: Coste Real"
-description: "Compare el impacto patrimonial a largo plazo entre alquilar una vivienda o comprarla con hipoteca, incluyendo gastos de compra, mantenimiento y coste de oportunidad."
-metaDescription: "¿Conviene más alquilar o comprar casa? Compare hipoteca, gastos de escrituración, mantenimiento y rentabilidad del ahorro invertido a medio y largo plazo."
-metaKeywords: "calculadora alquilar vs comprar, conviene mas alquilar o comprar vivienda, coste de oportunidad entrada hipoteca, regla del 5 por ciento inmobiliaria, punto de equilibrio compra vivienda"
+title: "Calculadora Alquilar vs. Comprar Vivienda — 2026"
+metaTitle: "Alquilar o Comprar 2026: Punto de Equilibrio e ITP"
+description: "Compara alquilar vs. comprar vivienda en 2026: alquiler de equilibrio, regla del 5%, ITP Madrid 6% vs Cataluña 10%, IRPF ETF y tabla a 30 años."
+metaDescription: "Compara alquilar vs. comprar vivienda en 2026: alquiler de equilibrio, regla del 5%, ITP Madrid 6% vs Cataluña 10%, IRPF ETF y tabla a 30 años."
+metaKeywords: "calculadora alquilar o comprar 2026, comprar o alquilar piso espana, itp madrid cataluna, regla del 5 por ciento vivienda, coste de oportunidad hipoteca"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "¿Por qué es un error comparar directamente el alquiler mensual con la cuota de la hipoteca?"
-    answer: "Porque la cuota hipotecaria no incluye todos los costes a fondo perdido de ser propietario (impuestos de compra como ITP o IVA, IBI, comunidad de vecinos, seguro de hogar y reparaciones), ni tampoco el coste de oportunidad del capital inmovilizado en la entrada del piso. A su vez, una parte de la cuota hipotecaria es amortización de capital, que sí incrementa su patrimonio."
-  - question: "¿Cuánto dinero ahorrado necesito realmente para comprar una vivienda?"
-    answer: "En España y la mayoría de mercados hipotecarios, los bancos financian como máximo el 80 % del valor de tasación o compraventa. Por tanto, necesita aportar un 20 % de entrada más un 10 % a 12 % adicional para cubrir impuestos (ITP o IVA y AJD), notaría, registro y tasación, sumando entre el 30 % y el 32 % del precio del inmueble."
-  - question: "¿Qué es el coste de oportunidad de la entrada de la vivienda?"
-    answer: "Es la rentabilidad financiera que deja de ganar al entregar sus ahorros iniciales para comprar el inmueble. Si usted destina 70.000 € a la entrada y gastos de una casa, pierde el interés compuesto que esos 70.000 € habrían generado invertidos en fondos indexados, bonos del Estado o depósitos durante 15 o 25 años."
-  - question: "¿Cuántos años debo vivir en una casa comprada para que salga más rentable que alquilar?"
-    answer: "En condiciones normales de mercado, el punto de equilibrio temporal se sitúa entre los 5 y los 8 años. Si vende la vivienda antes de cumplir 4 años, la revalorización acumulada rara vez alcanza para recuperar el 10 % de impuestos de compra y el 3 % a 5 % de gastos de agencia y plusvalía municipal en la venta."
-  - question: "¿Cómo funciona la regla del 5 % o el PER inmobiliario para evaluar si un piso está caro?"
-    answer: "El PER inmobiliario divide el precio de venta entre el alquiler anual que costaría ese mismo inmueble. Un PER inferior a 18 (rentabilidad bruta superior al 5,5 %) favorece claramente la compra; un PER entre 18 y 24 exige calcular el horizonte de permanencia; y un PER superior a 25 indica que resulta financieramente más eficiente alquilar e invertir."
+  - question: "¿Cuál es la fórmula exacta para comparar alquilar vs. comprar vivienda?"
+    answer: "Nuestro motor 2026 compara el patrimonio neto después de impuestos del comprador (valor de la casa menos hipoteca restante y gastos de venta) frente al del inquilino que invierte la entrada, los gastos de compra (ITP y notaría) y el ahorro mensual en ETFs descontando el IRPF del ahorro sobre las ganancias."
+  - question: "¿Qué es el alquiler mensual de equilibrio y cómo interpretarlo?"
+    answer: "Es el alquiler inicial exacto con el que comprar y alquilar producen el mismo patrimonio neto al final de tu horizonte. En nuestro escenario base de España 2026 (vivienda de 320.000 € al 3,1% fijo), el alquiler de equilibrio a 10 años es de 1.144 €/mes: si alquilas por debajo, conviene alquilar; por encima, comprar."
+  - question: "¿Cuánto retrasan el punto de equilibrio los distintos tipos de ITP en España en 2026?"
+    answer: "En una vivienda de segunda mano de 320.000 € con un alquiler equivalente de 1.250 €/mes, comprar en Madrid (ITP general 6% + 1,5% gastos = 7,5%) alcanza el equilibrio en 5,5 años, frente a 6,9 años en la media española (ITP 8%) y 8,6 años en Cataluña (ITP 10% hasta 600.000 €)."
+  - question: "¿Por qué la cuota hipotecaria no se puede comparar directamente con el alquiler?"
+    answer: "Parte de la cuota hipotecaria amortiza capital (ahorro propio), mientras que intereses, ITP, IBI, comunidad, seguro, mantenimiento y el coste de oportunidad del efectivo inmovilizado en la entrada son gastos irrecuperables."
+  - question: "¿Cómo funciona la regla del 5% (coste económico de uso) en 2026?"
+    answer: "La regla del 5% estima los costes anuales irrecuperables de ser propietario como porcentaje del valor de la vivienda. Con hipotecas fijas en España cerca del 3,1% en 2026 y una revalorización del 3,0%, el coste económico neto anual se sitúa en torno al 4,38% (14.014 €/año sobre 320.000 €)."
+  - question: "¿Cuántos años debo quedarme en un piso en España para que compense comprar?"
+    answer: "Debido a que los gastos de compraventa en España rondan el 7,5% al 11,5% a fondo perdido desde el día uno, comprar suele necesitar entre 5,5 y 9 años para superar al alquiler con inversión indexada. Si prevés mudarte en menos de 5 años, alquilar suele ser superior."
+  - question: "¿Incluye la calculadora los impuestos sobre las ganancias de la cartera del inquilino?"
+    answer: "Sí. El motor registra cada mes el capital aportado por el inquilino y aplica el IRPF de la base del ahorro (21% por defecto en el tramo de 6.000 € a 50.000 €) exclusivamente sobre la plusvalía generada, nunca sobre el principal ahorrado."
+  - question: "¿Qué ocurre si suben los tipos hipotecarios o la vivienda apenas se revaloriza?"
+    answer: "El resultado cambia radicalmente: si el tipo hipotecario sube +1,5% (al 4,6%), la vivienda crece solo al 1,0%/año o la bolsa rinde +2,0% adicional (9,0%/año), el ganador a 10 años pasa de comprar (+19.206 €) a alquilar."
 ---
 
-La máxima popular que afirma que «alquilar es tirar el dinero» ignora una realidad financiera clave: comprar una vivienda con hipoteca también conlleva importantes **costes a fondo perdido**. Al adquirir un inmueble, usted asume impuestos de transmisión irrecuperables, intereses bancarios durante décadas, gastos de mantenimiento y el coste de oportunidad de inmovilizar sus ahorros. Esta calculadora enfrenta ambas alternativas con rigor patrimonial para revelar en qué año exacto la compra supera al alquiler.
+## Cómo funciona la Calculadora Alquilar vs. Comprar 2026
 
-## Por qué comparar la cuota hipotecaria con el alquiler mensual es un error financiero
+Enfrentar la cuota de una hipoteca contra el precio del alquiler mensual es engañoso: la parte de amortización construye tu patrimonio, pero los **gastos de compra a fondo perdido (ITP, notaría, registro)**, los intereses, el IBI, la comunidad, el mantenimiento y el **coste de oportunidad** de invertir la entrada en bolsa inclinan la balanza según los años que permanezcas en la vivienda.
 
-Muchos compradores deciden hipotecarse al ver que una cuota bancaria de 900 € mensuales es inferior a un alquiler de 1.000 € en el mismo barrio. Sin embargo, una comparativa rigurosa exige separar qué parte del desembolso construye riqueza y qué parte desaparece como gasto irrecuperable:
+Esta **Calculadora Alquilar o Comprar 2026** simula mes a mes la amortización hipotecaria y una cartera indexada equivalente (descontando IRPF de la base del ahorro solo sobre ganancias) en cuatro módulos: **Cruce Patrimonial a 30 Años**, **Coste Económico de Uso (Regla del 5%)**, **Comparador Regional ITP 2026** y **Tests de Estrés**.
 
-* **Los costes hundidos del inquilino:** El 100 % de la renta mensual de alquiler (actualizada según la inflación) es un gasto a fondo perdido. A cambio, el inquilino conserva intacto en su cartera de inversión el capital equivalente al 30 % del valor de la casa (entrada más impuestos de escrituración) y no paga derramas, IBI (predial) ni seguros de continente.
-* **Los costes hundidos del propietario:** Aunque la fracción de la cuota hipotecaria destinada a amortizar principal es ahorro forzoso, el propietario pierde a fondo perdido cinco partidas:
-  1. **Impuestos y gastos de compra:** Entre el 8 % y el 12 % del precio de la vivienda en el día uno (ITP o IVA, AJD, notaría, gestoría y registro).
-  2. **Intereses hipotecarios:** Especialmente altos durante la primera mitad del cuadro de amortización francés.
-  3. **Tributos locales y gastos fijos:** IBI, tasa de basuras, comunidad de propietarios y seguros.
-  4. **Mantenimiento y reformas:** Renovación de instalaciones y reparaciones (en torno al 1 % anual del valor del inmueble).
-  5. **Coste de oportunidad del capital propio:** El rendimiento compuesto que habría generado el ahorro inicial invertido en activos financieros.
+### Fórmula de Patrimonio Neto Después de Impuestos y Coste de Uso (Poterba)
 
-## Modelo matemático del Patrimonio Neto Final y el PER Inmobiliario
+Siendo `P` el precio de compra, `L_t` la deuda hipotecaria pendiente, `s` los gastos de venta, `V_t` la cartera de ETFs del inquilino (con base de coste `B_t` y tipo fiscal `tau_cg`), `I_1 + Tax_1 + Maint_1 + HOA_1` los costes anuales del propietario, `A_close` los gastos de compraventa amortizados, `O_1` el coste de oportunidad del efectivo inicial y `g_h P` la revalorización esperada:
 
-Para determinar qué decisión maximiza su riqueza tras un horizonte de $N$ años, proyectamos el **Patrimonio Neto Final** de ambos perfiles bajo condiciones idénticas de flujo de caja:
+$$\Delta W_t = \left[(P_t - L_t) - s P_t\right] - \left[V_t - \tau_{\text{cg}}\max(0, V_t - B_t) + \text{Fianza}\right], \qquad U_1 = I_1 + \text{Tax}_1 + \text{Maint}_1 + \text{HOA}_1 + A_{\text{close}} + O_1 - g_h P$$
 
-$$\text{Patrimonio}_{\text{Comprador}}(N) = V_0 (1 + g)^N - P_{\text{Pendiente}}(N) - G_{\text{Venta}}$$
+Cuando `Delta W_t > 0`, comprar supera a alquilar en el año `t`. Complementa tus cálculos de financiación con la [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas) y la [Calculadora de Amortización de Hipoteca](/es/calculadoras/calculadora-amortizacion-hipoteca).
 
-$$\text{Patrimonio}_{\text{Inquilino}}(N) = C_{\text{Inicial}} (1 + r_i)^N + \sum_{t=1}^{12N} \left( \text{Flujo}_{\text{Compra}, t} - \text{Alquiler}_t \right) (1 + r_m)^{12N - t}$$
+---
 
-Como indicador rápido de valoración, calculamos también el **PER Inmobiliario (Ratio Precio-Alquiler)**:
+## Caso Práctico España 2026 (`320.000 €` vs. `1.250 €/mes` de Alquiler)
 
-$$\text{PER Inmobiliario} = \frac{V_0}{12 \times \text{Alquiler}_{\text{Mensual Inicial}}}$$
+En nuestro **perfil base de España 2026** —vivienda de `320.000 €`, `20%` de entrada (`64.000 €`) más `9,5%` de gastos (`30.400 €` = **`94.400 €` de efectivo inicial**), hipoteca a `25` años al `3,10%` fijo (`1.227 €/mes`), `0,40%` IBI, `1,0%` mantenimiento, `110 €/mes` comunidad y seguro, `3,0%` revalorización, `3,0%` gastos de venta, alquiler `1.250 €/mes` creciendo `3,0%/año` e inversión indexada al `7,0%` (`21%` IRPF)— así evoluciona el patrimonio neto:
 
-Variables del modelo:
-* $V_0$: Precio de compraventa inicial de la vivienda y $g$: tasa anual de revalorización inmobiliaria.
-* $P_{\text{Pendiente}}(N)$: Capital vivo de la hipoteca al cierre del año $N$, y $G_{\text{Venta}}$: costes de venta.
-* $C_{\text{Inicial}}$: Desembolso inicial del comprador (entrada + impuestos) que el inquilino mantiene invertido a una tasa neta anual $r_i$ (mensual $r_m$).
+| Horizonte de Permanencia | Patrimonio Comprador (Neto) | Patrimonio Inquilino ETF (Neto) | Ventaja Comprar | Mejor Opción |
+| :---: | :---: | :---: | :---: | :---: |
+| **3 Años** | `104.507 €` | `127.752 €` | `-23.245 €` | **Alquilar + ETF** |
+| **5 Años** | `140.521 €` | `152.041 €` | `-11.520 €` | **Alquilar + ETF** |
+| **7 Años** | `178.774 €` | `178.202 €` | `+572 €` | **Comprar (`6,9 años` equilibrio)** |
+| **10 Años** | **`240.658 €`** | **`221.452 €`** | **`+19.206 €`** | **Gana Comprar** |
+| **15 Años** | `357.093 €` | `306.530 €` | `+50.564 €` | **Gana Comprar** |
+| **20 Años** | `497.515 €` | `417.637 €` | `+79.878 €` | **Gana Comprar** |
+| **30 Años** | `910.053 €` | `791.913 €` | `+118.140 €` | **Gana Comprar** |
 
-## Caso práctico numérico a 10 años: Vivienda de 250.000 € vs. Alquiler de 950 €/mes
+- **Alquiler Mensual de Equilibrio (10 años):** **`1.144 €/mes`**. Si puedes alquilar un piso equivalente por menos de `1.144 €/mes`, alquilar + invertir gana; por encima, comprar genera más patrimonio.
+- **PER de Vivienda y Regla del 5%:** PER `21,3×` con un coste económico neto anual del **`4,38%`** (`14.014 €/año`). Estima tu alquiler máximo con la [Calculadora de Alquiler](/es/calculadoras/calculadora-de-alquiler) y tu capacidad de compra en la [Calculadora de Asequibilidad de Vivienda](/es/calculadoras/calculadora-asequibilidad-vivienda).
 
-Comparemos el patrimonio al cabo de **10 años** de una familia que duda entre comprar un piso de **$250.000\text{ €}$** o alquilar uno equivalente por **$950\text{ €/mes}$** (PER Inmobiliario = $21,9\text{ años}$).
+---
 
-### 1. Ruta de la Compra con Hipoteca
-* **Desembolso inicial ($C_{\text{Inicial}}$):** Aporta el 20 % de entrada ($50.000\text{ €}$) más un 10 % en impuestos y gastos ($25.000\text{ €}$), sumando **$75.000\text{ €}$**.
-* **Hipoteca y gastos mensuales:** Financia $200.000\text{ €}$ a 25 años al **3,20 % TIN fijo** (cuota de **$969,36\text{ €}$**). Sumando $180\text{ €/mes}$ de IBI, comunidad, seguro y mantenimiento, su desembolso mensual es de **$1.149,36\text{ €}$**.
-* **Situación al año 10:** Con una revalorización del $2,5\,\%$ anual, la vivienda vale $250.000 \times (1,025)^{10} = \mathbf{320.021\text{ €}}$. Tras 120 cuotas, ha amortizado $63.890\text{ €}$ de deuda y debe **$136.110\text{ €}$**.
-* **Patrimonio Neto del Comprador:** $320.021 - 136.110 = \mathbf{183.911\text{ €}}$ (o **$174.310\text{ €}$** descontando un 3 % de gastos de venta).
+## Impacto del ITP 2026 por Comunidad Autónoma (Madrid vs. Cataluña)
 
-### 2. Ruta del Alquiler + Inversión
-* **Capital invertido:** Conserva los **$75.000\text{ €}$** y los invierte en una cartera indexada al **6,0 % anual neto**, junto con el ahorro mensual respecto al coste del propietario (el alquiler de $950\text{ €/mes}$ sube un $2,5\,\%$ anual con el IPC).
-* **Situación al año 10:** Los $75.000\text{ €}$ iniciales se convierten en $75.000 \times (1,06)^{10} = \mathbf{134.314\text{ €}}$, más **$13.200\text{ €}$** de los excedentes mensuales invertidos = **Patrimonio Neto de 147.514 €**.
+El **Impuesto de Transmisiones Patrimoniales (ITP)** es el mayor coste hundido al comprar segunda mano en España. En `2026`, la brecha entre **Madrid (`6%` general)** y **Cataluña (`10%` hasta `600.000 €`, progresivo hasta `13%`)** desplaza el punto de equilibrio en **`3,1 años` completos**:
 
-**Veredicto a 10 años:** **Comprar supera a alquilar por 36.397 € de patrimonio acumulado**, cruzando el punto de equilibrio en el **año 5,5**.
+| Perfil Autonómico 2026 (`320.000 €`) | Gastos Compra Totales | Efectivo Inicial | Punto de Equilibrio | Ventaja Comprar (10 Años) |
+| :--- | :---: | :---: | :---: | :---: |
+| **Madrid (`6%` ITP + `1,5%` notaría/reg.)** | `7,5%` (`24.000 €`) | `88.000 €` | **`5,5 años`** | **`+30.496 €`** |
+| **Media España (`8%` ITP + `1,5%`)** | `9,5%` (`30.400 €`) | `94.400 €` | **`6,9 años`** | **`+19.206 €`** |
+| **Cataluña (`10%` ITP + `1,5%`)** | `11,5%` (`36.800 €`) | `100.800 €` | **`8,6 años`** | **`+7.916 €`** |
 
-## Matriz de decisión según horizonte y PER inmobiliario
+Planifica el ahorro de entrada y gastos con nuestra [Calculadora de Pago Inicial](/es/calculadoras/calculadora-pago-inicial) y analiza tu carga fiscal en la [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos).
 
-| Permanencia Prevista | PER Inmobiliario | Opción Ganadora | Motivo Económico Principal |
-| :--- | :--- | :--- | :--- |
-| **Corto plazo (1 a 3 años)** | Cualquiera (15 a 30+) | **Alquilar** | Imposible amortizar el 10 % de impuestos de compra en tan poco tiempo. |
-| **Medio plazo (4 a 6 años)** | Bajo (< 20 años) | **Compra ligera** | La amortización empieza a compensar los gastos de escrituración. |
-| **Medio plazo (4 a 6 años)** | Alto (> 24 años) | **Alquilar e invertir** | Con precios > 24 veces el alquiler anual, la cartera financiera rinde más. |
-| **Largo plazo (7 a 15 años)** | Estándar (16 a 23 años) | **Comprar** | La cuota fija hipotecaria protege frente a la subida del alquiler por IPC. |
-| **Vitalicio (+15 años)** | Hasta 26 años | **Comprar claramente** | Eliminar el pago de vivienda antes de jubilarse asegura estabilidad. |
+---
 
-## Factores críticos que inclinan la balanza en la vida real
+## Pruebas de Estrés a 10 Años: Cuándo Cambia el Ganador
 
-1. **La disciplina del inquilino inversor:** El cálculo asume que quien alquila invierte religiosamente el dinero de la entrada. Si deja esos 75.000 € en una cuenta al 0 % o los gasta, la hipoteca gana porque actúa como **ahorro forzoso mensual**.
-2. **Protección frente a la inflación en la jubilación:** Una hipoteca a tipo fijo congela la cuota durante 25 años, mientras los alquileres suben con la inflación.
-3. **Movilidad laboral:** Si su carrera exige mudarse de ciudad para lograr mejoras salariales del 20 % o 30 %, la flexibilidad del alquiler supera cualquier ventaja hipotecaria.
+| Escenario de Estrés (10 Años) | Equilibrio | Ventaja Comprar | Ganador |
+| :--- | :---: | :---: | :---: |
+| **Escenario Base (`3,1%` hipoteca, `3,0%` casa, `7,0%` ETF)** | `6,9 años` | **`+19.206 €`** | **Comprar** |
+| **Tipos Hipotecarios `+1,5%` (`4,6%`)** | `30+ años` | `-24.657 €` | **Alquilar** |
+| **Vivienda Plana (`1,0%/año`)** | `30+ años` | `-49.093 €` | **Alquilar** |
+| **Bolsa / ETF `+2,0%` (`9,0%/año`)** | `30+ años` | `-16.020 €` | **Alquilar** |
+
+Compara el potencial bursátil con la [Calculadora S&P 500](/es/calculadoras/calculadora-de-rendimiento-sp500), la [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones) y la [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto).
+
+---
+
+## Calculadoras Relacionadas de Vivienda, Hipotecas e Inversión
+
+- **Hipotecas y Plazos:** [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas), [Calculadora de Amortización de Hipoteca](/es/calculadoras/calculadora-amortizacion-hipoteca), [Calculadora de Pago de Hipoteca](/es/calculadoras/calculadora-pago-hipoteca), [Calculadora de Refinanciamiento Hipotecario](/es/calculadoras/calculadora-de-refinanciamiento-hipotecario), [Hipoteca a 15 Años](/es/calculadoras/calculadora-de-hipoteca-a-15-anos), [Hipoteca a 30 Años](/es/calculadoras/calculadora-de-hipoteca-a-30-anos)
+- **Compra y Financiación:** [Asequibilidad de Vivienda](/es/calculadoras/calculadora-asequibilidad-vivienda), [Calculadora de Pago Inicial](/es/calculadoras/calculadora-pago-inicial), [Préstamo FHA](/es/calculadoras/calculadora-prestamo-fha), [Hipoteca VA](/es/calculadoras/calculadora-de-hipotecas-va), [Calculadora HELOC](/es/calculadoras/calculadora-heloc)
+- **Alquiler e Inversión Inmobiliaria:** [Calculadora de Alquiler](/es/calculadoras/calculadora-de-alquiler), [Calculadora de Bienes Raíces](/es/calculadoras/calculadora-bienes-raices), [Propiedad en Alquiler](/es/calculadoras/calculadora-propiedad-alquiler), [Calculadora de Cap Rate](/es/calculadoras/calculadora-de-cap-rate)
+- **Alternativa Bursátil y Presupuesto:** [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones), [Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto), [Calculadora S&P 500](/es/calculadoras/calculadora-de-rendimiento-sp500), [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion), [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos), [Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto), [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto)
+
+---
+
+## Preguntas Frecuentes
+
+### ¿Cuál es la fórmula exacta para comparar alquilar vs. comprar vivienda?
+Nuestro motor 2026 compara el patrimonio neto después de impuestos del comprador (valor de la casa menos hipoteca restante y gastos de venta) frente al del inquilino que invierte la entrada, los gastos de compra (ITP y notaría) y el ahorro mensual en ETFs descontando el IRPF del ahorro sobre las ganancias.
+
+### ¿Qué es el alquiler mensual de equilibrio y cómo interpretarlo?
+Es el alquiler inicial exacto con el que comprar y alquilar producen el mismo patrimonio neto al final de tu horizonte. En nuestro escenario base de España 2026 (vivienda de `320.000 €` al `3,1%` fijo), el alquiler de equilibrio a 10 años es de **`1.144 €/mes`**: si alquilas por debajo, conviene alquilar; por encima, comprar.
+
+### ¿Cuánto retrasan el punto de equilibrio los distintos tipos de ITP en España en 2026?
+En una vivienda de segunda mano de `320.000 €` con un alquiler equivalente de `1.250 €/mes`, comprar en Madrid (ITP general `6%` + `1,5%` gastos = `7,5%`) alcanza el equilibrio en **`5,5 años`**, frente a `6,9 años` en la media española (`ITP 8%`) y `8,6 años` en Cataluña (`ITP 10%` hasta `600.000 €`).
+
+### ¿Por qué la cuota hipotecaria no se puede comparar directamente con el alquiler?
+Parte de la cuota hipotecaria amortiza capital (ahorro propio), mientras que intereses, ITP, IBI, comunidad, seguro, mantenimiento y el coste de oportunidad del efectivo inmovilizado en la entrada son gastos irrecuperables.
+
+### ¿Cómo funciona la regla del 5% (coste económico de uso) en 2026?
+La regla del `5%` estima los costes anuales irrecuperables de ser propietario como porcentaje del valor de la vivienda. Con hipotecas fijas en España cerca del `3,1%` en 2026 y una revalorización del `3,0%`, el coste económico neto anual se sitúa en torno al **`4,38%`** (`14.014 €/año` sobre `320.000 €`).
+
+### ¿Cuántos años debo quedarme en un piso en España para que compense comprar?
+Debido a que los gastos de compraventa en España rondan el `7,5%` al `11,5%` a fondo perdido desde el día uno, comprar suele necesitar entre `5,5` y `9` años para superar al alquiler con inversión indexada. Si prevés mudarte en menos de `5` años, alquilar suele ser superior.
+
+### ¿Incluye la calculadora los impuestos sobre las ganancias de la cartera del inquilino?
+Sí. El motor registra cada mes el capital aportado por el inquilino y aplica el IRPF de la base del ahorro (`21%` por defecto en el tramo de `6.000 €` a `50.000 €`) exclusivamente sobre la plusvalía generada, nunca sobre el principal ahorrado.
+
+### ¿Qué ocurre si suben los tipos hipotecarios o la vivienda apenas se revaloriza?
+El resultado cambia radicalmente: si el tipo hipotecario sube `+1,5%` (al `4,6%`), la vivienda crece solo al `1,0%/año` o la bolsa rinde `+2,0%` adicional (`9,0%/año`), el ganador a 10 años pasa de comprar (`+19.206 €`) a alquilar.
