@@ -1,85 +1,92 @@
 ---
-title: "Calculadora de Hipotecas VA para Veteranos"
-metaTitle: "Calculadora de Hipotecas VA | Préstamos Militares sin PMI"
-description: "Calcula los pagos mensuales de préstamos hipotecarios garantizados por el VA para veteranos y militares, incluyendo la comisión de financiamiento y exención de seguro hipotecario."
-metaDescription: "Calcula tu cuota mensual para préstamos hipotecarios VA con 0% de enganche, tarifa de financiamiento oficial y exención total de seguro hipotecario (PMI)."
-metaKeywords: "calculadora hipoteca va, prestamo hipotecario para veteranos, comision de financiamiento va, hipoteca militar sin enganche, prestamo va sin seguro hipotecario, amortizacion hipoteca va"
+title: "Calculadora de Hipotecas VA (Veteranos) — Guía 2026"
+metaTitle: "Calculadora Hipoteca VA 2026: 0% Entrada y Sin PMI"
+description: "Calcula tu hipoteca VA 2026 sin entrada ni PMI: tarifa VA (2,15%/3,30%/0% exento), derecho parcial 2026, ingreso residual, comparativa VA vs. FHA/Conv y CSV."
+metaDescription: "Calcula tu hipoteca VA 2026 sin entrada ni PMI: tarifa VA (2,15%/3,30%/0% exento), derecho parcial 2026, ingreso residual, comparativa VA vs. FHA/Conv y CSV."
+metaKeywords: "calculadora hipoteca va 2026, prestamo va veteranos, va funding fee, hipoteca sin entrada sin pmi, va vs fha"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "¿Quién está exento de pagar la comisión de financiamiento del VA?"
-    answer: "Están exentos del pago de esta comisión los veteranos que reciben compensación por una discapacidad relacionada con el servicio militar, quienes son elegibles para recibirla pero perciben pago de retiro o servicio activo, los miembros en servicio activo condecorados con el Corazón Púrpura y los cónyuges sobrevivientes elegibles."
-  - question: "¿Puedo comprar una vivienda con 0% de enganche sin límite máximo de préstamo?"
-    answer: "Sí. Si posees tu derecho de garantía completo (por ejemplo, si nunca has usado el beneficio o ya liquidaste un préstamo anterior y vendiste la propiedad), el Departamento de Asuntos de los Veteranos no impone un límite máximo al monto del préstamo con 0% de pago inicial, quedando sujeto únicamente a la capacidad de pago aprobada por la entidad financiera."
-  - question: "¿Es mejor financiar la comisión del VA o pagarla al contado en el cierre?"
-    answer: "Financiar la comisión evita descapitalizarte al momento de la escritura, pero incrementa el saldo principal sobre el cual se calculan intereses durante 15 o 30 años. Si dispones de liquidez adicional más allá de tu fondo de emergencia, abonarla al cierre reduce tu cuota mensual y el costo financiero total en el cuadro de amortización."
-  - question: "¿Qué es el criterio de ingreso residual en la evaluación crediticia de un préstamo VA?"
-    answer: "A diferencia de la banca tradicional que solo evalúa la relación deuda-ingreso (que suele tomar el 41% como referencia), el programa para veteranos exige que a la familia le quede un monto mínimo de dinero libre cada mes después de cubrir la hipoteca, impuestos, servicios básicos y todas las deudas, ajustado según la región geográfica y el número de dependientes."
-  - question: "¿Cómo afecta un enganche del 5% o del 10% al costo total del préstamo?"
-    answer: "Aunque el programa permite financiar el 100% del valor de tasación, aportar un 5% de pago inicial reduce la comisión de financiamiento del 2.15% al 1.50% en el primer uso (y del 3.30% al 1.50% en usos posteriores). Aportar un 10% o más la disminuye hasta el 1.25%, generando un ahorro inmediato en capital e intereses."
+  - question: "¿Cuáles son las tarifas oficiales VA Funding Fee en 2026 (38 U.S.C. 3729)?"
+    answer: "En compras con menos del 5% de entrada, la tarifa VA es 2,15% en primer uso y 3,30% en usos posteriores. Aportar entre 5% y 9,99% reduce la tarifa al 1,50%, y 10% o más la baja al 1,25%. La refinanciación IRRRL cobra solo 0,50%, y los veteranos exentos por discapacidad pagan 0,00%."
+  - question: "¿Quién está exento de pagar la tarifa VA Funding Fee en 2026?"
+    answer: "Los veteranos que reciben compensación por discapacidad relacionada con el servicio (10% o superior), beneficiarios del Corazón Púrpura en servicio activo y cónyuges supervivientes con prestación DIC pagan 0,00%, ahorrando 9.675 USD al cierre (y 20.771 USD en 30 años financiada) en un préstamo de 450.000 USD."
+  - question: "¿Cuánto ahorra una hipoteca VA frente a FHA y Convencional en 2026?"
+    answer: "En una vivienda de 450.000 USD (5,95% VA vs. 6,10% FHA vs. 6,35% Convencional), la hipoteca VA al 0% de entrada requiere solo 9.000 USD al cierre y 3.322 USD/mes sin PMI (208.348 USD en 5 años), frente a 24.750 USD iniciales y 3.458 USD/mes con FHA (232.222 USD en 5 años) o 31.500 USD y 3.491 USD/mes en Convencional al 5%."
+  - question: "¿Existe límite de préstamo VA en 2026 con derecho completo?"
+    answer: "No. Con derecho VA completo no existe tope federal de préstamo: puedes financiar incluso viviendas superiores a 1.000.000 USD con 0% de entrada si cumples ingresos, crédito e ingreso residual VA."
+  - question: "¿Cómo funciona el Derecho Parcial VA con el límite FHFA de 832.750 USD en 2026?"
+    answer: "Si mantienes una primera hipoteca VA activa (por ejemplo 300.000 USD), tu garantía restante es el 25% de 832.750 USD (208.187,50 USD) menos 75.000 USD usados = 133.187,50 USD, cubriendo hasta 532.750 USD sin entrada. Para comprar una casa de 650.000 USD necesitas el 25% del exceso: 29.313 USD de entrada."
+  - question: "¿Qué es el Ingreso Residual VA y por qué permite aprobar con más del 41% de DTI?"
+    answer: "El VA comprueba el dinero neto que te queda cada mes tras pagar PITI, deudas, impuestos estimados y mantenimiento (0,14 USD por pie cuadrado). En nuestro caso base, el DTI es 41,9%, pero el ingreso residual alcanza 2.968 USD/mes frente al mínimo VA de 889 USD/mes — más del triple exigido."
+  - question: "¿Conviene financiar la VA Funding Fee dentro del préstamo o pagarla al cierre?"
+    answer: "Financiar 9.675 USD al 5,95% añade 57 USD/mes y 11.096 USD de intereses extra en 30 años, pero protege tu liquidez al cierre. Pagarla al contado ahorra intereses si mantendrás la vivienda a largo plazo."
+  - question: "¿Cuánto ahorra aportar 200 USD extra al mes de capital en una hipoteca VA?"
+    answer: "Las hipotecas VA no tienen penalización por amortización anticipada. Aportar 200 USD extra al mes sobre 459.675 USD al 5,95% acorta el préstamo en 58 meses (4,8 años) y ahorra 100.019 USD en intereses."
 ---
 
-Los miembros en servicio activo de las Fuerzas Armadas de los Estados Unidos, los veteranos con baja honorable, los integrantes de la Guardia Nacional y la Reserva, así como los cónyuges sobrevivientes elegibles, cuentan con uno de los instrumentos hipotecarios más ventajosos del mercado inmobiliario: el préstamo garantizado por el Departamento de Asuntos de los Veteranos (VA). Nuestra **Calculadora de Hipotecas VA** proyecta tu cuota mensual desglosada, incorpora el cálculo oficial de la comisión de financiamiento según tu perfil militar y evalúa el impacto de los impuestos locales y el seguro de vivienda en tu cuadro de amortización.
+## Cómo funciona la Calculadora de Hipotecas VA 2026
 
-## Funcionamiento Financiero del Préstamo Hipotecario Garantizado por el VA
+Respaldado por el Departamento de Asuntos de Veteranos de EE. UU., el **préstamo hipotecario VA** permite a militares en activo, veteranos y cónyuges elegibles comprar vivienda con **`0%` de entrada**, **`0` seguro mensual PMI**, tipos de interés inferiores en `0,35%–0,50%` frente a hipotecas convencionales y **cero comisiones por amortización anticipada**.
 
-El Departamento de Asuntos de los Veteranos actúa como garante federal ante bancos, cooperativas de crédito y entidades hipotecarias autorizadas. Esta garantía federal cubre habitualmente hasta el 25% del capital prestado en caso de impago, reduciendo el riesgo crediticio para el prestamista y ofreciendo tres ventajas patrimoniales al comprador:
+Esta **Calculadora de Hipotecas VA 2026** integra la tabla oficial **`38 U.S.C. § 3729`** (`2,15% / 3,30% / 1,50% / 1,25% / 0,50% IRRRL / 0% Exento`), comparativa **VA vs. FHA vs. Convencional**, **Derecho Parcial bajo el límite FHFA 2026 (`$832.750`)**, **test de Ingreso Residual VA**, **amortización extra** y **exportación CSV**.
 
-1. **Financiamiento del 100% sin pago inicial:** Permite adquirir una residencia principal con $0 de enganche, siempre que el precio de compraventa no supere el valor de la tasación oficial.
-2. **Exención absoluta de seguro hipotecario mensual:** Los préstamos convencionales exigen seguro hipotecario privado cuando el enganche es menor al 20%, y los préstamos FHA imponen una prima mensual obligatoria. El préstamo para veteranos elimina por completo este recargo mensual.
-3. **Tasas de interés preferenciales:** Gracias al respaldo estatal, la Tasa Anual Equivalente (TAE) y el tipo de interés nominal suelen situarse entre 0.25 y 0.50 puntos porcentuales por debajo de las hipotecas convencionales.
+### Fórmula de Préstamo Financiado VA, Cuota P&I y Derecho Parcial 2026
 
-## Fórmulas de Cálculo: Comisión de Financiamiento y Cuota Mensual Total
+Para precio `H`, entrada `D`, tarifa VA `f`, tipo mensual `r`, plazo `N` meses, límite de condado `C_{2026}` y saldo VA activo previo `B_{\text{prior}}`:
 
-Para sostener financieramente el programa sin exigir un seguro mensual al prestatario, se aplica un cargo único denominado **comisión de financiamiento del VA**, que puede sumarse al capital del préstamo.
+$$L_{\text{fin}} = (H - D)(1 + f), \qquad \text{PMT}_{\text{P\&I}} = L_{\text{fin}} \frac{r(1+r)^N}{(1+r)^N - 1}, \qquad D_{\min,\text{parcial}} = \max\!\left(0,\;0.25\bigl(H - (C_{2026} - B_{\text{prior}})\bigr)\right)$$
 
-El capital base ($P_{\text{base}}$), la comisión ($C_{\text{VA}}$) y el saldo hipotecario total financiado ($P_{\text{total}}$) se determinan mediante las siguientes ecuaciones:
+Contrasta tus opciones hipotecarias con nuestra [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas), [Calculadora Préstamo FHA](/es/calculadoras/calculadora-prestamo-fha) y [Calculadora de Asequibilidad de Vivienda](/es/calculadoras/calculadora-asequibilidad-vivienda).
 
-$$P_{\text{base}} = V_{\text{vivienda}} - E_{\text{inicial}}, \qquad C_{\text{VA}} = P_{\text{base}} \times f_{\text{VA}}, \qquad P_{\text{total}} = P_{\text{base}} + C_{\text{VA}}$$
+---
 
-Bajo el sistema de amortización francés de cuota constante, el pago mensual total ($M_{\text{total}}$) integra capital e intereses ($M_{\text{PI}}$) junto con las partidas de depósito en garantía:
+## Caso Práctico 2026 (`$450.000`, `0%` Entrada, `5,95%` a 30 Años)
 
-$$M_{\text{total}} = P_{\text{total}} \cdot \frac{r(1 + r)^n}{(1 + r)^n - 1} + \frac{I_{\text{anual}} + S_{\text{anual}}}{12} + G_{\text{comunidad}}$$
+En nuestro perfil **Primer Uso `0%` Entrada** (`$450.000`, `5,95%` VA fijo a `30` años, `2,15%` VA Funding Fee financiada = `$9.675`, `1,15%` impuesto propiedad y `$1.800/año` seguro):
 
-Donde cada variable representa:
-* **$V_{\text{vivienda}}$ y $E_{\text{inicial}}$**: Precio de compra del inmueble y pago inicial aportado en dólares ($\$$).
-* **$f_{\text{VA}}$**: Porcentaje de la comisión de financiamiento en formato decimal ($0.0215$ para $2.15\%$). Si el veterano está exento o la abona al cierre, $C_{\text{VA}}$ financiado es $0$.
-* **$P_{\text{total}}$**: Capital hipotecario total sobre el cual se calculan los intereses.
-* **$r$ y $n$**: Tasa de interés mensual efectiva ($r = \text{Tasa Anual} / 12$) y número total de pagos mensuales ($360$ para $30\text{ años}$, o $180$ para $15\text{ años}$).
-* **$I_{\text{anual}}$, $S_{\text{anual}}$ y $G_{\text{comunidad}}$**: Impuestos anuales sobre la propiedad, seguro anual de vivienda y cuota mensual de comunidad.
+| Modalidad (`$450.000`) | Tipo | Efectivo Cierre | Seguro MI/mes | Cuota PITI | Coste 5 Años | Int + MI + Fee (30 a.) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **VA Estándar (`0%` Entr., `2,15%`)** | **`5,95%`** | **`$9.000`** | **`$0`** | **`$3.322`** | **`$208.348`** | **`$536.841`** |
+| **VA Exento (`0%` Entr., `0%` Fee)** | **`5,95%`** | **`$9.000`** | **`$0`** | **`$3.265`** | **`$204.887`** | **`$516.070`** |
+| **FHA (`3,5%` Entr. + `0,55%` MIP)** | `6,10%` | `$24.750` | `$199` | `$3.458` | `$232.222` | `$601.332` |
+| **Convencional (`5%` + `0,70%` PMI)** | `6,35%` | `$31.500` | `$249` | `$3.491` | `$240.941` | `$563.288` |
 
-## Tabla Oficial de la Comisión de Financiamiento del VA
+Aportar solo **`+$200/mes`** de capital extra recorta **`58` meses (`4,8` años)** de hipoteca y ahorra **`$100.019`** en intereses. Explora préstamos de mayor cuantía, refinanciación y equidad con nuestra [Calculadora de Hipotecas Jumbo](/es/calculadoras/calculadora-de-hipotecas-jumbo), [Calculadora de Refinanciamiento Hipotecario](/es/calculadoras/calculadora-de-refinanciamiento-hipotecario), [Calculadora HELOC](/es/calculadoras/calculadora-heloc), [Calculadora de Pago Inicial](/es/calculadoras/calculadora-pago-inicial), [Calculadora de Ratio Deuda-Ingreso](/es/calculadoras/calculadora-ratio-deuda-ingreso) y [Calculadora Alquilar vs. Comprar](/es/calculadoras/calculadora-alquilar-vs-comprar).
 
-El porcentaje ($f_{\text{VA}}$) depende de si utilizas tu Certificado de Elegibilidad (COE) por primera vez o en una operación posterior, y del porcentaje de enganche aportado.
+Revisa cuadros completos de amortización y salud financiera con nuestra [Calculadora de Pago de Hipoteca](/es/calculadoras/calculadora-pago-hipoteca), [Calculadora de Amortización de Hipoteca](/es/calculadoras/calculadora-amortizacion-hipoteca), [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion), [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos), [Calculadora TAE](/es/calculadoras/calculadora-tae), [Calculadora de Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes), [Calculadora de Alquiler](/es/calculadoras/calculadora-de-alquiler), [Calculadora de Propiedad en Alquiler](/es/calculadoras/calculadora-propiedad-alquiler), [Calculadora de Bienes Raíces](/es/calculadoras/calculadora-bienes-raices), [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto), [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros), [Calculadora de Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto) y [Calculadora de ROI](/es/calculadoras/calculadora-de-roi).
 
-| Categoría de Operación y Pago Inicial | Primer Uso | Uso Posterior | Veterano Exento |
-| :--- | :--- | :--- | :--- |
-| **Compra con menos del 5% de enganche (incluye 0%)** | $2.15\%$ | $3.30\%$ | $0.00\%$ |
-| **Compra con enganche del 5.00% al 9.99%** | $1.50\%$ | $1.50\%$ | $0.00\%$ |
-| **Compra con enganche del 10.00% o superior** | $1.25\%$ | $1.25\%$ | $0.00\%$ |
-| **Refinanciamiento simplificado de reducción de tasa** | $0.50\%$ | $0.50\%$ | $0.00\%$ |
-| **Refinanciamiento con retiro de efectivo** | $2.15\%$ | $3.30\%$ | $0.00\%$ |
-| **Asunción hipotecaria de préstamo vigente** | $0.50\%$ | $0.50\%$ | $0.00\%$ |
+---
 
-## Ejemplo Práctico Paso a Paso: Compra con 0% de Enganche
+## Preguntas Frecuentes
 
-Un veterano utiliza su beneficio por primera vez para comprar una vivienda de $\$380,000\text{ USD}$ sin enganche ($0\%$) y sin exención por discapacidad, a un plazo de $30\text{ años}$ ($n = 360$) y tasa fija del $6.00\%$ anual ($r = 0.06 / 12 = 0.005$). Los impuestos anuales suman $\$4,560\text{ USD}$ y el seguro de hogar $\$1,440\text{ USD}$ al año.
+### ¿Cuáles son las tarifas oficiales VA Funding Fee en 2026 (38 U.S.C. 3729)?
 
-1. **Capital base y comisión de financiamiento ($f_{\text{VA}} = 2.15\%$):**
-   $$P_{\text{base}} = \$380,000.00\text{ USD}, \qquad C_{\text{VA}} = \$380,000 \times 0.0215 = \$8,170.00\text{ USD}$$
+En compras con menos del `5%` de entrada, la tarifa VA es **`2,15%`** en primer uso y **`3,30%`** en usos posteriores. Aportar entre `5%` y `9,99%` reduce la tarifa al **`1,50%`**, y `10%` o más la baja al **`1,25%`**. La refinanciación IRRRL cobra solo **`0,50%`**, y los veteranos exentos por discapacidad pagan **`0,00%`**.
 
-2. **Saldo hipotecario total financiado:**
-   $$P_{\text{total}} = \$380,000 + \$8,170 = \$388,170.00\text{ USD}$$
+### ¿Quién está exento de pagar la tarifa VA Funding Fee en 2026?
 
-3. **Cuota mensual de capital e intereses ($M_{\text{PI}}$):**
-   Con $(1.005)^{360} \approx 6.022575$:
-   $$M_{\text{PI}} = \$388,170 \cdot \frac{0.005 \times 6.022575}{6.022575 - 1} = \$388,170 \times 0.005995505 = \$2,327.28\text{ USD}$$
+Los veteranos que reciben compensación por discapacidad relacionada con el servicio (`10%` o superior), beneficiarios del Corazón Púrpura en servicio activo y cónyuges supervivientes con prestación DIC pagan **`0,00%`**, ahorrando `$9.675` al cierre (y `$20.771` en `30` años financiada) en un préstamo de `$450.000`.
 
-4. **Cuota mensual total con impuestos y seguro:**
-   Sumando impuestos ($\$380.00\text{ USD/mes}$) y seguro ($\$120.00\text{ USD/mes}$):
-   $$M_{\text{total}} = \$2,327.28 + \$380.00 + \$120.00 = \$2,827.28\text{ USD al mes}$$
-   Si contara con exención por discapacidad ($C_{\text{VA}} = \$0$), su cuota de capital e intereses bajaría a $\$2,278.29\text{ USD}$, ahorrando $\$48.99\text{ USD}$ mensuales y $\$17,636.40\text{ USD}$ en el cuadro de amortización.
+### ¿Cuánto ahorra una hipoteca VA frente a FHA y Convencional en 2026?
 
-## Recomendaciones Clave y Errores Frecuentes
+En una vivienda de `$450.000` (`5,95%` VA vs. `6,10%` FHA vs. `6,35%` Convencional), la hipoteca VA al `0%` de entrada requiere solo `$9.000` al cierre y **`$3.322/mes`** sin PMI (`$208.348` en `5` años), frente a `$24.750` iniciales y `$3.458/mes` con FHA (`$232.222` en `5` años) o `$31.500` y `$3.491/mes` en Convencional al `5%`.
 
-* **Reclamación de discapacidad en trámite:** Si presentaste una solicitud de compensación por discapacidad antes del cierre y se aprueba después con fecha retroactiva previa a la firma, tienes derecho al reembolso íntegro de la comisión de financiamiento.
-* **Umbral del 5% en segundos usos:** En un segundo uso sin enganche la comisión sube al $3.30\%$ ($\$13,200\text{ USD}$ en una casa de $\$400,000\text{ USD}$). Aportar un $5\%$ de enganche reduce la comisión sobre el saldo restante al $1.50\%$ ($\$5,700\text{ USD}$), ahorrando $\$7,500\text{ USD}$ de inmediato.
-* **Concesiones del vendedor:** Aunque no se requiera enganche, existen gastos de escrituración y tasación. Puedes negociar que el vendedor cubra gastos de cierre y concesiones hasta por el $4\%$ del precio de venta.
+### ¿Existe límite de préstamo VA en 2026 con derecho completo?
+
+No. Con derecho VA completo no existe tope federal de préstamo: puedes financiar incluso viviendas superiores a `$1.000.000` con `0%` de entrada si cumples ingresos, crédito e ingreso residual VA.
+
+### ¿Cómo funciona el Derecho Parcial VA con el límite FHFA de 832.750 USD en 2026?
+
+Si mantienes una primera hipoteca VA activa (por ejemplo `$300.000`), tu garantía restante es el `25%` de `$832.750` (`$208.187,50`) menos `$75.000` usados = `$133.187,50`, cubriendo hasta **`$532.750`** sin entrada. Para comprar una casa de `$650.000` necesitas el `25%` del exceso: **`$29.313`** de entrada.
+
+### ¿Qué es el Ingreso Residual VA y por qué permite aprobar con más del 41% de DTI?
+
+El VA comprueba el dinero neto que te queda cada mes tras pagar PITI, deudas, impuestos estimados y mantenimiento (`$0,14` por pie cuadrado). En nuestro caso base, el DTI es `41,9%`, pero el ingreso residual alcanza **`$2.968/mes`** frente al mínimo VA de `$889/mes` — más del triple exigido.
+
+### ¿Conviene financiar la VA Funding Fee dentro del préstamo o pagarla al cierre?
+
+Financiar `$9.675` al `5,95%` añade `$57/mes` y `$11.096` de intereses extra en `30` años, pero protege tu liquidez al cierre. Pagarla al contado ahorra intereses si mantendrás la vivienda a largo plazo.
+
+### ¿Cuánto ahorra aportar 200 USD extra al mes de capital en una hipoteca VA?
+
+Las hipotecas VA no tienen penalización por amortización anticipada. Aportar `$200` extra al mes sobre `$459.675` al `5,95%` acorta el préstamo en **`58` meses (`4,8` años)** y ahorra **`$100.019`** en intereses.

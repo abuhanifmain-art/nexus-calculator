@@ -1,140 +1,105 @@
 ---
-title: "VA Mortgage Calculator"
-description: "Calculate your monthly VA loan payments, VA funding fees, and see the full amortization schedule with tax and insurance estimations."
-metaTitle: "VA Mortgage Calculator | Estimate Payments & Funding Fees"
-metaDescription: "Free online VA Mortgage Calculator. Estimate your monthly VA loan payments, including principal, interest, taxes, home insurance, and the VA funding fee."
-metaKeywords: "va mortgage calculator, va loan calculator, va funding fee, veterans home loan, military mortgage, amortization schedule, zero down payment, no pmi, refinance irrrl"
+title: "VA Mortgage Calculator — 2026 Funding Fee, 0% Down & Entitlement Guide"
+metaTitle: "VA Mortgage Calculator 2026: Funding Fee & 0% Down"
+description: "Calculate 2026 VA loan payments with 0% down & 0 PMI, 2.15%/3.30%/0% Funding Fee, FHFA 832,750 partial entitlement, residual income, VA vs. FHA/Conv & CSV."
+metaDescription: "Calculate 2026 VA loan payments with 0% down & 0 PMI, 2.15%/3.30%/0% Funding Fee, FHFA 832,750 partial entitlement, residual income, VA vs. FHA/Conv & CSV."
+metaKeywords: "va mortgage calculator 2026, va loan calculator, va funding fee 2026, zero down va mortgage, va residual income, va vs fha loan"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "What is a VA mortgage loan?"
-    answer: "A VA mortgage loan is a government-backed home loan program created in 1944 under the GI Bill. It is designed to help active-duty service members, veterans, and eligible surviving spouses purchase, build, or renovate homes. The loans are issued by private lenders, such as banks and mortgage companies, but guaranteed in part by the Department of Veterans Affairs."
-  - question: "Who qualifies for a VA home loan?"
-    answer: "Active-duty military members, veterans, National Guard members, Reserve members, and certain surviving spouses are eligible. Generally, service requirements range from 90 consecutive days of active service during wartime to 181 days during peacetime, or 6 years in the National Guard or Reserves. An applicant must obtain a Certificate of Eligibility (COE) from the VA to prove their eligibility."
-  - question: "Do VA loans require a down payment?"
-    answer: "No, one of the primary benefits of a VA loan is that it allows eligible borrowers to purchase a home with $0 down payment, up to the conforming loan limits (and even beyond, depending on lender limits and the borrower's full VA loan entitlement)."
-  - question: "What is the VA funding fee?"
-    answer: "The VA funding fee is a one-time fee required by law to be paid by the borrower to help offset the taxpayer costs of guaranteeing the loans. The fee percentage varies based on whether it is the borrower's first time using the loan or a subsequent use, and the size of their down payment. The fee can be paid in cash at closing or rolled into the total loan balance."
-  - question: "Who is exempt from paying the VA funding fee?"
-    answer: "Borrowers are exempt from the funding fee if they receive VA disability compensation for a service-connected disability, are eligible to receive disability compensation but receive retirement/active-duty pay instead, or are a surviving spouse of a veteran who died in service or from a service-connected disability."
-  - question: "Is there monthly mortgage insurance on a VA loan?"
-    answer: "No, unlike conventional loans (which require Private Mortgage Insurance, or PMI, for down payments under 20%) and FHA loans (which require a lifetime Annual Mortgage Insurance Premium, or MIP), VA loans never require monthly mortgage insurance. This helps lower the veteran's monthly payment significantly."
-  - question: "What is included in a monthly VA mortgage payment?"
-    answer: "A typical monthly payment consists of PITI: Principal (reducing the loan balance), Interest (cost of borrowing), Property Taxes, and Homeowners Insurance. It may also include Homeowners Association (HOA) fees if the property is located in an HOA-managed community."
-  - question: "How is the monthly principal and interest calculated?"
-    answer: "The monthly P&I payment is calculated using the standard amortization formula: M = P * [ i(1 + i)^n ] / [ (1 + i)^n - 1 ], where P is the financed loan amount (including rolled-in funding fee), i is the monthly interest rate, and n is the total number of months in the loan term."
-  - question: "Can I pay off my VA mortgage loan early?"
-    answer: "Yes, VA loans do not have prepayment penalties. You can make extra monthly payments, annual lump-sum payments, or one-time principal reductions to pay off your mortgage early and save thousands of dollars in interest over the lifetime of the loan."
-  - question: "What is the maximum debt-to-income (DTI) ratio for a VA loan?"
-    answer: "The VA's benchmark back-end DTI ratio is 41%. This represents the percentage of your gross monthly income that goes toward housing costs and other recurring debts. Lenders can approve borrowers with higher DTI ratios if they have strong compensating factors, such as high residual income or substantial savings."
+  - question: "What are the official 2026 VA Funding Fee rates (38 U.S.C. 3729)?"
+    answer: "For 2026 VA home purchases with less than 5% down, the VA Funding Fee is 2.15% for first-time use and 3.30% for subsequent use. Putting 5% to 9.99% down lowers the fee to 1.50% (first or subsequent), and 10% or more down drops it to 1.25%. VA IRRRL streamline refinances charge just 0.50%, while eligible disability-exempt veterans pay 0.00%."
+  - question: "Who is exempt from paying the VA Funding Fee in 2026?"
+    answer: "Veterans receiving VA compensation for a service-connected disability (10% rating or higher), veterans entitled to receive compensation if not for active-duty/retirement pay, Purple Heart recipients serving on active duty, and surviving spouses receiving Dependency and Indemnity Compensation (DIC) pay a 0.00% VA Funding Fee—saving USD 9,675 upfront (and USD 20,771 over 30 years financed) on a USD 450,000 loan."
+  - question: "How much does a VA loan save compared to FHA and Conventional loans in 2026?"
+    answer: "On a USD 450,000 home (5.95% VA vs. 6.10% FHA vs. 6.35% Conventional), a standard 0%-down VA loan needs only USD 9,000 cash to close and costs USD 3,322/month with USD 0 PMI (USD 208,348 5-year total outflow). FHA (3.5% down + 0.55% MIP) requires USD 24,750 upfront and USD 3,458/month (USD 232,222 5-year cost), while 5%-down Conventional requires USD 31,500 upfront and USD 3,491/month (USD 240,941 5-year cost)."
+  - question: "Is there a VA loan limit in 2026 for veterans with full entitlement?"
+    answer: "No. Under the Blue Water Navy Act, veterans with full VA entitlement face zero federal VA loan limits—meaning USD 0 down payment is allowed even on USD 1,000,000+ homes as long as you qualify with lender income, credit, and VA residual income."
+  - question: "How does 2026 Partial Entitlement work under the USD 832,750 FHFA county baseline?"
+    answer: "If you keep an existing VA loan active (e.g., USD 300,000 balance) while buying a second home, your remaining entitlement equals 25% of the 2026 county limit (25% x USD 832,750 = USD 208,187.50) minus 25% of your active loan (USD 75,000) = USD 133,187.50, supporting USD 532,750 with zero down. Buying a USD 650,000 home requires 25% of the excess (USD 29,313 down)."
+  - question: "What is VA Residual Income, and why can VA buyers qualify above 41% DTI?"
+    answer: "Unlike Conventional loans that enforce strict DTI cutoffs, VA lenders verify Residual Income—monthly cash remaining after mortgage PITI, debts, estimated taxes, and USD 0.14/sq ft home maintenance. On our baseline (USD 9,000 gross/month), Back-End DTI is 41.9%, yet residual income hits USD 2,968/month vs. the USD 889/month VA family-of-3 guideline—over 3x required."
+  - question: "Should I finance the VA Funding Fee into my loan or pay it upfront at closing?"
+    answer: "Financing the USD 9,675 funding fee on a USD 450,000 loan at 5.95% adds USD 57/month and USD 11,096 in extra 30-year interest (USD 20,771 total cost), but preserves USD 9,675 in liquid cash reserves at closing. Paying upfront saves interest if you plan to keep the loan long term."
+  - question: "How much interest does adding USD 200/month extra principal save on a VA mortgage?"
+    answer: "Because VA mortgages carry zero prepayment penalties, paying just USD 200/month extra principal on a USD 459,675 loan at 5.95% eliminates 58 months (4.8 years) off your mortgage and saves USD 100,019 in lifetime interest."
 ---
 
-## What is a VA Mortgage Loan?
+## How the 2026 VA Mortgage Calculator Works
 
-A **VA mortgage loan** is a premium home loan program backed by the United States Department of Veterans Affairs. Established under the Servicemen's Readjustment Act of 1944 (commonly known as the GI Bill), the program's primary objective is to assist active-duty military personnel, veterans, and eligible surviving spouses in achieving homeownership. 
+Backed by the U.S. Department of Veterans Affairs, a **VA home loan** is the most financially powerful mortgage benefit in the United States—offering **`0%` down payment**, **`$0` monthly Private Mortgage Insurance (PMI)**, competitive interest rates typically `0.35%–0.50%` below Conventional mortgages, and **zero prepayment penalties**.
 
-Unlike traditional financing where the borrower carries the entire risk, the VA guarantees a portion of the loan (usually 25%) against default. This federal guarantee reduces the risk for private mortgage lenders, allowing them to offer highly favorable loan terms, including competitive interest rates and, most notably, a **$0 down payment** requirement.
+This **2026 VA Mortgage Calculator** implements the official **2026 `38 U.S.C. § 3729` VA Funding Fee schedule** (`2.15% / 3.30% / 1.50% / 1.25% / 0.50% IRRRL / 0% Disability Exempt`), a **VA vs. FHA vs. Conventional 4-Loan Matrix**, a **2026 FHFA `$832,750` Partial Entitlement Calculator**, the **VA Residual Income Underwriting Test**, **Extra-Principal Payoff Acceleration**, and **RFC-4180 CSV Export**.
 
----
+### Exact VA Financed Loan, Monthly P&I & Partial Entitlement Formulas
 
-## Primary Benefits of VA Loans
+For home price `H`, down payment `D`, funding fee rate `f`, monthly rate `r`, term `N` months, county limit `C_{2026}`, and prior active VA loan `B_{\text{prior}}`:
 
-Military service members gain access to unique financial benefits when purchasing real estate through the VA loan program:
+$$L_{\text{fin}} = (H - D)(1 + f), \qquad \text{PMT}_{\text{P\&I}} = L_{\text{fin}} \frac{r(1+r)^N}{(1+r)^N - 1}, \qquad D_{\min,\text{partial}} = \max\!\left(0,\;0.25\bigl(H - (C_{2026} - B_{\text{prior}})\bigr)\right)$$
 
-### 1. No Down Payment Requirement
-For most homebuyers, saving for a down payment is the single largest barrier to entry. Conventional loans typically require 3% to 5% down, while FHA loans mandate a minimum of 3.5%. A VA loan allows qualified buyers to finance up to 100% of the home’s purchase price without paying a single dollar upfront for a down payment.
-
-### 2. No Monthly Mortgage Insurance (PMI)
-On conventional loans, if your down payment is less than 20%, you must pay Private Mortgage Insurance (PMI) monthly to protect the lender. On FHA loans, you must pay a monthly Mortgage Insurance Premium (MIP) regardless of your down payment. The VA loan program **never requires monthly mortgage insurance**, saving borrowers average sums of $100 to $300 per month.
-
-### 3. Highly Competitive Interest Rates
-Because VA loans are backed by the federal government, lenders view them as lower-risk investments. Consequently, interest rates for VA loans are often 0.25% to 0.50% lower than comparable conventional mortgage rates, saving buyers tens of thousands of dollars over a 30-year term.
-
-### 4. Limited Closing Costs
-The VA strictly regulates the closing costs that lenders can charge to veterans. Some fees, such as broker fees, commissions, and loan document prep fees, are classified as "non-allowable" and cannot be charged to the buyer.
+Compare your VA qualification and full homeownership budget with our [Mortgage Calculator](/calculators/mortgage-calculator), [FHA Loan Calculator](/calculators/fha-loan-calculator), and [House Affordability Calculator](/calculators/house-affordability-calculator).
 
 ---
 
-## Understanding the VA Funding Fee
+## Worked 2026 VA Loan Example (`$450,000` Home, `0%` Down, `5.95%` 30-Yr Fixed)
 
-To keep the VA loan program self-sustaining and reduce taxpayer costs, the law requires borrowers to pay a one-time **VA Funding Fee**. This fee is calculated as a percentage of the loan amount and is determined by service history, loan usage frequency, and down payment size.
+Using our **First-Time Use `0%` Down preset** (`$450,000` purchase price, `$0` down, `5.95%` 30-year fixed VA rate, `2.15%` financed funding fee, `1.15%` property tax, `$1,800/yr` home insurance, `2.0%` closing costs):
 
-### Standard VA Funding Fee Percentages (For Purchases)
+| Loan Program (`$450,000` Home) | Rate | Cash to Close | Monthly MI | Monthly PITI | 5-Yr Total Cost | 30-Yr Int + MI + Fee |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **VA Standard (`0%` Down, `2.15%` Fee)** | **`5.95%`** | **`$9,000`** | **`$0`** | **`$3,322`** | **`$208,348`** | **`$536,841`** |
+| **VA Exempt (`0%` Down, `0%` Fee)** | **`5.95%`** | **`$9,000`** | **`$0`** | **`$3,265`** | **`$204,887`** | **`$516,070`** |
+| **FHA (`3.5%` Down + `0.55%` MIP)** | `6.10%` | `$24,750` | `$199` | `$3,458` | `$232,222` | `$601,332` |
+| **Conventional (`5%` Down + `0.70%` PMI)** | `6.35%` | `$31,500` | `$249` | `$3,491` | `$240,941` | `$563,288` |
 
-| Down Payment | First-Time Use Fee | Subsequent Use Fee |
-| :--- | :--- | :--- |
-| **Less than 5% Down** | 2.15% | 3.30% |
-| **5% to 9.99% Down** | 1.50% | 1.50% |
-| **10% or More Down** | 1.25% | 1.25% |
-
-### Exemption Criteria
-Certain individuals are legally exempt from paying the VA funding fee. If you fit into any of the categories below, your funding fee is **0%**:
-1.  Veterans receiving VA compensation for a service-connected disability.
-2.  Active-duty service members who have been awarded the Purple Heart.
-3.  Surviving spouses of veterans who died in service or from a service-connected disability.
-
-### Payment Methods
-Borrowers can choose between two methods to settle the funding fee:
-*   **Rolled-In Fee (Financed):** The fee is added to the base loan amount. This minimizes out-of-pocket costs at closing but increases the monthly principal and interest payment.
-*   **Paid in Cash:** The fee is paid upfront at closing alongside closing costs, keeping the loan balance and monthly payments lower.
+Even **including** the `2.15%` (`$9,675`) rolled VA Funding Fee, the standard VA loan saves **`$23,874` over 5 years** (`$64,491` over 30 years) compared to FHA and **`$32,593` over 5 years** compared to `5%`-down Conventional—while keeping `$15,750–$22,500` more cash in your bank account at closing! Adding **`+$200/month`** extra principal saves **`$100,019`** in interest and shaves **`58` months** (`4.8` years) off the loan.
 
 ---
 
-## The Mathematics of Mortgage Amortization
+## Official 2026 VA Funding Fee Schedule & Partial Entitlement
 
-A mortgage payment is designed to pay off the debt over a fixed period through regular monthly installments. The monthly **Principal and Interest (P&I)** payment is calculated using the following amortization equation:
+| VA Loan Scenario (`2026`) | `< 5%` Down | `5%–9.99%` Down | `10%+` Down | Disability / DIC / Purple Heart |
+| :--- | :---: | :---: | :---: | :---: |
+| **First-Time VA Purchase** | **`2.15%`** | `1.50%` | `1.25%` | **`0.00%` (Exempt)** |
+| **Subsequent VA Purchase** | **`3.30%`** | **`1.50%`** | `1.25%` | **`0.00%` (Exempt)** |
+| **VA IRRRL Streamline Refinance** | **`0.50%`** | `0.50%` | `0.50%` | **`0.00%` (Exempt)** |
+| **VA Cash-Out Refinance** | `2.15%` / `3.30%` | `2.15%` / `3.30%` | `2.15%` / `3.30%` | **`0.00%` (Exempt)** |
 
-$$M = P \times \frac{i(1 + i)^n}{(1 + i)^n - 1}$$
+Notice the **Subsequent-Use `5%` Down Cliff**: on a `$550,000` second VA purchase, putting `0%` down triggers the `3.30%` fee (`$18,150`), whereas putting `5%` down slashes the funding fee to `1.50%` (`$7,838`)—saving **`$10,312`** immediately! Explore high-balance loans, refinancing, and equity lines with our [Jumbo Mortgage Calculator](/calculators/jumbo-mortgage-calculator), [Mortgage Refinance Calculator](/calculators/mortgage-refinance-calculator), [HELOC Calculator](/calculators/heloc-calculator), [Down Payment Calculator](/calculators/down-payment-calculator), [Debt-to-Income (DTI) Ratio Calculator](/calculators/debt-to-income-ratio-calculator), and [Rent vs. Buy Calculator](/calculators/rent-vs-buy-calculator).
 
-Where:
-*   **$M$** = The monthly payment.
-*   **$P$** = The principal financed amount (Base Loan + Financed Funding Fee).
-*   **$i$** = The monthly interest rate, computed as $\frac{\text{Annual Interest Rate}}{100 \times 12}$.
-*   **$n$** = The total number of monthly payments (e.g., $30 \times 12 = 360$ months for a 30-year term).
-
-### How Amortization Schedules Work
-During the early years of a mortgage, a significant portion of your monthly payment goes toward paying off the accrued interest, while a smaller portion is applied to the principal balance. As the balance decreases over time, the interest portion shrinks, and more of your payment is funneled toward principal paydown.
-
-By applying **extra monthly payments** or one-time principal reductions, you bypass the interest schedule. Every extra dollar paid goes directly to reducing the principal balance. This reduces subsequent monthly interest calculations, accelerating your payoff timeline and saving substantial sums in interest.
+Review full amortization tables, accelerated payoff savings, and total household wealth with our [Mortgage Payoff Calculator](/calculators/mortgage-payoff-calculator), [Mortgage Amortization Calculator](/calculators/mortgage-amortization-calculator), [Amortization Calculator](/calculators/amortization-calculator), [Loan Calculator](/calculators/loan-calculator), [APR Calculator](/calculators/apr-calculator), [Interest Rate Calculator](/calculators/interest-rate-calculator), [Rent Calculator](/calculators/rent-calculator), [Rental Property Calculator](/calculators/rental-property-calculator), [Real Estate Calculator](/calculators/real-estate-calculator), [Budget Calculator](/calculators/budget-calculator), [Savings Calculator](/calculators/savings-calculator), [Net Worth Calculator](/calculators/net-worth-calculator), and [ROI Calculator](/calculators/roi-calculator).
 
 ---
 
-## Home Affordability & Debt-to-Income (DTI) Ratios
+## Frequently Asked Questions
 
-Underwriters evaluate a borrower's financial stability using the **Debt-to-Income (DTI)** ratio. There are two primary types of DTI ratios:
-1.  **Front-End DTI (Housing Ratio):** The percentage of gross monthly income spent on housing costs (P&I + taxes + insurance + HOA).
-2.  **Back-End DTI (Total Debt Ratio):** The percentage of gross monthly income spent on housing costs *plus* other recurring monthly debt obligations, such as credit card minimums, auto loans, student loans, and child support.
+### What are the official 2026 VA Funding Fee rates (38 U.S.C. 3729)?
 
-$$\text{Back-End DTI} = \frac{\text{Total Monthly Housing Cost} + \text{Other Monthly Debts}}{\text{Gross Monthly Income}} \times 100$$
+For `2026` VA home purchases with less than `5%` down, the VA Funding Fee is **`2.15%`** for first-time use and **`3.30%`** for subsequent use. Putting `5%` to `9.99%` down lowers the fee to **`1.50%`** (first or subsequent), and `10%` or more down drops it to **`1.25%`**. VA IRRRL streamline refinances charge just **`0.50%`**, while eligible disability-exempt veterans pay **`0.00%`**.
 
-### The VA's DTI Guidelines
-The VA does not enforce a rigid maximum front-end DTI, but it recommends a back-end DTI benchmark of **41%**. However, borrowers with DTI ratios above 41% can still receive approval if they demonstrate strong compensating factors, such as:
-*   **Significant Residual Income:** The amount of net monthly income left over after paying taxes, housing costs, and debt obligations, used to cover family necessities like food and gas.
-*   **Excellent Credit History:** A strong track record of debt repayment.
-*   **Significant Cash Reserves:** Having liquid savings to cover several months of mortgage payments in an emergency.
+### Who is exempt from paying the VA Funding Fee in 2026?
 
----
+Veterans receiving VA compensation for a service-connected disability (`10%` rating or higher), veterans entitled to receive compensation if not for active-duty/retirement pay, Purple Heart recipients serving on active duty, and surviving spouses receiving Dependency and Indemnity Compensation (DIC) pay a **`0.00%` VA Funding Fee** — saving `$9,675` upfront (and `$20,771` over `30` years financed) on a `$450,000` loan.
 
-## VA Refinancing Options
+### How much does a VA loan save compared to FHA and Conventional loans in 2026?
 
-The VA also offers competitive refinancing programs for homeowners looking to reduce their costs:
+On a `$450,000` home (`5.95%` VA vs. `6.10%` FHA vs. `6.35%` Conventional), a standard `0%`-down VA loan needs only `$9,000` cash to close and costs **`$3,322/month`** with `$0` PMI (`$208,348` 5-year total outflow). FHA (`3.5%` down + `0.55%` MIP) requires `$24,750` upfront and `$3,458/month` (`$232,222` 5-year cost), while `5%`-down Conventional requires `$31,500` upfront and `$3,491/month` (`$240,941` 5-year cost).
 
-### Interest Rate Reduction Refinance Loan (IRRRL)
-Often referred to as a **VA Streamline Refinance**, this program allows homeowners with existing VA loans to refinance to a lower interest rate with minimal documentation. No appraisal is required, and closing costs can be rolled into the new loan. The VA funding fee for an IRRRL is reduced to a flat **0.50%**.
+### Is there a VA loan limit in 2026 for veterans with full entitlement?
 
-### VA Cash-Out Refinance
-This program allows veterans to replace their current mortgage (whether conventional or VA) with a new VA loan to extract equity from their home. Borrowers can finance up to 100% of their home's value to pay off high-interest debt, fund home improvements, or cover emergency expenses. The funding fee matches the standard purchase fee (2.15% for first-time use, 3.30% for subsequent use).
+No. Under the Blue Water Navy Act, veterans with full VA entitlement face **zero federal VA loan limits** — meaning `$0` down payment is allowed even on `$1,000,000+` homes as long as you qualify with lender income, credit, and VA residual income.
 
----
+### How does 2026 Partial Entitlement work under the USD 832,750 FHFA county baseline?
 
-## VA Loans vs. Conventional Loans vs. FHA Loans
+If you keep an existing VA loan active (e.g., `$300,000` balance) while buying a second home, your remaining entitlement equals `25%` of the `2026` county limit (`25% × $832,750 = $208,187.50`) minus `25%` of your active loan (`$75,000`) = `$133,187.50`, supporting **`$532,750`** with zero down. Buying a `$650,000` home requires `25%` of the excess (**`$29,313`** down).
 
-To summarize the key structural differences in home financing, consider this comparison:
+### What is VA Residual Income, and why can VA buyers qualify above 41% DTI?
 
-| Metric | VA Loan | Conventional Loan | FHA Loan |
-| :--- | :--- | :--- | :--- |
-| **Minimum Down Payment** | 0% | 3% - 5% | 3.5% |
-| **Upfront Guarantee Fee** | 1.25% - 3.30% (Funding Fee) | None | 1.75% (Upfront MIP) |
-| **Monthly Mortgage Insurance** | None ($0) | Required if < 20% down (PMI) | Required (Lifetime MIP) |
-| **Credit Guidelines** | Flexible | Stricter | Very Flexible |
-| **Prepayment Penalty** | None | Rarely | None |
+Unlike Conventional loans that enforce strict DTI cutoffs, VA lenders verify **Residual Income** — monthly cash remaining after mortgage PITI, debts, estimated taxes, and `$0.14/sq ft` home maintenance. On our baseline (`$9,000` gross/month), Back-End DTI is `41.9%`, yet residual income hits **`$2,968/month`** vs. the `$889/month` VA family-of-3 guideline — over `3×` required.
 
-*Disclaimer: This calculator is intended for educational and planning purposes. It does not constitute official pre-approval, financial advice, or a commitment to lend. All mortgage applications are subject to full underwriting and approval by a licensed lender.*
+### Should I finance the VA Funding Fee into my loan or pay it upfront at closing?
+
+Financing the `$9,675` funding fee on a `$450,000` loan at `5.95%` adds `$57/month` and `$11,096` in extra 30-year interest (`$20,771` total cost), but preserves `$9,675` in liquid cash reserves at closing. Paying upfront saves interest if you plan to keep the loan long term.
+
+### How much interest does adding USD 200/month extra principal save on a VA mortgage?
+
+Because VA mortgages carry **zero prepayment penalties**, paying just `$200/month` extra principal on a `$459,675` loan at `5.95%` eliminates **`58` months (`4.8` years)** off your mortgage and saves **`$100,019`** in lifetime interest.

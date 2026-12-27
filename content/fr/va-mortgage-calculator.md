@@ -1,77 +1,92 @@
 ---
-title: "Calculateur de Prêt Hypothécaire VA"
-metaTitle: "Calculateur de Prêt Hypothécaire VA : Mensualité & Frais"
-description: "Estimez votre mensualité de prêt hypothécaire VA sans mise de fonds, calculez les frais de financement (VA Funding Fee) et visualisez l'amortissement complet."
-metaDescription: "Simulez votre prêt hypothécaire VA aux États-Unis : mensualités, frais de garantie VA selon votre apport, taxes foncières et économie d'assurance PMI."
-metaKeywords: "calculateur prêt hypothécaire VA, prêt immobilier VA, frais de financement VA, VA funding fee, hypothèque vétérans américains, amortissement prêt VA, exonération PMI"
+title: "Calculateur de Prêt Hypothécaire VA — Guide 2026"
+metaTitle: "Calculateur Prêt VA 2026 : 0% Apport & Frais VA"
+description: "Simulez un prêt hypothécaire VA 2026 (0% apport, sans PMI) : barème VA Funding Fee (2,15%/3,30%/0%), droit partiel, revenu résiduel, comparatif FHA/Conv & CSV."
+metaDescription: "Simulez un prêt hypothécaire VA 2026 (0% apport, sans PMI) : barème VA Funding Fee (2,15%/3,30%/0%), droit partiel, revenu résiduel, comparatif FHA/Conv & CSV."
+metaKeywords: "calculateur pret va 2026, pret hypothecaire va, va funding fee, credit sans apport sans pmi, va vs fha"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Qui est admissible à un prêt hypothécaire VA et comment obtenir le certificat COE ?"
-    answer: "Le programme s'adresse aux militaires américains en service actif, aux anciens combattants (vétérans), aux membres de la Garde nationale ou de la Réserve ayant accompli la durée minimale de service requise, ainsi qu'à certains conjoints survivants. L'admissibilité est attestée par le Certificat d'Éligibilité (Certificate of Eligibility ou COE), délivrable en ligne sur le portail officiel du Département des Anciens Combattants ou directement par le prêteur agréé."
-  - question: "Pourquoi le prêt VA permet-il d'éviter l'assurance hypothécaire privée (PMI) même sans apport ?"
-    answer: "Dans un prêt conventionnel américain, tout apport inférieur à 20 % oblige l'emprunteur à payer une prime mensuelle d'assurance hypothécaire privée (PMI) représentant entre 0,5 % et 1,5 % du prêt par an. Sur un prêt VA, l'État fédéral garantit directement une portion du crédit auprès de la banque prêteuse, ce qui supprime définitivement toute prime mensuelle d'assurance hypothécaire."
-  - question: "Quels emprunteurs sont exonérés des frais de financement VA (Funding Fee) ?"
-    answer: "Sont totalement dispensés des frais de financement les vétérans percevant une pension d'invalidité pour une blessure ou maladie liée au service (ou qui en percevraient une s'ils ne touchaient pas leur solde de retraite), les militaires en service actif décorés de la Purple Heart, ainsi que les conjoints survivants éligibles d'un militaire décédé en service ou des suites d'une invalidité liée au service."
-  - question: "Existe-t-il un plafond d'emprunt pour acheter sans apport avec un prêt VA ?"
-    answer: "Depuis l'entrée en vigueur du Blue Water Navy Vietnam Veterans Act de 2020, les emprunteurs disposant de leur droit complet (Full Entitlement, c'est-à-dire sans autre prêt VA actif en cours) ne sont plus soumis aux plafonds géographiques de comté de la FHFA pour emprunter sans apport. Le montant maximal dépend uniquement de leur capacité de remboursement validée par la banque."
-  - question: "Peut-on financer un immeuble locatif ou une résidence secondaire avec un prêt VA ?"
-    answer: "Non pour un investissement purement locatif ou une maison de vacances. Le prêt VA impose une obligation stricte d'occupation à titre de résidence principale (généralement dans les 60 jours suivant la signature). En revanche, il est tout à fait autorisé d'acquérir un petit immeuble résidentiel de 2 à 4 logements (duplex, triplex ou quadruplex) à condition d'occuper personnellement l'une des unités comme résidence principale."
+  - question: "Quel est le barème officiel de la VA Funding Fee en 2026 (38 U.S.C. 3729) ?"
+    answer: "Pour un achat avec moins de 5% d'apport, la VA Funding Fee est de 2,15% au premier usage et 3,30% aux usages ultérieurs. Un apport de 5% à 9,99% abaisse les frais à 1,50%, et 10% ou plus à 1,25%. Le refinancement IRRRL ne coûte que 0,50%, et les vétérans exonérés paient 0,00%."
+  - question: "Qui bénéficie de l'exonération totale (0%) de la VA Funding Fee en 2026 ?"
+    answer: "Les vétérans percevant une indemnité d'invalidité liée au service (10% ou plus), les titulaires de la Purple Heart en service actif et les conjoints survivants bénéficiaires du DIC sont totalement exonérés, économisant 9 675 USD au comptant (et 20 771 USD financés sur 30 ans) sur un prêt de 450 000 USD."
+  - question: "Combien un prêt VA économise-t-il par rapport aux prêts FHA et Conventionnel en 2026 ?"
+    answer: "Sur un bien de 450 000 USD (5,95% VA vs. 6,10% FHA vs. 6,35% Conventionnel), le prêt VA sans apport demande seulement 9 000 USD à la signature et 3 322 USD/mois sans PMI (208 348 USD sur 5 ans), contre 24 750 USD et 3 458 USD/mois en FHA (232 222 USD sur 5 ans) ou 31 500 USD et 3 491 USD/mois en Conventionnel 5%."
+  - question: "Existe-t-il un plafond de prêt VA en 2026 avec un droit complet ?"
+    answer: "Non. Avec un droit VA complet, aucun plafond fédéral ne s'applique : l'achat sans apport (0%) reste possible même au-delà de 1 000 000 USD sous réserve de revenus et de revenu résiduel suffisants."
+  - question: "Comment fonctionne le Droit Partiel sous le plafond FHFA 2026 de 832 750 USD ?"
+    answer: "Si vous conservez un premier prêt VA actif (ex. 300 000 USD), votre garantie restante vaut 25% de 832 750 USD (208 187,50 USD) moins 75 000 USD utilisés = 133 187,50 USD, couvrant jusqu'à 532 750 USD sans apport. Pour acheter 650 000 USD, l'apport minimal requis est 25% de l'excédent : 29 313 USD."
+  - question: "Qu'est-ce que le Revenu Résiduel VA qui permet de dépasser 41% de DTI ?"
+    answer: "Contrairement aux prêts classiques, le VA vérifie le reste à vivre mensuel après PITI, dettes, impôts estimés et entretien (0,14 USD/pied carré). Sur notre profil type, le DTI est de 41,9%, mais le revenu résiduel atteint 2 968 USD/mois pour un seuil VA de 889 USD/mois — plus du triple requis."
+  - question: "Faut-il intégrer la VA Funding Fee au prêt ou la régler comptant ?"
+    answer: "Intégrer 9 675 USD à 5,95% ajoute 57 USD/mois et 11 096 USD d'intérêts sur 30 ans, mais préserve votre épargne de précaution à l'achat. Le paiement comptant réduit le coût global sur longue durée."
+  - question: "Combien économisent 200 USD/mois de remboursement anticipé sur un prêt VA ?"
+    answer: "Sans aucune pénalité de remboursement anticipé, ajouter 200 USD/mois sur 459 675 USD à 5,95% raccourcit le prêt de 58 mois (4,8 ans) et économise 100 019 USD d'intérêts."
 ---
 
-Destiné aux militaires en service actif, aux anciens combattants des forces armées américaines et aux conjoints survivants éligibles (y compris les binationaux résidant ou s'installant aux États-Unis), le **prêt hypothécaire VA** (*VA Mortgage Loan*) constitue l'un des dispositifs d'accession à la propriété les plus avantageux du marché nord-américain. Garanti par le Département des Anciens Combattants (*U.S. Department of Veterans Affairs*), il repose sur trois piliers financiers majeurs : la possibilité d'emprunter **100 % du prix d'achat sans apport personnel**, l'**absence totale d'assurance hypothécaire mensuelle** (PMI ou MIP) et des taux d'intérêt moyens généralement inférieurs de 25 à 40 points de base à ceux des crédits conventionnels.
+## Comment fonctionne le Calculateur de Prêt VA 2026
 
-## Fonctionnement et barème officiel des frais de financement VA
+Garanti par le Département américain des Anciens Combattants, le **prêt hypothécaire VA** combine **`0%` d’apport**, **`0` assurance mensuelle PMI**, des taux inférieurs de `0,35%–0,50%` au marché conventionnel et **aucune pénalité de remboursement anticipé**.
 
-Bien que le prêt VA supprime toute prime d'assurance mensuelle, il comporte une cotisation unique appelée **frais de financement VA** (*VA Funding Fee*), reversée à l'administration fédérale pour assurer l'équilibre budgétaire du programme. L'emprunteur peut régler cette somme au comptant lors de la signature (*closing*) ou l'intégrer directement au capital emprunté.
+Ce **Calculateur de Prêt VA 2026** applique le barème légal **`38 U.S.C. § 3729`** (`2,15% / 3,30% / 1,50% / 1,25% / 0,50% IRRRL / 0% Exonéré`), compare **VA vs. FHA vs. Conventionnel**, calcule le **Droit Partiel 2026 (plafond FHFA `$832 750`)**, évalue le **Revenu Résiduel VA** et exporte l’échéancier en **CSV**.
 
-Le taux dépend de deux critères cumulatifs : le pourcentage de votre mise de fonds initiale (*down payment*) et le rang d'utilisation de votre droit (première acquisition ou achat ultérieur).
+### Formules : Prêt VA Financé, Mensualité P&I et Droit Partiel 2026
 
-| Catégorie d'Opération et Apport Personnel | Première Utilisation | Utilisations Suivantes |
-| :--- | :--- | :--- |
-| **Achat — Apport inférieur à 5 %** (inclut 0 % d'apport) | **$2,15\text{ \%}$** du prêt de base | **$3,30\text{ \%}$** du prêt de base |
-| **Achat — Apport de 5 % à moins de 10 %** | **$1,50\text{ \%}$** du prêt de base | **$1,50\text{ \%}$** du prêt de base |
-| **Achat — Apport de 10 % ou plus** | **$1,25\text{ \%}$** du prêt de base | **$1,25\text{ \%}$** du prêt de base |
-| **Refinancement avec retrait de trésorerie (*Cash-Out*)** | **$2,15\text{ \%}$** du capital | **$3,30\text{ \%}$** du capital |
-| **Refinancement simplifié de baisse de taux (*IRRRL*)** | **$0,50\text{ \%}$** du capital | **$0,50\text{ \%}$** du capital |
-| **Invalidité liée au service ($\ge 10\text{ \%}$) ou *Purple Heart*** | **$0,00\text{ \%}$ (Exonéré)** | **$0,00\text{ \%}$ (Exonéré)** |
+Pour un prix `H`, apport `D`, taux VA Funding Fee `f`, taux mensuel `r`, durée `N` mois, plafond de comté `C_{2026}` et prêt VA actif `B_{\text{prior}}` :
 
-## Équation mathématique de la mensualité hypothécaire VA (PITI)
+$$L_{\text{fin}} = (H - D)(1 + f), \qquad \text{PMT}_{\text{P\&I}} = L_{\text{fin}} \frac{r(1+r)^N}{(1+r)^N - 1}, \qquad D_{\min,\text{partiel}} = \max\!\left(0,\;0.25\bigl(H - (C_{2026} - B_{\text{prior}})\bigr)\right)$$
 
-Lorsque les frais de financement sont capitalisés dans l'emprunt, le calcul de l'échéance mensuelle procède en trois étapes.
+Comparez vos mensualités avec notre [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire), notre [Calculateur Prêt FHA](/fr/calculatrices/calculateur-pret-fha) et notre [Calculateur d’Abordabilité Immobilière](/fr/calculatrices/calculateur-abordabilite-maison).
 
-### 1. Détermination du capital total financé ($L_{\text{total}}$)
-On soustrait l'apport personnel ($A$) du prix d'achat ($V$) pour obtenir le prêt de base ($P_{\text{base}}$), auquel on ajoute les frais de financement selon le taux applicable ($\tau_{\text{VA}}$) :
+---
 
-$$P_{\text{base}} = V - A \quad \text{et} \quad L_{\text{total}} = P_{\text{base}} \times (1 + \tau_{\text{VA}})$$
+## Exemple Chiffré 2026 (`$450 000`, `0%` Apport, `5,95%` sur 30 Ans)
 
-### 2. Calcul de la mensualité de capital et d'intérêts ($M_{\text{CI}}$)
-Pour un prêt amortissable à taux fixe sur $n$ mois ($n = 360$ pour $30\text{ ans}$ ou $n = 180$ pour $15\text{ ans}$) avec un taux mensuel $i = \frac{r_{\text{annuel}}}{12}$, la mensualité constante s'établit selon la formule actuarielle :
+Avec notre profil **1er Usage `0%` Apport** (`$450 000`, taux VA `5,95%` sur `30` ans, VA Funding Fee `2,15%` = `$9 675` financée, taxe foncière `1,15%`, assurance `$1 800/an`) :
 
-$$M_{\text{CI}} = L_{\text{total}} \times \frac{i(1 + i)^n}{(1 + i)^n - 1}$$
+| Formule (`$450 000`) | Taux | Liquidités Clôture | Assur. MI/m | Mens. PITI | Coût 5 Ans | Int + MI + Frais (30 a.) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **VA Standard (`0%`, `2,15%` Fee)** | **`5,95%`** | **`$9 000`** | **`$0`** | **`$3 322`** | **`$208 348`** | **`$536 841`** |
+| **VA Exonéré (`0%`, `0%` Fee)** | **`5,95%`** | **`$9 000`** | **`$0`** | **`$3 265`** | **`$204 887`** | **`$516 070`** |
+| **FHA (`3,5%` + `0,55%` MIP)** | `6,10%` | `$24 750` | `$199` | `$3 458` | `$232 222` | `$601 332` |
+| **Conventionnel (`5%` + `0,70%` PMI)** | `6,35%` | `$31 500` | `$249` | `$3 491` | `$240 941` | `$563 288` |
 
-### 3. Agrégation de la charge mensuelle globale (PITI)
-Aux États-Unis, le prêteur prélève chaque mois sur un compte séquestre (*escrow*) le douzième des impôts fonciers locaux et de l'assurance habitation, auxquels s'ajoutent les éventuelles charges de copropriété (HOA) :
+Ajouter **`+$200/mois`** en remboursement anticipé raccourcit le prêt de **`58` mois (`4,8` ans)** et économise **`$100 019`** d’intérêts. Complétez votre simulation avec notre [Calculatrice Hypothécaire Jumbo](/fr/calculatrices/calculatrice-hypothecaire-jumbo), notre [Calculateur de Rachat de Crédit Immobilier](/fr/calculatrices/calculateur-de-rachat-de-credit-immobilier), notre [Calculateur HELOC](/fr/calculatrices/calculateur-heloc), notre [Calculateur d’Apport Initial](/fr/calculatrices/calculateur-apport-initial), notre [Calculateur de Ratio d’Endettement](/fr/calculatrices/calculateur-ratio-endettement) et notre [Calculateur Louer vs. Acheter](/fr/calculatrices/calculateur-louer-vs-acheter).
 
-$$M_{\text{globale}} = M_{\text{CI}} + \frac{T_{\text{foncière}}}{12} + \frac{A_{\text{habitation}}}{12} + C_{\text{HOA}}$$
+Suivez l’amortissement complet et votre patrimoine global grâce à notre [Calculateur de Remboursement Hypothécaire](/fr/calculatrices/calculateur-remboursement-hypothecaire), notre [Calculateur d’Amortissement Hypothécaire](/fr/calculatrices/calculateur-amortissement-hypothecaire), notre [Calculatrice d’Amortissement](/fr/calculatrices/calculatrice-amortissement), notre [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret), notre [Calculateur TAEG](/fr/calculatrices/calculateur-taeg), notre [Calculatrice de Taux d’Intérêt](/fr/calculatrices/calculatrice-taux-interet), notre [Calculateur de Loyer](/fr/calculatrices/calculateur-de-loyer), notre [Calculateur de Propriété Locative](/fr/calculatrices/calculateur-propriete-locative), notre [Calculatrice Immobilier](/fr/calculatrices/calculatrice-immobilier), notre [Calculateur de Budget](/fr/calculatrices/calculateur-budget), notre [Calculatrice d’Épargne](/fr/calculatrices/calculatrice-epargne), notre [Calculateur de Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net) et notre [Calculateur de ROI](/fr/calculatrices/calculateur-de-roi).
 
-## Étude de cas chiffrée : achat d'une résidence de 400 000 $ sur 30 ans
+---
 
-Analysons le dossier d'un emprunteur qui achète sa résidence principale au prix de **400 000 $** sans apport (**0 $**), lors d'une **première utilisation** de son certificat COE. Le prêt est souscrit sur **30 ans** ($360\text{ mois}$) au taux fixe de **6,00 %** par an, avec capitalisation des frais VA :
+## Foire Aux Questions
 
-1. **Prêt de base et frais VA** :
-   - Prêt de base ($P_{\text{base}}$) : $400\,000\text{ \$}$.
-   - Frais de financement VA ($\tau_{\text{VA}} = 2,15\text{ \%}$) : $400\,000 \times 0,0215 = 8\,600\text{ \$}$.
-   - Capital total financé ($L_{\text{total}}$) : $400\,000 + 8\,600 = \mathbf{408\,600\text{ \$}}$.
-2. **Mensualité de capital et d'intérêts ($M_{\text{CI}}$)** :
-   - Taux mensuel ($i$) : $0,06 / 12 = 0,005$, d'où $(1,005)^{360} \approx 6,022575$.
-   - $M_{\text{CI}} = 408\,600 \times \frac{0,005 \times 6,022575}{5,022575} = \mathbf{2\,449,76\text{ \$/mois}}$.
-3. **Ajout des taxes et assurances** :
-   - Avec une taxe foncière annuelle de $4\,800\text{ \$}$ ($400\text{ \$/mois}$) et une assurance habitation de $1\,500\text{ \$/an}$ ($125\text{ \$/mois}$), l'échéance totale atteint :
-   - $M_{\text{globale}} = 2\,449,76 + 400,00 + 125,00 = \mathbf{2\,974,76\text{ \$/mois}}$.
-4. **Impact d'une exonération pour invalidité liée au service** :
-   - Si le vétéran est exonéré des frais VA ($0\text{ \$}$), le capital emprunté reste à $400\,000\text{ \$}$ et la mensualité de crédit descend à **$2\,398,20\text{ \$}$**, soit une économie de **$51,56\text{ \$/mois}$** et **$18\,561,60\text{ \$}$** sur 30 ans.
+### Quel est le barème officiel de la VA Funding Fee en 2026 (38 U.S.C. 3729) ?
 
-## Arbitrage stratégique et points de vigilance pour l'emprunteur
+Pour un achat avec moins de `5%` d'apport, la VA Funding Fee est de **`2,15%`** au premier usage et **`3,30%`** aux usages ultérieurs. Un apport de `5%` à `9,99%` abaisse les frais à **`1,50%`**, et `10%` ou plus à **`1,25%`**. Le refinancement IRRRL ne coûte que **`0,50%`**, et les vétérans exonérés paient **`0,00%`**.
 
-- **L'effet de seuil d'un apport de 5 % lors d'un second achat** : Sans apport lors d'une deuxième utilisation du prêt VA, les frais de financement grimpent à $3,30\text{ \%}$ ($13\,200\text{ \$}$ sur un bien de $400\,000\text{ \$}$). En versant $5\text{ \%}$ d'apport ($20\,000\text{ \$}$), le taux de frais chute à $1,50\text{ \%}$ sur un prêt ramené à $380\,000\text{ \$}$ (soit $5\,700\text{ \$}$), générant une économie immédiate de **$7\,500\text{ \$}$** sur la commission fédérale.
-- **L'exigence de revenu résiduel (*VA Residual Income*)** : Au-delà du taux d'endettement brut (DTI de référence autour de $41\text{ \%}$), le règlement VA exige qu'il reste au foyer un solde net minimal en dollars chaque mois après paiement de toutes les dettes, impôts et charges de logement, selon un barème indexé sur la région et la taille de la famille.
-- **Plafonnement des frais et transférabilité du prêt (*Assumable Loan*)** : Les frais d'origination bancaire sont plafonnés à $1\text{ \%}$ du prêt, et le vendeur peut accorder jusqu'à $4\text{ \%}$ de concessions pour solder des frais ou dettes de l'acheteur. De plus, un prêt VA est transférable : en cas de revente future dans un marché où les taux ont monté, un acheteur solvable peut reprendre votre crédit à votre taux initial.
+### Qui bénéficie de l'exonération totale (0%) de la VA Funding Fee en 2026 ?
+
+Les vétérans percevant une indemnité d'invalidité liée au service (`10%` ou plus), les titulaires de la Purple Heart en service actif et les conjoints survivants bénéficiaires du DIC sont totalement exonérés, économisant `$9 675` au comptant (et `$20 771` financés sur `30` ans) sur un prêt de `$450 000`.
+
+### Combien un prêt VA économise-t-il par rapport aux prêts FHA et Conventionnel en 2026 ?
+
+Sur un bien de `$450 000` (`5,95%` VA vs. `6,10%` FHA vs. `6,35%` Conventionnel), le prêt VA sans apport demande seulement `$9 000` à la signature et **`$3 322/mois`** sans PMI (`$208 348` sur `5` ans), contre `$24 750` et `$3 458/mois` en FHA (`$232 222` sur `5` ans) ou `$31 500` et `$3 491/mois` en Conventionnel `5%`.
+
+### Existe-t-il un plafond de prêt VA en 2026 avec un droit complet ?
+
+Non. Avec un droit VA complet, aucun plafond fédéral ne s'applique : l'achat sans apport (`0%`) reste possible même au-delà de `$1 000 000` sous réserve de revenus et de revenu résiduel suffisants.
+
+### Comment fonctionne le Droit Partiel sous le plafond FHFA 2026 de 832 750 USD ?
+
+Si vous conservez un premier prêt VA actif (ex. `$300 000`), votre garantie restante vaut `25%` de `$832 750` (`$208 187,50`) moins `$75 000` utilisés = `$133 187,50`, couvrant jusqu'à **`$532 750`** sans apport. Pour acheter `$650 000`, l'apport minimal requis est `25%` de l'excédent : **`$29 313`**.
+
+### Qu'est-ce que le Revenu Résiduel VA qui permet de dépasser 41% de DTI ?
+
+Contrairement aux prêts classiques, le VA vérifie le reste à vivre mensuel après PITI, dettes, impôts estimés et entretien (`$0,14`/pied carré). Sur notre profil type, le DTI est de `41,9%`, mais le revenu résiduel atteint **`$2 968/mois`** pour un seuil VA de `$889/mois` — plus du triple requis.
+
+### Faut-il intégrer la VA Funding Fee au prêt ou la régler comptant ?
+
+Intégrer `$9 675` à `5,95%` ajoute `$57/mois` et `$11 096` d'intérêts sur `30` ans, mais préserve votre épargne de précaution à l'achat. Le paiement comptant réduit le coût global sur longue durée.
+
+### Combien économisent 200 USD/mois de remboursement anticipé sur un prêt VA ?
+
+Sans aucune pénalité de remboursement anticipé, ajouter `$200/mois` sur `$459 675` à `5,95%` raccourcit le prêt de **`58` mois (`4,8` ans)** et économise **`$100 019`** d'intérêts.

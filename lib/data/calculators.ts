@@ -4229,15 +4229,52 @@ An amortization schedule is a complete table of periodic loan payments. It provi
     },
     title: "VA Mortgage Calculator",
     category: "Financial",
-    description: "Calculate your monthly VA mortgage payments, VA funding fees, property taxes, insurance, and see the full amortization schedule.",
+    description: "Calculate 2026 VA home loan payments with 0% down and $0 PMI, official 2.15%/3.30%/0% VA Funding Fee schedule, FHFA $832,750 partial entitlement, residual income, and VA vs. FHA/Conventional comparison.",
     meta: {
-      title: "VA Mortgage Calculator | Estimate Payments & Funding Fee",
-      description: "Free online VA Mortgage Calculator. Estimate your monthly VA loan payments, including principal, interest, taxes, home insurance, and the VA funding fee.",
-      keywords: "va mortgage calculator, va loan calculator, va funding fee, veterans home loan, military mortgage, amortization schedule",
-      lastUpdated: "2026-05-26"
+      title: "VA Mortgage Calculator 2026: Funding Fee & 0% Down",
+      description: "Calculate 2026 VA loan payments with 0% down & 0 PMI, 2.15%/3.30%/0% Funding Fee, FHFA 832,750 partial entitlement, residual income, VA vs. FHA/Conv & CSV.",
+      keywords: "va mortgage calculator 2026, va loan calculator, va funding fee 2026, zero down va mortgage, va residual income, va vs fha loan",
+      lastUpdated: "2026-12-25"
     },
-    fields: [],
-    logicModule: "math"
+    translations: {
+      es: {
+        title: "Calculadora de Hipotecas VA (Veteranos)",
+        description: "Calcula cuotas hipotecarias VA 2026 con 0% de entrada y sin PMI, tabla oficial de VA Funding Fee (2,15%/3,30%/0% exento), derecho parcial 2026, ingreso residual y comparativa frente a FHA y Convencional.",
+        meta: {
+          title: "Calculadora Hipoteca VA 2026: 0% Entrada y Sin PMI",
+          description: "Calcula tu hipoteca VA 2026 sin entrada ni PMI: tarifa VA (2,15%/3,30%/0% exento), derecho parcial 2026, ingreso residual, comparativa VA vs. FHA/Conv y CSV.",
+          keywords: "calculadora hipoteca va 2026, prestamo va veteranos, va funding fee, hipoteca sin entrada sin pmi, va vs fha"
+        }
+      },
+      fr: {
+        title: "Calculateur de Prêt Hypothécaire VA",
+        description: "Estimez votre prêt hypothécaire VA 2026 (0% d’apport, sans PMI) avec barème officiel VA Funding Fee (2,15%/3,30%/0%), droit partiel 2026, revenu résiduel et comparatif FHA/Conventionnel.",
+        meta: {
+          title: "Calculateur Prêt VA 2026 : 0% Apport & Frais VA",
+          description: "Simulez un prêt hypothécaire VA 2026 (0% apport, sans PMI) : barème VA Funding Fee (2,15%/3,30%/0%), droit partiel, revenu résiduel, comparatif FHA/Conv & CSV.",
+          keywords: "calculateur pret va 2026, pret hypothecaire va, va funding fee, credit sans apport sans pmi, va vs fha"
+        }
+      },
+      de: {
+        title: "VA-Hypothekenrechner (US-Veteranen-Darlehen)",
+        description: "Berechnen Sie 2026 US-VA-Hypotheken mit 0% Anzahlung und ohne PMI, offizieller VA Funding Fee (2,15%/3,30%/0%), Teilanspruch 2026, Resteinkommen und VA-vs.-FHA/Konventionell-Vergleich.",
+        meta: {
+          title: "VA-Hypothekenrechner 2026: 0% EK & Funding Fee",
+          description: "Berechnen Sie 2026 US-VA-Hypotheken mit 0% Anzahlung & ohne PMI: VA Funding Fee (2,15%/3,30%/0%), Teilanspruch 2026, Resteinkommen, VA vs. FHA/Conv & CSV.",
+          keywords: "va hypothekenrechner 2026, va darlehen usa, va funding fee, hypothek ohne anzahlung ohne pmi, va vs fha"
+        }
+      }
+    },
+    fields: [
+      { id: "homePrice", label: "Home Purchase Price", type: "number", defaultValue: 450000 },
+      { id: "downPaymentPct", label: "Down Payment (%)", type: "number", defaultValue: 0 },
+      { id: "interestRatePct", label: "VA Interest Rate (%)", type: "number", defaultValue: 5.95 },
+      { id: "loanTermYears", label: "Loan Term (Years)", type: "number", defaultValue: 30 },
+      { id: "propertyTaxRatePct", label: "Annual Property Tax (%)", type: "number", defaultValue: 1.15 },
+      { id: "annualHomeInsurance", label: "Annual Homeowners Insurance", type: "number", defaultValue: 1800 },
+      { id: "extraMonthlyPrincipal", label: "Extra Monthly Principal", type: "number", defaultValue: 0 }
+    ],
+    logicModule: "financial"
   },
   {
     slug: "rent-vs-buy-calculator",
