@@ -1,94 +1,100 @@
 ---
-title: "Calculadora de HELOC"
-metaTitle: "Calculadora de HELOC: Línea de Crédito Hipotecaria y Cuotas"
-description: "Calcule el crédito disponible (CLTV) y los pagos mensuales de su línea de crédito con garantía hipotecaria durante la fase de disposición y amortización."
-metaDescription: "Simule su línea de crédito hipotecaria (HELOC): calcule el capital máximo disponible según el CLTV y compare las cuotas de disposición y reembolso."
-metaKeywords: "calculadora de heloc, linea de credito con garantia hipotecaria, cltv hipoteca, periodo de disposicion y reembolso, extraer capital de vivienda, home equity line of credit español"
+title: "Calculadora HELOC y Ampliación Hipotecaria — Guía 2026"
+metaTitle: "Calculadora HELOC 2026: Equidad, Cuotas y Estrés"
+description: "Calcula tu línea HELOC o ampliación hipotecaria 2026: límite 80% LTV, salto de cuota (+99%), tipo mixto vs. rehipoteca, estrés de tipos, cuadro anual y CSV."
+metaDescription: "Calcula tu línea HELOC o ampliación hipotecaria 2026: límite 80% LTV, salto de cuota (+99%), tipo mixto vs. rehipoteca, estrés de tipos, cuadro anual y CSV."
+metaKeywords: "calculadora heloc 2026, linea credito hipotecaria, ampliacion hipoteca, salto cuota heloc, rehipoteca vs heloc"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "¿Por qué sube bruscamente la cuota mensual cuando termina el periodo de disposición de un HELOC?"
-    answer: "Durante el periodo inicial de disposición (normalmente de 5 a 10 años), la mayoría de los contratos HELOC exigen pagar únicamente los intereses mensuales sobre el saldo utilizado, sin reducir el principal. Al cerrarse esa ventana y comenzar el periodo de reembolso (10 a 20 años), la deuda acumulada pasa a amortizarse mediante cuotas completas de capital más intereses, generando un incremento inmediato del 35 % al 60 % en el recibo mensual."
-  - question: "¿Cómo calcula el banco cuánto dinero puedo extraer de mi vivienda mediante un HELOC?"
-    answer: "Las entidades aplican el límite de Relación Préstamo-Valor Combinada (CLTV, por sus siglas en inglés), que suele situarse entre el 80 % y el 85 % del valor de tasación actual del inmueble. A ese importe máximo permitido se le resta el saldo pendiente de su primera hipoteca; la diferencia resultante es el cupo máximo de su línea de crédito."
-  - question: "¿Pago intereses sobre el límite total aprobado en el HELOC o solo sobre lo que gasto?"
-    answer: "Únicamente devenga intereses el capital que haya transferido o utilizado efectivamente (saldo dispuesto), no el límite total concedido. Si tiene una línea aprobada de $100.000 pero solo retira $25.000 para reformar la cocina, su cuota mensual se calculará exclusivamente sobre esos $25.000, aunque algunos bancos cobran una pequeña comisión anual de mantenimiento."
-  - question: "¿Puedo amortizar capital voluntariamente durante la fase de disposición para reducir la deuda?"
-    answer: "Sí, y es la estrategia financiera más recomendable. Como se trata de una línea rotativa (revolving), cualquier abono a capital realizado durante el periodo de disposición reduce inmediatamente el saldo sobre el que se calculan los intereses del mes siguiente y vuelve a liberar ese crédito por si necesita reutilizarlo antes de que finalice la etapa de retiro."
-  - question: "¿Son deducibles de impuestos los intereses pagados en una línea HELOC?"
-    answer: "En jurisdicciones como Estados Unidos (bajo reglas del IRS), los intereses de un HELOC solo son deducibles si los fondos se destinan de forma demostrable a comprar, construir o mejorar sustancialmente la vivienda que sirve de garantía. Si utiliza la línea para consolidar tarjetas de crédito o gastos personales, los intereses pierden el beneficio de deducción fiscal hipotecaria."
+  - question: "¿Cuánto capital máximo puedo liberar bajo el límite del 80% LTV en España 2026?"
+    answer: "La equidad financiable equivale a (Valor de Tasación x 80%) menos tu hipoteca pendiente. Sobre una vivienda de 400.000 € con 180.000 € de hipoteca restante, tu margen máximo es 140.000 €. Disponer de 60.000 € sitúa el LTV combinado en el 60,0% y deja 80.000 € libres."
+  - question: "¿Qué es el salto de cuota entre la fase de carencia/disposición y la amortización?"
+    answer: "Durante los 5 años de disposición (solo intereses) sobre 60.000 € al 4,65%, pagas 233 €/mes pero el capital no baja. Al comenzar los 15 años de amortización, la cuota salta un +99,4% (+231 €/mes) hasta 464 €/mes — casi el doble."
+  - question: "¿Conviene más mantener mi primera hipoteca barata + HELOC/segunda carga o rehipotecar todo?"
+    answer: "Si conservas una primera hipoteca al 2,25% sobre 180.000 €, rehipotecar los 240.000 € completos al 3,25% (con 1,5% gastos) cuesta 90.305 € en intereses y gastos. Mantener la 1ª hipoteca + HELOC al 4,65% logra un tipo mixto del 2,85% y ahorra 9.212 €; con un préstamo fijo secundario al 4,20% (tipo mixto 2,74%), el ahorro sube a 25.639 €."
+  - question: "¿Cómo impacta una subida de +2% o +4% en los tipos variables sobre un HELOC?"
+    answer: "Una subida de +2,0% (del 4,65% al 6,65%) eleva la cuota de disposición de 233 € a 333 €/mes y la de amortización a 528 €/mes (intereses totales: 54.922 €). Un escenario extremo de +4,0% (8,65%) lleva la amortización a 596 €/mes y 73.254 € en intereses."
+  - question: "¿Cuánto ahorra amortizar capital voluntario durante la fase de disposición?"
+    answer: "Aportar amortización voluntaria mensual durante los años de carencia reduce directamente el saldo que entra en la fase de amortización, suavizando el salto de cuota y recortando miles de euros en intereses."
+  - question: "¿Qué alternativas equivalentes al HELOC existen en España en 2026?"
+    answer: "En España, en lugar de líneas HELOC puras al estilo estadounidense, los bancos ofrecen ampliación de hipoteca (novación), segunda hipoteca o préstamo reforma con garantía hipotecaria, sujetos habitualmente al techo del 80% de tasación."
+  - question: "¿Cómo se calcula el tipo de interés mixto ponderado?"
+    answer: "Se pondera cada deuda por su saldo: (180.000 € x 2,25% + 60.000 € x 4,65%) / 240.000 € = 2,85%. Así compruebas al instante si resulta más barato que refinanciar toda la hipoteca a los tipos actuales."
+  - question: "¿Puedo exportar el cuadro anual de disposición y amortización a Excel?"
+    answer: "Sí. El botón Exportar CSV descarga año a año la fase (disposición o amortización), cuota mensual, intereses anuales, capital amortizado y saldo final en formato RFC-4180."
 ---
 
-Una **Línea de Crédito con Garantía Hipotecaria** —conocida internacionalmente por sus siglas **HELOC** (*Home Equity Line of Credit*) y comercializada en España y Latinoamérica como hipoteca abierta o crédito hipotecario rotativo— permite a los propietarios transformar el patrimonio neto acumulado en su inmueble en una línea flexible de liquidez sin vender la propiedad ni cancelar su primera hipoteca.
+## Cómo funciona la Calculadora HELOC 2026
 
-A diferencia de un préstamo tradicional donde se recibe todo el dinero el primer día, un HELOC opera como una cuenta de crédito rotativa respaldada por la vivienda. Su rasgo crítico es su **estructura en dos etapas**: una fase inicial de disposición (*draw period*) con pagos mínimos de solo intereses, seguida de una fase de reembolso (*repayment period*) en la que se amortiza el capital acumulado.
+Una **línea de crédito con garantía hipotecaria (HELOC)** —o su equivalente europeo en forma de **ampliación de hipoteca / crédito con garantía inmobiliaria**— permite obtener liquidez respaldada por la equidad de tu vivienda en dos fases: **disposición (solo intereses)** y **amortización (capital + intereses)**.
 
-## Cómo Funciona el Límite de Crédito Hipotecario (CLTV) y el Cálculo de las Dos Fases
+Esta **Calculadora HELOC 2026** calcula tu **techo financiable `CLTV`** (`80%` en España y Alemania, `75%` en Francia, `85%` en EE. UU.), cuantifica el **salto de cuota al iniciar la amortización**, simula **amortización voluntaria en carencia**, compara el **tipo mixto frente a rehipotecar todo**, aplica **estrés de tipos (`−1%` a `+4%`)** y exporta el **cuadro anual CSV**.
 
-Para proyectar con exactitud los pagos de un HELOC, debemos modelar tres ecuaciones encadenadas: la capacidad máxima de endeudamiento sobre el valor del inmueble y las cuotas de cada una de las dos etapas contractuales.
+### Fórmula de Equidad Financiable, Tipo Mixto y Cuota de Amortización
 
-### 1. Cálculo del Cupo Máximo Disponible mediante el CLTV
-Los bancos fijan un techo de **Relación Préstamo-Valor Combinada (CLTV, *Combined Loan-to-Value*)**, que suele oscilar entre el $75\%$ y el $85\%$ de la tasación oficial vigente ($V_{\text{tasación}}$). Restando el saldo pendiente de la hipoteca principal ($S_{\text{hipoteca}}$), se obtiene el límite máximo de la línea ($L_{\text{máx}}$):
+Para valor de vivienda `V`, hipoteca pendiente `M_1`, límite CLTV `L_{\max}`, saldo tras disposición `B_d`, tipo mensual `r` y meses de amortización `N_r`:
 
-$$L_{\text{máx}} = \left(V_{\text{tasación}} \times \text{CLTV}_{\text{máx}}\right) - S_{\text{hipoteca}}$$
+$$E_{\max} = \max(0,\, V L_{\max} - M_1), \qquad \text{Tipo}_{\text{mixto}} = \frac{M_1 r_1 + D r_2}{M_1 + D}, \qquad \text{Cuota}_{\text{amort}} = B_d \frac{r(1+r)^{N_r}}{(1+r)^{N_r} - 1}$$
 
-### 2. Fase 1: Cuota en el Periodo de Disposición (Solo Intereses)
-Durante los primeros $5$ a $10\text{ años}$, el titular retira fondos según sus necesidades hasta el límite aprobado. En la modalidad estándar *Interest-Only*, el pago mensual mínimo ($C_{\text{disposición}}$) cubre únicamente los intereses sobre el **saldo dispuesto real ($B$)** al tipo nominal anual vigente ($\text{TIN}$):
+Contrasta tu escenario con nuestra [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas), [Calculadora de Refinanciamiento Hipotecario](/es/calculadoras/calculadora-de-refinanciamiento-hipotecario) y [Calculadora de Asequibilidad de Vivienda](/es/calculadoras/calculadora-asequibilidad-vivienda).
 
-$$r = \frac{\text{TIN}}{12}$$
+---
 
-$$C_{\text{disposición}} = B \times r$$
+## Caso Práctico España 2026 (`400.000 €` Vivienda, `180.000 €` Hipoteca, `60.000 €` al `4,65%`)
 
-Como esta cuota mínima no amortiza principal, la deuda $B$ permanece intacta salvo que el prestatario realice abonos voluntarios a capital.
+Con nuestro **perfil base España 2026** (`400.000 €` de tasación, `180.000 €` pendientes al `2,25%` a `20` años, límite `80%` CLTV, disposición de `60.000 €` al `4,65%` con `5` años de disposición y `15` de amortización):
 
-### 3. Fase 2: Cuota en el Periodo de Reembolso (Capital + Intereses)
-Al concluir la ventana de disposición, la línea se cierra para nuevos retiros y el saldo vivo acumulado ($B$) pasa a amortizarse a lo largo de $n_{\text{reembolso}}$ meses (habitualmente entre $120$ y $240\text{ meses}$):
+| Estrategia (`240.000 €` Deuda Total) | Tipo Mixto | Cuota Combinada | Gastos | Intereses + Gastos | Ahorro vs. Rehip. |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **1ª Hipot. (`2,25%`) + HELOC (`4,65%`)** | **`2,85%`** | `1.165 € → 1.396 €` | `0 €` | `81.093 €` | **`+9.212 €`** |
+| **1ª Hipot. (`2,25%`) + Préstamo Fijo (`4,20%`)** | **`2,74%`** | **`1.382 €`** (fija) | `0 €` | **`64.666 €`** | **`+25.639 €`** |
+| **Rehipoteca Total (`3,25%`, `20` años)** | `3,25%` | `1.361 €` | `3.600 €` | `90.305 €` | Referencia |
 
-$$C_{\text{reembolso}} = B \times \frac{r(1 + r)^{n_{\text{reembolso}}}}{(1 + r)^{n_{\text{reembolso}}} - 1}$$
+### Salto de Cuota y Test de Estrés de Tipos (`3,65%` a `8,65%`)
 
-## Ejemplo Numérico Completo: Extracción de Liquidez sobre Vivienda de $400.000
+| Tipo Variable HELOC | Variación | Cuota Disposición (`5` a.) | Cuota Amortización (`15` a.) | Intereses HELOC |
+| :---: | :---: | :---: | :---: | :---: |
+| **`3,65%`** | `−1,0%` | `183 €/mes` | `433 €/mes` | `28.955 €` |
+| **`4,65%` (Base)** | `0,0%` | **`233 €/mes`** | **`464 €/mes`** (`+99,4%`) | **`37.400 €`** |
+| **`6,65%`** | `+2,0%` | `333 €/mes` | `528 €/mes` | `54.922 €` |
+| **`8,65%`** | `+4,0%` | **`433 €/mes`** | **`596 €/mes`** | **`73.254 €`** |
 
-Supongamos que un propietario financia la remodelación integral de su vivienda utilizando su patrimonio inmobiliario bajo estos parámetros:
-* **Valor de tasación actual ($V_{\text{tasación}}$):** $\$400.000\text{ USD}$ (o $400.000\text{ €}$).
-* **Límite CLTV del banco:** $80\%$.
-* **Saldo pendiente de la primera hipoteca ($S_{\text{hipoteca}}$):** $\$220.000$.
-* **Saldo dispuesto en el HELOC ($B$):** $\$75.000$.
-* **Tipo de Interés Nominal variable ($\text{TIN}$):** $8{,}40\%$ anual ($r = \frac{0{,}084}{12} = 0{,}007$ mensual).
-* **Plazos:** $10\text{ años}$ de disposición seguidos de $15\text{ años}$ ($180\text{ meses}$) de reembolso.
+Evalúa tu tasa de esfuerzo, amortización anticipada y otras hipotecas con nuestra [Calculadora de Ratio Deuda-Ingreso](/es/calculadoras/calculadora-ratio-deuda-ingreso), [Calculadora de Pago de Hipoteca](/es/calculadoras/calculadora-pago-hipoteca), [Calculadora de Amortización de Hipoteca](/es/calculadoras/calculadora-amortizacion-hipoteca), [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion), [Calculadora de Hipotecas Jumbo](/es/calculadoras/calculadora-de-hipotecas-jumbo), [Calculadora Préstamo FHA](/es/calculadoras/calculadora-prestamo-fha), [Calculadora de Hipotecas VA](/es/calculadoras/calculadora-de-hipotecas-va), [Calculadora de Pago Inicial](/es/calculadoras/calculadora-pago-inicial), [Calculadora Alquilar vs. Comprar](/es/calculadoras/calculadora-alquilar-vs-comprar), [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos), [Calculadora TAE](/es/calculadoras/calculadora-tae) y [Calculadora de Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes).
 
-### Paso 1: Límite de crédito aprobable
-Aplicando el techo del $80\%$ de CLTV:
+Comprueba la rentabilidad de tu reforma o inversión con nuestra [Calculadora de ROI](/es/calculadoras/calculadora-de-roi), [Calculadora de CAGR](/es/calculadoras/calculadora-de-cagr), [Calculadora de Propiedad en Alquiler](/es/calculadoras/calculadora-propiedad-alquiler), [Calculadora de Bienes Raíces](/es/calculadoras/calculadora-bienes-raices), [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto), [Calculadora de Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto) y [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros).
 
-$$L_{\text{máx}} = (\$400.000 \times 0{,}80) - \$220.000 = \$320.000 - \$220.000 = \$100.000$$
+---
 
-Al utilizar $\$75.000$, el titular mantiene una reserva disponible de $\$25.000$.
+## Preguntas Frecuentes
 
-### Paso 2: Cuota en los primeros 10 años (Fase de Disposición)
-Sobre los $\$75.000$ dispuestos al $0{,}70\%$ mensual:
+### ¿Cuánto capital máximo puedo liberar bajo el límite del 80% LTV en España 2026?
 
-$$C_{\text{disposición}} = \$75.000 \times 0{,}007 = \$525{,}00\text{ al mes}$$
+La equidad financiable equivale a `(Valor de Tasación × 80%)` menos tu hipoteca pendiente. Sobre una vivienda de `400.000 €` con `180.000 €` de hipoteca restante, tu margen máximo es **`140.000 €`**. Disponer de `60.000 €` sitúa el LTV combinado en el `60,0%` y deja `80.000 €` libres.
 
-Si abona solo esta cuota mínima durante los $120\text{ meses}$, habrá pagado $\$63.000$ en intereses y seguirá debiendo los mismos $\$75.000$ al iniciar el año 11.
+### ¿Qué es el salto de cuota entre la fase de carencia/disposición y la amortización?
 
-### Paso 3: Cuota en los 15 años siguientes (Fase de Reembolso)
-En el mes 121, el saldo de $\$75.000$ se amortiza en $n = 180\text{ meses}$. Con $(1 + 0{,}007)^{180} \approx 3{,}509955$:
+Durante los `5` años de disposición (solo intereses) sobre `60.000 €` al `4,65%`, pagas `233 €/mes` pero el capital no baja. Al comenzar los `15` años de amortización, la cuota salta un **`+99,4%` (`+231 €/mes`)** hasta **`464 €/mes`** — casi el doble.
 
-$$C_{\text{reembolso}} = \$75.000 \times \frac{0{,}007 \times 3{,}509955}{3{,}509955 - 1} = \$75.000 \times 0{,}0097889 = \$734{,}17\text{ al mes}$$
+### ¿Conviene más mantener mi primera hipoteca barata + HELOC/segunda carga o rehipotecar todo?
 
-Se produce un **salto de cuota inmediato de $+\$209{,}17\text{ al mes}$ ($+39{,}8\%$)** sin que los tipos de mercado hayan subido. En esta segunda fase desembolsará $\$132.150{,}15$ ($\$75.000$ de principal más $\$57.150{,}15$ de intereses).
+Si conservas una primera hipoteca al `2,25%` sobre `180.000 €`, rehipotecar los `240.000 €` completos al `3,25%` (con `1,5%` gastos) cuesta `90.305 €` en intereses y gastos. Mantener la 1ª hipoteca + HELOC al `4,65%` logra un **tipo mixto del `2,85%`** y ahorra **`9.212 €`**; con un préstamo fijo secundario al `4,20%` (tipo mixto `2,74%`), el ahorro sube a **`25.639 €`**.
 
-## HELOC frente a Préstamo sobre Capital (Home Equity Loan) y Refinanciación
+### ¿Cómo impacta una subida de +2% o +4% en los tipos variables sobre un HELOC?
 
-Compare la línea rotativa frente a las otras dos alternativas para obtener liquidez hipotecaria:
+Una subida de `+2,0%` (del `4,65%` al `6,65%`) eleva la cuota de disposición de `233 €` a `333 €/mes` y la de amortización a `528 €/mes` (intereses totales: `54.922 €`). Un escenario extremo de `+4,0%` (`8,65%`) lleva la amortización a **`596 €/mes`** y `73.254 €` en intereses.
 
-| Característica | Línea HELOC (Crédito Rotativo) | Home Equity Loan (2.ª Hipoteca Fija) | Cash-Out Refinance (Ampliación 1.ª Hipoteca) |
-| :--- | :--- | :--- | :--- |
-| **Entrega de Fondos** | Retiros flexibles según necesidad | Suma global única (100 % al inicio) | Suma global al renovar la hipoteca |
-| **Tipo de Interés** | Variable (Prime Rate o Euríbor) | Fijo durante toda la vida del préstamo | Fijo o variable (reemplaza al anterior) |
-| **Estructura de Cuota** | Dos fases: solo intereses y amortización | Cuota fija constante desde el mes 1 | Cuota única unificada desde el mes 1 |
-| **Primera Hipoteca** | Mantiene intacta su hipoteca actual | Mantiene intacta su hipoteca actual | Cancela y sustituye su hipoteca actual |
-| **Uso Óptimo** | Reformas por fases o liquidez flexible | Gasto único con aversión a tipo variable | Cuando los tipos actuales son más bajos |
+### ¿Cuánto ahorra amortizar capital voluntario durante la fase de disposición?
 
-## Riesgos Financieros del HELOC y Cómo Evitar el Choque de Cuota
+Aportar amortización voluntaria mensual durante los años de carencia reduce directamente el saldo que entra en la fase de amortización, suavizando el salto de cuota y recortando miles de euros en intereses.
 
-* **Sensibilidad a subidas de tipos:** Como los HELOC están indexados al *Prime Rate* o Euríbor más un margen, una subida de $200\text{ puntos básicos}$ ($+2\%$) elevaría la cuota de intereses sobre $\$75.000$ de $\$525$ a $\$650$ mensuales de inmediato. Revise siempre el techo máximo contractual (*lifetime cap*).
-* **Congelación por caída del precio de la vivienda:** Si el valor inmobiliario de su zona desciende, el banco puede reducir o bloquear el crédito no dispuesto al superarse el límite de CLTV.
-* **Conversión a tramos de tipo fijo:** Muchos contratos permiten bloquear (*lock-in*) el saldo utilizado convirtiéndolo en un subpréstamo a tipo fijo con amortización constante desde el primer año, neutralizando el riesgo de tipos y evitando el salto de cuota al décimo año.
+### ¿Qué alternativas equivalentes al HELOC existen en España en 2026?
+
+En España, en lugar de líneas HELOC puras al estilo estadounidense, los bancos ofrecen ampliación de hipoteca (novación), segunda hipoteca o préstamo reforma con garantía hipotecaria, sujetos habitualmente al techo del `80%` de tasación.
+
+### ¿Cómo se calcula el tipo de interés mixto ponderado?
+
+Se pondera cada deuda por su saldo: `(180.000 € × 2,25% + 60.000 € × 4,65%) / 240.000 € = 2,85%`. Así compruebas al instante si resulta más barato que refinanciar toda la hipoteca a los tipos actuales.
+
+### ¿Puedo exportar el cuadro anual de disposición y amortización a Excel?
+
+Sí. El botón Exportar CSV descarga año a año la fase (disposición o amortización), cuota mensual, intereses anuales, capital amortizado y saldo final en formato RFC-4180.

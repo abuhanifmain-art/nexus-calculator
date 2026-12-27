@@ -2931,33 +2931,52 @@ Use Mode 2 to verify your business meets the 1.25x lender DSCR threshold and Mod
     },
     title: "HELOC Calculator",
     category: "Financial",
-    description: "Calculate your Home Equity Line of Credit (HELOC) payments during the draw and repayment periods.",
+    description: "Calculate 2026 Home Equity Line of Credit (HELOC) draw and repayment payments, CLTV borrowing limit, Prime-rate payment shock, extra draw principal savings, and blended rate vs. cash-out refinance.",
     meta: {
-      title: "HELOC Calculator | Home Equity Line of Credit Payments",
-      description: "Free HELOC calculator. Estimate your monthly payments during both the draw period (interest-only) and the repayment period (principal and interest) for a Home Equity Line of Credit.",
-      keywords: "heloc calculator, home equity line of credit, draw period, repayment period, interest only payments, home equity loans",
-      lastUpdated: "2025-03-01"
+      title: "HELOC Calculator 2026: CLTV, Draw & Payment Shock",
+      description: "Calculate 2026 HELOC draw & repayment payments, 85% CLTV equity limit, extra draw prepayment savings, Prime rate stress, blended rate vs. cash-out refi & CSV.",
+      keywords: "heloc calculator 2026, home equity line of credit calculator, heloc payment shock, cltv limit calculator, heloc vs cash out refinance",
+      lastUpdated: "2026-12-25"
     },
-    fields: [],
-    logicModule: "financial",
-    seoContent: `
-## Understanding HELOC (Home Equity Line of Credit)
-
-A Home Equity Line of Credit (HELOC) allows you to borrow against the equity in your home. It functions like a credit card: you have a maximum credit limit and can draw funds as needed. 
-
-### The Two Phases of a HELOC
-
-1. **The Draw Period:** During this phase (typically 5 to 10 years), you can access your available credit. Monthly payments are usually **interest-only**, based on the amount you have drawn, not the total credit limit. You can choose to pay towards the principal, but it is not required.
-2. **The Repayment Period:** Once the draw period ends, you can no longer borrow money. The repayment period begins (often 10 to 20 years), and your monthly payments will now include both principal and interest designed to pay off the remaining balance by the end of the term. Payments during this phase are usually significantly higher.
-
-### Using the HELOC Calculator
-
-Our HELOC calculator helps you estimate both phases of your line of credit. 
-- Input your **Total Drawn Amount** to see the estimated interest payments during the draw period.
-- See the amortized **Repayment Period Payments** to prepare for the jump in monthly costs once the draw period ends.
-
-Understanding both phases is critical to ensure you can afford the loan over its entire lifespan. Always factor in potential interest rate changes, as HELOCs typically have variable rates.
-    `
+    translations: {
+      es: {
+        title: "Calculadora HELOC y Línea de Equidad Hipotecaria",
+        description: "Calcula cuotas de disposición y amortización HELOC 2026, límite 80% LTV, salto de cuota, amortización extra, tipo mixto frente a rehipoteca y test de estrés de tipos.",
+        meta: {
+          title: "Calculadora HELOC 2026: Equidad, Cuotas y Estrés",
+          description: "Calcula tu línea HELOC o ampliación hipotecaria 2026: límite 80% LTV, salto de cuota (+99%), tipo mixto vs. rehipoteca, estrés de tipos, cuadro anual y CSV.",
+          keywords: "calculadora heloc 2026, linea credito hipotecaria, ampliacion hipoteca, salto cuota heloc, rehipoteca vs heloc"
+        }
+      },
+      fr: {
+        title: "Calculateur HELOC & Crédit Hypothécaire de Trésorerie",
+        description: "Estimez vos mensualités HELOC 2026 en phase de tirage et d’amortissement, quotité hypothécaire max 75%, choc de mensualité, taux mixte vs. rachat et stress-test de taux.",
+        meta: {
+          title: "Calculateur HELOC 2026 : Crédit Hypothécaire & Taux",
+          description: "Simulez un crédit hypothécaire / HELOC 2026 : quotité max 75%, choc de mensualité tirage/amortissement, taux mixte vs. rachat, stress taux variables et CSV.",
+          keywords: "calculateur heloc 2026, credit hypothecaire tresorerie, marge credit hypothecaire, choc mensualite tirage, taux mixte rachat credit"
+        }
+      },
+      de: {
+        title: "HELOC-Rechner & Kapitalbeschaffung auf Immobilien",
+        description: "Berechnen Sie 2026 Ziehungs- und Tilgungsraten für HELOC / Nachrangdarlehen, 80%-Beleihungsgrenze, Ratensprung, Sondertilgung, Mischzins vs. Umschuldung und Zins-Stresstest.",
+        meta: {
+          title: "HELOC-Rechner 2026: Kapitalbeschaffung & Zins-Check",
+          description: "Berechnen Sie 2026 HELOC & Kapitalbeschaffung: 80%-Beleihungsgrenze, Ratensprung nach Ziehungsphase, Mischzins vs. Umschuldung, Zins-Stresstest & CSV-Export.",
+          keywords: "heloc rechner 2026, kapitalbeschaffung immobilie, nachrangdarlehen rechner, beleihungsgrenze 80 prozent, mischzins umschuldung"
+        }
+      }
+    },
+    fields: [
+      { id: "homeValue", label: "Current Home Value", type: "number", defaultValue: 550000 },
+      { id: "mortgageBalance", label: "Existing First Mortgage Balance", type: "number", defaultValue: 300000 },
+      { id: "drawAmount", label: "HELOC Draw Amount", type: "number", defaultValue: 80000 },
+      { id: "maxCltvPct", label: "Max Combined LTV Limit (%)", type: "number", defaultValue: 85 },
+      { id: "helocRatePct", label: "HELOC Variable Rate (%)", type: "number", defaultValue: 8.25 },
+      { id: "drawYears", label: "Draw Period (Years)", type: "number", defaultValue: 10 },
+      { id: "repaymentYears", label: "Repayment Period (Years)", type: "number", defaultValue: 20 }
+    ],
+    logicModule: "financial"
   },
   {
     slug: "present-value-calculator",

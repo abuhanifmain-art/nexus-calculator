@@ -1,79 +1,100 @@
 ---
-title: "Calculateur HELOC (Marge de Crédit Hypothécaire)"
-metaTitle: "Calculateur HELOC : Marge de Crédit Hypothécaire et Tirage"
-description: "Calculez votre plafond de Marge de Crédit Hypothécaire (HELOC) ainsi que vos mensualités pendant la période de tirage et la phase de remboursement."
-metaDescription: "Simulez votre Marge de Crédit Hypothécaire (HELOC) : calculez votre capacité d'emprunt maximale, vos intérêts en période de tirage et vos mensualités."
-metaKeywords: "calculateur HELOC, marge de crédit hypothécaire, prêt hypothécaire rechargeable, ratio prêt-valeur RPV, période de tirage HELOC, crédit hypothécaire mobilisable, valeur nette immobilière"
+title: "Calculateur HELOC & Crédit Hypothécaire de Trésorerie — 2026"
+metaTitle: "Calculateur HELOC 2026 : Crédit Hypothécaire & Taux"
+description: "Simulez un crédit hypothécaire / HELOC 2026 : quotité max 75%, choc de mensualité tirage/amortissement, taux mixte vs. rachat, stress taux variables et CSV."
+metaDescription: "Simulez un crédit hypothécaire / HELOC 2026 : quotité max 75%, choc de mensualité tirage/amortissement, taux mixte vs. rachat, stress taux variables et CSV."
+metaKeywords: "calculateur heloc 2026, credit hypothecaire tresorerie, marge credit hypothecaire, choc mensualite tirage, taux mixte rachat credit"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Qu'est-ce qu'une marge de crédit hypothécaire (HELOC) et quel est son équivalent en Europe ?"
-    answer: "Une HELOC (Home Equity Line of Credit), appelée officiellement Marge de crédit hypothécaire au Canada, est une ligne de crédit renouvelable garantie par la valeur nette de votre bien immobilier. En France, en Belgique et en Suisse, ce mécanisme correspond au prêt hypothécaire rechargeable, à l'ouverture de crédit hypothécaire ou à la mobilisation d'une cédule hypothécaire existante."
-  - question: "Quel est le montant maximal que l'on peut emprunter via une HELOC ?"
-    answer: "Le plafond dépend du Ratio Prêt-Valeur (RPV ou quotité hypothécaire) autorisé par la réglementation. Au Canada (règles du BSIF), l'endettement total combiné (prêt hypothécaire principal + marge) ne peut excéder 80 % de la valeur marchande du bien, et la portion purement renouvelable est plafonnée à 65 %. En France et en Belgique, les banques limitent généralement la quotité d'un crédit hypothécaire de trésorerie entre 50 % et 70 % de la valeur vénale expertisée."
-  - question: "Pourquoi la mensualité augmente-t-elle brusquement après la période de tirage ?"
-    answer: "Durant la période de tirage (souvent 5 à 10 ans), l'emprunteur n'est tenu de payer que les intérêts mensuels sur les sommes utilisées. Dès l'ouverture de la période de remboursement (10 à 20 ans), la ligne est gelée et la mensualité intègre à la fois les intérêts et l'amortissement du capital, provoquant un saut de mensualité de 50 % à 80 % appelé choc de paiement."
-  - question: "Comment le taux d'intérêt variable d'une marge hypothécaire est-il déterminé ?"
-    answer: "Le taux d'une HELOC est presque toujours variable et indexé sur le taux directeur de la banque centrale : au Canada et aux États-Unis, il correspond au taux préférentiel de la banque majoré d'une marge (ex. Taux préférentiel + 0,50 %) ; en zone euro et en Suisse, il s'appuie sur l'Euribor 3 mois ou le SARON majoré d'une marge bancaire contractuelle."
-  - question: "Peut-on rembourser le capital d'une HELOC par anticipation sans pénalité ?"
-    answer: "Oui, c'est l'avantage majeur d'une marge de crédit hypothécaire ouverte par rapport à un prêt hypothécaire fermé : vous pouvez rembourser tout ou partie du capital emprunté à n'importe quel moment sans aucune indemnité de remboursement anticipé (IRA), et les fonds remboursés redeviennent immédiatement disponibles tant que la période de tirage est active."
+  - question: "Quel montant maximum mobiliser sous le plafond de 75% de quotité hypothécaire en 2026 ?"
+    answer: "La capacité maximale vaut (Valeur du Bien x 75%) moins le capital restant du premier prêt. Pour un bien de 480 000 € avec 210 000 € restants, l'enveloppe maximale atteint 150 000 €. Tirer 70 000 € porte la quotité globale à 58,3% et laisse 80 000 € disponibles."
+  - question: "En quoi consiste le choc de mensualité entre phase de tirage et amortissement ?"
+    answer: "Durant 5 ans de tirage (intérêts seuls) sur 70 000 € à 4,85%, vous payez 283 €/mois sans rembourser le capital. À l'entrée dans les 15 ans d'amortissement, la mensualité bondit de +93,7% (+265 €/mois) pour atteindre 548 €/mois."
+  - question: "Vaut-il mieux garder un premier crédit à 1,90% + HELOC/prêt fixe ou faire un rachat global ?"
+    answer: "Abandonner un premier prêt à 1,90% (210 000 €) pour un rachat global de 280 000 € à 3,55% (avec 2% de frais) coûte 104 923 € en intérêts et frais. Garder le 1er prêt + HELOC (4,85%) offre un taux mixte de 2,64% et économise 21 173 € ; avec un prêt fixe secondaire à 4,35% (taux mixte 2,51%), le gain atteint 41 380 €."
+  - question: "Quel est l'impact d'une hausse de +2% ou +4% des taux variables sur un HELOC ?"
+    answer: "Une hausse de +2,0% (de 4,85% à 6,85%) fait passer la mensualité de tirage de 283 € à 400 €/mois et l'amortissement à 623 €/mois (66 173 € d'intérêts). Un choc de +4,0% (8,85%) porte l'amortissement à 704 €/mois et 87 651 € d'intérêts."
+  - question: "Comment le remboursement anticipé pendant le tirage réduit-il le choc final ?"
+    answer: "Verser du capital volontaire chaque mois durant la période de tirage diminue le solde à amortir en phase 2, réduisant fortement la mensualité d'amortissement et le coût total des intérêts."
+  - question: "Quel est l'équivalent français d'un HELOC américain en 2026 ?"
+    answer: "En France, les banques proposent le prêt hypothécaire de trésorerie (souvent limité à 50%-75% de la valeur expertisée du bien) ou le prêt travaux / crédit amortissable de 2e rang, tous soumis à la règle HCSF des 35% d'endettement."
+  - question: "Comment calcule-t-on le taux mixte pondéré de deux prêts immobiliers ?"
+    answer: "Le taux mixte pondère chaque capital par son taux : (210 000 € x 1,90% + 70 000 € x 4,85%) / 280 000 € = 2,64%, bien inférieur au rachat global à 3,55%."
+  - question: "Puis-je exporter le tableau annuel de tirage et d'amortissement en CSV ?"
+    answer: "Oui. Le bouton Exporter CSV télécharge année par année la phase, la mensualité, les intérêts annuels, le capital amorti et le solde restant au format RFC-4180."
 ---
 
-Lorsqu'un propriétaire rembourse progressivement son emprunt immobilier ou que la valeur de marché de sa résidence progresse, il accumule une richesse immobilisée appelée **valeur nette immobilière** (*home equity*). La **Marge de Crédit Hypothécaire (HELOC)** — ou **crédit hypothécaire rechargeable** en Europe francophone — transforme cette valeur nette en une réserve de trésorerie souple et réutilisable, facturée à un taux nettement inférieur à celui d'un prêt personnel non garanti.
+## Comment fonctionne le Calculateur HELOC 2026
 
-Ce calculateur HELOC détermine votre **plafond d'emprunt disponible** selon le ratio prêt-valeur de votre juridiction, puis distingue vos paiements mensuels entre la **période de tirage** (intérêts seuls) et la **période d'amortissement** (capital et intérêts).
+Une **marge de crédit hypothécaire (HELOC)** —ou son équivalent européen, le **prêt hypothécaire de trésorerie**— permet de mobiliser la valeur nette (*equity*) de votre bien immobilier en deux temps : une **phase de tirage (intérêts seuls)** suivie d’une **phase d’amortissement (capital + intérêts)**.
 
-## Fonctionnement en Deux Phases : Tirage Souple puis Amortissement
+Ce **Calculateur HELOC 2026** calcule votre **enveloppe hypothécaire maximale (`75%` FR, `80%` DE/ES, `85%` US)**, mesure le **choc de mensualité**, simule un **capital volontaire durant le tirage**, compare le **taux mixte face au rachat global**, exécute un **stress-test de taux (`−1%` à `+4%`)** et exporte l’**échéancier CSV**.
 
-Contrairement à un prêt immobilier classique où l'intégralité des fonds est débloquée chez le notaire et amortie dès le premier mois, un contrat HELOC se divise en deux périodes contractuelles :
+### Formule : Enveloppe Hypothécaire, Taux Mixte et Mensualité d’Amortissement
 
-### 1. La période de tirage (*Draw Period*, généralement 5 à 10 ans)
-Vous disposez d'un plafond de crédit autorisé dans lequel vous puisez librement au fur et à mesure de vos besoins (rénovation énergétique, extension de maison, financement d'études, apport pour un investissement locatif).
-- **Intérêts uniquement sur les sommes tirées** : si votre plafond autorisé est de $140\,000\text{ \$/€}$ mais que vous n'utilisez que $30\,000\text{ \$/€}$, les intérêts ne courent que sur $30\,000\text{ \$/€}$.
-- **Paiement minimal réduit** : la banque n'exige chaque mois que le règlement des intérêts courus. Tout remboursement de capital est libre et reconstitue immédiatement votre crédit disponible.
+Pour une valeur de bien `V`, 1er prêt `M_1`, quotité max `L_{\max}`, solde fin de tirage `B_d`, taux mensuel `r` et mois d’amortissement `N_r` :
 
-### 2. La période de remboursement (*Repayment Period*, généralement 10 à 20 ans)
-À l'échéance de la période de tirage, la possibilité d'effectuer de nouveaux retraits s'arrête. Le solde utilisé bascule en prêt amortissable : vous remboursez chaque mois une fraction du capital en plus des intérêts, ce qui entraîne une hausse mécanique importante de la mensualité.
+$$E_{\max} = \max(0,\, V L_{\max} - M_1), \qquad \text{Taux}_{\text{mixte}} = \frac{M_1 r_1 + D r_2}{M_1 + D}, \qquad \text{PMT}_{\text{amort}} = B_d \frac{r(1+r)^{N_r}}{(1+r)^{N_r} - 1}$$
 
-## Formules Mathématiques : Capacité d'Emprunt et Mensualités
+Confrontez ce montage à notre [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire), notre [Calculateur de Rachat de Crédit Immobilier](/fr/calculatrices/calculateur-de-rachat-de-credit-immobilier) et notre [Calculateur d’Abordabilité Immobilière](/fr/calculatrices/calculateur-abordabilite-maison).
 
-### 1. Calcul du plafond disponible de la marge ($L_{max}$)
-Les autorités bancaires plafonnent l'endettement garanti par un bien immobilier via le **Ratio Prêt-Valeur maximal ($RPV_{max}$)** ($80\text{ \%}$ de la valeur marchande au Canada pour un crédit combiné avec portion renouvelable plafonnée à $65\text{ \%}$, et généralement entre $50\text{ \%}$ et $70\text{ \%}$ de la valeur vénale en France, Belgique et Suisse) :
+---
 
-$$L_{max} = (V_{bien} \times RPV_{max}) - CRD_{hypo}$$
+## Exemple Chiffré France 2026 (`480 000 €` Bien, `210 000 €` 1er Prêt, `70 000 €` à `4,85%`)
 
-Où $V_{bien}$ désigne la **valeur vénale actuelle** de la propriété, $RPV_{max}$ la **quotité hypothécaire maximale** autorisée (ex. $0,80$) et $CRD_{hypo}$ le **capital restant dû** sur le prêt immobilier principal.
+Selon notre **profil France 2026** (`480 000 €` valeur du bien, `210 000 €` restants à `1,90%` sur `18` ans, quotité max `75%`, tirage `70 000 €` à `4,85%` sur `5` ans de tirage et `15` ans d’amortissement) :
 
-### 2. Mensualités en phase de tirage ($M_{tirage}$) et de remboursement ($M_{remb}$)
-Pour un encours tiré $E$, un taux nominal annuel $T$ (taux mensuel $t_m = T / 12$) et $n$ mois d'amortissement ($n = \text{années} \times 12$) :
+| Stratégie (`280 000 €` Total) | Taux Mixte | Mensualités Cumulées | Frais | Intérêts + Frais | Gain vs. Rachat |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **1er Prêt (`1,90%`) + HELOC (`4,85%`)** | **`2,64%`** | `1 432 € → 1 697 €` | `0 €` | `83 751 €` | **`+21 173 €`** |
+| **1er Prêt (`1,90%`) + Prêt Fixe (`4,35%`)** | **`2,51%`** | **`1 679 €`** (fixe) | `0 €` | **`63 544 €`** | **`+41 380 €`** |
+| **Rachat Global (`3,55%`, `18` ans)** | `3,55%` | `1 756 €` | `5 600 €` | `104 923 €` | Référence |
 
-$$M_{tirage} = E \times t_m \qquad \text{et} \qquad M_{remb} = E \times \frac{t_m}{1 - (1 + t_m)^{-n}}$$
+### Choc de Mensualité & Stress-Test de Taux Variables (`3,85%` à `8,85%`)
 
-## Exemple Chiffré Pas à Pas : Mobilisation de 80 000 $ / €
+| Taux HELOC | Choc Taux | Mens. Tirage (`5` ans) | Mens. Amort. (`15` ans) | Intérêts HELOC |
+| :---: | :---: | :---: | :---: | :---: |
+| **`3,85%`** | `−1,0%` | `225 €/mois` | `513 €/mois` | `35 731 €` |
+| **`4,85%` (Base)** | `0,0%` | **`283 €/mois`** | **`548 €/mois`** (`+93,7%`) | **`45 633 €`** |
+| **`6,85%`** | `+2,0%` | `400 €/mois` | `623 €/mois` | `66 173 €` |
+| **`8,85%`** | `+4,0%` | **`516 €/mois`** | **`704 €/mois`** | **`87 651 €`** |
 
-Un propriétaire détient une résidence évaluée à **$500\,000\text{ \$}$ (ou $500\,000\text{ €}$)** avec un solde hypothécaire principal ($CRD_{hypo}$) de **$260\,000\text{ \$/€}$**. La banque autorise un Ratio Prêt-Valeur combiné de **$80\text{ \%}$** au taux annuel de **$6,00\text{ \%}$** ($t_m = 0,06 / 12 = 0,005$).
+Vérifiez votre taux d’endettement HCSF et vos tableaux d’amortissement avec notre [Calculateur de Ratio d’Endettement](/fr/calculatrices/calculateur-ratio-endettement), notre [Calculateur de Remboursement Hypothécaire](/fr/calculatrices/calculateur-remboursement-hypothecaire), notre [Calculateur d’Amortissement Hypothécaire](/fr/calculatrices/calculateur-amortissement-hypothecaire), notre [Calculatrice d’Amortissement](/fr/calculatrices/calculatrice-amortissement), notre [Calculatrice Hypothécaire Jumbo](/fr/calculatrices/calculatrice-hypothecaire-jumbo), notre [Calculateur Prêt FHA](/fr/calculatrices/calculateur-pret-fha), notre [Calculateur de Prêt Hypothécaire VA](/fr/calculatrices/calculateur-de-pret-hypothecaire-va), notre [Calculateur d’Apport Initial](/fr/calculatrices/calculateur-apport-initial), notre [Calculateur Louer vs. Acheter](/fr/calculatrices/calculateur-louer-vs-acheter), notre [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret), notre [Calculateur TAEG](/fr/calculatrices/calculateur-taeg) et notre [Calculatrice de Taux d’Intérêt](/fr/calculatrices/calculatrice-taux-interet).
 
-1. **Plafond d'emprunt disponible ($L_{max}$)** :
-   $$L_{max} = (500\,000 \times 0,80) - 260\,000 = 400\,000 - 260\,000 = \mathbf{140\,000\text{ \$/€}}$$
-   *(Ce montant de $140\,000\text{ \$}$ représente $28\text{ \%}$ de la valeur du bien, respectant le plafond fédéral canadien du BSIF qui limite la portion purement renouvelable à $65\text{ \%}$).*
-2. **Phase 1 — Période de tirage de 10 ans (120 mois) pour un tirage de $80\,000\text{ \$/€}$** :
-   Le propriétaire utilise **$80\,000\text{ \$/€}$** pour des travaux de rénovation énergétique :
-   $$M_{tirage} = 80\,000 \times 0,005 = \mathbf{400,00\text{ \$/€ par mois}}$$
-   S'il ne rembourse aucun capital pendant 10 ans, il verse $120 \times 400 = 48\,000\text{ \$/€}$ d'intérêts et doit toujours $80\,000\text{ \$/€}$ de capital au début de la 11e année.
-3. **Phase 2 — Période de remboursement de 15 ans (180 mois)** :
-   À la fin de la 10e année, les $80\,000\text{ \$/€}$ s'amortissent sur $180\text{ mois}$ :
-   $$M_{remb} = 80\,000 \times \frac{0,005}{1 - (1,005)^{-180}} = \frac{400}{0,592518} = \mathbf{675,09\text{ \$/€ par mois}}$$
-   La bascule provoque un **choc de paiement de $+275,09\text{ \$/€}$ par mois ($+68,8\text{ \%}$)**, et les intérêts de cette seconde phase totalisent $(180 \times 675,09) - 80\,000 = 41\,516,20\text{ \$/€}$.
+Mesurez la rentabilité des travaux ou investissements financés avec notre [Calculateur de ROI](/fr/calculatrices/calculateur-de-roi), notre [Calculateur de TCAC / CAGR](/fr/calculatrices/calculateur-de-cagr), notre [Calculateur de Propriété Locative](/fr/calculatrices/calculateur-propriete-locative), notre [Calculatrice Immobilier](/fr/calculatrices/calculatrice-immobilier), notre [Calculateur de Budget](/fr/calculatrices/calculateur-budget), notre [Calculateur de Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net) et notre [Calculatrice d’Épargne](/fr/calculatrices/calculatrice-epargne).
 
-## Tableau Comparatif : Stratégies de Remboursement (Tirage de 80 000 $ / €)
+---
 
-| Stratégie sur la Marge | Taux Annuel | Mensualité Tirage (10 ans) | Mensualité Amort. (15 ans) | Hausse à la Bascule | Intérêts Totaux |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Intérêts seuls 10 ans + Amort. 15 ans** | 6,00 % | 400,00 $ / € | 675,09 $ / € | +68,8 % | 89 516,20 $ / € |
-| **Choc de taux (+150 pdb)** | 7,50 % | 500,00 $ / € | 741,61 $ / € | +48,3 % | 113 489,80 $ / € |
-| **Remboursement de 30 000 $ en phase 1** | 6,00 % | 400,00 $ / € | 421,93 $ / € | +68,8 % | 64 947,40 $ / € |
-| **Conversion immédiate en prêt fixe 15 ans** | 5,25 % | — (amort. direct) | 643,10 $ / € | 0,0 % | 35 758,00 $ / € |
+## Foire Aux Questions
 
-## Stratégies de Prudence et Pièges à Éviter
+### Quel montant maximum mobiliser sous le plafond de 75% de quotité hypothécaire en 2026 ?
 
-- **Verrouillez vos gros tirages dans une tranche à taux fixe** : la plupart des crédits hypothécaires combinés permettent de convertir une somme tirée en une **tranche hypothécaire amortissable à taux fixe**. Sur $80\,000\text{ \$/€}$ de travaux, cette conversion économise plus de $50\,000\text{ \$/€}$ d'intérêts par rapport à 10 ans de paiement d'intérêts seuls.
-- **Anticipez les frais d'acte notarié et d'expertise** : l'inscription d'une garantie hypothécaire engendre des frais d'évaluation immobilière ($300$ à $800\text{ \$/€}$), des honoraires de notaire et des frais d'enregistrement.
-- **Ne financez jamais des biens de consommation courante avec votre logement** : votre résidence servant de garantie réelle, un défaut de paiement lors d'une hausse des taux variables vous expose à une saisie immobilière.
+La capacité maximale vaut `(Valeur du Bien × 75%)` moins le capital restant du premier prêt. Pour un bien de `480 000 €` avec `210 000 €` restants, l'enveloppe maximale atteint **`150 000 €`**. Tirer `70 000 €` porte la quotité globale à `58,3%` et laisse `80 000 €` disponibles.
+
+### En quoi consiste le choc de mensualité entre phase de tirage et amortissement ?
+
+Durant `5` ans de tirage (intérêts seuls) sur `70 000 €` à `4,85%`, vous payez `283 €/mois` sans rembourser le capital. À l'entrée dans les `15` ans d'amortissement, la mensualité bondit de **`+93,7%` (`+265 €/mois`)** pour atteindre **`548 €/mois`**.
+
+### Vaut-il mieux garder un premier crédit à 1,90% + HELOC/prêt fixe ou faire un rachat global ?
+
+Abandonner un premier prêt à `1,90%` (`210 000 €`) pour un rachat global de `280 000 €` à `3,55%` (avec `2%` de frais) coûte `104 923 €` en intérêts et frais. Garder le 1er prêt + HELOC (`4,85%`) offre un **taux mixte de `2,64%`** et économise **`21 173 €`** ; avec un prêt fixe secondaire à `4,35%` (taux mixte `2,51%`), le gain atteint **`41 380 €`**.
+
+### Quel est l'impact d'une hausse de +2% ou +4% des taux variables sur un HELOC ?
+
+Une hausse de `+2,0%` (de `4,85%` à `6,85%`) fait passer la mensualité de tirage de `283 €` à `400 €/mois` et l'amortissement à `623 €/mois` (`66 173 €` d'intérêts). Un choc de `+4,0%` (`8,85%`) porte l'amortissement à **`704 €/mois`** et `87 651 €` d'intérêts.
+
+### Comment le remboursement anticipé pendant le tirage réduit-il le choc final ?
+
+Verser du capital volontaire chaque mois durant la période de tirage diminue le solde à amortir en phase 2, réduisant fortement la mensualité d'amortissement et le coût total des intérêts.
+
+### Quel est l'équivalent français d'un HELOC américain en 2026 ?
+
+En France, les banques proposent le prêt hypothécaire de trésorerie (souvent limité à `50%–75%` de la valeur expertisée du bien) ou le prêt travaux / crédit amortissable de 2e rang, tous soumis à la règle HCSF des `35%` d'endettement.
+
+### Comment calcule-t-on le taux mixte pondéré de deux prêts immobiliers ?
+
+Le taux mixte pondère chaque capital par son taux : `(210 000 € × 1,90% + 70 000 € × 4,85%) / 280 000 € = 2,64%`, bien inférieur au rachat global à `3,55%`.
+
+### Puis-je exporter le tableau annuel de tirage et d'amortissement en CSV ?
+
+Oui. Le bouton Exporter CSV télécharge année par année la phase, la mensualité, les intérêts annuels, le capital amorti et le solde restant au format RFC-4180.

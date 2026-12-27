@@ -1,76 +1,100 @@
 ---
-title: "HELOC-Rechner"
-metaTitle: "HELOC-Rechner: Ziehungs- & Tilgungsrate exakt berechnen"
-description: "Berechnen Sie monatliche Zinszahlungen, spätere Tilgungsraten und Gesamtzinskosten für eine Eigenheim-Kreditlinie (HELOC) über Ziehungs- und Rückzahlungsphase."
-metaDescription: "Berechnen Sie Monatsraten, Gesamtzinsen und den möglichen Ratenschock einer Eigenheim-Kreditlinie (HELOC) für Ziehungs- und Rückzahlungsphase."
-metaKeywords: "heloc rechner, eigenheim kreditlinie berechnen, home equity line of credit, ziehungsphase tilgungsphase, ratenschock heloc, cltv beleihungsauslauf, grundschuld rahmenkredit"
+title: "HELOC-Rechner & Kapitalbeschaffung auf Immobilien — 2026"
+metaTitle: "HELOC-Rechner 2026: Kapitalbeschaffung & Zins-Check"
+description: "Berechnen Sie 2026 HELOC & Kapitalbeschaffung: 80%-Beleihungsgrenze, Ratensprung nach Ziehungsphase, Mischzins vs. Umschuldung, Zins-Stresstest & CSV-Export."
+metaDescription: "Berechnen Sie 2026 HELOC & Kapitalbeschaffung: 80%-Beleihungsgrenze, Ratensprung nach Ziehungsphase, Mischzins vs. Umschuldung, Zins-Stresstest & CSV-Export."
+metaKeywords: "heloc rechner 2026, kapitalbeschaffung immobilie, nachrangdarlehen rechner, beleihungsgrenze 80 prozent, mischzins umschuldung"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Gibt es ein klassisches HELOC-Modell auch bei Banken in Deutschland, Österreich oder der Schweiz?"
-    answer: "Einen exakt nach US-Muster konstruierten revolvierenden Immobilien-Rahmenkredit bieten Banken im DACH-Raum nur selten für Privatkunden an. Als funktionale Gegenstücke dienen in Deutschland die erneute Beleihung einer bestehenden Grundschuld (Revalutierung), ein grundbuchfreier Modernisierungskredit bis etwa 50.000 € oder in der Schweiz die Aufstockung einer variablen Hypothek bzw. SARON-Hypothek."
-  - question: "Wie berechnet sich der maximale Kreditrahmen eines HELOC?"
-    answer: "Kreditgeber legen das Limit über den kombinierten Beleihungsauslauf (CLTV) fest, der in den USA meist bei 80 % bis 85 % des aktuellen Verkehrswerts liegt. Von diesem Höchstwert wird die verbleibende Restschuld Ihrer bestehenden Ersthypothek abgezogen – die Differenz bildet die maximal mögliche Kreditlinie."
-  - question: "Was versteht man beim HELOC unter dem sogenannten Ratenschock?"
-    answer: "Während der Ziehungsphase verlangen die meisten HELOC-Verträge lediglich monatliche Zinszahlungen auf den abgerufenen Betrag, ohne dass die Hauptschuld sinkt. Sobald die Rückzahlungsphase beginnt, muss der komplette offene Saldo zuzüglich Zinsen innerhalb der Restlaufzeit getilgt werden – je nach Zinssatz und Laufzeit steigt die Monatsrate schlagartig um 25 % bis über 75 %."
-  - question: "Darf ich bereits während der Ziehungsphase Kapital tilgen, um Zinsen zu sparen?"
-    answer: "Ja, genau darin liegt der größte wirtschaftliche Vorteil einer Eigenheim-Kreditlinie. Fast alle HELOCs erlauben flexible Rückzahlungen während der Ziehungsphase ohne Vorfälligkeitsentschädigung. Jeder vorzeitig getilgte Betrag reduziert sofort die laufende Zinslast und steht bis zum Ende der Ziehungsphase bei Bedarf erneut zur Verfügung."
-  - question: "Wann ist ein Festzinsdarlehen besser geeignet als ein HELOC?"
-    answer: "Wenn Sie eine fest kalkulierte Einmalinvestition finanzieren und Planungssicherheit brauchen, ist ein Festzins-Eigenheimdarlehen (Home Equity Loan) oder ein klassischer Modernisierungskredit meist überlegen. Ein HELOC spielt seine Stärken vor allem bei etappenweisen Renovierungen aus, bei denen Kapital schrittweise abgerufen und zügig wieder zurückgeführt werden soll."
+  - question: "Wie viel Kapital kann ich bei 80% Beleihungsgrenze 2026 über meine Immobilie freisetzen?"
+    answer: "Die maximal beleihbare Kreditlinie beträgt (Immobilienwert x 80%) minus bestehende Restschuld. Bei 500.000 € Hauswert und 240.000 € erstem Darlehen stehen bis zu 160.000 € zur Verfügung. Ein Abruf von 75.000 € entspricht 63,0% Gesamtbeleihung und lässt 85.000 € Spielraum."
+  - question: "Wie groß ist der Ratensprung zwischen Ziehungs- und Tilgungsphase?"
+    answer: "Während 5 Jahren Ziehungsphase (nur Zinsen) auf 75.000 € zu 4,95% zahlen Sie 309 €/Monat, ohne die Schuld zu verringern. Mit Beginn der 15-jährigen Tilgungsphase springt die Rate um +91,1% (+282 €/Monat) auf 591 €/Monat."
+  - question: "Lohnt es sich, einen alten 2,10%-Erstvertrag zu behalten statt komplett umzuschulden?"
+    answer: "Ja, deutlich: Wer 240.000 € zu 2,10% aufgibt und gesamte 315.000 € zu 3,65% umschuldet (inkl. 1,5% Nebenkosten), zahlt 119.915 € an Zinsen und Gebühren. Erstvertrag behalten + 4,95% HELOC ergibt 2,78% Mischzins und spart 21.528 €; ein festes Nachrangdarlehen zu 4,45% (2,66% Mischzins) spart sogar 43.567 €."
+  - question: "Wie wirken sich +2% oder +4% höhere variable Zinsen im Stresstest aus?"
+    answer: "Bei +2,0% Zinsanstieg (6,95%) steigt die Ziehungsrate von 309 € auf 434 €/Monat und die Tilgungsrate auf 672 €/Monat (72.027 € Gesamtzins). Ein +4,0%-Schock (8,95%) treibt die Tilgungsrate auf 758 €/Monat und 95.087 € Zinskosten."
+  - question: "Wie stark senkt freiwillige Tilgung in der Ziehungsphase die Gesamtzinsen?"
+    answer: "Jede monatliche Sondertilgung in Phase 1 senkt die Restschuld vor Beginn der Pflicht-Tilgung drastisch, dämpft den Ratensprung und spart zehntausende Euro an Zinsen."
+  - question: "Was ist das deutsche Pendant zum amerikanischen HELOC in 2026?"
+    answer: "In Deutschland nutzen Eigentümer für freie Liquidität oder Sanierung eine Kapitalbeschaffung per Grundschuld (Nachrangdarlehen / Re-Valutierung bis 60%-80% Beleihung) oder einen Modernisierungskredit ohne Grundbucheintrag."
+  - question: "Wie berechnet sich der gewichtete Mischzins beider Darlehen?"
+    answer: "Mischzins = (240.000 € x 2,10% + 75.000 € x 4,95%) / 315.000 € = 2,78%. Solange der Mischzins unter dem aktuellen Umschuldungszins (3,65%) liegt, ist der Erhalt des Altkredits rechnerisch überlegen."
+  - question: "Kann ich den kompletten Ziehungs- und Tilgungsplan als CSV exportieren?"
+    answer: "Ja. Über CSV Export erhalten Sie alle Jahre mit Phase, Monatsrate, Jahreszins, Tilgung und Restschuld sauber im RFC-4180-Format."
 ---
 
-## Wie ein HELOC funktioniert – und was ihn von der deutschen Grundschuld unterscheidet
+## So funktioniert der HELOC-Rechner 2026
 
-Ein **HELOC** (*Home Equity Line of Credit*) ist eine im US-amerikanischen und kanadischen Immobilienmarkt weit verbreitete revolvierende Kreditlinie, die durch das aufgebaute Eigenkapital einer Wohnimmobilie besichert wird. Für deutschsprachige Auswanderer in Nordamerika, internationale Immobilieninvestoren oder Eigentümer von US-Objekten zählt er zu den flexibelsten Instrumenten der Nachfinanzierung. Anders als ein klassisches Annuitätendarlehen wird nicht die gesamte Summe auf einmal ausgezahlt: Die Bank gewährt ein festes Kreditlimit, aus dem Sie bei Bedarf Teilbeträge abrufen – vergleichbar mit einem grundschuldbesicherten Rahmenkredit zu spürbar niedrigeren Zinsen als bei Kreditkarten oder unbesicherten Ratenkrediten.
+Eine **Home Equity Line of Credit (HELOC)** — im deutschsprachigen Raum vergleichbar mit einer **Kapitalbeschaffung über bestehende Grundschuld** oder einem flexiblen **Nachrangdarlehen** — ermöglicht es Immobilienbesitzern, gebundenes Eigenkapital in zwei Phasen zu nutzen: **Ziehungsphase (nur Zinsen)** und **Tilgungsphase (Annuität)**.
 
-### Ziehungsphase und Rückzahlungsphase als Zweistufenmodell
+Dieser **HELOC-Rechner 2026** berechnet Ihre **maximale Kreditlinie (`80%` Beleihung DE/ES, `75%` FR, `85%` US)**, zeigt den exakten **Ratensprung**, testet **freiwillige Tilgung in Phase 1**, vergleicht den **Mischzins gegen Voll-Umschuldung**, simuliert **Zinsschocks (`−1%` bis `+4%`)** und liefert einen **CSV-Tilgungsplan**.
 
-Die Mechanik eines HELOC gliedert sich fast immer in zwei zeitlich getrennte Abschnitte:
+### Exakte Formel für Beleihungsrahmen, Mischzins und Tilgungsrate
 
-- **Ziehungsphase (typisch 5 bis 10 Jahre):** Sie können Geld bis zum genehmigten Limit abrufen, jederzeit zurückzahlen und erneut beanspruchen. Zinsen fallen nur auf den tatsächlich genutzten Saldo an. Die vertragliche Mindestrate deckt meist ausschließlich die laufenden Monatszinsen (*Interest-Only*).
-- **Rückzahlungsphase (typisch 10 bis 20 Jahre):** Weitere Abrufe sind gesperrt. Der verbleibende Saldo wandelt sich in ein reguläres Tilgungsdarlehen, das über die Restlaufzeit vollständig auf null abbezahlt wird.
+Für Immobilienwert `V`, Erstkredit `M_1`, maximale Beleihung `L_{\max}`, Restschuld am Ende der Ziehungsphase `B_d`, Monatszins `r` und Tilgungsmonate `N_r`:
 
-Im deutschsprachigen Raum gibt es dieses reine Zwei-Phasen-Modell für Privatkunden kaum. Eigentümer in Deutschland, Österreich oder der Schweiz nutzen stattdessen die **Revalutierung einer bestehenden Grundschuld**, einen grundbuchfreien **Modernisierungskredit** (oft bis 50.000 €) oder in der Schweiz eine **Hypothekenaufstockung** im Rahmen der Tragbarkeitsregeln.
+$$E_{\max} = \max(0,\, V L_{\max} - M_1), \qquad \text{Zins}_{\text{misch}} = \frac{M_1 r_1 + D r_2}{M_1 + D}, \qquad \text{Rate}_{\text{tilg}} = B_d \frac{r(1+r)^{N_r}}{(1+r)^{N_r} - 1}$$
 
-## Die Zwei-Phasen-Formel für Zins- und Tilgungsrate
+Vergleichen Sie Ihre Bestandsfinanzierung direkt mit unserem [Hypothekenrechner](/de/rechner/hypothekenrechner), dem [Hypothek-Umschulden-Rechner](/de/rechner/hypothek-umschulden-rechner) und dem [Haus-Budgetrechner](/de/rechner/haus-erschwinglichkeits-rechner).
 
-Für die Kalkulation kombiniert der Rechner den maximalen Kreditrahmen über den **kombinierten Beleihungsauslauf (CLTV)** mit der Zinsrate der Ziehungsphase und der Annuität der Rückzahlungsphase:
+---
 
-```text
-Max. Kreditrahmen = (Immobilienwert × CLTV_max) − Restschuld_Ersthypothek
-Ziehungsphase:    R_Ziehung = A × i
-Tilgungsphase:    R_Tilgung = A × [i × (1 + i)^n] / [(1 + i)^n − 1]
-```
+## Rechenbeispiel Deutschland 2026 (`500.000 €` Haus, `240.000 €` Altkredit, `75.000 €` zu `4,95%`)
 
-Dabei stehen **A** für den abgerufenen Saldo, **i** für den monatlichen Zinssatz (`variabler Jahreszins / 12`), **n** für die Anzahl der Monate in der Tilgungsphase (`Tilgungsjahre × 12`) und **CLTV_max** für die Beleihungsgrenze der Bank (marktüblich **80 % bis 85 %**). Die gesamten Zinskosten ergeben sich aus allen Zinsen der Ziehungsphase (`R_Ziehung × Ziehungsjahre × 12`) plus den Zinskosten der Rückzahlungsphase (`R_Tilgung × n − A`).
+Im **Deutschland-Profil 2026** (`500.000 €` Immobilienwert, `240.000 €` Erstkredit zu `2,10%` über `18` Jahre Restlaufzeit, `80%` Beleihungsgrenze, `75.000 €` Kapitalabruf zu `4,95%` bei `5` Jahren Ziehungs- und `15` Jahren Tilgungsphase):
 
-## Durchgerechnetes Beispiel: 50.000 $ Abruf bei 8,50 % über 10 + 20 Jahre
+| Strategie (`315.000 €` Gesamt) | Mischzins | Gesamtrate / Mon. | Nebenkosten | Zinsen + Kosten | Vorteil vs. Umsch. |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **1. Kredit (`2,10%`) + HELOC (`4,95%`)** | **`2,78%`** | `1.645 € → 1.926 €` | `0 €` | `98.387 €` | **`+21.528 €`** |
+| **1. Kredit (`2,10%`) + Fix-Nachrang (`4,45%`)** | **`2,66%`** | **`1.907 €`** (fix) | `0 €` | **`76.348 €`** | **`+43.567 €`** |
+| **Voll-Umschuldung (`3,65%`, `18` J.)** | `3,65%` | `1.992 €` | `4.725 €` | `119.915 €` | Referenz |
 
-Angenommen, ein Eigenheim besitzt einen Marktwert von **450.000 $** bei **260.000 $** Restschuld auf der Ersthypothek. Bei einem maximalen CLTV von **80 %** (360.000 $) räumt die Bank ein HELOC-Limit von **100.000 $** ein. Für eine umfassende Renovierung ruft der Eigentümer **50.000 $** zu einem variablen Satz von **8,50 % p. a.** ab (10 Jahre Ziehungsphase, 20 Jahre Tilgungsphase).
+### Ratensprung & Zins-Stresstest (`3,95%` bis `8,95%`)
 
-1. **Monatszins bestimmen:** `i = 0,085 / 12 = 0,00708333`
-2. **Monatsrate während der Ziehungsphase:** `50.000 $ × 0,00708333 = 354,17 $`
-3. **Zinskosten der Ziehungsphase:** Über 10 Jahre (120 Monate) zahlt der Eigentümer **42.500,00 $** reine Zinsen – am Ende des zehnten Jahres beträgt die Restschuld unverändert **50.000 $**.
-4. **Monatsrate in der Rückzahlungsphase:** Mit `(1 + 0,00708333)^240 ≈ 5,441243` steigt die Pflichtrate schlagartig auf **433,91 $** pro Monat – ein Zuwachs um **79,74 $** (+22,5 %).
-5. **Gesamtzinsen über 30 Jahre:** Während der 20-jährigen Tilgung fallen weitere **54.138,79 $** Zinsen an. Insgesamt kosten die genutzten 50.000 $ somit **96.638,79 $** an Zinsen (Gesamtrückzahlung **146.638,79 $**).
+| HELOC-Zins | Zinsschritt | Ziehungsrate (`5` J.) | Tilgungsrate (`15` J.) | HELOC-Gesamtzins |
+| :---: | :---: | :---: | :---: | :---: |
+| **`3,95%`** | `−1,0%` | `247 €/M.` | `553 €/M.` | `39.332 €` |
+| **`4,95%` (Basis)** | `0,0%` | **`309 €/M.`** | **`591 €/M.`** (`+91,1%`) | **`49.968 €`** |
+| **`6,95%`** | `+2,0%` | `434 €/M.` | `672 €/M.` | `72.027 €` |
+| **`8,95%`** | `+4,0%` | **`559 €/M.`** | **`758 €/M.`** | **`95.087 €`** |
 
-Wer denselben Betrag sofort ab Monat 1 über 20 Jahre tilgt, erspart sich die kompletten **42.500,00 $** Ziehungszinsen.
+Prüfen Sie Haushaltsquote, Tilgungsverlauf und alternative Kredite mit unserem [Schulden-Einkommens-Verhältnis-Rechner](/de/rechner/schulden-einkommens-verhaeltnis-rechner), [Hypotheken-Tilgungsrechner](/de/rechner/hypotheken-tilgungsrechner), [Hypothekentilgung-Rechner](/de/rechner/hypothekentilgung-rechner), [Tilgungsrechner](/de/rechner/tilgungsrechner), [Jumbo-Hypothekenrechner](/de/rechner/jumbo-hypothekenrechner), [FHA-Kredit-Rechner](/de/rechner/fha-kredit-rechner), [VA-Hypothekenrechner](/de/rechner/va-hypothekenrechner), [Anzahlung-Rechner](/de/rechner/anzahlung-rechner), [Mieten-vs.-Kaufen-Rechner](/de/rechner/mieten-vs-kaufen-rechner), [Kreditrechner](/de/rechner/kreditrechner), [Effektivzins-Rechner](/de/rechner/effektivzins-rechner) und [Zinssatzrechner](/de/rechner/zinssatzrechner).
 
-## Ratenschock-Analyse: Zinssätze und Laufzeiten im Direktvergleich
+Berechnen Sie zudem die Rendite Ihrer Sanierung oder Anlage mit unserem [ROI-Rechner](/de/rechner/roi-rechner), [CAGR-Rechner](/de/rechner/cagr-rechner), [Mietobjekt-Rechner](/de/rechner/mietobjekt-rechner), [Immobilienrechner](/de/rechner/immobilienrechner), [Budgetrechner](/de/rechner/budgetrechner), [Nettovermögen-Rechner](/de/rechner/nettovermoegen-rechner) und [Spar-Rechner](/de/rechner/spar-rechner).
 
-Weil HELOC-Zinsen fast immer variabel an den US-Leitzins (*Prime Rate* plus Marge) gekoppelt sind, verschieben bereits zwei Prozentpunkte Zinsanstieg das Monatsbudget spürbar. Die Tabelle vergleicht fünf realistische Varianten für einen Abruf von **50.000 $**:
+---
 
-| Szenario (50.000 $ Abruf) | Zins p. a. | Ziehung / Tilgung | Ziehungsrate | Tilgungsrate | Ratensprung | Gesamtzinsen |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Niedrigzins-Fall** | 6,50 % | 10 J. / 20 J. | 270,83 $ | 372,79 $ | +101,95 $ (+37,6 %) | 71.968,78 $ |
-| **Basis-Szenario** | 8,50 % | 10 J. / 20 J. | 354,17 $ | 433,91 $ | +79,74 $ (+22,5 %) | 96.638,79 $ |
-| **Zinsanstieg (+2 %)** | 10,50 % | 10 J. / 20 J. | 437,50 $ | 499,19 $ | +61,69 $ (+14,1 %) | 122.305,59 $ |
-| **Kurze Tilgung** | 8,50 % | 10 J. / 10 J. | 354,17 $ | 619,93 $ | +265,76 $ (+75,0 %) | 66.891,41 $ |
-| **Sofortige Tilgung** | 8,50 % | 0 J. / 20 J. | 0,00 $ | 433,91 $ | entfällt | 54.138,79 $ |
+## Häufig gestellte Fragen (FAQ)
 
-Auffällig ist das vermeintliche Paradoxon der **10-jährigen Rückzahlungsphase**: Der monatliche Ratenschock fällt mit **+75,0 %** zwar am schärfsten aus, doch sinken die Gesamtzinsen gegenüber dem 10+20-Standardmodell um fast **30.000 $**.
+### Wie viel Kapital kann ich bei 80% Beleihungsgrenze 2026 über meine Immobilie freisetzen?
 
-## Vier zentrale Risiken und strategische Einsatzregeln
+Die maximal beleihbare Kreditlinie beträgt `(Immobilienwert × 80%)` minus bestehende Restschuld. Bei `500.000 €` Hauswert und `240.000 €` erstem Darlehen stehen bis zu **`160.000 €`** zur Verfügung. Ein Abruf von `75.000 €` entspricht `63,0%` Gesamtbeleihung und lässt `85.000 €` Spielraum.
 
-1. **Variables Zinsrisiko begrenzen:** Anders als bei deutschen 10- oder 15-Jahres-Zinsbindungen passt sich ein HELOC-Zinssatz bereits nach dem nächsten Notenbankentscheid an. Prüfen Sie im Vertrag die jährliche und lebenslange Zinsobergrenze (*Rate Cap*) sowie die Option, abgerufene Teilbeträge in eine Festzinstranche (*Fixed-Rate Lock*) umzuwandeln.
-2. **Keine Konsumausgaben über Immobilien-Substanz finanzieren:** Da Ihr Eigenheim als nachrangige Grundsicherheit haftet, droht bei Zahlungsausfall im Ernstfall der Verlust des Hauses. Nutzen Sie einen HELOC gezielt für wertsteigernde Modernisierungen oder kurzfristige Zwischenfinanzierungen, niemals für Urlaub oder laufenden Konsum.
-3. **Kreditlinien-Einfrierung einkalkulieren:** Fallen die regionalen Immobilienpreise oder sinkt Ihre Kreditwürdigkeit, dürfen US-Banken ungenutzte Kreditlinien jederzeit einseitig kürzen oder sperren (*HELOC Freeze*). Behandeln Sie eine offene Kreditlinie daher niemals als Ersatz für einen echten liquiden Notgroschen.
-4. **US-Steuerregeln sauber anwenden:** Nach US-Steuerrecht sind HELOC-Zinsen ausschließlich dann steuerlich absetzbar, wenn die Mittel nachweislich für Kauf, Bau oder substanzielle Wertsteigerung der besicherten Immobilie verwendet werden und die kombinierte Hypothekenschuld das gesetzliche Limit von 750.000 $ (bei Zusammenveranlagung) nicht überschreitet. Für Umschuldungen von Konsum- oder Kreditkartenschulden entfällt jeder Steuerabzug.
+### Wie groß ist der Ratensprung zwischen Ziehungs- und Tilgungsphase?
+
+Während `5` Jahren Ziehungsphase (nur Zinsen) auf `75.000 €` zu `4,95%` zahlen Sie `309 €/Monat`, ohne die Schuld zu verringern. Mit Beginn der `15`-jährigen Tilgungsphase springt die Rate um **`+91,1%` (`+282 €/Monat`)** auf **`591 €/Monat`**.
+
+### Lohnt es sich, einen alten 2,10%-Erstvertrag zu behalten statt komplett umzuschulden?
+
+Ja, deutlich: Wer `240.000 €` zu `2,10%` aufgibt und gesamte `315.000 €` zu `3,65%` umschuldet (inkl. `1,5%` Nebenkosten), zahlt `119.915 €` an Zinsen und Gebühren. Erstvertrag behalten + `4,95%` HELOC ergibt **`2,78%` Mischzins** und spart **`21.528 €`**; ein festes Nachrangdarlehen zu `4,45%` (`2,66%` Mischzins) spart sogar **`43.567 €`**.
+
+### Wie wirken sich +2% oder +4% höhere variable Zinsen im Stresstest aus?
+
+Bei `+2,0%` Zinsanstieg (`6,95%`) steigt die Ziehungsrate von `309 €` auf `434 €/Monat` und die Tilgungsrate auf `672 €/Monat` (`72.027 €` Gesamtzins). Ein `+4,0%`-Schock (`8,95%`) treibt die Tilgungsrate auf **`758 €/Monat`** und `95.087 €` Zinskosten.
+
+### Wie stark senkt freiwillige Tilgung in der Ziehungsphase die Gesamtzinsen?
+
+Jede monatliche Sondertilgung in Phase 1 senkt die Restschuld vor Beginn der Pflicht-Tilgung drastisch, dämpft den Ratensprung und spart zehntausende Euro an Zinsen.
+
+### Was ist das deutsche Pendant zum amerikanischen HELOC in 2026?
+
+In Deutschland nutzen Eigentümer für freie Liquidität oder Sanierung eine Kapitalbeschaffung per Grundschuld (Nachrangdarlehen / Re-Valutierung bis `60%–80%` Beleihung) oder einen Modernisierungskredit ohne Grundbucheintrag.
+
+### Wie berechnet sich der gewichtete Mischzins beider Darlehen?
+
+Mischzins = `(240.000 € × 2,10% + 75.000 € × 4,95%) / 315.000 € = 2,78%`. Solange der Mischzins unter dem aktuellen Umschuldungszins (`3,65%`) liegt, ist der Erhalt des Altkredits rechnerisch überlegen.
+
+### Kann ich den kompletten Ziehungs- und Tilgungsplan als CSV exportieren?
+
+Ja. Über CSV Export erhalten Sie alle Jahre mit Phase, Monatsrate, Jahreszins, Tilgung und Restschuld sauber im RFC-4180-Format.
