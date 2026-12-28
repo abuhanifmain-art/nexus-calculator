@@ -264,17 +264,17 @@ export function MortgageCalculatorView({
 
   return (
     <div
-      className="w-full rounded-3xl bg-slate-950 text-slate-100 border border-slate-800 shadow-2xl overflow-hidden"
+      className="w-full rounded-3xl bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 border border-slate-200 dark:border-slate-800 shadow-sm dark:shadow-2xl overflow-hidden"
       aria-label={headingTitle}
     >
       {/* Top Bar */}
-      <div className="px-5 py-4 sm:px-6 border-b border-slate-800 bg-slate-900/70 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+      <div className="px-5 py-4 sm:px-6 border-b border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/70 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
         <div className="flex flex-wrap items-center gap-2">
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 dark:bg-emerald-500/15 dark:text-emerald-300 dark:border-emerald-500/30">
             <ShieldCheck className="w-3.5 h-3.5" />
             {t('badge')}
           </span>
-          <span className="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-slate-800 text-slate-300 border border-slate-700">
+          <span className="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-white text-slate-600 border border-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:border-slate-700">
             {t('ltvBadge')}: {fmtNum(result.ltvPct, 1)}%
           </span>
           <span className="sr-only">{headingDesc}</span>
@@ -284,15 +284,15 @@ export function MortgageCalculatorView({
           <button
             type="button"
             onClick={handleShare}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition-colors"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-slate-200 dark:border-slate-700 transition-colors"
           >
-            {copiedLink ? <Check className="w-3.5 h-3.5 text-emerald-400" /> : <Share2 className="w-3.5 h-3.5" />}
+            {copiedLink ? <Check className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" /> : <Share2 className="w-3.5 h-3.5" />}
             {copiedLink ? t('copiedBtn') : t('shareBtn')}
           </button>
           <button
             type="button"
             onClick={handleExportCsv}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition-colors"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-slate-200 dark:border-slate-700 transition-colors"
           >
             <Download className="w-3.5 h-3.5" />
             {t('csvBtn')}
@@ -300,7 +300,7 @@ export function MortgageCalculatorView({
           <button
             type="button"
             onClick={handleReset}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 transition-colors"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-white hover:bg-slate-100 text-slate-600 border border-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-slate-300 dark:border-slate-700 transition-colors"
           >
             <RotateCcw className="w-3.5 h-3.5" />
             {t('resetBtn')}
@@ -309,8 +309,8 @@ export function MortgageCalculatorView({
       </div>
 
       {/* Regional Presets */}
-      <div className="px-5 py-3 sm:px-6 border-b border-slate-800/80 bg-slate-900/40 flex flex-wrap items-center gap-2">
-        <span className="text-xs font-semibold uppercase tracking-wider text-slate-400 mr-1">
+      <div className="px-5 py-3 sm:px-6 border-b border-slate-200/80 dark:border-slate-800/80 bg-slate-50/40 dark:bg-slate-900/40 flex flex-wrap items-center gap-2">
+        <span className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mr-1">
           {t('regionLabel')}
         </span>
         {regionButtons.map((btn) => {
@@ -322,8 +322,8 @@ export function MortgageCalculatorView({
               onClick={() => setInput(clonePreset(btn.code))}
               className={`px-3 py-1.5 rounded-xl text-xs font-semibold transition-all border ${
                 active
-                  ? 'bg-emerald-500/20 text-emerald-300 border-emerald-500/50 shadow-sm'
-                  : 'bg-slate-900 text-slate-400 border-slate-800 hover:text-slate-200 hover:border-slate-700'
+                  ? 'bg-emerald-600 text-white border-emerald-600 dark:bg-emerald-500/20 dark:text-emerald-300 dark:border-emerald-500/50 shadow-sm'
+                  : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-100 hover:text-slate-900 dark:bg-slate-900 dark:text-slate-400 dark:border-slate-800 dark:hover:text-slate-200 dark:hover:border-slate-700'
               }`}
             >
               {btn.label}
@@ -335,9 +335,9 @@ export function MortgageCalculatorView({
       {/* Main 12-Col Layout */}
       <div className="grid grid-cols-1 lg:grid-cols-12">
         {/* LEFT COLUMN: Inputs */}
-        <div className="lg:col-span-4 p-5 sm:p-6 border-b lg:border-b-0 lg:border-r border-slate-800 space-y-4 bg-slate-900/30">
+        <div className="lg:col-span-4 p-5 sm:p-6 border-b lg:border-b-0 lg:border-r border-slate-200 dark:border-slate-800 space-y-4 bg-slate-50/50 dark:bg-slate-900/30">
           <div>
-            <label className="block text-xs font-semibold text-slate-300 mb-1.5">
+            <label className="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">
               {t('homePriceLabel')}
             </label>
             <div className="relative">
@@ -350,14 +350,14 @@ export function MortgageCalculatorView({
                 step={5000}
                 value={input.homePrice}
                 onChange={(e) => updateField('homePrice', parseNonNeg(e.target.value, 10000))}
-                className="w-full pl-7 pr-3 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm font-semibold text-slate-100 focus:border-emerald-500 focus:outline-none"
+                className="w-full pl-7 pr-3 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-sm font-semibold text-slate-900 dark:text-slate-100 focus:border-emerald-500 focus:outline-none"
               />
             </div>
           </div>
 
           <div className="grid grid-cols-2 gap-3">
             <div>
-              <label className="block text-xs font-semibold text-slate-300 mb-1.5">
+              <label className="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">
                 {t('downPaymentLabel')} ({fmtMoney(result.downPaymentAmount)})
               </label>
               <input
@@ -369,11 +369,11 @@ export function MortgageCalculatorView({
                 onChange={(e) =>
                   updateField('downPaymentPct', Math.min(95, parseNonNeg(e.target.value, 0)))
                 }
-                className="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm font-semibold text-sky-300 focus:border-emerald-500 focus:outline-none"
+                className="w-full px-3 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-sm font-semibold text-sky-700 dark:text-sky-300 focus:border-emerald-500 focus:outline-none"
               />
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-300 mb-1.5">
+              <label className="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">
                 {t('interestRateLabel')}
               </label>
               <input
@@ -383,20 +383,20 @@ export function MortgageCalculatorView({
                 step={0.05}
                 value={input.interestRatePct}
                 onChange={(e) => updateField('interestRatePct', parseNonNeg(e.target.value, 0))}
-                className="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm font-semibold text-emerald-300 focus:border-emerald-500 focus:outline-none"
+                className="w-full px-3 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-sm font-semibold text-emerald-700 dark:text-emerald-300 focus:border-emerald-500 focus:outline-none"
               />
             </div>
           </div>
 
           <div className="grid grid-cols-2 gap-3">
             <div>
-              <label className="block text-xs font-semibold text-slate-300 mb-1.5">
+              <label className="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">
                 {t('loanTermLabel')}
               </label>
               <select
                 value={input.loanTermYears}
                 onChange={(e) => updateField('loanTermYears', Number(e.target.value))}
-                className="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm font-semibold text-slate-100 focus:border-emerald-500 focus:outline-none"
+                className="w-full px-3 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-sm font-semibold text-slate-900 dark:text-slate-100 focus:border-emerald-500 focus:outline-none"
               >
                 {[10, 15, 20, 25, 30, 35, 40].map((yr) => (
                   <option key={yr} value={yr}>
@@ -406,7 +406,7 @@ export function MortgageCalculatorView({
               </select>
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-300 mb-1.5">
+              <label className="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">
                 {t('propertyTaxLabel')}
               </label>
               <input
@@ -416,14 +416,14 @@ export function MortgageCalculatorView({
                 step={0.05}
                 value={input.propertyTaxRatePct}
                 onChange={(e) => updateField('propertyTaxRatePct', parseNonNeg(e.target.value, 0))}
-                className="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm font-semibold text-slate-100 focus:border-emerald-500 focus:outline-none"
+                className="w-full px-3 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-sm font-semibold text-slate-900 dark:text-slate-100 focus:border-emerald-500 focus:outline-none"
               />
             </div>
           </div>
 
           <div className="grid grid-cols-2 gap-3">
             <div>
-              <label className="block text-xs font-semibold text-slate-300 mb-1.5">
+              <label className="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">
                 {t('insuranceLabel')}
               </label>
               <input
@@ -432,11 +432,11 @@ export function MortgageCalculatorView({
                 step={100}
                 value={input.annualInsurance}
                 onChange={(e) => updateField('annualInsurance', parseNonNeg(e.target.value, 0))}
-                className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-sm font-semibold text-slate-100 focus:border-emerald-500 focus:outline-none"
+                className="w-full px-3 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-sm font-semibold text-slate-900 dark:text-slate-100 focus:border-emerald-500 focus:outline-none"
               />
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-300 mb-1.5">
+              <label className="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">
                 {t('hoaLabel')}
               </label>
               <input
@@ -445,14 +445,14 @@ export function MortgageCalculatorView({
                 step={25}
                 value={input.hoaMonthly}
                 onChange={(e) => updateField('hoaMonthly', parseNonNeg(e.target.value, 0))}
-                className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-sm font-semibold text-slate-100 focus:border-emerald-500 focus:outline-none"
+                className="w-full px-3 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-sm font-semibold text-slate-900 dark:text-slate-100 focus:border-emerald-500 focus:outline-none"
               />
             </div>
           </div>
 
-          <div className="grid grid-cols-2 gap-3 pt-2 border-t border-slate-800">
+          <div className="grid grid-cols-2 gap-3 pt-2 border-t border-slate-200 dark:border-slate-800">
             <div>
-              <label className="block text-[11px] font-semibold text-slate-400 mb-1">
+              <label className="block text-[11px] font-semibold text-slate-600 dark:text-slate-400 mb-1">
                 {t('pmiLabel')}
               </label>
               <input
@@ -462,11 +462,11 @@ export function MortgageCalculatorView({
                 step={0.05}
                 value={input.pmiRatePct}
                 onChange={(e) => updateField('pmiRatePct', parseNonNeg(e.target.value, 0))}
-                className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs font-semibold text-rose-300 focus:border-emerald-500 focus:outline-none"
+                className="w-full px-3 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-xs font-semibold text-rose-700 dark:text-rose-300 focus:border-emerald-500 focus:outline-none"
               />
             </div>
             <div>
-              <label className="block text-[11px] font-semibold text-slate-400 mb-1">
+              <label className="block text-[11px] font-semibold text-slate-600 dark:text-slate-400 mb-1">
                 {t('closingCostsLabel')}
               </label>
               <input
@@ -476,16 +476,16 @@ export function MortgageCalculatorView({
                 step={0.5}
                 value={input.closingCostsPct}
                 onChange={(e) => updateField('closingCostsPct', parseNonNeg(e.target.value, 0))}
-                className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs font-semibold text-amber-300 focus:border-emerald-500 focus:outline-none"
+                className="w-full px-3 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-xs font-semibold text-amber-700 dark:text-amber-300 focus:border-emerald-500 focus:outline-none"
               />
             </div>
           </div>
 
           {/* Extra Payoff Controls */}
-          <div className="pt-2 border-t border-slate-800 space-y-2.5">
+          <div className="pt-2 border-t border-slate-200 dark:border-slate-800 space-y-2.5">
             <div className="grid grid-cols-2 gap-3">
               <div>
-                <label className="block text-[11px] font-semibold text-slate-400 mb-1">
+                <label className="block text-[11px] font-semibold text-slate-600 dark:text-slate-400 mb-1">
                   {t('extraMonthlyLabel')}
                 </label>
                 <input
@@ -494,11 +494,11 @@ export function MortgageCalculatorView({
                   step={50}
                   value={input.extraMonthly}
                   onChange={(e) => updateField('extraMonthly', parseNonNeg(e.target.value, 0))}
-                  className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs font-semibold text-emerald-300 focus:border-emerald-500 focus:outline-none"
+                  className="w-full px-3 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-xs font-semibold text-emerald-700 dark:text-emerald-300 focus:border-emerald-500 focus:outline-none"
                 />
               </div>
               <div>
-                <label className="block text-[11px] font-semibold text-slate-400 mb-1">
+                <label className="block text-[11px] font-semibold text-slate-600 dark:text-slate-400 mb-1">
                   {t('extraAnnualLabel')}
                 </label>
                 <input
@@ -507,16 +507,16 @@ export function MortgageCalculatorView({
                   step={500}
                   value={input.extraAnnual}
                   onChange={(e) => updateField('extraAnnual', parseNonNeg(e.target.value, 0))}
-                  className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs font-semibold text-emerald-300 focus:border-emerald-500 focus:outline-none"
+                  className="w-full px-3 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-xs font-semibold text-emerald-700 dark:text-emerald-300 focus:border-emerald-500 focus:outline-none"
                 />
               </div>
             </div>
-            <label className="flex items-center gap-2 text-xs font-medium text-slate-300 cursor-pointer select-none">
+            <label className="flex items-center gap-2 text-xs font-medium text-slate-700 dark:text-slate-300 cursor-pointer select-none">
               <input
                 type="checkbox"
                 checked={input.biweeklyEnabled}
                 onChange={(e) => updateField('biweeklyEnabled', e.target.checked)}
-                className="rounded border-slate-700 bg-slate-900 text-emerald-500 focus:ring-emerald-500"
+                className="rounded border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-emerald-600 focus:ring-emerald-500"
               />
               {t('biweeklyLabel')}
             </label>
@@ -524,53 +524,53 @@ export function MortgageCalculatorView({
         </div>
 
         {/* RIGHT COLUMN: KPIs, Mode Tabs & Inline SVGs */}
-        <div className="lg:col-span-8 p-5 sm:p-6 space-y-5">
+        <div className="lg:col-span-8 p-5 sm:p-6 space-y-5 bg-white dark:bg-slate-950">
           {/* 4-Card KPI Strip */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-            <div className="p-3.5 rounded-2xl bg-slate-900 border border-slate-800">
-              <div className="text-[11px] font-medium text-slate-400">{t('kpiMonthlyPiti')}</div>
-              <div className="text-xl sm:text-2xl font-extrabold text-emerald-400 mt-1">
+            <div className="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <div className="text-[11px] font-medium text-slate-500 dark:text-slate-400">{t('kpiMonthlyPiti')}</div>
+              <div className="text-xl sm:text-2xl font-extrabold text-emerald-600 dark:text-emerald-400 mt-1">
                 {fmtMoney(result.totalMonthlyPayment)}
-                <span className="text-xs font-normal text-slate-400">{t('perMonth')}</span>
+                <span className="text-xs font-normal text-slate-500 dark:text-slate-400">{t('perMonth')}</span>
               </div>
-              <div className="text-[11px] text-slate-400 mt-1">
+              <div className="text-[11px] text-slate-500 dark:text-slate-400 mt-1">
                 {t('kpiPrincipalInterest')}: {fmtMoney(result.monthlyPI)}
               </div>
             </div>
 
-            <div className="p-3.5 rounded-2xl bg-slate-900 border border-slate-800">
-              <div className="text-[11px] font-medium text-slate-400">{t('kpiLoanAmount')}</div>
-              <div className="text-xl sm:text-2xl font-extrabold text-sky-400 mt-1">
+            <div className="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <div className="text-[11px] font-medium text-slate-500 dark:text-slate-400">{t('kpiLoanAmount')}</div>
+              <div className="text-xl sm:text-2xl font-extrabold text-sky-600 dark:text-sky-400 mt-1">
                 {fmtMoney(result.loanAmount)}
               </div>
-              <div className="text-[11px] text-slate-400 mt-1">
+              <div className="text-[11px] text-slate-500 dark:text-slate-400 mt-1">
                 {t('kpiTotalInterest')}: {fmtCompact(result.totalInterestBase)}
               </div>
             </div>
 
-            <div className="p-3.5 rounded-2xl bg-slate-900 border border-slate-800">
-              <div className="text-[11px] font-medium text-slate-400">{t('kpiCashToClose')}</div>
-              <div className="text-xl sm:text-2xl font-extrabold text-amber-300 mt-1">
+            <div className="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <div className="text-[11px] font-medium text-slate-500 dark:text-slate-400">{t('kpiCashToClose')}</div>
+              <div className="text-xl sm:text-2xl font-extrabold text-amber-600 dark:text-amber-300 mt-1">
                 {fmtMoney(result.cashToClose)}
               </div>
-              <div className="text-[11px] text-slate-400 mt-1">
+              <div className="text-[11px] text-slate-500 dark:text-slate-400 mt-1">
                 {t('closingCostsShort')}: {fmtCompact(result.closingCostsAmount)}
               </div>
             </div>
 
-            <div className="p-3.5 rounded-2xl bg-slate-900 border border-slate-800">
-              <div className="text-[11px] font-medium text-slate-400">{t('kpiIncomeGuide')}</div>
-              <div className="text-xl sm:text-2xl font-extrabold text-slate-100 mt-1">
+            <div className="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <div className="text-[11px] font-medium text-slate-500 dark:text-slate-400">{t('kpiIncomeGuide')}</div>
+              <div className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-slate-100 mt-1">
                 {fmtMoney(incomeGuideAnnual)}
               </div>
-              <div className="text-[11px] text-slate-400 mt-1">
+              <div className="text-[11px] text-slate-500 dark:text-slate-400 mt-1">
                 {t('perYear')} ({input.region === 'US' ? '28%' : '35%'})
               </div>
             </div>
           </div>
 
           {/* 4-Mode Selector Tabs */}
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 p-1.5 rounded-2xl bg-slate-900 border border-slate-800">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 p-1.5 rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
             {modeTabs.map((tab) => {
               const active = mode === tab.id;
               return (
@@ -580,8 +580,8 @@ export function MortgageCalculatorView({
                   onClick={() => setMode(tab.id)}
                   className={`flex items-center justify-center gap-1.5 py-2 px-3 rounded-xl text-xs font-semibold transition-all ${
                     active
-                      ? 'bg-emerald-500 text-slate-950 shadow-sm'
-                      : 'text-slate-400 hover:text-slate-100 hover:bg-slate-800/70'
+                      ? 'bg-emerald-600 text-white shadow-sm'
+                      : 'text-slate-600 hover:text-slate-900 hover:bg-white/80 dark:text-slate-400 dark:hover:text-slate-100 dark:hover:bg-slate-800/70'
                   }`}
                 >
                   {tab.icon}
@@ -595,7 +595,7 @@ export function MortgageCalculatorView({
           {mode === 'payment' && (
             <div className="space-y-5">
               {/* SVG 1: Monthly PITI Donut */}
-              <div className="p-4 sm:p-5 rounded-2xl bg-slate-900 border border-slate-800 grid grid-cols-1 sm:grid-cols-12 gap-4 items-center">
+              <div className="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 grid grid-cols-1 sm:grid-cols-12 gap-4 items-center">
                 <div className="sm:col-span-5 flex justify-center">
                   <svg
                     viewBox="0 0 180 180"
@@ -604,13 +604,13 @@ export function MortgageCalculatorView({
                     aria-label={t('donutTitle')}
                   >
                     <g transform="rotate(-90 90 90)">
-                      <circle cx={90} cy={90} r={donutR} fill="none" stroke="#1e293b" strokeWidth={22} />
+                      <circle cx={90} cy={90} r={donutR} fill="none" className="stroke-slate-200 dark:stroke-slate-800" strokeWidth={22} />
                       <circle
                         cx={90}
                         cy={90}
                         r={donutR}
                         fill="none"
-                        stroke="#a78bfa"
+                        stroke="#8b5cf6"
                         strokeWidth={22}
                         strokeDasharray={`${hoaLen} ${donutC}`}
                         strokeDashoffset={-(piLen + taxLen + insLen + pmiLen)}
@@ -640,7 +640,7 @@ export function MortgageCalculatorView({
                         cy={90}
                         r={donutR}
                         fill="none"
-                        stroke="#38bdf8"
+                        stroke="#0ea5e9"
                         strokeWidth={22}
                         strokeDasharray={`${taxLen} ${donutC}`}
                         strokeDashoffset={-piLen}
@@ -656,79 +656,79 @@ export function MortgageCalculatorView({
                         strokeDashoffset={0}
                       />
                     </g>
-                    <text x={90} y={86} textAnchor="middle" fill="#f8fafc" fontSize={16} fontWeight={800}>
+                    <text x={90} y={86} textAnchor="middle" className="fill-slate-900 dark:fill-slate-100" fontSize={16} fontWeight={800}>
                       {fmtMoney(result.totalMonthlyPayment)}
                     </text>
-                    <text x={90} y={104} textAnchor="middle" fill="#94a3b8" fontSize={10}>
+                    <text x={90} y={104} textAnchor="middle" className="fill-slate-500 dark:fill-slate-400" fontSize={10}>
                       {t('perMonth')}
                     </text>
                   </svg>
                 </div>
 
                 <div className="sm:col-span-7 space-y-2 text-xs sm:text-sm">
-                  <h4 className="text-xs font-bold uppercase tracking-wider text-slate-300 mb-1">
+                  <h4 className="text-xs font-bold uppercase tracking-wider text-slate-700 dark:text-slate-300 mb-1">
                     {t('donutTitle')}
                   </h4>
-                  <div className="flex items-center justify-between p-2 rounded-xl bg-slate-950 border border-slate-800">
-                    <span className="inline-flex items-center gap-2 text-slate-300">
-                      <span className="w-2.5 h-2.5 rounded-full bg-emerald-400" />
+                  <div className="flex items-center justify-between p-2 rounded-xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
+                    <span className="inline-flex items-center gap-2 text-slate-600 dark:text-slate-300">
+                      <span className="w-2.5 h-2.5 rounded-full bg-emerald-500" />
                       {t('slicePI')}
                     </span>
-                    <span className="font-bold text-slate-100">{fmtMoney(result.monthlyPI)}</span>
+                    <span className="font-bold text-slate-900 dark:text-slate-100">{fmtMoney(result.monthlyPI)}</span>
                   </div>
-                  <div className="flex items-center justify-between p-2 rounded-xl bg-slate-950 border border-slate-800">
-                    <span className="inline-flex items-center gap-2 text-slate-300">
-                      <span className="w-2.5 h-2.5 rounded-full bg-sky-400" />
+                  <div className="flex items-center justify-between p-2 rounded-xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
+                    <span className="inline-flex items-center gap-2 text-slate-600 dark:text-slate-300">
+                      <span className="w-2.5 h-2.5 rounded-full bg-sky-500" />
                       {t('sliceTax')}
                     </span>
-                    <span className="font-bold text-slate-100">{fmtMoney(result.monthlyPropertyTax)}</span>
+                    <span className="font-bold text-slate-900 dark:text-slate-100">{fmtMoney(result.monthlyPropertyTax)}</span>
                   </div>
-                  <div className="flex items-center justify-between p-2 rounded-xl bg-slate-950 border border-slate-800">
-                    <span className="inline-flex items-center gap-2 text-slate-300">
-                      <span className="w-2.5 h-2.5 rounded-full bg-amber-400" />
+                  <div className="flex items-center justify-between p-2 rounded-xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
+                    <span className="inline-flex items-center gap-2 text-slate-600 dark:text-slate-300">
+                      <span className="w-2.5 h-2.5 rounded-full bg-amber-500" />
                       {t('sliceInsurance')}
                     </span>
-                    <span className="font-bold text-slate-100">{fmtMoney(result.monthlyInsurance)}</span>
+                    <span className="font-bold text-slate-900 dark:text-slate-100">{fmtMoney(result.monthlyInsurance)}</span>
                   </div>
-                  <div className="flex items-center justify-between p-2 rounded-xl bg-slate-950 border border-slate-800">
-                    <span className="inline-flex items-center gap-2 text-slate-300">
-                      <span className="w-2.5 h-2.5 rounded-full bg-rose-400" />
+                  <div className="flex items-center justify-between p-2 rounded-xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
+                    <span className="inline-flex items-center gap-2 text-slate-600 dark:text-slate-300">
+                      <span className="w-2.5 h-2.5 rounded-full bg-rose-500" />
                       {t('slicePmi')}
                       {result.pmiDropMonthBase && (
-                        <span className="text-[10px] text-rose-300">
+                        <span className="text-[10px] text-rose-600 dark:text-rose-300">
                           ({t('pmiAutoDropNote')} {Math.round(result.pmiDropMonthBase)} {t('monthsShort')})
                         </span>
                       )}
                     </span>
-                    <span className="font-bold text-rose-300">{fmtMoney(result.monthlyPmiInitial)}</span>
+                    <span className="font-bold text-rose-600 dark:text-rose-300">{fmtMoney(result.monthlyPmiInitial)}</span>
                   </div>
-                  <div className="flex items-center justify-between p-2 rounded-xl bg-slate-950 border border-slate-800">
-                    <span className="inline-flex items-center gap-2 text-slate-300">
-                      <span className="w-2.5 h-2.5 rounded-full bg-violet-400" />
+                  <div className="flex items-center justify-between p-2 rounded-xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
+                    <span className="inline-flex items-center gap-2 text-slate-600 dark:text-slate-300">
+                      <span className="w-2.5 h-2.5 rounded-full bg-violet-500" />
                       {t('sliceHoa')}
                     </span>
-                    <span className="font-bold text-slate-100">{fmtMoney(result.monthlyHoa)}</span>
+                    <span className="font-bold text-slate-900 dark:text-slate-100">{fmtMoney(result.monthlyHoa)}</span>
                   </div>
                 </div>
               </div>
 
               {/* SVG 2: Amortization Balance vs Home Equity Chart */}
-              <div className="p-4 sm:p-5 rounded-2xl bg-slate-900 border border-slate-800">
+              <div className="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
                 <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-                  <h4 className="text-xs font-bold uppercase tracking-wider text-slate-300">
+                  <h4 className="text-xs font-bold uppercase tracking-wider text-slate-700 dark:text-slate-300">
                     {t('chartTitle')}
                   </h4>
-                  <div className="flex flex-wrap items-center gap-3 text-[11px] text-slate-400">
+                  <div className="flex flex-wrap items-center gap-3 text-[11px] text-slate-500 dark:text-slate-400">
                     <span className="inline-flex items-center gap-1.5">
                       <span className="w-2.5 h-2.5 rounded-sm bg-emerald-500/50" />
                       {t('legendEquity')}
                     </span>
                     <span className="inline-flex items-center gap-1.5">
-                      <span className="w-3 border-t-2 border-sky-400" />
+                      <span className="w-3 border-t-2 border-sky-500" />
                       {t('legendBaseBalance')}
                     </span>
                     <span className="inline-flex items-center gap-1.5">
-                      <span className="w-3 border-t-2 border-dashed border-amber-400" />
+                      <span className="w-3 border-t-2 border-dashed border-amber-500" />
                       {t('legendAccelBalance')}
                     </span>
                   </div>
@@ -743,26 +743,26 @@ export function MortgageCalculatorView({
                     const y = padT + plotH - frac * plotH;
                     return (
                       <g key={frac}>
-                        <line x1={padL} y1={y} x2={chartW - padR} y2={y} stroke="#1e293b" strokeWidth={1} />
-                        <text x={padL - 8} y={y + 4} textAnchor="end" fill="#94a3b8" fontSize={10}>
+                        <line x1={padL} y1={y} x2={chartW - padR} y2={y} className="stroke-slate-200 dark:stroke-slate-800" strokeWidth={1} />
+                        <text x={padL - 8} y={y + 4} textAnchor="end" className="fill-slate-500 dark:fill-slate-400" fontSize={10}>
                           {fmtCompact(maxY * frac)}
                         </text>
                       </g>
                     );
                   })}
                   <path d={equityAreaPath} fill="#10b981" fillOpacity={0.22} />
-                  <path d={baseBalancePath} fill="none" stroke="#38bdf8" strokeWidth={2.5} />
+                  <path d={baseBalancePath} fill="none" stroke="#0ea5e9" strokeWidth={2.5} />
                   {result.hasAcceleration && (
                     <path
                       d={accelBalancePath}
                       fill="none"
-                      stroke="#f59e0b"
+                      stroke="#d97706"
                       strokeWidth={2}
                       strokeDasharray="5 4"
                     />
                   )}
                   {xTickYears.map((yr) => (
-                    <text key={yr} x={sx(yr)} y={chartH - 8} textAnchor="middle" fill="#94a3b8" fontSize={10}>
+                    <text key={yr} x={sx(yr)} y={chartH - 8} textAnchor="middle" className="fill-slate-500 dark:fill-slate-400" fontSize={10}>
                       {t('yearPrefix')} {yr}
                     </text>
                   ))}
@@ -774,12 +774,12 @@ export function MortgageCalculatorView({
           {/* TAB 2: 15 / 20 / 30-YR TERM & RATE STRESS COMPARE */}
           {mode === 'compare' && (
             <div className="space-y-4">
-              <div className="p-4 sm:p-5 rounded-2xl bg-slate-900 border border-slate-800 space-y-3">
-                <h4 className="text-sm font-bold text-slate-100">{t('compareTermTitle')}</h4>
+              <div className="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+                <h4 className="text-sm font-bold text-slate-900 dark:text-slate-100">{t('compareTermTitle')}</h4>
                 <div className="overflow-x-auto">
                   <table className="w-full text-left border-collapse text-xs sm:text-sm">
                     <thead>
-                      <tr className="border-b border-slate-800 text-slate-400 text-[11px] uppercase">
+                      <tr className="border-b border-slate-200 dark:border-slate-800 text-slate-500 dark:text-slate-400 text-[11px] uppercase">
                         <th className="py-2 pr-2">{t('colTerm')}</th>
                         <th className="py-2 px-2 text-right">{t('colMonthlyPI')}</th>
                         <th className="py-2 px-2 text-right">{t('colMonthlyPiti')}</th>
@@ -787,23 +787,23 @@ export function MortgageCalculatorView({
                         <th className="py-2 pl-2 text-right">{t('colVs30Yr')}</th>
                       </tr>
                     </thead>
-                    <tbody className="divide-y divide-slate-800/80">
+                    <tbody className="divide-y divide-slate-200 dark:divide-slate-800/80">
                       {result.termComparison.map((row) => (
                         <tr
                           key={row.termYears}
-                          className={row.termYears === input.loanTermYears ? 'bg-emerald-500/10' : ''}
+                          className={row.termYears === input.loanTermYears ? 'bg-emerald-50 dark:bg-emerald-500/10' : ''}
                         >
-                          <td className="py-2.5 pr-2 font-semibold text-slate-100">
+                          <td className="py-2.5 pr-2 font-semibold text-slate-900 dark:text-slate-100">
                             {row.termYears} {t('yearsShort')}
                           </td>
-                          <td className="py-2.5 px-2 text-right text-slate-200">{fmtMoney(row.monthlyPI)}</td>
-                          <td className="py-2.5 px-2 text-right font-bold text-sky-300">
+                          <td className="py-2.5 px-2 text-right text-slate-700 dark:text-slate-200">{fmtMoney(row.monthlyPI)}</td>
+                          <td className="py-2.5 px-2 text-right font-bold text-sky-600 dark:text-sky-300">
                             {fmtMoney(row.totalMonthlyPiti)}
                           </td>
-                          <td className="py-2.5 px-2 text-right text-slate-300">
+                          <td className="py-2.5 px-2 text-right text-slate-600 dark:text-slate-300">
                             {fmtMoney(row.totalInterest)}
                           </td>
-                          <td className="py-2.5 pl-2 text-right font-bold text-emerald-400">
+                          <td className="py-2.5 pl-2 text-right font-bold text-emerald-600 dark:text-emerald-400">
                             {row.interestDeltaVs30 === 0 ? '—' : fmtMoney(row.interestDeltaVs30)}
                           </td>
                         </tr>
@@ -813,29 +813,29 @@ export function MortgageCalculatorView({
                 </div>
               </div>
 
-              <div className="p-4 sm:p-5 rounded-2xl bg-slate-900 border border-slate-800 space-y-3">
-                <h4 className="text-sm font-bold text-slate-100">{t('stressTitle')}</h4>
+              <div className="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+                <h4 className="text-sm font-bold text-slate-900 dark:text-slate-100">{t('stressTitle')}</h4>
                 <div className="overflow-x-auto">
                   <table className="w-full text-left border-collapse text-xs sm:text-sm">
                     <thead>
-                      <tr className="border-b border-slate-800 text-slate-400 text-[11px] uppercase">
+                      <tr className="border-b border-slate-200 dark:border-slate-800 text-slate-500 dark:text-slate-400 text-[11px] uppercase">
                         <th className="py-2 pr-2">{t('colRate')}</th>
                         <th className="py-2 px-2 text-right">{t('colMonthlyPI')}</th>
                         <th className="py-2 px-2 text-right">{t('colMonthlyPiti')}</th>
                         <th className="py-2 pl-2 text-right">{t('colTotalInterest')}</th>
                       </tr>
                     </thead>
-                    <tbody className="divide-y divide-slate-800/80">
+                    <tbody className="divide-y divide-slate-200 dark:divide-slate-800/80">
                       {result.rateStress.map((row) => (
-                        <tr key={row.offsetPct} className={row.offsetPct === 0 ? 'bg-slate-800/50' : ''}>
-                          <td className="py-2.5 pr-2 font-semibold text-slate-100">
+                        <tr key={row.offsetPct} className={row.offsetPct === 0 ? 'bg-slate-100/80 dark:bg-slate-800/50' : ''}>
+                          <td className="py-2.5 pr-2 font-semibold text-slate-900 dark:text-slate-100">
                             {fmtNum(row.ratePct, 2)}%
                           </td>
-                          <td className="py-2.5 px-2 text-right text-slate-200">{fmtMoney(row.monthlyPI)}</td>
-                          <td className="py-2.5 px-2 text-right font-bold text-emerald-400">
+                          <td className="py-2.5 px-2 text-right text-slate-700 dark:text-slate-200">{fmtMoney(row.monthlyPI)}</td>
+                          <td className="py-2.5 px-2 text-right font-bold text-emerald-600 dark:text-emerald-400">
                             {fmtMoney(row.totalMonthlyPiti)}
                           </td>
-                          <td className="py-2.5 pl-2 text-right text-amber-300">
+                          <td className="py-2.5 pl-2 text-right text-amber-600 dark:text-amber-300">
                             {fmtMoney(row.totalInterest)}
                           </td>
                         </tr>
@@ -849,14 +849,14 @@ export function MortgageCalculatorView({
 
           {/* TAB 3: PAYOFF ACCELERATION & BIWEEKLY SAVINGS */}
           {mode === 'payoff' && (
-            <div className="p-4 sm:p-5 rounded-2xl bg-slate-900 border border-slate-800 space-y-5">
+            <div className="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-5">
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <h4 className="text-sm font-bold text-slate-100">{t('payoffTitle')}</h4>
+                <h4 className="text-sm font-bold text-slate-900 dark:text-slate-100">{t('payoffTitle')}</h4>
                 <span
                   className={`px-2.5 py-1 rounded-full text-xs font-bold border ${
                     result.hasAcceleration
-                      ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30'
-                      : 'bg-slate-800 text-slate-300 border-slate-700'
+                      ? 'bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-500/15 dark:text-emerald-300 dark:border-emerald-500/30'
+                      : 'bg-white text-slate-600 border-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:border-slate-700'
                   }`}
                 >
                   {result.hasAcceleration ? t('payoffActiveBadge') : t('payoffBaseBadge')}
@@ -864,31 +864,31 @@ export function MortgageCalculatorView({
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <div className="p-4 rounded-2xl bg-slate-950 border border-emerald-500/30">
-                  <div className="text-xs font-semibold text-emerald-300">
+                <div className="p-4 rounded-2xl bg-white dark:bg-slate-950 border border-emerald-200 dark:border-emerald-500/30">
+                  <div className="text-xs font-semibold text-emerald-700 dark:text-emerald-300">
                     {t('payoffInterestSaved')}
                   </div>
-                  <div className="text-2xl sm:text-3xl font-extrabold text-emerald-400 mt-1">
+                  <div className="text-2xl sm:text-3xl font-extrabold text-emerald-600 dark:text-emerald-400 mt-1">
                     {fmtMoney(result.interestSaved)}
                   </div>
                 </div>
-                <div className="p-4 rounded-2xl bg-slate-950 border border-sky-500/30">
-                  <div className="text-xs font-semibold text-sky-300">{t('payoffTimeSaved')}</div>
-                  <div className="text-2xl sm:text-3xl font-extrabold text-sky-400 mt-1">
+                <div className="p-4 rounded-2xl bg-white dark:bg-slate-950 border border-sky-200 dark:border-sky-500/30">
+                  <div className="text-xs font-semibold text-sky-700 dark:text-sky-300">{t('payoffTimeSaved')}</div>
+                  <div className="text-2xl sm:text-3xl font-extrabold text-sky-600 dark:text-sky-400 mt-1">
                     {result.monthsSaved} {t('monthsShort')}{' '}
-                    <span className="text-sm font-medium text-slate-400">
+                    <span className="text-sm font-medium text-slate-500 dark:text-slate-400">
                       ({fmtNum(result.monthsSaved / 12, 1)} {t('yearsShort')})
                     </span>
                   </div>
                 </div>
               </div>
 
-              <div className="p-4 rounded-2xl bg-amber-500/10 border border-amber-500/30 space-y-1.5">
-                <div className="text-xs font-bold text-amber-300">{t('payoffBiweeklyTitle')}</div>
-                <p className="text-xs sm:text-sm text-slate-300">
+              <div className="p-4 rounded-2xl bg-amber-50 dark:bg-amber-500/10 border border-amber-200 dark:border-amber-500/30 space-y-1.5">
+                <div className="text-xs font-bold text-amber-800 dark:text-amber-300">{t('payoffBiweeklyTitle')}</div>
+                <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300">
                   {t('payoffBiweeklyDesc')}:{' '}
-                  <strong className="text-emerald-300">{fmtMoney(result.biweeklyInterestSaved)}</strong>{' '}
-                  / <strong className="text-sky-300">{result.biweeklyMonthsSaved} {t('monthsShort')}</strong>
+                  <strong className="text-emerald-700 dark:text-emerald-300">{fmtMoney(result.biweeklyInterestSaved)}</strong>{' '}
+                  / <strong className="text-sky-700 dark:text-sky-300">{result.biweeklyMonthsSaved} {t('monthsShort')}</strong>
                 </p>
               </div>
             </div>
@@ -896,12 +896,12 @@ export function MortgageCalculatorView({
 
           {/* TAB 4: YEAR-BY-YEAR AMORTIZATION SCHEDULE */}
           {mode === 'schedule' && (
-            <div className="p-4 sm:p-5 rounded-2xl bg-slate-900 border border-slate-800 space-y-3">
-              <h4 className="text-sm font-bold text-slate-100">{t('scheduleTitle')}</h4>
+            <div className="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+              <h4 className="text-sm font-bold text-slate-900 dark:text-slate-100">{t('scheduleTitle')}</h4>
               <div className="max-h-96 overflow-auto">
                 <table className="w-full text-left border-collapse text-xs">
-                  <thead className="sticky top-0 bg-slate-900">
-                    <tr className="border-b border-slate-800 text-slate-400 text-[11px] uppercase">
+                  <thead className="sticky top-0 bg-slate-50 dark:bg-slate-900">
+                    <tr className="border-b border-slate-200 dark:border-slate-800 text-slate-500 dark:text-slate-400 text-[11px] uppercase">
                       <th className="py-2 pr-2">{t('colYear')}</th>
                       <th className="py-2 px-2 text-right">{t('colAnnualPrincipal')}</th>
                       <th className="py-2 px-2 text-right">{t('colAnnualInterest')}</th>
@@ -910,23 +910,23 @@ export function MortgageCalculatorView({
                       <th className="py-2 pl-2 text-right">{t('colHomeEquity')}</th>
                     </tr>
                   </thead>
-                  <tbody className="divide-y divide-slate-800/70">
+                  <tbody className="divide-y divide-slate-200 dark:divide-slate-800/70">
                     {result.schedule.map((row) => (
-                      <tr key={row.year} className="hover:bg-slate-800/40">
-                        <td className="py-2 pr-2 font-semibold text-slate-300">{row.year}</td>
-                        <td className="py-2 px-2 text-right text-emerald-400">
+                      <tr key={row.year} className="hover:bg-slate-100/70 dark:hover:bg-slate-800/40">
+                        <td className="py-2 pr-2 font-semibold text-slate-700 dark:text-slate-300">{row.year}</td>
+                        <td className="py-2 px-2 text-right text-emerald-600 dark:text-emerald-400">
                           {fmtMoney(row.annualPrincipal)}
                         </td>
-                        <td className="py-2 px-2 text-right text-amber-300">
+                        <td className="py-2 px-2 text-right text-amber-600 dark:text-amber-300">
                           {fmtMoney(row.annualInterest)}
                         </td>
-                        <td className="py-2 px-2 text-right text-slate-300">
+                        <td className="py-2 px-2 text-right text-slate-600 dark:text-slate-300">
                           {fmtMoney(row.cumulativeInterest)}
                         </td>
-                        <td className="py-2 px-2 text-right font-bold text-sky-300">
+                        <td className="py-2 px-2 text-right font-bold text-sky-600 dark:text-sky-300">
                           {fmtMoney(row.endBalanceBase)}
                         </td>
-                        <td className="py-2 pl-2 text-right text-slate-100">
+                        <td className="py-2 pl-2 text-right text-slate-900 dark:text-slate-100">
                           {fmtMoney(row.homeEquityBase)}
                         </td>
                       </tr>

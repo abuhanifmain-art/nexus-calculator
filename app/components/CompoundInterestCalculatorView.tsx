@@ -219,7 +219,7 @@ export function CompoundInterestCalculatorView({
     }
   };
 
-  // SVG 1: Stacked Growth Trajectory Chart (Principal+Deposits vs After-Tax Total + Dashed Real Curve)
+  // SVG 1: Stacked Growth Trajectory Chart
   const chartW = 560;
   const chartH = 220;
   const padL = 56;
@@ -266,7 +266,7 @@ export function CompoundInterestCalculatorView({
     [result.schedule, maxY, maxYear]
   );
 
-  // SVG 2: Final Wealth Composition Donut (Initial Principal / Contributions / Net Interest / Tax Drag)
+  // SVG 2: Final Wealth Composition Donut
   const donutR = 62;
   const donutC = 2 * Math.PI * donutR;
   const grossDenominator = Math.max(1, result.endBalanceGross);
@@ -304,13 +304,13 @@ export function CompoundInterestCalculatorView({
 
   return (
     <div
-      className="w-full rounded-3xl bg-slate-950 text-slate-100 border border-slate-800 shadow-2xl overflow-hidden"
+      className="w-full rounded-3xl bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 border border-slate-200 dark:border-slate-800 shadow-sm dark:shadow-2xl overflow-hidden"
       aria-label={headingTitle}
     >
       {/* Top Bar */}
-      <div className="px-5 py-4 sm:px-6 border-b border-slate-800 bg-slate-900/70 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+      <div className="px-5 py-4 sm:px-6 border-b border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/70 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
         <div className="flex flex-wrap items-center gap-2">
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 dark:bg-emerald-500/15 dark:text-emerald-300 dark:border-emerald-500/30">
             <Sparkles className="w-3.5 h-3.5" />
             {t('badge')}
           </span>
@@ -321,15 +321,15 @@ export function CompoundInterestCalculatorView({
           <button
             type="button"
             onClick={handleShare}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition-colors"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-slate-200 dark:border-slate-700 transition-colors"
           >
-            {copiedLink ? <Check className="w-3.5 h-3.5 text-emerald-400" /> : <Share2 className="w-3.5 h-3.5" />}
+            {copiedLink ? <Check className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" /> : <Share2 className="w-3.5 h-3.5" />}
             {copiedLink ? t('copiedBtn') : t('shareBtn')}
           </button>
           <button
             type="button"
             onClick={handleExportCsv}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition-colors"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-slate-200 dark:border-slate-700 transition-colors"
           >
             <Download className="w-3.5 h-3.5" />
             {t('csvBtn')}
@@ -337,7 +337,7 @@ export function CompoundInterestCalculatorView({
           <button
             type="button"
             onClick={handleReset}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 transition-colors"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-white hover:bg-slate-100 text-slate-600 border border-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-slate-300 dark:border-slate-700 transition-colors"
           >
             <RotateCcw className="w-3.5 h-3.5" />
             {t('resetBtn')}
@@ -346,8 +346,8 @@ export function CompoundInterestCalculatorView({
       </div>
 
       {/* Regional Market Presets */}
-      <div className="px-5 py-3 sm:px-6 border-b border-slate-800/80 bg-slate-900/40 flex flex-wrap items-center gap-2">
-        <span className="text-xs font-semibold uppercase tracking-wider text-slate-400 mr-1">
+      <div className="px-5 py-3 sm:px-6 border-b border-slate-200/80 dark:border-slate-800/80 bg-slate-50/40 dark:bg-slate-900/40 flex flex-wrap items-center gap-2">
+        <span className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mr-1">
           {t('regionLabel')}
         </span>
         {regionButtons.map((btn) => {
@@ -359,8 +359,8 @@ export function CompoundInterestCalculatorView({
               onClick={() => setInput(clonePreset(btn.code))}
               className={`px-3 py-1.5 rounded-xl text-xs font-semibold transition-all border ${
                 active
-                  ? 'bg-emerald-500/20 text-emerald-300 border-emerald-500/50 shadow-sm'
-                  : 'bg-slate-900 text-slate-400 border-slate-800 hover:text-slate-200 hover:border-slate-700'
+                  ? 'bg-emerald-600 text-white border-emerald-600 dark:bg-emerald-500/20 dark:text-emerald-300 dark:border-emerald-500/50 shadow-sm'
+                  : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-100 hover:text-slate-900 dark:bg-slate-900 dark:text-slate-400 dark:border-slate-800 dark:hover:text-slate-200 dark:hover:border-slate-700'
               }`}
             >
               {btn.label}
@@ -372,9 +372,9 @@ export function CompoundInterestCalculatorView({
       {/* Main 12-Col Grid */}
       <div className="grid grid-cols-1 lg:grid-cols-12">
         {/* LEFT COLUMN: Inputs */}
-        <div className="lg:col-span-4 p-5 sm:p-6 border-b lg:border-b-0 lg:border-r border-slate-800 space-y-4 bg-slate-900/30">
+        <div className="lg:col-span-4 p-5 sm:p-6 border-b lg:border-b-0 lg:border-r border-slate-200 dark:border-slate-800 space-y-4 bg-slate-50/50 dark:bg-slate-900/30">
           <div>
-            <label className="block text-xs font-semibold text-slate-300 mb-1.5">
+            <label className="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">
               {t('principalLabel')}
             </label>
             <div className="relative">
@@ -387,13 +387,13 @@ export function CompoundInterestCalculatorView({
                 step={500}
                 value={input.initialPrincipal}
                 onChange={(e) => updateField('initialPrincipal', parseNonNeg(e.target.value, 0))}
-                className="w-full pl-7 pr-3 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm font-semibold text-slate-100 focus:border-emerald-500 focus:outline-none"
+                className="w-full pl-7 pr-3 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-sm font-semibold text-slate-900 dark:text-slate-100 focus:border-emerald-500 focus:outline-none"
               />
             </div>
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-300 mb-1.5">
+            <label className="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">
               {t('monthlyContribLabel')}
             </label>
             <div className="relative">
@@ -406,14 +406,14 @@ export function CompoundInterestCalculatorView({
                 step={50}
                 value={input.monthlyContribution}
                 onChange={(e) => updateField('monthlyContribution', parseNonNeg(e.target.value, 0))}
-                className="w-full pl-7 pr-3 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm font-semibold text-slate-100 focus:border-emerald-500 focus:outline-none"
+                className="w-full pl-7 pr-3 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-sm font-semibold text-slate-900 dark:text-slate-100 focus:border-emerald-500 focus:outline-none"
               />
             </div>
           </div>
 
           <div className="grid grid-cols-2 gap-3">
             <div>
-              <label className="block text-xs font-semibold text-slate-300 mb-1.5">
+              <label className="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">
                 {t('annualRateLabel')}
               </label>
               <input
@@ -423,11 +423,11 @@ export function CompoundInterestCalculatorView({
                 step={0.1}
                 value={input.annualRatePct}
                 onChange={(e) => updateField('annualRatePct', parseNonNeg(e.target.value, 0))}
-                className="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm font-semibold text-emerald-300 focus:border-emerald-500 focus:outline-none"
+                className="w-full px-3 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-sm font-semibold text-emerald-700 dark:text-emerald-300 focus:border-emerald-500 focus:outline-none"
               />
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-300 mb-1.5">
+              <label className="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">
                 {t('yearsLabel')}
               </label>
               <input
@@ -439,20 +439,20 @@ export function CompoundInterestCalculatorView({
                 onChange={(e) =>
                   updateField('years', Math.max(1, Math.min(80, parseNonNeg(e.target.value, 1))))
                 }
-                className="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm font-semibold text-slate-100 focus:border-emerald-500 focus:outline-none"
+                className="w-full px-3 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-sm font-semibold text-slate-900 dark:text-slate-100 focus:border-emerald-500 focus:outline-none"
               />
             </div>
           </div>
 
           <div className="grid grid-cols-2 gap-3">
             <div>
-              <label className="block text-xs font-semibold text-slate-300 mb-1.5">
+              <label className="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">
                 {t('frequencyLabel')}
               </label>
               <select
                 value={input.frequency}
                 onChange={(e) => updateField('frequency', e.target.value as CompoundFrequency)}
-                className="w-full px-2.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-xs sm:text-sm font-medium text-slate-100 focus:border-emerald-500 focus:outline-none"
+                className="w-full px-2.5 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-xs sm:text-sm font-medium text-slate-900 dark:text-slate-100 focus:border-emerald-500 focus:outline-none"
               >
                 <option value="annual">{t('freqAnnual')}</option>
                 <option value="semiannual">{t('freqSemiannual')}</option>
@@ -463,13 +463,13 @@ export function CompoundInterestCalculatorView({
               </select>
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-300 mb-1.5">
+              <label className="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">
                 {t('timingLabel')}
               </label>
               <select
                 value={input.timing}
                 onChange={(e) => updateField('timing', e.target.value as ContributionTiming)}
-                className="w-full px-2.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-xs sm:text-sm font-medium text-slate-100 focus:border-emerald-500 focus:outline-none"
+                className="w-full px-2.5 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-xs sm:text-sm font-medium text-slate-900 dark:text-slate-100 focus:border-emerald-500 focus:outline-none"
               >
                 <option value="end">{t('timingEnd')}</option>
                 <option value="start">{t('timingStart')}</option>
@@ -478,9 +478,9 @@ export function CompoundInterestCalculatorView({
           </div>
 
           {/* Real-World Adjustments */}
-          <div className="pt-3 border-t border-slate-800 grid grid-cols-3 gap-2.5">
+          <div className="pt-3 border-t border-slate-200 dark:border-slate-800 grid grid-cols-3 gap-2.5">
             <div>
-              <label className="block text-[11px] font-semibold text-slate-400 mb-1">
+              <label className="block text-[11px] font-semibold text-slate-600 dark:text-slate-400 mb-1">
                 {t('inflationLabel')}
               </label>
               <input
@@ -490,11 +490,11 @@ export function CompoundInterestCalculatorView({
                 step={0.1}
                 value={input.inflationRatePct}
                 onChange={(e) => updateField('inflationRatePct', parseNonNeg(e.target.value, 0))}
-                className="w-full px-2.5 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs font-semibold text-amber-300 focus:border-emerald-500 focus:outline-none"
+                className="w-full px-2.5 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-xs font-semibold text-amber-700 dark:text-amber-300 focus:border-emerald-500 focus:outline-none"
               />
             </div>
             <div>
-              <label className="block text-[11px] font-semibold text-slate-400 mb-1">
+              <label className="block text-[11px] font-semibold text-slate-600 dark:text-slate-400 mb-1">
                 {t('taxDragLabel')}
               </label>
               <input
@@ -504,11 +504,11 @@ export function CompoundInterestCalculatorView({
                 step={0.5}
                 value={input.taxDragPct}
                 onChange={(e) => updateField('taxDragPct', parseNonNeg(e.target.value, 0))}
-                className="w-full px-2.5 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs font-semibold text-rose-300 focus:border-emerald-500 focus:outline-none"
+                className="w-full px-2.5 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-xs font-semibold text-rose-700 dark:text-rose-300 focus:border-emerald-500 focus:outline-none"
               />
             </div>
             <div>
-              <label className="block text-[11px] font-semibold text-slate-400 mb-1">
+              <label className="block text-[11px] font-semibold text-slate-600 dark:text-slate-400 mb-1">
                 {t('stepUpLabel')}
               </label>
               <input
@@ -520,13 +520,13 @@ export function CompoundInterestCalculatorView({
                 onChange={(e) =>
                   updateField('annualContribStepUpPct', parseNonNeg(e.target.value, 0))
                 }
-                className="w-full px-2.5 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs font-semibold text-sky-300 focus:border-emerald-500 focus:outline-none"
+                className="w-full px-2.5 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-xs font-semibold text-sky-700 dark:text-sky-300 focus:border-emerald-500 focus:outline-none"
               />
             </div>
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-300 mb-1.5">
+            <label className="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">
               {t('targetGoalLabel')}
             </label>
             <div className="relative">
@@ -539,59 +539,59 @@ export function CompoundInterestCalculatorView({
                 step={10000}
                 value={input.targetGoal}
                 onChange={(e) => updateField('targetGoal', parseNonNeg(e.target.value, 0))}
-                className="w-full pl-7 pr-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-sm font-semibold text-slate-100 focus:border-emerald-500 focus:outline-none"
+                className="w-full pl-7 pr-3 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-sm font-semibold text-slate-900 dark:text-slate-100 focus:border-emerald-500 focus:outline-none"
               />
             </div>
           </div>
         </div>
 
         {/* RIGHT COLUMN: KPIs, Mode Tabs, SVGs & Analytical Views */}
-        <div className="lg:col-span-8 p-5 sm:p-6 space-y-5">
+        <div className="lg:col-span-8 p-5 sm:p-6 space-y-5 bg-white dark:bg-slate-950">
           {/* 4-Card KPI Strip */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-            <div className="p-3.5 rounded-2xl bg-slate-900 border border-slate-800">
-              <div className="text-[11px] font-medium text-slate-400">{t('kpiFutureValue')}</div>
-              <div className="text-xl sm:text-2xl font-extrabold text-emerald-400 mt-1">
+            <div className="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <div className="text-[11px] font-medium text-slate-500 dark:text-slate-400">{t('kpiFutureValue')}</div>
+              <div className="text-xl sm:text-2xl font-extrabold text-emerald-600 dark:text-emerald-400 mt-1">
                 {fmtMoney(result.endBalanceAfterTax)}
               </div>
-              <div className="text-[11px] text-slate-400 mt-1">
+              <div className="text-[11px] text-slate-500 dark:text-slate-400 mt-1">
                 {t('kpiDeposited')}: {fmtCompact(result.totalDeposited)}
               </div>
             </div>
 
-            <div className="p-3.5 rounded-2xl bg-slate-900 border border-slate-800">
-              <div className="text-[11px] font-medium text-slate-400">{t('kpiRealValue')}</div>
-              <div className="text-xl sm:text-2xl font-extrabold text-amber-300 mt-1">
+            <div className="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <div className="text-[11px] font-medium text-slate-500 dark:text-slate-400">{t('kpiRealValue')}</div>
+              <div className="text-xl sm:text-2xl font-extrabold text-amber-600 dark:text-amber-300 mt-1">
                 {fmtMoney(result.endBalanceReal)}
               </div>
-              <div className="text-[11px] text-slate-400 mt-1">
+              <div className="text-[11px] text-slate-500 dark:text-slate-400 mt-1">
                 {fmtNum(result.realApyPct)}% real
               </div>
             </div>
 
-            <div className="p-3.5 rounded-2xl bg-slate-900 border border-slate-800">
-              <div className="text-[11px] font-medium text-slate-400">{t('kpiTotalInterest')}</div>
-              <div className="text-xl sm:text-2xl font-extrabold text-sky-400 mt-1">
+            <div className="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <div className="text-[11px] font-medium text-slate-500 dark:text-slate-400">{t('kpiTotalInterest')}</div>
+              <div className="text-xl sm:text-2xl font-extrabold text-sky-600 dark:text-sky-400 mt-1">
                 +{fmtMoney(result.totalInterestNet)}
               </div>
-              <div className="text-[11px] text-slate-400 mt-1">
+              <div className="text-[11px] text-slate-500 dark:text-slate-400 mt-1">
                 {t('kpiCompBonus')}: +{fmtCompact(result.compoundingBonus)}
               </div>
             </div>
 
-            <div className="p-3.5 rounded-2xl bg-slate-900 border border-slate-800">
-              <div className="text-[11px] font-medium text-slate-400">{t('kpiApy')}</div>
-              <div className="text-xl sm:text-2xl font-extrabold text-slate-100 mt-1">
+            <div className="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <div className="text-[11px] font-medium text-slate-500 dark:text-slate-400">{t('kpiApy')}</div>
+              <div className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-slate-100 mt-1">
                 {fmtNum(result.apyPct)}%
               </div>
-              <div className="text-[11px] text-slate-400 mt-1">
+              <div className="text-[11px] text-slate-500 dark:text-slate-400 mt-1">
                 {t('kpiDoubling')}: {fmtNum(result.exactDoublingYears, 1)} {t('yearsShort')}
               </div>
             </div>
           </div>
 
           {/* 4 Mode Tabs */}
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 p-1.5 rounded-2xl bg-slate-900 border border-slate-800">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 p-1.5 rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
             {modeTabs.map((tab) => {
               const active = mode === tab.id;
               return (
@@ -601,8 +601,8 @@ export function CompoundInterestCalculatorView({
                   onClick={() => setMode(tab.id)}
                   className={`flex items-center justify-center gap-1.5 py-2 px-3 rounded-xl text-xs font-semibold transition-all ${
                     active
-                      ? 'bg-emerald-500 text-slate-950 shadow-sm'
-                      : 'text-slate-400 hover:text-slate-100 hover:bg-slate-800/70'
+                      ? 'bg-emerald-600 text-white shadow-sm'
+                      : 'text-slate-600 hover:text-slate-900 hover:bg-white/80 dark:text-slate-400 dark:hover:text-slate-100 dark:hover:bg-slate-800/70'
                   }`}
                 >
                   {tab.icon}
@@ -616,12 +616,12 @@ export function CompoundInterestCalculatorView({
           {mode === 'growth' && (
             <div className="space-y-5">
               {/* SVG 1: Stacked Growth Area + Real Purchasing Power Dashed Curve */}
-              <div className="p-4 sm:p-5 rounded-2xl bg-slate-900 border border-slate-800">
+              <div className="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
                 <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-                  <h4 className="text-xs font-bold uppercase tracking-wider text-slate-300">
+                  <h4 className="text-xs font-bold uppercase tracking-wider text-slate-700 dark:text-slate-300">
                     {t('chartTrajectoryTitle')}
                   </h4>
-                  <div className="flex flex-wrap items-center gap-3 text-[11px] text-slate-400">
+                  <div className="flex flex-wrap items-center gap-3 text-[11px] text-slate-500 dark:text-slate-400">
                     <span className="inline-flex items-center gap-1.5">
                       <span className="w-2.5 h-2.5 rounded-sm bg-sky-500" />
                       {t('legendDeposits')}
@@ -631,7 +631,7 @@ export function CompoundInterestCalculatorView({
                       {t('legendInterest')}
                     </span>
                     <span className="inline-flex items-center gap-1.5">
-                      <span className="w-3 border-t-2 border-dashed border-amber-400" />
+                      <span className="w-3 border-t-2 border-dashed border-amber-500" />
                       {t('legendReal')}
                     </span>
                   </div>
@@ -651,14 +651,14 @@ export function CompoundInterestCalculatorView({
                           y1={y}
                           x2={chartW - padR}
                           y2={y}
-                          stroke="#1e293b"
+                          className="stroke-slate-200 dark:stroke-slate-800"
                           strokeWidth={1}
                         />
                         <text
                           x={padL - 8}
                           y={y + 4}
                           textAnchor="end"
-                          fill="#94a3b8"
+                          className="fill-slate-500 dark:fill-slate-400"
                           fontSize={10}
                         >
                           {fmtCompact(maxY * frac)}
@@ -667,13 +667,13 @@ export function CompoundInterestCalculatorView({
                     );
                   })}
 
-                  <path d={afterTaxAreaPath} fill="#10b981" fillOpacity={0.28} />
-                  <path d={depositsAreaPath} fill="#38bdf8" fillOpacity={0.32} />
-                  <path d={afterTaxLinePath} fill="none" stroke="#10b981" strokeWidth={2.5} />
+                  <path d={afterTaxAreaPath} fill="#10b981" fillOpacity={0.22} />
+                  <path d={depositsAreaPath} fill="#0ea5e9" fillOpacity={0.28} />
+                  <path d={afterTaxLinePath} fill="none" stroke="#059669" strokeWidth={2.5} />
                   <path
                     d={realLinePath}
                     fill="none"
-                    stroke="#f59e0b"
+                    stroke="#d97706"
                     strokeWidth={2}
                     strokeDasharray="5 4"
                   />
@@ -684,7 +684,7 @@ export function CompoundInterestCalculatorView({
                       x={sx(yr)}
                       y={chartH - 8}
                       textAnchor="middle"
-                      fill="#94a3b8"
+                      className="fill-slate-500 dark:fill-slate-400"
                       fontSize={10}
                     >
                       {t('yearPrefix')} {yr}
@@ -694,7 +694,7 @@ export function CompoundInterestCalculatorView({
               </div>
 
               {/* SVG 2: Final Wealth Breakdown Donut */}
-              <div className="p-4 sm:p-5 rounded-2xl bg-slate-900 border border-slate-800 grid grid-cols-1 sm:grid-cols-12 gap-4 items-center">
+              <div className="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 grid grid-cols-1 sm:grid-cols-12 gap-4 items-center">
                 <div className="sm:col-span-5 flex justify-center">
                   <svg
                     viewBox="0 0 180 180"
@@ -708,7 +708,7 @@ export function CompoundInterestCalculatorView({
                         cy={90}
                         r={donutR}
                         fill="none"
-                        stroke="#1e293b"
+                        className="stroke-slate-200 dark:stroke-slate-800"
                         strokeWidth={22}
                       />
                       <circle
@@ -736,7 +736,7 @@ export function CompoundInterestCalculatorView({
                         cy={90}
                         r={donutR}
                         fill="none"
-                        stroke="#38bdf8"
+                        stroke="#0ea5e9"
                         strokeWidth={22}
                         strokeDasharray={`${contribLen} ${donutC}`}
                         strokeDashoffset={-initLen}
@@ -746,7 +746,7 @@ export function CompoundInterestCalculatorView({
                         cy={90}
                         r={donutR}
                         fill="none"
-                        stroke="#818cf8"
+                        stroke="#6366f1"
                         strokeWidth={22}
                         strokeDasharray={`${initLen} ${donutC}`}
                         strokeDashoffset={0}
@@ -756,55 +756,61 @@ export function CompoundInterestCalculatorView({
                       x={90}
                       y={86}
                       textAnchor="middle"
-                      fill="#f8fafc"
+                      className="fill-slate-900 dark:fill-slate-100"
                       fontSize={16}
                       fontWeight={800}
                     >
                       {fmtCompact(result.endBalanceAfterTax)}
                     </text>
-                    <text x={90} y={104} textAnchor="middle" fill="#94a3b8" fontSize={10}>
+                    <text
+                      x={90}
+                      y={104}
+                      textAnchor="middle"
+                      className="fill-slate-500 dark:fill-slate-400"
+                      fontSize={10}
+                    >
                       {input.years} {t('yearsShort')}
                     </text>
                   </svg>
                 </div>
 
                 <div className="sm:col-span-7 space-y-2.5 text-xs sm:text-sm">
-                  <h4 className="text-xs font-bold uppercase tracking-wider text-slate-300 mb-1">
+                  <h4 className="text-xs font-bold uppercase tracking-wider text-slate-700 dark:text-slate-300 mb-1">
                     {t('donutTitle')}
                   </h4>
-                  <div className="flex items-center justify-between p-2 rounded-xl bg-slate-950 border border-slate-800">
-                    <span className="inline-flex items-center gap-2 text-slate-300">
-                      <span className="w-2.5 h-2.5 rounded-full bg-indigo-400" />
+                  <div className="flex items-center justify-between p-2 rounded-xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
+                    <span className="inline-flex items-center gap-2 text-slate-600 dark:text-slate-300">
+                      <span className="w-2.5 h-2.5 rounded-full bg-indigo-500" />
                       {t('sliceInitial')}
                     </span>
-                    <span className="font-bold text-slate-100">
+                    <span className="font-bold text-slate-900 dark:text-slate-100">
                       {fmtMoney(result.initialPrincipal)} ({fmtNum(initRatio * 100, 1)}%)
                     </span>
                   </div>
-                  <div className="flex items-center justify-between p-2 rounded-xl bg-slate-950 border border-slate-800">
-                    <span className="inline-flex items-center gap-2 text-slate-300">
-                      <span className="w-2.5 h-2.5 rounded-full bg-sky-400" />
+                  <div className="flex items-center justify-between p-2 rounded-xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
+                    <span className="inline-flex items-center gap-2 text-slate-600 dark:text-slate-300">
+                      <span className="w-2.5 h-2.5 rounded-full bg-sky-500" />
                       {t('sliceContribs')}
                     </span>
-                    <span className="font-bold text-slate-100">
+                    <span className="font-bold text-slate-900 dark:text-slate-100">
                       {fmtMoney(result.totalContributions)} ({fmtNum(contribRatio * 100, 1)}%)
                     </span>
                   </div>
-                  <div className="flex items-center justify-between p-2 rounded-xl bg-slate-950 border border-slate-800">
-                    <span className="inline-flex items-center gap-2 text-slate-300">
-                      <span className="w-2.5 h-2.5 rounded-full bg-emerald-400" />
+                  <div className="flex items-center justify-between p-2 rounded-xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
+                    <span className="inline-flex items-center gap-2 text-slate-600 dark:text-slate-300">
+                      <span className="w-2.5 h-2.5 rounded-full bg-emerald-500" />
                       {t('sliceInterest')}
                     </span>
-                    <span className="font-bold text-emerald-400">
+                    <span className="font-bold text-emerald-600 dark:text-emerald-400">
                       +{fmtMoney(result.totalInterestNet)} ({fmtNum(netIntRatio * 100, 1)}%)
                     </span>
                   </div>
-                  <div className="flex items-center justify-between p-2 rounded-xl bg-slate-950 border border-slate-800">
-                    <span className="inline-flex items-center gap-2 text-slate-300">
-                      <span className="w-2.5 h-2.5 rounded-full bg-rose-400" />
+                  <div className="flex items-center justify-between p-2 rounded-xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
+                    <span className="inline-flex items-center gap-2 text-slate-600 dark:text-slate-300">
+                      <span className="w-2.5 h-2.5 rounded-full bg-rose-500" />
                       {t('sliceTaxDrag')} ({t('kpiTaxDrag')})
                     </span>
-                    <span className="font-bold text-rose-400">
+                    <span className="font-bold text-rose-600 dark:text-rose-400">
                       −{fmtMoney(result.totalTaxDrag)} ({fmtNum(taxRatio * 100, 1)}%)
                     </span>
                   </div>
@@ -816,38 +822,44 @@ export function CompoundInterestCalculatorView({
           {/* TAB 2: FREQUENCY & RATE SENSITIVITY COMPARE */}
           {mode === 'compare' && (
             <div className="space-y-4">
-              <div className="p-4 sm:p-5 rounded-2xl bg-slate-900 border border-slate-800 space-y-3">
-                <h4 className="text-sm font-bold text-slate-100">{t('compareFreqTitle')}</h4>
+              <div className="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+                <h4 className="text-sm font-bold text-slate-900 dark:text-slate-100">{t('compareFreqTitle')}</h4>
                 <div className="overflow-x-auto">
                   <table className="w-full text-left border-collapse text-xs sm:text-sm">
                     <thead>
-                      <tr className="border-b border-slate-800 text-slate-400 text-[11px] uppercase">
+                      <tr className="border-b border-slate-200 dark:border-slate-800 text-slate-500 dark:text-slate-400 text-[11px] uppercase">
                         <th className="py-2 pr-3">{t('colFrequency')}</th>
                         <th className="py-2 px-2 text-right">{t('colApy')}</th>
                         <th className="py-2 px-2 text-right">{t('colGrossBalance')}</th>
                         <th className="py-2 pl-2 text-right">{t('colVsAnnual')}</th>
                       </tr>
                     </thead>
-                    <tbody className="divide-y divide-slate-800/80">
+                    <tbody className="divide-y divide-slate-200 dark:divide-slate-800/80">
                       {result.frequencyComparison.map((row) => {
                         const isActive = row.id === input.frequency;
                         return (
                           <tr
                             key={row.id}
-                            className={isActive ? 'bg-emerald-500/10' : 'hover:bg-slate-800/40'}
+                            className={
+                              isActive
+                                ? 'bg-emerald-50 dark:bg-emerald-500/10'
+                                : 'hover:bg-slate-100/70 dark:hover:bg-slate-800/40'
+                            }
                           >
-                            <td className="py-2.5 pr-3 font-semibold text-slate-100">
+                            <td className="py-2.5 pr-3 font-semibold text-slate-900 dark:text-slate-100">
                               {freqLabel(row.id)}
                             </td>
-                            <td className="py-2.5 px-2 text-right text-sky-300 font-medium">
+                            <td className="py-2.5 px-2 text-right text-sky-600 dark:text-sky-300 font-medium">
                               {fmtNum(row.apyPct)}%
                             </td>
-                            <td className="py-2.5 px-2 text-right font-bold text-slate-100">
+                            <td className="py-2.5 px-2 text-right font-bold text-slate-900 dark:text-slate-100">
                               {fmtMoney(row.endBalanceGross)}
                             </td>
                             <td
                               className={`py-2.5 pl-2 text-right font-semibold ${
-                                row.deltaVsAnnual >= 0 ? 'text-emerald-400' : 'text-rose-400'
+                                row.deltaVsAnnual >= 0
+                                  ? 'text-emerald-600 dark:text-emerald-400'
+                                  : 'text-rose-600 dark:text-rose-400'
                               }`}
                             >
                               {row.deltaVsAnnual >= 0 ? '+' : ''}
@@ -861,35 +873,35 @@ export function CompoundInterestCalculatorView({
                 </div>
               </div>
 
-              <div className="p-4 sm:p-5 rounded-2xl bg-slate-900 border border-slate-800 space-y-3">
-                <h4 className="text-sm font-bold text-slate-100">{t('sensitivityTitle')}</h4>
+              <div className="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+                <h4 className="text-sm font-bold text-slate-900 dark:text-slate-100">{t('sensitivityTitle')}</h4>
                 <div className="overflow-x-auto">
                   <table className="w-full text-left border-collapse text-xs sm:text-sm">
                     <thead>
-                      <tr className="border-b border-slate-800 text-slate-400 text-[11px] uppercase">
+                      <tr className="border-b border-slate-200 dark:border-slate-800 text-slate-500 dark:text-slate-400 text-[11px] uppercase">
                         <th className="py-2 pr-3">{t('colReturnRate')}</th>
                         <th className="py-2 px-2 text-right">{t('colAfterTaxVal')}</th>
                         <th className="py-2 pl-2 text-right">{t('colRealVal')}</th>
                       </tr>
                     </thead>
-                    <tbody className="divide-y divide-slate-800/80">
+                    <tbody className="divide-y divide-slate-200 dark:divide-slate-800/80">
                       {result.rateSensitivity.map((s) => (
                         <tr
                           key={s.offsetPct}
-                          className={s.offsetPct === 0 ? 'bg-slate-800/50' : ''}
+                          className={s.offsetPct === 0 ? 'bg-slate-100/80 dark:bg-slate-800/50' : ''}
                         >
-                          <td className="py-2.5 pr-3 font-semibold text-slate-100">
+                          <td className="py-2.5 pr-3 font-semibold text-slate-900 dark:text-slate-100">
                             {fmtNum(s.ratePct, 1)}%{' '}
                             {s.offsetPct !== 0 && (
-                              <span className="text-xs text-slate-400">
+                              <span className="text-xs text-slate-500 dark:text-slate-400">
                                 ({s.offsetPct > 0 ? `+${s.offsetPct}%` : `${s.offsetPct}%`})
                               </span>
                             )}
                           </td>
-                          <td className="py-2.5 px-2 text-right font-bold text-emerald-400">
+                          <td className="py-2.5 px-2 text-right font-bold text-emerald-600 dark:text-emerald-400">
                             {fmtMoney(s.endBalanceAfterTax)}
                           </td>
-                          <td className="py-2.5 pl-2 text-right font-semibold text-amber-300">
+                          <td className="py-2.5 pl-2 text-right font-semibold text-amber-600 dark:text-amber-300">
                             {fmtMoney(s.endBalanceReal)}
                           </td>
                         </tr>
@@ -903,14 +915,14 @@ export function CompoundInterestCalculatorView({
 
           {/* TAB 3: REVERSE GOAL SOLVER & RULE OF 72 */}
           {mode === 'goal' && (
-            <div className="p-4 sm:p-5 rounded-2xl bg-slate-900 border border-slate-800 space-y-5">
+            <div className="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-5">
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <h4 className="text-sm font-bold text-slate-100">{t('goalTitle')}</h4>
+                <h4 className="text-sm font-bold text-slate-900 dark:text-slate-100">{t('goalTitle')}</h4>
                 <span
                   className={`px-2.5 py-1 rounded-full text-xs font-bold border ${
                     result.goalGap <= 0
-                      ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30'
-                      : 'bg-amber-500/15 text-amber-300 border-amber-500/30'
+                      ? 'bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-500/15 dark:text-emerald-300 dark:border-emerald-500/30'
+                      : 'bg-amber-50 text-amber-700 border-amber-200 dark:bg-amber-500/15 dark:text-amber-300 dark:border-amber-500/30'
                   }`}
                 >
                   {result.goalGap <= 0 ? t('goalReachedBadge') : t('goalShortfallBadge')} (
@@ -919,22 +931,22 @@ export function CompoundInterestCalculatorView({
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <div className="p-4 rounded-2xl bg-slate-950 border border-emerald-500/30 space-y-1.5">
-                  <div className="text-xs font-semibold text-emerald-300">
+                <div className="p-4 rounded-2xl bg-white dark:bg-slate-950 border border-emerald-200 dark:border-emerald-500/30 space-y-1.5">
+                  <div className="text-xs font-semibold text-emerald-700 dark:text-emerald-300">
                     {t('goalReqMonthlyLabel')}
                   </div>
-                  <div className="text-2xl sm:text-3xl font-extrabold text-emerald-400">
+                  <div className="text-2xl sm:text-3xl font-extrabold text-emerald-600 dark:text-emerald-400">
                     {fmtMoney(result.requiredMonthlyForGoal)}
-                    <span className="text-sm font-medium text-slate-400">{t('perMonth')}</span>
+                    <span className="text-sm font-medium text-slate-500 dark:text-slate-400">{t('perMonth')}</span>
                   </div>
                 </div>
 
-                <div className="p-4 rounded-2xl bg-slate-950 border border-sky-500/30 space-y-1.5">
-                  <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-sky-300">
+                <div className="p-4 rounded-2xl bg-white dark:bg-slate-950 border border-sky-200 dark:border-sky-500/30 space-y-1.5">
+                  <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-sky-700 dark:text-sky-300">
                     <Clock className="w-3.5 h-3.5" />
                     {t('goalYearsPaceLabel')}
                   </div>
-                  <div className="text-2xl sm:text-3xl font-extrabold text-sky-400">
+                  <div className="text-2xl sm:text-3xl font-extrabold text-sky-600 dark:text-sky-400">
                     {result.yearsToGoalAtCurrentPace !== null
                       ? `${fmtNum(result.yearsToGoalAtCurrentPace, 1)} ${t('yearsShort')}`
                       : t('goalBeyond80')}
@@ -942,16 +954,16 @@ export function CompoundInterestCalculatorView({
                 </div>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 border-t border-slate-800">
-                <div className="p-3.5 rounded-xl bg-slate-950 border border-slate-800 flex items-center justify-between">
-                  <span className="text-xs text-slate-400">{t('goalRule72Label')}</span>
-                  <span className="text-base font-bold text-slate-100">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 border-t border-slate-200 dark:border-slate-800">
+                <div className="p-3.5 rounded-xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 flex items-center justify-between">
+                  <span className="text-xs text-slate-500 dark:text-slate-400">{t('goalRule72Label')}</span>
+                  <span className="text-base font-bold text-slate-900 dark:text-slate-100">
                     {fmtNum(result.ruleOf72Years, 2)} {t('yearsShort')}
                   </span>
                 </div>
-                <div className="p-3.5 rounded-xl bg-slate-950 border border-slate-800 flex items-center justify-between">
-                  <span className="text-xs text-slate-400">{t('goalExactDoubleLabel')}</span>
-                  <span className="text-base font-bold text-emerald-300">
+                <div className="p-3.5 rounded-xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 flex items-center justify-between">
+                  <span className="text-xs text-slate-500 dark:text-slate-400">{t('goalExactDoubleLabel')}</span>
+                  <span className="text-base font-bold text-emerald-600 dark:text-emerald-300">
                     {fmtNum(result.exactDoublingYears, 2)} {t('yearsShort')}
                   </span>
                 </div>
@@ -961,12 +973,12 @@ export function CompoundInterestCalculatorView({
 
           {/* TAB 4: YEAR-BY-YEAR SCHEDULE */}
           {mode === 'schedule' && (
-            <div className="p-4 sm:p-5 rounded-2xl bg-slate-900 border border-slate-800 space-y-3">
-              <h4 className="text-sm font-bold text-slate-100">{t('scheduleTitle')}</h4>
+            <div className="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+              <h4 className="text-sm font-bold text-slate-900 dark:text-slate-100">{t('scheduleTitle')}</h4>
               <div className="max-h-96 overflow-auto">
                 <table className="w-full text-left border-collapse text-xs">
-                  <thead className="sticky top-0 bg-slate-900">
-                    <tr className="border-b border-slate-800 text-slate-400 text-[11px] uppercase">
+                  <thead className="sticky top-0 bg-slate-50 dark:bg-slate-900">
+                    <tr className="border-b border-slate-200 dark:border-slate-800 text-slate-500 dark:text-slate-400 text-[11px] uppercase">
                       <th className="py-2 pr-2">{t('colYear')}</th>
                       <th className="py-2 px-2 text-right">{t('colAnnualDeposit')}</th>
                       <th className="py-2 px-2 text-right">{t('colCumDeposited')}</th>
@@ -975,23 +987,23 @@ export function CompoundInterestCalculatorView({
                       <th className="py-2 pl-2 text-right">{t('colRealBalance')}</th>
                     </tr>
                   </thead>
-                  <tbody className="divide-y divide-slate-800/70">
+                  <tbody className="divide-y divide-slate-200 dark:divide-slate-800/70">
                     {result.schedule.map((row) => (
-                      <tr key={row.year} className="hover:bg-slate-800/40">
-                        <td className="py-2 pr-2 font-semibold text-slate-300">{row.year}</td>
-                        <td className="py-2 px-2 text-right text-slate-300">
+                      <tr key={row.year} className="hover:bg-slate-100/70 dark:hover:bg-slate-800/40">
+                        <td className="py-2 pr-2 font-semibold text-slate-700 dark:text-slate-300">{row.year}</td>
+                        <td className="py-2 px-2 text-right text-slate-600 dark:text-slate-300">
                           {fmtMoney(row.annualContribution)}
                         </td>
-                        <td className="py-2 px-2 text-right text-sky-300">
+                        <td className="py-2 px-2 text-right text-sky-600 dark:text-sky-300">
                           {fmtMoney(row.cumulativePrincipal)}
                         </td>
-                        <td className="py-2 px-2 text-right text-emerald-400">
+                        <td className="py-2 px-2 text-right text-emerald-600 dark:text-emerald-400">
                           +{fmtMoney(row.cumulativeInterestNet)}
                         </td>
-                        <td className="py-2 px-2 text-right font-bold text-slate-100">
+                        <td className="py-2 px-2 text-right font-bold text-slate-900 dark:text-slate-100">
                           {fmtMoney(row.endBalanceAfterTax)}
                         </td>
-                        <td className="py-2 pl-2 text-right text-amber-300">
+                        <td className="py-2 pl-2 text-right text-amber-600 dark:text-amber-300">
                           {fmtMoney(row.endBalanceReal)}
                         </td>
                       </tr>
