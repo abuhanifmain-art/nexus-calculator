@@ -1,90 +1,90 @@
 ---
-title: "Calculadora de Costos Universitarios"
-metaTitle: "Calculadora de Costos Universitarios | Ahorro y Plan 529"
-description: "Calcula el costo total de la universidad, incluyendo matrícula, alojamiento, inflación educativa anual y planes de ahorro 529 para la educación superior."
-metaDescription: "Calcula los costos futuros de la universidad para tus hijos. Estima matrícula, alojamiento e inflación, y proyecta tu ahorro mensual necesario."
-metaKeywords: "calculadora costo universidad, plan de ahorro 529, costo matricula universitaria, inflacion educacion, calcular ahorro para la universidad"
+title: "Calculadora de Costos Universitarios y Plan 529"
+slug: "college-cost-calculator"
+category: "Financial"
+locale: "es"
+metaTitle: "Costos Universitarios 2026: Plan 529 y Matrícula"
+metaDescription: "Calculadora de costos universitarios y plan 529 (2026): proyecta matrícula con inflación, becas, ahorro mensual necesario, brecha de préstamo y tabla CSV."
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "¿Cuánto cuesta en promedio una carrera universitaria completa de 4 años?"
-    answer: "En Estados Unidos, el costo total de asistencia por 4 años (incluyendo matrícula, alojamiento y manutención) oscila entre $105,000 y $125,000 en universidades públicas para residentes del estado, y supera los $230,000 a $320,000 en instituciones privadas. En España y Latinoamérica, una universidad pública cuesta entre 6,000 € y 18,000 € en total si el estudiante reside en el hogar familiar, pero asciende a entre 45,000 € y 110,000 € cuando se suma residencia estudiantil o matrícula privada."
-  - question: "¿Por qué la inflación universitaria suele ser superior a la inflación general (IPC)?"
-    answer: "Históricamente, los aranceles académicos y servicios de campus crecen entre un 4 % y un 6 % anual debido a la expansión de infraestructuras tecnológicas, laboratorios especializados, salarios docentes y servicios administrativos, duplicando con frecuencia la variación media del Índice de Precios al Consumidor."
-  - question: "¿Qué ventajas fiscales ofrece un plan 529 frente a una cuenta de ahorro tradicional?"
-    answer: "En un plan 529, las aportaciones se invierten en carteras de fondos cuyo crecimiento se capitaliza con diferimiento de impuestos, y los retiros están exentos un 100 % de impuestos federales (y habitualmente estatales) sobre las ganancias de capital si se destinan a gastos educativos calificados como matrícula, alojamiento, libros y equipos informáticos."
-  - question: "¿Qué ocurre con el dinero ahorrado si mi hijo obtiene una beca o decide no ir a la universidad?"
-    answer: "Si el estudiante recibe una beca, puedes retirar del plan 529 un importe equivalente al monto de la beca sin pagar la penalización del 10 % (tributando únicamente por los rendimientos generados). Además, puedes cambiar el beneficiario a otro familiar directo o, bajo la normativa vigente de la Ley SECURE 2.0, transferir hasta $35,000 de por vida a una cuenta Roth IRA a nombre del beneficiario cumpliendo los requisitos de antigüedad."
-  - question: "¿Cómo afecta el ahorro universitario al cálculo de ayudas financieras y becas?"
-    answer: "Los fondos mantenidos en un plan 529 propiedad de los padres tienen un impacto muy reducido en la solicitud federal de ayuda estudiantil (FAFSA), ya que se evalúan como patrimonio parental a una tasa máxima del 5.64 %, frente al 20 % que se aplica a los activos registrados directamente a nombre del menor."
+  - question: "Cuál es el costo anual promedio de asistir a una universidad en EE. UU. en 2026?"
+    answer: "Según datos del College Board 2025–2026, la matrícula en universidades públicas estatales promedia 12,290 USD (unos 28,500 USD al año en costo total incluyendo alojamiento, comida y libros), mientras que en privadas sin fines de lucro la matrícula promedia 46,350 USD (alrededor de 65,000 USD anuales totales)."
+  - question: "Cuánto costará una carrera de 4 años dentro de 10 o 12 años con inflación educativa?"
+    answer: "Con 4.0 % de inflación anual en 10 años, una universidad pública estatal sube de 114,000 USD hoy a 179,145 USD brutos (152,274 USD netos tras 15 % de becas). Una privada en 12 años al 4.2 % llega a 453,573 USD brutos (317,501 USD netos tras 30 % de ayudas)."
+  - question: "Cuánto debo ahorrar al mes en un plan 529 para cubrir el 100 % de la universidad?"
+    answer: "En nuestro ejemplo de universidad pública (10 años de plazo, 15,000 USD iniciales al 7.0 % anual y costo neto de 152,274 USD), aportar 350 USD/mes cubre el 63.1 %. Cubrir el 50 % exige 223 USD/mes, el 75 % exige 422 USD/mes y el 100 % sin deudas requiere 620 USD/mes."
+  - question: "Cuáles son los límites fiscales del IRS para el plan 529 y el superfunding en 2026?"
+    answer: "La exclusión anual federal de impuesto sobre donaciones en 2026 es de 19,000 USD por beneficiario (38,000 USD en pareja). Con la regla de superfunding a 5 años, una persona puede aportar de golpe hasta 95,000 USD (190,000 USD en pareja) sin impuesto sobre donaciones."
+  - question: "Qué ocurre con el dinero sobrante del plan 529 bajo la regla Roth IRA de SECURE 2.0?"
+    answer: "Si tu hijo recibe becas o sobra saldo en un plan 529 abierto al menos 15 años, la ley SECURE 2.0 permite transferir libre de impuestos hasta 35,000 USD de por vida a una cuenta Roth IRA a nombre del beneficiario."
+  - question: "Cuánto impuesto ahorra un plan 529 frente a una cuenta de inversión gravable?"
+    answer: "Al evitar el 15 % de impuesto federal a las ganancias de capital en retiros calificados, un plan 529 ahorra 5,860 USD en nuestro ejemplo de universidad pública y 13,928 USD en el escenario de universidad privada."
+  - question: "Cuánto cuesta retrasar 3 o 5 años el inicio del ahorro universitario?"
+    answer: "Esperar 3 años reduce el saldo al ingreso en 22,780 USD y dispara el ahorro mensual para cubrir el 100 % de 620 USD a 994 USD/mes; postergar 5 años lo eleva hasta 1,500 USD/mes."
+  - question: "Cuánto cuesta financiar la brecha restante con préstamos estudiantiles?"
+    answer: "Financiar una brecha de 56,209 USD al 6.52 % (tasa Federal Direct de referencia) durante 10 años implica pagar 639 USD/mes y 20,449 USD en intereses. Una brecha privada de 113,249 USD cuesta 1,287 USD/mes y 41,200 USD en intereses."
 ---
 
-## Planificación Financiera y Proyección del Costo Universitario
+La inflación universitaria suele superar el ritmo general de precios, multiplicando el costo real de un título en apenas una década. Esta **Calculadora de Costos Universitarios y Plan 529 (2026)** proyecta el **costo total de asistencia** (matrícula, alojamiento, libros), descuenta **becas y ayudas**, simula el **crecimiento e impuestos ahorrados en un Plan 529**, calcula la **cuota mensual exacta (`50 % / 75 % / 100 %`)** y estima el **préstamo estudiantil** por cualquier saldo faltante. Complementa tu análisis con nuestra [Calculadora de Préstamos Estudiantiles](/es/calculadoras/calculadora-prestamos-estudiantiles) y la [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros).
 
-Financiar la educación superior de los hijos constituye uno de los compromisos patrimoniales más relevantes en el presupuesto familiar. A diferencia de otros bienes de consumo, los aranceles académicos experimentan una inflación estructuralmente superior a la media de la economía. Cuando una familia planifica a diez o quince años vista, limitarse a multiplicar el precio actual de la matrícula por cuatro años genera un déficit severo de liquidez al momento de la inscripción.
+## Fórmula del Costo Universitario Neto Proyectado
 
-Una proyección rigurosa debe integrar el **Costo Total de Asistencia**, que abarca tanto los créditos académicos y tasas de laboratorio como el alojamiento en residencia o alquiler, la manutención alimentaria, los libros, el equipamiento informático y el transporte. Nuestra **Calculadora de Costos Universitarios** modela el encarecimiento compuesto año tras año durante toda la carrera y determina la cuota mensual exacta que necesitas invertir hoy para alcanzar tu meta sin recurrir a préstamos estudiantiles gravosos.
+Para un costo anual actual `C_0`, inflación educativa `i`, porcentaje de becas `g`, espera de `w` años y duración de `d` años, el costo neto total `C_net` es:
 
-## Fórmulas Matemáticas para Proyectar la Universidad y el Ahorro Mensual
+$$C_{\text{net}} = (1 - g) \sum_{j=0}^{d-1} C_0 (1 + i)^{w + j}$$
 
-El cálculo de un fondo universitario se divide en tres etapas financieras: la proyección inflacionaria escalonada de cada curso académico, la capitalización del patrimonio ya acumulado y la anualidad necesaria para cubrir la brecha restante.
+Compara el crecimiento compuesto de tus aportes en nuestra [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto), la [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones) y la [Calculadora de Valor Futuro](/es/calculadoras/calculadora-valor-futuro).
 
-### 1. Costo Total Acumulado de la Carrera Ajustado por Inflación
+## Comparativa 2026: Pública Estatal, Privada EE. UU., Francia y Alemania
 
-Como la inflación educativa continúa actuando mientras el estudiante cursa sus estudios, cada año universitario $k$ (desde $k = 0$ en el primer año hasta $D - 1$ en el último) tiene un costo superior al anterior:
-
-$$C_{\text{total}} = \sum_{k=0}^{D-1} C_0 \times (1 + i)^{n + k} = C_0 \times (1 + i)^n \times \left[ \frac{(1 + i)^D - 1}{i} \right]$$
-
-### 2. Capitalización del Ahorro Inicial y Cuota Mensual Requerida
-
-El capital inicial ($A_0$) invertido hoy crece a una tasa anual esperada $r$ (con tasa mensual $r_m = r / 12$) durante $N = 12 \times n$ meses hasta el inicio de las clases:
-
-$$VF_{\text{inicial}} = A_0 \times (1 + r_m)^N$$
-
-Restando este monto del costo total proyectado se obtiene el déficit neto por financiar ($M_{\text{neto}} = C_{\text{total}} - VF_{\text{inicial}}$). La aportación mensual constante ($PMT$) al final de cada mes se calcula mediante la ecuación de valor futuro de una renta periódica:
-
-$$PMT = \frac{M_{\text{neto}} \times r_m}{(1 + r_m)^N - 1}$$
-
-Donde las variables representan:
-* **$C_0$**: Costo anual integral de la universidad en moneda actual.
-* **$i$**: Tasa de inflación educativa anual estimada (por ejemplo, $0.05$ para el $5\%$).
-* **$n$**: Años que faltan hasta que el estudiante inicie el primer curso universitario.
-* **$D$**: Duración total prevista de los estudios superiores en años (habitualmente 4 años).
-* **$A_0$**: Saldo actual ya destinado al fondo de ahorro educativo.
-* **$r_m$**: Rentabilidad mensual efectiva esperada de la cartera ($r / 12$).
-* **$N$**: Número total de aportaciones mensuales hasta la matriculación ($12 \times n$).
-
-## Ejemplo Práctico Paso a Paso: Proyección para una Carrera de 4 Años
-
-Supongamos que una familia planifica la universidad de su hija de **8 años**, quien ingresará a la facultad a los **18 años** ($n = 10$ años). Eligen una institución cuyo costo total anual actual ($C_0$) es de **$\$25,000$ USD**. Se proyecta una duración de **$D = 4$ años**, inflación universitaria del **$5.0\%$ anual** ($i = 0.05$), ahorro inicial disponible de **$A_0 = \$15,000$ USD** y rentabilidad esperada del **$7.2\%$ nominal anual** con capitalización mensual ($r_m = 0.006$ y $N = 120$ meses).
-
-1. **Proyección escalonada de los 4 años de universidad:**
-   * **Año 1 ($n = 10$):** $\$25,000 \times (1.05)^{10} = \$40,722.37$
-   * **Año 2 ($n = 11$):** $\$25,000 \times (1.05)^{11} = \$42,758.48$
-   * **Año 3 ($n = 12$):** $\$25,000 \times (1.05)^{12} = \$44,896.41$
-   * **Año 4 ($n = 13$):** $\$25,000 \times (1.05)^{13} = \$47,141.23$
-   * **Costo total proyectado ($C_{\text{total}}$):** $\$175,518.49\text{ USD}$
-
-2. **Crecimiento del ahorro inicial durante 120 meses:**
-   $$VF_{\text{inicial}} = \$15,000 \times (1.006)^{120} = \$30,749.95\text{ USD}$$
-
-3. **Déficit neto y cuota mensual ($PMT$):**
-   $$M_{\text{neto}} = \$175,518.49 - \$30,749.95 = \$144,768.54\text{ USD}$$
-   $$PMT = \frac{\$144,768.54 \times 0.006}{(1.006)^{120} - 1} = \frac{\$868.6112}{1.049997} = \$827.25\text{ USD al mes}$$
-
-Aportando **$\$827.25$ mensuales**, la familia cubrirá los $\$175,518.49$ requeridos: habrá desembolsado $\$114,270.00$ de su bolsillo, mientras que **$\$61,248.49$** provendrán del interés compuesto.
-
-## Tabla Comparativa de Costos Universitarios y Ahorro Requerido
-
-Comparativa de cuatro perfiles institucionales a **10 años vista** ($n = 10$), duración de **4 años** ($D = 4$), inflación educativa del **$5.0\%$ anual** y rentabilidad del **$7.0\%$ anual**, sin capital previo ($A_0 = 0$):
-
-| Tipo de Institución Universitaria | Costo Anual Actual ($C_0$) | Costo 1.er Año (en 10 años) | Costo Total 4 Años ($C_{\text{total}}$) | Ahorro Mensual ($PMT$) |
+| Indicador Clave | EE. UU. Pública (`10`a, `4`a) | EE. UU. Privada (`12`a, `4`a) | Francia Máster (`10`a, `5`a) | Alemania Carrera (`10`a, `5`a) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Pública Local (Hogar familiar)** | $\$12,000$ | $\$19,546.74$ | $\$84,248.88$ | $\$486.75\text{ / mes}$ |
-| **Pública Estatal (Con residencia)** | $\$26,000$ | $\$42,351.26$ | $\$182,539.23$ | $\$1,054.63\text{ / mes}$ |
-| **Pública Fuera del Estado** | $\$44,000$ | $\$71,671.36$ | $\$308,912.54$ | $\$1,784.76\text{ / mes}$ |
-| **Privada (Campus completo)** | $\$65,000$ | $\$105,878.15$ | $\$456,348.07$ | $\$2,636.57\text{ / mes}$ |
+| **Costo Anual / Total Hoy** | `$28,500` / `$114,000` | `$65,000` / `$260,000` | `€15,500` / `€77,500` | `€13,000` / `€65,000` |
+| **Costo Bruto Inflacionado** | **`$179,145`** (`4.0 %`) | **`$453,573`** (`4.2 %`) | **`€110,593`** (`3.0 %`) | **`€92,755`** (`3.0 %`) |
+| **Becas / Ayudas Financieras** | `15 %` (`-$26,872`) | `30 %` (`-$136,072`) | `10 %` (`-€11,059`) | `15 %` (`-€13,913`) |
+| **Costo Neto Proyectado** | **`$152,274`** | **`$317,501`** | **`€99,534`** | **`€78,842`** |
+| **Ahorro Inicial + Mensual** | `$15,000` + `$350/mes` (`7 %`) | `$25,000` + `$600/mes` (`7 %`) | `€10,000` + `€250/mes` (`5.5 %`) | `€8,000` + `€220/mes` (`6 %`) |
+| **Saldo 529 al Ingresar** | **`$90,725`** (`63.1 %`) | **`$192,585`** (`64.3 %`) | **`€57,188`** (`60.9 %`) | **`€50,609`** (`69.3 %`) |
+| **Ventaja Fiscal Plan 529** | **`+$5,860`** (`15 %`) | **`+$13,928`** (`15 %`) | `+€6,183` (`30 %`) | `+€5,329` (`26.375 %`) |
+| **Brecha (Préstamo 10 Años)** | `$56,209` (`$639/mes` @ `6.52 %`) | `$113,249` (`$1,287/mes`) | `€38,925` (`€385/mes`) | `€24,239` (`€245/mes`) |
+| **Aporte Mensual para `100 %`** | **`$620/mes`** (`$223` al `50 %`) | **`$1,019/mes`** (`$381` al `50 %`) | **`€452/mes`** (`€172` al `50 %`) | **`€339/mes`** (`€125` al `50 %`) |
 
-## Estrategias de Optimización y Errores Frecuentes al Presupuestar
+## Reglas 2026 del Plan 529 y Planificación Familiar Integral
 
-* **Subestimar el alojamiento y la manutención:** En las universidades públicas, la residencia, alimentación y transporte representan entre el $50\%$ y el $65\%$ del presupuesto total. Excluir estos rubros obliga a contratar créditos de último minuto.
-* **No reducir la volatilidad según la edad del estudiante:** Mantener alta exposición a renta variable cuando faltan más de 10 años es idóneo para superar la inflación, pero a partir de los 14 o 15 años del beneficiario conviene rotar progresivamente hacia renta fija de corto plazo y fondos monetarios para proteger el capital frente a caídas bursátiles previas a la matriculación.
-* **Adoptar una meta de cobertura combinada:** Fijar como objetivo cubrir entre el **$50\%$ y el $70\%$ del costo proyectado** con ahorros e inversiones permite mantener una cuota mensual asumible y completar la fracción restante mediante flujo de caja corriente, becas académicas y trabajo estudiantil parcial.
+En 2026 puedes donar hasta **`$19,000`** anuales por estudiante (`$38,000` en pareja) o aplicar **superfunding a 5 años (`$95,000` individual / `$190,000` pareja)**, y traspasar hasta **`$35,000`** sobrantes a una cuenta Roth IRA libre de impuestos — modela ese crecimiento en nuestra [Calculadora Roth IRA](/es/calculadoras/calculadora-roth-ira).
+
+Equilibra el ahorro educativo con tu propia jubilación y presupuesto usando la [Calculadora 401(k)](/es/calculadoras/calculadora-401k), la [Calculadora de Crecimiento 401(k)](/es/calculadoras/calculadora-de-crecimiento-401k), la [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion), la [Calculadora de Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto), la [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto), la [Calculadora de Salario](/es/calculadoras/calculadora-de-salario) y la [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos). Para tramos conservadores previos al ingreso o préstamos complementarios, revisa la [Calculadora de Cuenta de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento), la [Calculadora de CD](/es/calculadoras/calculadora-de-cd), la [Calculadora de Valor Presente](/es/calculadoras/calculadora-valor-presente), la [Calculadora de CAGR](/es/calculadoras/calculadora-de-cagr), la [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion), la [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos), la [Calculadora de Préstamos Personales](/es/calculadoras/calculadora-prestamos-personales), la [Calculadora de Pago de Deudas](/es/calculadoras/calculadora-pago-deudas) y la [Calculadora de Ratio Deuda-Ingreso](/es/calculadoras/calculadora-ratio-deuda-ingreso).
+
+## Preguntas Frecuentes
+
+### Cuál es el costo anual promedio de asistir a una universidad en EE. UU. en 2026?
+
+Según College Board 2025–2026, la pública estatal promedia `$12,290` en matrícula (**`$28,500/año`** total) y la privada sin fines de lucro `$46,350` en matrícula (**`$65,000/año`** total).
+
+### Cuánto costará una carrera de 4 años dentro de 10 o 12 años con inflación educativa?
+
+Al `4.0 %` en 10 años, la pública estatal llega a **`$179,145`** brutos (`$152,274` netos). Al `4.2 %` en 12 años, la privada alcanza **`$453,573`** brutos (`$317,501` netos con `30 %` de becas).
+
+### Cuánto debo ahorrar al mes en un plan 529 para cubrir el 100 % de la universidad?
+
+En el escenario público (`10` años, `$15k` inicial al `7.0 %`), cubrir el `50 %` exige `$223/mes`, el `75 %` exige `$422/mes` y el **`100 %` requiere `$620/mes`**.
+
+### Cuáles son los límites fiscales del IRS para el plan 529 y el superfunding en 2026?
+
+La exclusión anual es **`$19,000`** por estudiante (`$38,000` en pareja), y el *superfunding* de 5 años permite aportar hasta **`$95,000`** (`$190,000` en pareja) en un solo año.
+
+### Qué ocurre con el dinero sobrante del plan 529 bajo la regla Roth IRA de SECURE 2.0?
+
+Los fondos no utilizados de un plan 529 con `15+` años pueden transferirse libres de impuestos a la **Roth IRA** del estudiante hasta **`$35,000`** de por vida.
+
+### Cuánto impuesto ahorra un plan 529 frente a una cuenta de inversión gravable?
+
+Al evitar el `15 %` federal sobre plusvalías, ahorra **`$5,860`** en el escenario público y **`$13,928`** en el escenario privado.
+
+### Cuánto cuesta retrasar 3 o 5 años el inicio del ahorro universitario?
+
+Esperar `3` años reduce el saldo al ingreso en **`$22,780`** y sube el aporte mensual para `100 %` de `$620` a **`$994/mes`** (`$1,500/mes` si esperas `5` años).
+
+### Cuánto cuesta financiar la brecha restante con préstamos estudiantiles?
+
+Una brecha de `$56,209` al `6.52 %` en 10 años cuesta **`$639/mes`** y **`$20,449`** en intereses (`$1,287/mes` y `$41,200` en intereses para la brecha privada de `$113,249`).

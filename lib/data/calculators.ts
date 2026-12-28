@@ -3518,31 +3518,55 @@ An annuity payout converts a retirement lump sum into structured periodic income
     },
     title: "College Cost Calculator",
     category: "Financial",
-    description: "Estimate the total cost of a college education, including tuition, room and board, books, and inflation over time.",
+    description: "Project 4-year college Cost of Attendance with tuition inflation, scholarships/grants, 529 plan growth & drawdown, required monthly savings targets, 2026 IRS 529 superfunding rules, and student loan shortfall repayment.",
     meta: {
-      title: "College Cost Calculator | Estimate University Expenses",
-      description: "Free College Cost Calculator. Project the total expense of a university degree taking into account tuition fees, living expenses, and historical education inflation rates.",
-      keywords: "college cost calculator, university fee estimator, education savings, college tuition inflation, room and board cost",
-      lastUpdated: "2025-03-01"
+      title: "College Cost Calculator 2026: Tuition & 529 Plan",
+      description: "Free 2026 college cost & 529 plan calculator. Project inflated 4-year tuition, room & board, scholarship aid, required monthly savings, loan gap & CSV.",
+      keywords: "college cost calculator 2026, 529 plan calculator, college tuition inflation calculator, 529 superfunding 95000, secure 2.0 529 roth rollover 35000, college savings monthly deposit",
+      lastUpdated: "2026-12-25"
     },
-    fields: [],
-    logicModule: "financial",
-    seoContent: `
-## Planning for College Education Costs
-
-Whether you are planning for your own future or saving for a child's education, understanding the true cost of a university degree is essential. A college cost calculator helps you factor in the various expenses beyond just tuition to give you a realistic target for your savings.
-
-### The Hidden Costs of Higher Education
-
-When budgeting for a degree, remember that tuition is only one part of the equation. You must also consider:
-*   **Room and Board:** Housing and food can sometimes equal or exceed the cost of tuition itself.
-*   **Books and Supplies:** Textbooks, laptops, and specialized materials for certain majors add up quickly.
-*   **Personal Expenses and Transportation:** Daily living costs, travel back home during holidays, and local transportation.
-
-### The Impact of College Inflation
-
-Education costs generally rise faster than standard economic inflation. If a student will not begin college for several years, it is critical to factor in a college inflation rate (often estimated between 3% to 5% annually). This calculator projects your current estimates into the future so you are not caught off guard when enrollment day finally arrives. By inputting your current savings and expected contributions, you can see if you are on track or if you need to adjust your savings strategy today.
-    `
+    translations: {
+      es: {
+        title: "Calculadora de Costos Universitarios y Plan 529",
+        description: "Proyecta el costo total universitario con inflación educativa, becas, crecimiento de un plan 529, ahorro mensual necesario, brecha de préstamo estudiantil y exportación CSV.",
+        meta: {
+          title: "Costos Universitarios 2026: Plan 529 y Matrícula",
+          description: "Calculadora de costos universitarios y plan 529 (2026): proyecta matrícula con inflación, becas, ahorro mensual necesario, brecha de préstamo y tabla CSV.",
+          keywords: "calculadora costo universidad 2026, plan 529 ahorro universitario, inflacion matricula universitaria, becas costo neto universidad, prestamo estudiantil",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculateur de Coût des Études Supérieures",
+        description: "Estimez le coût total des études (frais de scolarité, logement, inflation, bourses), simulez votre épargne mensuelle requise ou plan 529 et calculez le reste à financer.",
+        meta: {
+          title: "Coût des Études 2026 : Calculateur & Épargne 529",
+          description: "Calculateur du coût des études supérieures 2026 : simulez frais de scolarité, logement, bourses, épargne mensuelle requise, prêt étudiant et export CSV.",
+          keywords: "calculateur cout etudes superieures 2026, epargne etudes enfants, plan 529 usa, frais scolarite master logement, pret etudiant",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Studienkostenrechner & Sparplan",
+        description: "Berechnen Sie die Gesamtkosten eines Studiums inkl. Inflation, BAföG/Stipendium, monatlicher ETF-Sparrate, US-529-Plan-Vergleich, Finanzierungslücke und CSV-Export.",
+        meta: {
+          title: "Studienkostenrechner 2026: Kosten, BAföG & Sparplan",
+          description: "Studienkostenrechner 2026: Berechnen Sie Gesamtkosten inkl. Inflation, BAföG/Stipendium, monatlicher ETF-Sparrate, Finanzierungslücke und CSV-Zeitplan.",
+          keywords: "studienkostenrechner 2026, studium kosten rechner bafog, ausbildungssparplan etf kinder, 529 college plan usa, studienkredit luecke",
+          lastUpdated: "2026-12-25"
+        }
+      }
+    },
+    fields: [
+      { id: "yearsUntilCollege", label: "Years Until College", type: "number", defaultValue: 10, min: 0, max: 22, step: 1 },
+      { id: "yearsInCollege", label: "Years in College", type: "number", defaultValue: 4, min: 1, max: 8, step: 1 },
+      { id: "annualTuition", label: "Annual Tuition & Fees", type: "currency", defaultValue: 12290, min: 0, step: 500 },
+      { id: "annualRoomBoard", label: "Annual Room & Board", type: "currency", defaultValue: 13400, min: 0, step: 500 },
+      { id: "collegeInflationPct", label: "Education Inflation (%)", type: "percent", defaultValue: 4.0, min: 0, max: 15, step: 0.2 },
+      { id: "current529Balance", label: "Current 529 Savings", type: "currency", defaultValue: 15000, min: 0, step: 1000 },
+      { id: "monthlyContribution", label: "Monthly 529 Deposit", type: "currency", defaultValue: 350, min: 0, step: 25 },
+    ],
+    logicModule: "financial"
   },
   {
     slug: "mutual-fund-calculator",

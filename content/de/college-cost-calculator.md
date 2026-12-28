@@ -1,85 +1,90 @@
 ---
-title: "Studienkostenrechner"
-metaTitle: "Studienkostenrechner 2026: Studium & Sparplan berechnen"
-description: "Schätzen Sie die zukünftigen Gesamtkosten eines Studiums inklusive Inflation und ermitteln Sie die erforderliche monatliche Sparrate bis zum Studienbeginn."
-metaDescription: "Schätzen Sie künftige Studienkosten inklusive Inflation und berechnen Sie Ihre nötige Sparrate – mit BAföG-Höchstsatz, DACH- & Auslandsvergleich."
-metaKeywords: "studienkostenrechner, studium kosten berechnen, studienfinanzierung rechner, bafög höchstsatz 2026, ausbildungssparplan kinder, kosten studium deutschland schweiz"
+title: "Studienkostenrechner & Sparplan"
+slug: "college-cost-calculator"
+category: "Financial"
+locale: "de"
+metaTitle: "Studienkostenrechner 2026: Kosten, BAföG & Sparplan"
+metaDescription: "Studienkostenrechner 2026: Berechnen Sie Gesamtkosten inkl. Inflation, BAföG/Stipendium, monatlicher ETF-Sparrate, Finanzierungslücke und CSV-Zeitplan."
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Was kostet ein Studium an einer staatlichen Universität in Deutschland insgesamt?"
-    answer: "Obwohl im Erststudium an staatlichen Hochschulen in Deutschland keine regulären Studiengebühren anfallen, summieren sich Miete, Lebenshaltung, Semesterbeitrag, Krankenversicherung und Lernmittel je nach Hochschulstadt auf rund 950 € bis 1.300 € pro Monat. Ein dreijähriger Bachelor kostet damit heute etwa 35.000 € bis 47.000 €, ein fünfjähriges Studium bis zum Master rund 60.000 € bis 78.000 €."
-  - question: "Wie hoch ist der BAföG-Höchstsatz 2026 und reicht er für die Lebenshaltung?"
-    answer: "Der reguläre BAföG-Höchstsatz beträgt 2026 bis zu 992 € monatlich für Studierende mit eigenem Haushalt und eigener Kranken- sowie Pflegeversicherung (475 € Grundbedarf, 380 € Wohnpauschale, 137 € Versicherungszuschlag). Wer noch kostenfrei über die Eltern familienversichert ist, erhält maximal 855 €. In teuren Universitätsstädten deckt die Wohnpauschale von 380 € die tatsächliche WG-Miete jedoch oft nicht vollständig ab."
-  - question: "Gefährdet ein Junior-Depot auf den Namen des Kindes den späteren BAföG-Anspruch?"
-    answer: "Ja, das ist eine häufig übersehene Falle. Beim BAföG gilt für eigenes Vermögen des Studierenden ein Freibetrag von 15.000 € (bis zum 30. Lebensjahr). Übersteigt das angesparte Depot auf den Namen des Kindes diese Grenze zum Antragszeitpunkt, wird der übersteigende Betrag voll auf die Förderung angerechnet. Bei absehbarem BAföG-Anspruch kann das Sparen im Elterndepot daher strategisch sinnvoller sein."
-  - question: "Welche Inflationsrate sollte ich im Studienkostenrechner ansetzen?"
-    answer: "Für ein Studium im deutschsprachigen Raum ist eine jährliche Steigerungsrate von 2,5 % bis 3,5 % realistisch, da vor allem studentische Wohnungsmieten in Universitätsstädten langfristig stärker steigen als der allgemeine Verbraucherpreisindex. Planen Sie ein Studium an einer US-amerikanischen oder britischen Privatuniversität, sollten Sie vorsichtiger mit 4 % bis 5 % Bildungs-Inflation kalkulieren."
-  - question: "Wann sollte angespartes Studiengeld von Aktien-ETFs in sichere Anlagen umgeschichtet werden?"
-    answer: "Spätestens drei bis fünf Jahre vor der geplanten Immatrikulation empfiehlt es sich, schrittweise Gewinne zu sichern und den kurzfristigen Bedarf für die ersten zwei Studienjahre in Tagesgeld, kurzlaufendes Festgeld oder Geldmarktfonds umzuschichten. So vermeiden Sie, bei einem Börsenrückgang kurz vor Semesterbeginn Anteile mit Verlust verkaufen zu müssen."
+  - question: "Wie hoch sind die jährlichen Studienkosten in Deutschland im Vergleich zu den USA 2026?"
+    answer: "In Deutschland entfallen zwar meist Studiengebühren, doch Miete, Lebenshaltung, Krankenversicherung und Semesterbeitrag summieren sich 2026 im Schnitt auf rund 13.000 EUR/Jahr (65.000 EUR für 5 Jahre Bachelor + Master). In den USA liegen die veröffentlichten Gesamtkosten laut College Board bei 28.500 USD/Jahr (Public In-State) bzw. 65.000 USD/Jahr (Private 4-Yr)."
+  - question: "Wie stark steigen die Studienkosten in 10 Jahren durch Inflation?"
+    answer: "Bei 3,0 % jährlicher Inflation wachsen 65.000 EUR für ein 5-jähriges Studium in Deutschland in 10 Jahren auf 92.755 EUR brutto (78.842 EUR netto nach 15 % BAföG/Stipendium). Ein US-Public-Studium (4,0 % Inflation) steigt auf 179.145 USD brutto (152.274 USD netto)."
+  - question: "Wie hoch muss die monatliche ETF-Sparrate sein, um 100 % des Studiums zu finanzieren?"
+    answer: "Im Deutschland-Studium-Preset (10 Jahre Ansparzeit, 8.000 EUR Startkapital zu 6,0 % Rendite, 78.842 EUR Nettokosten) decken 220 EUR/Monat genau 69,3 %. Für 50 % reichen 125 EUR/Monat, für 75 % 232 EUR/Monat und für 100 % ohne Studienkredit 339 EUR/Monat."
+  - question: "Welche steuerlichen 529-Regeln gelten 2026 für ein Auslands- oder US-Studium?"
+    answer: "Für US-Steuerpflichtige gilt 2026 ein Schenkungsfreibetrag von 19.000 USD pro Kind und Jahr (38.000 USD für Ehepaare) sowie das 5-Jahres-Superfunding von 95.000 USD (190.000 USD Ehepaar) für steuerfreie 529-Pläne."
+  - question: "Was passiert mit überschüssigem 529-Guthaben nach der SECURE-2.0-Regel?"
+    answer: "Nicht benötigte Beträge aus einem mindestens 15 Jahre alten US-529-Plan können bis zu einer Lebensobergrenze von 35.000 USD steuer- und straffrei in den Roth IRA des Kindes übertragen werden."
+  - question: "Wie groß ist der Steuervorteil steuerbegünstigter Ausbildungspläne gegenüber steuerpflichtigen Depots?"
+    answer: "Ohne Abgeltungsteuer (26,375 % in Deutschland) entspricht der Steuervorteil im Studium-Preset 5.329 EUR; in den USA spart der 529-Plan (15 % LTCG) 5.860 USD bei staatlichen und 13.928 USD bei privaten Hochschulen."
+  - question: "Was kostet es, den Start des Ausbildungssparplans um 3 oder 5 Jahre aufzuschieben?"
+    answer: "Im Deutschland-Preset senkt ein 3-jähriger Aufschub das Guthaben bei Studienbeginn um 13.157 EUR und erhöht die 100-%-Sparrate von 339 EUR auf 534 EUR/Monat; nach 5 Jahren Warten sind bereits 797 EUR/Monat erforderlich."
+  - question: "Wie teuer wird ein Studienkredit für die verbleibende Finanzierungslücke?"
+    answer: "Eine Lücke von 24.239 EUR zu 4,0 % über 10 Jahre kostet 245 EUR/Monat und 5.210 EUR Zinsen. In den USA (6,52 % Federal Direct) verursacht eine Public-Lücke von 56.209 USD 639 USD/Monat und 20.449 USD Zinsen."
 ---
 
-## Warum ein Studium oft teurer wird als auf den ersten Blick gedacht
+Auch ohne hohe Studiengebühren zählt ein fünfjähriges Studium (Bachelor + Master) zu den größten finanziellen Ausgaben einer Familie: Miete, Lebenshaltung und Lernmittel summieren sich schnell auf über `65.000 €` — und bei einem Auslandsstudium in den USA auf ein Vielfaches. Unser **Studienkostenrechner 2026** kalkuliert **inflationsbereinigte Gesamtkosten**, **BAföG-/Stipendien-Anteile**, **ETF- oder US-529-Anspar- und Auszahlphase**, **Sparraten für `50 % / 75 % / 100 %` Deckung** sowie die **Kreditrate für eine Restlücke**. Für reine Rückzahlungspläne nutzen Sie zusätzlich unseren [Studienkredit-Rechner](/de/rechner/studienkredit-rechner) und den [Spar-Rechner](/de/rechner/spar-rechner).
 
-Wer im deutschsprachigen Raum ein Hochschulstudium plant, denkt bei den Kosten oft zuerst an Studiengebühren – und wähnt sich dank gebührenfreier staatlicher Universitäten in Deutschland und Österreich auf der sicheren Seite. In Wahrheit machen die eigentlichen Hochschulgebühren im Erststudium nur einen Bruchteil der Rechnung aus. Der dominierende Kostenblock sind **Miete, Lebenshaltung, Krankenversicherung ab dem 25. Lebensjahr, Semesterbeiträge, Laptop und Fachliteratur**. Selbst ein moderates Großstadtstudium erfordert heute schnell über 1.100 € im Monat.
+## Formel für inflationsbereinigte Netto-Studienkosten
 
-Liegen zwischen heute und dem Studienbeginn Ihres Kindes noch zehn oder fünfzehn Jahre, verschärft die **Kosteninflation** diesen Bedarf erheblich. Gerade WG-Zimmer, Studentenwohnheime und Gebühren privater Hochschulen steigen erfahrungsgemäß spürbar schneller als klassische Verbraucherpreise. Der **Studienkostenrechner** verbindet diese künftige Kostenkurve mit dem Wachstum Ihrer Ersparnisse und ermittelt exakt, welche monatliche Sparrate heute nötig ist, um das Studium schuldenfrei zu finanzieren.
+Bei heutigen Jahreskosten `C_0`, Bildungs-Inflation `i`, Förderquote `g` (BAföG/Stipendium), `w` Jahren bis Studienbeginn und `d` Studienjahren betragen die gesamten Nettokosten `C_net`:
 
-## Zweistufige Kalkulation: Studieninflation und monatliche Sparrate
+$$C_{\text{net}} = (1 - g) \sum_{j=0}^{d-1} C_0 (1 + i)^{w + j}$$
 
-Eine realistische Studienfinanzierung verknüpft zwei finanzmathematische Schritte: Zuerst werden die künftigen Gesamtkosten (`K_gesamt`) unter Berücksichtigung einer jährlichen Steigerungsrate (`g`) über alle `D` Studienjahre ermittelt, wobei der Studienbeginn in `t` Jahren liegt:
+Vergleichen Sie langfristige Sparplan-Renditen ergänzend im [Zinseszinsrechner](/de/rechner/zinseszinsrechner), im [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner) und im [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner).
 
-```
-K_gesamt = K₀ · (1 + g)^t · [ ((1 + g)^D − 1) / g ]
-```
+## 2026er Benchmarks: Deutschland Studium, Frankreich Master & USA 529
 
-Anschließend wird berechnet, welcher monatliche Sparbetrag (`S`) bei bereits vorhandenem Startguthaben (`A₀`) und monatlicher Anlagerendite `i = r / 12` über `n = 12 · t` Monate bis zur Immatrikulation erforderlich ist:
+| Kennzahl 2026 | DE Studium (`10`J., `5`J.) | FR Master (`10`J., `5`J.) | US Public (`10`J., `4`J.) | US Privat (`12`J., `4`J.) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Jahres- / Gesamtkosten heute** | `13.000 €` / `65.000 €` | `15.500 €` / `77.500 €` | `$28,500` / `$114,000` | `$65,000` / `$260,000` |
+| **Bruttokosten inkl. Inflation** | **`92.755 €`** (`3,0 %`) | **`110.593 €`** (`3,0 %`) | **`$179,145`** (`4,0 %`) | **`$453,573`** (`4,2 %`) |
+| **BAföG / Stipendium / Grants** | `15 %` (`-13.913 €`) | `10 %` (`-11.059 €`) | `15 %` (`-$26,872`) | `30 %` (`-$136,072`) |
+| **Prognostizierte Nettokosten** | **`78.842 €`** | **`99.534 €`** | **`$152,274`** | **`$317,501`** |
+| **Startkapital + Sparrate** | `8.000 €` + `220 €/M.` (`6 %`) | `10.000 €` + `250 €/M.` | `$15,000` + `$350/M.` (`7 %`) | `$25,000` + `$600/M.` |
+| **Kapital bei Studienstart** | **`50.609 €`** (`69,3 %`) | **`57.188 €`** (`60,9 %`) | **`$90,725`** (`63,1 %`) | **`$192,585`** (`64,3 %`) |
+| **Steuervorteil (steuerfrei)** | `+5.329 €` (`26,375 %`) | `+6.183 €` (`30 %`) | **`+$5,860`** (`15 %`) | **`+$13,928`** (`15 %`) |
+| **Finanzierungslücke (10-J.-Kredit)** | `24.239 €` (`245 €/M.`) | `38.925 €` (`385 €/M.`) | `$56,209` (`$639/M.`) | `$113,249` (`$1,287/M.`) |
+| **Monatsrate für `100 %` Deckung** | **`339 €/Mon.`** (`125 €` `50 %`) | **`452 €/Mon.`** (`172 €`) | **`$620/Mon.`** (`$223`) | **`$1,019/Mon.`** (`$381`) |
 
-```
-S = [ K_gesamt − A₀ · (1 + i)^n ] · i / [ (1 + i)^n − 1 ]
-```
+## Ausbildungsfinanzierung & Familienbudget koordinieren
 
-Die Variablen im Überblick:
+Für Familien mit US-Bezug bietet der 529-Plan 2026 den jährlichen Schenkungsfreibetrag von **`$19,000`** (`$95,000` 5-Jahres-Superfunding) sowie den **SECURE-2.0-Rollover bis `$35,000`** in einen Roth IRA — simulieren Sie dies im [Roth-IRA-Rechner](/de/rechner/roth-ira-rechner).
 
-- **`K₀`**: Heutige jährliche Gesamtkosten (Lebenshaltung + Studien- und Semestergebühren + Lernmittel).
-- **`g`**: Erwartete jährliche Kostensteigerung (z. B. `3,0 %` für DACH-Städte, `4,5 %` für US-Colleges).
-- **`t`**: Jahre bis zum Studienbeginn (`n = 12 · t` Sparmonate).
-- **`D`**: Geplante Studiendauer in Jahren (typisch `3` für Bachelor, `5` für Bachelor + Master).
-- **`A₀`** und **`r`**: Vorhandenes Startkapital und erwartete jährliche Nettorendite Ihrer Geldanlage.
+Sichern Sie parallel stets die eigene Altersvorsorge und Haushaltsplanung mit dem [401(k)-Rechner](/de/rechner/401k-rechner), dem [401(k)-Wachstumsrechner](/de/rechner/401k-wachstumsrechner), dem [Rentenrechner](/de/rechner/rentenrechner), dem [Nettovermögen-Rechner](/de/rechner/nettovermoegen-rechner), dem [Budgetrechner](/de/rechner/budgetrechner), dem [Gehaltsrechner](/de/rechner/gehaltsrechner) und dem [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner). Für sicheres Parken kurz vor dem Abitur oder zur Überbrückung der Restlücke helfen der [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner), der [Festgeldrechner](/de/rechner/festgeldrechner), der [Barwertrechner](/de/rechner/barwertrechner), der [CAGR-Rechner](/de/rechner/cagr-rechner), der [Inflationsrechner](/de/rechner/inflationsrechner), der [Kreditrechner](/de/rechner/kreditrechner), der [Privatkredit-Rechner](/de/rechner/privatkredit-rechner), der [Schulden-Tilgungs-Rechner](/de/rechner/schulden-tilgungs-rechner) und der [Schulden-Einkommens-Verhältnis-Rechner](/de/rechner/schulden-einkommens-verhaeltnis-rechner).
 
-## Fallstudie: 5-jähriges Großstadtstudium in zehn Jahren finanzieren
+## Häufig gestellte Fragen
 
-Eltern eines achtjährigen Kindes möchten ab dessen 18. Lebensjahr (**`t = 10 Jahre`**, `n = 120 Monate`) ein fünfjähriges Studium (**`D = 5 Jahre`**, Bachelor + Master) an einer staatlichen deutschen Universität finanzieren. Die heutigen Gesamtkosten setzen sie mit **`K₀ = 13.200 € pro Jahr`** an (`1.100 €/Monat` inklusive WG-Zimmer, Verpflegung, Semesterbeitrag und Lernmitteln). Sie kalkulieren mit **`g = 3,0 %`** jährlicher Kostensteigerung, bringen **`A₀ = 5.000 €`** Startkapital mit und besparen einen globalen Aktien-ETF mit **`r = 6,0 % p. a.`** (`i = 0,005`).
+### Wie hoch sind die jährlichen Studienkosten in Deutschland im Vergleich zu den USA 2026?
 
-1. **Jahreskosten im ersten Studienjahr (in 10 Jahren)**: `13.200 € · (1,03)^10 = 17.739,70 €`.
-2. **Inflationsangepasste Gesamtkosten über 5 Studienjahre**: `17.739,70 € · ((1,03)^5 − 1) / 0,03 = 94.182,46 €` – im Vergleich zu `66.000 €` nach heutigen Preisen treibt die Inflation den Bedarf um über **28.000 €** nach oben.
-3. **Endwert des Startkapitals nach 10 Jahren**: `5.000 € · (1,005)^120 = 9.096,98 €`.
-4. **Verbleibende Finanzierungslücke**: `94.182,46 € − 9.096,98 € = 85.085,47 €`.
-5. **Erforderliche monatliche Sparrate**: `85.085,47 € · 0,005 / ((1,005)^120 − 1) = 519,20 €`.
+In Deutschland liegen Miete, Lebenshaltung und Beiträge bei etwa `13.000 €/Jahr` (`65.000 €` für 5 Jahre). In den USA betragen die Gesamtkosten laut College Board rund `$28,500/Jahr` (Public In-State) bzw. `$65,000/Jahr` (Privat).
 
-Über zehn Jahre zahlen die Eltern insgesamt **67.303,50 €** aus eigener Tasche ein (`5.000 €` Startkapital plus `120` Sparraten); die Kapitalmarktrendite steuert **26.878,96 €** bei. Berücksichtigen die Eltern zusätzlich das deutsche **Kindergeld (255 €/Monat)** während des Studiums (über 5 Jahre weitere `15.300 €`), sinkt die nötige monatliche Ansparrate bereits erheblich.
+### Wie stark steigen die Studienkosten in 10 Jahren durch Inflation?
 
-## Studienkosten nach Hochschultyp und Studienland im Vergleich
+Bei `3,0 %` Inflation steigen `65.000 €` in 10 Jahren auf **`92.755 €`** brutto (`78.842 €` netto nach `15 %` Förderung). In den USA erreicht ein Public-Studium **`$179,145`** brutto (`$152,274` netto).
 
-Je nach Hochschulform und Studienort klaffen die Budgets weit auseinander. Die folgende Übersicht vergleicht typische Richtwerte (Stand 2026, umgerechnet bzw. in EUR-Größenordnung) heute und bei Studienbeginn in 10 Jahren:
+### Wie hoch muss die monatliche ETF-Sparrate sein, um 100 % des Studiums zu finanzieren?
 
-| Studienmodell | Gebühren / Jahr | Lebenshaltung / Jahr | Gesamtkosten heute | Projektion in 10 J. |
-| :--- | :---: | :---: | :---: | :---: |
-| **Staatl. Uni Deutschland (Bachelor, 3 J.)** | ca. 600 €* | 12.600 € | 39.600 € | **54.832 €** (3 % Infl.) |
-| **Staatl. Uni Deutschland (Bachelor + Master, 5 J.)** | ca. 600 €* | 12.600 € | 66.000 € | **94.182 €** (3 % Infl.) |
-| **Private Hochschule DACH (Bachelor, 3 J.)** | ca. 7.800 € | 12.600 € | 61.200 € | **84.740 €** (3 % Infl.) |
-| **Staatl. Uni Schweiz (Bachelor, 3 J.)** | ca. 1.600 € | 21.000 € | 67.800 € | **88.978 €** (2,5 % Infl.) |
-| **US-Privatuniversität (Bachelor, 4 J.)** | ca. 42.000 € | 18.000 € | 240.000 € | **398.634 €** (4,5 % Infl.) |
+Im Deutschland-Preset (`10` Jahre, `8.000 €` Start zu `6,0 %`) reichen `125 €/Monat` für `50 %`, `232 €/Monat` für `75 %` und **`339 €/Monat`** für `100 %` schuldenfreie Deckung.
 
-*\*Staatliche Universitäten in Deutschland erheben im Erststudium grundsätzlich keine Studiengebühren; der Betrag bildet typische Semesterbeiträge inklusive Semesterticket ab.*
+### Welche steuerlichen 529-Regeln gelten 2026 für ein Auslands- oder US-Studium?
 
-## Finanzierung klug kombinieren: BAföG-Falle, Junior-Depot und Timing
+2026 gelten **`$19,000/Jahr`** Schenkungsfreibetrag je Kind (`$38,000` Ehepaar) und bis zu **`$95,000`** (`$190,000` Ehepaar) im 5-Jahres-Superfunding.
 
-Niemand muss die gesamte Projektsumme allein vorab ansparen. Eine kluge Studienfinanzierung kombiniert mehrere Säulen – und vermeidet dabei teure Strukturfehler:
+### Was passiert mit überschüssigem 529-Guthaben nach der SECURE-2.0-Regel?
 
-### BAföG-Vermögensfreibetrag gegen Steuervorteile abwägen
-Ein **Junior-Depot auf den Namen des Kindes** ist steuerlich äußerst attraktiv: Mit einer Nichtveranlagungsbescheinigung bleiben Kapitalerträge bis zum Grundfreibetrag (2026: **12.348 €**) zuzüglich Sparer-Pauschbetrag (**1.000 €**) komplett steuerfrei. Der Haken: Ab dem 18. Geburtstag gehört das Geld uneingeschränkt dem Kind, und eigenes Vermögen oberhalb von **15.000 €** mindert einen möglichen **BAföG-Anspruch** (der zu 50 % aus geschenktem Staatszuschuss besteht und dessen zinsloses Darlehen bei 10.010 € gedeckelt ist). Verdienen die Eltern so gut, dass ohnehin kein BAföG zusteht, spielt das Junior-Depot seine Stärken voll aus; andernfalls bleibt das Depot besser im Namen der Eltern.
+Restguthaben aus einem `15+` Jahre alten 529-Plan können bis **`$35,000`** steuerfrei in den **Roth IRA** des Kindes übertragen werden.
 
-### KfW-Studienkredit, Stipendien und US-529-Pläne
-Nutzen Sie kostenfreie Bausteine zuerst: Neben Kindergeld, Werkstudentenjobs (Minijob-Grenze ohne BAföG-Abzug beachten) und steuerlich absetzbaren Ausbildungsfreibeträgen vergeben Begabtenförderungswerke tausende Stipendien – nicht nur an Einser-Abiturienten, sondern auch für gesellschaftliches Engagement. Verzinsliche Studienkredite (wie der KfW-Studienkredit) sind wegen variabler Zinsen hingegen meist die teuerste Option und sollten nur punktuelle Lücken schließen. Für Familien mit **US-Steuerpflicht** lohnt sich zudem ein steuerbegünstigter **529-Plan**: Erträge wachsen US-steuerfrei, und nicht genutztes Guthaben lässt sich nach 15 Jahren Haltedauer dank SECURE 2.0 bis zu 35.000 USD in eine Roth IRA des Kindes übertragen.
+### Wie groß ist der Steuervorteil steuerbegünstigter Ausbildungspläne gegenüber steuerpflichtigen Depots?
 
-### Ablaufmanagement fünf Jahre vor dem Abitur
-Spätestens fünf Jahre vor Studienbeginn sollte das Risiko im Ausbildungsdepot schrittweise reduziert werden. Schichten Sie mindestens den Bedarf der ersten vier Semester rechtzeitig aus Aktienfonds in sichere Tages- oder Festgelder um, damit ein ungünstiges Börsenjahr den Studienstart nicht plötzlich gefährdet.
+Gegenüber `26,375 %` Abgeltungsteuer entspricht der Vorteil im Deutschland-Preset **`5.329 €`**; in den USA spart ein 529-Plan **`$5,860`** (Public) bis **`$13,928`** (Privat).
+
+### Was kostet es, den Start des Ausbildungssparplans um 3 oder 5 Jahre aufzuschieben?
+
+`3` Jahre Aufschub kosten **`13.157 €`** Guthaben und heben die `100-%`-Sparrate von `339 €` auf **`534 €/Monat`** (`797 €/Monat` bei `5` Jahren Wartezeit).
+
+### Wie teuer wird ein Studienkredit für die verbleibende Finanzierungslücke?
+
+`24.239 €` Lücke zu `4,0 %` auf 10 Jahre kosten **`245 €/Monat`** und **`5.210 €`** Zinsen (`$639/Monat` und `$20,449` Zinsen für die US-Public-Lücke von `$56,209`).
