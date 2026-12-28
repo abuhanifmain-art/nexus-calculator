@@ -2301,99 +2301,55 @@ To engineer a flawless cross-border data transfer:
     },
     title: "Mortgage Calculator",
     category: "Financial",
-    description: "Calculate your monthly mortgage payment and amortization schedule.",
+    description: "Calculate monthly mortgage PITI payments, automatic 78% LTV PMI drop-off, cash to close, 15/20/30-year comparisons, extra payment & biweekly savings, and amortization CSV.",
     meta: {
-      title: "Mortgage Calculator - Estimate Your Monthly Payments",
-      description: "Use our free mortgage calculator to estimate your monthly mortgage payments. Includes taxes, insurance, and an amortization schedule.",
-      keywords: "mortgage calculator, home loan, amortization schedule",
-      lastUpdated: "2025-03-01"
+      title: "Mortgage Calculator 2026: Monthly PITI, PMI & Payoff",
+      description: "Free 2026 Mortgage Calculator: estimate monthly PITI, auto-drop PMI at 78% LTV, closing costs, 15/20/30-yr & biweekly savings, rate stress tests, and CSV.",
+      keywords: "mortgage calculator 2026, monthly mortgage payment piti, pmi auto drop 78 ltv, 15 vs 30 year mortgage, biweekly mortgage payoff, amortization schedule csv",
+      lastUpdated: "2026-12-25"
     },
     fields: [
-      {
-        id: "homePrice",
-        label: "Home Price",
-        type: "currency",
-        defaultValue: 400000,
-        min: 0,
-        step: 1000,
-      },
-      {
-        id: "downPayment",
-        label: "Down Payment",
-        type: "currency",
-        defaultValue: 80000,
-        min: 0,
-        step: 100,
-      },
-      {
-        id: "loanTerm",
-        label: "Loan Term (Years)",
-        type: "number",
-        defaultValue: 30,
-        min: 1,
-        max: 50,
-        step: 1,
-      },
-      {
-        id: "interestRate",
-        label: "Interest Rate (%)",
-        type: "percent",
-        defaultValue: 6.5,
-        min: 0,
-        max: 30,
-        step: 0.1,
-      },
-      {
-        id: "propertyTax",
-        label: "Annual Property Tax",
-        type: "currency",
-        defaultValue: 4800,
-      },
-      {
-        id: "homeInsurance",
-        label: "Annual Home Insurance",
-        type: "currency",
-        defaultValue: 1200,
-      },
-      {
-        id: "hoaFees",
-        label: "Monthly HOA Fees",
-        type: "currency",
-        defaultValue: 0,
-      },
+      { id: "homePrice", label: "Home Price", type: "currency", defaultValue: 425000, unit: "$", min: 10000, step: 5000 },
+      { id: "downPayment", label: "Down Payment", type: "currency", defaultValue: 85000, unit: "$", min: 0, step: 1000 },
+      { id: "loanTerm", label: "Loan Term (Years)", type: "number", defaultValue: 30, min: 5, max: 40, step: 5 },
+      { id: "interestRate", label: "Interest Rate (%)", type: "percent", defaultValue: 6.35, unit: "%", min: 0, max: 20, step: 0.05 },
+      { id: "propertyTax", label: "Annual Property Tax", type: "currency", defaultValue: 4888, unit: "$", min: 0 },
+      { id: "homeInsurance", label: "Annual Home Insurance", type: "currency", defaultValue: 1800, unit: "$", min: 0 },
+      { id: "hoaFees", label: "Monthly HOA Fees", type: "currency", defaultValue: 150, unit: "$", min: 0 }
     ],
     logicModule: "financial",
-    seoContent: `
-## Comprehensive Guide to Using the Mortgage Calculator
-
-Buying a home is often the most significant financial decision a person makes in their lifetime. Whether you are a first-time homebuyer, an experienced real estate investor, a growing family seeking more space, or a retiree looking to downsize, understanding your monthly mortgage payments is crucial for budgeting and financial planning. Our advanced **International Mortgage Calculator** provides a detailed breakdown of your housing costs, ensuring there are no financial surprises after you move in.
-
-### Understanding the Key Components of Your Mortgage
-
-The structure of a mortgage payment can seem complex initially, but it typically consists of core components universally recognized in the real estate financing sector. A traditional mortgage payment consists of four primary components, often referred to as **PITI**: Principal, Interest, Taxes, and Insurance. Our calculator incorporates all these elements, plus Homeowners Association (HOA) fees and Private Mortgage Insurance (PMI), to give you a comprehensive understanding of your monthly obligations.
-
-#### 1. Principal
-The principal is the original amount of money you borrow to purchase your home. It is calculated as the home price minus your down payment. Each month, a portion of your payment goes toward reducing this core balance. In the early years of a typical amortized loan, the principal portion is relatively small, but it grows larger over time as the balance decreases. By the end of your loan term, nearly your entire monthly payment consists of principal repayment.
-
-#### 2. Interest
-Interest is the cost of borrowing money from a financial lender. It is calculated as a percentage of your outstanding loan balance. Because the balance is highest at the very beginning of the loan, the interest portion of your monthly payment is also at its highest during the initial years. Over time, as you steadily pay down the principal, the amount of interest you owe each month decreases. This is why making extra payments early in the loan lifespan has such a dramatic effect on your total interest costs.
-
-#### 3. Property Taxes
-Local governments and municipalities assess property taxes to fund essential public services like schools, road maintenance, public safety, and emergency services. These taxes are typically calculated as a percentage of your home's assessed value, which may vary from its actual market value. 
-
-#### 4. Homeowners Insurance
-Homeowners insurance protects your property against catastrophic damage from events like fire, theft, vandalism, and certain natural disasters. Lenders require you to carry this insurance to protect their financial investment in the collateral (the underlying property). 
-
-### How to Use This Calculator Effectively
-
-To get the absolute most accurate results from this tool, gather the necessary financial information before you start:
-
-*   **Home Price:** Enter the total intended purchase price of the property you intend to buy or the current market value if you are considering refinancing.
-*   **Down Payment:** Enter the exact amount of money you plan to put down upfront out of pocket. 
-*   **Loan Term:** Select the lifespan of the loan. The standard conventional term is 30 years, which offers the lowest monthly payment but the highest total interest cost mathematically.
-*   **Interest Rate:** Enter the fixed annual interest rate you expect to receive from your lender or broker. 
-*   **Property Taxes & Insurance:** These are often included in your monthly payment (escrow). Our calculator allows you to estimate these for a more accurate picture of your total housing cost.
-    `,
+    translations: {
+      es: {
+        title: "Calculadora de Hipotecas",
+        description: "Calcula tu cuota hipotecaria 2026 con capital, intereses, IBI, seguro, comunidad, gastos ITP, comparativa 15/20/30 años, amortización anticipada y cuadro en CSV.",
+        meta: {
+          title: "Calculadora de Hipotecas 2026: Cuota, IBI y Plazos",
+          description: "Calculadora gratuita 2026 de hipotecas: simula cuota mensual, IBI, seguro, comunidad, gastos ITP, comparativa 15/20/30 años, amortización anticipada y CSV.",
+          keywords: "calculadora de hipotecas 2026, simulador hipoteca fija, cuota mensual hipoteca, gastos itp compra vivienda, cuadro amortizacion hipoteca",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculatrice Hypothécaire",
+        description: "Calculez votre mensualité de crédit immobilier 2026 (capital, intérêts, taxe foncière, assurance, frais de notaire), comparatif 15/20/30 ans, remboursement anticipé et CSV.",
+        meta: {
+          title: "Calculatrice Hypothécaire 2026 : Mensualité & Prêt",
+          description: "Calculatrice gratuite 2026 de crédit immobilier : mensualité, taxe foncière, assurance, frais de notaire, comparatif 15/20/30 ans, remboursement anticipé et CSV.",
+          keywords: "calculatrice hypothecaire 2026, simulateur credit immobilier, mensualite pret 25 ans hcsf, frais de notaire, tableau amortissement",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Hypothekenrechner",
+        description: "Berechnen Sie Ihre Baufinanzierung 2026 mit Monatsrate, Tilgungsplan, Kaufnebenkosten, Grundsteuer, Hausgeld, Sondertilgung sowie 15/20/30-Jahres-Vergleich als CSV.",
+        meta: {
+          title: "Hypothekenrechner 2026: Rate, Tilgung & Nebenkosten",
+          description: "Kostenloser 2026 Hypothekenrechner: Baufinanzierungs-Rate, Tilgungsplan, Kaufnebenkosten, Hausgeld, Sondertilgung, 15/20/30-Jahres-Vergleich & CSV-Export.",
+          keywords: "hypothekenrechner 2026, baufinanzierung rechner, tilgungsplan pdf csv, kaufnebenkosten berechnen, sondertilgung zinsersparnis",
+          lastUpdated: "2026-12-25"
+        }
+      }
+    }
   },
   {
     slug: "canadian-mortgage-calculator",
