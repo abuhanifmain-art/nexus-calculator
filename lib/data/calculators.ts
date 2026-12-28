@@ -2991,33 +2991,55 @@ Use Mode 2 to verify your business meets the 1.25x lender DSCR threshold and Mod
     },
     title: "Present Value Calculator",
     category: "Financial",
-    description: "Calculate the present value of a future sum of money or stream of cash flows given a specified rate of return.",
+    description: "Calculate Present Value (PV) of future lump sums, ordinary or due annuities, uneven DCF/NPV cash flows with profitability index, Gordon Growth perpetuities, and CSV.",
     meta: {
-      title: "Present Value Calculator | PV of Future Cash Flows",
-      description: "Free Present Value (PV) calculator. Determine the current worth of a future sum of money or stream of cash flows given a specific rate of return.",
-      keywords: "present value calculator, pv calculator, discount rate, time value of money, net present value, future value, finance calculator",
-      lastUpdated: "2025-03-01"
+      title: "Present Value Calculator 2026: PV, DCF & NPV Model",
+      description: "Free 2026 Present Value (PV) Calculator: discount future lump sums, ordinary/due annuities, uneven DCF/NPV cash flows, Gordon Growth perpetuities & CSV.",
+      keywords: "present value calculator 2026, pv of annuity calculator, dcf npv calculator, gordon growth perpetuity, discount factor table, continuous discounting",
+      lastUpdated: "2026-12-25"
     },
-    fields: [],
+    fields: [
+      { id: "futureValue", label: "Future Lump Sum (FV)", type: "currency", defaultValue: 50000, unit: "$", min: 0 },
+      { id: "periodicPayment", label: "Periodic Cash Flow (PMT)", type: "currency", defaultValue: 3000, unit: "$", min: 0 },
+      { id: "discountRatePct", label: "Discount Rate / WACC (%)", type: "percent", defaultValue: 6.5, unit: "%", min: 0, max: 40 },
+      { id: "periods", label: "Time Horizon (Years)", type: "number", defaultValue: 10, min: 1, max: 60 },
+      { id: "dcfInitialInvestment", label: "DCF Initial Investment (C0)", type: "currency", defaultValue: 50000, unit: "$", min: 0 },
+      { id: "perpetuityCashFlow", label: "Perpetuity Year-1 Cash Flow", type: "currency", defaultValue: 5000, unit: "$", min: 0 },
+      { id: "perpetuityGrowthPct", label: "Perpetuity Growth Rate (%)", type: "percent", defaultValue: 2.5, unit: "%", min: 0, max: 20 }
+    ],
     logicModule: "financial",
-    seoContent: `
-## What is Present Value (PV)?
-
-Present Value is the current worth of a future sum of money or stream of cash flows given a specified rate of return. It is based on the premise that money today is worth more than the same amount in the future (the time value of money) because it can be invested and earn a return.
-
-### How to Use the Present Value Calculator
-
-This calculator helps you determine how much a future sum (or a series of payments) is worth in today's dollars. 
-
-1. **Future Value / Cash Flow:** The amount of money you expect to receive in the future.
-2. **Periodic Payment (Annuity):** A regular amount added or received each period.
-3. **Discount Rate:** The expected rate of return (interest rate). The higher the discount rate, the lower the present value.
-4. **Number of Periods:** The time until the future sum is received.
-
-### Why Present Value Matters
-
-Understanding Present Value is crucial for evaluating investments, businesses, financial modeling, and everyday financial decisions. Whether you're comparing investment opportunities or deciding between receiving a lump sum now versus payments over time, the Present Value formula gives you a standardized way to compare values.
-    `
+    translations: {
+      es: {
+        title: "Calculadora de Valor Presente",
+        description: "Calcula el Valor Presente (VP) de capitales futuros, rentas ordinarias o prepagables, flujos DCF/VAN con índice de rentabilidad, perpetuidad Gordon y tabla CSV.",
+        meta: {
+          title: "Calculadora Valor Presente 2026: VP, VAN y Rentas",
+          description: "Calculadora gratuita 2026 de Valor Presente (VP): descuenta capitales futuros, rentas, flujos DCF/VAN con payback descontado, perpetuidad Gordon y CSV.",
+          keywords: "calculadora valor presente 2026, valor actual neto van, descuento flujos dcf, perpetuidad gordon, factor de descuento, valor temporal dinero",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculateur de Valeur Actuelle",
+        description: "Calculez la Valeur Actuelle (VA) d’un capital futur, d’annuités, de flux DCF/VAN irréguliers avec indice de profitabilité, rente perpétuelle Gordon et export CSV.",
+        meta: {
+          title: "Calculateur Valeur Actuelle 2026 : VAN, DCF & Taux",
+          description: "Calculateur gratuit 2026 de Valeur Actuelle (VA) : actualisez capitaux futurs, annuités, flux DCF/VAN, rente perpétuelle croissante Gordon-Shapiro et CSV.",
+          keywords: "calculateur valeur actuelle 2026, valeur actuelle nette van, modele dcf, rente perpetuelle gordon shapiro, taux actualisation, facteur actualisation",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Barwertrechner",
+        description: "Berechnen Sie den Barwert (Present Value) künftiger Einmalzahlungen, Rentenbarwert, Kapitalwert (DCF/NPV) mit Amortisationsdauer, ewige Rente und CSV-Plan.",
+        meta: {
+          title: "Barwertrechner 2026: Abzinsen, Kapitalwert & Rente",
+          description: "Kostenloser 2026 Barwertrechner: Berechnen Sie Barwert, Rentenbarwert, Kapitalwert (DCF/NPV) mit Amortisationsdauer, ewige Rente nach Gordon und CSV-Plan.",
+          keywords: "barwertrechner 2026, rentenbarwert berechnen, kapitalwert npv dcf, ewige rente gordon growth, abzinsungsfaktor tabelle, diskontierung",
+          lastUpdated: "2026-12-25"
+        }
+      }
+    }
   },
   {
     slug: "percent-off-calculator",
