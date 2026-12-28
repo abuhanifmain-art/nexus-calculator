@@ -1,92 +1,100 @@
 ---
-title: "Altersvorsorge-Sparplan-Rechner (401k)"
-metaTitle: "401(k)- & Altersvorsorge-Rechner mit Arbeitgeberzuschuss"
-description: "Prognostizieren Sie das Endkapital Ihres 401(k)-Plans oder einer betrieblichen Altersvorsorge (bAV) mit Arbeitgeberzuschuss, Gehaltsplus und Zinseszins."
-metaDescription: "Prognostizieren Sie Ihr Vorsorgekapital mit Arbeitgeber-Match, Gehaltsplus und Zinseszins. Inkl. 2026er 401(k)-, bAV- und Säule-3a-Grenzen."
-metaKeywords: "401k Rechner deutsch, Altersvorsorge Sparplan Rechner, Arbeitgeberzuschuss Rechner, bAV Rechner 2026, 401k Höchstbetrag 2026, betriebliche Altersvorsorge Zinseszins, Säule 3a 2026"
+title: "401(k)- & Altersvorsorge-Wachstumsrechner"
+slug: "401k-growth-calculator"
+category: "Financial"
+locale: "de"
+metaTitle: "401(k) Wachstumsrechner 2026: Match & Meilensteine"
+metaDescription: "401(k)- & bAV-Wachstumsrechner 2026 mit IRS-Grenzen (24.500 USD Basis, 11.250 USD Super-Catch-up 60-63), Arbeitgeber-Match, Meilensteinen, Stresstest & CSV."
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Wie hoch sind die offiziellen US-401(k)-Höchstgrenzen für das Steuerjahr 2026?"
-    answer: "Im Jahr 2026 liegt das reguläre Arbeitnehmer-Einzahlungslimit bei 24.500 $ (unter 50 Jahren). Beschäftigte ab 50 Jahren dürfen einen Nachholbetrag (Catch-up) von 8.000 $ hinzufügen (gesamt 32.500 $). Für die Jahrgänge 60 bis 63 gilt nach SECURE 2.0 ein erhöhter Super-Catch-up von 11.250 $ (gesamt 35.750 $). Das kombinierte Gesamtlimit inklusive Arbeitgeber-Match nach IRC Section 415(c) beträgt 72.000 $ (bzw. 80.000 $ ab 50 und 83.250 $ für 60- bis 63-Jährige)."
-  - question: "Lässt sich der 401(k)-Rechner auch für eine deutsche bAV oder Schweizer Pensionskasse nutzen?"
-    answer: "Ja. Das mathematische Prinzip aus prozentualer Brutto-Entgeltumwandlung, Arbeitgeberzuschuss und jährlicher Gehaltssteigerung ist identisch. Prüfen Sie bei einer deutschen bAV jedoch die 2026er Fördergrenzen nach § 3 Nr. 63 EStG: Maximal 8.112 € im Jahr (676 €/Monat, 8 % der BBG von 101.400 €) sind steuerfrei und 4.056 € (338 €/Monat, 4 % der BBG) zusätzlich sozialversicherungsfrei."
-  - question: "Was passiert mit einem bestehenden US-401(k), wenn ich nach Deutschland zurückkehre?"
-    answer: "Ein bestehender 401(k) darf grundsätzlich in den USA weiterlaufen und steuerbegünstigt wachsen, solange der US-Verwalter Auslandskunden zulässt (ggf. vor Rückkehr zu einem auslandsfreundlichen Anbieter als Rollover-IRA übertragen). Eine vorzeitige Auszahlung vor Alter 59½ löst reguläre Einkommensteuer plus 10 % US-Strafsteuer aus. Bei regulärer Auszahlung im Ruhestand regelt Artikel 18 des Doppelbesteuerungsabkommens USA–Deutschland regelmäßig die Besteuerung im Wohnsitzstaat."
-  - question: "Ab welchem Arbeitgeberzuschuss lohnt sich eine deutsche bAV gegenüber einem privaten ETF-Sparplan?"
-    answer: "Da die Entgeltumwandlung in der deutschen bAV die späteren Ansprüche aus der gesetzlichen Rentenversicherung mindert und im Ruhestand volle Kranken- und Pflegeversicherungsbeiträge (oberhalb des monatlichen GKV-Freibetrags) sowie Einkommensteuer anfallen, reicht der gesetzliche Mindestzuschuss von 15 % häufig kaum aus. Finanziell attraktiv wird eine bAV meist erst ab 25 % bis 50 % echtem Arbeitgeberzuschuss und niedrigen Vertragskosten."
-  - question: "Was bedeuten Unverfallbarkeit (Vesting) und True-Up beim Arbeitgeber-Match?"
-    answer: "Ihre eigenen Einzahlungen gehören Ihnen sofort zu 100 %. Arbeitgeberzuschüsse im US-401(k) unterliegen jedoch oft einer Vesting-Frist (z. B. 3-Jahres-Cliff oder gestaffelt über 2 bis 6 Jahre) – bei früherem Jobwechsel verfallen nicht unverfallbare Anteile. Ein True-Up stellt zudem sicher, dass Sie keinen Arbeitgeber-Match verlieren, wenn Sie das Jahreslimit von 24.500 $ bereits vor Dezember ausschöpfen."
+  - question: "Wie hoch sind die offiziellen IRS-401(k)-Höchstgrenzen 2026 laut Notice 2025-67?"
+    answer: "Für das Steuerjahr 2026 beträgt das Arbeitnehmerlimit 24.500 USD unter 50 Jahren. Von 50 bis 59 sowie ab 64 Jahren kommen 8.000 USD Catch-up hinzu (32.500 USD gesamt); für die Jahrgänge 60 bis 63 gilt der SECURE-2.0-Super-Catch-up von 11.250 USD (35.750 USD gesamt). Das Gesamtlimit nach Section 415(c) inkl. Arbeitgeber-Match liegt bei 72.000 USD vor Catch-up."
+  - question: "Wie viel Zusatzvermögen erzeugt der Arbeitgeberzuschuss über das Berufsleben?"
+    answer: "Im Deutschland-bAV-Preset (Alter 30 bis 67, 65.000 EUR Gehalt, 6 % Eigenbeitrag + 25 % Arbeitgeberzuschuss, 6,75 % Nettorendite) wachsen 52.683 EUR Zuschuss auf 193.719 EUR Mehrvermögen (1.136.747 EUR statt 943.028 EUR). Im US-Karriere-Preset (28 bis 65, 85.000 USD) erzeugt der 50-%-Match 701.861 USD Mehrkapital (3.229.811 USD gesamt)."
+  - question: "In welchem Alter erreicht ein Sparplan den Meilenstein von 1 Million?"
+    answer: "Im Deutschland-bAV-Preset (6 % Eigenbeitrag + 1,5 % Zuschuss bei 6,75 % netto) fällt die 100k-Marke mit 40, 500k mit 57 und 1 Million EUR mit Alter 66 — ein Sparplus von +2 % zieht den Meilenstein auf Alter 63 vor. Im US-401(k)-Preset (9 % + 3 % Match) wird 1 Million USD bereits mit Alter 52 erreicht."
+  - question: "Was regelt die 2026er Roth-Catch-up-Pflicht ab 150.000 USD Vorjahreseinkommen?"
+    answer: "Ab 2026 müssen US-401(k)-Teilnehmer ab 50 Jahren, deren Vorjahres-FICA-Gehalt beim Arbeitgeber über 150.000 USD lag, sämtliche Catch-up-Beiträge (8.000 USD bzw. 11.250 USD) zwingend als versteuerte Roth-401(k)-Beiträge leisten."
+  - question: "Warum kann vorzeitiges Ausschöpfen des Jahreslimits ohne True-Up Arbeitgeber-Match kosten?"
+    answer: "Berechnet der Arbeitgeber den Match strikt pro Gehaltsabrechnung ohne Jahresend-Ausgleich (True-Up), führt das Erreichen der 32.500-USD-Grenze bei Abrechnung 22 von 26 (Alter-52-Preset, 165.000 USD zu 24 %) zum Verlust von 4 Match-Raten — genau 1.269 USD pro Jahr."
+  - question: "Wie teuer ist es, den Start der Altersvorsorge um 5 oder 10 Jahre aufzuschieben?"
+    answer: "Im Deutschland-bAV-Preset kostet ein 5-jähriger Aufschub 357.424 EUR und ein 10-jähriger Aufschub 611.424 EUR Endkapital. Im US-Karriere-Preset gehen durch 5 Jahre Warten 1.123.422 USD und durch 10 Jahre sogar 1.878.763 USD verloren."
+  - question: "Welche Rolle spielt die Unverfallbarkeit (Vesting) beim Arbeitgeberwechsel?"
+    answer: "Eigene Einzahlungen sind sofort zu 100 % unverfallbar. Arbeitgeberzuschüsse im US-401(k) unterliegen oft einem 3-Jahres-Cliff (0 % vor Jahr 3) oder einer 2-bis-6-Jahres-Staffel (20 % pro Jahr ab Jahr 2): Ein Jobwechsel nach Jahr 2 gefährdet bis zu 100 % (Cliff) bzw. 80 % (4.131 USD im US-Preset) des Arbeitgeber-Match."
+  - question: "Was unterscheidet Nominalkapital von realer Kaufkraft im Ruhestand?"
+    answer: "Das Nominalkapital (1.136.747 EUR in Deutschland; 3.229.811 USD in den USA) ist der künftige Kontostand, während die reale Kaufkraft nach 2,0 % bis 2,5 % Inflation (546.333 EUR bzw. 1.821 EUR/Monat bei 4 % in DE; 1.295.371 USD bzw. 4.318 USD/Monat in den USA) Ihren echten Lebensstandard heute abbildet."
 ---
 
-## Wie Arbeitgeberzuschuss und Gehaltssteigerungen das Vorsorgekapital vervielfachen
+Ob US-amerikanischer **401(k)-Plan** für Beschäftigte internationaler Konzerne oder **betriebliche Altersvorsorge (bAV)** mit Arbeitgeberzuschuss im DACH-Raum: Betriebliche Sparpläne verbinden **automatische Gehaltsumwandlung**, **Arbeitgeber-Match** und **jährliche Lohnsteigerungen** zu einem gewaltigen Zinseszins-Hebel. Während unser [401(k)-Rechner](/de/rechner/401k-rechner) gezielt Traditionell vs. Roth und Gebührendrag analysiert, fokussiert dieser **401(k)-Wachstumsrechner 2026** auf Ihren gesamten Karrierepfad nach **IRS Notice 2025-67**, inklusive Vermögens-Meilensteinen, Vesting- & True-Up-Risiko, Sparquoten-Leiter und 3-Regime-Marktstresstest. Ergänzen Sie Ihre Planung mit dem [Rentenrechner](/de/rechner/rentenrechner) und unserem [Zinseszinsrechner](/de/rechner/zinseszinsrechner).
 
-Ein betrieblich geförderter Altersvorsorge-Sparplan – sei es ein US-amerikanischer **401(k)-Plan** für deutschsprachige Expats und Beschäftigte US-amerikanischer Konzerne oder eine **betriebliche Altersvorsorge (bAV)** mit Arbeitgeberzuschuss im DACH-Raum – entfaltet eine andere Dynamik als ein statischer privater Sparplan. Drei Verstärker greifen jedes Jahr ineinander: Ihre prozentualen **Eigenbeiträge aus dem Bruttogehalt**, der **Arbeitgeberzuschuss** (*Employer Match*) sowie **jährliche Gehaltssteigerungen**, die beide Zahlungsströme automatisch mit anheben.
+## Jährliche Wachstumsformel (Nach Fondskosten `TER`)
 
-Gerade der Arbeitgeber-Match stellt eine kaum schlagbare Sofortrendite dar. Verdoppelt oder bezuschusst Ihr Arbeitgeber beispielsweise `50 %` Ihrer Einzahlungen bis `6 %` des Bruttogehalts, erhalten Sie unmittelbar am Zahltag **50 % risikofreie Zusatzrendite** auf den geförderten Beitragsanteil – noch bevor der Kapitalmarkt einen einzigen Prozentpunkt erwirtschaftet.
+In jedem Berufsjahr `k` verzinst sich das Vorjahresguthaben `B_{k-1}` zur Nettorendite `r_net` (`Bruttorendite - TER`), während laufende Eigenbeiträge `E_k` und Arbeitgeberzuschüsse `M_k` im Mittel für ein halbes Jahr investiert sind:
 
-## Die jährliche Wachstumsformel mit Arbeitgeberzuschuss
+$$B_k = B_{k-1}(1 + r_{\text{net}}) + (E_k + M_k)\left(1 + \frac{r_{\text{net}}}{2}\right)$$
 
-Weil Gehalt, Eigenbeitrag und gedeckelter Arbeitgeberzuschuss von Jahr zu Jahr mitwachsen, berechnet der Sparplan-Rechner das Endkapital schrittweise für jedes einzelne Beitragsjahr `k` bis zum geplanten Renteneintritt:
+Über 37 Berufsjahre entscheiden schon `0,20 %` Kostenunterschied über zehntausende Euro oder Dollar, und `2,0 %–2,5 %` Inflation halbieren die nominale Kaufkraft. Prüfen Sie Kaufkrafteffekte im [Inflationsrechner](/de/rechner/inflationsrechner) oder vergleichen Sie private ETF-Sparpläne im [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner) und [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner).
 
-```text
-Eigenbeitrag_k     = Bruttogehalt_k × s
-ArbeitgeberMatch_k = Bruttogehalt_k × min(s, MatchDeckel) × MatchQuote
-Jahresrendite_k    = (Kapital_(k-1) × r) + (Eigenbeitrag_k + ArbeitgeberMatch_k) × (r / 2)
-Kapital_k          = Kapital_(k-1) + Eigenbeitrag_k + ArbeitgeberMatch_k + Jahresrendite_k
-Bruttogehalt_(k+1) = Bruttogehalt_k × (1 + g)
-```
+## Offizielle 2026er IRS-401(k)-Grenzen (IRS Notice 2025-67)
 
-So steuern die einzelnen Größen Ihre Projektion:
+| Altersklasse (Stand 31.12.2026) | Basis-Eigenbeitrag | Catch-Up-Zuschlag | Max. Arbeitnehmer | Gesamtlimit Sec. 415(c) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Unter 50 Jahre** | `$24,500` | `$0` | `$24,500` | `$72,000` |
+| **50–59 Jahre & 64+** | `$24,500` | `$8,000` | `$32,500` | `$80,000` |
+| **60–63 Jahre (SECURE 2.0 Super)** | `$24,500` | `$11,250` | **`$35,750`** | **`$83,250`** |
 
-- **`Kapital_(k-1)` (Vorjahresbestand):** Das zu Jahresbeginn bereits investierte Vorsorgeguthaben, das über alle zwölf Monate hinweg die volle Jahresrendite `r` erzielt.
-- **`Bruttogehalt_k` & `g` (Jahresgehalt und Steigerungsrate):** Ihr Bruttoeinkommen im jeweiligen Jahr, dynamisiert um die erwartete Lohnentwicklung `g` (z. B. `2,5 % p. a.`).
-- **`s` (Eigene Sparquote in %):** Der direkt aus der Gehaltsabrechnung abgeführte Prozentsatz Ihres Bruttolohns.
-- **`MatchQuote` & `MatchDeckel`:** Die Zuschussformel des Arbeitgebers. Bei „50 % Match bis 6 % Gehalt“ greift `min(s, 0,06) × 0,50` – wer `8 %` einzahlt, schöpft exakt den vollen `3-%`-Arbeitgeberzuschuss aus, erhält darüber hinaus jedoch keinen weiteren Bonus.
-- **`(r / 2)` (Halbjahres-Zinsfaktor):** Da laufende Gehaltsbeiträge gleichmäßig über 12 Monats- bzw. 26 Zweiwochen-Abrechnungen eingehen und nicht gesammelt am 1. Januar, verzinsen sich die Neubeiträge im Einzahlungsjahr im Mittel für ein halbes Jahr.
+**2026er Roth-Catch-up-Pflicht:** Überstieg das Vorjahres-FICA-Gehalt beim Arbeitgeber **`$150,000`**, müssen Catch-up-Beiträge ab 50 Jahren im Jahr 2026 zwingend als **Roth 401(k)** erfolgen. Steuerliche Effekte vergleichen Sie im [Roth-IRA-Rechner](/de/rechner/roth-ira-rechner) und [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner).
 
-## Durchgerechnetes Fallbeispiel: 30 Jahre Vermögensaufbau mit und ohne Zuschuss
+## Vergleich: Deutschland bAV (`EUR`) vs. US-401(k) (`USD`)
 
-Verfolgen wir den konkreten Verlauf einer **35-jährigen Fachkraft**, die bis zum **65. Lebensjahr** (`30 Jahre`) vorsorgt. Ausgangsdaten: **`30.000 €`** (bzw. `$`) bestehendes Guthaben, **`80.000 €`** Startgehalt, **`2,5 %`** jährliche Gehaltssteigerung, **`8 %`** Eigenbeitrag, ein **Arbeitgeberzuschuss von `50 %` bis `6 %` Gehalt** (effektiv `3 %`) und **`7,0 % p. a.`** durchschnittliche Kapitalmarktrendite.
-
-**Jahr 1 (Alter 35 → 36):**
-
-1. Eigenbeitrag: `80.000 € × 8 % = 6.400,00 €`
-2. Arbeitgeberzuschuss (gedeckelt auf 6 %): `80.000 € × min(8 %, 6 %) × 50 % = 2.400,00 €`
-3. Kapitalmarktrendite: `(30.000 € × 0,07) + [(6.400 € + 2.400 €) × 0,035] = 2.100,00 € + 308,00 € = 2.408,00 €`
-4. **Endstand nach Jahr 1:** `30.000 € + 6.400 € + 2.400 € + 2.408 € = 41.208,00 €`
-5. In Jahr 2 steigt das Gehalt auf `82.000,00 €`, der Eigenbeitrag auf `6.560,00 €`, der Zuschuss auf `2.460,00 €` und der Bestand nach `3.200,26 €` Rendite auf **`53.428,26 €`**.
-
-**Gesamtergebnis nach 30 Jahren (Alter 65):**
-
-- **Startguthaben:** `30.000 €`
-- **Summe eigener Einzahlungen:** `280.977 €`
-- **Summe Arbeitgeberzuschüsse:** `105.366 €`
-- **Kumulierte Kapitalmarktrendite:** `928.197 €`
-- **Prognostiziertes Endkapital mit Match:** **`1.344.540 €`**
-
-Stellen Sie exakt denselben Sparplan **ohne Arbeitgeberzuschuss** gegenüber: Das Endkapital schrumpft auf **`1.040.130 €`**. Die nominell `105.366 €` Arbeitgeberbeiträge wachsen durch den Zinseszinseffekt über drei Jahrzehnte auf **`304.411 €` zusätzliches Ruhestandskapital** an – fast das Dreifache der reinen Zuschusssumme.
-
-## Fördergrenzen 2026 im Vergleich: US-401(k), deutsche bAV und Schweizer Säule 3a
-
-Prozentbasierte Sparplan-Rechner prüfen keine gesetzlichen Höchstbeträge automatisch. Gleichen Sie Ihre berechnete Jahreseinzahlung daher stets mit den gültigen **2026er Obergrenzen** Ihres Vorsorgesystems ab:
-
-| Vorsorgesystem & Altersgruppe (Stand 2026) | Maximaler Eigenbeitrag / Jahr | Nachholbetrag (Catch-up) | Gesamt-Förderrahmen (inkl. Arbeitgeber / Sonderregeln) |
+| Kennzahl 2026 | Deutschland bAV (`30 → 67 J.`) | US-Karriere 401(k) (`28 → 65 J.`) | US Catch-Up (`52 → 65 J.`) |
 | :--- | :--- | :--- | :--- |
-| **US-401(k) – unter 50 Jahre** | 24.500 $ | 0 $ | 72.000 $ gesamt (IRC Sec. 415(c)) |
-| **US-401(k) – 50 bis 59 & ab 64 Jahre** | 32.500 $ | 8.000 $ | 80.000 $ gesamt (inkl. Catch-up) |
-| **US-401(k) – 60 bis 63 Jahre (SECURE 2.0)** | 35.750 $ | 11.250 $ (Super Catch-up) | 83.250 $ gesamt (sofern vom Plan unterstützt) |
-| **Deutschland bAV (§ 3 Nr. 63 EStG, BBG 101.400 €)** | 8.112 € steuerfrei (676 €/Monat) | — | 4.056 € (338 €/Monat) zusätzlich SV-frei; mind. 15 % AG-Zuschuss bei SV-Ersparnis |
-| **Schweiz Säule 3a (mit Pensionskasse BVG)** | 7.258 CHF | Rückwirkender Einkauf ab 2026 möglich | Ohne Pensionskasse: bis 36.288 CHF (max. 20 % Nettoeinkommen) |
+| **Startkapital / Bruttogehalt** | `15.000 €` / `65.000 €` (`6 %`) | `$25,000` / `$85,000` (`9 %`) | `$350,000` / `$165,000` (`24 %`) |
+| **Arbeitgeber-Match** | `25 %` bis `6 %` (`975 €/J.` J1) | `50 %` bis `6 %` (`$2,550/J.` J1) | `100 %` bis `5 %` (`$8,250/J.` J1) |
+| **Einzahlungen Eigen / Arbeitgeber** | `210.734 €` / `52.683 €` | `$456,965` / `$152,322` | `$508,508` / `$121,113` (`$137,567` Catch-Up) |
+| **Nominales Endkapital** | **`1.136.747 €`** (`3.789 €/Mon.` @ `4 %`) | **`$3,229,811`** (`$10,766/Mon.`) | **`$1,896,814`** (`$6,323/Mon.`) |
+| **Reale Kaufkraft (Heute)** | **`546.333 €`** (`1.821 €/Mon.` real) | **`$1,295,371`** (`$4,318/Mon.`) | **`$1,375,988`** (`$4,587/Mon.`) |
+| **Vermögensplus durch Match** | **`+193.719 €`** (`943.028 €` ohne) | **`+$701,861`** (`$2,527,950` ohne) | **`+$196,087`** (`$1,700,727` ohne) |
+| **Meilenstein 1 Million** | **Alter `66`** (`100k` @ `40`, `500k` @ `57`) | **Alter `52`** (`100k` @ `33`, `$3M` @ `65`) | **Alter `60`** (`4` Super-Catch-Up-Jahre) |
 
-## Kritische Fallstricke bei 401(k), bAV und internationaler Karriere
+Im **Deutschland-bAV-Preset** bringt bereits `+1 %` mehr Sparquote (`+54 €/Monat` in Jahr 1) zusätzliche **`+129.146 €`** (`1.265.893 €`, Millionär mit Alter `64`), und `+3 %` (`9 %` gesamt) heben das Endkapital auf **`1.524.185 €`** (Millionär mit Alter `62`). Im 3-Regime-Marktstresstest reicht das bAV-Ergebnis von **`641.714 €`** (`4,5 %` konservativ) über **`1.136.747 €`** (`7,0 %` Basis) bis **`1.856.714 €`** (`9,0 %` Aktien-Aufschwung).
 
-### Pflicht zur Roth-Nachzahlung (2026) und fehlender True-Up beim 401(k)
-Seit 2026 greift unter dem US-Gesetz SECURE 2.0 eine wichtige Neuerung: Beschäftigte ab 50 Jahren, deren sozialversicherungspflichtiges Vorjahresgehalt (FICA-Lohn 2025) beim selben Arbeitgeber über **`150.000 $`** lag, müssen ihre Catch-up-Beiträge zwingend als **Roth-401(k)** (aus versteuertem Einkommen) leisten. Prüfen Sie zudem in den Planunterlagen, ob Ihr Arbeitgeber einen **Jahresausgleich (True-Up)** durchführt – fehlt dieser, verlieren Sie wertvolle Match-Monate, wenn Sie das `24.500-$`-Limit bereits im Herbst ausschöpfen.
+## Ganzheitliche Ruhestands- & Vermögensplanung
 
-### Vesting-Fristen vor einem Jobwechsel exakt prüfen
-Wechseln Sie in den USA kurz vor einer dreijährigen *Cliff-Vesting*-Grenze das Unternehmen, verfallen oft `10.000 $` oder mehr an Arbeitgeberbeiträgen samt Rendite. In der deutschen bAV sind eigene Entgeltumwandlungen sofort unverfallbar; rein arbeitgeberfinanzierte Zusagen werden nach drei Jahren Betriebszugehörigkeit (ab dem 21. Lebensjahr) unverfallbar.
+Planen Sie den vorgezogenen Ruhestand mit unserem [FIRE-Rechner Frühe Rente](/de/rechner/fire-rechner-fruhe-rente), kalkulieren Sie gesetzliche Ansprüche im [Sozialversicherungsrechner](/de/rechner/sozialversicherungsrechner) und US-Mindestentnahmen ab 73 Jahren im [RMD-Rechner](/de/rechner/rmd-rechner). Für lebenslange Rentenzahlungen nutzen Sie den [Annuitätenrechner](/de/rechner/annuitaetenrechner) und den [Rentenauszahlungsrechner](/de/rechner/rentenauszahlungsrechner).
 
-### Produktkosten und nachgelagerte Abgaben in der deutschen bAV
-Während US-401(k)-Pläne häufig günstige institutionelle Indexfonds mit `0,03 % bis 0,08 %` laufenden Kosten bieten, schmälern in deutschen bAV-Direktversicherungen oft Abschlussprovisionen, Garantiekosten und effektive Jahreskosten über `1,0 %` den Zinseszins massiv. Da im Ruhestand zudem Einkommensteuer und volle Kranken- und Pflegeversicherungsbeiträge auf die Auszahlung anfallen, lohnt sich die bAV erst bei einem großzügigen Arbeitgeberzuschuss (idealerweise `30 % bis 100 %`) und einer schlanken ETF-basierten Nettopolice.
+Zur Rendite- und Cashflow-Prüfung dienen der [CAGR-Rechner](/de/rechner/cagr-rechner), der [ROI-Rechner](/de/rechner/roi-rechner), der [Barwertrechner](/de/rechner/barwertrechner), der [Dividenden-Reinvestitionsrechner](/de/rechner/dividenden-reinvestitionsrechner) und der [Zinsrechner](/de/rechner/zinsrechner). Stimmen Sie Ihre monatliche Sparquote schließlich mit dem [Gehaltsrechner](/de/rechner/gehaltsrechner), dem [Spar-Rechner](/de/rechner/spar-rechner), dem [Budgetrechner](/de/rechner/budgetrechner) und dem [Nettovermögen-Rechner](/de/rechner/nettovermoegen-rechner) ab.
 
-### Doppelbesteuerung bei Rückkehr aus den USA vermeiden
-Lösen Sie einen 401(k) bei Rückkehr in den DACH-Raum nicht überstürzt auf: Neben der Nachversteuerung greift vor dem Alter 59½ eine `10-%`-Strafsteuer der IRS. Ein geordneter Verbleib in einem US-Rollover-Depot mit sauberer Anwendung des Doppelbesteuerungsabkommens schützt oft Jahrzehnte steuerbegünstigten Wachstums.
+## Häufig gestellte Fragen
+
+### Wie hoch sind die offiziellen IRS-401(k)-Höchstgrenzen 2026 laut Notice 2025-67?
+
+2026 liegt das Basislimit bei **`$24,500`** (unter 50), **`$32,500`** für 50–59 & 64+ (`+$8,000`) sowie **`$35,750`** für 60–63 Jahre (`+$11,250` Super-Catch-up). Das Gesamtlimit nach Section 415(c) beträgt **`$72,000`** (`$80,000` ab 50; `$83,250` für 60–63).
+
+### Wie viel Zusatzvermögen erzeugt der Arbeitgeberzuschuss über das Berufsleben?
+
+Im Deutschland-bAV-Preset wachsen `52.683 €` Arbeitgeberzuschuss auf **`+193.719 €`** Mehrkapital (`1.136.747 €` gesamt). Im US-Karriere-Preset generiert der 50-%-Match **`+$701,861`** (`$3,229,811` statt `$2,527,950`).
+
+### In welchem Alter erreicht ein Sparplan den Meilenstein von 1 Million?
+
+Das Deutschland-bAV-Preset erreicht `100k €` mit `40`, `500k €` mit `57` und **`1 Mio. €` mit Alter `66`** (`63` bei `+2 %` Sparquote). Das US-Karriere-Preset erreicht **`$1M` mit Alter `52`** und `$3M` mit `65`.
+
+### Was regelt die 2026er Roth-Catch-up-Pflicht ab 150.000 USD Vorjahreseinkommen?
+
+Ab 2026 müssen US-Beschäftigte ab 50 Jahren mit über **`$150,000`** Vorjahres-FICA-Gehalt sämtliche Catch-up-Einzahlungen (`$8,000` bzw. `$11,250`) nach Steuern in ein **Roth 401(k)** einzahlen.
+
+### Warum kann vorzeitiges Ausschöpfen des Jahreslimits ohne True-Up Arbeitgeber-Match kosten?
+
+Ohne Jahresend-True-Up verfallen alle Match-Raten für Gehaltsabrechnungen nach Erreichen des Limits. Im Alter-52-Preset (`$165,000`, `24 %`) wird `$32,500` bei Abrechnung `22/26` erreicht — das kostet **`$1,269/Jahr`** Match.
+
+### Wie teuer ist es, den Start der Altersvorsorge um 5 oder 10 Jahre aufzuschieben?
+
+Im Deutschland-bAV-Preset kostet ein 5-jähriger Aufschub **`357.424 €`** (`611.424 €` bei 10 Jahren); im US-Karriere-Preset gehen **`$1,123,422`** (`$1,878,763` bei 10 Jahren) verloren.
+
+### Welche Rolle spielt die Unverfallbarkeit (Vesting) beim Arbeitgeberwechsel?
+
+Eigene Beiträge bleiben sofort zu `100 %` erhalten. Arbeitgeber-Matches unterliegen im US-401(k) oft einem 3-Jahres-Cliff (`0 %` unter 3 J.) oder einer 2–6-Jahres-Staffel (`20 %/J.`): Ein Wechsel nach Jahr 2 gefährdet bis zu **`$4,131`** im US-Preset (`1.970 €` im 3-Jahres-Cliff-bAV-Preset).
+
+### Was unterscheidet Nominalkapital von realer Kaufkraft im Ruhestand?
+
+Nominalwerte (`1.136.747 €` bzw. `$3,229,811`) zeigen künftige Kontostände, während inflationsbereinigte Realwerte (`546.333 €` = `1.821 €/Monat` bei `4 %`; `$1,295,371` = `$4,318/Monat`) die heutige Kaufkraft angeben.

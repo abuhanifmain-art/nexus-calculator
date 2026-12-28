@@ -58,6 +58,7 @@ export const SLUG_TO_NAMESPACE: Record<string, string[]> = {
   'future-value-calculator': ['FutureValueCalculator'],
   'percent-off-calculator': ['PercentOffCalculator'],
   '401k-calculator': ['Plan401kCalculator'],
+  '401k-growth-calculator': ['Plan401kGrowthCalculator'],
   'marriage-tax-calculator': ['MarriageTaxCalculator'],
   'annuity-calculator': ['AnnuityCalculator'],
   'annuity-payout-calculator': ['AnnuityPayoutCalculator'],

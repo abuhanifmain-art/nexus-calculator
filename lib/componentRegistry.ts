@@ -73,6 +73,7 @@ const registry: Record<string, ComponentType<CalcComponentProps>> = {
   'present-value-calculator': dynamic(() => import('@/app/components/PresentValueCalculatorView').then(m => ({ default: m.PresentValueCalculatorView as ComponentType<CalcComponentProps> }))),
   'percent-off-calculator': dynamic(() => import('@/app/components/PercentOffCalculatorView').then(m => ({ default: m.PercentOffCalculatorView as ComponentType<CalcComponentProps> }))),
   '401k-calculator': dynamic(() => import('@/app/components/Plan401kCalculatorView').then(m => ({ default: m.Plan401kCalculatorView as ComponentType<CalcComponentProps> }))),
+  '401k-growth-calculator': dynamic(() => import('@/app/components/Plan401kGrowthCalculatorView').then(m => ({ default: m.Plan401kGrowthCalculatorView as ComponentType<CalcComponentProps> }))),
   'marriage-tax-calculator': dynamic(() => import('@/app/components/MarriageTaxCalculatorView').then(m => ({ default: m.MarriageTaxCalculatorView as ComponentType<CalcComponentProps> }))),
   'annuity-calculator': dynamic(() => import('@/app/components/AnnuityCalculatorView').then(m => ({ default: m.AnnuityCalculatorView as ComponentType<CalcComponentProps> }))),
   'annuity-payout-calculator': dynamic(() => import('@/app/components/AnnuityPayoutCalculatorView').then(m => ({ default: m.AnnuityPayoutCalculatorView as ComponentType<CalcComponentProps> }))),

@@ -1,81 +1,100 @@
 ---
-title: "Calculatrice de Croissance de Plan d'Épargne Retraite 401(k)"
-metaTitle: "Calculatrice 401(k) et Épargne Retraite avec Abondement"
-description: "Estimez la croissance à long terme de votre plan d'épargne retraite 401(k), PER ou REER collectif en intégrant l'abondement employeur et les intérêts composés."
-metaDescription: "Projetez le capital de votre plan 401(k) ou PER collectif : simulez l'impact de l'abondement employeur, des hausses de salaire et des intérêts composés."
-metaKeywords: "calculatrice 401k, croissance épargne retraite, abondement employeur, intérêts composés retraite, plan 401k, PER entreprise, REER collectif"
+title: "Calculatrice de Croissance 401(k) et Épargne Retraite"
+slug: "401k-growth-calculator"
+category: "Financial"
+locale: "fr"
+metaTitle: "Croissance 401(k) 2026 : Plafonds IRS & Abondement"
+metaDescription: "Calculatrice de croissance 401(k) et PER 2026 : plafonds IRS (24 500 USD et 11 250 USD super rattrapage 60-63 ans), abondement employeur, jalons et CSV."
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Comment fonctionne concrètement le plafond d'abondement de l'employeur (employer match) dans un plan 401(k) ?"
-    answer: "L'employeur abonde vos versements selon un barème exprimé en pourcentage de votre salaire brut. Par exemple, un abondement de 100 % jusqu'à 4 % du salaire signifie que si vous versez 4 % de votre rémunération brute, l'entreprise verse un montant identique. Si vous versez 6 %, l'employeur reste plafonné à 4 % ; si vous ne versez que 2 %, il ne verse que 2 % et vous perdez la moitié de cet abondement."
-  - question: "Quels sont les plafonds annuels de cotisation d'un plan 401(k) fixés par l'IRS ?"
-    answer: "Le plafond de cotisation individuelle du salarié (elective deferral) est révisé chaque année selon l'inflation (23 000 $ à 23 500 $ pour les moins de 50 ans), auquel s'ajoute un versement de rattrapage (catch-up contribution de 7 500 $, voire davantage entre 60 et 63 ans). Ce plafond individuel n'inclut pas l'abondement de l'employeur : le cumul total (salarié + employeur) peut atteindre environ 69 000 $ à 70 000 $ par an hors rattrapage."
-  - question: "Quelle est la différence entre un plan 401(k) traditionnel et un Roth 401(k) ?"
-    answer: "Dans un 401(k) traditionnel, vos cotisations sont prélevées sur votre salaire brut avant impôt, réduisant immédiatement votre revenu imposable, mais la totalité des retraits à la retraite est imposée comme un revenu ordinaire. Dans un Roth 401(k), vous cotisez après impôt, mais l'intégralité du capital et des plus-values accumulées sur plusieurs décennies est retirée 100 % nette d'impôt après 59 ans et demi."
-  - question: "Qu'appelle-t-on la période d'acquisition des droits (vesting schedule) sur l'abondement employeur ?"
-    answer: "Si vos propres cotisations vous appartiennent immédiatement à 100 %, les sommes versées par l'employeur sont souvent soumises à une clause de fidélité (vesting). Celle-ci peut être progressive (20 % acquis par année d'ancienneté, soit 100 % au bout de 5 ans) ou intégrale à une date précise (cliff vesting après 3 ans). Quitter l'entreprise avant ce terme entraîne la perte de la fraction non acquise."
-  - question: "Que devient mon plan 401(k) si je quitte les États-Unis pour rentrer en France, en Suisse, en Belgique ou au Canada ?"
-    answer: "Vous pouvez conserver votre 401(k) aux États-Unis ou le transférer vers un compte IRA (Rollover IRA) pour le gérer à moindre coût jusqu'à 59 ans et demi. Tout retrait anticipé avant cet âge subit une pénalité fédérale de 10 % en plus de l'impôt sur le revenu, sauf exceptions légales. À la retraite, la convention fiscale bilatérale entre les États-Unis et votre pays de résidence régit l'imposition."
+  - question: "Quels sont les plafonds officiels IRS 401(k) en 2026 selon la Notice 2025-67 ?"
+    answer: "Pour 2026, le plafond individuel salarié est de 24 500 USD avant 50 ans. De 50 à 59 ans et dès 64 ans, le rattrapage standard de 8 000 USD porte la limite à 32 500 USD ; entre 60 et 63 ans, le Super Rattrapage SECURE 2.0 de 11 250 USD atteint 35 750 USD. Le cumul salarié plus employeur (Section 415(c)) est plafonné à 72 000 USD hors rattrapage."
+  - question: "Combien rapporte réellement l'abondement employeur sur une carrière complète ?"
+    answer: "Sur notre profil PER France (32 à 64 ans, 55 000 EUR, 6 % salarié + abondement de 100 % jusqu'à 3 %, 6,30 % net), 72 975 EUR d'abondement créent 205 016 EUR de capital supplémentaire (756 333 EUR contre 551 317 EUR sans abondement). Sur le repère US Carrière (28 à 65 ans, 85 000 USD), l'abondement ajoute 701 861 USD (3 229 811 USD au total)."
+  - question: "À quel âge un épargnant 401(k) de 28 ans franchit-il le cap du million ?"
+    answer: "Sur le profil US Carrière (9 % salarié + 3 % abondement effectif à 7,94 % net), le compte franchit 100k USD à 33 ans, 500k USD à 45 ans, 1 million USD à 52 ans, 2 millions à 60 ans et 3 millions à 65 ans. Sur le profil PER France, porter l'épargne à 11 % permet d'atteindre 1 098 026 EUR dès 63 ans."
+  - question: "Qu'impose la règle 2026 du rattrapage Roth obligatoire au-delà de 150 000 USD ?"
+    answer: "Dès 2026 sous SECURE 2.0, tout salarié âgé de 50 ans ou plus dont les salaires FICA de l'année précédente dépassaient 150 000 USD auprès de son employeur doit verser l'intégralité de ses cotisations de rattrapage (8 000 USD ou 11 250 USD) dans un compartiment Roth 401(k) après impôt."
+  - question: "Pourquoi atteindre le plafond 401(k) trop tôt dans l'année peut-il réduire l'abondement sans true-up ?"
+    answer: "Lorsque l'employeur calcule l'abondement paie par paie sans régularisation annuelle (true-up), saturer le plafond de 32 500 USD dès la 22e paie sur 26 (profil 52 ans à 165 000 USD et 24 %) supprime 4 paies d'abondement et fait perdre 1 269 USD par an."
+  - question: "Quel est le coût réel d'un retard de 5 ou 10 ans au démarrage de l'épargne retraite ?"
+    answer: "Sur notre profil PER France (55 000 EUR), attendre 5 ans coûte 236 896 EUR et attendre 10 ans détruit 407 870 EUR. Sur le profil US Carrière (85 000 USD), retarder de 5 ans fait perdre 1 123 422 USD et retarder de 10 ans fait perdre 1 878 763 USD."
+  - question: "Comment fonctionne le calendrier d'acquisition des droits (vesting) lors d'un départ ?"
+    answer: "Vos propres versements restent acquis à 100 % dès le premier jour, tandis que l'abondement d'un 401(k) peut dépendre d'un palier de 3 ans (cliff) ou d'une grille progressive de 2 à 6 ans (20 % par an dès l'An 2). Quitter l'entreprise après 2 ans sur grille progressive expose 80 % de l'abondement (4 131 USD sur le profil US Carrière)."
+  - question: "Quelle différence sépare le capital nominal du pouvoir d'achat réel à la retraite ?"
+    answer: "Le capital nominal (756 333 EUR sur le profil PER France ; 3 229 811 USD aux États-Unis) inclut l'inflation future, tandis que le capital réel en euros ou dollars d'aujourd'hui (401 335 EUR soit 1 338 EUR/mois à 4 % en France ; 1 295 371 USD soit 4 318 USD/mois aux États-Unis) mesure votre vrai niveau de vie."
 ---
 
-Le plan **401(k)** constitue le pilier central de la retraite par capitalisation aux États-Unis, suivant une logique financière analogue à celle du **PER d'entreprise collectif** en France, du **REER collectif / RPCD** au Canada ou du **2e pilier (LPP)** en Suisse. Sa puissance patrimoniale repose sur une triple mécanique : la retenue à la source avant impôt qui allège la fiscalité immédiate, l'**abondement de l'employeur** (*employer matching*) qui offre un rendement instantané sans risque, et la capitalisation en franchise d'impôt sur plusieurs décennies.
+Un plan d'épargne retraite d'entreprise — **401(k)** américain pour les expatriés et salariés de groupes US, ou **PER d'entreprise collectif** en France — démultiplie votre patrimoine grâce à trois leviers cumulés : les **versements automatiques sur salaire**, l'**abondement de l'employeur** (*employer match*) et la **progression annuelle de votre rémunération**. Tandis que notre [Calculateur 401(k)](/fr/calculatrices/calculateur-401k) approfondit l'arbitrage fiscal Traditionnel vs Roth, cette **Calculatrice de Croissance 401(k) 2026** modélise votre trajectoire de carrière complète sous la **Notice IRS 2025-67**, avec jalons patrimoniaux, risques de *vesting* et *true-up*, échelle de cotisation et stress-test boursier. Complétez votre simulation avec notre [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite) et la [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes).
 
-## Anatomie mathématique de la capitalisation avec abondement
+## Formule Annuelle de Croissance Nette des Frais de Gestion
 
-Pour projeter avec exactitude la valeur future ($VF$) d'un plan d'épargne retraite d'entreprise, le calcul dissocie la croissance du solde déjà accumulé et celle des flux futurs (cotisations salariales + abondement patronal), tout en intégrant la progression annuelle de votre salaire.
+Chaque année `k`, le capital acquis `B_{k-1}` fructifie au taux net `r_net` (`rendement brut - frais annuels`), tandis que les flux réguliers de l'année — cotisation salariale `E_k` et abondement employeur `M_k` — capitalisent en moyenne sur une demi-année :
 
-### 1. Capitalisation du solde existant
+$$B_k = B_{k-1}(1 + r_{\text{net}}) + (E_k + M_k)\left(1 + \frac{r_{\text{net}}}{2}\right)$$
 
-Un capital initial ($C_0$) investi pendant $n$ années à un taux de rendement annuel moyen composé ($r$) atteint à l'échéance :
+En intégrant l'érosion monétaire (`2,0 %` à `2,5 %`) et les frais annuels, vous visualisez immédiatement votre pouvoir d'achat réel. Testez l'impact de l'inflation avec notre [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation) ou comparez vos placements hors entreprise via la [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement) et le [Calculateur de Valeur Future](/fr/calculatrices/calculateur-valeur-future).
 
-$$VF_{\text{initial}} = C_0 \times (1 + r)^n$$
+## Plafonds Officiels IRS 401(k) 2026 (Notice IRS 2025-67)
 
-### 2. Capitalisation des cotisations indexées sur le salaire
-
-Soit $S_0$ votre salaire annuel brut actuel, $\tau_{\text{cot}}$ votre taux de cotisation personnel et $\tau_{\text{eff\_match}}$ le taux d'abondement effectif versé par votre employeur. Le versement annuel total en première année ($V_1$) s'élève à :
-
-$$V_1 = S_0 \times (\tau_{\text{cot}} + \tau_{\text{eff\_match}})$$
-
-Lorsque votre rémunération brute progresse chaque année d'un taux moyen $g$ et que votre portefeuille génère un rendement annuel $r$ (avec $r \neq g$), la série de versements forme une **annuité géométrique croissante** dont la valeur acquise au bout de $n$ années est donnée par :
-
-$$VF_{\text{versements}} = V_1 \times \frac{(1 + r)^n - (1 + g)^n}{r - g}$$
-
-Si le salaire reste constant ($g = 0$), l'équation se réduit à $VF_{\text{versements}} = V_1 \times \frac{(1 + r)^n - 1}{r}$. Le capital retraite total à l'âge du départ est alors $VF_{\text{total}} = VF_{\text{initial}} + VF_{\text{versements}}$.
-
-## Simulation chiffrée : l'effet de levier de l'abondement sur 25 ans
-
-Observons la trajectoire d'un cadre de **35 ans** disposant d'un salaire annuel brut de **85 000 $** et d'un solde 401(k) initial de **40 000 $**, qui prévoit de prendre sa retraite à **60 ans** ($n = 25\text{ ans}$).
-
-- **Cotisation du salarié** : $\tau_{\text{cot}} = 8\,\%$ du salaire brut, soit $85\,000 \times 0{,}08 = 6\,800\text{ \$}$ la première année.
-- **Abondement de l'employeur** : 100 % sur les 4 premiers pourcents de salaire et 50 % sur les 2 % suivants, soit un abondement maximal de **5 % du salaire** dès 6 % cotisés. Notre salarié cotisant 8 %, il obtient le plein abondement de 5 %, soit $85\,000 \times 0{,}05 = 4\,250\text{ \$}$ en année 1.
-- **Versement total en année 1** : $V_1 = 6\,800 + 4\,250 = 11\,050\text{ \$}$.
-- **Hypothèses** : rendement annuel moyen $r = 7\,\%$ ($0{,}07$) et hausse annuelle du salaire $g = 2\,\%$ ($0{,}02$).
-
-### Résolution étape par étape
-
-1. **Croissance du solde initial ($40\,000\text{ \$}$)** :
-   $$(1{,}07)^{25} \approx 5{,}427433 \implies VF_{\text{initial}} = 40\,000 \times 5{,}427433 = 217\,097\text{ \$}$$
-2. **Facteur de capitalisation des cotisations croissantes** :
-   $$\frac{(1{,}07)^{25} - (1{,}02)^{25}}{0{,}07 - 0{,}02} = \frac{5{,}427433 - 1{,}640606}{0{,}05} = \frac{3{,}786827}{0{,}05} \approx 75{,}73654$$
-3. **Valeur acquise par les cotisations du salarié** :
-   $$VF_{\text{salarié}} = 6\,800\text{ \$} \times 75{,}73654 = 515\,008\text{ \$}$$
-4. **Valeur acquise par l'abondement gratuit de l'employeur** :
-   $$VF_{\text{employeur}} = 4\,250\text{ \$} \times 75{,}73654 = 321\,880\text{ \$}$$
-5. **Patrimoine total accumulé à 60 ans** :
-   $$VF_{\text{total}} = 217\,097 + 515\,008 + 321\,880 = \mathbf{1\,053\,985\text{ \$}}$$
-
-Sur ce million de dollars accumulé, **321 880 $** proviennent exclusivement de l'abondement patronal et de ses intérêts composés, sans effort d'épargne additionnel pour le salarié.
-
-## Comparatif des dispositifs d'épargne retraite d'entreprise
-
-| Caractéristique | 401(k) (États-Unis) | PER Collectif / PEE (France) | REER Collectif / RPCD (Canada) | 2e Pilier LPP (Suisse) |
+| Tranche d'Âge (au 31 déc. 2026) | Plafond Salarié de Base | Rattrapage (Catch-Up) | Plafond Salarié Total | Cumul Sec. 415(c) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Versements** | Volontaires + abondement facultatif | Volontaires, intéressement + abondement | Volontaires + cotisation patronale | Obligatoires + rachats volontaires |
-| **Abondement type** | 50 % à 100 % sur 3 % à 6 % du brut | Jusqu'à 300 % (plafonné à 8 % ou 16 % PASS) | 50 % à 100 % sur 3 % à 5 % du brut | Employeur finance au moins 50 % |
-| **Fiscalité entrée** | Déduit du revenu imposable (classique) | Versements volontaires déductibles (PER) | Déduit du revenu (limite 18 %) | Cotisations et rachats déductibles |
-| **Sortie anticipée** | Pénalité 10 % avant 59,5 ans (sauf cas légaux) | Achat de la résidence principale | Régime d'accession à la propriété (RAP) | Achat logement principal ou indépendant |
+| **Moins de 50 ans** | `$24,500` | `$0` | `$24,500` | `$72,000` |
+| **50 à 59 ans et 64+** | `$24,500` | `$8,000` | `$32,500` | `$80,000` |
+| **60 à 63 ans (SECURE 2.0 Super)** | `$24,500` | `$11,250` | **`$35,750`** | **`$83,250`** |
 
-## Stratégies d'optimisation et pièges à éviter
+**Règle 2026 du Rattrapage Roth Obligatoire :** Les salariés américains de 50 ans et plus ayant perçu plus de **`$150,000`** de salaires FICA l'année précédente doivent diriger tout versement de rattrapage (`$8,000` ou `$11,250`) vers un compte **Roth 401(k)** après impôt. Comparez vos enveloppes fiscales avec la [Calculatrice Roth IRA](/fr/calculatrices/calculatrice-roth-ira) et la [Calculatrice d'Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu).
 
-- **Capter 100 % du plafond d'abondement** : Cotiser en dessous du seuil maximal d'abondement revient à refuser une prime salariale immédiate offrant un rendement garanti de 50 % à 100 %. Même en phase de désendettement (hors cartes de crédit à taux usuraires), maximiser l'abondement demeure la priorité mathématique absolue.
-- **Surveiller les frais de gestion (*Expense Ratios*)** : Les plans 401(k) et PER proposent souvent des fonds actifs facturant 0,80 % à 1,40 % par an à côté de fonds indiciels (S&P 500, Monde) facturant moins de 0,10 %. Sur 30 ans, un écart de frais de 1 % par an ampute votre capital final de près de **24 %**.
-- **Arbitrer entre 401(k) Traditionnel et Roth 401(k)** : En début de carrière, lorsque votre tranche marginale d'imposition est modérée, privilégier le compartiment **Roth** verrouille un taux bas et exonère des décennies de gains futurs. Lorsque votre tranche marginale dépasse 32 % ou 35 %, le **401(k) traditionnel** maximise la réduction d'impôt immédiate.
+## Comparatif France PER Collectif vs. 401(k) Américain (Résultats 2026)
+
+| Indicateur Clé | France PER Collectif (`32 → 64 ans`) | US Carrière 401(k) (`28 → 65 ans`) | US Rattrapage 401(k) (`52 → 65 ans`) |
+| :--- | :--- | :--- | :--- |
+| **Capital Initial / Salaire** | `20 000 €` / `55 000 €` (`6 %`) | `$25,000` / `$85,000` (`9 %`) | `$350,000` / `$165,000` (`24 %`) |
+| **Abondement Employeur** | `100 %` jusqu'à `3 %` (`1 650 €/an` An 1) | `50 %` jusqu'à `6 %` (`$2,550/an` An 1) | `100 %` jusqu'à `5 %` (`$8,250/an` An 1) |
+| **Cotisations Salarié / Employeur** | `145 949 €` / `72 975 €` | `$456,965` / `$152,322` | `$508,508` / `$121,113` (`$137,567` catch-up) |
+| **Capital Nominal Final** | **`756 333 €`** (`2 521 €/mois` à `4 %`) | **`$3,229,811`** (`$10,766/mois`) | **`$1,896,814`** (`$6,323/mois`) |
+| **Pouvoir d'Achat Réel** | **`401 335 €`** (`1 338 €/mois` réels) | **`$1,295,371`** (`$4,318/mois`) | **`$1,375,988`** (`$4,587/mois`) |
+| **Gain Net de l'Abondement** | **`+205 016 €`** (`551 317 €` sans) | **`+$701,861`** (`$2,527,950` sans) | **`+$196,087`** (`$1,700,727` sans) |
+| **Coût d'un Retard de 5 Ans** | **`-236 896 €`** (`-407 870 €` à `+10` ans) | **`-$1,123,422`** (`-$1,878,763` à `+10` ans) | **`-$783,485`** (`4` ans Super Catch-Up) |
+
+Sur le scénario **France PER Collectif**, augmenter sa cotisation personnelle de `6 %` à `9 %` (`+138 €/mois` en Année 1) ajoute **`+205 016 €`** à l'échéance (`961 349 €`), et passer à `11 %` (`+229 €/mois`) permet de franchir **`1 098 026 €`** dès l'âge de `63` ans. Sous test de stress boursier (`4,0 %` prudent / `6,5 %` base / `8,5 %` dynamique), le PER oscille entre **`462 194 €`**, **`756 333 €`** et **`1 151 941 €`**.
+
+## Compléter Votre Stratégie de Retraite et de Patrimoine
+
+Planifiez une indépendance financière anticipée avec notre [Calculatrice FIRE Retraite Anticipée](/fr/calculatrices/calculatrice-fire-retraite-anticipee), anticipez les pensions publiques avec le [Calculateur de Sécurité Sociale](/fr/calculatrices/calculateur-de-securite-sociale) et calculez les retraits minimums obligatoires américains avec le [Calculateur RMD](/fr/calculatrices/calculateur-rmd). Pour des rentes garanties, consultez notre [Calculateur de Rente](/fr/calculatrices/calculateur-rente) et le [Calculateur de Versement de Rente](/fr/calculatrices/calculateur-de-versement-de-rente).
+
+Pour évaluer vos rendements annualisés et flux financiers, appuyez-vous sur le [Calculateur de CAGR](/fr/calculatrices/calculateur-de-cagr), le [Calculateur de ROI](/fr/calculatrices/calculateur-de-roi), le [Calculateur de Valeur Actuelle](/fr/calculatrices/calculateur-valeur-actuelle), la [Calculatrice de Réinvestissement des Dividendes](/fr/calculatrices/calculatrice-de-reinvestissement-des-dividendes) et la [Calculatrice d'Intérêts](/fr/calculatrices/calculatrice-interets). Pilotez enfin votre épargne mensuelle grâce à la [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire), la [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne), le [Calculateur de Budget](/fr/calculatrices/calculateur-budget) et le [Calculateur de Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net).
+
+## Foire aux Questions
+
+### Quels sont les plafonds officiels IRS 401(k) en 2026 selon la Notice 2025-67 ?
+
+En 2026, le plafond salarié est fixé à **`$24,500`** avant 50 ans, **`$32,500`** de 50 à 59 ans et dès 64 ans (`+$8,000`), et **`$35,750`** entre 60 et 63 ans (`+$11,250` Super Rattrapage). Le plafond global Section 415(c) atteint **`$72,000`** hors rattrapage (`$80,000` dès 50 ans ; `$83,250` de 60 à 63 ans).
+
+### Combien rapporte réellement l'abondement employeur sur une carrière complète ?
+
+Sur le profil France PER (`55 000 €`, 32 à 64 ans), `72 975 €` d'abondement produisent **`+205 016 €`** de capital final (`756 333 €` vs `551 317 €`). Sur le profil US Carrière (`$85,000`, 28 à 65 ans), l'abondement ajoute **`+$701,861`** (`$3,229,811` au total).
+
+### À quel âge un épargnant 401(k) de 28 ans franchit-il le cap du million ?
+
+Sur le profil US Carrière (`9 %` + `3 %` d'abondement effectif), le portefeuille dépasse `$100k` à `33` ans, `$500k` à `45` ans, **`$1M` à `52` ans**, `$2M` à `60` ans et `$3M` à `65` ans. Sur le profil PER France, cotiser `11 %` atteint `1,10 M€` à `63` ans.
+
+### Qu'impose la règle 2026 du rattrapage Roth obligatoire au-delà de 150 000 USD ?
+
+En 2026 (SECURE 2.0), les salariés de 50 ans et plus ayant dépassé **`$150,000`** de salaires FICA l'année précédente doivent affecter l'ensemble de leurs versements de rattrapage (`$8,000` ou `$11,250`) en **Roth 401(k)** après impôt.
+
+### Pourquoi atteindre le plafond 401(k) trop tôt dans l'année peut-il réduire l'abondement sans true-up ?
+
+Sans clause *true-up* de régularisation annuelle, saturer le plafond de `$32,500` dès la `22e` paie sur `26` (profil 52 ans à `$165,000` et `24 %`) interrompt les retenues et fait perdre **`$1,269/an`** d'abondement employeur.
+
+### Quel est le coût réel d'un retard de 5 ou 10 ans au démarrage de l'épargne retraite ?
+
+Attendre `5` ans réduit le capital PER France de **`236 896 €`** (`407 870 €` pour `10` ans) et ampute le 401(k) américain de **`$1,123,422`** (`$1,878,763` pour `10` ans).
+
+### Comment fonctionne le calendrier d'acquisition des droits (vesting) lors d'un départ ?
+
+Vos cotisations salariales sont acquises immédiatement à `100 %`. L'abondement 401(k) peut suivre un palier (*cliff*) de 3 ans ou une acquisition progressive sur 2 à 6 ans (`20 %/an`), exposant **`$4,131`** d'abondement non acquis en cas de départ à 2 ans.
+
+### Quelle différence sépare le capital nominal du pouvoir d'achat réel à la retraite ?
+
+Le capital nominal (`756 333 €` en France ; `$3,229,811` aux États-Unis) reflète les montants futurs affichés, alors que le capital réel (`401 335 €` soit `1 338 €/mois` à `4 %` ; `$1,295,371` soit `$4,318/mois`) traduit votre pouvoir d'achat actuel net d'inflation.
