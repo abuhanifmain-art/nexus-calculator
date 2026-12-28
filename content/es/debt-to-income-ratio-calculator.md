@@ -1,84 +1,119 @@
 ---
-title: "Calculadora de Relación Deuda-Ingreso"
-metaTitle: "Calculadora de Relación Deuda-Ingreso | Ratio DTI y 28/36"
-description: "Calcula tu relación deuda-ingreso (DTI) mensual, evalúa tu tasa de esfuerzo financiero según la regla 28/36 y descubre cómo mejorar tu solvencia hipotecaria."
-metaDescription: "Calcula tu relación deuda-ingreso (DTI) y tasa de esfuerzo financiero al instante. Comprueba si cumples la regla 28/36 para tu hipoteca o préstamo."
-metaKeywords: "calculadora relación deuda ingreso, calculadora dti, calcular dti, tasa de esfuerzo financiero, límite dti hipoteca, regla 28/36, capacidad de endeudamiento"
+title: "Calculadora de Ratio Deuda-Ingreso (DTI)"
+metaTitle: "Calculadora Ratio DTI 2026: Deuda-Ingreso y 35%"
+metaDescription: "Calculadora gratuita 2026 de ratio deuda-ingreso (DTI): evalúa tu tasa de esfuerzo de vivienda y total frente al tope 35% Banco de España y límites hipotecarios."
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "¿Qué es la relación deuda-ingreso (DTI) o tasa de esfuerzo financiero?"
-    answer: "La relación deuda-ingreso (DTI, por sus siglas internacionales) mide qué porcentaje de tus ingresos brutos mensuales se destina al pago obligatorio de cuotas de deuda, incluyendo vivienda, préstamos personales, vehículos y pagos mínimos de tarjetas. Es el indicador central que utilizan los bancos para evaluar tu capacidad de pago antes de aprobar una hipoteca o crédito."
-  - question: "¿Qué porcentaje de DTI exigen los bancos para aprobar una hipoteca?"
-    answer: "En Europa y Latinoamérica, entidades y supervisores como el Banco de España recomiendan no superar el 30 % al 35 % de endeudamiento sobre los ingresos disponibles, mientras que el estándar hipotecario internacional sitúa la zona óptima en el 36 % o menos sobre ingresos brutos. Superar el 43 % eleva notablemente el riesgo de denegación o exige mayores garantías y aportación inicial."
-  - question: "¿Qué diferencia existe entre el ratio de vivienda y el ratio de endeudamiento total?"
-    answer: "El ratio de vivienda compara únicamente el gasto mensual de vivienda —cuota hipotecaria o alquiler más impuestos sobre la propiedad, seguros obligatorios y comunidad— frente al ingreso bruto mensual. El ratio de endeudamiento total suma además todas las restantes deudas contractuales (coche, tarjetas de crédito, préstamos de estudios y personales) y suele ser el criterio determinante de aprobación."
-  - question: "¿Deben incluirse gastos como alimentación, luz o suscripciones en el cálculo del DTI?"
-    answer: "No. El cálculo bancario del DTI solo incluye obligaciones financieras contractuales y pagos recurrentes de deuda que figuren en informes crediticios o sentencias, como préstamos, tarjetas y pensiones alimenticias. Los gastos cotidianos de consumo —supermercado, electricidad, telefonía, transporte o ocio— quedan fuera de la fórmula, aunque sí condicionan tu liquidez real."
-  - question: "¿Cuál es la estrategia más rápida para reducir el DTI antes de solicitar una hipoteca?"
-    answer: "Liquidar por completo deudas pequeñas con cuota mínima relativamente alta, como saldos de tarjetas de crédito o préstamos al consumo próximos a vencer, elimina de inmediato esa cuota del numerador y rebaja el DTI mucho más rápido que amortizar una fracción equivalente en un crédito grande cuya cuota mensual permanece intacta."
+  - question: "¿Cuál es la diferencia entre el DTI de vivienda (Front-End) y el DTI total (Back-End)?"
+    answer: "El ratio Front-End mide únicamente el peso de tu vivienda (cuota hipotecaria, alquiler y comunidad) sobre tus ingresos mensuales. El ratio Back-End o tasa de esfuerzo total suma además el resto de deudas recurrentes: préstamos de coche, créditos personales, estudios y cuotas mínimas de tarjetas. Los bancos exigen cumplir ambos, siendo el Back-End el límite decisivo."
+  - question: "¿Cuál es el límite recomendado de ratio deuda-ingreso en España en 2026?"
+    answer: "El Banco de España recomienda que la tasa de esfuerzo total no supere el 30%–35% de los ingresos netos mensuales del hogar. Por encima del 35% la operación se considera al límite y suele requerir ingresos altos, menor LTV (más ahorro aportado) o garantías adicionales; superar el 40% suele provocar denegación en banca tradicional."
+  - question: "¿Los bancos calculan el DTI sobre el salario bruto o neto?"
+    answer: "En España y el resto de la Unión Europea (Francia y Alemania) las entidades financieras evalúan la tasa de esfuerzo sobre los ingresos netos mensuales reales en 12 pagas prorrateadas. En Estados Unidos, en cambio, los préstamos Convencionales (28/36), FHA (31/43) y VA (41%) utilizan siempre el ingreso mensual bruto antes de impuestos."
+  - question: "¿Qué gastos cotidianos quedan fuera del cálculo del DTI?"
+    answer: "No se incluyen suministros (luz, agua, gas), alimentación, telefonía, suscripciones, seguros no vinculados al préstamo ni aportaciones voluntarias a planes de ahorro. El departamento de riesgos solo contabiliza obligaciones contractuales registradas en la CIRBE o reflejadas en extractos bancarios (hipoteca, alquiler, préstamos, tarjetas revolving y pensiones compensatorias)."
+  - question: "¿Cómo bajar el ratio DTI rápidamente antes de pedir una hipoteca?"
+    answer: "Liquidar pequeñas deudas con cuotas mensuales altas reduce el DTI mucho más rápido que ahorrar esa misma cantidad. En un hogar con 4,400 € netos y 1,650 € de cuotas (37.5% DTI), cancelar apenas 110 €/mes de tarjeta o préstamo personal baja la tasa al 35.0% exacto, logrando el mismo efecto que subir los ingresos netos en 314 €/mes."
+  - question: "¿Influye la CIRBE del Banco de España en la verificación de mi DTI?"
+    answer: "Sí. Antes de emitir la FEIN hipotecaria, el banco consulta automáticamente la Central de Información de Riesgos del Banco de España (CIRBE), donde figuran todos tus préstamos y avales superiores a 1,000 €. Incluso actuar como avalista de un tercero puede computarse como riesgo potencial en tu ratio de endeudamiento."
+  - question: "¿Cómo cuentan las tarjetas de crédito y pagos aplazados en el DTI?"
+    answer: "Las entidades incluyen la cuota mínima mensual exigible de cada tarjeta revolving o financiación al consumo (BNPL). Si pagas el saldo completo a fin de mes sin intereses, muchas entidades no computan carga financiera recurrente, pero conviene cancelar líneas de crédito ociosas elevadas antes del estudio hipotecario."
+  - question: "¿Sirve la reunificación de deudas para mejorar la tasa de esfuerzo?"
+    answer: "Sí, siempre que la nueva cuota consolidada sea inferior a la suma de las cuotas anteriores, ya sea mediante un tipo de interés más bajo o un plazo más amplio. Aunque reduce el DTI mensual de inmediato, conviene comprobar el coste total de intereses a largo plazo antes de ampliar el vencimiento."
 ---
 
-Al solicitar una hipoteca, la financiación de un vehículo o un préstamo personal, el departamento de riesgos bancarios evalúa tu solvencia con una métrica determinante: la **relación deuda-ingreso (DTI)**, denominada también en España y Latinoamérica **tasa de esfuerzo financiero** o **ratio de endeudamiento**. Incluso con un historial crediticio sin retrasos, comprometer una fracción excesiva del ingreso mensual eleva el riesgo de impago ante cualquier imprevisto.
+## Cómo Evalúan los Bancos tu Ratio Deuda-Ingreso (DTI) en 2026
 
-Esta **Calculadora de Relación Deuda-Ingreso** replica el filtro cuantitativo de las entidades financieras. Al registrar tus ingresos brutos mensuales —nóminas, pagas prorrateadas o rentas declaradas— y tus cuotas recurrentes de deuda en `EUR €` o `USD $`, calcula al instante tu porcentaje de endeudamiento, tu ingreso remanente y el nivel de riesgo de tu perfil.
+El **ratio deuda-ingreso (DTI)** —conocido en España como **tasa de esfuerzo** o **ratio de endeudamiento**— indica qué porcentaje exacto de tus ingresos mensuales se destina a pagar deudas contractuales. Es el filtro principal que determina si una entidad aprueba tu hipoteca o préstamo y cuál es el **capital máximo financiable**.
 
-## Ecuaciones del Ratio DTI, Regla 28/36 y Capacidad Disponible
+Nuestro motor separa el análisis en dos métricas clave —**Ratio Vivienda (`Front-End`)** y **Ratio Total (`Back-End`)**— e incluye un **Solveur Inverso ("Mejorar DTI")** que calcula al euro exacto cuánto debes reducir tus cuotas o incrementar tus ingresos para cruzar el umbral bancario.
 
-### 1. Relación Deuda-Ingreso Global y Ratio de Vivienda
+$$\text{Tasa de Esfuerzo (DTI Total)} = \frac{\text{Cuota Vivienda} + \text{Otras Deudas Mensuales}}{\text{Ingresos Mensuales Calificados}} \times 100\%$$
 
-Sean $D_1, D_2, \dots, D_k$ las cuotas mensuales contractuales de deuda (hipoteca o alquiler, préstamo de coche, pagos mínimos de tarjetas, créditos personales, préstamos de estudios y pensiones alimenticias), $H$ el costo mensual de vivienda (cuota hipotecaria o alquiler más impuestos inmobiliarios y seguros obligatorios) e $Y_1, Y_2, \dots, Y_m$ los ingresos brutos mensuales demostrables:
+Mientras que en España, Francia y Alemania los bancos calculan la ratio sobre los **ingresos netos mensuales** (prorrateando pagas extras a `12` meses), los estándares hipotecarios estadounidenses (`28/36`, FHA y VA) se basan en el **ingreso bruto mensual**.
 
-$$\text{DTI}_{\text{total}} = \frac{\sum_{i=1}^{k} D_i}{\sum_{j=1}^{m} Y_j} \times 100\,\%, \qquad \text{DTI}_{\text{vivienda}} = \frac{H}{\sum_{j=1}^{m} Y_j} \times 100\,\%$$
+---
 
-### 2. Regla 28/36 y Margen de Endeudamiento Disponible
+## Caso Práctico 2026 en España (Base Ingresos Netos `35%`)
 
-La **regla 28/36** fija un estándar prudencial reconocido: la vivienda no debe superar el **28 %** del ingreso bruto mensual ($\text{DTI}_{\text{vivienda}} \le 28\,\%$) y el total de deudas no debe exceder el **36 %** ($\text{DTI}_{\text{total}} \le 36\,\%$). En España y Europa, la banca aplica además un criterio paralelo del **30 % al 35 %** sobre ingresos netos. Para un límite bancario $L$ (en decimal, como `0,35` o `0,36`), la capacidad mensual adicional $C_{\text{disponible}}$ es:
+Con el perfil predeterminado **España 2026 (`Esfuerzo 35%`)** —dos nóminas netas de `2,600 €` y `1,800 €` (`4,400 €/mes` netos totales)— y una hipoteca de referencia al `3.15%` a `30` años, así se descompone cada partida:
 
-$$C_{\text{disponible}} = \left(L \cdot \sum_{j=1}^{m} Y_j\right) - \sum_{i=1}^{k} D_i$$
+| Partida Mensual | Categoría | Importe Mensual | % del Ingreso Neto |
+| :--- | :--- | :---: | :---: |
+| Hipoteca / Alquiler | Vivienda | `1,250 €` | `28.4%` |
+| **Subtotal Vivienda (Front-End DTI)** | **Vivienda** | **`1,250 €`** | **`28.4%`** |
+| Préstamo Coche | Otras Deudas | `260 €` | `5.9%` |
+| Tarjeta / Préstamo Personal | Otras Deudas | `140 €` | `3.2%` |
+| **Total Deuda Mensual (Back-End DTI)** | **Todas las Deudas** | **`1,650 €`** | **`37.5%`** |
+| **Liquidez Libre Mensual** | **Disponible** | **`2,750 €`** | **`62.5%`** |
 
-Donde:
+### Matriz de Aprobación Bancaria (`4,400 €/mes` Netos · `3.15% / 30 años`)
 
-* **$D_i$:** cada cuota mensual mínima contractual (nunca el saldo total pendiente).
-* **$H$:** desembolso mensual completo de vivienda principal (cuota, impuestos y seguros obligatorios).
-* **$Y_j$:** cada fuente de ingreso bruto mensual verificable mediante nóminas, declaración fiscal o contratos.
-* **$L$ y $C_{\text{disponible}}$:** techo de endeudamiento admitido por la entidad y margen disponible para nuevas cuotas.
+| Norma / Programa 2026 | Tope Vivienda / Total | Estado | Margen Mensual | Hipoteca Adicional |
+| :--- | :---: | :---: | :---: | :---: |
+| **Tope Banco de España (35% Neto)** | `— / 35%` | Al Límite | `-110 €/mes` | `—` |
+| **Tope Rentas Altas (40% Neto)** | `— / 40%` | Apto | `+110 €/mes` | `25,597 €` |
+| **Estándar Convencional (28/36)** | `28% / 36%` | Al Límite | `-66 €/mes` | `—` |
+| **Tope Máximo QM (43%)** | `— / 43%` | Apto | `+242 €/mes` | `56,314 €` |
 
-## Ejemplo Práctico Paso a Paso: Hogar con 4.200 € de Ingresos Brutos
+---
 
-Supongamos dos titulares con **$Y = 4.200\text{ €}$** de ingresos brutos mensuales (`2.400 €` + `1.800 €`) que analizan una compra de vivienda con estas obligaciones mensuales:
+## Plan de Ajuste Inverso: Cómo Alcanzar el `35%` Exacto
 
-* Hipoteca proyectada con impuestos y seguro obligatorio ($H$): **`1.050 €`**
-* Préstamo de automóvil: **`340 €`**
-* Pagos mínimos en dos tarjetas de crédito (saldo total `2.400 €`): **`180 €`**
-* Préstamo personal pendiente: **`194 €`**
+En el escenario anterior (`37.5%`), la deuda máxima admitida al `35%` es `1,540 €/mes`. El optimizador ofrece dos vías matemáticas equivalentes:
 
-Evaluamos paso a paso su solvencia:
+1. **Vía A — Reducir Cuotas Mensuales:** Cancelar o amortizar **`110 €/mes`** (por ejemplo, liquidar la cuota de tarjeta de `140 €`) sitúa la tasa de esfuerzo en el `34.3%`, pasando de *Al Límite* a *Apto*.
+2. **Vía B — Aumentar Ingresos Netos:** Manteniendo `1,650 €/mes` en cuotas, necesitas `1,650 / 0.35 = 4,714 €/mes` netos, es decir, un incremento salarial de **`+314 €/mes`**.
 
-1. **Deuda mensual total:** $D = 1.050 + 340 + 180 + 194 = \mathbf{1.764\text{ €}}$.
-2. **Ratio de vivienda:**
-   $$\text{DTI}_{\text{vivienda}} = \frac{1.050}{4.200} \times 100\,\% = \mathbf{25{,}00\,\%}$$
-   Cumple con margen el techo del `28 %`.
-3. **Ratio de endeudamiento total:**
-   $$\text{DTI}_{\text{total}} = \frac{1.764}{4.200} \times 100\,\% = \mathbf{42{,}00\,\%}$$
-   Supera el `36 %` de la regla 28/36 y el `35 %` prudencial bancario, rozando el límite crítico del `43 %`.
-4. **Impacto de cancelar tarjetas:** destinar `2.400 €` de ahorro a saldar ambas tarjetas borra `180 €/mes` del numerador. Las cuotas caen a $1.764 - 180 = \mathbf{1.584\text{ €}}$ y el DTI desciende a:
-   $$\text{DTI}_{\text{nuevo}} = \frac{1.584}{4.200} \times 100\,\% = \mathbf{37{,}71\,\%}$$
-   Una mejora inmediata de **`4,29` puntos porcentuales**. Si además liquidan el préstamo personal de `194 €`, la deuda baja a `1.390 €` y el DTI alcanza **`33,10 %`**, entrando en la franja óptima para negociar mejores condiciones.
+El factor de palanca es **`2.86×`**: cada euro de cuota mensual que eliminas antes de firmar la hipoteca mejora tu ratio tanto como ganar `2.86 €` netos extra al mes.
 
-## Tabla de Referencia: Tramos de DTI y Criterios Bancarios
+---
 
-| Tramo de DTI Total | Clasificación | Tope con 4.200 € / mes | Tope con 5.000 USD / mes | Evaluación Bancaria y Recomendación |
-| :--- | :--- | :--- | :--- | :--- |
-| **Hasta 28 %** | Sobresaliente | Hasta 1.176 € | Hasta 1.400 USD | Holgura máxima; acceso a las mejores tasas y plazos |
-| **29 % – 35 %** | Óptimo | 1.177 € – 1.470 € | 1.401 – 1.750 USD | Zona saludable recomendada por banca europea y regla 28/36 |
-| **36 % – 43 %** | Aceptable / Límite | 1.471 € – 1.806 € | 1.751 – 2.150 USD | Aprobable con ahorro y buen historial; menor margen de seguridad |
-| **44 % – 49 %** | Riesgo elevado | 1.807 € – 2.058 € | 2.151 – 2.450 USD | Alta probabilidad de denegación salvo avales o mayor entrada |
-| **50 % o más** | Crítico | Desde 2.100 € | Desde 2.500 USD | Sobreendeudamiento severo; sanear deudas antes de financiar |
+## Comparativa Internacional de Umbrales Hipotecarios 2026
 
-Un **DTI del 43 %** sobre ingresos brutos suele consumir entre el **55 % y el 62 % del salario neto disponible** tras impuestos y cotizaciones, dejando escaso colchón frente a imprevistos o inflación.
+| País / Norma | Base de Ingresos | Tope Principal | Requisito Clave de Riesgos |
+| :--- | :---: | :---: | :--- |
+| **España (Banco de España)** | Neto Mensual | `30%–35%` | Revisión CIRBE + ahorro mínimo del `20%` más gastos (`10%`) |
+| **Francia (HCSF)** | Neto Mensual | `35%` (`25 años`) | Incluye seguro de vida obligatorio + verificación *reste à vivre* |
+| **Alemania (Banca DE)** | Neto Mensual | `35%–40%` | Cálculo *Haushaltsrechnung* con mínimos vitales por conviviente |
+| **Estados Unidos (28/36 & FHA)** | Bruto Mensual | `36%` Conv / `43%` FHA | Basado en salario bruto W-2 y puntuación crediticia FICO |
 
-## Errores Habituales al Calcular y Gestionar el DTI
+---
 
-* **Mezclar ingresos brutos y netos sin confirmar el criterio bancario:** la regla 28/36 opera sobre ingresos brutos, pero numerosos bancos españoles y latinoamericanos miden la tasa de esfuerzo sobre el neto; verifica la base exacta de tu entidad.
-* **Ingresar el saldo total de la tarjeta en lugar del pago mínimo:** el DTI evalúa flujo mensual comprometido, no el capital total adeudado.
-* **Contraer nuevas cuotas durante el estudio hipotecario:** financiar muebles o un coche antes de escriturar eleva el DTI y puede provocar un rechazo de última hora.
-* **Amortizar parcialmente deudas grandes en vez de extinguir cuotas pequeñas:** aportar `2.400 €` a una hipoteca apenas altera su cuota mensual, mientras que cancelar tarjetas pequeñas elimina sus pagos mínimos y reduce el DTI al instante.
+## Calculadoras Financieras Relacionadas
+
+Completa tu diagnóstico hipotecario y de endeudamiento con nuestras herramientas conectadas de 2026:
+
+- **Compra de Vivienda e Hipotecas:** Calcula tu precio máximo en la [Calculadora de Asequibilidad de Vivienda](/es/calculadoras/calculadora-asequibilidad-vivienda), simula cuotas en la [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas), revisa modalidades estadounidenses con la [Calculadora de Préstamo FHA](/es/calculadoras/calculadora-prestamo-fha), la [Calculadora de Hipotecas VA](/es/calculadoras/calculadora-de-hipotecas-va) y la [Calculadora de Hipotecas Jumbo](/es/calculadoras/calculadora-de-hipotecas-jumbo).
+- **Ahorro Inicial y Refinanciación:** Estima la entrada y gastos en la [Calculadora de Pago Inicial](/es/calculadoras/calculadora-pago-inicial), compara decisiones en [Alquilar vs. Comprar](/es/calculadoras/calculadora-alquilar-vs-comprar), evalúa subrogaciones con la [Calculadora de Refinanciamiento Hipotecario](/es/calculadoras/calculadora-de-refinanciamiento-hipotecario) o líneas sobre capital en la [Calculadora HELOC](/es/calculadoras/calculadora-heloc).
+- **Eliminación y Consolidación de Deudas:** Acelera la cancelación con la [Calculadora de Pago de Deudas](/es/calculadoras/calculadora-pago-deudas), simula cuotas únicas en la [Calculadora de Consolidación de Deuda](/es/calculadoras/calculadora-de-consolidacion-de-deuda), liquida saldos en [Pago de Tarjetas de Crédito](/es/calculadoras/pago-tarjetas-de-credito) y detecta trampas en la [Calculadora de Pago Mínimo de Tarjeta](/es/calculadoras/calculadora-de-pago-minimo-de-tarjeta-de-credito).
+- **Préstamos y Cuadros de Amortización:** Revisa tus obligaciones en la [Calculadora de Préstamo de Auto](/es/calculadoras/calculadora-prestamo-auto), [Calculadora de Préstamos Estudiantiles](/es/calculadoras/calculadora-prestamos-estudiantiles), [Calculadora de Préstamos Personales](/es/calculadoras/calculadora-prestamos-personales), [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos) y [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion).
+- **Ingresos, Impuestos y Patrimonio:** Convierte salario bruto a neto con la [Calculadora de Salario](/es/calculadoras/calculadora-de-salario) y la [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos), organiza gastos en la [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto) y controla tu balance en la [Calculadora de Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto).
+
+---
+
+## Preguntas Frecuentes
+
+### ¿Cuál es la diferencia entre el DTI de vivienda (Front-End) y el DTI total (Back-End)?
+El ratio Front-End mide únicamente el peso de tu vivienda (cuota hipotecaria, alquiler y comunidad) sobre tus ingresos mensuales. El ratio Back-End o tasa de esfuerzo total suma además el resto de deudas recurrentes: préstamos de coche, créditos personales, estudios y cuotas mínimas de tarjetas. Los bancos exigen cumplir ambos, siendo el Back-End el límite decisivo.
+
+### ¿Cuál es el límite recomendado de ratio deuda-ingreso en España en 2026?
+El Banco de España recomienda que la tasa de esfuerzo total no supere el `30%–35%` de los ingresos netos mensuales del hogar. Por encima del `35%` la operación se considera al límite y suele requerir ingresos altos, menor LTV (más ahorro aportado) o garantías adicionales; superar el `40%` suele provocar denegación en banca tradicional.
+
+### ¿Los bancos calculan el DTI sobre el salario bruto o neto?
+En España y el resto de la Unión Europea (Francia y Alemania) las entidades financieras evalúan la tasa de esfuerzo sobre los ingresos netos mensuales reales en `12` pagas prorrateadas. En Estados Unidos, en cambio, los préstamos Convencionales (`28/36`), FHA (`31/43`) y VA (`41%`) utilizan siempre el ingreso mensual bruto antes de impuestos.
+
+### ¿Qué gastos cotidianos quedan fuera del cálculo del DTI?
+No se incluyen suministros (luz, agua, gas), alimentación, telefonía, suscripciones, seguros no vinculados al préstamo ni aportaciones voluntarias a planes de ahorro. El departamento de riesgos solo contabiliza obligaciones contractuales registradas en la CIRBE o reflejadas en extractos bancarios (hipoteca, alquiler, préstamos, tarjetas revolving y pensiones compensatorias).
+
+### ¿Cómo bajar el ratio DTI rápidamente antes de pedir una hipoteca?
+Liquidar pequeñas deudas con cuotas mensuales altas reduce el DTI mucho más rápido que ahorrar esa misma cantidad. En un hogar con `4,400 €` netos y `1,650 €` de cuotas (`37.5%` DTI), cancelar apenas `110 €/mes` de tarjeta o préstamo personal baja la tasa al `35.0%` exacto, logrando el mismo efecto que subir los ingresos netos en `314 €/mes`.
+
+### ¿Influye la CIRBE del Banco de España en la verificación de mi DTI?
+Sí. Antes de emitir la FEIN hipotecaria, el banco consulta automáticamente la Central de Información de Riesgos del Banco de España (CIRBE), donde figuran todos tus préstamos y avales superiores a `1,000 €`. Incluso actuar como avalista de un tercero puede computarse como riesgo potencial en tu ratio de endeudamiento.
+
+### ¿Cómo cuentan las tarjetas de crédito y pagos aplazados en el DTI?
+Las entidades incluyen la cuota mínima mensual exigible de cada tarjeta revolving o financiación al consumo (BNPL). Si pagas el saldo completo a fin de mes sin intereses, muchas entidades no computan carga financiera recurrente, pero conviene cancelar líneas de crédito ociosas elevadas antes del estudio hipotecario.
+
+### ¿Sirve la reunificación de deudas para mejorar la tasa de esfuerzo?
+Sí, siempre que la nueva cuota consolidada sea inferior a la suma de las cuotas anteriores, ya sea mediante un tipo de interés más bajo o un plazo más amplio. Aunque reduce el DTI mensual de inmediato, conviene comprobar el coste total de intereses a largo plazo antes de ampliar el vencimiento.

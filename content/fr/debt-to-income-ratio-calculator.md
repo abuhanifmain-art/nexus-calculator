@@ -1,79 +1,117 @@
 ---
-title: "Calculateur de Taux d'Endettement (Ratio DTI)"
-metaTitle: "Calculateur de Taux d'Endettement | Ratio DTI et Capacité"
-description: "Calculez votre taux d'endettement mensuel (ratio DTI) et votre reste à vivre pour vérifier votre éligibilité à un crédit immobilier ou un prêt personnel."
-metaDescription: "Calculez votre taux d'endettement mensuel en pourcentage de vos revenus. Vérifiez le respect du seuil bancaire de 35 % et estimez votre reste à vivre."
-metaKeywords: "taux d'endettement calcul, ratio dti, capacité d'emprunt immobilier, seuil endettement 35 pourcent, reste à vivre, norme HCSF, ratio ABD ATD"
+title: "Calculateur de Taux d’Endettement (DTI)"
+metaTitle: "Taux d’Endettement 2026 : Calcul HCSF 35% & DTI"
+metaDescription: "Calculateur gratuit 2026 de taux d’endettement (DTI) : vérifiez la norme HCSF 35% net, le reste à vivre, la capacité d’emprunt et comment réduire votre taux."
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Quelle est la différence entre le taux d'endettement français (HCSF) et les ratios ABD et ATD au Canada ?"
-    answer: "En France, le Haut Conseil de stabilité financière (HCSF) impose aux banques un taux d'endettement global maximal de 35 % des revenus nets avant impôt sur le revenu, assurance emprunteur comprise, avec une durée limitée à 25 ans (27 ans en cas de différé pour travaux lourds ou achat sur plan). Au Canada, les prêteurs et la SCHL calculent deux indicateurs distincts sur le revenu brut du ménage : le ratio d'amortissement brut de la dette (ABD), plafonné à 39 % pour les seules dépenses liées au logement, et le ratio d'amortissement total de la dette (ATD), plafonné à 44 % toutes dettes confondues."
-  - question: "Quels revenus sont pris en compte par la banque et selon quelle pondération ?"
-    answer: "Les salaires nets fixes en contrat à durée indéterminée ou dans la fonction publique sont retenus à 100 %. Les primes récurrentes, commissions et bénéfices des professions indépendantes sont généralement lissés sur les deux ou trois derniers exercices fiscaux. Les loyers perçus d'un investissement locatif sont pondérés à 70 % afin d'absorber la vacance locative et les charges non récupérables. En revanche, les allocations familiales temporaires, les aides au logement et les revenus exceptionnels ne sont pas intégrés au calcul."
-  - question: "Quelles charges mensuelles entrent dans le calcul du taux d'endettement ?"
-    answer: "Le numérateur regroupe l'ensemble des engagements financiers récurrents : mensualité du crédit immobilier envisagé (capital, intérêts et assurance emprunteur), mensualités de tous les crédits en cours (prêt automobile, crédit à la consommation, prêt étudiant, crédit renouvelable), pensions alimentaires versées et loyer résiduel si vous conservez un logement en location. Les dépenses de vie courante comme l'énergie, la téléphonie ou l'alimentation n'entrent pas dans ce pourcentage, mais pèsent sur le reste à vivre."
-  - question: "Pourquoi un dossier sous les 35 % d'endettement peut-il quand même être refusé ?"
-    answer: "Le respect du plafond de 35 % est une condition nécessaire, mais rarement suffisante. Les comités de crédit évaluent également le « reste à vivre » minimal exigé selon la taille du foyer, l'ampleur du « saut de charge » entre votre ancien loyer et la nouvelle mensualité, l'apport personnel couvrant au moins les frais d'acquisition ainsi que l'absence d'incidents de paiement sur les trois derniers relevés bancaires."
-  - question: "Comment abaisser concrètement son ratio d'endettement avant une demande de prêt ?"
-    answer: "Les leviers les plus rapides consistent à solder par anticipation les petits crédits à la consommation dont les mensualités pèsent lourdement sur le ratio, à clôturer les réserves de crédit renouvelable inutilisées, à mobiliser un apport personnel supérieur ou à allonger la durée d'emprunt dans les limites réglementaires. Si plusieurs emprunts coexistent, un regroupement de crédits permet parfois de réduire la charge mensuelle globale."
+  - question: "Quelle est la différence entre le taux logement (Front-End) et le taux d’endettement total (Back-End) ?"
+    answer: "La part logement (Front-End DTI) rapporte uniquement vos charges d’habitation (mensualité immobilière assurance comprise ou loyer) à vos revenus mensuels. Le taux d’endettement total (Back-End) y ajoute tous vos crédits en cours : prêt auto, crédit consommation, prêt étudiant et pensions alimentaires. C’est ce ratio global qui est plafonné à 35% par le HCSF en France."
+  - question: "La règle des 35% du HCSF est-elle strictement obligatoire en France en 2026 ?"
+    answer: "Oui. Le Haut Conseil de Stabilité Financière impose un plafond de 35% (assurance emprunteur incluse) sur 25 ans maximum (27 ans en VEFA ou travaux). Les banques disposent toutefois d’une marge de dérogation limitée à 20% de leur production trimestrielle, réservée en priorité aux acquéreurs de résidence principale (70%) et aux primo-accédants (30%)."
+  - question: "Le taux d’endettement se calcule-t-il sur le salaire net avant ou après impôt ?"
+    answer: "Conformément aux normes du HCSF en France, les banques retiennent le revenu net avant prélèvement à la source (revenu net imposable mensuel), majoré des primes fixes récurrentes sur 3 ans et de 70% des revenus locatifs existants. Aux États-Unis, le DTI s’applique en revanche sur le salaire brut complet."
+  - question: "Qu’est-ce que le reste à vivre et pourquoi peut-il bloquer un dossier même sous 35% ?"
+    answer: "Le reste à vivre correspond au revenu net mensuel moins l’ensemble des mensualités de crédit. Une banque peut refuser un prêt à 33% d’endettement si le reste à vivre tombe sous son barème interne (souvent 800 € à 1 000 € pour un célibataire, plus 300 € à 500 € par enfant à charge), alors qu’un foyer à hauts revenus peut obtenir une dérogation vers 37%–40%."
+  - question: "Quelles charges courantes sont exclues du calcul du taux d’endettement ?"
+    answer: "Les dépenses de vie courante non contractuelles n’entrent pas dans le ratio : factures d’énergie, alimentation, abonnements internet/mobile, impôts courants, frais de garde ou mutuelle. Seuls les crédits en cours, loyers maintenus après l’opération et pensions alimentaires versées sont intégrés au numérateur."
+  - question: "Comment faire baisser son taux d’endettement rapidement avant une demande de prêt ?"
+    answer: "Solder un petit crédit auto ou consommation génère un gain immédiat. Sur un foyer gagnant 5 200 €/mois nets avec 1 930 € de charges (37,1%), supprimer seulement 110 €/mois de mensualité ramène le taux à 35,0% pile—soit le même impact qu’une augmentation de revenus nets de 314 €/mois."
+  - question: "La délégation d’assurance emprunteur aide-t-elle à passer sous les 35% ?"
+    answer: "Oui. Puisque le HCSF inclut l’assurance décès-invalidité dans le calcul des 35%, choisir une délégation d’assurance (loi Lemoine) à taux réduit abaisse directement la mensualité globale et peut suffire à faire repasser un dossier limite de 35,8% à 34,9%."
+  - question: "Le rachat ou regroupement de crédits améliore-t-il la capacité d’emprunt ?"
+    answer: "Le regroupement de crédits réduit mécaniquement le taux d’endettement mensuel en lissant les dettes à court terme sur une durée plus longue ou un meilleur taux. Cela débloque souvent un projet immobilier, à condition d’accepter un coût total des intérêts potentiellement plus élevé sur la durée."
 ---
 
-Avant d'accorder un prêt immobilier, un crédit automobile ou un financement personnel, chaque banque mesure la solvabilité d'un foyer à l'aide du **taux d'endettement**, également nommé **ratio DTI** (ratio dette sur revenu). Ce pourcentage indique la part de vos revenus mensuels stables absorbée par le remboursement de vos emprunts. En France, en Belgique, en Suisse comme au Canada, maîtriser cet indicateur permet d'évaluer votre capacité d'emprunt réelle et de sécuriser l'accord d'un comité de crédit.
+## Comment Fonctionne le Taux d’Endettement (HCSF & DTI) en 2026
 
-## Formules du taux d'endettement et du reste à vivre
+Le **taux d’endettement** — appelé **Debt-to-Income (DTI)** à l’international — mesure la part de vos revenus mensuels absorbée par vos remboursements de prêts. En France, il constitue le critère réglementaire numéro un des comités de crédit depuis l’entrée en vigueur contraignante de la **norme HCSF à `35%`**.
 
-Les analystes distinguent deux indicateurs complémentaires : le **ratio logement seul** (qui isole l'habitation principale) et le **taux d'endettement global**, regroupant l'ensemble des engagements récurrents du ménage.
+Notre calculateur distingue la **Part Logement (`Front-End`)** du **Taux d’Endettement Total (`Back-End`)**, calcule votre **reste à vivre**, évalue votre éligibilité face aux seuils européens et américains, et intègre un **Solveur Inverse** indiquant à l’euro près comment repasser sous votre plafond cible.
 
-$$TE_{\text{global}} = \frac{\sum C_{\text{mensuelles}}}{R_{\text{mensuels}}} \times 100 \qquad \text{et} \qquad TE_{\text{logement}} = \frac{M_{\text{logement}}}{R_{\text{mensuels}}} \times 100$$
+$$\text{Taux d'Endettement (DTI)} = \frac{\text{Mensualité Logement (Assur. incluse)} + \text{Autres Crédits}}{\text{Revenus Mensuels Nets du Foyer}} \times 100\%$$
 
-Dans ces équations exprimées en euros (`€`) :
+---
 
-- **$C_{\text{mensuelles}}$** regroupe toutes les charges de dette mensuelles : future échéance immobilière (capital, intérêts et assurance emprunteur), mensualités de crédits en cours, pensions alimentaires versées et loyer résiduel éventuel.
-- **$M_{\text{logement}}$** correspond à la seule charge mensuelle liée au logement financé.
-- **$R_{\text{mensuels}}$** désigne les revenus mensuels pérennes retenus par le prêteur après pondération locative et lissage des primes variables.
+## Exemple Chiffré 2026 en France (Norme HCSF `35%` · `25 ans`)
 
-Deux métriques d'arbitrage complètent systématiquement le dossier : la **capacité de mensualité maximale** sous le plafond réglementaire de 35 % et le **reste à vivre mensuel** ($RAV$), qui représente le budget disponible pour les dépenses courantes, les impôts et l'épargne :
+Avec le profil par défaut **France 2026 (`HCSF 35%`)** — deux salaires nets de `3 200 €` et `2 000 €` (`5 200 €/mois` au total) — et un taux immobilier de référence de `3,45%` sur `25` ans :
 
-$$M_{\max} = \left(0{,}35 \times R_{\text{mensuels}}\right) - C_{\text{existantes}} \qquad \text{et} \qquad RAV = R_{\text{mensuels}} - \sum C_{\text{mensuelles}}$$
+| Poste Mensuel | Catégorie | Montant Mensuel | % des Revenus Nets |
+| :--- | :--- | :---: | :---: |
+| Crédit Immobilier + Assurance | Logement | `1 480 €` | `28,5%` |
+| **Sous-total Logement (Front-End)** | **Logement** | **`1 480 €`** | **`28,5%`** |
+| Crédit Auto | Autres Crédits | `290 €` | `5,6%` |
+| Crédit Consommation | Autres Crédits | `160 €` | `3,1%` |
+| **Total Mensualités (Back-End DTI)** | **Toutes Dettes** | **`1 930 €`** | **`37,1%`** |
+| **Reste à Vivre Mensuel** | **Disponible** | **`3 270 €`** | **`62,9%`** |
 
-## Exemple chiffré : évaluation complète d'un foyer emprunteur
+### Matrice d’Éligibilité Bancaire (`5 200 €/mois` Nets · `3,45% / 25 ans`)
 
-Examinons le dossier d'un couple en contrat à durée indéterminée souhaitant acheter sa résidence principale. Les co-emprunteurs perçoivent **2 650 €** et **1 950 €** de salaire net mensuel avant impôt sur le revenu, soit **4 600 €** de revenus professionnels. Ils encaissent également **600 €** de loyer mensuel brut d'un studio déjà remboursé.
+| Norme / Programme 2026 | Plafond Logement / Total | Statut | Marge Mensuelle | Capital Supp. Estimé |
+| :--- | :---: | :---: | :---: | :---: |
+| **Norme HCSF France (`35%` Net)** | `— / 35%` | Limite | `-110 €/mois` | `—` |
+| **Haut Revenu / Dérogation (`40%`)** | `— / 40%` | Éligible | `+150 €/mois` | `30 124 €` |
+| **Conventionnel US (`28/36`)** | `28% / 36%` | Limite | `-58 €/mois` | `—` |
+| **Plafond QM (`43%`)** | `— / 43%` | Éligible | `+306 €/mois` | `61 452 €` |
 
-### Étape 1 : Calcul du revenu bancaire retenu
+---
 
-Les banques appliquant une pondération prudentielle de **70 %** sur les revenus locatifs bruts pour couvrir la vacance et les charges non récupérables, le revenu mensuel retenu atteint :
+## Solveur Inverse : Comment Repasser sous les `35%` HCSF
 
-$$R_{\text{mensuels}} = 4\,600 + (600 \times 0{,}70) = 4\,600 + 420 = \mathbf{5\,020\text{ €}}$$
+À `37,1%` d’endettement, le plafond autorisé à `35%` sur `5 200 €` est de **`1 820 €/mois`**. Deux leviers exacts permettent de valider le financement :
 
-### Étape 2 : Calcul des ratios et du reste à vivre
+1. **Option A — Réduire les Mensualités :** Solder le crédit consommation de `160 €/mois` (seuil minimum requis : **`110 €/mois`**) ramène immédiatement le taux à `34,0%`, avec `50 €/mois` de marge résiduelle.
+2. **Option B — Augmenter les Revenus Nets :** Sans toucher aux `1 930 €` de mensualités, il faudrait porter les revenus nets du foyer à `1 930 / 0,35 = 5 514 €/mois`, soit **`+314 €/mois`** supplémentaires.
 
-Le foyer rembourse un crédit automobile de **260 €** et un prêt étudiant de **140 €** par mois ($C_{\text{existantes}} = 400\text{ €}$). Le futur crédit immobilier prévoit **1 280 €** de mensualité hors assurance et **75 €** d'assurance emprunteur, soit $M_{\text{logement}} = 1\,355\text{ €}$.
+Effet de levier mathématique (`2,86×`) : **chaque euro de mensualité supprimé équivaut à `2,86 €` de revenu net supplémentaire** aux yeux du banquier.
 
-- **Charges mensuelles cumulées** : $400 + 1\,355 = \mathbf{1\,755\text{ €}}$.
-- **Ratio logement seul** : $\frac{1\,355}{5\,020} \times 100 = \mathbf{26{,}99\,\%}$.
-- **Taux d'endettement global** : $\frac{1\,755}{5\,020} \times 100 = \mathbf{34{,}96\,\%}$.
-- **Reste à vivre mensuel** : $5\,020 - 1\,755 = \mathbf{3\,265\text{ €}}$.
+---
 
-À **34,96 %**, le projet respecte formellement le plafond de 35 % ($M_{\max} = 1\,757{,}00\text{ €}$), mais ne laisse que **2,00 €** de marge de sécurité face à la moindre variation de taux.
+## Comparatif des Règles Bancaires Europe vs. États-Unis (2026)
 
-### Étape 3 : Impact d'un désendettement préalable
+| Marché | Base Revenus | Seuil Standard | Spécificité Décisive |
+| :--- | :---: | :---: | :--- |
+| **France (HCSF)** | Net avant IR | `35%` (`25 ans`) | Assurance emprunteur obligatoire incluse + *reste à vivre* |
+| **Allemagne (DE)** | Net mensuel | `35%–40%` | *Haushaltsrechnung* (forfaits de vie par adulte/enfant) |
+| **Espagne (ES)** | Net mensuel | `30%–35%` | Contrôle fichier CIRBE + apport personnel quasi systématique `20%` |
+| **États-Unis (28/36)** | Brut mensuel | `28%` / `36%` (`43%` FHA) | Calculé sur le salaire brut avant impôts fédéraux et locaux |
 
-En soldant le prêt étudiant de **140 €/mois** grâce à leur épargne liquide avant de déposer la demande, les emprunteurs abaissent leurs charges totales à **1 615 €**. Le taux d'endettement recule à **32,17 %**, dégageant **142,00 €** de capacité mensuelle sous le seuil de 35 %, soit environ **28 365 €** de pouvoir d'achat immobilier additionnel sur 25 ans à 3,50 %.
+---
 
-## Normes prudentielles dans l'espace francophone
+## Outils Immobiliers, Crédit et Budget Associés
 
-Avant même d'examiner les particularités nationales, les banquiers classent un profil selon quatre grandes zones : sous 25 %, l'emprunteur dispose d'une capacité de négociation optimale ; entre 25 % et 33 %, le dossier demeure équilibré ; entre 33 % et 35 %, la validation dépend étroitement du reste à vivre ; au-delà de 35 %, seule une dérogation ciblée permet l'octroi. Les règles précises varient ensuite selon le régulateur et la base de revenu retenue :
+Affinez votre dossier bancaire et votre stratégie financière avec nos calculateurs 2026 connectés :
 
-| Pays (régulateur) | Revenu de référence | Plafond usuel | Règles et charges spécifiques |
-| :--- | :--- | :--- | :--- |
-| **France (HCSF)** | Net avant impôt sur le revenu | **35 %** maximum | Inclut l'assurance emprunteur et tous les crédits ; durée limitée à 25 ans ; marge dérogatoire de 20 % des dossiers. |
-| **Belgique (BNB)** | Net mensuel disponible | **33 % à 40 %** | Priorité au reste à vivre selon le revenu et quotité empruntée généralement plafonnée à 80 % ou 90 %. |
-| **Suisse (ASB / FINMA)** | Revenu annuel brut | **33 %** maximum | Calculé sur un taux théorique de 5 %, augmenté de 1 % d'entretien annuel et de l'amortissement du 2e rang sur 15 ans. |
-| **Canada (SCHL / BSIF)** | Revenu mensuel brut | **ABD ≤ 39 %**, **ATD ≤ 44 %** | Intègre impôt foncier, chauffage et moitié des frais de copropriété ; soumis au test de résistance hypothécaire (+2 % ou plancher de 5,25 %). |
+- **Projet Immobilier & Financement :** Estimez votre budget achat via le [Calculateur d’Abordabilité Maison](/fr/calculatrices/calculateur-abordabilite-maison), simulez vos mensualités avec la [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire), ou comparez les normes internationales sur le [Calculateur Prêt FHA](/fr/calculatrices/calculateur-pret-fha), le [Calculateur Prêt Hypothécaire VA](/fr/calculatrices/calculateur-de-pret-hypothecaire-va) et la [Calculatrice Hypothécaire Jumbo](/fr/calculatrices/calculatrice-hypothecaire-jumbo).
+- **Apport, Location & Rachat de Crédit :** Calculez votre mise de fonds avec le [Calculateur d’Apport Initial](/fr/calculatrices/calculateur-apport-initial), comparez [Louer vs. Acheter](/fr/calculatrices/calculateur-louer-vs-acheter), étudiez une renégociation via le [Calculateur de Rachat de Crédit Immobilier](/fr/calculatrices/calculateur-de-rachat-de-credit-immobilier) ou une ligne garantie sur le [Calculateur HELOC](/fr/calculatrices/calculateur-heloc).
+- **Désendettement & Cartes :** Planifiez l’extinction de vos crédits avec le [Calculateur de Remboursement de Dette](/fr/calculatrices/calculateur-remboursement-dette), testez un regroupement dans le [Calculateur de Consolidation de Dettes](/fr/calculatrices/calculateur-de-consolidation-de-dettes), soldez vos cartes sur [Remboursement Cartes de Crédit](/fr/calculatrices/remboursement-cartes-de-credit) et mesurez le coût minimal via la [Calculatrice de Paiement Minimum Carte](/fr/calculatrices/calculatrice-de-paiement-minimum-carte-de-credit).
+- **Crédits Spécifiques & Tableaux :** Détaillez vos charges avec la [Calculatrice Prêt Auto](/fr/calculatrices/calculatrice-pret-auto), la [Calculatrice Prêt Étudiant](/fr/calculatrices/calculatrice-pret-etudiant), le [Calculateur Prêt Personnel](/fr/calculatrices/calculateur-pret-personnel), la [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret) et le [Calculateur d’Amortissement](/fr/calculatrices/calculateur-amortissement).
+- **Revenus, Fiscalité & Patrimoine :** Vérifiez votre net mensuel sur la [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire) et la [Calculatrice Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu), équilibrez vos dépenses dans le [Calculateur de Budget](/fr/calculatrices/calculateur-budget) et suivez vos actifs avec le [Calculateur de Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net).
 
-## Erreurs fréquentes et leviers avant de solliciter une banque
+---
 
-1. **Oublier l'assurance emprunteur** : en France, le plafond de 35 % inclut obligatoirement l'assurance. Sur 250 000 € empruntés, une cotisation à 0,35 % ajoute environ 73 €/mois et peut faire basculer un dossier au-dessus de la limite réglementaire.
-2. **Utiliser l'ancienne méthode différentielle sur les loyers** : la compensation directe entre loyer perçu et mensualité d'un bien locatif est désormais écartée au profit de la méthode par addition (100 % des charges au numérateur, 70 % des loyers bruts au dénominateur).
-3. **Confondre salaire net avant et après prélèvement à la source** : les banques françaises raisonnent sur le revenu net imposable avant impôt sur le revenu. Saisir le salaire versé après prélèvement fausse votre ratio à la hausse de 3 à 6 points.
-4. **Négliger le reste à vivre et le saut de charge** : un ménage gagnant 2 200 € endetté à 34 % ne conserve que 1 452 € mensuels, ce qui entraîne fréquemment un refus malgré un pourcentage conforme. Inversement, des revenus élevés accompagnés d'une solide épargne résiduelle facilitent l'accès à la marge de dérogation bancaire.
+## Foire aux Questions
+
+### Quelle est la différence entre le taux logement (Front-End) et le taux d’endettement total (Back-End) ?
+La part logement (`Front-End DTI`) rapporte uniquement vos charges d’habitation (mensualité immobilière assurance comprise ou loyer) à vos revenus mensuels. Le taux d’endettement total (`Back-End`) y ajoute tous vos crédits en cours : prêt auto, crédit consommation, prêt étudiant et pensions alimentaires. C’est ce ratio global qui est plafonné à `35%` par le HCSF en France.
+
+### La règle des 35% du HCSF est-elle strictement obligatoire en France en 2026 ?
+Oui. Le Haut Conseil de Stabilité Financière impose un plafond de `35%` (assurance emprunteur incluse) sur `25` ans maximum (`27` ans en VEFA ou travaux). Les banques disposent toutefois d’une marge de dérogation limitée à `20%` de leur production trimestrielle, réservée en priorité aux acquéreurs de résidence principale (`70%`) et aux primo-accédants (`30%`).
+
+### Le taux d’endettement se calcule-t-il sur le salaire net avant ou après impôt ?
+Conformément aux normes du HCSF en France, les banques retiennent le revenu net avant prélèvement à la source (revenu net imposable mensuel), majoré des primes fixes récurrentes sur `3` ans et de `70%` des revenus locatifs existants. Aux États-Unis, le DTI s’applique en revanche sur le salaire brut complet.
+
+### Qu’est-ce que le reste à vivre et pourquoi peut-il bloquer un dossier même sous 35% ?
+Le reste à vivre correspond au revenu net mensuel moins l’ensemble des mensualités de crédit. Une banque peut refuser un prêt à `33%` d’endettement si le reste à vivre tombe sous son barème interne (souvent `800 €` à `1 000 €` pour un célibataire, plus `300 €` à `500 €` par enfant à charge), alors qu’un foyer à hauts revenus peut obtenir une dérogation vers `37%–40%`.
+
+### Quelles charges courantes sont exclues du calcul du taux d’endettement ?
+Les dépenses de vie courante non contractuelles n’entrent pas dans le ratio : factures d’énergie, alimentation, abonnements internet/mobile, impôts courants, frais de garde ou mutuelle. Seuls les crédits en cours, loyers maintenus après l’opération et pensions alimentaires versées sont intégrés au numérateur.
+
+### Comment faire baisser son taux d’endettement rapidement avant une demande de prêt ?
+Solder un petit crédit auto ou consommation génère un gain immédiat. Sur un foyer gagnant `5 200 €/mois` nets avec `1 930 €` de charges (`37,1%`), supprimer seulement `110 €/mois` de mensualité ramène le taux à `35,0%` pile—soit le même impact qu’une augmentation de revenus nets de `314 €/mois`.
+
+### La délégation d’assurance emprunteur aide-t-elle à passer sous les 35% ?
+Oui. Puisque le HCSF inclut l’assurance décès-invalidité dans le calcul des `35%`, choisir une délégation d’assurance (loi Lemoine) à taux réduit abaisse directement la mensualité globale et peut suffire à faire repasser un dossier limite de `35,8%` à `34,9%`.
+
+### Le rachat ou regroupement de crédits améliore-t-il la capacité d’emprunt ?
+Le regroupement de crédits réduit mécaniquement le taux d’endettement mensuel en lissant les dettes à court terme sur une durée plus longue ou un meilleur taux. Cela débloque souvent un projet immobilier, à condition d’accepter un coût total des intérêts potentiellement plus élevé sur la durée.

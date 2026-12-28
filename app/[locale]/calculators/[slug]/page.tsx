@@ -396,7 +396,7 @@ export default async function CalculatorPage({ params }: { params: Promise<{ slu
   }
 
   // Find related calculators, comparisons, and curated collections for bidirectional internal linking
-  const relatedTools = getRelatedCalculators(calc.slug, 12);
+  const relatedTools = getRelatedCalculators(calc.slug, 16);
   const relatedComparisons = getComparisonsForSlug(calc.slug, calc.category, 3);
   const relatedCollections = getCollectionsForSlug(calc.slug, calc.category, 2);
   const categoryDef = getCategoryForCalculator(calc.category);
@@ -1443,7 +1443,7 @@ export default async function CalculatorPage({ params }: { params: Promise<{ slu
           </Link>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {relatedTools.slice(0, 12).map((toolSlug) => {
+          {relatedTools.slice(0, 16).map((toolSlug) => {
             const targetCalc = getCalculatorBySlug(toolSlug);
             if (!targetCalc) return null;
             const { title: targetTitle, description: targetDesc } = getLocalizedCalcInfo(targetCalc, resolvedParams.locale);

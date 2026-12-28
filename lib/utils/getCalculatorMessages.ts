@@ -62,6 +62,7 @@ export const SLUG_TO_NAMESPACE: Record<string, string[]> = {
   'debt-consolidation-calculator': ['DebtConsolidationCalculator'],
   'simple-interest-calculator': ['SimpleInterestCalculator'],
   'debt-payoff-calculator': ['DebtPayoffCalculator'],
+  'debt-to-income-ratio-calculator': ['DebtToIncomeCalculator'],
   'college-cost-calculator': ['CollegeCostCalculator'],
   'mutual-fund-calculator': ['MutualFundCalculator'],
   'vat-calculator': ['VatCalculator'],

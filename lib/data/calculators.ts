@@ -3784,39 +3784,55 @@ Because bond prices and yields move in opposite directions, understanding the re
     },
     title: "Debt-to-Income Ratio Calculator",
     category: "Financial",
-    description: "Calculate your Debt-to-Income (DTI) ratio to evaluate your financial health and borrowing power globally.",
+    description: "Calculate your Front-End & Back-End Debt-to-Income (DTI) ratio, check 2026 mortgage limits (28/36, FHA, VA, QM, EU 35%), and solve exactly how to reach your target DTI.",
     meta: {
-      title: "Debt-to-Income Ratio (DTI) Calculator",
-      description: "Free online Debt-to-Income (DTI) ratio calculator. Calculate your percentage of income that goes toward paying debts to assess mortgage or loan readiness.",
-      keywords: "debt to income ratio calculator, dti calculator, calculate debt to income, mortgage dti, personal finance calculator, borrowing capacity",
-      lastUpdated: "2025-06-01"
+      title: "DTI Calculator 2026: Front/Back-End & Loan Limits",
+      description: "Free 2026 Debt-to-Income (DTI) ratio calculator: check Front-End & Back-End DTI against 28/36 Conventional, FHA, VA, QM & EU 35% limits with Fix-My-DTI solver.",
+      keywords: "debt to income ratio calculator, dti calculator 2026, front end vs back end dti, 28 36 rule mortgage, fha va dti limit, hcsf 35 taux endettement",
+      lastUpdated: "2026-12-25"
     },
-    fields: [],
+    fields: [
+      { id: "grossMonthlyIncome", label: "Monthly Income (Gross/Net)", type: "currency", defaultValue: 9000, unit: "$", min: 0 },
+      { id: "housingMonthlyDebt", label: "Housing Payment (PITI / Rent)", type: "currency", defaultValue: 2600, unit: "$", min: 0 },
+      { id: "autoLoanMonthly", label: "Auto Loan Payment", type: "currency", defaultValue: 480, unit: "$", min: 0 },
+      { id: "studentLoanMonthly", label: "Student Loan Payment", type: "currency", defaultValue: 270, unit: "$", min: 0 },
+      { id: "creditCardMinMonthly", label: "Credit Card Minimums", type: "currency", defaultValue: 150, unit: "$", min: 0 },
+      { id: "targetBackEndDtiPct", label: "Target Back-End DTI (%)", type: "percent", defaultValue: 36, unit: "%", min: 15, max: 55 },
+      { id: "benchmarkMortgageRatePct", label: "Benchmark Mortgage Rate (%)", type: "percent", defaultValue: 6.35, unit: "%", min: 0, max: 20 }
+    ],
     logicModule: "financial",
-    seoContent: `
-## Understanding Your Debt-to-Income (DTI) Ratio
-
-Your Debt-to-Income (DTI) ratio is one of the most critical metrics used by financial institutions, particularly mortgage lenders, to determine your borrowing capacity and financial health. This calculator provides a comprehensive breakdown of your DTI so you can understand where you stand globally.
-
-### What is Debt-to-Income Ratio?
-
-The Debt-to-Income ratio compares how much you owe each month to how much you earn. Specifically, it's the percentage of your gross monthly income (before taxes) that goes towards paying debts like your rent, mortgage, credit cards, or other loans.
-
-### What is a Good DTI Ratio?
-
-Lenders evaluate your DTI to assess the risk of lending you money. In general:
-
-*   **Below 36%:** Excellent. You have a healthy balance between debt and income, making you a strong candidate for favorable loan terms.
-*   **36% to 43%:** Good/Fair. This is often the upper limit for most conventional mortgages. You can typically still secure loans, but perhaps with closer scrutiny.
-*   **44% to 49%:** High. You may struggle to get approval for new loans or mortgages. Lenders see you at greater risk of default.
-*   **50% and above:** Very High. A significant portion of your income goes towards debt. You should focus on debt reduction strategies before applying for new credit.
-
-### How to Improve Your DTI
-
-If your DTI is higher than you'd like, you have two primary levers to improve it:
-1.  **Reduce your monthly debt:** Pay off loans, reduce credit card balances, or consolidate debt for lower monthly payments.
-2.  **Increase your gross income:** A side hustle, promotion, or new job with a higher salary will directly improve your ratio (assuming your debt stays the same).
-    `
+    translations: {
+      es: {
+        title: "Calculadora de Ratio Deuda-Ingreso (DTI)",
+        description: "Calcula tu tasa de esfuerzo de vivienda (Front-End) y total (Back-End), comprueba el límite del 35% neto y descubre cómo reducir cuotas o ampliar tu hipoteca.",
+        meta: {
+          title: "Calculadora Ratio DTI 2026: Deuda-Ingreso y 35%",
+          description: "Calculadora gratuita 2026 de ratio deuda-ingreso (DTI): evalúa tu tasa de esfuerzo de vivienda y total frente al tope 35% Banco de España y límites hipotecarios.",
+          keywords: "calculadora ratio deuda ingreso, calculadora dti 2026, tasa de esfuerzo hipoteca 35, capacidad endeudamiento, ratio hipotecario españa",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculateur de Taux d’Endettement (DTI)",
+        description: "Calculez votre taux d’endettement immobilier (HCSF 35% net) et votre reste à vivre, comparez les seuils bancaires 2026 et optimisez votre capacité d’emprunt.",
+        meta: {
+          title: "Taux d’Endettement 2026 : Calcul HCSF 35% & DTI",
+          description: "Calculateur gratuit 2026 de taux d’endettement (DTI) : vérifiez la norme HCSF 35% net, le reste à vivre, la capacité d’emprunt et comment réduire votre taux.",
+          keywords: "calculateur taux endettement 2026, norme hcsf 35 pourcent, reste a vivre credit immobilier, ratio dti france, capacite emprunt",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Schulden-Einkommens-Verhältnis-Rechner (DTI)",
+        description: "Berechnen Sie Wohnkostenquote (Front-End) und Gesamt-DTI (Back-End), prüfen Sie die 35%-Netto-Bankgrenze und ermitteln Sie Ihren exakten Kreditspielraum 2026.",
+        meta: {
+          title: "DTI-Rechner 2026: Schulden-Einkommens-Quote",
+          description: "Kostenloser 2026 DTI-Rechner: Berechnen Sie Wohnkostenquote & Gesamt-DTI, prüfen Sie die 35%-Netto-Bankgrenze sowie US-Limits und optimieren Sie Ihren Spielraum.",
+          keywords: "schulden einkommens verhaeltnis rechner, dti rechner 2026, verschuldungsquote berechnen, 35 prozent regel baufinanzierung, kredittragfaehigkeit",
+          lastUpdated: "2026-12-25"
+        }
+      }
+    }
   },
   {
     slug: "boat-loan-calculator",
