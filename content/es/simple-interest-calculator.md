@@ -1,94 +1,90 @@
 ---
-title: "Calculadora de Interés Simple: Planificación Financiera Rápida y Precisa"
-metaTitle: "Calculadora de Interés Simple | Préstamos y Rendimientos"
-description: "Calcule el interés simple y el monto total de cualquier préstamo, pagaré o inversión a corto plazo de forma instantánea y transparente."
-metaDescription: "Calcule el interés simple ganado o pagado sin capitalización. Herramienta financiera precisa con fórmulas para préstamos personales, pagarés y bonos."
-metaKeywords: "calculadora de interes simple, calcular interes simple, formula de interes simple, interes comercial 360, interes exacto 365, prestamos personales"
+title: "Calculadora de Interés Simple"
+slug: "simple-interest-calculator"
+category: "Financial"
+locale: "es"
+metaTitle: "Calculadora Interés Simple 2026: I = Prt y 360/365"
+metaDescription: "Calculadora de interés simple 2026 (I = Prt): despeja interés, capital, tasa o tiempo con base comercial 360 vs. 365, rendimiento neto, tabla y archivo CSV."
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "¿Cuál es la diferencia matemática entre el interés simple y el interés compuesto?"
-    answer: "En el interés simple, el rendimiento o costo financiero se calcula única y exclusivamente sobre el capital inicial (principal) durante toda la vigencia de la operación, generando un crecimiento lineal constante. En cambio, en el interés compuesto los intereses devengados en cada período se suman al capital para generar nuevos intereses en el período siguiente, produciendo una curva de crecimiento exponencial."
-  - question: "¿Cómo se convierte un plazo expresado en meses o días para aplicarlo con una tasa de interés anual?"
-    answer: "En matemática financiera es obligatorio homogeneizar la unidad de tiempo con la unidad de la tasa de interés. Si la tasa es nominal anual y el plazo está expresado en meses (m), debe dividir el número de meses entre 12 (t = m / 12). Si el plazo está en días (d), debe dividir los días entre 365 para interés exacto (t = d / 365) o entre 360 para interés comercial bancario (t = d / 360)."
-  - question: "¿Qué diferencia existe entre el interés simple ordinario (base 360) y el interés simple exacto (base 365)?"
-    answer: "El interés simple exacto o real utiliza el año civil completo de 365 días (o 366 en año bisiesto) en el denominador temporal. El interés simple comercial u ordinario utiliza la convención bancaria de 360 días (12 meses de 30 días). Para un mismo plazo en días, la base 360 genera una fracción temporal ligeramente superior (d/360 > d/365), lo que resulta en un cobro de intereses un 1,388 % mayor."
-  - question: "¿Cómo funcionan los préstamos automotrices y personales de interés simple con devengo diario?"
-    answer: "En un préstamo amortizable de interés simple diario, los intereses se calculan día a día multiplicando el saldo vivo pendiente por la tasa anual dividida entre 365. Si usted paga su cuota mensual antes de la fecha de vencimiento o realiza abonos extraordinarios al capital, el saldo principal baja de inmediato y el interés devengado en los días siguientes se reduce proporcionalmente, ahorrándole dinero."
-  - question: "¿Cómo puedo despejar la fórmula para hallar el capital inicial o la tasa anual a partir del interés ganado?"
-    answer: "Partiendo de la ecuación fundamental I = P · r · t, puede aislar cualquier variable mediante álgebra elemental: para conocer el capital principal requerido, divida el interés entre el producto de la tasa y el tiempo (P = I / [r · t]); para hallar la tasa anual implícita, divida el interés entre el capital por el tiempo (r = I / [P · t]); y para obtener el plazo en años, calcule t = I / (P · r)."
+  - question: "Cuál es la fórmula exacta del interés simple y del monto final?"
+    answer: "El interés simple se calcula únicamente sobre el capital inicial mediante I = P × r × t, donde P es el capital, r la tasa anual decimal y t el tiempo en años. El monto final es A = P(1 + rt). Por ejemplo, 10,000 USD al 6.0 % durante 5 años producen 3,000 USD de interés y un saldo total de 13,000 USD."
+  - question: "Cómo despejar el capital inicial, la tasa de interés o el plazo en interés simple?"
+    answer: "Despejando A = P(1 + rt) obtienes: Capital P = A / (1 + rt), Tasa anual r = (A - P) / (P × t) y Tiempo t = (A - P) / (P × r). Selecciona cualquiera de los cuatro botones del motor para resolver al instante la variable desconocida."
+  - question: "Qué diferencia hay entre el año civil de 365 días y el año comercial de 360 días?"
+    answer: "La base exacta divide el año en 365 días, mientras la regla bancaria o comercial divide por 360 días (estándar en pagarés, letras del Tesoro y descuentos bancarios). Como 1/360 es 1.389 % mayor que 1/365, un bono de 25,000 USD a 180 días al 4.75 % genera 593.75 USD en base 360 frente a 585.62 USD en base 365 (+8.13 USD)."
+  - question: "Cuánto dinero extra genera el interés compuesto frente al interés simple en 5 años?"
+    answer: "El interés simple crece en línea recta. Con 10,000 USD al 6.0 % en 5 años, el interés simple llega a 13,000.00 USD (CAGR equivalente de 5.387 %), mientras la capitalización mensual alcanza 13,488.50 USD (+488.50 USD) y la diaria 13,498.26 USD (+498.26 USD)."
+  - question: "Cómo reducen los impuestos el rendimiento neto del interés simple?"
+    answer: "Los intereses en cuentas gravables tributan como renta del ahorro o ingreso ordinario. Con un impuesto del 22 % sobre nuestro pagaré de 10,000 USD a 5 años, se retienen 660.00 USD, reduciendo el interés neto a 2,340.00 USD y la tasa efectiva neta del 6.00 % al 4.68 %."
+  - question: "Qué productos financieros reales aplican interés simple?"
+    answer: "Se utiliza en préstamos automotrices de interés diario simple, pagarés comerciales a corto plazo, letras del Tesoro (T-Bills), créditos puente y depósitos a plazo que abonan intereses periódicos sin reinvertirlos."
+  - question: "El interés simple conviene más al prestatario o al inversionista?"
+    answer: "Favorece al prestatario porque los intereses no generan nuevos intereses sobre sí mismos, mientras que el inversionista de largo plazo prefiere el interés compuesto. En plazos cortos de 180 días la diferencia es mínima (5.91 USD sobre 25,000 USD)."
+  - question: "Por qué disminuye la tasa compuesta equivalente (CAGR) del interés simple con el tiempo?"
+    answer: "Al cobrarse siempre la misma cuota anual de interés (600 USD/año sobre 10,000 USD al 6 %), cada año representa un porcentaje menor sobre el saldo acumulado: en 5 años la CAGR equivalente baja del 6.00 % al 5.387 %."
 ---
 
-El **interés simple** constituye la base de la matemática financiera, el crédito comercial a corto plazo y la valoración de instrumentos del mercado monetario. A diferencia de la capitalización compuesta —donde los intereses se acumulan sobre intereses previos—, el régimen de interés simple mantiene una relación estrictamente lineal y transparente: el rédito se calcula siempre sobre el **capital principal original**. Nuestra **Calculadora de Interés Simple** determina al instante tanto el costo financiero neto de un préstamo como el rendimiento exacto de un pagaré, certificado de depósito o letra del tesoro sin reinversión.
+El **interés simple** calcula los intereses exclusivamente sobre el capital inicial, sin capitalizar ganancias previas. Sin embargo, en la práctica bancaria y comercial es indispensable dominar las **bases de conteo de días (`365` civil vs. `360` comercial)**, el **despeje algebraico de 4 variables** (`I/A`, `P`, `r`, `t`), la **retención fiscal neta** y la brecha frente a la capitalización exponencial. Si buscas modelar reinversión automática, consulta nuestra [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto) o la [Calculadora de Interés](/es/calculadoras/calculadora-de-interes).
 
-## ¿Qué es el Interés Simple y Cuándo se Aplica en las Finanzas Reales?
+## Ecuación del Interés Simple y Despeje de 4 Variables
 
-En una operación bajo interés simple, el capital inicial permanece inalterado como base de cálculo desde la apertura hasta el vencimiento. Cada unidad de tiempo transcurrida genera exactamente la misma cuantía monetaria de intereses, sin que exista *anatocismo* (cobro de intereses sobre intereses vencidos).
+Con capital inicial `P`, tasa nominal anual `r` y plazo `t` expresado en años (`días / 365`, `días / 360` o `meses / 12`), el interés `I` y el saldo final `A` cumplen:
 
-En la práctica bancaria y civil de España y Latinoamérica, este método rige diversos contratos financieros:
+$$I = P \cdot r \cdot t, \quad A = P(1 + r t)$$
 
-* **Pagarés corporativos, letras de cambio y descuento comercial:** Las operaciones de financiación de circulante a 30, 60, 90 o 180 días liquidan sus intereses de forma lineal.
-* **Deuda pública a corto plazo y cupones simples:** Las Letras del Tesoro, los CETES y los bonos que abonan cupones periódicos directamente en la cuenta del inversor (sin reinvertirlos en el principal) remuneran bajo interés simple.
-* **Préstamos entre particulares y contratos civiles:** Cuando dos socios o empresas pactan un préstamo con devolución única al vencimiento, el interés simple facilita una liquidación transparente por días exactos.
-* **Certificados de Depósito a Plazo Fijo (CD) sin capitalización:** Depósitos donde el ahorrador retira los intereses periódicamente para cubrir gastos corrientes.
+Despejando esta ecuación obtienes `P = A / (1 + rt)`, `r = (A - P) / (P × t)` y `t = (A - P) / (P × r)`. Para comparar tasas reales con comisiones bancarias, utiliza la [Calculadora de Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes) y la [Calculadora TAE](/es/calculadoras/calculadora-tae).
 
-## Fórmulas Matemáticas del Interés Simple y Despeje de Variables
+## Ejemplos Verificados 2026: Base Civil `365` vs. Comercial `360`
 
-La ecuación rectora que relaciona el capital principal con el costo o rendimiento financiero a lo largo del tiempo es:
-
-$$I = P \cdot r \cdot t$$
-
-Al sumar el interés devengado ($I$) al capital original ($P$), obtenemos el **Monto Futuro o Valor Final Acumulado ($M$)** al vencimiento:
-
-$$M = P + I = P \cdot (1 + r \cdot t)$$
-
-Donde las variables representan:
-
-* $I$: **Interés simple total** devengado o pagado (en unidades monetarias, como $€$ o $\$$).
-* $P$: **Principal o Capital inicial** prestado o invertido al comienzo de la operación.
-* $r$: **Tasa de interés nominal anual** en formato decimal (tanto por uno; para un $7.5\%$, se emplea $r = 0.075$).
-* $t$: **Tiempo o plazo de la operación** expresado en **años** (o fracción de año homogénea con la tasa $r$).
-* $M$: **Monto total final** (capital más intereses acumulados al vencimiento).
-
-### Fórmulas Inversas y Homogeneización Temporal
-Para despejar cualquier incógnita al auditar un crédito o fijar una meta de ahorro, se utilizan las identidades inversas:
-
-$$P = \frac{I}{r \cdot t} = \frac{M}{1 + r \cdot t}, \qquad r = \frac{I}{P \cdot t}, \qquad t = \frac{I}{P \cdot r}$$
-
-Es indispensable que la tasa ($r$) y el tiempo ($t$) compartan la misma unidad temporal. Si la tasa $r$ es anual:
-* **Plazo en meses ($m$):** $t = \frac{m}{12}$
-* **Plazo en días con año civil exacto ($d$, base *Actual/365*):** $t = \frac{d}{365}$
-* **Plazo en días con año comercial bancario ($d$, base *Actual/360*):** $t = \frac{d}{360}$
-
-## Ejemplos Prácticos Paso a Paso con Verificación Aritmética
-
-### Ejemplo 1: Préstamo Personal con Plazo en Meses
-Un profesional solicita un préstamo por un principal de $P = 15\,000\text{ €}$ a una tasa de interés simple anual del $r = 7.5\%$ ($0.075$) durante **$18\text{ meses}$**.
-
-1. **Conversión del plazo a años ($t$):** $t = \frac{18}{12} = 1.5\text{ años}$.
-2. **Interés simple devengado ($I$):** $I = 15\,000\text{ €} \times 0.075 \times 1.5 = 1\,687.50\text{ €}$.
-3. **Monto total al vencimiento ($M$):** $M = 15\,000\text{ €} + 1\,687.50\text{ €} = 16\,687.50\text{ €}$.
-4. **Costo mensual constante:** Dividiendo el interés total entre 18 meses ($\frac{1\,687.50\text{ €}}{18}$), el préstamo genera un cargo lineal de **$93.75\text{ €}$ por mes**.
-
-### Ejemplo 2: Pagaré Corporativo a 90 Días (Base 365 vs. Base 360)
-Una empresa invierte $P = \$50\,000$ en un pagaré con tasa nominal anual del $r = 9\%$ ($0.09$) durante **$d = 90\text{ días}$**:
-
-* **Interés simple exacto (base 365):** $I_{\text{exacto}} = \$50\,000 \times 0.09 \times \left(\frac{90}{365}\right) = \$1\,109.59$.
-* **Interés simple comercial (base 360):** $I_{\text{comercial}} = \$50\,000 \times 0.09 \times \left(\frac{90}{360}\right) = \$1\,125.00$.
-* **Impacto financiero:** La base comercial de 360 días incrementa los intereses en **$\$15.41$** ($+1.388\%$).
-
-## Tabla Comparativa: Crecimiento Lineal (Simple) frente a Exponencial (Compuesto)
-
-Evolución de un capital de **$10\,000\text{ €}$** al **$8\%$ anual** bajo ambos regímenes:
-
-| Plazo ($t$) | Interés Simple ($I$) | Monto Final Simple ($M$) | Monto Final Compuesto Anual | Brecha de Capitalización |
+| Indicador | Pagaré EE. UU. 5 Años (`$10k`) | T-Bill 180d (`$25k`, Base `360`) | Nota Europa 3 Años (`€15k`) | Comercial 270d `30/360` (`€20k`) |
 | :--- | :--- | :--- | :--- | :--- |
-| **1 año** | $800.00\text{ €}$ | $10\,800.00\text{ €}$ | $10\,800.00\text{ €}$ | $0.00\text{ €}$ (Idénticos en $t=1$) |
-| **3 años** | $2\,400.00\text{ €}$ | $12\,400.00\text{ €}$ | $12\,597.12\text{ €}$ | $+197.12\text{ €}$ |
-| **5 años** | $4\,000.00\text{ €}$ | $14\,000.00\text{ €}$ | $14\,693.28\text{ €}$ | $+693.28\text{ €}$ |
-| **10 años** | $8\,000.00\text{ €}$ | $18\,000.00\text{ €}$ | $21\,589.25\text{ €}$ | $+3\,589.25\text{ €}$ |
-| **20 años** | $16\,000.00\text{ €}$ | $26\,000.00\text{ €}$ | $46\,609.57\text{ €}$ | $+20\,609.57\text{ €}$ |
-| **30 años** | $24\,000.00\text{ €}$ | $34\,000.00\text{ €}$ | $100\,626.57\text{ €}$ | $+66\,626.57\text{ €}$ |
+| **Base / Tiempo (`t` años)** | `Exacto/365` (`5.000` años) | `Comercial 360` (`0.500` años) | `Exacto/365` (`3.000` años) | `30/360` (`0.750` años) |
+| **Interés Simple Bruto (`I`)** | **`$3,000.00`** (`$50.00/mes`) | **`$593.75`** (`$3.30/día`) | **`€2,025.00`** (`€56.25/mes`) | **`€637.50`** (`€2.36/día`) |
+| **Saldo Final Bruto (`A`)** | **`$13,000.00`** | **`$25,593.75`** | **`€17,025.00`** | **`€20,637.50`** |
+| **Impuesto / Retención** | `22 %` (`-$660.00`) | `24 %` (`-$142.50`) | `30 %` (`-€607.50`) | `26.375 %` (`-€168.14`) |
+| **Saldo Neto (Tasa Neta)** | **`$12,340.00`** (`4.68 %`) | **`$25,451.25`** (`3.61 %`) | **`€16,417.50`** (`3.15 %`) | **`€20,469.36`** (`3.13 %`) |
+| **Capitalización Mensual** | `$13,488.50` (**`+$488.50`**) | `$25,599.66` (`+$5.91`) | `€17,163.72` (`+€138.72`) | `€20,646.61` (`+€9.11`) |
+| **Diferencia Base `360` vs `365`** | `+$41.67` (`+1.389 %`) | **`+$8.13`** (`$593.75` vs `$585.62`) | `+€28.13` | **`+€8.73`** (`€637.50` vs `€628.77`) |
 
-## Consejos Financieros y Errores Frecuentes
+Estima el tiempo de duplicación bajo capitalización en nuestra [Calculadora Regla del 72](/es/calculadoras/calculadora-regla-del-72) y descuenta la pérdida de poder adquisitivo con la [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion).
 
-* **Desajuste de unidades entre tasa y plazo:** Nunca multiplique una tasa anual por meses sin dividir entre 12. Si le cotizan una tasa mensual del $1.5\%$, conviértala primero a tasa anual ($1.5\% \times 12 = 18\%\text{ anual}$) antes de usar plazos en años.
-* **Diferenciar interés sobre saldo vivo frente a tasa plana (*flat rate*):** Algunos créditos publicitan una tasa simple sobre el $100\%$ del capital inicial pero exigen amortizar capital cada mes; en ese caso, la **Tasa Anual Equivalente (TAE / CAT)** real casi duplica la tasa nominal anunciada.
+## Aplicaciones en Préstamos, Depósitos y Renta Fija
+
+El interés simple diario rige numerosos créditos con cuotas amortizadas; revisa tus pagos detallados con la [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos), la [Calculadora de Préstamo de Auto](/es/calculadoras/calculadora-prestamo-auto), la [Calculadora de Préstamos Personales](/es/calculadoras/calculadora-prestamos-personales), la [Calculadora de Préstamos Estudiantiles](/es/calculadoras/calculadora-prestamos-estudiantiles), la [Calculadora de Préstamos Comerciales](/es/calculadoras/calculadora-prestamos-comerciales), la [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion), la [Calculadora de Pagos](/es/calculadoras/calculadora-de-pagos) y la [Calculadora de Pago de Deudas](/es/calculadoras/calculadora-pago-deudas).
+
+Para depósitos y renta fija, compara instrumentos usando la [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros), la [Calculadora de Cuenta de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento), la [Calculadora de CD](/es/calculadoras/calculadora-de-cd), la [Calculadora de Bonos](/es/calculadoras/calculadora-de-bonos), la [Calculadora de Valor Futuro](/es/calculadoras/calculadora-valor-futuro), la [Calculadora de Valor Presente](/es/calculadoras/calculadora-valor-presente), la [Calculadora de CAGR](/es/calculadoras/calculadora-de-cagr) y la [Calculadora de ROI](/es/calculadoras/calculadora-de-roi).
+
+## Preguntas Frecuentes
+
+### Cuál es la fórmula exacta del interés simple y del monto final?
+
+Se aplica `I = P × r × t` y `A = P(1 + rt)`. Sobre `$10,000` al `6.0 %` durante `5` años, el interés bruto es **`$3,000.00`** y el monto final **`$13,000.00`**.
+
+### Cómo despejar el capital inicial, la tasa de interés o el plazo en interés simple?
+
+Desde `A = P(1 + rt)` despejas `P = A / (1 + rt)`, `r = (A - P) / (P × t)` o `t = (A - P) / (P × r)` seleccionando el modo deseado en el panel izquierdo.
+
+### Qué diferencia hay entre el año civil de 365 días y el año comercial de 360 días?
+
+La base comercial de `360` días aumenta el interés un **`+1.389 %`** frente a `365` días: en `$25,000` a `180` días al `4.75 %`, genera **`$593.75`** en base 360 frente a `$585.62` en base 365 (`+$8.13`).
+
+### Cuánto dinero extra genera el interés compuesto frente al interés simple en 5 años?
+
+Con `$10,000` al `6.0 %` en `5` años, el interés simple suma `$13,000.00`, mientras la capitalización mensual alcanza **`$13,488.50`** (`+$488.50`) y la diaria **`$13,498.26`** (`+$498.26`).
+
+### Cómo reducen los impuestos el rendimiento neto del interés simple?
+
+Una tasa impositiva del `22 %` sobre `$3,000.00` retiene `$660.00`, dejando **`$2,340.00`** netos y reduciendo la rentabilidad efectiva del `6.00 %` al **`4.68 %`**.
+
+### Qué productos financieros reales aplican interés simple?
+
+Préstamos automotrices de interés simple diario, pagarés comerciales, letras del Tesoro (T-Bills), créditos puente y depósitos con pago periódico sin capitalización.
+
+### El interés simple conviene más al prestatario o al inversionista?
+
+Beneficia al prestatario al evitar intereses sobre intereses; el ahorrador de largo plazo prefiere interés compuesto, aunque en `180` días la diferencia sea de apenas `$5.91`.
+
+### Por qué disminuye la tasa compuesta equivalente (CAGR) del interés simple con el tiempo?
+
+Porque el interés anual en dólares es fijo (`$600/año`), reduciendo su peso porcentual conforme crece el saldo hasta **`5.387 %`** CAGR en `5` años.

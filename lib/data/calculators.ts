@@ -3375,56 +3375,55 @@ An annuity payout converts a retirement lump sum into structured periodic income
     },
     title: "Simple Interest Calculator",
     category: "Financial",
-    description: "Calculate the interest on a loan or investment without compounding. Fast, accurate, and easy to use.",
+    description: "Calculate simple interest (I = Prt) and solve algebraically for principal, rate, or time across 360/365/366 day-count conventions, after-tax yield, and simple vs. compound divergence.",
     meta: {
-      title: "Simple Interest Calculator | Calculate Principal & Interest",
-      description: "Free Simple Interest Calculator. Calculate interest earned or paid on a principal amount over time. Perfect for loans and basic investments.",
-      keywords: "simple interest calculator, calculate interest, loan interest, principal and interest, interest formula, investment growth",
-      lastUpdated: "2025-03-01"
+      title: "Simple Interest Calculator 2026: I = Prt & 360/365",
+      description: "Free 2026 simple interest calculator (I = Prt). Solve for interest, principal, rate, or time with 360/365 day-count rules, after-tax yield, compound gap & CSV.",
+      keywords: "simple interest calculator 2026, i = prt calculator, bankers rule 360 vs 365, simple vs compound interest, after tax simple interest, treasury bill simple interest",
+      lastUpdated: "2026-12-25"
     },
-    fields: [],
-    logicModule: "financial",
-    seoContent: `
-## What is Simple Interest?
-
-Simple interest is a quick and easy method of calculating the interest charge on a loan. Simple interest is determined by multiplying the daily interest rate by the principal by the number of days that elapse between payments.
-
-### The Basic Formula
-
-The formula for simple interest is:
-**I = P × r × t**
-
-Where:
-*   **I** is the Interest Amount.
-*   **P** is the Principal Amount (the initial sum of money).
-*   **r** is the Annual Interest Rate (decimal).
-*   **t** is the Time (expressed in years).
-
-### Simple Interest vs. Compound Interest
-
-Unlike compound interest, where interest is calculated on the principal plus any accumulated interest from previous periods, simple interest is only calculated on the initial principal. This makes it much easier to predict the total cost of a loan or the growth of a basic savings account.
-
-### How to Use the Simple Interest Calculator
-
-1.  **Enter the Principal:** The starting amount of your loan or investment.
-2.  **Set the Interest Rate:** Your expected annual percentage rate.
-3.  **Define the Time:** How long the money will be borrowed or invested (in years or months).
-4.  **View Results:** Instantly see your total interest earned and the final balance.
-
-### Frequently Asked Questions (FAQ)
-
-**1. When is simple interest commonly used?**
-It's often used for short-term loans, auto loans, and certain types of consumer credit where interest doesn't compound.
-
-**2. Can I calculate interest for months instead of years?**
-Yes, our calculator allows you to input time in months, which it internally converts to years (e.g., 6 months = 0.5 years) to ensure accuracy.
-
-**3. Is simple interest better for borrowers?**
-Generally, yes. Because interest doesn't build on top of interest, the total amount paid back is usually less than a compound interest loan with the same terms.
-
-**4. How does inflation affect simple interest?**
-Simple interest values are "nominal." Over long periods, the purchasing power of the final balance may be affected by inflation, though the mathematical total remains the same.
-    `
+    translations: {
+      es: {
+        title: "Calculadora de Interés Simple",
+        description: "Calcula interés simple (I = Prt) y despeja capital, tasa o tiempo con base comercial 360 vs. civil 365, rendimiento neto tras impuestos y comparativa frente a interés compuesto.",
+        meta: {
+          title: "Calculadora Interés Simple 2026: I = Prt y 360/365",
+          description: "Calculadora de interés simple 2026 (I = Prt): despeja interés, capital, tasa o tiempo con base comercial 360 vs. 365, rendimiento neto, tabla y archivo CSV.",
+          keywords: "calculadora interes simple 2026, formula interes simple prt, ano comercial 360 vs 365, interes simple vs compuesto, rendimiento neto impuestos",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculateur d'Intérêt Simple",
+        description: "Calculez les intérêts simples (I = Prt) et résolvez capital, taux ou durée en base 360/365 jours avec fiscalité PFU 30 %, écart intérêts composés et export CSV.",
+        meta: {
+          title: "Intérêt Simple 2026 : Calculateur I = Prt & 360/365",
+          description: "Calculateur d'intérêt simple 2026 (I = Prt) : résolvez capital, taux ou durée avec base 360/365 jours, fiscalité PFU 30 %, écart intérêts composés et CSV.",
+          keywords: "calculateur interet simple 2026, formule interet simple prt, annee commerciale 360 vs 365, interet simple vs compose, pfu 30 pourcent",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Einfacher Zinsrechner",
+        description: "Berechnen Sie einfache Zinsen (I = P·r·t) und lösen Sie nach Kapital, Zinssatz oder Laufzeit inkl. 30/360- vs. act/365-Methode, Abgeltungsteuer und Zinseszins-Vergleich.",
+        meta: {
+          title: "Einfacher Zinsrechner 2026: Formel, 30/360 & T-Bill",
+          description: "Einfacher Zinsrechner 2026 (I = P·r·t): Kapital, Zinssatz oder Laufzeit berechnen inkl. 30/360- vs. act/365-Methode, Abgeltungsteuer, Zinseszins-Vergleich.",
+          keywords: "einfacher zinsrechner 2026, zinsformel einfach prt, kaufmaennische zinsmethode 30 360, einfache zinsen vs zinseszins, abgeltungsteuer zinsen",
+          lastUpdated: "2026-12-25"
+        }
+      }
+    },
+    fields: [
+      { id: "principal", label: "Principal Amount", type: "currency", defaultValue: 10000, min: 0, step: 500 },
+      { id: "annualRatePct", label: "Annual Interest Rate (%)", type: "percent", defaultValue: 6.0, min: 0, max: 100, step: 0.25 },
+      { id: "timeValue", label: "Time Period", type: "number", defaultValue: 5, min: 0.01, step: 1 },
+      { id: "timeUnit", label: "Time Unit", type: "select", defaultValue: "years" },
+      { id: "dayCountBasis", label: "Day-Count Basis (365/360)", type: "number", defaultValue: 365, min: 360, max: 366, step: 1 },
+      { id: "taxRatePct", label: "Interest Tax Rate (%)", type: "percent", defaultValue: 22, min: 0, max: 60, step: 0.5 },
+      { id: "targetTotal", label: "Target Total Balance", type: "currency", defaultValue: 13000, min: 0, step: 500 },
+    ],
+    logicModule: "financial"
   },
   {
     slug: "debt-consolidation-calculator",

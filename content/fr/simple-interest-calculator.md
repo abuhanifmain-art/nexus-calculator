@@ -1,90 +1,90 @@
 ---
-title: "Calculateur d'Intérêt Simple : Planification Financière Rapide et Précise"
-metaTitle: "Calculateur d'Intérêt Simple : Formule, Exemples et Taux"
-description: "Calculez instantanément les intérêts simples et le solde final d'un prêt à court terme, d'un placement obligataire ou d'un compte à terme sans capitalisation."
-metaDescription: "Calculez vos intérêts simples en ligne selon le capital, le taux annuel et la durée. Maîtrisez la formule I = C × r × t et le prorata en mois ou jours."
-metaKeywords: "calculateur intérêt simple, formule intérêt simple, calcul intérêts sans capitalisation, prêt familial, intérêts courus, taux proportionnel, compte à terme, année commerciale"
+title: "Calculateur d'Intérêt Simple"
+slug: "simple-interest-calculator"
+category: "Financial"
+locale: "fr"
+metaTitle: "Intérêt Simple 2026 : Calculateur I = Prt & 360/365"
+metaDescription: "Calculateur d'intérêt simple 2026 (I = Prt) : résolvez capital, taux ou durée avec base 360/365 jours, fiscalité PFU 30 %, écart intérêts composés et CSV."
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Quelle est la différence fondamentale entre l'intérêt simple et l'intérêt composé ?"
-    answer: "L'intérêt simple est calculé exclusivement sur le capital initial durant toute la durée de l'opération, ce qui génère un montant d'intérêt strictement identique chaque année. À l'inverse, l'intérêt composé réintègre les intérêts acquis au capital à chaque échéance afin qu'ils produisent à leur tour des intérêts, créant une croissance exponentielle. L'intérêt simple avantage donc l'emprunteur sur une dette remboursée en une fois, tandis que l'intérêt composé favorise l'épargnant à long terme."
-  - question: "Comment calculer un intérêt simple lorsque la durée est exprimée en mois ou en jours ?"
-    answer: "Le taux d'intérêt étant presque toujours exprimé sur une base annuelle, il faut convertir la durée en fraction d'année. Pour une durée exprimée en mois, on divise le nombre de mois par 12. Pour une durée exprimée en jours, les contrats entre particuliers et l'épargne réglementée utilisent généralement l'année civile exacte de 365 jours (366 les années bissextiles), tandis que les banques et les marchés monétaires appliquent fréquemment l'année commerciale de 360 jours."
-  - question: "Quels produits financiers appliquent concrètement l'intérêt simple ?"
-    answer: "On retrouve l'intérêt simple dans les obligations à taux fixe dont les coupons annuels sont versés directement sur le compte espèces sans réinvestissement automatique, les comptes à terme (DAT) d'une durée inférieure ou égale à un an, les certificats de placement garanti à court terme au Canada, l'escompte commercial de factures, les billets de trésorerie d'entreprise ainsi que les prêts familiaux formalisés par reconnaissance de dette."
-  - question: "Un prêt familial à intérêt simple doit-il être déclaré à l'administration fiscale ?"
-    answer: "Oui. En France, tout prêt entre particuliers d'un montant supérieur à 5 000 € doit être déclaré au moyen du formulaire Cerfa n° 2062, même lorsqu'il est consenti sans intérêt. Dès lors que des intérêts sont stipulés, le prêteur doit les déclarer comme revenus de capitaux mobiliers : ils sont soumis au prélèvement forfaitaire unique de 30 % en France, au précompte mobilier de 30 % en Belgique ou intégrés au revenu imposable en Suisse et au Canada."
-  - question: "Pourquoi ce calculateur ne correspond-il pas au coût d'un crédit automobile amortissable ?"
-    answer: "Dans un crédit amortissable classique (prêt personnel, crédit automobile ou prêt immobilier), chaque mensualité rembourse une fraction du capital emprunté. Les intérêts du mois suivant sont alors calculés sur un capital restant dû plus faible. La formule d'intérêt simple classique suppose au contraire que la totalité du capital reste due jusqu'à l'échéance finale (prêt in fine), ce qui donne un montant d'intérêts nettement supérieur à celui d'un crédit amortissable au même taux."
+  - question: "Quelle est la formule exacte de l'intérêt simple et du capital final ?"
+    answer: "L'intérêt simple se calcule uniquement sur le capital initial selon I = P × r × t, avec un montant final A = P(1 + rt). Par exemple, 15 000 EUR placés à 4,50 % pendant 3 ans génèrent 2 025,00 EUR d'intérêts bruts (17 025,00 EUR au total), soit 1 417,50 EUR nets après PFU de 30 %."
+  - question: "Comment résoudre à l'envers le capital, le taux annuel ou la durée ?"
+    answer: "En inversant A = P(1 + rt), on obtient : Capital P = A / (1 + rt), Taux annuel r = (A - P) / (P × t) et Durée t = (A - P) / (P × r). Les quatre boutons du calculateur isolent immédiatement l'inconnue souhaitée."
+  - question: "Quelle différence sépare l'année civile (365 jours) de l'année commerciale (360 jours) ?"
+    answer: "L'année civile divise par 365 jours, tandis que l'année commerciale bancaire (règle 30/360 ou Exact/360) divise par 360 jours — majorant les intérêts de +1,389 %. Sur 20 000 EUR placés 270 jours à 4,25 %, la base 360 donne 637,50 EUR contre 628,77 EUR en base 365 (+8,73 EUR)."
+  - question: "Quel est l'écart entre intérêts simples et intérêts composés sur 3 à 5 ans ?"
+    answer: "Sur 15 000 EUR à 4,50 % pendant 3 ans, l'intérêt simple atteint 17 025,00 EUR contre 17 163,72 EUR en capitalisation mensuelle (+138,72 EUR). Sur 5 ans à 6,0 % pour 10 000 USD, l'écart grimpe à +488,50 USD (13 488,50 USD vs 13 000,00 USD)."
+  - question: "Quel impact a le PFU (Flat Tax de 30 %) sur un placement à intérêt simple en France ?"
+    answer: "Sur les placements fiscalisés en France (comptes à terme, billets de trésorerie, obligations), le Prélèvement Forfaitaire Unique de 30 % réduit un rendement brut de 4,50 % à exactement 3,15 % net — amputant 2 025,00 EUR d'intérêts bruts de 607,50 EUR d'impôt et prélèvements sociaux."
+  - question: "Quels produits financiers réels fonctionnent à intérêt simple ?"
+    answer: "Les billets de trésorerie, bons du Trésor (BTF / T-Bills), comptes à terme versant des coupons sans réinvestissement, crédits relais à court terme et certains prêts automobiles à calcul journalier utilisent l'intérêt simple."
+  - question: "L'intérêt simple est-il plus avantageux pour l'emprunteur ou l'épargnant ?"
+    answer: "Il avantage nettement l'emprunteur car les intérêts ne produisent pas d'intérêts sur eux-mêmes, tandis que l'épargnant long terme privilégie les intérêts composés. Sur moins de 6 mois, l'écart reste minime."
+  - question: "Pourquoi le taux annuel composé équivalent (TCAC) baisse-t-il avec la durée ?"
+    answer: "Parce que le montant annuel d'intérêt simple reste fixe (675 EUR/an sur 15 000 EUR à 4,5 %), il représente un pourcentage décroissant du capital accumulé — ramenant le TCAC équivalent à 4,311 % sur 3 ans."
 ---
 
-L'intérêt simple constitue la base des mathématiques financières appliquées aux opérations de court terme et aux contrats sans capitalisation. Contrairement aux placements de longue durée où les gains sont réinvestis, il suit une progression strictement linéaire : les intérêts de chaque période sont calculés exclusivement sur le **capital initial**, sans jamais produire eux-mêmes d'intérêts.
+L'**intérêt simple** rémunère ou facture exclusivement le capital de départ, sans jamais capitaliser les intérêts des périodes antérieures. Pour des calculs bancaires exacts en 2026, il est essentiel de maîtriser la **convention de jours (`Exact/365` vs année commerciale `360`)**, la **résolution algébrique à 4 inconnues** (`I/A`, `P`, `r`, `t`), l'**impact du PFU de `30 %`** et l'écart face à la capitalisation composée. Pour simuler le réinvestissement automatique des gains, utilisez notre [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes) ou la [Calculatrice d'Intérêts](/fr/calculatrices/calculatrice-interets).
 
-Qu'il s'agisse d'établir une reconnaissance de dette familiale, de vérifier le coupon d'une obligation d'État, d'estimer un compte à terme infra-annuel ou une avance de trésorerie en euros (`€`), francs suisses (`CHF`) ou dollars canadiens (`CAD`), cette méthode livre une lecture transparente du coût ou du rendement exact.
+## Formule de l'Intérêt Simple et Inversion Algébrique
 
-## Formule de l'intérêt simple et conversions de durée
+Avec un capital initial `P`, un taux annuel nominal `r` et une durée `t` en années (`jours / 365`, `jours / 360` ou `mois / 12`), les intérêts `I` et le solde final `A` s'écrivent :
 
-L'intérêt simple total ($I$) et le solde final ($V_f$) reposent sur trois variables : le capital initial, le taux nominal annuel et la durée en années.
+$$I = P \cdot r \cdot t, \quad A = P(1 + r t)$$
 
-$$I = C \times r \times t \qquad \text{et} \qquad V_f = C + I = C \times (1 + r \times t)$$
+Le solveur intégré isole au choix le capital (`P = A / (1 + rt)`), le taux (`r = (A - P) / (P × t)`) ou la durée (`t = (A - P) / (P × r)`). Pour intégrer les frais bancaires dans un taux global, consultez la [Calculatrice de Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet) et le [Calculateur TAEG](/fr/calculatrices/calculateur-taeg).
 
-* **$C$ (Capital initial)** : somme prêtée ou placée au départ (`€`, `CHF` ou `CAD`).
-* **$r$ (Taux annuel nominal)** : pourcentage annuel en décimal (4,50 % s'écrit 0,045).
-* **$t$ (Durée)** : période exprimée en années.
-* **$I$ (Intérêt total)** : rémunération cumulée sur l'ensemble de la durée.
-* **$V_f$ (Solde final)** : capital initial augmenté des intérêts simples acquis.
+## Repères Chiffrés 2026 : France PFU `30 %`, Base `30/360` et T-Bill US
 
-### Conversions en mois et en jours
+| Indicateur | France 3 Ans PFU (`15 000 €`) | Commercial 270j `30/360` (`20 000 €`) | Billet US 5 Ans (`$10,000`) | T-Bill US 180j (`$25,000`, `360`) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Base / Durée (`t` ans)** | `Exact/365` (`3,000` ans) | `30/360` (`0,750` an) | `Exact/365` (`5,000` ans) | `Bancaire 360` (`0,500` an) |
+| **Intérêts Bruts (`I`)** | **`2 025,00 €`** (`56,25 €/mois`) | **`637,50 €`** (`2,36 €/jour`) | **`$3,000.00`** (`$50.00/m`) | **`$593.75`** (`$3.30/jour`) |
+| **Montant Final Brut (`A`)** | **`17 025,00 €`** | **`20 637,50 €`** | **`$13,000.00`** | **`$25,593.75`** |
+| **Fiscalité / Impôt** | `30 %` PFU (`-607,50 €`) | `26,375 %` (`-168,14 €`) | `22 %` (`-$660.00`) | `24 %` (`-$142.50`) |
+| **Solde Net (Taux Net)** | **`16 417,50 €`** (`3,15 %`) | **`20 469,36 €`** (`3,13 %`) | **`$12,340.00`** (`4,68 %`) | **`$25,451.25`** (`3,61 %`) |
+| **Capitalisation Mensuelle** | `17 163,72 €` (`+138,72 €`) | `20 646,61 €` (`+9,11 €`) | `$13,488.50` (**`+$488.50`**) | `$25,599.66` (`+$5.91`) |
+| **Majoration Base `360` vs `365`** | `+28,13 €` (`+1,389 %`) | **`+8,73 €`** (`637,50 €` vs `628,77 €`) | `+$41.67` | **`+$8.13`** (`$593.75` vs `$585.62`) |
 
-Pour une durée infra-annuelle, le prorata dépend de la convention de calcul stipulée au contrat :
+Calculez votre temps de doublement en intérêts composés via le [Calculateur Règle des 72](/fr/calculatrices/calculateur-regle-des-72) et mesurez le rendement réel net d'inflation avec la [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation).
 
-* **Durée en mois ($m$)** : $t = \frac{m}{12}$, soit $I = \frac{C \times r \times m}{12}$.
-* **Base civile exacte (Exact/365)** : $t = \frac{j}{365}$, norme courante pour les prêts entre particuliers et les dépôts à terme réglementés.
-* **Base commerciale (Exact/360)** : $t = \frac{j}{360}$, pratiquée en France, en Belgique et en Suisse pour l'escompte commercial, les facilités de caisse et le marché monétaire.
+## Outils Connexes de Crédit et d'Épargne
 
-À partir de la relation de base, on retrouve immédiatement le taux annuel implicite ($r = \frac{I}{C \times t}$) ou la durée requise pour atteindre un gain cible ($t = \frac{I}{C \times r}$).
+Pour vos financements amortissables, accédez à la [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret), la [Calculatrice Prêt Auto](/fr/calculatrices/calculatrice-pret-auto), le [Calculateur Prêt Personnel](/fr/calculatrices/calculateur-pret-personnel), la [Calculatrice Prêt Étudiant](/fr/calculatrices/calculatrice-pret-etudiant), le [Calculateur Prêt Professionnel](/fr/calculatrices/calculateur-pret-professionnel), la [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement), la [Calculatrice de Paiement](/fr/calculatrices/calculatrice-de-paiement) et le [Calculateur de Remboursement de Dette](/fr/calculatrices/calculateur-remboursement-dette).
 
-## Exemple chiffré : prêt familial et trésorerie à court terme
+Pour comparer livrets, dépôts à terme et obligations, utilisez la [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne), la [Calculatrice Compte Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement), le [Calculateur Compte de Dépôt](/fr/calculatrices/calculateur-de-compte-de-depot), le [Calculateur d'Obligations](/fr/calculatrices/calculateur-d-obligations), le [Calculateur de Valeur Future](/fr/calculatrices/calculateur-valeur-future), le [Calculateur de Valeur Actuelle](/fr/calculatrices/calculateur-valeur-actuelle), le [Calculateur de CAGR](/fr/calculatrices/calculateur-de-cagr) et le [Calculateur de ROI](/fr/calculatrices/calculateur-de-roi).
 
-### Cas 1 : Prêt familial de 18 000 € sur 30 mois
+## Foire aux Questions
 
-Un particulier prête **18 000 €** à un proche pour financer des travaux, au taux annuel fixe de **4,50 %**, remboursable en une seule échéance au bout de **30 mois** sans capitalisation.
+### Quelle est la formule exacte de l'intérêt simple et du capital final ?
 
-1. **Durée en années** : $t = \frac{30}{12} = 2,5$ ans.
-2. **Taux décimal** : $r = 0,045$, soit un intérêt annuel constant de **810,00 €**.
-3. **Intérêt total sur 30 mois** :
-   $$I = 18\,000 \times 0,045 \times 2,5 = 2\,025,00\text{ €}$$
-4. **Solde final à rembourser** :
-   $$V_f = 18\,000 + 2\,025 = 20\,025,00\text{ €}$$
+`I = P × r × t` et `A = P(1 + rt)`. Sur `15 000 €` à `4,50 %` pendant `3` ans, les intérêts bruts atteignent **`2 025,00 €`** (`17 025,00 €` au total).
 
-L'assiette de calcul restant figée à **18 000 €**, chaque année produit exactement **810,00 €** d'intérêts.
+### Comment résoudre à l'envers le capital, le taux annuel ou la durée ?
 
-### Cas 2 : Écart entre base 360 et base 365 en trésorerie
+Utilisez `P = A / (1 + rt)`, `r = (A - P) / (P × t)` ou `t = (A - P) / (P × r)` directement via les 4 boutons de résolution du calculateur.
 
-Une entreprise place **50 000 €** d'excédent de trésorerie à **3,60 %** pendant **90 jours** :
+### Quelle différence sépare l'année civile (365 jours) de l'année commerciale (360 jours) ?
 
-* **Base commerciale (Exact/360)** : $I = 50\,000 \times 0,036 \times \frac{90}{360} = 450,00\text{ €}$.
-* **Base civile exacte (Exact/365)** : $I = 50\,000 \times 0,036 \times \frac{90}{365} \approx 443,84\text{ €}$.
+La base commerciale de `360` jours augmente les intérêts de **`+1,389 %`** : sur `20 000 €` à `4,25 %` pour `270` jours, elle donne **`637,50 €`** contre `628,77 €` en base 365 (`+8,73 €`).
 
-Cet écart de **6,16 €** (+1,39 %) rappelle l'intérêt de vérifier la convention de décompte inscrite dans chaque billet à ordre ou contrat bancaire.
+### Quel est l'écart entre intérêts simples et intérêts composés sur 3 à 5 ans ?
 
-## Tableau comparatif : intérêt simple contre intérêt composé
+Sur `15 000 €` à `4,50 %` (3 ans), la capitalisation mensuelle ajoute **`+138,72 €`** (`17 163,72 €` vs `17 025,00 €`). Sur 5 ans à `6 %` (`$10,000`), l'avantage atteint **`+$488.50`**.
 
-Observons l'évolution d'un capital de **25 000 €** rémunéré à **5,00 % par an** selon que les intérêts sont simples (non réinvestis) ou composés annuellement :
+### Quel impact a le PFU (Flat Tax de 30 %) sur un placement à intérêt simple en France ?
 
-| Horizon | Intérêts Simples | Solde Simple | Intérêts Composés | Solde Composé | Écart |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **1 an** | 1 250,00 € | 26 250,00 € | 1 250,00 € | 26 250,00 € | 0,00 € |
-| **3 ans** | 3 750,00 € | 28 750,00 € | 3 940,63 € | 28 940,63 € | +190,63 € |
-| **5 ans** | 6 250,00 € | 31 250,00 € | 6 907,04 € | 31 907,04 € | +657,04 € |
-| **10 ans** | 12 500,00 € | 37 500,00 € | 15 722,37 € | 40 722,37 € | +3 222,37 € |
-| **15 ans** | 18 750,00 € | 43 750,00 € | 26 973,20 € | 51 973,20 € | +8 223,20 € |
-| **20 ans** | 25 000,00 € | 50 000,00 € | 41 332,44 € | 66 332,44 € | +16 332,44 € |
+Le PFU de `30 %` prélève `607,50 €` sur `2 025,00 €` bruts, laissant **`1 417,50 €`** nets et un rendement effectif de **`3,15 %`**.
 
-À un an exactement, les deux régimes coïncident. Dès la cinquième année, l'écart grandit rapidement : sur vingt ans, l'intérêt simple double tout juste la mise (50 000 €), tandis que la capitalisation annuelle ajoute **16 332,44 €** de gains supplémentaires. En pratique, l'intérêt simple reste donc privilégié pour les obligations versant un coupon détaché, les dépôts à terme courts, les certificats de placement garanti non capitalisés au Canada et les accords privés transparents, où la simplicité contractuelle prime.
+### Quels produits financiers réels fonctionnent à intérêt simple ?
 
-## Pièges courants et précautions réglementaires
+Bons du Trésor (BTF/T-Bills), billets de trésorerie, comptes à terme sans capitalisation, crédits relais courts et prêts auto à calcul journalier simple.
 
-* **Ne pas confondre intérêt simple et crédit amortissable** : Sur un prêt personnel ou automobile remboursé par mensualités, le capital restant dû baisse chaque mois. Appliquer $I = C \times r \times t$ suppose qu'aucun capital n'est amorti avant le dernier jour, ce qui surestime fortement les intérêts réels.
-* **Respecter le taux d'usure et le formalisme légal** : Tout prêt entre particuliers doit rester sous le plafond légal (taux d'usure de la Banque de France en France, plafonds légaux au Canada et en Suisse). En France, un écrit est requis au-dessus de **1 500 €** et la déclaration fiscale Cerfa n° 2062 s'impose dès **5 000 €**.
-* **Distinguer taux brut et rendement net** : Les taux affichés sur les obligations ou comptes à terme sont bruts. Déduisez la fiscalité locale (prélèvement forfaitaire unique de 30 % en France, précompte mobilier de 30 % en Belgique, impôt sur le revenu en Suisse et au Canada) ainsi que l'inflation.
-* **Repérer les intérêts précomptés** : En escompte commercial, les intérêts sont parfois retenus dès le versement initial. L'emprunteur recevant un capital réduit pour un remboursement nominal intégral, le taux effectif réel excède toujours le taux affiché.
+### L'intérêt simple est-il plus avantageux pour l'emprunteur ou l'épargnant ?
+
+Il favorise l'emprunteur (absence d'anatocisme) ; l'épargnant long terme privilégie les intérêts composés, même si l'écart reste négligeable sur moins de 6 mois.
+
+### Pourquoi le taux annuel composé équivalent (TCAC) baisse-t-il avec la durée ?
+
+Le gain annuel restant fixe (`675 €/an`), son rendement relatif diminue chaque année : sur 3 ans à `4,50 %` simple, le TCAC équivalent recule à **`4,311 %`**.

@@ -1,101 +1,90 @@
 ---
-title: "Einfacher Zinsrechner: Schnelle & genaue Finanzplanung"
-metaTitle: "Einfacher Zinsrechner | Zinsen für Kredite & Anlagen"
-description: "Berechnen Sie sofort die einfachen Zinsen für jeden Kredit oder jede Investition. Lernen Sie die lineare Zinsformel kennen und planen Sie Ihre Finanzen präzise."
-metaDescription: "Berechnen Sie Zinserträge oder Kreditzinsen linear ohne Zinseszins. Präziser Rechner mit Zinsformel für Privatdarlehen, Festgeld und Anleihen."
-metaKeywords: "einfacher zinsrechner, lineare verzinsung berechnen, zinsformel ohne zinseszins, zinstage 30/360, privatdarlehen zinsen berechnen, verzugszinsen"
+title: "Einfacher Zinsrechner"
+slug: "simple-interest-calculator"
+category: "Financial"
+locale: "de"
+metaTitle: "Einfacher Zinsrechner 2026: Formel, 30/360 & T-Bill"
+metaDescription: "Einfacher Zinsrechner 2026 (I = P·r·t): Kapital, Zinssatz oder Laufzeit berechnen inkl. 30/360- vs. act/365-Methode, Abgeltungsteuer, Zinseszins-Vergleich."
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Was ist der genaue Unterschied zwischen einfachen Zinsen und Zinseszinsen?"
-    answer: "Bei der einfachen (linearen) Verzinsung werden die Zinsen über die gesamte Laufzeit hinweg ausschließlich auf das ursprünglich eingesetzte Anfangskapital berechnet. Ausgezahlte oder aufgelaufene Zinsen werden dem Kapital nicht zugeschlagen. Beim Zinseszins hingegen werden erwirtschaftete Zinsen am Ende jeder Zinsperiode dem Kapital gutgeschrieben und in den Folgeperioden mitverzinst, wodurch ein exponentielles statt lineares Wachstum entsteht."
-  - question: "Wann gilt in Deutschland das gesetzliche Zinseszinsverbot?"
-    answer: "Nach § 248 Abs. 1 des Bürgerlichen Gesetzbuches (BGB) ist eine im Voraus getroffene Vereinbarung, dass fällige Zinsen wieder Zinsen tragen sollen, grundsätzlich nichtig. Ausnahmen gelten für Sparkassen, Kreditinstitute und Inhaberschuldverschreibungen. Bei privaten Darlehensverträgen zwischen Privatpersonen oder bei gesetzlichen Verzugszinsen (§ 288 Abs. 1 BGB) muss daher zwingend mit einfachen, linearen Zinsen gerechnet werden."
-  - question: "Wie wirkt sich die deutsche kaufmännische Zinsmethode (30/360) auf die Berechnung aus?"
-    answer: "Nach der deutschen kaufmännischen Zinsmethode (30/360) wird jeder Kalendermonat unabhängig von seiner tatsächlichen Länge pauschal mit 30 Zinstagen und das gesamte Zinsjahr mit 360 Tagen angesetzt. Im Vergleich zur taggenauen Methode (act/365) weicht der Zinsbetrag bei unterjährigen Laufzeiten geringfügig ab, da beispielsweise auch der Februar oder ein 31-tägiger Monat exakt mit 30 Tagen in die Formel eingeht."
-  - question: "Kann ich mit dem einfachen Zinsrechner auch monatliche Ratenkredite berechnen?"
-    answer: "Ein einfacher Zinsrechner eignet sich ideal für endfällige Darlehen, bei denen das gesamte Kapital erst am Ende der Laufzeit zurückgezahlt wird. Bei klassischen Raten- oder Annuitätenkrediten sinkt die Restschuld jedoch mit jeder Monatsrate. Da sich die Zinsen bei Ratenkrediten stets auf die aktuelle Restschuld beziehen, würde die lineare Zinsformel auf den Ursprungsbetrag die tatsächliche Zinslast deutlich überschätzen."
-  - question: "Wie werden Zinserträge in Deutschland, Österreich und der Schweiz versteuert?"
-    answer: "In Deutschland unterliegen Zinserträge der Abgeltungsteuer von 25,00 % (zzgl. eventueller Kirchensteuer), sofern sie den Sparer-Pauschbetrag von 1.000,00 € (2.000,00 € bei Zusammenveranlagung) überschreiten. In Österreich fällt auf Bankzinsen eine Kapitalertragsteuer (KESt) von 27,50 % an (25,00 % auf klassische Sparbücher). In der Schweiz wird auf Bankzinsen häufig eine Verrechnungssteuer von 35,00 % einbehalten, die bei ordnungsgemäßer Deklaration in der Steuererklärung zurückgefordert werden kann."
+  - question: "Wie lautet die genaue Formel für einfache Zinsen und Endkapital?"
+    answer: "Einfache Zinsen werden ohne Zinseszins allein auf das Anfangskapital berechnet: I = P × r × t sowie Endkapital A = P(1 + rt). Bei 20.000 EUR zu 4,25 % über 270 Tage (30/360) ergeben sich genau 637,50 EUR Bruttozinsen (20.637,50 EUR Endbetrag)."
+  - question: "Wie stelle ich die Zinsformel nach Kapital, Zinssatz oder Laufzeit um?"
+    answer: "Durch Umstellen von A = P(1 + rt) gelten: Anfangskapital P = A / (1 + rt), Jahreszins r = (A - P) / (P × t) und Laufzeit t = (A - P) / (P × r). Unser Rechner löst alle vier Größen per Klick direkt auf."
+  - question: "Was unterscheidet die deutsche kaufmännische Zinsmethode (30/360) von act/365?"
+    answer: "Die kaufmännische 30/360-Methode rechnet mit 360 Zinstagen pro Jahr, während act/365 das exakte 365-Tage-Kalenderjahr verwendet. Dadurch liefert die 360-Tage-Basis stets +1,389 % höhere Zinsen: bei 20.000 EUR über 270 Tage zu 4,25 % genau 637,50 EUR statt 628,77 EUR (+8,73 EUR)."
+  - question: "Wie groß ist der Unterschied zwischen einfachen Zinsen und Zinseszins über 5 Jahre?"
+    answer: "Bei 10.000 USD zu 6,0 % über 5 Jahre wachsen einfache Zinsen linear auf 13.000,00 USD (äquivalente CAGR 5,387 %), während monatlicher Zinseszins 13.488,50 USD (+488,50 USD) und täglicher Zinseszins 13.498,26 USD (+498,26 USD) erreicht."
+  - question: "Wie wirkt sich die deutsche Abgeltungsteuer (26,375 %) auf Zinserträge aus?"
+    answer: "Oberhalb des Sparer-Pauschbetrags mindern 25 % Abgeltungsteuer plus 5,5 % Solidaritätszuschlag (gesamt 26,375 % ohne Kirchensteuer) die Bruttozinsen von 637,50 EUR um 168,14 EUR auf 469,36 EUR netto — der effektive Nachsteuerzins sinkt von 4,25 % auf 3,129 %."
+  - question: "Wo werden einfache Zinsen im Finanzalltag eingesetzt?"
+    answer: "Bei unterjährigem Festgeld und Tagesgeld vor Zinsgutschrift, Kontokorrent- und Überbrückungskrediten, kaufmännischen Wechseln, US-Treasury-Bills (360-Tage-Basis) sowie Kuponanleihen mit regelmäßiger Ausschüttung."
+  - question: "Sind einfache Zinsen besser für Kreditnehmer oder Anleger?"
+    answer: "Für Kreditnehmer sind einfache Zinsen klar vorteilhaft, weil kein Zinseszins anfällt; langfristige Anleger profitieren dagegen massiv vom Zinseszins. Bei kurzen Laufzeiten unter 9 Monaten beträgt der Abstand jedoch nur wenige Euro."
+  - question: "Warum sinkt die äquivalente Jahresrendite (CAGR) bei einfachen Zinsen über längere Laufzeiten?"
+    answer: "Weil die jährliche Zinszahlung in Euro konstant bleibt, sinkt ihr prozentualer Anteil am wachsenden Gesamtguthaben. Nach 5 Jahren zu 6,0 % einfachem Zins entspricht das Endkapital einer jährlichen CAGR von nur 5,387 %."
 ---
 
-## Lineare Verzinsung in der Finanzpraxis: Funktionsweise und Anwendungsbereiche
+Bei **einfachen Zinsen** verzinst sich ausschließlich das ursprüngliche Anfangskapital — ohne Zinseszinseffekt. In der Bankpraxis entscheiden jedoch drei Details über den exakten Euro-Betrag: die **Zinsberechnungsmethode (`act/365` vs. deutsche kaufmännische `30/360`-Methode)**, die **algebraische Auflösung nach Kapital, Zins oder Laufzeit** sowie die **Abgeltungsteuer (`26,375 %`)**. Für langfristigen Vermögensaufbau mit Wiederanlage wechseln Sie zu unserem [Zinseszinsrechner](/de/rechner/zinseszinsrechner) oder dem [Zinsrechner](/de/rechner/zinsrechner).
 
-Die einfache Verzinsung – in der Finanzmathematik als **lineare Verzinsung** bezeichnet – bildet das Fundament jeder transparenten Kapital- und Darlehensrechnung. Im Gegensatz zur exponentiellen Zinseszinsrechnung bleibt die Bemessungsgrundlage bei einfachen Zinsen über die gesamte Laufzeit unverändert: Zinsen werden ausschließlich auf das ursprüngliche Nennkapital berechnet. Aufgelaufene Zinserträge werden weder dem Kapitalstock zugeschlagen noch in späteren Perioden mitverzinst.
+## Einfache Zinsformel & 4-Variablen-Auflösung
 
-Im deutschsprachigen Wirtschafts- und Rechtsraum (Deutschland, Österreich und der Schweiz) ist die lineare Zinsrechnung bei zahlreichen Rechtsgeschäften gesetzlich vorgeschrieben oder marktüblich:
+Für Anfangskapital `P`, Jahreszinssatz `r` und Laufzeit `t` in Jahren (`Tage / 365`, `Tage / 360` oder `Monate / 12`) gelten für Zinsen `I` und Endkapital `A`:
 
-* **Privatdarlehen und Gesellschafterdarlehen:** Aufgrund des im deutschen Zivilrecht verankerten Zinseszinsverbots (§ 248 Abs. 1 BGB) dürfen Privatpersonen untereinander im Voraus keine Zinseszinsen vereinbaren. Endfällige Darlehen im Familien- oder Freundeskreis werden daher standardmäßig linear abgerechnet.
-* **Gesetzliche Verzugszinsen:** Gerät ein Schuldner mit einer Rechnung in Zahlungsverzug, werden Verzugszinsen taggenau und streng linear auf die offene Hauptforderung berechnet (§ 288 Abs. 1 BGB im deutschen Recht sowie analoge Regelungen im österreichischen ABGB und schweizerischen Obligationenrecht OR).
-* **Kuponanleihen und Festgeld mit jährlicher Ausschüttung:** Bei festverzinslichen Wertpapieren (Staats- oder Unternehmensanleihen) sowie Festgeldkonten, deren Zinserträge jährlich auf ein separates Referenzkonto ausgezahlt werden, wächst der Gesamtertrag linear um den konstanten Jahreskupon.
-* **Unterjährige Geldanlagen:** Bei Anlagezeiträumen von wenigen Wochen oder Monaten ohne unterjährigen Zinsabschluss erfolgt die Abrechnung exakt nach der einfachen Zinsformel.
+$$I = P \cdot r \cdot t, \quad A = P(1 + r t)$$
 
-## Die mathematischen Formeln der einfachen Zinsrechnung
+Über die vier Lösungsmodi berechnet der Rechner ebenso rückwärts `P = A / (1 + rt)`, `r = (A - P) / (P × t)` und `t = (A - P) / (P × r)`. Für effektive Jahreszinsen inkl. Nebenkosten nutzen Sie den [Zinssatzrechner](/de/rechner/zinssatzrechner) und den [Effektivzins-Rechner](/de/rechner/effektivzins-rechner).
 
-Die Berechnung einfacher Zinsen folgt einem streng proportionalen Zusammenhang zwischen Anfangskapital, Zinssatz und Laufzeit. Verdoppelt sich die Anlagedauer oder der Zinssatz, verdoppelt sich auch der absolute Zinsertrag.
+## Rechenbeispiele 2026: Deutsche `30/360`-Methode, `act/365` & T-Bills
 
-### 1. Jahresformel für volle und gebrochene Jahre
+| Kennzahl | DE 270T `30/360` (`20.000 €`) | EU 3 Jahre (`15.000 €`, `4,5 %`) | US 5-J. Darlehen (`$10,000`) | US 180T T-Bill (`$25,000`, `360`) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Zinsmethode / Laufzeit (`t`)** | `30/360` (`0,750` J.) | `act/365` (`3,000` J.) | `act/365` (`5,000` J.) | `Bank 360` (`0,500` J.) |
+| **Bruttozinsen (`I`)** | **`637,50 €`** (`2,36 €/Tag`) | **`2.025,00 €`** (`56,25 €/M.`) | **`$3,000.00`** (`$50.00/M.`) | **`$593.75`** (`$3.30/Tag`) |
+| **Brutto-Endkapital (`A`)** | **`20.637,50 €`** | **`17.025,00 €`** | **`$13,000.00`** | **`$25,593.75`** |
+| **Steuerabzug** | `26,375 %` (`-168,14 €`) | `30 %` (`-607,50 €`) | `22 %` (`-$660.00`) | `24 %` (`-$142.50`) |
+| **Netto-Endkapital (Nettozins)** | **`20.469,36 €`** (`3,13 %`) | **`16.417,50 €`** (`3,15 %`) | **`$12,340.00`** (`4,68 %`) | **`$25,451.25`** (`3,61 %`) |
+| **Monatlicher Zinseszins** | `20.646,61 €` (`+9,11 €`) | `17.163,72 €` (`+138,72 €`) | `$13,488.50` (**`+$488.50`**) | `$25,599.66` (`+$5.91`) |
+| **Plus `360` vs. `365` (`+1,389 %`)** | **`+8,73 €`** (`637,50 €` vs `628,77 €`) | `+28,13 €` | `+$41.67` | **`+$8.13`** (`$593.75` vs `$585.62`) |
 
-Für Laufzeiten in Jahren gelten die Grundgleichungen für den gesamten Zinsbetrag $Z$ und das Endkapital $K_t$:
+Prüfen Sie Verdopplungszeiten im [72er-Regel-Rechner](/de/rechner/72er-regel-rechner) und Kaufkraftverluste im [Inflationsrechner](/de/rechner/inflationsrechner).
 
-$$Z = K_0 \cdot \frac{p}{100} \cdot t$$
+## Kredite, Festgeld & Rentabilität im Überblick
 
-$$K_t = K_0 + Z = K_0 \cdot \left(1 + \frac{p}{100} \cdot t\right)$$
+Für Tilgungskredite mit laufender Zinsberechnung stehen der [Kreditrechner](/de/rechner/kreditrechner), der [Autokreditrechner](/de/rechner/autokreditrechner), der [Privatkredit-Rechner](/de/rechner/privatkredit-rechner), der [Studienkredit-Rechner](/de/rechner/studienkredit-rechner), der [Firmenkredit-Rechner](/de/rechner/firmenkredit-rechner), der [Tilgungsrechner](/de/rechner/tilgungsrechner), der [Zahlungsrechner](/de/rechner/zahlungsrechner) und der [Schulden-Tilgungs-Rechner](/de/rechner/schulden-tilgungs-rechner) bereit.
 
-Dabei stehen die Variablen für folgende Größen:
-* $Z$: Gesamter Zinsertrag bzw. Zinsaufwand über die Laufzeit in Euro ($\text{€}$) oder Schweizer Franken ($\text{CHF}$)
-* $K_0$: Ursprüngliches Anfangskapital (Nennbetrag oder Darlehenssumme) in $\text{€}$
-* $K_t$: Endkapital am Ende der Laufzeit inklusive der aufgelaufenen Zinsen in $\text{€}$
-* $p$: Nominaler Jahreszinssatz in Prozent pro Jahr ($\text{\% p. a.}$)
-* $t$: Laufzeit in Jahren (z. B. $t = 2{,}5$ für zwei Jahre und sechs Monate)
+Auf der Anlageseite vergleichen Sie Erträge im [Spar-Rechner](/de/rechner/spar-rechner), [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner), [Festgeldrechner](/de/rechner/festgeldrechner), [Anleihenrechner](/de/rechner/anleihenrechner), [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner), [Barwertrechner](/de/rechner/barwertrechner), [CAGR-Rechner](/de/rechner/cagr-rechner) und [ROI-Rechner](/de/rechner/roi-rechner).
 
-### 2. Kaufmännische Tageszinsformel für unterjährige Laufzeiten
+## Häufig gestellte Fragen
 
-Wird Kapital nur für eine bestimmte Anzahl von Monaten oder Tagen überlassen, wird die Laufzeit $t$ als Bruch aus den Zinstagen $d$ und der Jahresbasis $B$ dargestellt:
+### Wie lautet die genaue Formel für einfache Zinsen und Endkapital?
 
-$$Z = \frac{K_0 \cdot p \cdot d}{100 \cdot B}$$
+Es gelten `I = P × r × t` und `A = P(1 + rt)`. Bei `20.000 €` zu `4,25 %` über `270` Tage (`30/360`) entstehen **`637,50 €`** Bruttozinsen (`20.637,50 €` Endkapital).
 
-Bei einer Berechnung auf Monatsbasis ($m$ Monate) gilt analog $t = \frac{m}{12}$.
+### Wie stelle ich die Zinsformel nach Kapital, Zinssatz oder Laufzeit um?
 
-## Zinsmethoden (Zinsusancen) im DACH-Raum
+`P = A / (1 + rt)`, `r = (A - P) / (P × t)` und `t = (A - P) / (P × r)` — alle vier Modi lassen sich im Rechner direkt auswählen.
 
-In der Banken- und Rechtspraxis existieren drei wesentliche Konventionen dafür, wie Kalendertage gezählt und wie viele Tage für ein Basisjahr angesetzt werden:
+### Was unterscheidet die deutsche kaufmännische Zinsmethode (30/360) von act/365?
 
-1. **Deutsche kaufmännische Zinsmethode (30/360):** Jeder Monat wird pauschal mit 30 Zinstagen und das Jahr mit $B = 360$ Tagen gerechnet. Ein Quartal umfasst somit immer exakt 90 Zinstage. Diese Methode ist im klassischen Privatkundengeschäft im DACH-Raum weit verbreitet.
-2. **Taggenaue Methode (act/365 bzw. act/act):** Im Zähler werden die exakten Kalendertage ($d$) zwischen Auszahlung und Rückzahlung gezählt, während im Nenner das Kalenderjahr mit $B = 365$ Tagen (bzw. 366 Tagen im Schaltjahr) steht. Sie ist Standard bei gesetzlichen Verzugszinsen und Bundesanleihen.
-3. **Eurozinsmethode (act/360):** Hier werden im Zähler die tatsächlichen Kalendertage (365 Tage im Jahr) gezählt, jedoch durch ein Bankjahr von $B = 360$ Tagen geteilt. Für ein volles Jahr ergibt sich dadurch der Faktor $\frac{365}{360} \approx 1{,}01389$, was die Zinslast bei Geldmarkt- und Unternehmenskrediten um rund $1{,}39\text{ \%}$ erhöht.
+Die `360`-Tage-Basis liefert exakt **`+1,389 %`** höhere Zinsen als `act/365`: auf `20.000 €` über `270` Tage zu `4,25 %` ergibt `30/360` **`637,50 €`** statt `628,77 €` (`+8,73 €`).
 
-## Vergleichstabelle: Lineare Verzinsung vs. Zinseszins im Zeitverlauf
+### Wie groß ist der Unterschied zwischen einfachen Zinsen und Zinseszins über 5 Jahre?
 
-Die folgende Übersicht zeigt anhand eines Startkapitals von **$10.000{,}00\text{ €}$** bei einem festen Zinssatz von **$4{,}50\text{ \% p. a.}$**, wie sich die lineare Verzinsung im Vergleich zur jährlichen Wiederanlage (Zinseszins) entwickelt:
+Bei `$10,000` zu `6,0 %` über `5` Jahre erreicht monatlicher Zinseszins **`$13,488.50`** (`+$488.50` Vorsprung gegenüber `$13,000.00` einfach) und täglicher Zinseszins **`$13,498.26`**.
 
-| Laufzeit ($t$) | Anfangskapital ($K_0$) | Lineare Gesamtzinsen ($Z$) | Endkapital linear ($K_t$) | Endkapital mit Zinseszins | Zinseszins-Vorteil |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **1 Jahr** | $10.000{,}00\text{ €}$ | $450{,}00\text{ €}$ | $10.450{,}00\text{ €}$ | $10.450{,}00\text{ €}$ | $0{,}00\text{ €}$ |
-| **3 Jahre** | $10.000{,}00\text{ €}$ | $1.350{,}00\text{ €}$ | $11.350{,}00\text{ €}$ | $11.411{,}66\text{ €}$ | $+61{,}66\text{ €}$ |
-| **5 Jahre** | $10.000{,}00\text{ €}$ | $2.250{,}00\text{ €}$ | $12.250{,}00\text{ €}$ | $12.461{,}82\text{ €}$ | $+211{,}82\text{ €}$ |
-| **10 Jahre** | $10.000{,}00\text{ €}$ | $4.500{,}00\text{ €}$ | $14.500{,}00\text{ €}$ | $15.529{,}69\text{ €}$ | $+1.029{,}69\text{ €}$ |
-| **15 Jahre** | $10.000{,}00\text{ €}$ | $6.750{,}00\text{ €}$ | $16.750{,}00\text{ €}$ | $19.352{,}82\text{ €}$ | $+2.602{,}82\text{ €}$ |
+### Wie wirkt sich die deutsche Abgeltungsteuer (26,375 %) auf Zinserträge aus?
 
-## Praxisnahe Rechenbeispiele Schritt für Schritt
+Bei `26,375 %` Steuerabzug sinken `637,50 €` Bruttozinsen um `168,14 €` auf **`469,36 €`** netto — der effektive Nachsteuerzins fällt von `4,25 %` auf **`3,129 %`**.
 
-### Beispiel 1: Endfälliges Privatdarlehen über 42 Monate
-Sie gewähren einem Familienmitglied ein zweckgebundenes Privatdarlehen über **$15.000{,}00\text{ €}$** zu einem Festzinssatz von **$3{,}80\text{ \% p. a.}$** mit endfälliger Rückzahlung nach **42 Monaten** ($3{,}5\text{ Jahren}$).
+### Wo werden einfache Zinsen im Finanzalltag eingesetzt?
 
-1. **Umrechnung der Laufzeit in Jahre:** $t = \frac{42}{12} = 3{,}5\text{ Jahre}$
-2. **Berechnung der linearen Gesamtzinsen:**
-   $$Z = 15.000{,}00\text{ €} \cdot 0{,}038 \cdot 3{,}5 = 1.995{,}00\text{ €}$$
-3. **Ermittlung des Rückzahlungsbetrags am Laufzeitende:**
-   $$K_t = 15.000{,}00\text{ €} + 1.995{,}00\text{ €} = 16.995{,}00\text{ €}$$
+Unterjähriges Festgeld, Kontokorrent- und Überbrückungskredite, Wechsel, US-Treasury-Bills (`360`-Basis) und ausschüttende Kuponanleihen.
 
-### Beispiel 2: Unterjährige Verzugszinsberechnung (act/365)
-Ein Kunde begleicht eine fällige Rechnung über **$8.400{,}00\text{ €}$** erst mit einer Verspätung von **73 Kalendertagen**. Der Verzugszinssatz beträgt **$9{,}27\text{ \% p. a.}$** nach der taggenauen Methode ($\text{act/365}$).
+### Sind einfache Zinsen besser für Kreditnehmer oder Anleger?
 
-1. **Zeitfaktor bestimmen:** $\frac{73\text{ Tage}}{365\text{ Tage}} = 0{,}20\text{ Jahre}$
-2. **Verzugszinsen und Gesamtforderung berechnen:**
-   $$Z = 8.400{,}00\text{ €} \cdot 0{,}0927 \cdot 0{,}20 = 155{,}74\text{ €}$$
-   $$\text{Gesamtforderung} = 8.400{,}00\text{ €} + 155{,}74\text{ €} = 8.555{,}74\text{ €}$$
+Kreditnehmer sparen durch fehlenden Zinseszins, während langfristige Anleger Zinseszins bevorzugen; unter 9 Monaten ist der Unterschied gering (`9,11 €` bei `20.000 €` über `270` Tage).
 
-## Typische Fehlerquellen in der Praxis
+### Warum sinkt die äquivalente Jahresrendite (CAGR) bei einfachen Zinsen über längere Laufzeiten?
 
-* **Verwechslung von endfälligen Krediten und Tilgungsdarlehen:** Bei monatlichen Ratenkrediten sinkt die Restschuld mit jeder Zahlung. Wenden Sie die einfache Zinsformel auf das ursprüngliche Gesamtkapital eines Ratenkredits an, überschätzen Sie die Zinslast um fast das Doppelte.
-* **Einheit von Zinssatz und Laufzeit angleichen:** Bankzinssätze gelten fast immer als Jahreszins ($\text{p. a.}$). Geben Sie 18 Monate Laufzeit niemals als $t = 18$ ein, sondern rechnen Sie diese stets in $t = 1{,}5\text{ Jahre}$ um.
-* **Zählung der Zinstage:** Im Bankwesen wird entweder der Anlagetag oder der Rückzahlungstag verzinst, niemals beide gleichzeitig. Vom 1. März bis zum 15. März fallen somit exakt $14\text{ Zinstage}$ an.
+Konstante Jahreszinsen wachsen relativ zum Gesamtguthaben immer langsamer, sodass die äquivalente CAGR über `5` Jahre bei `6,0 %` auf **`5,387 %`** sinkt.
