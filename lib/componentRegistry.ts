@@ -33,6 +33,7 @@ const HighRpmCalculator = dynamic(() =>
 const registry: Record<string, ComponentType<CalcComponentProps>> = {
   // ─── Financial ─────────────────────────────────
   'mortgage-calculator': dynamic(() => import('@/app/components/MortgageCalculatorView').then(m => ({ default: m.MortgageCalculatorView as ComponentType<CalcComponentProps> }))),
+  'canadian-mortgage-calculator': dynamic(() => import('@/app/components/CanadianMortgageCalculatorView').then(m => ({ default: m.CanadianMortgageCalculatorView as ComponentType<CalcComponentProps> }))),
   'loan-calculator': dynamic(() => import('@/app/components/LoanCalculatorView').then(m => ({ default: m.LoanCalculatorView as ComponentType<CalcComponentProps> }))),
   '15-year-mortgage-calculator': dynamic(() => import('@/app/components/FifteenYearMortgageCalculatorView').then(m => ({ default: m.FifteenYearMortgageCalculatorView as ComponentType<CalcComponentProps> }))),
   '30-year-mortgage-calculator': dynamic(() => import('@/app/components/ThirtyYearMortgageCalculatorView').then(m => ({ default: m.ThirtyYearMortgageCalculatorView as ComponentType<CalcComponentProps> }))),

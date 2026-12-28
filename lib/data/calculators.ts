@@ -2361,90 +2361,103 @@ To engineer a flawless cross-border data transfer:
     },
     title: "Canadian Mortgage Calculator",
     category: "Financial",
-    description: "Calculate your Canadian mortgage with mandated semi-annual compounding rules.",
+    description: "Calculate Canadian mortgage payments with Bank Act semi-annual compounding, CMHC default insurance & PST, OSFI B-20 stress test, provincial land transfer tax, accelerated biweekly savings, and 5-year renewal balance.",
     meta: {
-      title: "Canadian Mortgage Calculator | Semi-Annual Compounding",
-      description: "Free Canadian mortgage calculator that correctly applies Canada's legal semi-annual compounding requirements to estimate your exact monthly payments.",
-      keywords: "canadian mortgage calculator, semi-annual compounding, canada home loan",
-      lastUpdated: "2025-01-01"
+      title: "Canada Mortgage Calculator 2026: CMHC & B-20 Test",
+      description: "Free 2026 Canadian mortgage calculator with semi-annual compounding, CMHC insurance & PST, OSFI B-20 stress test, provincial LTT, and accelerated biweekly savings.",
+      keywords: "canadian mortgage calculator 2026, semi-annual compounding mortgage canada, cmhc insurance calculator, osfi b-20 stress test, accelerated biweekly mortgage canada, ontario quebec bc alberta land transfer tax",
+      lastUpdated: "2026-12-25"
+    },
+    translations: {
+      es: {
+        title: "Calculadora de Hipotecas de Canadá",
+        description: "Calcula pagos hipotecarios en Canadá con capitalización semestral legal, seguro CMHC e impuestos provinciales, prueba de estrés OSFI B-20, impuesto de transferencia y pagos quincenales acelerados.",
+        meta: {
+          title: "Hipoteca Canadá 2026: Semestral, CMHC y Stress Test",
+          description: "Calculadora hipotecaria de Canadá 2026 con capitalización semestral, seguro CMHC e impuestos provinciales, prueba de estrés OSFI B-20 y pagos quincenales.",
+          keywords: "calculadora hipoteca canada 2026, capitalizacion semestral canada, seguro cmhc hipoteca, prueba de estres osfi b-20, pagos quincenales acelerados canada",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculatrice Hypothécaire Canadienne",
+        description: "Calculez votre prêt hypothécaire au Canada avec capitalisation semestrielle, assurance prêt SCHL et TVQ/PST, test de résistance BSIF B-20, taxe de bienvenue, paiements accélérés et solde au renouvellement.",
+        meta: {
+          title: "Hypothèque Canada 2026 : SCHL, Stress Test & Taux",
+          description: "Calculatrice hypothécaire Canada 2026 avec capitalisation semestrielle, prime SCHL et TVQ, test de résistance BSIF B-20, taxe de bienvenue et paiements accélérés.",
+          keywords: "calculatrice hypothecaire canada 2026, calcul hypotheque quebec schl, capitalisation semestrielle hypotheque, test de resistance bsif b-20, taxe de bienvenue, paiement bimensuel accelere",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Kanadischer Hypothekenrechner",
+        description: "Berechnen Sie kanadische Hypotheken mit gesetzlicher halbjährlicher Verzinsung, CMHC-Versicherung & PST, OSFI-B-20-Stresstest, Grunderwerbsteuer, beschleunigter Tilgung und Restschuld bei Verlängerung.",
+        meta: {
+          title: "Hypothekenrechner Kanada 2026: CMHC & Stresstest",
+          description: "Kanadischer Hypothekenrechner 2026 mit halbjährlicher Verzinsung, CMHC-Versicherung, OSFI-B-20-Stresstest, Grunderwerbsteuer und beschleunigten Tilgungsplänen.",
+          keywords: "kanadischer hypothekenrechner 2026, halbjaehrliche verzinsung kanada, cmhc hypothekenversicherung, osfi b-20 stresstest, grunderwerbsteuer ontario bc quebec alberta",
+          lastUpdated: "2026-12-25"
+        }
+      }
     },
     fields: [
       {
         id: "homePrice",
         label: "Home Price (CAD)",
         type: "currency",
-        defaultValue: 600000,
+        defaultValue: 750000,
+        min: 0,
+        step: 5000,
+      },
+      {
+        id: "downPayment",
+        label: "Down Payment (CAD)",
+        type: "currency",
+        defaultValue: 75000,
         min: 0,
         step: 1000,
       },
       {
-        id: "downPayment",
-        label: "Down Payment",
-        type: "currency",
-        defaultValue: 120000,
-        min: 0,
-        step: 100,
-      },
-      {
         id: "loanTerm",
-        label: "Amortization Period",
+        label: "Amortization Period (Years)",
         type: "number",
         defaultValue: 25,
-        min: 1,
-        max: 50,
+        min: 5,
+        max: 30,
         step: 1,
       },
       {
         id: "interestRate",
-        label: "Interest Rate (%)",
+        label: "Contract Interest Rate (%)",
         type: "percent",
-        defaultValue: 5.25,
+        defaultValue: 4.49,
         min: 0,
-        max: 30,
-        step: 0.1,
+        max: 25,
+        step: 0.05,
       },
       {
         id: "propertyTax",
-        label: "Annual Property Tax",
+        label: "Annual Property Tax (CAD)",
         type: "currency",
-        defaultValue: 6000,
+        defaultValue: 6375,
       },
       {
         id: "homeInsurance",
-        label: "Annual Home Insurance",
+        label: "Monthly Heating & Condo Fees (CAD)",
         type: "currency",
-        defaultValue: 1500,
+        defaultValue: 250,
       },
       {
         id: "hoaFees",
-        label: "Monthly Condo/Strata Fees",
-        type: "currency",
-        defaultValue: 0,
+        label: "Mortgage Term (Years)",
+        type: "number",
+        defaultValue: 5,
+        min: 1,
+        max: 10,
+        step: 1,
       },
     ],
     logicModule: "financial",
-    seoContent: `
-## Canadian Mortgage Rules Are Different
-
-If you live in Canada, you cannot use a standard US mortgage calculator. By Canadian law (under the Interest Act), fixed-rate mortgages **must be compounded semi-annually**, not monthly. This small mathematical difference changes the effective interest rate you actually pay.
-
-### The Math Behind Semi-Annual Compounding
-
-In the US, an annual rate of 5% is simply divided by 12 (0.416% per month). In Canada, that 5% rate is compounded twice a year. The formula to figure out the effective monthly rate becomes:
-
-\`\`\`
-Effective Monthly Rate = ((1 + (Annual Rate / 2)) ^ (2 / 12)) - 1
-\`\`\`
-
-If you were to plug a 5% rate into both calculators, the Canadian mortgage will actually spit out a slightly **lower** monthly payment because the compounding happens less frequently against the principal!
-
-### Minimum Down Payments in Canada
-*   **Under $500,000:** Minimum 5% down payment.
-*   **$500,000 to $999,999:** 5% on the first $500k, and 10% on the remainder.
-*   **$1,000,000 or more:** Minimum 20% down payment is required.
-
-Use this specialized calculator to ensure your financial modeling matches the real-world legalities of Canadian bank loans.
-    `,
   },
   {
     slug: "student-loan-calculator",

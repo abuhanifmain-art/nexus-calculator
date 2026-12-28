@@ -1,82 +1,118 @@
 ---
-title: "Calculadora de Hipotecas Canadiense"
-metaTitle: "Calculadora de Hipotecas Canadiense | Capitalización Real"
-description: "Calcula tu hipoteca en Canadá aplicando la capitalización semestral obligatoria por ley, el seguro hipotecario CMHC, pagos acelerados y el cuadro de amortización."
-metaDescription: "Calcula tu hipoteca en Canadá con capitalización semestral legal, TAE real, seguro CMHC, pagos quincenales acelerados y cuadro de amortización."
-metaKeywords: "calculadora de hipotecas canadiense, hipoteca en canadá, capitalización semestral, cuota hipotecaria canadá, seguro hipotecario cmhc, cuadro de amortización, pagos quincenales acelerados"
+title: "Calculadora de Hipotecas de Canadá"
+slug: "canadian-mortgage-calculator"
+category: "Financial"
+locale: "es"
+metaTitle: "Hipoteca Canadá 2026: Semestral, CMHC y Stress Test"
+metaDescription: "Calculadora hipotecaria de Canadá 2026 con capitalización semestral, seguro CMHC e impuestos provinciales, prueba de estrés OSFI B-20 y pagos quincenales."
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "¿Por qué las hipotecas a tipo fijo en Canadá se capitalizan semestralmente y cómo afecta a la cuota?"
-    answer: "La Ley de Intereses federal de Canadá establece que las hipotecas residenciales a tipo fijo no pueden capitalizarse más de dos veces al año. Como el interés compuesto actúa con menor frecuencia que la capitalización mensual utilizada en Estados Unidos, la tasa efectiva anual (TAE) y la cuota mensual resultan ligeramente más bajas para el mismo tipo nominal."
-  - question: "¿Qué diferencia existe en Canadá entre el plazo contractual del préstamo y el período de amortización?"
-    answer: "El período de amortización es el tiempo total necesario para liquidar completamente la deuda, habitualmente 25 años (o hasta 30 años con una entrada del 20 % o superior). El plazo contractual es la vigencia del contrato actual con el banco —por lo general de 3 o 5 años—, al final del cual debes renovar el saldo restante al tipo de interés vigente en el mercado."
-  - question: "¿Cuál es la entrada mínima exigida para comprar vivienda en Canadá y cuándo se paga seguro hipotecario?"
-    answer: "La entrada mínima es del 5 % sobre los primeros 500.000 CAD del precio de compra y del 10 % sobre el tramo adicional dentro del límite asegurable; para viviendas que superan ese límite se exige un 20 % mínimo. Si aportas menos del 20 % de entrada, la ley exige contratar un seguro de impago hipotecario (CMHC) cuya prima se suma normalmente al capital financiado."
-  - question: "¿Cómo reducen los pagos quincenales acelerados el plazo y los intereses de una hipoteca canadiense?"
-    answer: "En la modalidad quincenal acelerada pagas exactamente la mitad de tu cuota mensual cada catorce días. Como un año tiene 26 períodos quincenales, abonas el equivalente a 13 mensualidades al año en lugar de 12; esa mensualidad adicional amortiza capital directamente, acortando una hipoteca de 25 años en más de tres años y ahorrando decenas de miles de dólares en intereses."
-  - question: "¿Qué es la penalización por diferencial de tipos de interés al cancelar anticipadamente una hipoteca fija?"
-    answer: "Si cancelas o refinancias una hipoteca canadiense a tipo fijo antes de finalizar su plazo contractual, el banco aplica la mayor entre dos penalizaciones: tres meses de intereses o el diferencial de tipos de interés. Este cálculo compara tu tasa contratada frente a la tasa vigente para el plazo restante y puede representar miles de dólares canadienses si los tipos han bajado."
+  - question: "Por qué las hipotecas fijas en Canadá capitalizan semestralmente y no mensualmente?"
+    answer: "Según la Sección 6 de la Ley de Intereses federal de Canadá (Interest Act), las hipotecas a tasa fija deben capitalizarse semestralmente. Al capitalizar dos veces al año en lugar de doce, la tasa mensual efectiva es ligeramente menor que r/12, ahorrando 4,902 CAD en 25 años en una vivienda de 750,000 CAD en Ontario al 4.49%."
+  - question: "Cuál es el pago inicial mínimo en Canadá en 2026?"
+    answer: "En 2026 el límite para hipotecas aseguradas es de 1,500,000 CAD. Se exige un 5% sobre los primeros 500,000 CAD más un 10% sobre el monto entre 500,000 CAD y 1,499,999 CAD. Las viviendas de 1,500,000 CAD o más requieren al menos un 20% de enganche."
+  - question: "Cuánto cuesta el seguro CMHC y su impuesto provincial al cierre?"
+    answer: "Las primas estándar del CMHC son 4.00% (5%–9.99% de enganche), 3.10% (10%–14.99%) y 2.80% (15%–19.99%), con un recargo de 0.20% para amortizaciones aseguradas a 30 años. La prima se financia en la hipoteca, pero su impuesto provincial (8% en Ontario, 9% en Quebec y 6% en Saskatchewan) debe pagarse en efectivo al cierre."
+  - question: "Cómo funciona la prueba de estrés hipotecaria OSFI B-20 en 2026?"
+    answer: "Los bancos canadienses regulados deben calificar al solicitante a la tasa mayor entre 5.25% o su tasa contractual más 2.00%. Con una tasa del 4.49%, calificas al 6.49%, elevando la cuota de calificación en Ontario de 3,848 CAD a 4,657 CAD y exigiendo ingresos brutos de 167,339 CAD al año (límite GDS del 39%)."
+  - question: "Cuál es la diferencia entre pago quincenal estándar y quincenal acelerado?"
+    answer: "El pago quincenal estándar divide tu costo anual en 26 cuotas y ahorra 1,150 CAD manteniendo 25 años. El quincenal acelerado cobra la mitad de una cuota mensual (1,924 CAD) 26 veces al año —equivalente a 13 pagos mensuales anuales—, reduciendo el plazo a 21.69 años y ahorrando 69,430 CAD en intereses."
+  - question: "Qué diferencia hay entre el plazo del término y el período de amortización?"
+    answer: "La amortización (25 o 30 años) es el tiempo total para liquidar toda la deuda. El término hipotecario (usualmente 5 años) es el periodo durante el cual se fija tu tasa antes de renovar el saldo pendiente, que en nuestro ejemplo de Ontario llega a 610,896 CAD en el Año 5."
+  - question: "Cómo varía el impuesto de transferencia de propiedad entre Ontario, Quebec, BC y Alberta?"
+    answer: "El impuesto provincial cambia drásticamente: 11,475 CAD en Ontario sobre 750,000 CAD, 6,733 CAD en Quebec (impuesto de bienvenida) sobre 550,000 CAD, 17,000 CAD en Columbia Británica sobre 950,000 CAD y 0 CAD de impuesto provincial en Alberta."
+  - question: "Quién califica para una amortización asegurada de 30 años en Canadá?"
+    answer: "En 2026, los compradores de primera vivienda en propiedades menores a 1,500,000 CAD y todos los compradores de obra nueva califican para amortizaciones aseguradas de 30 años con menos del 20% de enganche, aplicando un recargo del 0.20% sobre la prima CMHC."
 ---
 
-Financiar una vivienda en Toronto, Vancouver, Montreal o Calgary responde a reglas financieras distintas a las del resto del mundo. Usar una calculadora hipotecaria genérica de Estados Unidos o Europa produce cuotas erróneas y sobrestima los intereses porque asume capitalización mensual. En Canadá, la *Ley de Intereses* federal exige que las hipotecas a tipo fijo se capitalicen como máximo **dos veces al año** (capitalización semestral), alterando la tasa efectiva y todo el **cuadro de amortización**.
+Comprar vivienda en Canadá exige modelar reglas federales muy distintas a las de Estados Unidos o Latinoamérica. Por mandato de la ley canadiense (*Interest Act*), las hipotecas a tasa fija aplican **capitalización semestral**, los compradores con menos del `20%` de pago inicial deben contratar el **seguro hipotecario CMHC** (y pagar su impuesto provincial en efectivo al cierre), y todo prestatario debe superar la **prueba de estrés OSFI B-20**. Esta Calculadora de Hipotecas de Canadá 2026 integra el límite asegurado de `CA$1.5M`, el impuesto provincial de transferencia (*Land Transfer Tax*), los pagos quincenales acelerados y el saldo al renovar a los 5 años. Si deseas comparar con la capitalización mensual estadounidense, visita nuestra [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas).
 
-Nuestra **Calculadora de Hipotecas Canadiense** aplica estrictamente la fórmula legal semestral para estimar tu cuota exacta en dólares canadienses (`CAD $`), la **TAE** real, el recargo del seguro hipotecario, el ahorro de los pagos quincenales acelerados y el desglose entre capital e intereses.
+## Fórmula Legal de Capitalización Semestral en Canadá
 
-## Ecuaciones de Capitalización Semestral y Cuota Nivelada
+En lugar de dividir la tasa nominal anual `r` entre `12`, la banca canadiense capitaliza el interés dos veces al año (`r / 2`) y convierte esa tasa en una **tasa mensual efectiva** `r_m`:
 
-Para que una hipoteca fija con pagos mensuales, semimensuales o quincenales cumpla la capitalización semestral, el tipo nominal anual ($r_{\text{nom}}$) debe convertirse primero a la tasa periódica equivalente ($i_m$).
+$$r_m = \left(1 + \frac{r}{2}\right)^{1/6} - 1$$
 
-### 1. Tasa Efectiva Anual (TAE) y Tasa Periódica Equivalente
+Con una tasa fija a 5 años del `4.49%`, la tasa efectiva anual (EAR) es **`4.540%`** y la tasa mensual efectiva es `0.3707%` (frente al `0.3742%` bajo capitalización mensual estadounidense). En nuestro caso base de Ontario (`CA$750,000`, `10%` de enganche), esta diferencia legal ahorra **`CA$4,902`** en intereses totales a 25 años. Para analizar otras conversiones de tasas y créditos, consulta nuestra [Calculadora de Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes) y la [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos).
 
-La **TAE** resultante de capitalizar dos veces al año y la tasa efectiva para $m$ pagos anuales son:
+## Desglose Base en Ontario 2026 (`CA$750,000`, `10%` de Enganche)
 
-$$\text{TAE} = \left(1 + \frac{r_{\text{nom}}}{2}\right)^{2} - 1, \qquad i_{m} = \left(1 + \frac{r_{\text{nom}}}{2}\right)^{\frac{2}{m}} - 1$$
+Al financiar una vivienda de **`CA$750,000`** en Ontario con **`10%` de enganche (`CA$75,000`)**, tasa fija del `4.49%` a `5` años, amortización de `25` años, impuesto predial del `0.85%` (`CA$531/mes`) y `CA$250/mes` de calefacción/condominio:
 
-Con pagos mensuales ($m = 12$), el exponente se simplifica a $1/6$, dando $i_{12} = (1 + r_{\text{nom}}/2)^{1/6} - 1$.
+| Concepto | Resultado 2026 (`4.49%` / `25` años) | Regla Canadiense Aplicada |
+| :--- | :--- | :--- |
+| **Pago Inicial Mínimo Legal** | `CA$50,000` (`6.67%`) | `5%` en primeros `CA$500k` + `10%` en `CA$250k` |
+| **Hipoteca Base** | `CA$675,000` (`90%` LTV) | Precio menos `CA$75,000` de enganche |
+| **Seguro CMHC (`3.10%`)** | `CA$20,925` (financiado) | Obligatorio bajo `20%` hasta `CA$1.5M` |
+| **Hipoteca Total Asegurada** | `CA$695,925` | Principal base más prima CMHC |
+| **Efectivo Total al Cierre** | `CA$88,149` | `CA$75,000` + `CA$1,674` PST `8%` + `CA$11,475` LTT |
+| **Cuota P&I / Total Mensual** | `CA$3,848` / `CA$4,629` | Capitalización semestral (`EAR 4.540%`) |
+| **Prueba OSFI B-20 (`6.49%`)** | `CA$4,657/mes` P&I | Ingreso bruto mínimo **`CA$167,339/año`** (`39%` GDS) |
+| **Saldo al Renovar (Año 5)** | `CA$610,896` | `CA$85,029` capital + `CA$145,844` interés en Término 1 |
+| **Interés Total a 25 Años** | `CA$458,442` | Ahorro de **`CA$4,902`** vs. capitalización mensual |
 
-### 2. Fórmula de la Cuota Constante (Sistema Francés)
+Verifica tu ahorro previo con la [Calculadora de Pago Inicial](/es/calculadoras/calculadora-pago-inicial), evalúa tu poder de compra en la [Calculadora de Asequibilidad de Vivienda](/es/calculadoras/calculadora-asequibilidad-vivienda) y controla tu endeudamiento con la [Calculadora de Ratio Deuda-Ingreso](/es/calculadoras/calculadora-ratio-deuda-ingreso).
 
-Conocida $i_m$, la cuota nivelada ($C$) que amortiza el préstamo en $N = m \times \text{años}$ vencimientos responde a:
+## Comparativa Provincial: Ontario, Quebec, Columbia Británica y Alberta
 
-$$C = P \cdot \frac{i_m (1 + i_m)^{N}}{(1 + i_m)^{N} - 1}$$
+| Provincia | Precio / Enganche | Seguro CMHC + PST | Impuesto Transferencia | Efectivo al Cierre | Cuota P&I (Total) | Ingreso B-20 (`39%` GDS) | Ahorro Quincenal Acelerado |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Ontario (ON)** | `CA$750,000` (`10%`) | `CA$20,925` + `CA$1,674` (`8%`) | `CA$11,475` | `CA$88,149` | `CA$3,848` (`CA$4,629`) | `CA$167,339/año` | **`CA$69,430`** (`21.69` años) |
+| **Quebec (QC)** | `CA$550,000` (`10%`) | `CA$15,345` + `CA$1,381` (`9%`) | `CA$6,733` | `CA$63,114` | `CA$2,822` (`CA$3,388`) | `CA$122,523/año` | **`CA$50,916`** (`21.69` años) |
+| **Columbia Británica (BC)** | `CA$950,000` (`15%`) | `CA$22,610` + `CA$0` (`0%`) | `CA$17,000` | `CA$159,500` | `CA$4,590` (`CA$5,325`) | `CA$193,559/año` | **`CA$82,818`** (`21.69` años) |
+| **Alberta (AB)** | `CA$525,000` (`10%`) | `CA$14,648` + `CA$0` (`0%`) | `CA$0` | `CA$52,500` | `CA$2,694` (`CA$3,211`) | `CA$116,233/año` | **`CA$48,601`** (`21.69` años) |
 
-Definición de variables:
+En provincias con impuestos de transferencia elevados como Ontario y BC, conviene comparar la compra frente al alquiler usando nuestra [Calculadora de Alquilar vs. Comprar](/es/calculadoras/calculadora-alquilar-vs-comprar) y la [Calculadora de Alquiler](/es/calculadoras/calculadora-de-alquiler).
 
-* **$r_{\text{nom}}$:** tipo nominal anual pactado en formato decimal (por ejemplo, `5,50 % = 0,055`).
-* **$\text{TAE}$:** tasa anual equivalente efectiva bajo capitalización semestral canadiense.
-* **$m$:** frecuencia anual de pagos (`12` mensual, `24` semimensual, `26` quincenal).
-* **$i_m$:** tasa de interés efectiva aplicada en cada vencimiento.
-* **$P$:** capital hipotecado inicial (precio menos entrada, más la prima del seguro si aplica).
-* **$N$ y $C$:** total de cuotas del plazo de amortización e importe fijo de cada cuota periódica.
+## Estrategia de Pagos Acelerados y Amortización
 
-Además, el sistema canadiense separa el **plazo contractual** (habitualmente 3 o 5 años con tipo garantizado) del **período de amortización** total (hasta 25 años con entrada menor al 20 %, o 30 años con 20 % o más). Toda compra con entrada inferior al 20 % exige un **seguro de impago hipotecario (CMHC)** financiado dentro del préstamo con primas estándar del **4,00 %** (entrada de 5 % a 9,99 %), **3,10 %** (10 % a 14,99 %) o **2,80 %** (15 % a 19,99 %).
+En el préstamo base de Ontario (`CA$695,925` al `4.49%`), pasar a pagos quincenales acelerados genera un ahorro inmediato sin penalizaciones:
 
-## Ejemplo Práctico Paso a Paso: Hipoteca de 500.000 CAD al 5,50 %
-
-Supongamos la compra de una vivienda de **625.000 CAD** aportando un **20 % de entrada** (125.000 CAD, sin seguro CMHC). El capital financiado es **500.000 CAD** al **5,50 % nominal fijo** (`0,055`) con amortización a **25 años** (`300` cuotas mensuales).
-
-1. **TAE efectiva semestral:** $(1 + 0{,}055/2)^2 - 1 = 1{,}0275^2 - 1 = \mathbf{5{,}5756\,\%}$ (frente al **5,6408 %** bajo capitalización mensual).
-2. **Tasa mensual efectiva:** $i_{12} = 1{,}0275^{1/6} - 1 \approx \mathbf{0{,}00453168}$ (**0,453168 % mensual**, frente al 0,458333 % mensual estadounidense).
-3. **Cuota mensual exacta:**
-   $$C = 500.000 \cdot \frac{0{,}00453168 \cdot (1{,}00453168)^{300}}{(1{,}00453168)^{300} - 1} \approx \mathbf{3.051{,}96\text{ CAD}}$$
-4. **Cuadro de amortización e intereses acumulados:** en el mes 1 se pagan **2.265,84 CAD** de intereses y se amortizan **786,12 CAD** de capital, bajando el saldo a **499.213,88 CAD**. A tipo constante durante 25 años, los intereses totales ascienden a **415.587,22 CAD**, ahorrando **5.544,01 CAD** frente a capitalización mensual (`3.070,44 CAD`/mes y `421.131,24 CAD` de intereses).
-
-## Tabla Comparativa: Frecuencias de Pago (500.000 CAD al 5,50 %)
-
-La tabla contrasta cuota, intereses acumulados y plazo real según el esquema elegido sobre **500.000 CAD** al **5,50 % nominal** y amortización base de **25 años**:
-
-| Modalidad de Pago | Pagos/Año | Cuota por Período | Intereses Totales | Plazo Real de Cancelación |
+| Frecuencia de Pago | Cuota | Pagos / Año | Plazo Real | Intereses Ahorrados |
 | :--- | :--- | :--- | :--- | :--- |
-| **Mensual (semestral canadiense)** | 12 | 3.051,96 CAD | 415.587,22 CAD | 25 años exactos |
-| **Mensual (capitalización mensual, ref.)** | 12 | 3.070,44 CAD | 421.131,24 CAD | 25 años exactos |
-| **Semimensual (canadiense)** | 24 | 1.524,25 CAD | 414.552,28 CAD | 25 años exactos |
-| **Quincenal estándar (canadiense)** | 26 | 1.406,88 CAD | 414.472,73 CAD | 25 años exactos |
-| **Quincenal acelerada ($C / 2$)** | 26 | 1.525,98 CAD | 343.513,28 CAD | 21 años y 3 meses |
+| **Mensual** | `CA$3,848` | `12` | `25.00` años | `CA$0` (base `CA$458,442`) |
+| **Quincenal Estándar** | `CA$1,774` | `26` | `25.00` años | `CA$1,150` |
+| **Quincenal Acelerado** | `CA$1,924` (`Mensual / 2`) | `26` | **`21.69` años** | **`CA$69,430`** (`3.31` años menos) |
+| **Semanal Acelerado** | `CA$962` (`Mensual / 4`) | `52` | **`21.69` años** | **`CA$70,209`** (`3.31` años menos) |
 
-Elegir pagos **quincenales acelerados** (la mitad de la cuota mensual cada catorce días) equivale a abonar **13 mensualidades al año** en lugar de 12: ese pago adicional reduce íntegramente el capital, elimina **3 años y 9 meses** del préstamo y ahorra **72.073,94 CAD** en intereses.
+Para explorar abonos extraordinarios al capital y cuadros detallados, utiliza la [Calculadora de Pago Anticipado de Hipoteca](/es/calculadoras/calculadora-pago-hipoteca), la [Calculadora de Amortización Hipotecaria](/es/calculadoras/calculadora-amortizacion-hipoteca) y nuestra [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion).
 
-## Errores Comunes y Riesgos en Hipotecas Canadienses
+## Renovación a 5 Años, Refinanciación e Inversión Inmobiliaria
 
-* **Confundir capitalización fija y variable:** mientras las hipotecas a tipo fijo capitalizan semestralmente por ley, gran parte de las hipotecas variables canadienses ligadas a la tasa preferencial bancaria capitalizan mensualmente; revisa siempre tu contrato.
-* **Subestimar el riesgo de renovación a los 5 años:** el cuadro a 25 años supone tipo constante como guía, pero al expirar tu plazo contractual deberás renovar el saldo pendiente a las tasas vigentes del mercado.
-* **Omitir el coste compuesto del seguro CMHC:** en una vivienda de 500.000 CAD con 10 % de entrada (450.000 CAD base), la prima del 3,10 % añade **13.950 CAD** al principal (463.950 CAD), devengando intereses durante toda la amortización.
-* **Ignorar la penalización por cancelación anticipada:** liquidar una hipoteca fija antes de su vencimiento activa la mayor sanción entre tres meses de interés o el diferencial de tipos de interés, que puede costar miles de dólares si las tasas bajaron.
+A diferencia de las hipotecas a tasa fija por toda la vida del préstamo que puedes simular en la [Calculadora de Hipoteca a 30 Años](/es/calculadoras/calculadora-de-hipoteca-a-30-anos) o la [Calculadora de Hipoteca a 15 Años](/es/calculadoras/calculadora-de-hipoteca-a-15-anos), en Canadá deberás renovar tu saldo al finalizar cada término. Evalúa opciones de cambio de banco en la [Calculadora de Refinanciamiento Hipotecario](/es/calculadoras/calculadora-de-refinanciamiento-hipotecario) o líneas sobre capital acumulado en la [Calculadora HELOC](/es/calculadoras/calculadora-heloc).
+
+Para propiedades de alto valor por encima de `CA$1.5M` o programas internacionales comparativos, dispones de la [Calculadora de Hipotecas Jumbo](/es/calculadoras/calculadora-de-hipotecas-jumbo), la [Calculadora de Préstamo FHA](/es/calculadoras/calculadora-prestamo-fha) y la [Calculadora de Hipotecas VA](/es/calculadoras/calculadora-de-hipotecas-va). Si evalúas propiedades de renta y flujo mensual en Canadá, complementa tu análisis con la [Calculadora de Bienes Raíces](/es/calculadoras/calculadora-bienes-raices), la [Calculadora de Propiedad de Alquiler](/es/calculadoras/calculadora-propiedad-alquiler), la [Calculadora de Cap Rate](/es/calculadoras/calculadora-de-cap-rate) y nuestra [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto).
+
+## Preguntas Frecuentes
+
+### Por qué las hipotecas fijas en Canadá capitalizan semestralmente y no mensualmente?
+
+La Sección 6 de la *Interest Act* obliga a capitalizar los intereses de hipotecas fijas dos veces al año. Esto reduce ligeramente la tasa mensual efectiva respecto a `r / 12`, ahorrando **`CA$4,902`** en 25 años en nuestra referencia de `CA$750,000` en Ontario al `4.49%`.
+
+### Cuál es el pago inicial mínimo en Canadá en 2026?
+
+En 2026 el tope asegurado es **`CA$1,500,000`**: `5%` por los primeros `CA$500,000` y `10%` sobre el tramo entre `CA$500,000` y `CA$1,499,999`. Desde `CA$1,500,000` se exige un mínimo del `20%`.
+
+### Cuánto cuesta el seguro CMHC y su impuesto provincial al cierre?
+
+Las tarifas CMHC son `4.00%` (`5%–9.99%` de enganche), `3.10%` (`10%–14.99%`) y `2.80%` (`15%–19.99%`), más `0.20%` adicional en amortizaciones aseguradas a 30 años. El impuesto provincial sobre la prima (`8%` en Ontario, `9%` en Quebec y `6%` en Saskatchewan) se paga al contado el día de cierre.
+
+### Cómo funciona la prueba de estrés hipotecaria OSFI B-20 en 2026?
+
+Debes calificar a la tasa mayor entre `5.25%` o tu tasa contractual más `2.00%`. Al `4.49%`, calificas al **`6.49%`**, elevando la cuota de evaluación de `CA$3,848` a `CA$4,657` y requiriendo **`CA$167,339/año`** de ingreso familiar bruto bajo el límite GDS del `39%`.
+
+### Cuál es la diferencia entre pago quincenal estándar y quincenal acelerado?
+
+El quincenal estándar realiza 26 pagos que suman 12 mensualidades al año y ahorra `CA$1,150`. El quincenal acelerado cobra media mensualidad (`CA$1,924`) 26 veces (13 mensualidades al año), acortando la hipoteca **`3.31` años** y ahorrando **`CA$69,430`**.
+
+### Qué diferencia hay entre el plazo del término y el período de amortización?
+
+La amortización (`25` o `30` años) es el plazo total para cancelar toda la deuda; el término (`5` años habitualmente) es la vigencia de tu tasa antes de renovar el capital restante (`CA$610,896` en el Año 5 en Ontario).
+
+### Cómo varía el impuesto de transferencia de propiedad entre Ontario, Quebec, BC y Alberta?
+
+Ontario cobra `CA$11,475` sobre `CA$750,000` (más impuesto municipal extra en Toronto), Quebec cobra `CA$6,733` sobre `CA$550,000`, Columbia Británica cobra `CA$17,000` sobre `CA$950,000` y Alberta cobra `CA$0` de impuesto provincial de transferencia.
+
+### Quién califica para una amortización asegurada de 30 años en Canadá?
+
+En 2026 califican todos los compradores de primera vivienda bajo `CA$1,500,000` y cualquier comprador de propiedad nueva con menos del `20%` de enganche, con un recargo del `0.20%` sobre la prima del seguro CMHC.

@@ -4,6 +4,7 @@ import type { CalculatorDef } from '@/lib/types';
 
 export const SLUG_TO_NAMESPACE: Record<string, string[]> = {
   'mortgage-calculator': ['MortgageCalculator'],
+  'canadian-mortgage-calculator': ['CanadianMortgageCalculator'],
   'loan-calculator': ['LoanCalculator'],
   '15-year-mortgage-calculator': ['FifteenYearMortgageCalculator'],
   '30-year-mortgage-calculator': ['ThirtyYearMortgageCalculator'],

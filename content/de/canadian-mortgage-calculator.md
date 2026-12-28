@@ -1,86 +1,118 @@
 ---
 title: "Kanadischer Hypothekenrechner"
-metaTitle: "Kanadischer Hypothekenrechner: Halbjährliche Verzinsung"
-description: "Berechnen Sie Ihre kanadische Immobilienfinanzierung nach der gesetzlich vorgeschriebenen halbjährlichen Zinseszinsformel inklusive CMHC-Prämie und Tilgungsplan."
-metaDescription: "Kostenloser Kanadischer Hypothekenrechner: Berechnen Sie Monatsraten mit halbjährlicher Verzinsung, Eigenkapital-Stufen und CMHC-Versicherung präzise."
-metaKeywords: "kanadischer hypothekenrechner, immobilienfinanzierung kanada, halbjährliche verzinsung, cmhc versicherung, hypothek kanada berechnen, annuität kanada"
+slug: "canadian-mortgage-calculator"
+category: "Financial"
+locale: "de"
+metaTitle: "Hypothekenrechner Kanada 2026: CMHC & Stresstest"
+metaDescription: "Kanadischer Hypothekenrechner 2026 mit halbjährlicher Verzinsung, CMHC-Versicherung, OSFI-B-20-Stresstest, Grunderwerbsteuer und beschleunigten Tilgungsplänen."
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Warum werden Festhypotheken in Kanada gesetzlich halbjährlich und nicht monatlich verzinst?"
-    answer: "Gemäß Section 6 des kanadischen Zinsgesetzes (Canada Interest Act) sind Kreditinstitute verpflichtet, den Zinssatz von Festhypotheken auf Basis einer jährlichen oder halbjährlichen Zinseszinsverrechnung (Semi-Annual Compounding) auszuweisen. Da der Zinseszins dadurch nur zweimal statt zwölfmal pro Jahr dem Kapital zugeschlagen wird, fällt der effektive Monatszins bei gleichem Nominalzins etwas niedriger aus als bei einem deutschen oder US-amerikanischen Annuitätendarlehen."
-  - question: "Wie hoch ist das gesetzlich vorgeschriebene Mindesteigenkapital beim Immobilienkauf in Kanada?"
-    answer: "Das Mindesteigenkapital (Minimum Down Payment) ist in Kanada gestaffelt: Bis zu einem Kaufpreis von 500.000 CA$ (bzw. dem Euro-Äquivalent) genügen mindestens 5 % Eigenkapital. Liegt der Kaufpreis zwischen 500.000 CA$ und 1.499.999 CA$, sind 5 % auf die ersten 500.000 CA$ und 10 % auf den darüberliegenden Teilbetrag erforderlich. Ab einem Kaufpreis von 1.500.000 CA$ oder bei vermieteten Anlageobjekten sind mindestens 20 % Eigenkapital Pflicht."
-  - question: "Wann ist eine CMHC-Hypothekenausfallversicherung erforderlich und wie wird sie gezahlt?"
-    answer: "Sobald ein Käufer weniger als 20 % Eigenkapital einbringt (sogenannte High-Ratio Mortgage mit einem Beleihungsauslauf über 80 %), schreibt das kanadische Bankengesetz eine Hypothekenausfallversicherung über die staatliche CMHC (Canada Mortgage and Housing Corporation) oder private Versicherer wie Sagen und Canada Guaranty vor. Die Prämie beträgt je nach Eigenkapitalquote zwischen 2,80 % und 4,00 % der Darlehenssumme und wird in der Regel direkt auf den Kreditbetrag aufgeschlagen."
-  - question: "Was ist der Unterschied zwischen Zinsbindungsfrist (Mortgage Term) und Gesamttilgung (Amortization Period)?"
-    answer: "Die Gesamttilgungsdauer (Amortization Period) gibt an, nach wie vielen Jahren das Darlehen vollständig abbezahlt ist – in Kanada typischerweise 25 Jahre (bei mindestens 20 % Eigenkapital oder für Erstkäufer von Neubauten bis zu 30 Jahre). Die Zinsbindungsfrist (Term) bezeichnet hingegen die Vertragsdauer mit festem Zinssatz, die in Kanada meist nur 3 oder 5 Jahre beträgt. Nach Ablauf dieses Terms wird der Restbetrag zu aktuellen Marktkonditionen neu verhandelt."
-  - question: "Wie funktioniert der kanadische Hypotheken-Stresstest der Finanzaufsicht OSFI?"
-    answer: "Um Kreditnehmer vor steigenden Zinsen bei der Anschlussfinanzierung zu schützen, verlangt die Aufsichtsbehörde OSFI (Richtlinie B-20) einen Stresstest: Käufer müssen nachweisen, dass sie sich die Rate auch zum sogenannten Qualifying Rate leisten können. Dieser Prüfzins entspricht dem höheren Wert aus dem vereinbarten Vertragszins plus 2,00 Prozentpunkten oder dem offiziellen Mindestprüfzins von 5,25 %."
+  - question: "Warum werden kanadische Festhypotheken halbjährlich statt monatlich verzinst?"
+    answer: "Nach Section 6 des kanadischen Interest Act müssen Hypotheken mit festem Zinssatz halbjährlich (nicht monatlich) verzinst werden. Dadurch liegt der effektive Monatszins leicht unter r/12, was bei einem Ontario-Haus für 750.000 CAD mit 10 % Eigenkapital zu 4,49 % über 25 Jahre genau 4.902 CAD an Zinsen spart."
+  - question: "Wie hoch ist die gesetzliche Mindestanzahlung in Kanada 2026?"
+    answer: "2026 gilt die erweiterte CMHC-Obergrenze von 1.500.000 CAD: Käufer benötigen 5 % auf die ersten 500.000 CAD sowie 10 % auf den Teil zwischen 500.000 CAD und 1.499.999 CAD. Ab 1.500.000 CAD sind mindestens 20 % Eigenkapital Pflicht."
+  - question: "Wie hoch sind die CMHC-Hypothekenversicherung und die Provinzsteuer beim Abschluss?"
+    answer: "Die Standard-CMHC-Prämien betragen 4,00 % (5 %–9,99 % Eigenkapital), 3,10 % (10 %–14,99 %) und 2,80 % (15 %–19,99 %) zuzüglich 0,20 % Aufschlag bei 30-jähriger versicherter Amortisation. Die Prämie wird mitfinanziert, doch die Provinzsteuer darauf (8 % in Ontario, 9 % in Québec, 6 % in Saskatchewan) muss beim Abschluss bar gezahlt werden."
+  - question: "Wie funktioniert der OSFI-B-20-Hypothekenstresstest 2026?"
+    answer: "Kanadische Banken müssen Kreditnehmer zum höheren Wert aus 5,25 % oder Vertragszins plus 2,00 % prüfen. Bei 4,49 % erfolgt die Prüfung zu 6,49 %, wodurch die rechnerische Monatsrate im Ontario-Beispiel von 3.848 CAD auf 4.657 CAD steigt und 167.339 CAD Bruttojahreseinkommen (39 % GDS) erforderlich sind."
+  - question: "Was ist der Unterschied zwischen normaler und beschleunigter zweiwöchentlicher Zahlung?"
+    answer: "Normale zweiwöchentliche Raten verteilen 12 Monatsraten auf 26 Termine und sparen 1.150 CAD bei 25 Jahren Laufzeit. Beschleunigte zweiwöchentliche Raten (halbe Monatsrate = 1.924 CAD mal 26) entsprechen 13 Monatsraten pro Jahr, verkürzen die Laufzeit auf 21,69 Jahre und sparen 69.430 CAD Zinsen."
+  - question: "Was unterscheidet Zinsbindungsfrist (Term) und Tilgungsdauer (Amortization) in Kanada?"
+    answer: "Die Amortisation (meist 25 oder 30 Jahre) ist die Gesamtlaufzeit bis zur Volltilgung. Der Term (üblicherweise 5 Jahre) legt die Zinsbindung fest, bevor die Restschuld — im Ontario-Beispiel 610.896 CAD nach Jahr 5 — neu verhandelt oder umgeschuldet wird."
+  - question: "Wie unterscheidet sich die Grunderwerbsteuer in Ontario, Québec, BC und Alberta?"
+    answer: "Die Land Transfer Tax variiert stark: 11.475 CAD in Ontario (750.000 CAD, plus kommunale Steuer in Toronto), 6.733 CAD in Québec (550.000 CAD), 17.000 CAD in British Columbia (950.000 CAD) und 0 CAD Provinzsteuer in Alberta."
+  - question: "Wer darf 2026 eine versicherte 30-Jahres-Amortisation in Kanada nutzen?"
+    answer: "Erstkäufer für jede Immobilie unter 1.500.000 CAD sowie alle Käufer von Neubauten können 2026 eine 30-jährige versicherte Amortisation mit weniger als 20 % Eigenkapital wählen; die CMHC-Prämie steigt dabei um 0,20 Prozentpunkte."
 ---
 
-Ein spezialisierter **Kanadischer Hypothekenrechner** ist für Auswanderer, internationale Immobilieninvestoren und Käufer aus Deutschland, Österreich und der Schweiz unverzichtbar, da sich die Finanzmathematik kanadischer Banken grundlegend von europäischen und US-amerikanischen Annuitätendarlehen unterscheidet. Wer eine kanadische Immobilie mit einem herkömmlichen deutschen Baufinanzierungsrechner kalkuliert, erhält systematisch abweichende Monatsraten und Restschulden, weil das kanadische Recht eine **halbjährliche Zinseszinsverrechnung** vorschreibt.
+Eine Immobilienfinanzierung in Kanada folgt bundesweiten Sonderregeln, die herkömmliche US- oder EU-Rechner verfälschen. Nach dem kanadischen *Interest Act* werden Festhypotheken **halbjährlich** statt monatlich verzinst, Käufer unter `20 %` Eigenkapital zahlen eine gestaffelte **CMHC-Ausfallversicherung** (inklusive sofort fälliger Provinzsteuer in Ontario, Québec und Saskatchewan), und Banken prüfen jede Finanzierung streng nach dem **OSFI-B-20-Stresstest**. Unser Kanadischer Hypothekenrechner 2026 berücksichtigt die `CA$1,5M`-Versicherungsgrenze, die regionale Grunderwerbsteuer (*Land Transfer Tax*), beschleunigte Tilgungspläne sowie Ihre Restschuld bei der 5-Jahres-Prolongation. Für klassische monatliche Verzinsung nutzen Sie unseren [Hypothekenrechner](/de/rechner/hypothekenrechner).
 
-## Besonderheiten der kanadischen Immobilienfinanzierung im Vergleich zum DACH-Raum
+## Gesetzliche Halbjährliche Verzinsung nach kanadischem Recht
 
-Während Immobilienkredite in Deutschland, Österreich und der Schweiz (wie auch in den USA) standardmäßig auf einer **monatlichen Zinsverrechnung** basieren, bei der der nominale Jahreszins einfach durch $12$ geteilt wird, regelt Section 6 des kanadischen Zinsgesetzes (*Canada Interest Act*) eine zwingende Besonderheit: Bei allen Festhypotheken (*Fixed-Rate Mortgages*) erfolgt die Zinseszinskapitalisierung **halbjährlich im Nachhinein** (*compounded semi-annually, not in advance*).
+Während US-Hypotheken den Nominalzins `r` einfach durch `12` teilen, schreiben kanadische Banken Zinsen zweimal jährlich gut (`r / 2`) und berechnen daraus den **effektiven Monatszins** `r_m`:
 
-Da der Zinseszins dem Darlehenskapital rechnerisch nur zweimal statt zwölfmal pro Jahr belastet wird, ist der effektive Monatszins in Kanada bei identischem Nominalzinssatz geringer als im DACH-Raum. Darüber hinaus gliedert sich eine kanadische Hypothek in kurze Zinsbindungsintervalle (*Terms* von meist 3 bis 5 Jahren) innerhalb einer Gesamttilgungsdauer (*Amortization Period*) von 25 bis 30 Jahren, ergänzt durch flexible Zahlungsintervalle wie zweiwöchentliche (*Bi-Weekly*) oder beschleunigte zweiwöchentliche Raten (*Accelerated Bi-Weekly*).
+$$r_m = \left(1 + \frac{r}{2}\right)^{1/6} - 1$$
 
-## Mathematische Formeln für die halbjährliche Zinseszinsberechnung
+Bei `4,49 %` Nominalzins für eine 5-jährige Zinsbindung ergibt sich ein **effektiver Jahreszins (EAR) von `4,540 %`** und ein Monatszins von `0,3707 %` statt `0,3742 %`. Im Ontario-Referenzfall (`CA$750.000`, `10 %` Anzahlung) spart diese Regelung genau **`CA$4.902`** über 25 Jahre. Weitere Zins- und Kreditvergleiche bieten der [Zinssatzrechner](/de/rechner/zinssatzrechner) und unser [Kreditrechner](/de/rechner/kreditrechner).
 
-Gegeben sei ein nominaler Jahreszinssatz $i_{\text{nom}}$ (als Dezimalzahl, z. B. $0{,}048$ für $4{,}80\text{ %}$). Durch die halbjährliche Kapitalisierung ($2$ Zinsperioden pro Jahr) berechnet sich zunächst der **effektive Jahreszinssatz** $i_{\text{eff}}$:
+## Ontario-Referenzrechnung 2026 (`CA$750.000` Kaufpreis, `10 %` Anzahlung)
 
-$$i_{\text{eff}} = \left(1 + \frac{i_{\text{nom}}}{2}\right)^2 - 1$$
+Für ein Haus in Ontario zu **`CA$750.000`** mit **`10 %` Eigenkapital (`CA$75.000`)**, `4,49 %` fest auf `5` Jahre, `25` Jahren Amortisation, `0,85 %` Grundsteuer (`CA$531/Monat`) und `CA$250/Monat` Heiz-/Hausgeld:
 
-Um daraus den exakten periodischen Zinssatz $r_z$ für eine beliebige Zahlungsfrequenz mit $z$ Raten pro Jahr zu bestimmen ($z = 12$ für monatliche Zahlung, $z = 26$ für zweiwöchentliche Zahlung, $z = 52$ für wöchentliche Zahlung), wird die Äquivalenzbedingung $(1 + r_z)^z = (1 + i_{\text{nom}}/2)^2$ nach $r_z$ aufgelöst:
+| Kennzahl | Ergebnis 2026 (`4,49 %` / `25` Jahre) | Kanadische Regelung |
+| :--- | :--- | :--- |
+| **Gesetzliche Mindestanzahlung** | `CA$50.000` (`6,67 %`) | `5 %` bis `CA$500k` + `10 %` auf `CA$250k` |
+| **Basisdarlehen** | `CA$675.000` (`90 %` Beleihung) | Kaufpreis minus `CA$75.000` Eigenkapital |
+| **CMHC-Versicherung (`3,10 %`)** | `CA$20.925` (mitfinanziert) | Pflicht unter `20 %` bis `CA$1,5M` |
+| **Versichertes Gesamtdarlehen** | `CA$695.925` | Basisdarlehen plus CMHC-Prämie |
+| **Eigenmittel bei Abschluss** | `CA$88.149` | `CA$75.000` + `CA$1.674` ON `8 %` PST + `CA$11.475` LTT |
+| **Monatsrate Zins & Tilgung (Gesamt)** | `CA$3.848` (`CA$4.629`) | Halbjährliche Verzinsung (`EAR 4,540 %`) |
+| **OSFI-B-20-Stresstest (`6,49 %`)** | `CA$4.657/Monat` | Mindesteinkommen **`CA$167.339/Jahr`** (`39 %` GDS) |
+| **Restschuld nach 5 Jahren** | `CA$610.896` | `CA$85.029` Tilgung + `CA$145.844` Zinsen in Phase 1 |
+| **Gesamtzinsen über 25 Jahre** | `CA$458.442` | Spart **`CA$4.902`** gegenüber US-Monatszins |
 
-$$r_z = \left(1 + \frac{i_{\text{nom}}}{2}\right)^{\frac{2}{z}} - 1$$
+Planen Sie Ihren Eigenkapitalbedarf mit dem [Anzahlung-Rechner](/de/rechner/anzahlung-rechner), prüfen Sie Ihr Kaufbudget im [Haus-Erschwinglichkeits-Rechner](/de/rechner/haus-erschwinglichkeits-rechner) und Ihre Schuldenquote im [Schulden-Einkommens-Verhältnis-Rechner](/de/rechner/schulden-einkommens-verhaeltnis-rechner).
 
-Für die klassische **monatliche Ratenzahlung ($z = 12$)** lautet die kanadische Monatszinsformel somit:
+## Provinzen-Vergleich: Ontario, Québec, British Columbia & Alberta
 
-$$r_{\text{Monat}} = \left(1 + \frac{i_{\text{nom}}}{2}\right)^{\frac{2}{12}} - 1 = \left(1 + \frac{i_{\text{nom}}}{2}\right)^{\frac{1}{6}} - 1$$
+| Provinz-Preset | Kaufpreis / Eigenkapital | CMHC + PST bar | Grunderwerbsteuer | Kapital bei Kauf | Rate P&I (Gesamt) | B-20-Einkommen (`39 %` GDS) | Ersparnis Accel. Biweekly |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Ontario (ON)** | `CA$750.000` (`10 %`) | `CA$20.925` + `CA$1.674` (`8 %`) | `CA$11.475` | `CA$88.149` | `CA$3.848` (`CA$4.629`) | `CA$167.339/Jahr` | **`CA$69.430`** (`21,69` J.) |
+| **Québec (QC)** | `CA$550.000` (`10 %`) | `CA$15.345` + `CA$1.381` (`9 %`) | `CA$6.733` | `CA$63.114` | `CA$2.822` (`CA$3.388`) | `CA$122.523/Jahr` | **`CA$50.916`** (`21,69` J.) |
+| **British Columbia (BC)** | `CA$950.000` (`15 %`) | `CA$22.610` + `CA$0` (`0 %`) | `CA$17.000` | `CA$159.500` | `CA$4.590` (`CA$5.325`) | `CA$193.559/Jahr` | **`CA$82.818`** (`21,69` J.) |
+| **Alberta (AB)** | `CA$525.000` (`10 %`) | `CA$14.648` + `CA$0` (`0 %`) | `CA$0` | `CA$52.500` | `CA$2.694` (`CA$3.211`) | `CA$116.233/Jahr` | **`CA$48.601`** (`21,69` J.) |
 
-Mit diesem effektiven Periodenzins $r_z$, der Gesamtdarlehenssumme $K$ (Nettokreditbetrag zuzüglich einer eventuell mitfinanzierten CMHC-Versicherungsprämie) und der Gesamtzahl aller Raten $n = z \cdot J$ über $J$ Tilgungsjahre ergibt sich die konstante Rate $R$ über die Annuitätenformel:
+Prüfen Sie bei hohen Kaufnebenkosten in Ontario oder BC den Break-even gegenüber der Miete mit dem [Mieten-vs.-Kaufen-Rechner](/de/rechner/mieten-vs-kaufen-rechner) und dem [Mietrechner](/de/rechner/mietrechner).
 
-$$R = K \cdot \frac{r_z \cdot (1 + r_z)^n}{(1 + r_z)^n - 1}$$
+## Beschleunigte Zahlungsfrequenzen & Tilgungseffekt
 
-*Hinweis zu beschleunigten Raten (Accelerated Bi-Weekly):* Während bei der regulären zweiwöchentlichen Zahlung die Jahresleistung ($12 \cdot R_{\text{Monat}}$) auf 26 Raten verteilt wird ($R_{\text{Bi-Weekly}} = R_{\text{Monat}} \cdot 12 / 26$), zahlt der Kreditnehmer bei der beschleunigten Variante alle 14 Tage exakt die **Hälfte einer Monatsrate** ($R_{\text{Accel}} = R_{\text{Monat}} / 2$). Durch 26 Zahlungen pro Jahr fließt so jedes Jahr eine vollständige 13. Monatsrate direkt in die Tilgung.
+Beim Ontario-Darlehen (`CA$695.925` zu `4,49 %`) senken beschleunigte Rhythmen die Gesamtzinsen massiv ohne Vorfälligkeitsentschädigung:
 
-## Schritt-für-Schritt-Rechenbeispiel: Vergleich Kanada vs. DACH-Annuität
+| Zahlungsrhythmus | Rate | Zahlungen / Jahr | Laufzeit | Zinsersparnis |
+| :--- | :--- | :--- | :--- | :--- |
+| **Monatlich** | `CA$3.848` | `12` | `25,00` Jahre | `CA$0` (Basis `CA$458.442`) |
+| **Standard Zweiwöchentlich** | `CA$1.774` | `26` | `25,00` Jahre | `CA$1.150` |
+| **Beschleunigt Zweiwöchentlich** | `CA$1.924` (`Monat / 2`) | `26` | **`21,69` Jahre** | **`CA$69.430`** (`3,31` J. schneller) |
+| **Beschleunigt Wöchentlich** | `CA$962` (`Monat / 4`) | `52` | **`21,69` Jahre** | **`CA$70.209`** (`3,31` J. schneller) |
 
-Ein Investor aus Frankfurt erwirbt eine Eigentumswohnung in Kanada. Zur direkten Vergleichbarkeit mit einem europäischen Portfolio werden die Beträge in Euro (**€**) angegeben (bei einem Wechselkurs von $1{,}00\text{ €} = 1{,}50\text{ CA\$}$ entspricht dies einem Kaufpreis von $600.000,00\text{ CA\$}$):
-* **Kaufpreis der Immobilie:** $400.000{,}00\text{ €}$ ($600.000{,}00\text{ CA\$}$)
-* **Eigenkapital (20,00 %):** $80.000{,}00\text{ €}$ (ab 20 % Quote entfällt die CMHC-Versicherungspflicht)
-* **Nettodarlehensbetrag ($K$):** $320.000{,}00\text{ €}$ ($480.000{,}00\text{ CA\$}$)
-* **Nominaler Jahreszins ($i_{\text{nom}}$) & Laufzeit ($J$):** $4{,}80\text{ % p. a.}$ über $25\text{ Jahre}$ ($n = 300\text{ Monatsraten}$)
+Für Sondertilgungen und detaillierte Jahrespläne nutzen Sie den [Hypotheken-Tilgungsrechner](/de/rechner/hypotheken-tilgungsrechner), den [Hypothekentilgung-Rechner](/de/rechner/hypothekentilgung-rechner) sowie unseren allgemeinen [Tilgungsrechner](/de/rechner/tilgungsrechner).
 
-### 1. Berechnung des effektiven Jahres- und Monatszinses nach kanadischem Recht
-Der Halbjahreszins beträgt $i_{\text{nom}} / 2 = 0{,}048 / 2 = 0{,}024$ ($2{,}40\text{ %}$). Daraus folgen:
+## Prolongation, Umschuldung & Renditeimmobilien
 
-$$i_{\text{eff}} = (1 + 0{,}024)^2 - 1 = 4{,}8576\text{ % p. a.} \quad \text{sowie} \quad r_{\text{Monat}} = (1{,}024)^{\frac{1}{6}} - 1 \approx 0{,}00396058 \text{ (0,396058 %)}$$
+Anders als bei Volltilgerdarlehen im [30-Jahre-Hypothekenrechner](/de/rechner/30-jahre-hypothekenrechner) oder [15-Jahre-Hypothekenrechner](/de/rechner/15-jahre-hypothekenrechner) müssen kanadische Kreditnehmer alle 1 bis 5 Jahre verlängern. Simulieren Sie Anschlussfinanzierungen im [Hypothek-Umschulden-Rechner](/de/rechner/hypothek-umschulden-rechner) oder Eigenkapitallinien im [HELOC-Rechner](/de/rechner/heloc-rechner).
 
-Zum Vergleich: Bei deutscher monatlicher Verzinsung betrüge der Monatszins $4{,}80\text{ %} / 12 = 0{,}400000\text{ %}$ und der Effektivzins $4{,}9070\text{ % p. a.}$
+Für Luxusimmobilien über `CA$1,5M` oder internationale Kreditvergleiche stehen Ihnen der [Jumbo-Hypothekenrechner](/de/rechner/jumbo-hypothekenrechner), der [FHA-Kredit-Rechner](/de/rechner/fha-kredit-rechner) und der [VA-Hypothekenrechner](/de/rechner/va-hypothekenrechner) zur Verfügung. Kapitalanleger analysieren Cashflow, Rendite und Haushaltsplanung ergänzend mit dem [Immobilienrechner](/de/rechner/immobilienrechner), dem [Mietobjekt-Rechner](/de/rechner/mietobjekt-rechner), dem [Mietrendite-Rechner](/de/rechner/mietrendite-rechner) und unserem [Budgetrechner](/de/rechner/budgetrechner).
 
-### 2. Berechnung der monatlichen Annuitätenrate ($n = 300$)
-Mit dem Aufzinsungsfaktor $(1 + r_{\text{Monat}})^{300} = (1{,}024)^{50} \approx 3{,}273391$ ergibt sich die Monatsrate:
+## Häufig gestellte Fragen
 
-$$R_{\text{Kanada}} = 320.000{,}00\text{ €} \cdot \frac{0{,}00396058 \cdot 3{,}273391}{3{,}273391 - 1} = 1.824{,}87\text{ € pro Monat}$$
+### Warum werden kanadische Festhypotheken halbjährlich statt monatlich verzinst?
 
-Nach deutschem Standard ($r = 0{,}004$) läge die Monatsrate desselben Kredits bei **$1.833{,}60\text{ €}$**. Durch die kanadische Halbjahresverzinsung spart der Kreditnehmer bei identischem Nominalzins **$8{,}73\text{ €}$ pro Monat** bzw. **$2.619{,}00\text{ €}$** über 25 Jahre.
+Section 6 des kanadischen *Interest Act* schreibt die halbjährliche Verzinsung vor. Der niedrigere effektive Monatszins spart im Ontario-Referenzfall (`CA$750.000`, `4,49 %`) **`CA$4.902`** über 25 Jahre.
 
-## Referenztabelle: Eigenkapitalstufen und CMHC-Versicherungsprämien
+### Wie hoch ist die gesetzliche Mindestanzahlung in Kanada 2026?
 
-Liegt das Eigenkapital unter $20{,}00\text{ %}$, wird eine obligatorische Ausfallversicherung (CMHC, Sagen oder Canada Guaranty) fällig, deren Prämie auf den Kreditbetrag aufgeschlagen wird:
+2026 liegt die Versicherungsgrenze bei **`CA$1.500.000`**: `5 %` auf die ersten `CA$500.000` plus `10 %` zwischen `CA$500.000` und `CA$1.499.999`. Ab `CA$1.500.000` gelten mindestens `20 %`.
 
-| Beleihungsauslauf (LTV) | Eigenkapitalquote | Standard-Prämie | Aufschlag (30 J. Tilgung) | Prämie bei 320.000,00 € Kredit |
-| :--- | :---: | :---: | :---: | :---: |
-| **Bis 80,00 % LTV** | **Ab 20,00 %** | **0,00 %** | Entfällt | **0,00 € (Keine CMHC-Pflicht)** |
-| **80,01 % – 85,00 % LTV** | 15,00 % – 19,99 % | **2,80 %** | + 0,20 % (3,00 %) | **8.960,00 €** (Kredit: 328.960,00 €) |
-| **85,01 % – 90,00 % LTV** | 10,00 % – 14,99 % | **3,10 %** | + 0,20 % (3,30 %) | **9.920,00 €** (Kredit: 329.920,00 €) |
-| **90,01 % – 95,00 % LTV** | 5,00 % – 9,99 % | **4,00 %** | + 0,20 % (4,20 %) | **12.800,00 €** (Kredit: 332.800,00 €) |
+### Wie hoch sind die CMHC-Hypothekenversicherung und die Provinzsteuer beim Abschluss?
 
-## Praxistipps und häufige Fallstricke bei kanadischen Hypotheken
+Die CMHC-Sätze liegen bei `4,00 %` (`5 %–9,99 %`), `3,10 %` (`10 %–14,99 %`) und `2,80 %` (`15 %–19,99 %`) plus `0,20 %` bei 30 Jahren Amortisation. Die Provinzsteuer auf die Prämie (`8 %` ON, `9 %` QC, `6 %` SK) ist bar beim Abschluss zu zahlen.
 
-* **Provinzsteuer auf die CMHC-Prämie bar einplanen:** Während die CMHC-Versicherungsprämie selbst über das Darlehen mitfinanziert werden darf, erheben **Ontario (8 % PST)**, **Québec (9 % QST)** und **Saskatchewan (6 % PST)** eine Versicherungssteuer auf diese Prämie. Diese Steuer muss beim Notartermin (*Closing Date*) zusätzlich in bar aus dem Eigenkapital beglichen werden.
-* **Vorfälligkeitsentschädigung (Interest Rate Differential, IRD) prüfen:** Wer eine geschlossene 5-Jahres-Festhypothek (*Closed Fixed Mortgage*) bei einer kanadischen Großbank vorzeitig ablöst, zahlt den höheren Betrag aus drei Monatszinsen oder dem **Interest Rate Differential (IRD)**. Da Großbanken den IRD oft anhand hoher Listenpreise (*Posted Rates*) statt des Rabattzinses berechnen, fällt die Vorfälligkeitsstrafe oft sehr hoch aus.
-* **Beschleunigte zweiwöchentliche Zahlung nutzen:** Durch die Umstellung von monatlicher Rate ($1.824{,}87\text{ €}$) auf *Accelerated Bi-Weekly* ($912{,}44\text{ €}$ alle 14 Tage) verkürzt sich die Gesamttilgungsdauer unseres $320.000{,}00\text{-€}$-Beispielkredits bei $4{,}80\text{ %}$ Zins von 25 Jahren auf rund **21 Jahre und 7 Monate**, was über **$34.200{,}00\text{ €}$ an Zinskosten** spart.
-* **Stresstest-Quoten (GDS und TDS) beachten:** Kanadische Banken prüfen unter dem OSFI-Stresstestzins (Vertragszins $+ 2{,}00\text{ %}$, mindestens $5{,}25\text{ %}$) zwei Verschuldungsgrenzen: Die *Gross Debt Service Ratio (GDS)* für Wohnkosten darf maximal **39 %** des Bruttoeinkommens betragen, die *Total Debt Service Ratio (TDS)* inklusive aller sonstigen Kredite maximal **44 %**.
+### Wie funktioniert der OSFI-B-20-Hypothekenstresstest 2026?
+
+Geprüft wird zum höheren Wert aus `5,25 %` oder Vertragszins `+ 2,00 %`. Bei `4,49 %` erfordert die Qualifikation zu **`6,49 %`** eine rechnerische Rate von `CA$4.657` und **`CA$167.339/Jahr`** Bruttoeinkommen (`39 %` GDS).
+
+### Was ist der Unterschied zwischen normaler und beschleunigter zweiwöchentlicher Zahlung?
+
+Standard-Zweiwochenraten halten die 25-Jahres-Laufzeit und sparen `CA$1.150`. Beschleunigte Zweiwochenraten (`CA$1.924`) summieren sich auf 13 Monatsraten jährlich, verkürzen die Laufzeit um **`3,31` Jahre** und sparen **`CA$69.430`**.
+
+### Was unterscheidet Zinsbindungsfrist (Term) und Tilgungsdauer (Amortization) in Kanada?
+
+Die Amortisation (`25` oder `30` Jahre) ist die Gesamtlaufzeit bis null; der Term (meist `5` Jahre) begrenzt die Zinsbindung bis zur Verlängerung der Restschuld (`CA$610.896` nach 5 Jahren in Ontario).
+
+### Wie unterscheidet sich die Grunderwerbsteuer in Ontario, Québec, BC und Alberta?
+
+Im 2026-Vergleich fallen `CA$11.475` in Ontario (`CA$750.000`), `CA$6.733` in Québec (`CA$550.000`), `CA$17.000` in British Columbia (`CA$950.000`) und `CA$0` Provinzsteuer in Alberta an.
+
+### Wer darf 2026 eine versicherte 30-Jahres-Amortisation in Kanada nutzen?
+
+Erstkäufer jeder Immobilie unter `CA$1.500.000` sowie alle Neubaukäufer können 2026 mit unter `20 %` Eigenkapital über 30 Jahre amortisieren (`+0,20 %` CMHC-Aufschlag).
