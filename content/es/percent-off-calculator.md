@@ -1,110 +1,89 @@
 ---
-title: "Calculadora de Descuentos"
-metaTitle: "Calculadora de Descuentos | Precio Final y Rebajas (%)"
-description: "Calcula el precio final tras aplicar uno o varios descuentos sucesivos, el ahorro monetario exacto y el impacto del IVA o impuesto sobre las ventas en tus compras."
-metaDescription: "Calcula fácilmente el precio final de cualquier producto en oferta. Introduce el precio original y el porcentaje de descuento para ver cuánto ahorras."
-metaKeywords: "calculadora de descuentos, calcular porcentaje de rebaja, precio final con descuento, ahorro en compras, calculadora de rebajas, descuentos sucesivos"
+title: "Calculadora de Descuentos y Rebajas (%)"
+slug: "percent-off-calculator"
+category: "Financial"
+locale: "es"
+metaTitle: "Calculadora de Descuentos 2026: Doble Rebaja e IVA"
+metaDescription: "Calculadora de descuentos 2026: rebajas acumuladas (30% + 20% = 44%), cupones, IVA o impuesto de venta, precio original inverso, margen comercial y CSV."
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "¿Por qué un descuento del 30 % más un 20 % adicional no equivale a un 50 % de rebaja total?"
-    answer: "Porque los descuentos sucesivos o acumulativos se aplican de forma multiplicativa y no aditiva. El primer descuento del 30 % reduce un artículo de 100 € a 70 €. El segundo descuento del 20 % se calcula únicamente sobre el subtotal rebajado de 70 € (lo que supone 14 € adicionales), dejando el precio final en 56 € y un descuento efectivo real del 44 %, no del 50 %."
-  - question: "¿El impuesto sobre las ventas o IVA se calcula antes o después de aplicar el descuento?"
-    answer: "En el comercio minorista y en la facturación estándar, los descuentos comerciales y promocionales reducen directamente la base imponible de la operación. Por tanto, primero se resta el descuento del precio original sin impuestos y, sobre ese nuevo importe neto rebajado, se aplica el porcentaje de IVA o impuesto local sobre las ventas. Matemáticamente, como ambos factores son multiplicativos, el orden entre el factor de rebaja y el factor de impuesto produce el mismo resultado si el precio base no cambia."
-  - question: "¿Cómo puedo averiguar el precio original de un producto si solo conozco el precio rebajado y el porcentaje de descuento?"
-    answer: "No debes sumar el porcentaje de descuento al precio rebajado, sino dividir el precio final entre el complemento decimal del descuento. Por ejemplo, si pagaste 68 € por una prenda que tenía un 15 % de descuento, divides 68 entre 0,85 (que es 1 menos 0,15), obteniendo exactamente el precio de etiqueta original de 80 €."
-  - question: "¿Qué descuento porcentual real representan las ofertas como 2x1, 3x2 o la segunda unidad al 50 %?"
-    answer: "Si compras unidades de igual precio, una promoción 2x1 equivale a un 50 % de descuento por unidad. Una oferta 3x2 (llevas tres y pagas dos) representa un ahorro del 33,33 % sobre el total. Por su parte, llevar la segunda unidad al 50 % de descuento supone pagar 1,5 veces el precio por dos artículos, lo que equivale exactamente a un 25 % de rebaja media por unidad."
-  - question: "¿Conviene aplicar primero un cupón de importe fijo en dinero o un porcentaje de descuento?"
-    answer: "Para el comprador, siempre resulta más ventajoso que la tienda aplique primero el descuento porcentual sobre el precio original completo y reste después el cupón de importe fijo (por ejemplo, 10 €). Si el comercio descuenta primero los 10 € fijos, la base sobre la que se calcula el porcentaje de rebaja disminuye y el ahorro monetario total será menor."
+  - question: "Por qué un 30 % de descuento más un 20 % adicional equivale al 44 % y no al 50 %?"
+    answer: "Los descuentos sucesivos se multiplican sobre el precio ya rebajado en lugar de sumarse. Un 30 % sobre 250.00 USD deja el precio en 175.00 USD; el 20 % adicional se aplica sobre 175.00 USD (ahorras 35.00 USD, no 50.00 USD) y pagas 140.00 USD —un 44.0 % real con una brecha aditiva del 6.0 %."
+  - question: "El impuesto de venta o IVA se aplica antes o después del descuento porcentual?"
+    answer: "En rebajas directas de tienda, el impuesto se calcula sobre el subtotal ya descontado. Sobre 125.00 USD tras 30 % + 20 % + cupón de 15 USD, un impuesto del 8.25 % añade 10.31 USD para un total en caja de 135.31 USD."
+  - question: "Cómo calcular el precio original antes de la rebaja a partir del precio rebajado?"
+    answer: "Divide el precio rebajado entre (1 menos el descuento en decimal): Original = Rebajado / (1 - d). Si pagaste 140.00 USD tras un 30 % de descuento, 140.00 / 0.70 recupera el precio exacto de 200.00 USD."
+  - question: "A qué porcentaje real equivale la oferta de segunda unidad al 50 % (BOGO 50)?"
+    answer: "Cuando ambos artículos cuestan igual, la segunda unidad al 50 % equivale exactamente a un 25.0 % de descuento plano (ahorras 30.00 USD por artículo en dos prendas de 120.00 USD; 193.50 USD en total con 7.5 % de impuesto)."
+  - question: "Cuánto descuento real representa una promoción 3×2 frente a una rebaja directa?"
+    answer: "Con tres artículos de igual precio, un 3×2 (paga 2, lleva 3) equivale al 33.33 % de descuento por unidad —mejor que un 25 % o 30 % directo, pero inferior a un 40 % o a un doble descuento de 30 % + 20 % (44 %)."
+  - question: "Cómo funcionan los descuentos con IVA incluido en Europa frente a Estados Unidos?"
+    answer: "En Europa el precio en etiqueta ya incluye el IVA (20 % en Francia, 19 % en Alemania, 21 % en España). Un descuento de 40 % + 20 % sobre 200.00 EUR con IVA incluido deja 96.00 EUR finales (52.0 % real), con 16.00 EUR de IVA incluido y 80.00 EUR netos."
+  - question: "Cuánto volumen extra debe vender un comercio para compensar un descuento?"
+    answer: "Cada descuento se resta íntegramente del margen bruto. En un artículo de 250.00 USD con costo de 100.00 USD (60 % de margen), rebajar a 125.00 USD hunde el margen al 20 % y obliga a vender un +500 % más de unidades (6× ventas) solo para empatar la ganancia total."
+  - question: "Importa el orden en que se aplican dos descuentos porcentuales acumulados?"
+    answer: "Entre porcentajes no importa (30 % y luego 20 % equivale exactamente a 20 % y luego 30 % = 44.0 %). En cambio, un cupón fijo de 15 USD siempre conviene más si se resta DESPUÉS del porcentaje."
 ---
 
-## Matemática Comercial de los Descuentos y Promociones
+En temporada de rebajas, Buen Fin o Black Friday las promociones suelen encadenar **dobles descuentos (`30 % + 20 % extra`)**, **cupones fijos**, **ofertas `3×2` o 2.ª unidad al `50 %`** e impuestos locales. Esta **Calculadora de Descuentos 2026** muestra el porcentaje efectivo real, desglosa IVA incluido o impuesto de venta añadido, recupera precios originales a la inversa y calcula el impacto sobre el margen bruto comercial. Complementa tus cálculos fiscales con la [Calculadora de Impuesto sobre Ventas](/es/calculadoras/calculadora-impuesto-ventas) y la [Calculadora de IVA](/es/calculadoras/calculadora-iva).
 
-Durante campañas comerciales de gran volumen —como rebajas de temporada, liquidaciones de inventario, *Black Friday* o promociones con cupones acumulables— los comercios emplean estructuras de precios que combinan porcentajes de rebaja directos, descuentos escalonados sobre artículos ya rebajados y promociones por volumen. Comprender la aritmética detrás de cada oferta permite verificar en segundos el **precio neto de compra**, el **ahorro monetario real** y el **descuento porcentual efectivo** antes de pasar por caja.
+## Fórmula de Descuentos Sucesivos e Impuestos
 
-En contabilidad minorista y finanzas del consumidor, todo descuento porcentual opera como una reducción proporcional sobre el valor de referencia vigente en cada etapa de la transacción. Dominar el método del **factor complementario** evita errores de cálculo mental y permite comparar ofertas de distinta naturaleza.
+Con precio original `P_0`, primer descuento `d_1`, segundo descuento acumulado `d_2`, cupón fijo `C` y tasa impositiva `t`, el precio final `P_final` resulta:
 
----
+$$P_{\text{final}} = \left(P_0 (1 - d_1)(1 - d_2) - C\right)(1 + t)$$
 
-## Fórmulas Exactas para Calcular Descuentos
+Para variaciones porcentuales generales consulta nuestra [Calculadora de Porcentajes](/es/calculadoras/calculadora-de-porcentajes), la [Calculadora de Disminución Porcentual](/es/calculadoras/calculadora-de-disminucion-porcentual), la [Calculadora de Aumento Porcentual](/es/calculadoras/calculadora-de-aumento-porcentual) y la [Calculadora de Diferencia Porcentual](/es/calculadoras/calculadora-de-diferencia-porcentual).
 
-### 1. Descuento Simple y Método del Complemento
+## Comparativa 2026: Rebajas Acumuladas, 2.ª al `50 %` y Precios con IVA
 
-Dado un precio original ($P_0$) y un porcentaje de descuento único ($d$, expresado entre $0$ y $100$), el ahorro monetario ($A$) y el precio final con descuento ($P_f$) se determinan mediante:
-
-$$
-A = P_0 \times \left( \frac{d}{100} \right) \quad ; \quad P_f = P_0 - A = P_0 \times \left( 1 - \frac{d}{100} \right)
-$$
-
-El término $\left( 1 - \frac{d}{100} \right)$ es el **complemento del descuento** y representa la proporción del precio original que el cliente abona. Ante una rebaja del $35\,\%$, el comprador paga directamente el $65\,\%$ del valor ($P_f = P_0 \times 0,65$).
-
-### 2. Descuentos Sucesivos o Acumulativos (Doble Rebaja)
-
-Cuando sobre un mismo producto se encadenan dos descuentos porcentuales ($d_1$ y $d_2$), la segunda rebaja actúa exclusivamente sobre el subtotal resultante del primer descuento:
-
-$$
-P_f = P_0 \times \left( 1 - \frac{d_1}{100} \right) \times \left( 1 - \frac{d_2}{100} \right)
-$$
-
-El **porcentaje de descuento único equivalente ($d_{\text{eq}}$)** a dos rebajas sucesivas $d_1$ y $d_2$ responde a la ecuación:
-
-$$
-d_{\text{eq}} = d_1 + d_2 - \frac{d_1 \times d_2}{100}
-$$
-
-### 3. Precio Total con Impuestos (IVA / Sales Tax) y Cálculo Inverso
-
-Si el precio de etiqueta no incluye impuestos indirectos y debe añadirse una tasa impositiva ($t$), el desembolso final en caja ($P_{\text{total}}$) y la fórmula inversa para reconstruir el precio original ($P_0$) son:
-
-$$
-P_{\text{total}} = P_f \times \left( 1 + \frac{t}{100} \right) \quad ; \quad P_0 = \frac{P_f}{1 - \frac{d}{100}}
-$$
-
-### Definición de Variables
-* **$P_0$ (Precio Original):** Precio de catálogo o etiqueta antes de promociones (en $€$ o $\text{USD}$).
-* **$d, d_1, d_2$ (Porcentajes de Descuento):** Tasas nominales de rebaja expresadas en porcentaje ($\%$).
-* **$A$ (Ahorro Total):** Importe monetario descontado respecto al precio original ($A = P_0 - P_f$).
-* **$P_f$ (Precio Neto Rebajado):** Importe del artículo tras deducir los descuentos comerciales.
-* **$d_{\text{eq}}$ (Descuento Efectivo Equivalente):** Porcentaje real de ahorro total sobre el precio inicial $P_0$.
-* **$t$ (Tasa de Impuesto):** Porcentaje de Impuesto sobre el Valor Añadido (IVA) o impuesto sobre ventas.
-
----
-
-## Ejemplo Numérico Paso a Paso
-
-Imaginemos la compra de un portátil cuyo precio original sin impuestos es de **$1\,200,00\text{ €}$**. La tienda aplica una rebaja inicial del **$25\,\%$** y un cupón con un **$10\,\%$ adicional** sobre el precio ya rebajado, sujeto a un **$21\,\%$ de IVA**.
-
-1. **Primer descuento ($d_1 = 25\,\%$):**
-   * Primer ahorro: $A_1 = 1\,200,00\text{ €} \times 0,25 = 300,00\text{ €}$.
-   * Subtotal rebajado: $P_1 = 1\,200,00\text{ €} - 300,00\text{ €} = 900,00\text{ €}$.
-2. **Segundo descuento adicional ($d_2 = 10\,\%$):**
-   * Segundo ahorro (sobre $900,00\text{ €}$): $A_2 = 900,00\text{ €} \times 0,10 = 90,00\text{ €}$.
-   * Precio neto final: $P_f = 900,00\text{ €} - 90,00\text{ €} = 810,00\text{ €}$.
-3. **Descuento efectivo equivalente ($d_{\text{eq}}$):**
-   * Ahorro acumulado: $A = 300,00\text{ €} + 90,00\text{ €} = 390,00\text{ €}$.
-   * Rebaja real: $d_{\text{eq}} = 25 + 10 - \frac{25 \times 10}{100} = 32,5\,\%$.
-4. **Incorporación del impuesto ($t = 21\,\%$):**
-   * Cuota de IVA ($170,10\text{ €}$) y total a pagar: $P_{\text{total}} = 810,00\text{ €} \times 1,21 = 980,10\text{ €}$.
-
----
-
-## Tabla de Equivalencias de Descuentos Sucesivos y Promociones
-
-Comparativa entre el descuento aparente anunciado y la **rebaja real efectiva** sobre **$100,00\text{ €}$**:
-
-| Promoción Anunciada | Suma Aparente | Descuento Real ($d_{\text{eq}}$) | Factor Final | Precio ($100\text{ €}$) |
+| Indicador | EE. UU. `30 % + 20 % + $15` | 2.ª al `50 %` (`×2` u.) | Europa `40 % + 20 %` (IVA) | Comercio `25 % + 15 % + €10` |
 | :--- | :--- | :--- | :--- | :--- |
-| **$20\,\% + 10\,\%$ adicional** | $30,00\,\%$ | **$28,00\,\%$** | $0,720$ | $72,00\text{ €}$ |
-| **$30\,\% + 20\,\%$ adicional** | $50,00\,\%$ | **$44,00\,\%$** | $0,560$ | $56,00\text{ €}$ |
-| **$40\,\% + 25\,\%$ adicional** | $65,00\,\%$ | **$55,00\,\%$** | $0,450$ | $45,00\text{ €}$ |
-| **$50\,\% + 20\,\%$ adicional** | $70,00\,\%$ | **$60,00\,\%$** | $0,400$ | $40,00\text{ €}$ |
-| **2.ª unidad al $50\,\%$** | $50,00\,\%$ (2.ª ud.) | **$25,00\,\%$ por ud.** | $0,750$ | $75,00\text{ €}$ |
-| **Promoción $3 \times 2$** | 1 ud. gratis | **$33,33\,\%$ por ud.** | $0,667$ | $66,67\text{ €}$ |
+| **Precio Etiqueta Original** | `$250.00` (`×1`) | `$120.00` (`×2` = `$240`) | `€200.00` (`20 %` IVA incl.) | `€180.00` (`19 %` IVA incl.) |
+| **Tras 1.ª / 2.ª Rebaja** | `$175.00` → `$140.00` | `$90.00` (`25.0 %` real) | `€120.00` → **`€96.00`** | `€135.00` → `€114.75` |
+| **Acumulado Real vs. Suma** | `44.0 %` vs `50 %` (**`-6.0 %`**) | `25.0 %` | `52.0 %` vs `60 %` (**`-8.0 %`**) | `36.25 %` vs `40 %` (**`-3.75 %`**) |
+| **Cupón / Ahorro Unitario** | `-$15.00` / **`$125.00`** (`50 %`) | `$0` / `$30.00` (`$60` total) | `€0` / **`€104.00`** (`52 %`) | `-€10.00` / **`€75.25`** (`41.81 %`) |
+| **Impuesto / IVA Desglosado** | `+$10.31` (`8.25 %` sumado) | `+$6.75` (`$13.50` total) | `€16.00` (IVA incluido) | `€16.72` (IVA incluido) |
+| **Precio Final en Caja** | **`$135.31`** | **`$96.75`** (`$193.50` total) | **`€96.00`** (`€80` neto) | **`€104.75`** (`€88.03` neto) |
+| **Margen Bruto Antes → Después** | `60.0 %` → **`20.0 %`** | `50.0 %` → `33.3 %` | `58.0 %` → `12.5 %` | `50.4 %` → `14.8 %` |
+| **Volumen Extra Equilibrio** | **`+500 %`** (`6×` ventas) | **`+100 %`** (`2×` ventas) | **`+867 %`** (`9.7×` ventas) | **`+486 %`** (`5.9×` ventas) |
 
----
+## Rentabilidad Comercial y Control de Gastos en Compras
 
-## Consejos Prácticos y Trampas Frecuentes en Rebajas
+Si vendes productos en tienda o comercio electrónico, analiza el punto de equilibrio antes de aplicar rebajas agresivas con nuestra [Calculadora de Margen](/es/calculadoras/calculadora-de-margen), la [Calculadora de Punto de Equilibrio](/es/calculadoras/calculadora-de-punto-de-equilibrio), la [Calculadora de ROI](/es/calculadoras/calculadora-de-roi) y la [Calculadora de Comisiones](/es/calculadoras/calculadora-de-comisiones).
 
-* **Regla del artículo de menor valor en ofertas multicompra ($3 \times 2$ o 2.ª unidad):** Cuando combinas productos de distinto precio en una promoción $3 \times 2$ o de segunda unidad al $50\,\%$, la caja aplica la rebaja al **artículo más económico del lote**. Si compras un abrigo de $200\text{ €}$ y una camisa de $40\text{ €}$ con la segunda unidad al $50\,\%$, el ahorro será de solo $20\text{ €}$ ($8,33\,\%$ sobre $240\text{ €}$). Agrupa en compras separadas artículos de precio similar.
-* **Secuencia entre cupones fijos y descuentos porcentuales:** Si combinas un cupón de $20\text{ €}$ y una rebaja del $20\,\%$ en una compra de $150\text{ €}$, verifica el orden de aplicación. Si se descuenta primero el $20\,\%$ y luego los $20\text{ €}$, pagarás $100\text{ €}$; si primero restan los $20\text{ €}$ y luego aplican el $20\,\%$ sobre $130\text{ €}$, abonarás $104\text{ €}$.
-* **Umbrales de envío gratuito:** Comprueba si el pedido mínimo para envío gratis (por ejemplo, $50\text{ €}$) se evalúa sobre el subtotal original o sobre el importe neto rebajado, pues un descuento que deje el carrito en $48,50\text{ €}$ puede añadir gastos de envío.
-* **Verificación del precio histórico de 30 días:** En la Unión Europea y diversas normativas de Latinoamérica, cualquier rebaja anunciada debe calcularse sobre el **precio más bajo registrado en los 30 días previos**, evitando subidas artificiales previas a la campaña.
+Para compras cotidianas, viajes o grandes adquisiciones, combina esta herramienta con la [Calculadora de Propinas](/es/calculadoras/calculadora-de-propinas), la [Calculadora de Divisas](/es/calculadoras/calculadora-de-divisas), la [Calculadora de Reembolso vs. Bajo Interés](/es/calculadoras/calculadora-reembolso-vs-bajo-interes) y la [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion). Protege además tu presupuesto mensual evitando intereses de tarjetas mediante la [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto), la [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros), la [Calculadora de Salario](/es/calculadoras/calculadora-de-salario), [Pago de Tarjetas de Crédito](/es/calculadoras/pago-tarjetas-de-credito), la [Calculadora de Pago Mínimo](/es/calculadoras/calculadora-de-pago-minimo-de-tarjeta-de-credito), la [Calculadora de Pago de Deudas](/es/calculadoras/calculadora-pago-deudas), la [Calculadora de Interés Simple](/es/calculadoras/calculadora-de-interes-simple) y la [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto).
+
+## Preguntas Frecuentes
+
+### Por qué un 30 % de descuento más un 20 % adicional equivale al 44 % y no al 50 %?
+
+Porque los porcentajes se multiplican: `1 - (0.70 × 0.80) = 44.0 %`. Sobre `$250.00` pagas `$140.00` (`$110.00` de ahorro), dejando una brecha del **`6.0 %`** frente a sumar ambos porcentajes.
+
+### El impuesto de venta o IVA se aplica antes o después del descuento porcentual?
+
+Se calcula sobre el precio ya rebajado: sobre `$125.00` netos, un `8.25 %` de impuesto suma **`$10.31`** para un total de **`$135.31`**.
+
+### Cómo calcular el precio original antes de la rebaja a partir del precio rebajado?
+
+Divide entre `(1 - descuento)`: `$140.00 / 0.70 = $200.00` exactos.
+
+### A qué porcentaje real equivale la oferta de segunda unidad al 50 % (BOGO 50)?
+
+En dos artículos idénticos (`$120.00` c/u), equivale al **`25.0 %`** de descuento plano (`$90.00` por unidad antes de impuestos; `$193.50` total con `7.5 %`).
+
+### Cuánto descuento real representa una promoción 3×2 frente a una rebaja directa?
+
+En tres productos del mismo precio equivale al **`33.33 %`** de ahorro unitario.
+
+### Cómo funcionan los descuentos con IVA incluido en Europa frente a Estados Unidos?
+
+En Europa el precio incluye IVA: un `40 % + 20 %` sobre `€200.00` da **`€96.00`** finales (`52 %` real) con **`€16.00`** de IVA incluido (`€80.00` sin IVA).
+
+### Cuánto volumen extra debe vender un comercio para compensar un descuento?
+
+Rebajar un producto de `$250.00` (costo `$100.00`, margen `60 %`) a `$125.00` deja solo `20 %` de margen y exige **`+500 %` más ventas (`6×`)** para igualar el beneficio bruto.
+
+### Importa el orden en que se aplican dos descuentos porcentuales acumulados?
+
+Entre porcentajes no (`30 % + 20 % = 20 % + 30 % = 44 %`), pero un cupón fijo siempre conviene descontarlo después del porcentaje.

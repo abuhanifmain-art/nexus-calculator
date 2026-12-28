@@ -1,87 +1,89 @@
 ---
 title: "Calculateur de Pourcentage de Réduction"
-metaTitle: "Calculateur de Pourcentage de Réduction : Prix Soldé & TVA"
-description: "Calculez instantanément le prix final après remise, l'économie réalisée en euros ou en dollars, le cumul de démarques successives et l'impact de la TVA ou des taxes de vente."
-metaDescription: "Calculez le prix final après réduction, vos économies en euros ou dollars, les démarques cumulées des soldes et la TVA avec notre outil gratuit en ligne."
-metaKeywords: "calculateur pourcentage de réduction, calculer une remise en pourcentage, prix après solde, deuxième démarque cumulée, calcul remise et TVA, économie soldes"
+slug: "percent-off-calculator"
+category: "Financial"
+locale: "fr"
+metaTitle: "Pourcentage de Réduction 2026 : Double Remise & TVA"
+metaDescription: "Calculateur de pourcentage de réduction 2026 : soldes 2e démarque (40 % + 20 % = 52 %), TVA incluse, prix d'origine inversé, marge commerciale et CSV."
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Pourquoi deux réductions successives de 30 % puis de 20 % ne donnent-elles pas 50 % de remise ?"
-    answer: "Lors d'une deuxième démarque, le second pourcentage ne s'applique pas sur le prix d'origine, mais sur le prix déjà réduit après la première remise. Sur un article à 100 €, la première remise de 30 % abaisse le prix à 70 €. La seconde remise de 20 % porte alors sur ces 70 € (soit 14 € d'économie supplémentaire), amenant le prix final à 56 €. Le rabais réel cumulé est donc de 44 %, et non de 50 %."
-  - question: "La réduction s'applique-t-elle sur le prix hors taxes (HT) ou toutes taxes comprises (TTC) ?"
-    answer: "En France, en Belgique et en Suisse, les prix destinés aux particuliers sont affichés TTC : la réduction en pourcentage s'applique directement sur le prix étiqueté. Au Canada (notamment au Québec avec la TPS et la TVQ) ou en facturation B2B, la remise s'applique d'abord sur le prix hors taxes, puis la taxe est calculée sur le montant net remisé. Mathématiquement, appliquer 20 % de rabais avant ou après une TVA proportionnelle donne exactement le même montant final."
-  - question: "Quelle est la différence financière entre une remise de 33,3 % et une offre « 2 achetés, le 3e offert » ?"
-    answer: "Une offre « 2 achetés, le 3e offert » n'équivaut à une réduction de 33,33 % que si les trois articles coûtent exactement le même prix. En pratique, les enseignes offrent systématiquement l'article le moins cher des trois. Si vous achetez deux articles à 80 € et un troisième à 30 €, l'économie de 30 € sur un panier total de 190 € ne représente qu'une remise réelle de 15,79 %."
-  - question: "Comment retrouver le prix initial d'un article à partir de son prix soldé et du taux de réduction ?"
-    answer: "N'ajoutez jamais le pourcentage de remise au prix soldé. Divisez le prix payé par le coefficient multiplicateur de la remise, soit (1 - Taux/100). Par exemple, si vous payez 60 € après une réduction de 25 %, divisez 60 par 0,75 : le prix initial avant soldes était de 80 €."
-  - question: "Comment vérifier qu'un prix barré en période de soldes n'a pas été gonflé artificiellement ?"
-    answer: "Depuis l'entrée en vigueur de la directive européenne Omnibus (transposée dans le Code de la consommation français et belge), tout commerçant annonçant une réduction de prix doit afficher comme prix barré de référence le tarif le plus bas qu'il a pratiqué au cours des 30 jours précédant la promotion."
+  - question: "Pourquoi -40 % puis -20 % supplémentaires en soldes donnent -52 % et non -60 % ?"
+    answer: "Les démarques successives se multiplient au lieu de s'additionner. Sur un article à 200,00 EUR TTC, la première remise de 40 % descend le prix à 120,00 EUR ; la 2e démarque de 20 % s'applique sur 120,00 EUR (-24,00 EUR) pour un prix soldé de 96,00 EUR — soit 52,0 % réels (un écart naïf de 8,0 %)."
+  - question: "Comment fonctionne la TVA incluse (TTC) lors des soldes en France par rapport aux États-Unis ?"
+    answer: "En France, les prix affichés incluent déjà la TVA de 20 %. Sur notre article soldé à 96,00 EUR TTC, le montant final payé en caisse est exactement 96,00 EUR, dont 16,00 EUR de TVA incluse et 80,00 EUR HT. Aux États-Unis, la taxe de vente s'ajoute après la remise."
+  - question: "Comment retrouver le prix d'origine avant solde à partir du prix soldé ?"
+    answer: "Divisez le prix soldé par (1 moins le taux de remise) : Prix initial = Prix soldé / (1 - d). Pour un article vendu 96,00 EUR après -40 %, diviser 96,00 par 0,60 restitue exactement 160,00 EUR."
+  - question: "À quel pourcentage réel équivaut l'offre « Le 2e à -50 % » ?"
+    answer: "Pour deux articles de prix identique, le 2e à -50 % équivaut à exactement 25,0 % de réduction sur l'ensemble du panier. Si le second article coûte moins cher, la remise effective tombe sous 25 %."
+  - question: "Que vaut une offre « 2 achetés = 1 offert » face à une remise directe ?"
+    answer: "Sur trois articles au même prix, 2 achetés = 1 offert correspond à 33,33 % de réduction unitaire — mieux qu'une remise de 25 % ou 30 %, mais moins avantageux que -40 % ou une double démarque 30 % + 20 % (44 %)."
+  - question: "Comment cumuler un code promo en euros avec un pourcentage de réduction ?"
+    answer: "Sur 180,00 EUR avec -25 % (-45,00 EUR → 135,00 EUR), puis -15 % (-20,25 EUR → 114,75 EUR) et un bon fixe de 10,00 EUR, le prix final tombe à 104,75 EUR — une remise effective globale de 41,81 %."
+  - question: "Combien de volume supplémentaire un commerçant doit-il vendre après une forte remise ?"
+    answer: "La remise ampute intégralement la marge brute HT. Sur un produit à 200,00 EUR TTC (166,67 EUR HT, coût d'achat 70,00 EUR HT, marge 58,0 %), une double démarque 40 % + 20 % réduit la marge à 12,5 % et impose +867 % de volume de ventes pour préserver la marge globale."
+  - question: "L'ordre de deux remises en pourcentage modifie-t-il le prix final ?"
+    answer: "Non : -40 % puis -20 % produit exactement le même prix (-52 %) que -20 % puis -40 %. En revanche, déduire un bon d'achat fixe APRÈS le pourcentage est toujours plus avantageux pour le client."
 ---
 
-Qu'il s'agisse de vérifier une étiquette pendant les soldes saisonniers, de négocier une remise commerciale sur un devis professionnel ou de comparer des codes promotionnels en ligne, maîtriser le calcul de pourcentage de réduction évite les illusions d'optique marketing. Ce calculateur détermine avec exactitude le prix net à payer, le montant économisé, le taux de rabais effectif lors de démarques successives ainsi que l'incidence de la TVA ou des taxes de vente locales.
+Pendant les **soldes d'hiver et d'été**, les démarques successives (« `-40 %` + `-20 %` supplémentaires »), codes promo fixes et offres « 2e à `-50 %` » créent une illusion d'addition fréquente. Notre **Calculateur de Pourcentage de Réduction 2026** calcule instantanément le taux cumulé réel, extrait la **TVA incluse (`TTC → HT`)**, retrouve un prix avant solde à l'envers et mesure l'impact sur la **marge brute commerciale**. Pour des calculs fiscaux dédiés, utilisez notre [Calculateur TVA](/fr/calculatrices/calculateur-tva) et la [Calculatrice Taxe de Vente](/fr/calculatrices/calculatrice-taxe-de-vente).
 
-## Formules mathématiques du prix remisé et de l'économie nette
+## Formule des Remises Successives et Prix TTC
 
-Il existe deux méthodes complémentaires pour calculer un prix après réduction à partir du prix initial ($P_{\text{initial}}$) et du taux de remise ($R$ exprimé en pourcentage).
+Pour un prix initial `P_0`, une première remise `d_1`, une seconde démarque `d_2`, un code promo fixe `C` et un taux de taxe ajouté `t` (`0` lorsque le prix affiché est déjà TTC), le prix final `P_final` vaut :
 
-### 1. La méthode par soustraction de la remise
-Cette approche décompose l'opération en deux étapes en isolant d'abord la valeur monétaire de l'économie réalisée :
+$$P_{\text{final}} = \left(P_0 (1 - d_1)(1 - d_2) - C\right)(1 + t)$$
 
-$$\text{Économie} = P_{\text{initial}} \times \frac{R}{100} \qquad \text{puis} \qquad P_{\text{final}} = P_{\text{initial}} - \text{Économie}$$
+Pour tout autre calcul de variation, accédez à la [Calculatrice de Pourcentage](/fr/calculatrices/calculatrice-de-pourcentage), la [Calculatrice de Diminution en Pourcentage](/fr/calculatrices/calculatrice-de-diminution-en-pourcentage), la [Calculatrice d'Augmentation en Pourcentage](/fr/calculatrices/calculatrice-d-augmentation-en-pourcentage) et la [Calculatrice de Différence en Pourcentage](/fr/calculatrices/calculatrice-de-difference-en-pourcentage).
 
-### 2. La méthode directe par coefficient multiplicateur
-Utilisée par les acheteurs professionnels, les experts-comptables et les caisses enregistreuses, cette formule permet d'obtenir le prix net en une seule opération en calculant directement la part du prix qui reste à payer (le complément à $100\,\%$) :
+## Repères Chiffrés 2026 : Soldes France TTC, Allemagne & USA
 
-$$P_{\text{final}} = P_{\text{initial}} \times \left(1 - \frac{R}{100}\right)$$
+| Indicateur Clé | France *Soldes* (`40 % + 20 %`) | Europe (`25 % + 15 % + 10 €`) | USA (`30 % + 20 % + $15`) | 2e à `-50 %` (`×2` u.) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Prix Affiché Initial** | `200,00 €` TTC (`20 %` TVA) | `180,00 €` (`19 %` MwSt.) | `$250.00` HT | `$120.00` (`×2` = `$240`) |
+| **Après 1re / 2e Démarque** | `120,00 €` → **`96,00 €`** | `135,00 €` → `114,75 €` | `$175.00` → `$140.00` | `$90.00` (`25,0 %` réel) |
+| **Cumul Réel vs. Somme (Écart)** | `52,0 %` vs `60 %` (**`-8,0 %`**) | `36,25 %` vs `40 %` (**`-3,75 %`**) | `44,0 %` vs `50 %` (**`-6,0 %`**) | `25,0 %` |
+| **Code Promo / Économie** | `0 €` / **`104,00 €`** (`52 %`) | `-10,00 €` / **`75,25 €`** (`41,81 %`) | `-$15.00` / **`$125.00`** (`50 %`) | `$0` / `$30.00` (`$60` panier) |
+| **TVA Incluse / Taxe Ajoutée** | `16,00 €` (TVA incluse) | `16,72 €` (TVA incluse) | `+$10.31` (`8,25 %` ajoutée) | `+$6.75` (`$13.50` panier) |
+| **Prix Final en Caisse** | **`96,00 €` TTC** (`80,00 €` HT) | **`104,75 €`** (`88,03 €` HT) | **`$135.31`** | **`$96.75`** (`$193.50` total) |
+| **Marge HT Avant → Après** | `58,0 %` → `12,5 %` | `50,4 %` → `14,8 %` | `60,0 %` → **`20,0 %`** | `50,0 %` → `33,3 %` |
+| **Hausse Volume Équilibre** | **`+867 %`** (`9,7×` ventes) | **`+486 %`** (`5,9×` ventes) | **`+500 %`** (`6×` ventes) | **`+100 %`** (`2×` ventes) |
 
-Ainsi, une réduction de $35\,\%$ signifie qu'il vous reste $65\,\%$ du tarif initial à régler : il suffit de multiplier le prix affiché par le coefficient **$0{,}65$**.
+## Pilotage de la Marge Commerciale et Budget Achats
 
-## La mécanique des démarques cumulées : pourquoi les pourcentages ne s'additionnent jamais
+Pour les e-commerçants et boutiques, évaluez précisément votre seuil de rentabilité avant de lancer une démarque avec notre [Calculatrice de Marge](/fr/calculatrices/calculatrice-de-marge), le [Calculateur de Seuil de Rentabilité](/fr/calculatrices/calculateur-de-seuil-de-rentabilite), le [Calculateur de ROI](/fr/calculatrices/calculateur-de-roi) et le [Calculateur de Commission](/fr/calculatrices/calculateur-de-commission).
 
-En fin de soldes d'hiver ou d'été, les boutiques proposent fréquemment une « deuxième démarque » (par exemple $-20\,\%$ supplémentaires sur un article déjà soldé à $-40\,\%$). L'erreur la plus courante consiste à additionner les deux taux en pensant bénéficier de $-60\,\%$.
+Côté acheteurs, comparez pourboires, achats en devises et remises auto via le [Calculateur de Pourboire](/fr/calculatrices/calculateur-de-pourboire), le [Convertisseur de Devises](/fr/calculatrices/convertisseur-de-devises), la [Calculatrice Remise en Argent ou Taux Bas](/fr/calculatrices/calculatrice-remise-en-argent-ou-taux-bas) et la [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation). Gardez la maîtrise de votre budget avec le [Calculateur de Budget](/fr/calculatrices/calculateur-budget), la [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne), la [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire), [Remboursement Cartes de Crédit](/fr/calculatrices/remboursement-cartes-de-credit), la [Calculatrice de Paiement Minimum Carte](/fr/calculatrices/calculatrice-de-paiement-minimum-carte-de-credit), le [Calculateur de Remboursement de Dette](/fr/calculatrices/calculateur-remboursement-dette), le [Calculateur d'Intérêt Simple](/fr/calculatrices/calculateur-d-interet-simple) et la [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes).
 
-En réalité, chaque remise successive s'applique sur le sous-total résultant de l'opération précédente. Avec un premier taux de réduction $R_1$ suivi d'un second taux $R_2$, le prix final se calcule par le produit des coefficients multiplicateurs :
+## Foire aux Questions
 
-$$P_{\text{final}} = P_{\text{initial}} \times \left(1 - \frac{R_1}{100}\right) \times \left(1 - \frac{R_2}{100}\right)$$
+### Pourquoi -40 % puis -20 % supplémentaires en soldes donnent -52 % et non -60 % ?
 
-Le **taux de réduction global effectif** ($R_{\text{effectif}}$) est donc égal à :
+Les remises se multiplient : `1 - (0,60 × 0,80) = 52,0 %`. Sur `200,00 €`, le prix tombe à `120,00 €` puis à **`96,00 €`** — un écart de **`8,0 %`** face à une addition naïve.
 
-$$R_{\text{effectif}} = \left[1 - \left(1 - \frac{R_1}{100}\right) \times \left(1 - \frac{R_2}{100}\right)\right] \times 100$$
+### Comment fonctionne la TVA incluse (TTC) lors des soldes en France par rapport aux États-Unis ?
 
-Pour une première remise de $40\,\%$ (coefficient $0{,}60$) suivie d'une seconde remise de $20\,\%$ (coefficient $0{,}80$), le coefficient combiné vaut $0{,}60 \times 0{,}80 = 0{,}48$. Vous payez $48\,\%$ du tarif initial, soit une **réduction réelle de $52\,\%$** (et non de $60\,\%$).
+En France, le prix soldé de **`96,00 €` TTC** inclut déjà **`16,00 €`** de TVA à `20 %` (`80,00 €` HT) ; aux États-Unis la taxe s'ajoute en caisse.
 
-## Études de cas chiffrées : soldes en euros (TTC) et achats au Québec avec TPS/TVQ
+### Comment retrouver le prix d'origine avant solde à partir du prix soldé ?
 
-### Cas n° 1 : Achat en France ou en Belgique avec double démarque et bon fixe
-Un manteau est affiché au prix de départ de **$320{,}00\text{ € TTC}$**. L'enseigne applique une première démarque de **$30\,\%$**, puis une offre de **$15\,\%$ supplémentaires**, à laquelle vous ajoutez un chèque-fidélité de **$10{,}00\text{ €}$** déduit en caisse à la fin.
+Divisez par `(1 - remise)` : `96,00 € / (1 - 0,40) = 160,00 €`.
 
-1. **Après la 1re démarque ($-30\,\%$)** : $320{,}00\text{ €} \times 0{,}70 = 224{,}00\text{ €}$
-2. **Après la 2e démarque ($-15\,\%$ sur le prix soldé)** : $224{,}00\text{ €} \times 0{,}85 = 190{,}40\text{ €}$
-3. **Déduction du bon de fidélité fixe ($-10{,}00\text{ €}$)** : $190{,}40\text{ €} - 10{,}00\text{ €} = \mathbf{180{,}40\text{ €}}$
+### À quel pourcentage réel équivaut l'offre « Le 2e à -50 % » ?
 
-Vous réglez **$180{,}40\text{ €}$** au lieu de $320{,}00\text{ €}$. Votre économie totale s'élève à **$139{,}60\text{ €}$**, soit un taux de réduction réel global de **$43{,}63\,\%$**.
+Pour deux articles identiques, cela équivaut exactement à **`25,0 %`** de réduction sur le lot.
 
-### Cas n° 2 : Achat au Canada (prix hors taxes + TPS et TVQ)
-Au Québec, un ordinateur portable est affiché à **$1\,200{,}00\text{ \$ CAD}$** (hors taxes) avec un rabais de **$25\,\%$**. Le taux combiné des taxes de vente (TPS fédérale de $5\,\%$ + TVQ provinciale de $9{,}975\,\%$) est de **$14{,}975\,\%$**.
+### Que vaut une offre « 2 achetés = 1 offert » face à une remise directe ?
 
-* **Prix net hors taxes après remise de 25 %** : $1\,200{,}00\text{ \$} \times 0{,}75 = 900{,}00\text{ \$ CAD}$
-* **Taxes sur le montant remisé** : $900{,}00\text{ \$} \times 0{,}14975 = 134{,}78\text{ \$ CAD}$
-* **Total final taxes incluses** : $900{,}00\text{ \$} + 134{,}78\text{ \$} = \mathbf{1\,034{,}78\text{ \$ CAD}}$
+Sur trois articles au même prix, cela représente **`33,33 %`** de réduction unitaire.
 
-La remise de $25\,\%$ vous fait économiser $300{,}00\text{ \$}$ sur l'appareil et réduit votre facture fiscale de $44{,}92\text{ \$}$, soit un gain total de **$344{,}92\text{ \$ CAD}$**.
+### Comment cumuler un code promo en euros avec un pourcentage de réduction ?
 
-## Barème de référence : coefficients et démarques combinées
+Sur `180,00 €` avec `-25 %`, `-15 %` puis `-10 €`, le prix final est **`104,75 €`** (`41,81 %` de remise globale).
 
-| Remise Initiale | Coefficient | + 10 % suppl. | + 20 % suppl. | + 30 % suppl. | Prix sur 100 € (+ 20 %) |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **- 10 %** | $\times 0{,}90$ | - 19,0 % | - 28,0 % | - 37,0 % | 72,00 € |
-| **- 20 %** | $\times 0{,}80$ | - 28,0 % | - 36,0 % | - 44,0 % | 64,00 € |
-| **- 25 %** | $\times 0{,}75$ | - 32,5 % | - 40,0 % | - 47,5 % | 60,00 € |
-| **- 30 %** | $\times 0{,}70$ | - 37,0 % | - 44,0 % | - 51,0 % | 56,00 € |
-| **- 40 %** | $\times 0{,}60$ | - 46,0 % | - 52,0 % | - 58,0 % | 48,00 € |
-| **- 50 %** | $\times 0{,}50$ | - 55,0 % | - 60,0 % | - 65,0 % | 40,00 € |
+### Combien de volume supplémentaire un commerçant doit-il vendre après une forte remise ?
 
-## Pièges commerciaux et astuces pour décrypter les promotions
+Passer une marge HT de `58,0 %` à `12,5 %` sur notre exemple français exige **`+867 %` de volume** pour maintenir la marge totale.
 
-1. **Ordre d'application entre pourcentage et bon d'achat fixe** : Sur un panier de $100\text{ €}$ avec $-20\,\%$ et un bon de $-15\text{ €}$, le commerçant applique le pourcentage en premier ($100 \times 0{,}80 - 15 = 65\text{ €}$), plus avantageux que de déduire les $15\text{ €}$ avant les $-20\,\%$ ($68\text{ €}$).
-2. **Seuil de livraison gratuite perdu après remise** : En commerce électronique, le franco de port (souvent fixé à $50\text{ €}$) est évalué **après** réduction. Une remise de $10\,\%$ abaissant un panier de $52\text{ €}$ à $46{,}80\text{ €}$ peut déclencher $5{,}90\text{ €}$ de frais d'expédition.
-3. **Astuce de calcul mental par tranches de 10 % et 5 %** : Décalez la virgule d'un rang vers la gauche pour obtenir $10\,\%$. Sur un article à $84\text{ €}$, $10\,\%$ valent $8{,}40\text{ €}$ et $5\,\%$ valent $4{,}20\text{ €}$. Pour $-35\,\%$, multipliez $8{,}40\text{ €}$ par $3$ ($25{,}20\text{ €}$) et ajoutez $4{,}20\text{ €}$, soit $29{,}40\text{ €}$ de remise.
+### L'ordre de deux remises en pourcentage modifie-t-il le prix final ?
+
+Non (`40 %` puis `20 %` = `20 %` puis `40 %` = `52 %`), mais appliquer un bon fixe en euros après les pourcentages fait économiser davantage.

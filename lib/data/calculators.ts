@@ -3104,30 +3104,55 @@ Use Mode 2 to verify your business meets the 1.25x lender DSCR threshold and Mod
     },
     title: "Percent Off Calculator",
     category: "Financial",
-    description: "Calculate the discount amount and final price after a percentage off, optionally including sales tax.",
+    description: "Calculate single and stacked double discounts, promo coupons, US sales tax or EU VAT-inclusive prices, reverse original sticker price, BOGO equivalence, and retailer gross-margin breakeven volume.",
     meta: {
-      title: "Percent Off Calculator | Discount & Sales Tax",
-      description: "Free percent off calculator. Quickly find out the final price after applying a percentage discount, and see the impact of sales tax on your purchase.",
-      keywords: "percent off calculator, discount calculator, sale price calculator, sales tax calculator, final price, calculate discount",
-      lastUpdated: "2025-03-01"
+      title: "Percent Off Calculator 2026: Double Discount & Tax",
+      description: "Free 2026 percent off calculator for single and stacked double discounts, promo coupons, US sales tax or EU VAT, reverse original price, margin & CSV.",
+      keywords: "percent off calculator 2026, stacked discount calculator, double discount 30 plus 20, reverse original price calculator, bogo 50 off equivalent, retail margin discount",
+      lastUpdated: "2026-12-25"
     },
-    fields: [],
-    logicModule: "financial",
-    seoContent: `
-## How to Use the Percent Off Calculator
-
-Whether you're shopping in a store during a big sale or buying items online with a promo code, figuring out exactly how much you will pay can sometimes be confusing. The Percent Off Calculator takes the guesswork out of discounts.
-
-### Calculating Discounts and Taxes
-
-1. **Original Price:** Enter the sticker price or original cost of the item before any discounts are applied.
-2. **Discount Percentage:** Enter the percent off (e.g., 20 for a 20% off sale). The calculator will instantly show the amount saved and the new discounted price.
-3. **Sales Tax (Optional):** If applicable, enter your local sales tax percentage. The calculator will figure out the tax amount based on the *discounted* price and add it to give you the exact final amount you need to pay at checkout.
-
-### The Value of Knowing the Real Price
-
-Understanding the final cost helps you budget effectively and compare different deals. Sometimes a "Buy One Get One 50% Off" deal might be better or worse than a straight "25% Off" standard discount depending on your needs. Use this calculator on the go to ensure you are getting the value you expect.
-    `
+    translations: {
+      es: {
+        title: "Calculadora de Descuentos y Rebajas (%)",
+        description: "Calcula descuentos simples y dobles acumulados, cupones fijos, IVA incluido o impuesto de venta, precio original inverso, equivalencia 3×2/2×1 y margen comercial.",
+        meta: {
+          title: "Calculadora de Descuentos 2026: Doble Rebaja e IVA",
+          description: "Calculadora de descuentos 2026: rebajas acumuladas (30% + 20% = 44%), cupones, IVA o impuesto de venta, precio original inverso, margen comercial y CSV.",
+          keywords: "calculadora de descuentos 2026, doble descuento acumulado, calcular precio original rebaja, equivalencia 3x2 descuento, margen comercial descuento",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculateur de Pourcentage de Réduction",
+        description: "Calculez vos soldes, doubles démarques cumulées, codes promo, prix TTC/HT avec TVA incluse, prix initial inversé et impact sur la marge commerciale.",
+        meta: {
+          title: "Pourcentage de Réduction 2026 : Double Remise & TVA",
+          description: "Calculateur de pourcentage de réduction 2026 : soldes 2e démarque (40 % + 20 % = 52 %), TVA incluse, prix d'origine inversé, marge commerciale et CSV.",
+          keywords: "calculateur pourcentage reduction 2026, calcul soldes double demarque, retrouver prix initial avant solde, tva incluse remise, marge commerciale",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Prozent-Rabatt-Rechner & Doppelrabatt",
+        description: "Berechnen Sie Einzel- und Doppelrabatte, Gutscheine, 19 % MwSt. brutto/netto, Ursprungspreis rückwärts sowie Handelsmarge und Break-even-Absatzmenge.",
+        meta: {
+          title: "Prozent-Rabatt-Rechner 2026: Doppelrabatt & MwSt.",
+          description: "Prozent-Rabatt-Rechner 2026: Doppelrabatt (25 % + 15 % = 36,25 %), Gutschein, 19 % MwSt., Ursprungspreis rückwärts berechnen, Handelsmarge und CSV.",
+          keywords: "prozent rabatt rechner 2026, doppelrabatt berechnen, ursprungspreis vor rabatt, mehrwertsteuer rabatt brutto netto, handelsmarge break even",
+          lastUpdated: "2026-12-25"
+        }
+      }
+    },
+    fields: [
+      { id: "originalPrice", label: "Original Price", type: "currency", defaultValue: 250, min: 0, step: 10 },
+      { id: "primaryDiscountPct", label: "Primary Discount (%)", type: "percent", defaultValue: 30, min: 0, max: 100, step: 1 },
+      { id: "extraDiscountPct", label: "Extra Stacked Discount (%)", type: "percent", defaultValue: 20, min: 0, max: 100, step: 1 },
+      { id: "fixedCoupon", label: "Fixed Promo Coupon", type: "currency", defaultValue: 15, min: 0, step: 5 },
+      { id: "salesTaxPct", label: "Sales Tax / VAT (%)", type: "percent", defaultValue: 8.25, min: 0, max: 50, step: 0.25 },
+      { id: "quantity", label: "Quantity", type: "number", defaultValue: 1, min: 1, max: 10000, step: 1 },
+      { id: "unitCost", label: "Merchant Unit Cost (COGS)", type: "currency", defaultValue: 100, min: 0, step: 5 },
+    ],
+    logicModule: "financial"
   },
   {
     slug: "401k-calculator",

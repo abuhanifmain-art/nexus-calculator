@@ -1,102 +1,89 @@
 ---
-title: "Prozent-Rabatt-Rechner"
-metaTitle: "Prozent-Rabatt-Rechner: Endpreis & Ersparnis berechnen"
-description: "Ermitteln Sie sofort Endpreis, absolute Ersparnis, kombinierte Rabattstaffeln und den Einfluss von Mehrwertsteuer oder Skonto auf Ihren Einkaufspreis."
-metaDescription: "Prozent-Rabatt-Rechner für Einzel- und Mehrfachrabatte: Endpreis, Ersparnis in Euro, Skonto und Mehrwertsteuer exakt berechnen – ohne Rabattfallen."
-metaKeywords: "Prozent-Rabatt-Rechner, Rabatt berechnen, Endpreis nach Rabatt, Mehrfachrabatt Formel, Skonto berechnen, Prozentrechnung Einkauf, Mehrwertsteuer Rabatt, UVP Vergleich"
+title: "Prozent-Rabatt-Rechner & Doppelrabatt"
+slug: "percent-off-calculator"
+category: "Financial"
+locale: "de"
+metaTitle: "Prozent-Rabatt-Rechner 2026: Doppelrabatt & MwSt."
+metaDescription: "Prozent-Rabatt-Rechner 2026: Doppelrabatt (25 % + 15 % = 36,25 %), Gutschein, 19 % MwSt., Ursprungspreis rückwärts berechnen, Handelsmarge und CSV."
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Warum ergeben 30 % Rabatt plus 20 % Extra-Rabatt nicht 50 % Ersparnis?"
-    answer: "Bei kombinierten Aktionen wirkt der zweite Rabatt nicht auf den ursprünglichen Listenpreis, sondern auf den bereits reduzierten Zwischenpreis. Bei 100,00 € senken 30 % den Preis zunächst auf 70,00 €. Weitere 20 % davon entsprechen 14,00 €, sodass der Endpreis 56,00 € beträgt. Die reale Gesamtersparnis liegt damit bei 44 % statt 50 %."
-  - question: "Spielt es bei der Mehrwertsteuer eine Rolle, ob der Rabatt auf den Netto- oder Bruttopreis wirkt?"
-    answer: "Bei reinen Prozentrabatten bleibt das Endergebnis identisch, weil die Multiplikation kommutativ ist: Ein Artikel für 100,00 € netto mit 20 % Rabatt und 19 % Umsatzsteuer kostet 100 € × 0,80 × 1,19 = 95,20 € brutto – genauso wie 119,00 € brutto × 0,80. Abweichungen entstehen erst, wenn fixe Euro-Gutscheine oder Versandkosten hinzukommen."
-  - question: "Wie berechne ich den ursprünglichen Preis aus dem reduzierten Endpreis zurück?"
-    answer: "Teilen Sie den reduzierten Endpreis durch den verbliebenen Zahlungsanteil, also durch (1 − Rabatt ÷ 100). Kostet eine Jacke nach 30 % Preisnachlass noch 84,00 €, entsprechen diese 84,00 € genau 70 % des Ursprungspreises. Die Rechnung 84,00 € ÷ 0,70 liefert den korrekten Originalpreis von 120,00 €. Wer stattdessen 30 % auf 84,00 € aufschlägt, landet fälschlicherweise bei 109,20 €."
-  - question: "Worin unterscheiden sich Rabatt, Skonto und Cashback im Handel?"
-    answer: "Ein Rabatt mindert den Kaufpreis sofort auf der Rechnung. Skonto ist ein zusätzlicher prozentualer Nachlass für schnelle Bezahlung innerhalb einer kurzen Frist (häufig 2 % binnen 10 Tagen) und senkt ebenfalls die Bemessungsgrundlage der Umsatzsteuer. Cashback hingegen wird erst nach dem Kauf erstattet und reduziert den ursprünglichen Rechnungsbetrag nicht."
-  - question: "Wie schützt die 30-Tage-Regel der Preisangabenverordnung vor Scheinrabatten?"
-    answer: "Nach § 11 der deutschen Preisangabenverordnung (PAngV) und der zugrunde liegenden EU-Richtlinie müssen Händler bei jeder Preisermäßigung den niedrigsten Gesamtpreis angeben, den sie innerhalb der letzten 30 Tage verlangt haben. Dadurch wird verhindert, dass Preise kurz vor Aktionswochen künstlich angehoben werden, um hohe Rabatte vorzutäuschen."
+  - question: "Warum ergeben 25 % Rabatt plus 15 % Extra-Rabatt nur 36,25 % statt 40 %?"
+    answer: "Gestaffelte Rabatte werden nacheinander multipliziert statt addiert. Auf 180,00 EUR Brutto senken 25 % den Preis auf 135,00 EUR; die zusätzlichen 15 % beziehen sich nur auf 135,00 EUR (-20,25 EUR) und führen zu 114,75 EUR — exakt 36,25 % Gesamtrabatt (3,75 % Rechenfalle)."
+  - question: "Wie wird die deutsche Mehrwertsteuer (19 % MwSt.) bei Rabatten berücksichtigt?"
+    answer: "In Deutschland enthalten Ladenpreise bereits 19 % MwSt. (Brutto). Nach 25 % + 15 % + 10 EUR Gutschein auf 180,00 EUR zahlen Sie exakt 104,75 EUR an der Kasse; darin enthalten sind 16,72 EUR MwSt. bei 88,03 EUR Netto-Warenwert."
+  - question: "Wie berechne ich den ursprünglichen Preis vor dem Rabatt rückwärts?"
+    answer: "Teilen Sie den Aktionspreis durch (1 minus Rabattsatz): Ursprungspreis = Aktionspreis / (1 - d). Bei 114,75 EUR nach 25 % Rabatt ergibt 114,75 / 0,75 exakt 153,00 EUR."
+  - question: "Welchem echten Rabatt entspricht die Aktion „2. Artikel 50 % günstiger“?"
+    answer: "Bei zwei gleich teuren Artikeln entspricht dies exakt 25,0 % Gesamtrabatt. Ist der zweite Artikel günstiger, fällt der reale Rabatt unter 25 %."
+  - question: "Welchem Prozentrabatt entspricht eine „3 für 2“-Aktion?"
+    answer: "Bei drei identischen Preisen entspricht „3 für 2“ genau 33,33 % Rabatt pro Stück — besser als 25 % oder 30 %, aber schwächer als 40 % oder 30 % + 20 % Doppelrabatt (44 %)."
+  - question: "Wie wirken sich zusätzliche Euro-Gutscheine auf den Effektiv-Rabatt aus?"
+    answer: "Auf 180,00 EUR heben 10,00 EUR Gutschein nach 25 % + 15 % den Effektiv-Rabatt von 36,25 % auf 41,81 % (75,25 EUR Ersparnis, Endpreis 104,75 EUR)."
+  - question: "Wie viel mehr Stückzahl muss ein Händler nach einem Rabatt verkaufen, um den Gewinn zu halten?"
+    answer: "Rabatte schmälern zu 100 % den Rohertrag. Im deutschen Beispiel (180 EUR Brutto = 151,26 EUR Netto, Einkauf 75 EUR, 50,4 % Marge) drückt der Rabatt auf 104,75 EUR die Marge auf 14,8 % — für denselben Gesamtgewinn sind +486 % mehr Absatz (5,9× Menge) nötig."
+  - question: "Spielt die Reihenfolge bei zwei prozentualen Rabatten eine Rolle?"
+    answer: "Nein — 25 % und dann 15 % ergibt denselben Preis wie 15 % und dann 25 % (36,25 %). Ein fester Euro-Gutschein spart hingegen mehr, wenn er NACH dem Prozentrabatt abgezogen wird."
 ---
 
-Im Einzelhandel, bei saisonalen Schlussverkäufen oder in gewerblichen Einkaufsverhandlungen begegnen uns Prozentabschläge täglich. Gleichzeitig setzen Handelsketten bewusst verschachtelte Aktionsmechaniken ein – etwa doppelte Nachlässe, sogenannte „Mehrwertsteuer geschenkt“-Wochenenden oder Mengenaktionen –, deren tatsächlicher Preisvorteil im Kopf leicht überschätzt wird. Der **Prozent-Rabatt-Rechner** übersetzt jede Rabattangabe unmittelbar in den zahlbaren Endpreis, die exakte Ersparnis in Euro und den effektiven Gesamtrabatt über mehrere Stufen hinweg.
+Ob Schlussverkauf, Black Week oder Online-Gutschein: Händler kombinieren immer häufiger **Doppelrabatte (`25 % + 15 % extra`)**, **Euro-Gutscheine** und **Mehrkauf-Aktionen (`3 für 2`)**. Unser **Prozent-Rabatt-Rechner 2026** berechnet den exakten Kassenpreis, entlarvt die Additionsfalle, weist die **enthaltene `19-%`-Mehrwertsteuer** aus, ermittelt Ursprungspreise rückwärts und berechnet die **Handelsmarge inkl. Break-even-Absatzmenge**. Für reine Steuerberechnungen stehen zudem unser [Mehrwertsteuer-Rechner](/de/rechner/mehrwertsteuer-rechner) und [Umsatzsteuerrechner](/de/rechner/umsatzsteuerrechner) bereit.
 
-## Die drei Kernformeln der Rabattrechnung
+## Formel für gestaffelte Rabatte & Endpreis
 
-Ein Prozentsatz bezeichnet stets einen Anteil von Hundert (`1 % = 0,01`). Für eine verlässliche Preiskalkulation im Privat- und Geschäftsalltag genügen drei Grundgleichungen.
+Für Ursprungspreis `P_0`, ersten Rabatt `d_1`, zweiten Extra-Rabatt `d_2`, festen Gutschein `C` und etwaige aufzuschlagende Steuer `t` (`0` bei deutschen Bruttopreisen) gilt:
 
-### Einfacher Rabatt und Restfaktor-Abkürzung
+$$P_{\text{final}} = \left(P_0 (1 - d_1)(1 - d_2) - C\right)(1 + t)$$
 
-```
-Rabattbetrag = Ausgangspreis × (p ÷ 100)
-Endpreis     = Ausgangspreis × (1 − p ÷ 100)
-```
+Allgemeine Prozentrechnungen führen Sie mit dem [Prozentrechner](/de/rechner/prozentrechner), dem [Prozentuale-Abnahme-Rechner](/de/rechner/prozentuale-abnahme-rechner), dem [Prozentuale-Steigerung-Rechner](/de/rechner/prozentuale-steigerung-rechner) und dem [Prozentuale-Differenz-Rechner](/de/rechner/prozentuale-differenz-rechner) durch.
 
-Hier steht `Ausgangspreis` für den regulären Listen- oder Referenzpreis vor Abzug und `p` für den Rabattsatz in Prozent. Der Faktor `(1 − p ÷ 100)` heißt **Restfaktor**: Bei `25 %` Preisnachlass zahlen Sie `75 %` des ursprünglichen Betrags und multiplizieren direkt mit `0,75`.
+## 2026er Beispiele: Deutscher Handel (`19 % MwSt.`), EU-Sale & USA
 
-### Gestaffelte Mehrfachrabatte
-
-Werden mehrere prozentuale Nachlässe nacheinander angewendet – etwa Saisonrabatt, Treuecode und Skonto –, multiplizieren sich die jeweiligen Restfaktoren statt einer einfachen Addition der Prozentwerte:
-
-```
-Endpreis_gestaffelt = Ausgangspreis × (1 − p₁ ÷ 100) × (1 − p₂ ÷ 100)
-Effektiver Rabatt   = [ 1 − (1 − p₁ ÷ 100) × (1 − p₂ ÷ 100) ] × 100
-```
-
-Die Reihenfolge der Abzüge verändert den Endpreis nicht: Ob zuerst `25 %` und danach `10 %` abgezogen werden oder umgekehrt, ergibt stets denselben Faktor `0,75 × 0,90 = 0,675` (`32,5 %` Gesamtrabatt).
-
-### Rückwärtsrechnung auf den Ausgangspreis
-
-Kennen Sie lediglich den reduzierten Endpreis und den gewährten Rabattsatz, führt die Division durch den Restfaktor zuverlässig zurück zum ursprünglichen Preis:
-
-```
-Ausgangspreis = Endpreis ÷ (1 − p ÷ 100)
-```
-
-## Rechenbeispiel: Mehrfachrabatt, Skonto und Umsatzsteuer im Einkauf
-
-Ein Handwerksbetrieb erwirbt ein professionelles Lasermessgerät zum Listenpreis von `1.200,00 €` netto. Der Fachhändler gewährt `25 %` Aktionsrabatt, zusätzlich `10 %` Stammkunden-Nachlass auf den reduzierten Nettobetrag sowie `2 %` Skonto bei Überweisung innerhalb von zehn Tagen. Auf den verbleibenden Nettobetrag fallen `19 %` deutsche Umsatzsteuer an.
-
-1. **Aktionsrabatt (`25 %`)**: `1.200,00 € × 0,75 = 900,00 €` (Ersparnis: `300,00 €`).
-2. **Stammkunden-Nachlass (`10 %` auf den Zwischenpreis)**: `900,00 € × 0,90 = 810,00 €` (weitere Ersparnis: `90,00 €`).
-3. **Skonto (`2 %` auf den Rechnungs-Nettobetrag)**: `810,00 € × 0,98 = 793,80 €` netto (Skontoabzug: `16,20 €`).
-4. **Effektiver Gesamtrabatt**: Der kombinierte Restfaktor beträgt `0,75 × 0,90 × 0,98 = 0,6615`. Der reale Nachlass liegt somit bei `(1 − 0,6615) × 100 = 33,85 %` (`406,20 €` Ersparnis) – und nicht bei addierten `37 %` (`444,00 €`). Die typische Schätzabweichung beträgt `37,80 €`.
-5. **Brutto-Endpreis inkl. `19 %` Umsatzsteuer**: `793,80 € × 1,19 = 944,62 €` (darin `150,82 €` Umsatzsteuer).
-
-Die Gegenprobe bestätigt die Kommutativität: Der reguläre Bruttopreis beträgt `1.200,00 € × 1,19 = 1.428,00 €`; multipliziert mit `0,6615` ergeben sich exakt `944,62 €`. Bei `20 %` österreichischer Umsatzsteuer läge der Endpreis bei `952,56 €`, bei `8,1 %` Schweizer Mehrwertsteuer bei `858,10 €` (bei paritätischem Umrechnungskurs).
-
-## Vergleichstabelle: Beworbene Aktion vs. reale Ersparnis
-
-Die Übersicht zeigt anhand eines Warenwerts von `200,00 €` (bzw. preisgleicher Artikel bei Mengenaktionen), wie weit Werbeversprechen und wirksamer Gesamtrabatt im DACH-Handel auseinanderliegen:
-
-| Beworbene Aktion | Vermuteter Rabatt | Wirksamer Rabatt | Endpreis (`200 €` Basis) | Reale Ersparnis |
+| Kennzahl | DE `25 % + 15 % + 10 €` | EU Sale `40 % + 20 %` | US `30 % + 20 % + $15` | 2. Artikel `-50 %` (`×2`) |
 | :--- | :--- | :--- | :--- | :--- |
-| `20 %` + `10 %` Extra-Rabatt | `30,00 %` | `28,00 %` | `144,00 €` | `56,00 €` |
-| `30 %` + `20 %` Extra-Rabatt | `50,00 %` | `44,00 %` | `112,00 €` | `88,00 €` |
-| `50 %` + `20 %` Extra-Rabatt | `70,00 %` | `60,00 %` | `80,00 €` | `120,00 €` |
-| `19 %` MwSt. geschenkt (DE) | `19,00 %` | `15,97 %` | `168,07 €` | `31,93 €` |
-| `20 %` USt. geschenkt (AT) | `20,00 %` | `16,67 %` | `166,67 €` | `33,33 €` |
-| 2. Artikel zum halben Preis (`2 × 100 €`) | `50,00 %` | `25,00 %` | `150,00 €` | `50,00 €` |
-| 3 für 2 (`3 × 100 €` → Basis `300 €`) | `33–50 %` | `33,33 %` | `200,00 €` | `100,00 €` |
+| **Ursprungspreis** | `180,00 €` (`19 %` MwSt.) | `200,00 €` (`20 %` TVA) | `$250.00` Netto | `$120.00` (`×2` = `$240`) |
+| **Nach 1. / 2. Rabatt** | `135,00 €` → `114,75 €` | `120,00 €` → **`96,00 €`** | `$175.00` → `$140.00` | `$90.00` (`25,0 %` eff.) |
+| **Doppelrabatt vs. Summe** | `36,25 %` vs `40 %` (**`-3,75 %`**) | `52,0 %` vs `60 %` (**`-8,0 %`**) | `44,0 %` vs `50 %` (**`-6,0 %`**) | `25,0 %` |
+| **Gutschein / Ersparnis** | `-10,00 €` / **`75,25 €`** (`41,81 %`) | `0 €` / **`104,00 €`** (`52 %`) | `-$15.00` / **`$125.00`** (`50 %`) | `$0` / `$30.00` (`$60` ges.) |
+| **MwSt. inkl. / Sales Tax** | `16,72 €` (inkl. `19 %`) | `16,00 €` (inkl. `20 %`) | `+$10.31` (`8,25 %` zzgl.) | `+$6.75` (`$13.50` ges.) |
+| **Endpreis an der Kasse** | **`104,75 €`** (`88,03 €` Netto) | **`96,00 €`** (`80,00 €` Netto) | **`$135.31`** | **`$96.75`** (`$193.50` ges.) |
+| **Händler-Marge Vorher → Nachher** | `50,4 %` → `14,8 %` | `58,0 %` → `12,5 %` | `60,0 %` → **`20,0 %`** | `50,0 %` → `33,3 %` |
+| **Break-even-Mengenplus** | **`+486 %`** (`5,9×` Absatz) | **`+867 %`** (`9,7×` Absatz) | **`+500 %`** (`6×` Absatz) | **`+100 %`** (`2×` Absatz) |
 
-## Typische Rabattfallen im DACH-Handel durchschauen
+## Kalkulation für Händler & clevere Verbraucher
 
-### Die „Mehrwertsteuer geschenkt“-Rechnung
+Händler prüfen Deckungsbeiträge und Gewinnschwellen zusätzlich im [Margenrechner](/de/rechner/margenrechner), [Break-even-Rechner](/de/rechner/break-even-rechner), [ROI-Rechner](/de/rechner/roi-rechner) und [Provisionsrechner](/de/rechner/provisionsrechner).
 
-Bei Elektronik- oder Möbelaktionen werben Anbieter gern mit dem Erlass der gesetzlichen Mehrwertsteuer. Da der reguläre Ladenpreis `119 %` umfasst (`100 %` Netto plus `19 %` Steuer), entspricht der Wegfall des Steueranteils nicht `19 %` auf den Bruttopreis, sondern lediglich `19 ÷ 119 = 15,97 %` (in Österreich `20 ÷ 120 = 16,67 %`, in der Schweiz bei `8,1 %` MwSt. genau `7,49 %`). Rechtlich bleibt die Umsatzsteuer auf dem Kassenbon ausgewiesen; der Händler verbucht lediglich einen regulären Preisnachlass.
+Für Alltags-, Reise- und Autokauf-Vergleiche kombinieren Sie diesen Rechner mit dem [Trinkgeldrechner](/de/rechner/trinkgeldrechner), dem [Währungsrechner](/de/rechner/waehrungsrechner), dem [Cashback-vs.-Niedrigzins-Rechner](/de/rechner/cashback-oder-niedriger-zinssatz-rechner) und dem [Inflationsrechner](/de/rechner/inflationsrechner). Behalten Sie Ihr Budget und Finanzierungskosten im Blick mit dem [Budgetrechner](/de/rechner/budgetrechner), [Spar-Rechner](/de/rechner/spar-rechner), [Gehaltsrechner](/de/rechner/gehaltsrechner), [Kreditkarten abbezahlen](/de/rechner/kreditkarten-abbezahlen), [Kreditkarten-Mindestzahlungsrechner](/de/rechner/kreditkarten-mindestzahlungsrechner), [Schulden-Tilgungs-Rechner](/de/rechner/schulden-tilgungs-rechner), [Einfacher-Zinsrechner](/de/rechner/einfacher-zinsrechner) und [Zinseszinsrechner](/de/rechner/zinseszinsrechner).
 
-### UVP-Anker und Grundpreis gegenprüfen
+## Häufig gestellte Fragen
 
-Eine unverbindliche Preisempfehlung (UVP) des Herstellers liegt bei Technik, Haushaltsgeräten und Matratzen oft deutlich über dem üblichen Marktpreis. Orientieren Sie sich vor dem Kauf am gesetzlich vorgeschriebenen 30-Tage-Tiefstpreis (§ 11 PAngV) und prüfen Sie bei Lebensmitteln sowie Drogeriewaren zusätzlich den Grundpreis je Kilogramm oder Liter. Eine scheinbar reduzierte Sondergröße ist pro Mengeneinheit gelegentlich teurer als die unrabattierte Standardpackung.
+### Warum ergeben 25 % Rabatt plus 15 % Extra-Rabatt nur 36,25 % statt 40 %?
 
-### Euro-Gutschein gegen Prozent-Code abwägen
+Wegen der Multiplikation `1 - (0,75 × 0,85) = 36,25 %`: auf `180,00 €` sinkt der Preis auf `135,00 €` und dann auf **`114,75 €`** (`3,75 %` Unterschied zur Addition).
 
-Akzeptiert ein Online-Shop nur einen Gutschein pro Bestellung, entscheidet der Warenkorb-Schwellenwert über die günstigere Option:
+### Wie wird die deutsche Mehrwertsteuer (19 % MwSt.) bei Rabatten berücksichtigt?
 
-```
-Schwellenwert-Warenkorb = Fixer Gutscheinwert (€) ÷ (Prozentrabatt ÷ 100)
-```
+Im deutschen Endpreis von **`104,75 €`** Brutto sind exakt **`16,72 €`** (`19 %` MwSt.) enthalten; der Nettowarenwert beträgt `88,03 €`.
 
-Zwischen einem `25,00 €`-Gutschein und `15 %` Nachlass liegt die Grenze bei `25 ÷ 0,15 = 166,67 €`. Liegt Ihr Bestellwert darunter, spart der feste Euro-Betrag mehr; darüber übertrifft der prozentuale Rabatt den Gutschein.
+### Wie berechne ich den ursprünglichen Preis vor dem Rabatt rückwärts?
 
-### Lieferantenskonto als Renditehebel nutzen
+Durch Division durch `(1 - Rabatt)`: `114,75 € / 0,75 = 153,00 €`.
 
-Im Geschäftsalltag zählt Skonto zu den wirksamsten Liquiditätsgewinnen überhaupt. Wer eine Eingangsrechnung mit `2 %` Skonto binnen `10` Tagen statt `30` Tagen netto begleicht, erzielt für `20` Tage frühere Zahlung einen effektiven Jahreszins von `(2 ÷ 98) × (360 ÷ 20) ≈ 36,7 % p. a.` Selbst eine kurzfristige Überbrückung über den betrieblichen Kontokorrentkredit zu `10 %` bis `12 %` p. a. rechnet sich gegenüber dem Skontoverzicht deutlich. Prüfen Sie dabei stets, ob Skonto auf den gesamten Rechnungsbetrag inklusive Versandkosten oder ausschließlich auf den reinen Warenwert vereinbart wurde.
+### Welchem echten Rabatt entspricht die Aktion „2. Artikel 50 % günstiger“?
+
+Bei zwei gleich teuren Artikeln genau **`25,0 %`** Gesamtrabatt.
+
+### Welchem Prozentrabatt entspricht eine „3 für 2“-Aktion?
+
+Bei drei gleich teuren Artikeln exakt **`33,33 %`** Ersparnis je Stück.
+
+### Wie wirken sich zusätzliche Euro-Gutscheine auf den Effektiv-Rabatt aus?
+
+Ein `10-€`-Gutschein nach `25 % + 15 %` auf `180,00 €` erhöht den Effektiv-Rabatt von `36,25 %` auf **`41,81 %`** (`104,75 €` Endpreis).
+
+### Wie viel mehr Stückzahl muss ein Händler nach einem Rabatt verkaufen, um den Gewinn zu halten?
+
+Im deutschen Beispiel fällt die Marge von `50,4 %` auf `14,8 %` — für denselben Rohertrag werden **`+486 %` mehr Stückzahl** benötigt.
+
+### Spielt die Reihenfolge bei zwei prozentualen Rabatten eine Rolle?
+
+Zwischen zwei Prozentsätzen nein (`25 %` dann `15 %` = `15 %` dann `25 %`), doch ein Euro-Gutschein nach dem Prozentrabatt spart immer mehr.
