@@ -377,16 +377,56 @@ const baseCalculators: CalculatorDef[] = [
       de: "cashback-oder-niedriger-zinssatz-rechner",
       fr: "calculatrice-remise-en-argent-ou-taux-bas"
     },
-    title: "Cash Back or Low Interest Calculator",
+    title: "Cash Back vs Low Interest Calculator",
     category: "Financial",
-    description: "Compare auto loan financing options. Determine whether a cash-back rebate or a low-interest financing offer saves you more money.",
+    description: "Compare dealer cash back rebates vs. 0% or low-APR auto financing with pre- vs. post-rebate sales tax laws, early-payoff crossover month, breakeven rebate, credit union refinance hybrid, and 36–72 month term matrix.",
     meta: {
-      title: "Cash Back vs Low Interest Calculator | Compare Auto Loans",
-      description: "Compare auto dealer cash back rebates vs 0% or low-interest financing. See where you save more money.",
-      keywords: "cash back vs low interest, auto loan calculator, car financing comparison",
-      lastUpdated: "2025-03-01"
+      title: "Cash Back vs Low Interest Calculator 2026: 0% APR",
+      description: "Free 2026 cash back vs low interest auto loan calculator. Compare dealer rebates vs 0% APR with pre/post-rebate sales tax, payoff crossover, refi hack & CSV.",
+      keywords: "cash back vs low interest calculator 2026, dealer rebate vs 0 apr, auto loan incentive calculator, rebate sales tax california texas, cash back then refinance",
+      lastUpdated: "2026-12-25"
     },
-    fields: [],
+    translations: {
+      es: {
+        title: "Calculadora de Reembolso vs. Bajo Interés",
+        description: "Compara bonos en efectivo de concesionario frente a financiamiento 0% o bajo interés considerando impuestos sobre rebaja, punto de cruce por pago anticipado y refinanciamiento.",
+        meta: {
+          title: "Reembolso vs Bajo Interés 2026: Auto 0% APR o Bono",
+          description: "Calculadora 2026 de reembolso en efectivo vs bajo interés (0% APR) para autos: impuestos sobre rebaja, punto de equilibrio, refinanciamiento y tabla CSV.",
+          keywords: "calculadora reembolso vs bajo interes 2026, bono efectivo o 0 apr auto, financiamiento concesionario vs banco, impuesto venta rebaja auto",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculatrice Remise en Argent ou Taux Bas",
+        description: "Comparez remise constructeur et crédit auto à taux bas (0 % ou 0,9 %) avec taxes de vente, mois d'équilibre en cas de revente anticipée, rachat bancaire et tableau CSV.",
+        meta: {
+          title: "Remise ou Taux Bas 2026 : Calculatrice Prêt Auto",
+          description: "Calculatrice 2026 remise constructeur vs crédit auto à taux bas (0 % ou 0,9 %) : coût total, mois d'équilibre, rachat de crédit, barème 36–72 mois et CSV.",
+          keywords: "calculatrice remise en argent ou taux bas 2026, remise constructeur vs credit 0 pourcent, comparateur pret auto, rachat credit auto",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Cashback vs. Niedrigzins Autokredit-Rechner",
+        description: "Vergleichen Sie Händler-Barzahlungsrabatt mit 0-%- oder Niedrigzins-Finanzierung inklusive Break-even-Rabatt, vorzeitiger Ablösung, Umschuldungs-Hack und 36–72-Monats-Matrix.",
+        meta: {
+          title: "Cashback vs Niedrigzins 2026: Autokredit-Vergleich",
+          description: "Autokredit-Vergleich 2026: Barzahlungsrabatt vs. 0-%- oder 0,9-%-Händlerfinanzierung mit Break-even-Rabatt, vorzeitiger Ablösung, Umschuldung und CSV.",
+          keywords: "cashback vs niedrigzins rechner 2026, barzahlungsrabatt oder 0 prozent finanzierung, autokredit vergleich, haendlerrabatt break even",
+          lastUpdated: "2026-12-25"
+        }
+      }
+    },
+    fields: [
+      { id: "vehiclePrice", label: "Vehicle Price", type: "currency", defaultValue: 42000, min: 1000, step: 500 },
+      { id: "cashBackAmount", label: "Cash Back Rebate", type: "currency", defaultValue: 3500, min: 0, step: 250 },
+      { id: "lowAprPct", label: "Low Promotional APR (%)", type: "percent", defaultValue: 1.9, min: 0, max: 25, step: 0.1 },
+      { id: "standardAprPct", label: "Standard Bank APR (%)", type: "percent", defaultValue: 6.49, min: 0, max: 35, step: 0.1 },
+      { id: "loanTermMonths", label: "Loan Term (Months)", type: "number", defaultValue: 60, min: 12, max: 96, step: 12 },
+      { id: "downPayment", label: "Down Payment", type: "currency", defaultValue: 4000, min: 0, step: 500 },
+      { id: "salesTaxPct", label: "Sales Tax (%)", type: "percent", defaultValue: 7.5, min: 0, max: 25, step: 0.25 },
+    ],
     logicModule: "financial"
   },
   {
