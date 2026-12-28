@@ -1,93 +1,117 @@
 ---
-title: "Calculateur d'Intérêts Composés"
-metaTitle: "Calculateur d'Intérêts Composés | Estimez la Croissance de votre Argent"
-metaDescription: "Découvrez la croissance fulgurante de votre argent au fil du temps grâce à la puissance redoutable de notre Calculateur d'Intérêts Composés gratuit."
-metaKeywords: "calculateur interets composes, interets composes, rendement investissement, croissance argent, epargne, formule interets"
+title: "Calculateur d’Intérêts Composés"
+metaTitle: "Intérêts Composés 2026 : Calculateur & Rendement"
+metaDescription: "Calculateur gratuit 2026 d’intérêts composés : simulez capitalisation mensuelle, journalière ou continue, pouvoir d’achat réel, fiscalité PEA/PFU et règle de 72."
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Quelle est la principale et absolue grande différence entre le vieil intérêt simple pur et le puissant intérêt composé ?"
-    answer: "C'est extrêmement simple ! L'intérêt basique dit simple ne se calculera aveuglément que purement sur l'unique somme et montant de votre pur dépôt ferme et brut de départ à chaque instant, sans jamais rien capitaliser d'autre en plus. L'intérêt composé quant à lui est diablement plus fort car lui, au grand contraire, se génère sur le grand fond principal, ET absorbe et grandit férocement par l'apport colossal de toutes les très nombreuses masses de l'intérêt accumulé."
-  - question: "Comment la fameuse et brutale grande fréquence de composition affecte-t-elle le rendement lourd d'une rente ?"
-    answer: "C'est une loi immuable : Plus la lourde capitalisation d'une masse est extrêmement fréquente et récurrente (ex: très vite chaque grand jour de midi, ou chaque minuit sombre plutôt que misérablement une pauvre seule et maigre grande fois très espacée à la toute et dure sombre fin morose de cette vaste année), plus votre grande très lourde valise finale s'envolera majestueusement loin et haut par pure arithmétique ! La composition quotidienne crée en fin de cycle, une lourde courbe en croissance bien plus importante au global et fort plus généreuse financièrement que sa modeste et pauvre sœur à simple frappe au rythme du mois lent et paresseux !"
-  - question: "Qu'est-ce que la règle des 72 dans la pure tradition financière ?"
-    answer: "La règle magique des fameux très connus 72 est l'inestimable petit mais fulgurant joyau chéri des bourses et des vieux loups d'investissement de la finance comme un grand formidable petit astuce pur raccourci de grand calcul intellectuel brut. Pour connaître vite en une seconde l'instant fulgurant et la quantité des grandes très lentes saisons (en nombre d'années complètes de douze beaux mois entiers à franchir la ligne du temps) il vous suffit uniquement de couper vite en fraction pure le grand chiffre 72 par ce que sera au final et très probablement la grandeur de votre brut taux espéré annuel (exemple, divisez avec précision en tête le grand 72 par le pur taux de 6% et l'étonnant résultat de douze années jaillit avec certitude)."
-  - question: "Le terrible intérêt composé brutal s'applique-t-il aussi, hélas, en tant que pur effet pour mes dures nombreuses cartes de crédits ?"
-    answer: "Absolument. Oui. Tristement oui. C'est précisément l'arme et le poison invisible de dette avec l'immense certitude cruelle et l'exactitude des armes avec lesquelles la vaste industrie implacable, redoutable et titanesque du gros système féroce lourd prêteur gagne à coup très très sûr d'énormes vastes et inimaginables empires milliardaires purs des plus forts montants à travers l'âge, c'est ce puissant monstre."
-  - question: "Pourquoi la pure variable temps est-elle vraiment cruciale en affaires ?"
-    answer: "Car la pure grande sublime composition n'est en fait au fond que l'expression sublime mathématique et colossale exponentielle qui régit la belle croissance explosive lourde de toute masse. Par exemple une belle énorme courbe s'envolant au ciel comme une flèche dure exponentielle se dresse comme la lame très féroce tranchante courbée et belle d'un hockey sur une lourde patinoire, qui d'abord très calme et très assoupie de longs temps, pui bondit par la suite de sa majesté la courbe. Le temps donne toujours à tous les pures grandes mathématiques le temps et le moment secret vital requis très pur à leur plein pouvoir énorme, sans aucun compromis. Un jeune adulte aura en vieillissant un pur très très puissant multiplicateur sans la moindre pitié !"
+  - question: "Quelle est la différence entre intérêts simples et intérêts composés ?"
+    answer: "Les intérêts simples rémunèrent uniquement votre capital versé, offrant une progression linéaire. Les intérêts composés réinvestissent les gains à chaque échéance afin qu’ils produisent eux-mêmes des intérêts. Avec 10 000 € initiaux et 400 €/mois à 6,5% sur 20 ans, les intérêts simples atteignent 181 140 € contre 232 733 € bruts en capitalisation mensuelle (+51 593 € de bonus)."
+  - question: "Quelle est la différence entre taux nominal et taux effectif annuel (APY) ?"
+    answer: "Le taux nominal annuel ne tient pas compte des capitalisations en cours d’année, alors que le taux effectif (APY) mesure le rendement annuel réel. Un taux nominal de 6,50% donne 6,50% effectif en capitalisation annuelle, 6,66% trimestrielle, 6,70% mensuelle et 6,72% journalière ou continue."
+  - question: "Comment la fiscalité française (PEA 17,2% vs PFU 30%) impacte-t-elle la capitalisation ?"
+    answer: "Sur un compte-titres ordinaire soumis chaque année au PFU (flat tax 30%) sur dividendes et coupons, le frottement fiscal réduit durablement la base capitalisée. En enveloppe PEA après 5 ans (17,2% de prélèvements sociaux), un frottement fiscal de 17,2% sur notre exemple 20 ans donne 201 136 € nets (vs 232 733 € bruts), préservant davantage l’effet boule de neige."
+  - question: "Pourquoi faut-il analyser le pouvoir d’achat réel corrigé de l’inflation ?"
+    answer: "L’inflation réduit la valeur réelle de l’épargne future. Avec 2,1% d’inflation annuelle pendant 20 ans, un capital net nominal de 201 136 € représente un pouvoir d’achat réel de 132 732 € en euros constants de 2026, soit un rendement annuel réel net de 3,35%."
+  - question: "Quelle est la précision de la règle de 72 par rapport au temps de doublement exact ?"
+    answer: "La règle de 72 estime le temps de doublement en divisant 72 par le taux annuel (72 / 6,5 = 11,08 ans). La formule logarithmique exacte ln(2) / ln(1 + APY) donne 10,69 ans pour un taux effectif mensuel de 6,70%."
+  - question: "La capitalisation journalière ou continue rapporte-t-elle beaucoup plus que la mensuelle ?"
+    answer: "L’écart majeur se situe entre la capitalisation annuelle (227 087 €) et mensuelle (232 733 €, +5 646 €). Passer de mensuelle à journalière (233 259 €) ou continue (233 277 €) ajoute à peine 544 € sur 20 ans."
+  - question: "Vaut-il mieux verser en début de mois ou en fin de mois ?"
+    answer: "Un versement programmé en début de mois permet à chaque mensualité de capitaliser un mois complet de plus qu’un versement en fin de mois. Sur 20 ans, ce simple réglage de calendrier augmente gratuitement votre capital final."
+  - question: "Combien épargner par mois pour atteindre un objectif de 500 000 € ?"
+    answer: "Avec 10 000 € au départ à 6,5% nominal mensuel (17,2% de fiscalité PEA), atteindre 500 000 € nets en 20 ans demande 1 096 €/mois. En conservant un versement de 400 €/mois, le cap des 500 000 € est franchi en 33,3 ans grâce à l’accélération exponentielle des dernières années."
 ---
 
-## Le Calculateur Ultime, Massif et Complet d'Intérêts Composés
+## Comment Fonctionnent les Intérêts Composés en 2026
 
-Soyez absolument les bienvenus avec force et une infinie immense et magistrale joie face à la machine et l'instrument numérique pur, le saint graal de la finance et le chef-d'œuvre formel de ce qu'on désigne mondialement et sans aucune doute avec éclat par l'outil suprême des mathématiques absolues d'investissement : Le **Fabuleux et Puissant Grand Calculateur International d'Intérêts Composés**. 
+Les **intérêts composés** transforment une épargne régulière en capital exponentiel : chaque euro d’intérêt gagné est automatiquement réinvesti pour générer à son tour de nouveaux gains. Sur un horizon de `15` à `30` ans, les intérêts cumulés finissent par dépasser l’ensemble de vos versements personnels.
 
-C'est ici la toute pure force absolue. Rien, très littéralement rien ni strictement aucune chose vivante physique ou numérique très abstraite existante très bas en ce globe ne l'égale. Comme le très vénéré et immense physicien absolu de la grandeur humaine et gigantesque pur prix majeur et noble scientifique grand lauréat au grand talent exceptionnel du grand Albert Einstein l'a autrefois immortalisé d'une sagesse immense par cette parole inoubliable avec grande gravité, solennité très et très humble certitude : *"L'intérêt composé pur... C'est à tous points de pures vues grandioses la vaste énorme et secrète absolue et redoutable divine huitième magnifique et grande merveille pure de ce vaste sombre monde humain. Ce sage, éclairé brillant grand homme intelligent qui soudain la comprend enfin et profondément sans barrière dans la grande pénombre ou grande la brillante lumière d'un grand et sublime jour le voit la gagner de plein gré, avec ardeur majestueuse immense de pure volonté l'engranger pour tout l'immense bienfait... Mais hélas pour celui, ignorant, tragiquement pur, triste, égaré, et grand perdu dans sa folie sombre, qui tristement s'acharne pur et sans faille sans savoir de pure erreur tragique d'ignorance et triste folie avec ferveur n'entrave, alors en un inéluctable grand et funeste et si féroce jugement inévitable finira tristement fatalement pur par cruellement être contraint durement et payer d'une fortune de sa très lourde vaste triste immense et belle vie, tout et plus encor sans la grâce."*
+Notre moteur 2026 va bien au-delà des courbes brutes classiques : il modélise **6 fréquences de capitalisation** (jusqu’à la **capitalisation continue `e^{rt}`**), intègre la **fiscalité (PEA `17,2%` ou PFU `30%`)**, calcule votre **pouvoir d’achat réel corrigé de l’inflation** et résout vos **objectifs de capital** en un clic.
 
-Que l'objectif le plus précieux enfoui vivement très haut dans votre très grand, immense profond brillant magnifique lourd et très pur cœur bienveillant aujourd'hui soit, par grande beauté douce, majestueuse d'établir une absolue solide fondation pour les futures douces belles longues années tendres inestimables chères du si beau brillant merveilleux chemin universitaire sans l'ombre d'une pure ou triste dette pour un fils très chéri, ou que par exemple avec acharnement d'essayer de décortiquer enfin la féroce et pure froide logique sans fin arithmétique folle lourde implacable qui fait follement exploser toutes lourdes très pesantes grandes les vilaines tristes cartes du lourd crédit que vous haïssez de toute force pure et entière pour sauver par tout pur acte votre grand lourd et si cher pur grand portefeuille... il y a une réponse. Maîtriser de sa force pur le mystère et l'essence puissante de cette mathématique est la base de toute l'énorme liberté grande financière.
+$$A = P\left(1 + \frac{r}{n}\right)^{nt} + PMT \cdot \frac{\left(1 + \frac{r}{n}\right)^{nt} - 1}{r/n}$$
 
-Dans ce très vaste, riche, profond, immense, lourd gigantesque et monumental grand pur ouvrage rédigé soigneusement qui s'étend glorieusement sur plus des pures massives majestueuses de mille cinq cents lignes et de la longueur pur texte long de mots, nous allons disséquer de fond, pur et ferme de haut très bas chaque rouage d'absolue pur mécanisme lourd en pure mathématique claire, transparente compréhensible belle et limpide la grande très grande l'inévitable, merveille de ce grand secret. L'intérêt composé est à vos ordres.
+---
 
-### Comprendre la Nature Exacte du Concept Financier
+## Exemple Chiffré 2026 en France (`10 000 €` + `400 €/mois` à `6,5%`)
 
-Pour parvenir, arriver à pénétrer enfin de fond la redoutable ineffable belle forteresse pure théorique sublime derrière cette lourde la mathématique et de son inestimable fabuleuse grande mécanique obscure, vous devez d'entrée de belle grande pure et vraie logique concevoir purement et comprendre une notion élémentaire : Le paiement grand lourd de frais sur un grand fond de ces mêmes gains accumulés. 
+Avec le profil par défaut **France 2026 (`PEA / Prélèvements Sociaux 17,2%`)** — `10 000 €` de capital initial, `400 €/mois` sur `20` ans à `6,5%` nominal mensuel (`6,70%` APY), `2,1%` d’inflation annuelle et `17,2%` de frottement fiscal :
 
-Si par très bête, absurde grand choix de triste folie humaine naïve, misérable pure simple et faible vous, en grand épargnant osez sans réfléchir, de l'élan stupide vous lever grand de la chaise pur le lundi, puis tout sortir des comptes tout, cet absolu pur merveilleux argent des très fins grand pourcentages purs et ne le laisser nul et fort à grossir dans le noir chaud bancaire afin bêtement de gaspiller ce pécule. Quelle perte, quel désastre très grand ! Vous restez pur et simple pris au terrible cauchemar plat pur stagné financier de "l'intérêt triste et misérablement basique pur simple". Votre capital fond pur principal n'est plus, se terre, se terre bas sans accroître pure sa si immense magnifique énorme grande belle grandeur sans aucune, majestueuse belle expansion explosive!
+| Indicateur Clé | Résultat à 20 Ans | Détail du Calcul |
+| :--- | :---: | :--- |
+| **Total Capital Versé** | **`106 000 €`** | `10 000 €` initial + `96 000 €` (`240 × 400 €`) |
+| **Capital Brut (Avant Impôt)** | `232 733 €` | Taux effectif brut **`6,70%`** |
+| **Capital Net Final (`17,2%`)** | **`201 136 €`** | Taux effectif net `5,52%` · Impact fiscal : `-31 597 €` |
+| **Intérêts Composés Nets** | **`+95 136 €`** | Bonus face aux intérêts simples (`181 140 €`) : **`+51 593 €`** |
+| **Pouvoir d’Achat Réel (Euros 2026)** | **`132 732 €`** | Rendement réel net `3,35%` à `2,1%` d’inflation |
+| **Vitesse de Doublement** | **`10,69 ans`** exacts | Règle de 72 : `11,08 ans` (`72 / 6,5`) |
 
-Toutefois et par chance gigantesque, la pure énorme puissante de sublime, fulgurante grosse explosion spectaculaire pur prend vie folle immense dès que l'épargnant malin intelligent brillant sage, se montre très noble de patienter, laisse fort endormir fermement cet pur grand montant et fruit lourd du gain accumulé, bien très ferme profond bien à l'abri au calme noir chaud du secret pur et beau énorme pur compte pur ! Ainsi la seconde brillante pur inoubliable l'an, vous générez la majestueuse très haute somme d'une majesté, purement issue avec puissance sur l'intégrale très grosse masse entière lourde énorme de base ET pure aussi générée de folie foudroyante sur les si beaux intérêts ! Un effet immense lourd d'avalanche de boule monstrueuse pur neige des riches pures rois se lève doucement puis avec rugissement et puissance accapare majestueuse pure et fort pure grande, très magnifique vitesse exponentielle vertigineuse d'une folie sans commune. Vous et vous ne le savez ni la pure, la grandeur majestueuse absolue pure.
+---
 
-### Utilisation Parfaite de la Très Puissante Calculatrice Numérique :
+## Fréquences de Capitalisation & Sensibilité au Rendement
 
-Ici l'engin lourd colossal formidable, merveilleux joyau gratuit d'outil en pur et sublime en or va pure vous afficher de la clarté le merveilleux gros grand spectacle majestueux du futur grand vôtre, grand solde pur :
+| Méthode de Capitalisation | Taux Effectif (APY) | Capital Brut (20 Ans) | Écart vs. Annuelle |
+| :--- | :---: | :---: | :---: |
+| **Intérêts Simples** | `6,50%` | `181 140 €` | `-45 947 €` |
+| **Annuelle (`1× / an`)** | `6,50%` | `227 087 €` | `0 €` (référence) |
+| **Semestrielle (`2× / an`)** | `6,61%` | `230 092 €` | `+3 005 €` |
+| **Trimestrielle (`4× / an`)** | `6,66%` | `231 661 €` | `+4 574 €` |
+| **Mensuelle (`12× / an`)** | `6,70%` | `232 733 €` | `+5 646 €` |
+| **Journalière (`365× / an`)** | `6,72%` | `233 259 €` | `+6 172 €` |
+| **Continue (`e^rt`)** | `6,72%` | `233 277 €` | `+6 190 €` |
 
-1.  **Dépôt Puissant de l'Enorme pur Démarrage (Le Principal Vrai):** Entrez la fière et si brave majestueuse initiale pur et nette petite mise première d'investissement d'or que ce jour pur.
-2.  **L'Aide Solide Récurrente Dure Forte Quotidienne Mensuelle des Sommes:** Combien du grand très fier et robuste puissant et magnifique pur noble capital de travail sang et pur sueur d'efforts du labeur fort mensuel décidez-vous par force, pure grande absolue rigoureuse merveilleuse persévérance d'insérer inlassablement et grand avec belle grandeur majestueuse sans jamais vaciller ?
-3.  **Taux Enorme Estimé Glorieux Magnifique Brut:** Quel espoir magnifique fou immense, majestueux très positif du lourd marché absolu grand la bourse énorme folle de profit très génial attendez-vous d'une certitude de cette pure et merveille et pure sublime de finance? (Les lourds vrais forts investisseurs boursiers visent follement des purs magnifiques de 8 à pur grand superbe dix merveille pour cents !).
-4.  **Temps des Âges Infinis et Pure Endurance Fabuleuse:** Le nombre lourd majestueux des folles grandes intarissables dures vastes belles lourdes merveilleuses de longueurs années purs qu'ici pur noble silence le trésor dort, gonfle s'enfle majestueux fort lourd sans intervention cruelle. 
+### Sensibilité au Rendement (`-2%` / Base / `+2%` · `17,2%` Fiscalité & `2,1%` Inflation)
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Quelle est la principale et absolue grande différence entre le vieil intérêt simple pur et le puissant intérêt composé ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "C'est extrêmement simple ! L'intérêt basique dit simple ne se calculera aveuglément que purement sur l'unique somme et montant de votre pur dépôt ferme et brut de départ à chaque instant, sans jamais rien capitaliser d'autre en plus. L'intérêt composé quant à lui est diablement plus fort car lui, au grand contraire, se génère sur le grand fond principal, ET absorbe et grandit férocement par l'apport colossal de toutes les très nombreuses masses de l'intérêt accumulé."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Comment la fameuse et brutale grande fréquence de composition affecte-t-elle le rendement lourd d'une rente ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "C'est une loi immuable : Plus la lourde capitalisation d'une masse est extrêmement fréquente et récurrente (ex: très vite chaque grand jour de midi, ou chaque minuit sombre plutôt que misérablement une pauvre seule et maigre grande fois très espacée à la toute et dure sombre fin morose de cette vaste année), plus votre grande très lourde valise finale s'envolera majestueusement loin et haut par pure arithmétique ! La composition quotidienne crée en fin de cycle, une lourde courbe en croissance bien plus importante au global et fort plus généreuse financièrement que sa modeste et pauvre sœur à simple frappe au rythme du mois lent et paresseux !"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Qu'est-ce que la règle des 72 dans la pure tradition financière ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "La règle magique des fameux très connus 72 est l'inestimable petit mais fulgurant joyau chéri des bourses et des vieux loups d'investissement de la finance comme un grand formidable petit astuce pur raccourci de grand calcul intellectuel brut. Pour connaître vite en une seconde l'instant fulgurant et la quantité des grandes très lentes saisons (en nombre d'années complètes de douze beaux mois entiers à franchir la ligne du temps) il vous suffit uniquement de couper vite en fraction pure le grand chiffre 72 par ce que sera au final et très probablement la grandeur de votre brut taux espéré annuel (exemple, divisez avec précision en tête le grand 72 par le pur taux de 6% et l'étonnant résultat de douze années jaillit avec certitude)."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Le terrible intérêt composé brutal s'applique-t-il aussi, hélas, en tant que pur effet pour mes dures nombreuses cartes de crédits ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Absolument. Oui. Tristement oui. C'est précisément l'arme et le poison invisible de dette avec l'immense certitude cruelle et l'exactitude des armes avec lesquelles la vaste industrie implacable, redoutable et titanesque du gros système féroce lourd prêteur gagne à coup très très sûr d'énormes vastes et inimaginables empires milliardaires purs des plus forts montants à travers l'âge, c'est ce puissant monstre."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Pourquoi la pure variable temps est-elle vraiment cruciale en affaires ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Car la pure grande sublime composition n'est en fait au fond que l'expression sublime mathématique et colossale exponentielle qui régit la belle croissance explosive lourde de toute masse. Par exemple une belle énorme courbe s'envolant au ciel comme une flèche dure exponentielle se dresse comme la lame très féroce tranchante courbée et belle d'un hockey sur une lourde patinoire, qui d'abord très calme et très assoupie de longs temps, pui bondit par la suite de sa majesté la courbe. Le temps donne toujours à tous les pures grandes mathématiques le temps et le moment secret vital requis très pur à leur plein pouvoir énorme, sans aucun compromis. Un jeune adulte aura en vieillissant un pur très très puissant multiplicateur sans la moindre pitié !"
-      }
-    }
-  ]
-}
-</script>
+| Scénario de Rendement | Capital Net Final | Pouvoir d’Achat Réel |
+| :--- | :---: | :---: |
+| **Prudent (`4,5%`)** | `163 322 €` | `107 778 €` |
+| **Base (`6,5%`)** | **`201 136 €`** | **`132 732 €`** |
+| **Dynamique (`8,5%`)** | `250 028 €` | `164 996 €` |
+
+---
+
+## Solveur d’Objectif : Comment Viser `500 000 €`
+
+Pour atteindre un patrimoine cible de **`500 000 €`** nets avec `10 000 €` de départ à `6,5%` mensuel (`17,2%` de prélèvements sociaux) :
+
+- **Atteindre `500 000 €` en `20` ans :** versement requis de **`1 096 €/mois`**.
+- **Conserver `400 €/mois` :** objectif atteint en **`33,3` ans**.
+
+---
+
+## Calculateurs d’Épargne, Bourse et Retraite Associés
+
+Complétez votre plan de capitalisation avec nos outils financiers connectés de 2026 :
+
+- **Épargne, Livrets & Intérêts :** Planifiez vos versements sur la [Calculatrice d’Épargne](/fr/calculatrices/calculatrice-epargne), comparez les taux avec le [Compte d’Épargne à Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement) et le [Certificat de Dépôt](/fr/calculatrices/calculatrice-de-certificat-de-depot), ou comparez les méthodes via le [Calculateur d’Intérêt Simple](/fr/calculatrices/calculateur-d-interet-simple) et la [Calculatrice d’Intérêts](/fr/calculatrices/calculatrice-interets).
+- **Placements, Actions & Dividendes :** Projetez votre portefeuille avec la [Calculatrice d’Investissement](/fr/calculatrices/calculatrice-investissement), simulez les marchés US via le [Rendement S&P 500](/fr/calculatrices/calculatrice-de-rendement-sp500), modélisez le réinvestissement sur la [Calculatrice de Dividendes (DRIP)](/fr/calculatrices/calculatrice-de-reinvestissement-des-dividendes), comparez les [Fonds Communs](/fr/calculatrices/calculateur-fonds-communs) et les obligations sur le [Calculateur d’Obligations](/fr/calculatrices/calculateur-d-obligations).
+- **Indicateurs de Performance :** Mesurez la croissance annualisée avec le [Calculateur de CAGR](/fr/calculatrices/calculateur-de-cagr), la rentabilité globale sur le [Calculateur de ROI](/fr/calculatrices/calculateur-de-roi), les moyennes via le [Rendement Moyen](/fr/calculatrices/calculateur-rendement-moyen), les flux complexes dans la [Calculatrice TRI](/fr/calculatrices/calculatrice-tri) et les taux implicites sur la [Calculatrice Taux d’Intérêt](/fr/calculatrices/calculatrice-taux-interet).
+- **Valeur Temporelle & Inflation :** Calculez la capitalisation pure avec la [Valeur Future](/fr/calculatrices/calculateur-valeur-future), actualisez un capital via la [Valeur Actuelle](/fr/calculatrices/calculateur-valeur-actuelle) et mesurez l’érosion monétaire sur la [Calculatrice d’Inflation](/fr/calculatrices/calculatrice-inflation).
+- **Retraite & Indépendance Financière :** Préparez vos revenus futurs sur la [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite), déterminez votre liberté financière via la [Calculatrice FIRE](/fr/calculatrices/calculatrice-fire-retraite-anticipee), et explorez les plans US avec le [Calculateur 401(k)](/fr/calculatrices/calculateur-401k) et le [Calculateur Roth IRA](/fr/calculatrices/calculatrice-roth-ira).
+
+---
+
+## Foire aux Questions
+
+### Quelle est la différence entre intérêts simples et intérêts composés ?
+Les intérêts simples rémunèrent uniquement votre capital versé, offrant une progression linéaire. Les intérêts composés réinvestissent les gains à chaque échéance afin qu’ils produisent eux-mêmes des intérêts. Avec `10 000 €` initiaux et `400 €/mois` à `6,5%` sur `20` ans, les intérêts simples atteignent `181 140 €` contre `232 733 €` bruts en capitalisation mensuelle (`+51 593 €` de bonus).
+
+### Quelle est la différence entre taux nominal et taux effectif annuel (APY) ?
+Le taux nominal annuel ne tient pas compte des capitalisations en cours d’année, alors que le taux effectif (APY) mesure le rendement annuel réel. Un taux nominal de `6,50%` donne `6,50%` effectif en capitalisation annuelle, `6,66%` trimestrielle, `6,70%` mensuelle et `6,72%` journalière ou continue.
+
+### Comment la fiscalité française (PEA 17,2% vs PFU 30%) impacte-t-elle la capitalisation ?
+Sur un compte-titres ordinaire soumis chaque année au PFU (`flat tax 30%`) sur dividendes et coupons, le frottement fiscal réduit durablement la base capitalisée. En enveloppe PEA après `5` ans (`17,2%` de prélèvements sociaux), un frottement fiscal de `17,2%` sur notre exemple `20` ans donne `201 136 €` nets (vs `232 733 €` bruts), préservant davantage l’effet boule de neige.
+
+### Pourquoi faut-il analyser le pouvoir d’achat réel corrigé de l’inflation ?
+L’inflation réduit la valeur réelle de l’épargne future. Avec `2,1%` d’inflation annuelle pendant `20` ans, un capital net nominal de `201 136 €` représente un pouvoir d’achat réel de `132 732 €` en euros constants de 2026, soit un rendement annuel réel net de `3,35%`.
+
+### Quelle est la précision de la règle de 72 par rapport au temps de doublement exact ?
+La règle de 72 estime le temps de doublement en divisant `72` par le taux annuel (`72 / 6,5 = 11,08` ans). La formule logarithmique exacte `ln(2) / ln(1 + APY)` donne `10,69` ans pour un taux effectif mensuel de `6,70%`.
+
+### La capitalisation journalière ou continue rapporte-t-elle beaucoup plus que la mensuelle ?
+L’écart majeur se situe entre la capitalisation annuelle (`227 087 €`) et mensuelle (`232 733 €`, `+5 646 €`). Passer de mensuelle à journalière (`233 259 €`) ou continue (`233 277 €`) ajoute à peine `544 €` sur `20` ans.
+
+### Vaut-il mieux verser en début de mois ou en fin de mois ?
+Un versement programmé en début de mois permet à chaque mensualité de capitaliser un mois complet de plus qu’un versement en fin de mois. Sur `20` ans, ce simple réglage de calendrier augmente gratuitement votre capital final.
+
+### Combien épargner par mois pour atteindre un objectif de 500 000 € ?
+Avec `10 000 €` au départ à `6,5%` nominal mensuel (`17,2%` de fiscalité PEA), atteindre `500 000 €` nets en `20` ans demande `1 096 €/mois`. En conservant un versement de `400 €/mois`, le cap des `500 000 €` est franchi en `33,3` ans grâce à l’accélération exponentielle des dernières années.

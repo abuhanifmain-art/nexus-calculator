@@ -847,15 +847,55 @@ const baseCalculators: CalculatorDef[] = [
     },
     title: "Compound Interest Calculator",
     category: "Financial",
-    description: "Discover how your money grows over time with the power of compound interest.",
+    description: "Calculate compound interest growth across annual, monthly, daily, and continuous compounding with inflation-adjusted real purchasing power, tax drag, Rule of 72, and goal solver.",
     meta: {
-      title: "Compound Interest Calculator | Growth & Returns Estimator",
-      description: "Calculate how your savings and investments will grow with our advanced Compound Interest Calculator. Model different frequencies and contributions.",
-      keywords: "compound interest calculator, investment growth, APY calculator, interest compounding, simple vs compound interest",
-      lastUpdated: "2024-05-20"
+      title: "Compound Interest Calculator 2026: APY & Real Goal",
+      description: "Free 2026 Compound Interest Calculator: model daily, monthly, annual & continuous APY growth with inflation-adjusted real value, tax drag, Rule of 72 & CSV.",
+      keywords: "compound interest calculator 2026, apy calculator, continuous compounding, real inflation adjusted return, rule of 72 calculator, investment growth schedule",
+      lastUpdated: "2026-12-25"
     },
-    fields: [], // Handled by custom view
-    logicModule: "financial"
+    fields: [
+      { id: "initialPrincipal", label: "Initial Principal", type: "currency", defaultValue: 10000, unit: "$", min: 0 },
+      { id: "monthlyContribution", label: "Monthly Contribution", type: "currency", defaultValue: 500, unit: "$", min: 0 },
+      { id: "annualRatePct", label: "Annual Return (%)", type: "percent", defaultValue: 7.0, unit: "%", min: 0, max: 40 },
+      { id: "years", label: "Time Horizon (Years)", type: "number", defaultValue: 20, min: 1, max: 80 },
+      { id: "inflationRatePct", label: "Annual Inflation (%)", type: "percent", defaultValue: 2.5, unit: "%", min: 0, max: 20 },
+      { id: "taxDragPct", label: "Annual Tax Drag (%)", type: "percent", defaultValue: 0, unit: "%", min: 0, max: 55 },
+      { id: "targetGoal", label: "Target Wealth Goal", type: "currency", defaultValue: 1000000, unit: "$", min: 0 }
+    ],
+    logicModule: "financial",
+    translations: {
+      es: {
+        title: "Calculadora de Interés Compuesto",
+        description: "Calcula el crecimiento del interés compuesto diario, mensual, anual o continuo con poder adquisitivo real, impacto fiscal IRPF, regla del 72 y planificador de metas.",
+        meta: {
+          title: "Calculadora Interés Compuesto 2026: TAE y Metas",
+          description: "Calculadora gratuita 2026 de interés compuesto: simula crecimiento diario, mensual o continuo, TAE efectiva, poder adquisitivo real, fiscalidad IRPF y metas.",
+          keywords: "calculadora interes compuesto 2026, tae efectiva, capitalizacion continua, interes simple vs compuesto, regla del 72, rentabilidad real inflacion",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculateur d’Intérêts Composés",
+        description: "Simulez la croissance de votre épargne en intérêts composés (mensuels, journaliers, annuels ou continus), corrigée de l’inflation et de la fiscalité (PEA/PFU) avec règle de 72.",
+        meta: {
+          title: "Intérêts Composés 2026 : Calculateur & Rendement",
+          description: "Calculateur gratuit 2026 d’intérêts composés : simulez capitalisation mensuelle, journalière ou continue, pouvoir d’achat réel, fiscalité PEA/PFU et règle de 72.",
+          keywords: "calculateur interets composes 2026, capitalisation continue, pouvoir achat reel inflation, regle de 72, rendement pea pfu, simulation epargne",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Zinseszinsrechner",
+        description: "Berechnen Sie Ihr Vermögenswachstum mit monatlichem, täglichem oder stetigem Zinseszins inkl. realer Kaufkraft, Teilfreistellung/Steuerlast, 72er-Regel und Sparziel-Rechner.",
+        meta: {
+          title: "Zinseszinsrechner 2026: Rendite, Steuer & Real",
+          description: "Kostenloser 2026 Zinseszinsrechner: Berechnen Sie monatlichen, täglichen & stetigen Zinseszins inkl. Inflation, Teilfreistellung/Steuer, 72er-Regel & Sparziel.",
+          keywords: "zinseszinsrechner 2026, effektivzins apy, etf sparplan zinseszins, teilfreistellung steuer, 72er regel, reale kaufkraft inflation",
+          lastUpdated: "2026-12-25"
+        }
+      }
+    }
   },
   {
     slug: "salary-calculator",

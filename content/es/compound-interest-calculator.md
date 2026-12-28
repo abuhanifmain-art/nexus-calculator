@@ -1,102 +1,117 @@
 ---
 title: "Calculadora de Interés Compuesto"
-metaTitle: "Calculadora de Interés Compuesto | Estima el Crecimiento de tu Dinero"
-metaDescription: "Calcula cómo crecerán tus ahorros e inversiones a lo largo del tiempo con nuestra avanzada Calculadora de Interés Compuesto."
-metaKeywords: "calculadora de interes compuesto, crecimiento de inversiones, interes compuesto, calcular apy, interes simple vs compuesto"
+metaTitle: "Calculadora Interés Compuesto 2026: TAE y Metas"
+metaDescription: "Calculadora gratuita 2026 de interés compuesto: simula crecimiento diario, mensual o continuo, TAE efectiva, poder adquisitivo real, fiscalidad IRPF y metas."
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "¿Cuál es la diferencia entre el interés simple y el interés compuesto?"
-    answer: "El interés simple se calcula únicamente sobre la cantidad de dinero inicial que depositaste (el capital principal). Por el contrario, el interés compuesto se calcula sobre el capital principal MÁS todo el interés que se ha ido acumulando de períodos anteriores. El interés compuesto hace que tu riqueza crezca exponencialmente mucho más rápido."
-  - question: "¿Cómo afecta la frecuencia de capitalización a mis rendimientos?"
-    answer: "Cuanto más frecuentemente se capitalice (componga) el interés, más dinero ganarás en total al final del plazo. La capitalización diaria o continua genera un rendimiento final ligeramente superior que la capitalización mensual."
-  - question: "¿Qué es la Regla del 72 en las finanzas?"
-    answer: "La Regla del 72 es un famoso atajo matemático y mental usado por inversores para estimar cuántos años tardará una inversión en duplicar su valor inicial. Simplemente divides el número 72 por tu tasa de interés anual."
-  - question: "¿El interés compuesto se aplica también a las deudas?"
-    answer: "Sí, absolutamente y con efectos devastadores. El interés compuesto es exactamente la forma en que las compañías de tarjetas de crédito y los prestamistas ganan miles de millones. Cuando mantienes un saldo sin pagar en una tarjeta, el interés que debes se suma a tu saldo principal diariamente."
-  - question: "¿Por qué el factor 'tiempo' es tan importante en la inversión?"
-    answer: "Debido a que la capitalización es una función pura exponencial. La curva de crecimiento comienza muy lentamente durante los primeros años y luego se acelera y se dispara hacia arriba (como un palo de hockey) en los años posteriores."
+  - question: "¿Cuál es la diferencia entre interés simple e interés compuesto?"
+    answer: "El interés simple se calcula únicamente sobre el capital aportado, generando un crecimiento lineal. El interés compuesto reinvierte los rendimientos en cada periodo para generar intereses sobre intereses. Con 10,000 € iniciales más 350 €/mes al 6.5% durante 20 años, el interés simple suma 161,373 € frente a 208,212 € brutos con capitalización mensual (+46,839 € extra)."
+  - question: "¿En qué se diferencian el TIN (tipo nominal) y la TAE (tasa efectiva)?"
+    answer: "El TIN es el tipo de interés nominal anual sin contar las capitalizaciones intermedias, mientras que la TAE refleja el rendimiento anual real efectivo. Un 6.50% TIN equivale a una TAE del 6.50% con capitalización anual, 6.66% trimestral, 6.70% mensual y 6.72% diaria o continua."
+  - question: "¿Cómo afecta el IRPF del ahorro en España al interés compuesto en 2026?"
+    answer: "En cuentas remuneradas, depósitos y dividendos, Hacienda retiene anualmente entre el 19% (primeros 6,000 € de ganancia) y el 28%–30% en tramos superiores. Esa tributación anual reduce el capital que se reinvierte: un 19% de impacto fiscal anual reduce el saldo a 20 años de 208,212 € brutos a 176,944 € netos (-31,268 €), razón por la que los fondos de inversión traspasables difieren el impuesto."
+  - question: "¿Por qué conviene mirar el poder adquisitivo real descontando la inflación?"
+    answer: "La inflación erosiona lo que podrás comprar en el futuro con tu patrimonio nominal. Con una inflación media del 2.3% durante 20 años, un saldo neto final de 176,944 € equivale a 112,285 € en poder adquisitivo real de 2026, situando la TAE real en el 3.02%."
+  - question: "¿Qué es la Regla del 72 y cuán exacta es?"
+    answer: "La Regla del 72 estima cuántos años tarda un capital en duplicarse dividiendo 72 entre la rentabilidad anual (72 / 6.5 = 11.08 años). El cálculo logarítmico exacto ln(2) / ln(1 + TAE) arroja 10.69 años con capitalización mensual al 6.70% TAE."
+  - question: "¿Cuánto dinero extra aporta la capitalización diaria o continua frente a la mensual?"
+    answer: "El mayor salto ocurre al pasar de capitalización anual (203,106 €) a mensual (208,212 €, +5,106 €). Pasar de mensual a diaria (208,688 €) o continua (208,704 €) añade menos de 500 € en 20 años: la constancia de las aportaciones y el tipo de rendimiento pesan mucho más."
+  - question: "¿Es mejor aportar a inicio de mes o a fin de mes?"
+    answer: "Aportar al inicio de cada mes permite que cada entrega mensual empiece a capitalizar 30 días antes que una aportación a mes vencido. Sobre 20 años de aportaciones constantes al 6.5%, adelantar la orden a primeros de mes incrementa el rendimiento acumulado sin exigir más ahorro."
+  - question: "¿Cuánto debo ahorrar al mes para alcanzar 400,000 €?"
+    answer: "Partiendo de 10,000 € al 6.5% nominal mensual (19% fiscalidad), alcanzar 400,000 € netos en exactamente 20 años requiere aportar 876 €/mes. Si mantienes una cuota cómoda de 350 €/mes, el interés compuesto alcanza los 400,000 € en 31.9 años."
 ---
 
-## Calculadora de Interés Compuesto: Aprovecha la Octava Maravilla del Mundo
+## Cómo Multiplica tu Dinero el Interés Compuesto en 2026
 
-Bienvenido a la herramienta financiera definitiva: la **Calculadora de Interés Compuesto**. Esta es, sin la menor duda, la herramienta matemática más absolutamente poderosa y transformadora que jamás podrás utilizar para proyectar, construir y asegurar tu riqueza financiera a largo plazo. 
+El **interés compuesto** es el motor exponencial del ahorro a largo plazo: cada periodo los intereses generados se suman al capital para producir **intereses sobre intereses**. Con el tiempo, el efecto bola de nieve hace que la rentabilidad acumulada supere con creces todo el dinero que depositaste de tu bolsillo.
 
-Es muy famosa la frase histórica que se le atribuye con reverencia al genio físico Albert Einstein, quien supuestamente declaró asombrado: *"El interés compuesto es la octava maravilla del gran mundo. Aquel ser humano que lo entiende, lo gana a su favor... y aquel ignorante que no lo comprende, termina pagándolo de su bolsillo".* Ya sea que en este preciso instante estés abriendo apenas tu primera cuenta bancaria de ahorro para la anhelada jubilación, tratando desesperadamente de guardar fondos sólidos para la futura y costosa educación universitaria de un hijo pequeño, o simplemente intentando dilucidar y comprender con claridad cómo la trampa de la aplastante deuda de una tarjeta de crédito se sale matemáticamente de control tan rápido, dominar el misterio matemático del interés compuesto es el cimiento de cemento y la base absolutamente innegociable de toda verdadera educación y alfabetización financiera moderna.
+A diferencia de simuladores básicos que solo muestran cifras brutas irreales, nuestro motor 2026 incorpora **6 frecuencias de capitalización** (incluida la **capitalización continua `e^{rt}`**), **fiscalidad del ahorro (IRPF `19%`)**, **poder adquisitivo real descontando inflación** y un **Planificador Inverso de Metas**.
 
-En esta gigantesca, exhaustiva y muy detallada guía de lectura en la que invertimos más de 1,500 grandiosas palabras, vamos a desglosar y triturar meticulosamente las puras matemáticas y la pura mecánica interna oculta del gran interés compuesto, explicándolo todo en un español claro, sencillo, accesible pero muy profundo. Vamos a explorar minuciosamente cómo nuestro veloz motor de cálculo opera en las sombras de la web, revelaremos sin misterio las exactas y precisas fórmulas matemáticas duras que existen puramente detrás de la "magia" financiera, ahondaremos sin tregua en la abismal e inmensa profunda diferencia abismal que distancia al viejo y aburrido interés simple frente al todopoderoso interés compuesto. Más importante aún, te demostraremos con evidencia numérica pura, cruda y estadística por qué los conceptos gemelos sagrados de "el factor del gran tiempo" acoplado a "las constantes aportaciones mensuales regulares de capital fresco" son irrevocablemente y definitivamente los dos grandiosos catalizadores únicos y últimos necesarios y obligatorios para construir un increíble y gran imperio de verdadera riqueza generacional que perdure a lo largo de décadas en el tiempo.
+$$A = P\left(1 + \frac{r}{n}\right)^{nt} + PMT \cdot \frac{\left(1 + \frac{r}{n}\right)^{nt} - 1}{r/n}$$
 
-### ¿Qué es Exactamente el Interés Compuesto?
+---
 
-Para lograr descifrar, abrazar y entender visceralmente la inmensidad del poder incalculable que subyace detrás de la teoría pura del interés compuesto, la mente humana racional debe primero forzosamente y obligatoriamente procesar, asimilar, e interiorizar el fundamental y rudimentario pero vital concepto financiero central conocido como **"el pago de intereses generados encima de intereses previamente generados"**. Es una idea matemática de pura reacción en cadena y cascada.
+## Caso Práctico 2026 en España (`10,000 €` + `350 €/mes` al `6.5%`)
 
-En términos terrenales, cuando una persona con sentido común toma la decisión de invertir con esperanza cierta cantidad determinada de su dinero duramente ganado, colocándolo en un producto del mercado (por ejemplo: una cuenta de ahorros de muy alto rendimiento de un banco, un bono del tesoro gubernamental muy seguro, o bien comprando acciones en la dinámica y volátil gran bolsa internacional de valores corporativos), su modesta o masiva inversión inicial neta en efectivo líquido, la cual el banquero llamará tu capital "principal" de base, con el mero paso automático de los largos meses generará mágicamente por ley y derecho un rendimiento pactado de rentabilidad pasiva (al cual llamaremos "el interés"). 
+Con el perfil predeterminado **España 2026 (`Fondos / Ahorro 19%`)** —`10,000 €` iniciales, `350 €/mes` durante `20` años al `6.5%` TIN mensual (`6.70%` TAE), `2.3%` de inflación media y `19.0%` de carga fiscal anual:
 
-Si tú, en un arrebato de consumo y necesidad, decides muy simple y torpemente agarrar todo ese interés ganado y generado del banco retirándolo en puro efectivo líquido de la cuenta corriente todos y cada uno de los años consecutivos para simplemente gastarlo de inmediato en cosas que pierden valor, la masa de tu valioso capital principal base interno permanecerá congelado y se mantendrá permanentemente y con rigidez exactamente en su misma pequeña suma miserable a lo largo del tiempo. Al hacerlo, el año que viene, ganarás exactamente en el mismo triste y plano pequeño porcentaje y la idéntica pequeña cantidad monetaria insignificante de dinero como interés. En las secas oficinas de economía, este comportamiento genera lo que es triste y llanamente conocido y catalogado universalmente en matemáticas puras como el viejo y nada emocionante **Interés Simple de Línea Plana**.
+| Métrica Clave | Resultado a 20 Años | Detalle Matemático |
+| :--- | :---: | :--- |
+| **Total Aportado de tu Bolsillo** | **`94,000 €`** | `10,000 €` inicial + `84,000 €` (`240 × 350 €`) |
+| **Capital Bruto Final (Sin Impuestos)** | `208,212 €` | TAE Bruta **`6.70%`** |
+| **Capital Neto Tras Impuestos (`19%`)** | **`176,944 €`** | TAE Neta `5.39%` · Impacto fiscal: `-31,268 €` |
+| **Interés Compuesto Neto** | **`+82,944 €`** | Bonificación frente a interés simple (`161,373 €`): **`+46,839 €`** |
+| **Poder Adquisitivo Real (Euros 2026)** | **`112,285 €`** | TAE Real `3.02%` con `2.3%` inflación |
+| **Tiempo de Duplicación** | **`10.69 años`** exactos | Regla del 72: `11.08 años` (`72 / 6.5`) |
 
-Sin embargo, afortunadamente, la majestuosa magia y el absoluto secreto explosivo ocurre cuando tú tomas una enorme fuerza de férrea voluntad y decides estoicamente **no tocar, ni sacar ni gastar** bajo ningún caso ese interés pasivo en absoluto, decidiendo y permitiendo sabiamente reinvertirlo por completo y dejar religiosamente que todo ese maravilloso dinero del interés permanezca profundamente y quieto acumulado dentro de la cuenta sin tocarse jamás. ¿Qué sucede? Ocurre lo espectacular: En tu maravilloso y emocionante segundo año consecutivo del contrato, tú automáticamente empezarás ahora a percibir o ganar un asombroso rendimiento no solo derivado directamente o extraído desde tu fondo del capital principal base original con el que abriste, *¡sino que además recibirás legalmente y simultáneamente un nuevo, extra y maravilloso interés colateral porcentual generado directamente por los propios intereses puros y duros que ya habías ganado legalmente en tu primer año inicial!* Al año tres, será dinero sobre interés, sobre interés. Y de esta brillante, fantástica y abrumadora manera silenciosa se crea la gigantesca bola de nieve exponencial de los grandes magnates millonarios del mundo. 
+---
 
-### ¿Cómo Utilizar Fácilmente la Calculadora de Interés Compuesto?
+## Comparativa de Frecuencias, TAE y Sensibilidad de Rentabilidad
 
-Nuestra calculadora rápida, avanzada e inteligente ha sido cuidadosamente diseñada y programada en su corazón algorítmico y visual para lograr desenmascarar por completo y poder demostrar de manera muy muy impactante e intensamente visual frente a sus propios ojos mediante gráficas y proyecciones esta inmensa locura estadística del gigantesco crecimiento financiero llamado bola de nieve exponencial de riqueza pura y multiplicativa. Para poner a prueba su destino económico o ejecutar velozmente con pura y enorme exactitud una asombrosa y gigantesca gran proyección muy realista, usted debe únicamente rellenar o modificar muy libremente y de inmediato estas simples y concretas maravillosas variables:
+| Método de Capitalización | TAE Efectiva | Saldo Bruto (20 Años) | Diferencia vs. Anual |
+| :--- | :---: | :---: | :---: |
+| **Interés Simple** | `6.50%` | `161,373 €` | `-41,733 €` |
+| **Anual (`1× / año`)** | `6.50%` | `203,106 €` | `0 €` (base) |
+| **Semestral (`2× / año`)** | `6.61%` | `205,823 €` | `+2,718 €` |
+| **Trimestral (`4× / año`)** | `6.66%` | `207,242 €` | `+4,137 €` |
+| **Mensual (`12× / año`)** | `6.70%` | `208,212 €` | `+5,106 €` |
+| **Diaria (`365× / año`)** | `6.72%` | `208,688 €` | `+5,582 €` |
+| **Continua (`e^rt`)** | `6.72%` | `208,704 €` | `+5,598 €` |
 
-1.  **Monto de Inversión Inicial Neta Pura (Capital Principal de Arranque):** Este preciso número de dinero duro define la cantidad inicial, enorme, gran o muy pequeña, pero totalmente tangible o física suma de puro dinero en efectivo contante, puro y sonante con la cual estás comenzando tu plan ahora mismo en este instante del presente. Es el fondo del primer día inicial.
-2.  **Aportación o Contribución Financiera Mensual Fija y Disciplinada:** La valiosa inyección periódica mensual y constante y absolutamente inquebrantable que tú planeas firmemente e infaliblemente añadir forzosamente a la bolsa de inversión y cuenta todos y cada uno de los interminables meses. Son el verdadero carbón poderoso ardiendo al rojo vivo y duro en el fondo y la entraña negra que alimenta como increíble motor turbo-propulsor para que esa aceleración inmensa de riqueza inicie la bola enorme e inmensa en las matemáticas de reinversión. 
-3.  **La Gran y Absoluta Tasa de Interés Anual (Tasa Nominal del Rendimiento Económico Esperado Bruto):** La cruda y estadística rentabilidad promediada histórica y limpia estimada de lo que tú sinceramente pero con mucha lógica de mercado estimas o planeas, crees, sueñas y proyectas en papel y hoja Excel que vas a poder ganar en rentabilidad pura. (Nota: La bolsa global de índices globales tiene estadísticas de un 7% hasta rozar tal vez el 10%). 
-4.  **Años Enormes y Lentos para Madurar y Crecer:** La total extensión, inmensidad, largueza inquebrantable e infinita y masiva de enorme cantidad total global de puros años largos que tu permitirás estática y fuertemente que tu noble y sagrado dinero descanse, opere e invierta sin que intervengan tus temblorosos y ansiosos dedos para jamás intentar arruinar todo retirándolo impulsivamente. 
-5.  **Períodos y Frecuencias Puras y Secretas de la Gran Capitalización (Compounding Frequency Rate):** Este es un gigantesco truco del negocio global bancario y absoluto mundo de los Wall Streets, donde define con qué insana agresión de pura y recurrente inmensa cantidad y asiduidad de enorme ritmo constante y loco latido matemático de corazón algorítmico, o con qué enorme veloz velocidad se decide formal y contractualmente realizar e incluir o meter cada diminuto grano de céntimo al dinero y balance acumulativo enorme y principal del pozo a tu favor. Mensual (doce incesantes veces gigantescas y enormes al incesante año), Anual (una triste y simple y sola grandiosa vez) o Diaria (365 poderosos gigantes azotes de intereses al fondo enorme global del crecimiento por ciclo solar).
+### Sensibilidad de Rentabilidad (`-2%` / Base / `+2%` con `19%` IRPF y `2.3%` Inflación)
 
-### La Estructura y Regla Sagrada y Fascinante Matemática Pura que lo Rige
+| Escenario de Rentabilidad | Capital Neto Final | Poder Adquisitivo Real |
+| :--- | :---: | :---: |
+| **Conservador (`4.5%`)** | `144,082 €` | `91,432 €` |
+| **Base (`6.5%`)** | **`176,944 €`** | **`112,285 €`** |
+| **Dinámico (`8.5%`)** | `219,274 €` | `139,147 €` |
 
-Si deseas curiosear u observar a gran nivel la ingeniería absoluta detrás:
+---
 
-$$ A = P \left(1 + \frac{r}{n}\right)^{nt} $$
+## Meta Financiera Inversa: Cómo Alcanzar `400,000 €`
 
-Nuestra recomendación máxima: ¡No pospongas el comienzo de tus inversiones financieras, arranca fuerte, deposita cada mes el dinero sin fallo, no lo saques jamás bajo ninguna tentación de compra y muy, pero que muy pronto asombradamente podrás visualizar cómo las columnas y el balance global de vida se expanden exponencialmente sin el mínimo fin en nuestras geniales y claras calculadoras!
+Con el objetivo predeterminado de **`400,000 €`** (`10,000 €` iniciales al `6.5%` mensual y `19%` fiscalidad):
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "¿Cuál es la diferencia entre el interés simple y el interés compuesto?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "El interés simple se calcula únicamente sobre la cantidad de dinero inicial que depositaste (el capital principal). Por el contrario, el interés compuesto se calcula sobre el capital principal MÁS todo el interés que se ha ido acumulando de períodos anteriores. El interés compuesto hace que tu riqueza crezca exponencialmente mucho más rápido."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Cómo afecta la frecuencia de capitalización a mis rendimientos?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Cuanto más frecuentemente se capitalice (componga) el interés, más dinero ganarás en total al final del plazo. La capitalización diaria o continua genera un rendimiento final ligeramente superior que la capitalización mensual."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Qué es la Regla del 72 en las finanzas?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "La Regla del 72 es un famoso atajo matemático y mental usado por inversores para estimar cuántos años tardará una inversión en duplicar su valor inicial. Simplemente divides el número 72 por tu tasa de interés anual."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿El interés compuesto se aplica también a las deudas?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sí, absolutamente y con efectos devastadores. El interés compuesto es exactamente la forma en que las compañías de tarjetas de crédito y los prestamistas ganan miles de millones. Cuando mantienes un saldo sin pagar en una tarjeta, el interés que debes se suma a tu saldo principal diariamente."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Por qué el factor 'tiempo' es tan importante en la inversión?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Debido a que la capitalización es una función pura exponencial. La curva de crecimiento comienza muy lentamente durante los primeros años y luego se acelera y se dispara hacia arriba (como un palo de hockey) en los años posteriores."
-      }
-    }
-  ]
-}
-</script>
+- **Llegar en `20` años exactos:** exige una aportación de **`876 €/mes`**.
+- **Mantener `350 €/mes`:** alcanza los `400,000 €` netos en **`31.9` años**.
+
+---
+
+## Calculadoras de Inversión, Ahorro y Jubilación Relacionadas
+
+Profundiza en tu estrategia patrimonial con nuestras herramientas financieras conectadas de 2026:
+
+- **Ahorro, Depósitos e Intereses:** Planifica cuotas en la [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros), compara tipos en la [Calculadora de Cuenta de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento) y [Certificado de Depósito](/es/calculadoras/calculadora-de-certificado-de-deposito), o contrasta fórmulas en la [Calculadora de Interés Simple](/es/calculadoras/calculadora-de-interes-simple) y la [Calculadora de Interés](/es/calculadoras/calculadora-de-interes).
+- **Bolsa, Dividendos y Fondos:** Proyecta carteras en la [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones), analiza el índice en la [Calculadora de Rendimiento S&P 500](/es/calculadoras/calculadora-de-rendimiento-sp500), simula cobros en la [Calculadora de Reinversión de Dividendos](/es/calculadoras/calculadora-de-reinversion-de-dividendos), evalúa comisiones en [Fondos Mutuos](/es/calculadoras/calculadora-fondos-mutuos) y renta fija en la [Calculadora de Bonos](/es/calculadoras/calculadora-de-bonos).
+- **Métricas de Rentabilidad:** Calcula crecimiento anual compuesto en la [Calculadora de CAGR](/es/calculadoras/calculadora-de-cagr), retorno neto en la [Calculadora de ROI](/es/calculadoras/calculadora-de-roi), medias en la [Calculadora de Rendimiento Promedio](/es/calculadoras/calculadora-rendimiento-promedio), flujos irregulares en la [Calculadora TIR](/es/calculadoras/calculadora-tir) y tipos implícitos en la [Calculadora de Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes).
+- **Valor del Dinero e Inflación:** Proyecta sumas únicas en la [Calculadora de Valor Futuro](/es/calculadoras/calculadora-valor-futuro), descuenta flujos en la [Calculadora de Valor Presente](/es/calculadoras/calculadora-valor-presente) y mide el IPC con la [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion).
+- **Jubilación e Independencia Financiera:** Diseña tu retiro en la [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion), calcula tu cifra en la [Calculadora FIRE Retiro Anticipado](/es/calculadoras/calculadora-fire-retiro-anticipado) y explora planes estadounidenses en la [Calculadora 401(k)](/es/calculadoras/calculadora-401k) y [Calculadora Roth IRA](/es/calculadoras/calculadora-roth-ira).
+
+---
+
+## Preguntas Frecuentes
+
+### ¿Cuál es la diferencia entre interés simple e interés compuesto?
+El interés simple se calcula únicamente sobre el capital aportado, generando un crecimiento lineal. El interés compuesto reinvierte los rendimientos en cada periodo para generar intereses sobre intereses. Con `10,000 €` iniciales más `350 €/mes` al `6.5%` durante `20` años, el interés simple suma `161,373 €` frente a `208,212 €` brutos con capitalización mensual (`+46,839 €` extra).
+
+### ¿En qué se diferencian el TIN (tipo nominal) y la TAE (tasa efectiva)?
+El TIN es el tipo de interés nominal anual sin contar las capitalizaciones intermedias, mientras que la TAE refleja el rendimiento anual real efectivo. Un `6.50%` TIN equivale a una TAE del `6.50%` con capitalización anual, `6.66%` trimestral, `6.70%` mensual y `6.72%` diaria o continua.
+
+### ¿Cómo afecta el IRPF del ahorro en España al interés compuesto en 2026?
+En cuentas remuneradas, depósitos y dividendos, Hacienda retiene anualmente entre el `19%` (primeros `6,000 €` de ganancia) y el `28%–30%` en tramos superiores. Esa tributación anual reduce el capital que se reinvierte: un `19%` de impacto fiscal anual reduce el saldo a `20` años de `208,212 €` brutos a `176,944 €` netos (`-31,268 €`), razón por la que los fondos de inversión traspasables difieren el impuesto.
+
+### ¿Por qué conviene mirar el poder adquisitivo real descontando la inflación?
+La inflación erosiona lo que podrás comprar en el futuro con tu patrimonio nominal. Con una inflación media del `2.3%` durante `20` años, un saldo neto final de `176,944 €` equivale a `112,285 €` en poder adquisitivo real de 2026, situando la TAE real en el `3.02%`.
+
+### ¿Qué es la Regla del 72 y cuán exacta es?
+La Regla del 72 estima cuántos años tarda un capital en duplicarse dividiendo `72` entre la rentabilidad anual (`72 / 6.5 = 11.08` años). El cálculo logarítmico exacto `ln(2) / ln(1 + TAE)` arroja `10.69` años con capitalización mensual al `6.70%` TAE.
+
+### ¿Cuánto dinero extra aporta la capitalización diaria o continua frente a la mensual?
+El mayor salto ocurre al pasar de capitalización anual (`203,106 €`) a mensual (`208,212 €`, `+5,106 €`). Pasar de mensual a diaria (`208,688 €`) o continua (`208,704 €`) añade menos de `500 €` en `20` años: la constancia de las aportaciones y el tipo de rendimiento pesan mucho más.
+
+### ¿Es mejor aportar a inicio de mes o a fin de mes?
+Aportar al inicio de cada mes permite que cada entrega mensual empiece a capitalizar `30` días antes que una aportación a mes vencido. Sobre `20` años de aportaciones constantes al `6.5%`, adelantar la orden a primeros de mes incrementa el rendimiento acumulado sin exigir más ahorro.
+
+### ¿Cuánto debo ahorrar al mes para alcanzar 400,000 €?
+Partiendo de `10,000 €` al `6.5%` nominal mensual (`19%` fiscalidad), alcanzar `400,000 €` netos en exactamente `20` años requiere aportar `876 €/mes`. Si mantienes una cuota cómoda de `350 €/mes`, el interés compuesto alcanza los `400,000 €` en `31.9` años.
