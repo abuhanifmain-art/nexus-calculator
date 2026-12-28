@@ -1,86 +1,105 @@
 ---
 title: "Kreditrechner"
-metaTitle: "Kreditrechner: Annuität, Endfälliger Kredit & Anleihe"
-description: "Berechnen Sie Annuitätendarlehen, endfällige Kredite und abgezinste Anleihen präzise – inklusive Monatsrate, Zinsaufwand, Barwert und Zinseszins."
-metaDescription: "Kreditrechner für Annuitätendarlehen, endfällige Kredite und Nullkuponanleihen – mit exakten Formeln, Zinsvergleich und DACH-Kreditregeln."
-metaKeywords: "kreditrechner, annuitätendarlehen berechnen, endfälliges darlehen, nullkuponanleihe barwert, kreditrate, effektivzins, tilgungsplan, zinseszins"
+metaTitle: "Kreditrechner 2026: Rate, Effektivzins & Tilgung"
+metaDescription: "Kostenloser 2026 Kreditrechner: Monatsrate, echter Effektivzins inkl. Gebühren, Sondertilgung, endfälliger Kredit, Nullkuponanleihe und Tilgungsplan als CSV."
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Worin unterscheiden sich Annuitätendarlehen, endfälliger Kredit und abgezinste Anleihe?"
-    answer: "Beim Annuitätendarlehen zahlen Sie über die gesamte Laufzeit eine gleichbleibende monatliche Rate aus Zins und Tilgung, bis die Restschuld null beträgt. Beim endfälligen Kredit mit Zinsansammlung fließen während der Laufzeit keine Raten; Kapital und aufgelaufene Zinseszinsen werden am Laufzeitende in einer Summe fällig. Bei einer abgezinsten Anleihe (Nullkuponanleihe) steht hingegen der Rückzahlungsbetrag bei Fälligkeit fest, und der Rechner ermittelt den heute ausgezahlten Barwert."
-  - question: "Wie wirkt sich die Zinskapitalisierungsperiode auf meine Kreditkosten aus?"
-    answer: "Je häufiger Zinsen innerhalb eines Jahres kapitalisiert werden – also monatlich statt jährlich –, desto stärker greift der unterjährige Zinseszinseffekt. Bei einem Nominalzins von 5,40 % p. a. auf 50.000,00 € über acht Jahre verursacht eine monatliche Verzinsung beim Annuitätendarlehen rund 297,54 € höhere Gesamtzinsen als eine jährliche Zinsverrechnung."
-  - question: "Was ist der Unterschied zwischen gebundenem Sollzins und effektivem Jahreszins?"
-    answer: "Der gebundene Sollzins bezeichnet den reinen Nominalzinssatz, mit dem das Darlehen laufend verzinst wird. Der effektive Jahreszins bezieht zusätzlich die unterjährige Zinsverrechnung sowie zwingende kreditbezogene Kosten ein und bildet nach der deutschen Preisangabenverordnung (PAngV), dem österreichischen Verbraucherkreditgesetz (VKrG) und dem Schweizer Konsumkreditgesetz (KKG) die verbindliche Vergleichsgröße."
-  - question: "Wann ist ein endfälliges Darlehen in der Praxis sinnvoll?"
-    answer: "Endfällige Kredite werden im deutschsprachigen Raum vor allem als Zwischenfinanzierung beim Immobilienverkauf, zur Betriebsmittelbrücke im Unternehmen oder in Kombination mit einem angesparten Tilgungsträger genutzt. Da die Restschuld während der gesamten Laufzeit nicht sinkt, fällt die Zinslast deutlich höher aus als bei einem regulären Tilgungs- oder Annuitätendarlehen."
-  - question: "Welche Regeln gelten im DACH-Raum bei einer vorzeitigen Kreditablösung?"
-    answer: "Bei Verbraucherdarlehen begrenzen § 502 BGB in Deutschland und § 16 VKrG in Österreich eine mögliche Vorfälligkeitsentschädigung auf höchstens 1,0 % des vorzeitig zurückgezahlten Betrags (bei unter zwölf Monaten Restlaufzeit höchstens 0,5 %). In der Schweiz können Konsumkredite nach Art. 17 KKG jederzeit ohne Entschädigung vorzeitig abgelöst werden; für grundpfandrechtlich gesicherte Immobilienkredite gelten abweichende Regeln."
+  - question: "Was ist der Unterschied zwischen Sollzins und Effektivzins?"
+    answer: "Der gebundene Sollzins bezeichnet nur den reinen Nominalzins des Kredits. Der effektive Jahreszins (PAngV) berücksichtigt zusätzlich die unterjährige monatliche Verrechnung sowie eventuelle Nebenkosten. Bei 20.000 € über 5 Jahre und 5,90% Sollzins (0% Gebühr) beträgt der Effektivzins exakt 6,06%."
+  - question: "Warum sind Bearbeitungsgebühren bei deutschen Verbraucherkrediten 0%?"
+    answer: "Der Bundesgerichtshof (BGH) hat pauschale Bearbeitungsentgelte bei Privat- und Verbraucherkrediten für unzulässig erklärt. Während US-Kreditgeber oft 2%–6% Origination Fees einbehalten, erhalten deutsche Kreditnehmer in der Regel 100% des Nettodarlehensbetrags ausgezahlt."
+  - question: "Wie unterscheidet sich ein Ratenkredit von einem endfälligen Kredit?"
+    answer: "Beim Ratenkredit zahlen Sie monatlich Zins und Tilgung, sodass die Restschuld stetig sinkt (3.144 € Gesamtzinsen bei 20.000 €, 5,90%, 5 Jahre). Beim endfälligen Kredit ohne Zwischenzahlungen verzinst sich der volle Betrag über die gesamte Laufzeit—am Ende werden 26.843 € fällig (6.843 € Zinsen)."
+  - question: "Wie funktioniert eine Nullkuponanleihe oder ein abgezinster Kredit?"
+    answer: "Bei einer Nullkuponanleihe (Zero-Coupon-Bond) wird ein fester Rückzahlungsbetrag bei Fälligkeit vereinbart und heute ein abgezinster Barwert ausgezahlt. Für 20.000 € Nennwert in 5 Jahren bei 5,90% monatlich liegt der heutige Auszahlungsbetrag bei 14.901 € (5.099 € Disagio)."
+  - question: "Wie stark senkt eine Sondertilgung meine Zinskosten?"
+    answer: "Jeder zusätzlich getilgte Euro reduziert die Restschuld sofort und spart sämtliche künftigen Zinsen auf diesen Betrag. Bei Verbraucherkrediten ist die gesetzliche Vorfälligkeitsentschädigung auf maximal 1% (bzw. 0,5% unter 12 Monaten Restlaufzeit) gedeckelt, und viele Banken bieten kostenfreie Sondertilgungen."
+  - question: "Wie stark beeinflusst die Laufzeit (3 vs. 10 Jahre) Rate und Zinsen?"
+    answer: "Bei 20.000 € und 5,90% Sollzins sinkt die Monatsrate von 608 € (3 Jahre) auf 221 € (10 Jahre). Gleichzeitig steigen die Gesamtzinsen jedoch mehr als dreifach von 1.871 € auf 6.525 €."
+  - question: "Was bewirkt ein Zinsunterschied von 1,5% beim Ratenkredit?"
+    answer: "Auf 20.000 € über 5 Jahre senkt ein um 1,5% günstigerer Zinssatz (4,40% statt 5,90%) die Monatsrate von 386 € auf 372 € und spart 827 € Zinsen (2.317 € statt 3.144 €). Bei 7,40% steigen Rate auf 400 € und Zinsen auf 3.989 €."
+  - question: "Kann ich den Tilgungsplan als CSV-Tabelle herunterladen?"
+    answer: "Ja. Im Tab Tilgungsplan sehen Sie die jährliche Aufschlüsselung nach Tilgung, Zinsen, kumulierten Zinsen und Restschuld und können die komplette Tabelle mit einem Klick als RFC-4180-CSV für Excel oder Google Sheets exportieren."
 ---
 
-## Drei grundlegende Kreditstrukturen präzise kalkulieren
+## Ratenkredit, Effektivzins & Endfällige Kredite 2026 Präzise Berechnen
 
-Wer im deutschsprachigen Raum einen Kredit aufnimmt oder eine Kapitalanlage mit festem Fälligkeitstermin bewertet, begegnet weit mehr als nur dem klassischen Ratenkredit. Neben dem weit verbreiteten **Annuitätendarlehen** spielen in der Unternehmensfinanzierung, bei Zwischenfinanzierungen und am Kapitalmarkt auch **endfällige Darlehen mit Zinsansammlung** sowie **abgezinste Anleihen** (Nullkuponanleihen) eine wichtige Rolle. Auf den ersten Blick ähneln sich Zinssatz und Laufzeit, doch die tatsächlichen Gesamtkosten unterscheiden sich je nach Tilgungs- und Zinsstruktur erheblich.
+Fast jede private oder gewerbliche Finanzierung lässt sich auf drei Grundformen zurückführen: den klassischen **Ratenkredit (Annuitätendarlehen)**, den **endfälligen Kredit** (Gesamtrückzahlung am Laufzeitende) oder die **Nullkuponanleihe** (heutige Auszahlung des abgezinsten Barwerts).
 
-Unser **Kreditrechner** deckt alle drei Finanzierungsmodelle in einem Werkzeug ab. Sie geben Kreditbetrag beziehungsweise Nennwert, Laufzeit in Jahren und Monaten, jährlichen Zinssatz sowie das Zinskapitalisierungsintervall ein und erhalten sofort die monatliche Rate, den gesamten Zinsaufwand, den fälligen Endbetrag oder den anfänglichen Auszahlungsbetrag (Barwert) einschließlich der prozentualen Aufteilung von Kapital und Zinsen.
+Unser 2026-Kreditrechner vereint alle drei Modelle, ermittelt den exakten **effektiven Jahreszins** inklusive optionaler Gebühren, simuliert **Extra-Tilgungen** sowie **3/5/7/10-Jahres-Vergleiche** und liefert den jährlichen **Tilgungsplan als CSV**.
 
-## Die finanzmathematischen Formeln im Überblick
+$$PMT = P \cdot \frac{i(1+i)^N}{(1+i)^N - 1}$$
 
-Da Kredite in der Praxis unterschiedliche Zinsverrechnungsintervalle aufweisen – etwa jährlich, halbjährlich, vierteljährlich oder monatlich –, rechnet der Rechner zunächst den angegebenen Jahreszins über die Anzahl der Zinsperioden pro Jahr (`m`) exakt auf die jeweilige Zahlungs- oder Laufzeitstruktur um.
+Dabei ist `P` der Nettodarlehensbetrag, `i` der effektive Periodenzins und `N` die Gesamtanzahl der Zahlungsraten.
 
-```text
-1. Annuitätendarlehen (monatliche Rückzahlung, n = 12 * Jahre + Monate):
-   i_eff = (1 + r / m)^(m / 12) - 1
-   R     = K_0 * [ i_eff * (1 + i_eff)^n ] / [ (1 + i_eff)^n - 1 ]
-   G     = R * n
-   Z_ges = G - K_0
+---
 
-2. Endfälliges Darlehen mit Zinsansammlung (Laufzeit t in Jahren):
-   K_n   = K_0 * (1 + r / m)^(m * t)
-   Z_ges = K_n - K_0
+## Rechenbeispiel 2026 Deutschland (`20.000 €` · `5` Jahre · `5,90%` Sollzins · `0%` Gebühr)
 
-3. Abgezinste Anleihe / Nullkuponanleihe (fester Nennwert N bei Fälligkeit):
-   K_0   = N / (1 + r / m)^(m * t)
-   Z_ges = N - K_0
-```
+Im Standard-Profil **Deutschland 2026 (`Ratenkredit 0% Gebühr`)** — `20.000 €` über `5` Jahre (`60` Monatsraten) bei `5,90%` gebundenem Sollzins (`0%` Bearbeitungsgebühr gemäß BGH-Rechtsprechung):
 
-**Bedeutung der Variablen:**
-- **`K_0`** ist der anfängliche Darlehensbetrag beziehungsweise der abgezinste Auszahlungsbetrag (Barwert) in Euro (`€`).
-- **`N`** bezeichnet den im Voraus festgelegten Nennwert (Rückzahlungsbetrag) einer Anleihe am Laufzeitende in Euro (`€`).
-- **`K_n`** gibt die gesamte Rückzahlungssumme eines endfälligen Darlehens bei Fälligkeit in Euro (`€`) an.
-- **`r`** ist der jährliche Nominalzinssatz als Dezimalzahl (etwa `0,054` für `5,40 %` pro Jahr).
-- **`m`** steht für die Anzahl der Zinskapitalisierungen pro Jahr (`1` jährlich, `2` halbjährlich, `4` vierteljährlich, `12` monatlich).
-- **`n`** und **`t`** bezeichnen die Laufzeit in Monaten (`n`) beziehungsweise in Jahren (`t = Jahre + Monate / 12`).
-- **`i_eff`** ist der äquivalente monatliche Effektivzinssatz, **`R`** die konstante Monatsrate, **`G`** die Summe aller Raten und **`Z_ges`** der gesamte Zinsaufwand beziehungsweise Zinsabschlag.
+| Kreditform / Kennzahl | Ergebnis (5 Jahre) | Zentrale Einordnung |
+| :--- | :---: | :--- |
+| **Monatsrate Ratenkredit** | **`386 €/Mon.`** | `60` konstante Raten (`23.144 €` Gesamtrückzahlung) |
+| **Gesamtzinsen Ratenkredit** | **`3.144 €`** | `0 €` Gebühr → `20.000 €` volle Auszahlung |
+| **Effektiver Jahreszins** | **`6,06%`** | Durch monatliche Verrechnung ggü. `5,90%` Sollzins |
+| **Endfälliger Kredit** | **`26.843 €` fällig** | `6.843 €` Zinsen (`2,18×` Ratenkredit-Zinsen) |
+| **Nullkuponanleihe (`20.000 €`)** | **`14.901 €` Barwert** | `5.099 €` Zinsabschlag (Disagio) |
 
-Bei einem Zinssatz von `0,00 %` entfällt die Zinskomponente vollständig: Die monatliche Annuität vereinfacht sich dann zu `R = K_0 / n`, während Endbetrag und Barwert exakt dem Ausgangskapital entsprechen.
+---
 
-## Rechenbeispiel: 50.000,00 € zu 5,40 % p. a. über 8 Jahre
+## Laufzeitvergleich (`3 / 5 / 7 / 10` Jahre) & Zins-Sensitivität
 
-Ein Beispiel mit identischen Eckdaten – **50.000,00 €**, **5,40 % Jahreszins** und **8 Jahre Laufzeit** (`96 Monate`) – macht den massiven Unterschied zwischen den drei Kreditformen greifbar:
+| Laufzeit | Monatsrate | Gesamtzinsen | Gesamtkosten | Effektivzins |
+| :--- | :---: | :---: | :---: | :---: |
+| **3 Jahre (`36` Mon.)** | `608 €` | `1.871 €` | `21.871 €` | `6,06%` |
+| **5 Jahre (`60` Mon.)** | **`386 €`** | **`3.144 €`** | **`23.144 €`** | **`6,06%`** |
+| **7 Jahre (`84` Mon.)** | `291 €` | `4.462 €` | `24.462 €` | `6,06%` |
+| **10 Jahre (`120` Mon.)** | `221 €` | `6.525 €` | `26.525 €` | `6,06%` |
 
-1. **Annuitätendarlehen (monatliche Verzinsung, `m = 12`):**
-   Der monatliche Zinssatz beträgt `i_eff = 0,054 / 12 = 0,0045`. Über 96 Monate wächst der Aufzinsungsfaktor auf `(1 + 0,0045)^96 = 1,538843`. Eingesetzt in die Annuitätenformel ergibt sich eine konstante Monatsrate von **`642,56 €`**. Im ersten Monat entfallen `225,00 €` auf Zinsen und `417,56 €` auf die Tilgung (Restschuld danach: `49.582,44 €`). Nach genau vier Jahren (Monat 48) liegt der Zinsanteil nur noch bei `126,90 €`, während bereits `515,66 €` die Restschuld auf `27.683,56 €` abbauen. Im 96. Monat betragen die Zinsen bloß `2,88 €`, und `639,68 €` führen zur vollständigen Entschuldung. Die Gesamtrückzahlung beläuft sich auf **`61.685,88 €`**, die Gesamtzinsen auf **`11.685,88 €`** (`23,37 %` des Darlehens).
-2. **Endfälliges Darlehen (jährliche Zinsansammlung, `m = 1`):**
-   Ohne laufende Tilgung verzinst sich das Kapital Jahr für Jahr inklusive aufgelaufener Zinsen: `50.000,00 € × (1,054)^8 = 76.154,38 €`. Die reine Zinslast steigt auf **`26.154,38 €`** – mehr als doppelt so hoch wie beim Annuitätendarlehen.
-3. **Abgezinste Anleihe (Nennwert 50.000,00 €, jährliche Verzinsung, `m = 1`):**
-   Soll am Laufzeitende ein fester Betrag von `50.000,00 €` ausgezahlt werden, liegt der heutige Barwert bei `50.000,00 € / (1,054)^8 = 32.828,05 €`. Der implizite Zinsertrag beziehungsweise Emissionsabschlag (Disagio) beträgt **`17.171,95 €`**.
+### Zins-Sensitivität (`±1,5%` auf `20.000 €` · `5` Jahre)
 
-## Vergleichstabelle: Einfluss des Zinsintervalls auf alle drei Kreditarten
+| Sollzins p.a. | Monatsrate | Gesamtzinsen |
+| :--- | :---: | :---: |
+| **Günstig (`4,40%`)** | `372 €` | `2.317 €` |
+| **Basis (`5,90%`)** | **`386 €`** | **`3.144 €`** |
+| **Hoch (`7,40%`)** | `400 €` | `3.989 €` |
 
-Die folgende Übersicht zeigt für denselben Betrag von **50.000,00 €** bei **5,40 % p. a.** über **8 Jahre**, wie sich die Zinskapitalisierungsperiode auf Rate, Endbetrag und Barwert auswirkt:
+---
 
-| Zinskapitalisierung (`m`) | Annuität: Monatsrate | Annuität: Gesamtzinsen | Endfälliger Kredit: Endbetrag | Endfälliger Kredit: Zinsen | Anleihe: Heutiger Barwert |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Jährlich (`m = 1`)** | 639,46 € | 11.388,34 € | 76.154,38 € | 26.154,38 € | 32.828,05 € |
-| **Halbjährlich (`m = 2`)** | 641,13 € | 11.548,15 € | 76.576,78 € | 26.576,78 € | 32.646,97 € |
-| **Vierteljährlich (`m = 4`)** | 641,98 € | 11.630,27 € | 76.794,50 € | 26.794,50 € | 32.554,42 € |
-| **Monatlich (`m = 12`)** | 642,56 € | 11.685,88 € | 76.942,16 € | 26.942,16 € | 32.491,94 € |
+## Verknüpfte Kredit-, Zins- & Entschuldungsrechner
 
-Schon beim Übergang von jährlicher zu monatlicher Verzinsung steigen die Gesamtzinsen des endfälligen Kredits um `787,78 €`, während der heutige Barwert einer Nullkuponanleihe entsprechend um `336,11 €` sinkt.
+Vergleichen Sie spezialisierte Finanzierungsformen, Zinssätze und Umschuldungen in unserer 2026-Toolbox:
 
-## Praxistipps und typische Fehlerquellen bei der Kreditplanung
+- **Spezialkredite:** Kalkulieren Sie Angebote mit dem [Privatkredit-Rechner](/de/rechner/privatkredit-rechner), Fahrzeugfinanzierungen über [Autokreditrechner](/de/rechner/autokreditrechner), [Motorrad-Kreditrechner](/de/rechner/motorrad-kreditrechner), [Bootskredit-Rechner](/de/rechner/bootskredit-rechner), [Wohnmobil-Kreditrechner](/de/rechner/wohnmobil-kreditrechner) oder [Leasingrechner](/de/rechner/leasingrechner), Ausbildungskredite im [Studienkredit-Rechner](/de/rechner/studienkredit-rechner) sowie Gewerbedarlehen im [Firmenkredit-Rechner](/de/rechner/firmenkredit-rechner).
+- **Immobilien & Grundschuld:** Planen Sie Hauskredite im [Hypothekenrechner](/de/rechner/hypothekenrechner) oder Kreditlinien im [HELOC-Rechner](/de/rechner/heloc-rechner).
+- **Tilgung, Effektivzins & Anleihen:** Prüfen Sie Tabellen im [Tilgungsrechner](/de/rechner/tilgungsrechner) und [Zahlungsrechner](/de/rechner/zahlungsrechner), kontrollieren Sie echte Kosten im [Effektivzins-Rechner](/de/rechner/effektivzins-rechner) und [Zinssatzrechner](/de/rechner/zinssatzrechner), bewerten Sie Rentenpapiere im [Anleihenrechner](/de/rechner/anleihenrechner), oder vergleichen Sie Zinsmodelle im [Zinsrechner](/de/rechner/zinsrechner), [Einfacher Zinsrechner](/de/rechner/einfacher-zinsrechner) und [Zinseszinsrechner](/de/rechner/zinseszinsrechner).
+- **Schuldenabbau & Tragfähigkeit:** Optimieren Sie die Rückzahlung im [Schulden-Tilgungs-Rechner](/de/rechner/schulden-tilgungs-rechner), bündeln Sie Kredite im [Schuldenkonsolidierungsrechner](/de/rechner/schuldenkonsolidierungsrechner), tilgen Sie Karten mit [Kreditkarten abbezahlen](/de/rechner/kreditkarten-abbezahlen) und prüfen Sie die 35%-Grenze im [DTI-Rechner](/de/rechner/schulden-einkommens-verhaeltnis-rechner).
 
-- **Sollzins nicht mit effektivem Jahreszins verwechseln:** Im deutschsprachigen Kreditvergleich ist der effektive Jahreszins entscheidend, weil er neben dem Nominalzins auch unterjährige Zinsverrechnungen und vertragliche Zusatzkosten erfasst. Achten Sie bei deutschen Bankangeboten zudem auf den repräsentativen Zweidrittelzins nach § 17 PAngV statt auf bonitätsabhängige Einstiegszinsen.
-- **Laufende Zinszahlungen vs. Zinsansammlung unterscheiden:** Bei vielen endfälligen Immobilien- oder Förderdarlehen werden die Zinsen monatlich bezahlt, sodass kein Zinseszinseffekt entsteht. Das Modul für endfällige Darlehen berechnet dagegen den Fall mit vollständiger Zinsansammlung bis zur Fälligkeit – ein entscheidender Unterschied bei der Liquiditätsplanung.
-- **Sondertilgungsrechte und Restschuld im Blick behalten:** Schon geringe jährliche Sondertilgungen senken die Restschuld eines Annuitätendarlehens überproportional stark, wenn sie früh in der Laufzeit erfolgen. Prüfen Sie vor Vertragsabschluss, ob kostenfreie Sondertilgungen vereinbart sind, und kalkulieren Sie bei Baufinanzierungen stets das Zinsänderungsrisiko für die Anschlussfinanzierung nach Ablauf der Sollzinsbindung ein.
-- **Nebenkosten und Versicherungen getrennt bewerten:** Freiwillige Restschuldversicherungen, Kontoführungsentgelte oder bei Immobilienkäufen anfallende Kaufnebenkosten wie Grunderwerbsteuer, Notar- und Grundbuchgebühren sind im reinen Tilgungsmodell nicht automatisch enthalten und sollten immer in das Gesamtbudget einbezogen werden.
+---
+
+## Häufig Gestellte Fragen
+
+### Was ist der Unterschied zwischen Sollzins und Effektivzins?
+Der gebundene Sollzins bezeichnet nur den reinen Nominalzins des Kredits. Der effektive Jahreszins (PAngV) berücksichtigt zusätzlich die unterjährige monatliche Verrechnung sowie eventuelle Nebenkosten. Bei `20.000 €` über `5` Jahre und `5,90%` Sollzins (`0%` Gebühr) beträgt der Effektivzins exakt `6,06%`.
+
+### Warum sind Bearbeitungsgebühren bei deutschen Verbraucherkrediten 0%?
+Der Bundesgerichtshof (BGH) hat pauschale Bearbeitungsentgelte bei Privat- und Verbraucherkrediten für unzulässig erklärt. Während US-Kreditgeber oft `2%–6%` Origination Fees einbehalten, erhalten deutsche Kreditnehmer in der Regel `100%` des Nettodarlehensbetrags ausgezahlt.
+
+### Wie unterscheidet sich ein Ratenkredit von einem endfälligen Kredit?
+Beim Ratenkredit zahlen Sie monatlich Zins und Tilgung, sodass die Restschuld stetig sinkt (`3.144 €` Gesamtzinsen bei `20.000 €`, `5,90%`, `5` Jahre). Beim endfälligen Kredit ohne Zwischenzahlungen verzinst sich der volle Betrag über die gesamte Laufzeit—am Ende werden `26.843 €` fällig (`6.843 €` Zinsen).
+
+### Wie funktioniert eine Nullkuponanleihe oder ein abgezinster Kredit?
+Bei einer Nullkuponanleihe (Zero-Coupon-Bond) wird ein fester Rückzahlungsbetrag bei Fälligkeit vereinbart und heute ein abgezinster Barwert ausgezahlt. Für `20.000 €` Nennwert in `5` Jahren bei `5,90%` monatlich liegt der heutige Auszahlungsbetrag bei `14.901 €` (`5.099 €` Disagio).
+
+### Wie stark senkt eine Sondertilgung meine Zinskosten?
+Jeder zusätzlich getilgte Euro reduziert die Restschuld sofort und spart sämtliche künftigen Zinsen auf diesen Betrag. Bei Verbraucherkrediten ist die gesetzliche Vorfälligkeitsentschädigung auf maximal `1%` (bzw. `0,5%` unter `12` Monaten Restlaufzeit) gedeckelt, und viele Banken bieten kostenfreie Sondertilgungen.
+
+### Wie stark beeinflusst die Laufzeit (3 vs. 10 Jahre) Rate und Zinsen?
+Bei `20.000 €` und `5,90%` Sollzins sinkt die Monatsrate von `608 €` (`3` Jahre) auf `221 €` (`10` Jahre). Gleichzeitig steigen die Gesamtzinsen jedoch mehr als dreifach von `1.871 €` auf `6.525 €`.
+
+### Was bewirkt ein Zinsunterschied von 1,5% beim Ratenkredit?
+Auf `20.000 €` über `5` Jahre senkt ein um `1,5%` günstigerer Zinssatz (`4,40%` statt `5,90%`) die Monatsrate von `386 €` auf `372 €` und spart `827 €` Zinsen (`2.317 €` statt `3.144 €`). Bei `7,40%` steigen Rate auf `400 €` und Zinsen auf `3.989 €`.
+
+### Kann ich den Tilgungsplan als CSV-Tabelle herunterladen?
+Ja. Im Tab Tilgungsplan sehen Sie die jährliche Aufschlüsselung nach Tilgung, Zinsen, kumulierten Zinsen und Restschuld und können die komplette Tabelle mit einem Klick als RFC-4180-CSV für Excel oder Google Sheets exportieren.

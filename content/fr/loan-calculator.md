@@ -1,83 +1,105 @@
 ---
 title: "Calculatrice de Prêt"
-metaTitle: "Calculatrice de Prêt : Amortissable, Différé et Obligation"
-description: "Simulez trois structures de financement : prêt amortissable à mensualités fixes, prêt à paiement différé unique et obligation zéro-coupon avec choix de capitalisation."
-metaDescription: "Calculez mensualités de prêt amortissable, remboursement différé et valeur actuelle d'obligation selon la capitalisation, la durée et le taux annuel."
-metaKeywords: "calculatrice de prêt, simulation crédit, prêt amortissable, tableau d'amortissement, prêt à paiement différé, obligation zéro-coupon, capitalisation des intérêts, TAEG"
+metaTitle: "Calculatrice de Prêt 2026 : Mensualité, TAEG & Coût"
+metaDescription: "Calculatrice gratuite 2026 de prêt : mensualité, TAEG réel avec frais de dossier, remboursement anticipé, crédit in fine, obligation zéro-coupon et tableau CSV."
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Quelles sont les trois structures de financement prises en charge par cette calculatrice ?"
-    answer: "L'outil réunit trois moteurs distincts : le prêt amortissable à mensualités fixes (crédit immobilier, prêt personnel, crédit auto), le prêt à paiement différé unique où capital et intérêts capitalisés sont réglés en une seule fois à l'échéance (prêt-relais, avance de trésorerie), et l'obligation zéro-coupon qui actualise une valeur faciale prédéterminée pour connaître la somme versée au départ."
-  - question: "Comment la fréquence de capitalisation modifie-t-elle le coût réel d'un prêt ?"
-    answer: "À taux nominal annuel identique, plus les intérêts sont capitalisés fréquemment (mensuellement plutôt qu'annuellement ou semestriellement), plus le taux effectif annuel augmente. Par exemple, un taux nominal de 6,00 % correspond à un taux effectif annuel de 6,000 % en capitalisation annuelle, 6,090 % en capitalisation semestrielle (norme hypothécaire canadienne) et 6,168 % en capitalisation mensuelle."
-  - question: "Pourquoi la part d'intérêts est-elle beaucoup plus forte au début d'un prêt amortissable ?"
-    answer: "À chaque échéance, les intérêts sont calculés sur le capital restant dû, qui atteint son maximum au lancement du prêt. Sur 100 000 € à 6 % sur 10 ans, le premier mois consacre 500,00 € aux intérêts (45 % de la mensualité) et 610,21 € au capital ; au dernier mois, les intérêts tombent à 5,52 €. C'est pourquoi les remboursements anticipés partiels sont nettement plus rentables durant la première moitié du prêt."
-  - question: "Quelle différence existe-t-il entre un prêt à différé total et un prêt in fine classique ?"
-    answer: "Dans un prêt in fine classique, l'emprunteur paie chaque mois les intérêts simples et ne rembourse le capital qu'à la dernière échéance. Dans un prêt à paiement différé unique (différé total), aucun versement n'a lieu avant l'échéance : les intérêts non payés s'ajoutent périodiquement au capital et produisent eux-mêmes des intérêts (capitalisation composée), ce qui alourdit sensiblement le montant final dû."
-  - question: "Comment distinguer le taux nominal saisi dans la calculatrice du TAEG d'une offre bancaire ?"
-    answer: "Le taux nominal sert à calculer la mensualité pure en capital et intérêts. Le TAEG (taux annuel effectif global), obligatoire en France et en Belgique sur toute offre de crédit, intègre en plus l'assurance emprunteur obligatoire, les frais de dossier et les frais de garantie (caution ou hypothèque). Saisir le TAEG dans la calculatrice permet d'approcher la charge financière complète tout compris."
+  - question: "Quelle est la différence entre le taux débiteur nominal et le TAEG réel ?"
+    answer: "Le taux nominal ne mesure que les intérêts bruts, alors que le TAEG (Taux Annuel Effectif Global) intègre la capitalisation et les frais de dossier retenus au départ. Sur un prêt de 20 000 € sur 5 ans à 5,80% nominal avec 1,0% de frais de dossier (200 €, net versé 19 800 €), le TAEG réel ressort à 6,40%."
+  - question: "Quelle différence entre prêt amortissable et crédit différé (in fine) ?"
+    answer: "Dans un prêt amortissable, chaque mensualité rembourse une part de capital et d’intérêts, réduisant la dette mois après mois. Dans un prêt différé à échéance unique, les intérêts se capitalisent sur la totalité jusqu’au terme : sur 20 000 € à 5,80% sur 5 ans, vous remboursez 26 710 € (6 710 € d’intérêts) contre 3 088 € en amortissable."
+  - question: "Comment fonctionne une obligation zéro-coupon ou un billet escompté ?"
+    answer: "L’emprunteur perçoit dès le départ une somme actualisée inférieure à la valeur nominale remboursée à l’échéance. Pour un nominal de 20 000 € à 5 ans au rendement de 5,80% mensuel, le capital versé au départ est de 14 976 € (5 024 € de décote implicite)."
+  - question: "Pourquoi le TAEG augmente-t-il sur les durées courtes en cas de frais de dossier ?"
+    answer: "Parce que les frais fixes de départ sont amortis sur moins d’années, leur poids annualisé croît même si le coût total en euros diminue. Avec 1,0% de frais sur 20 000 € à 5,80%, le TAEG passe de 6,67% sur 3 ans (1 839 € d’intérêts) à 6,19% sur 10 ans (6 405 € d’intérêts)."
+  - question: "Le remboursement anticipé partiel réduit-il vraiment le coût total ?"
+    answer: "Oui. Chaque euro supplémentaire affecté au capital élimine les intérêts futurs sur cette fraction et raccourcit la durée du prêt. En crédit consommation français, aucun frais de remboursement anticipé n’est dû sous 10 000 € remboursés sur 12 mois."
+  - question: "Payer toutes les deux semaines fait-il économiser des intérêts ?"
+    answer: "Oui. Des échéances bi-hebdomadaires (26/an) ou hebdomadaires (52/an) diminuent le capital restant dû plus fréquemment que le rythme mensuel, abaissant légèrement le coût total des intérêts."
+  - question: "Quel est l’impact d’une variation de taux de 1,5% sur un crédit de 20 000 € ?"
+    answer: "Sur 5 ans, passer de 5,80% à 4,30% ramène la mensualité de 385 € à 371 € et réduit les intérêts de 3 088 € à 2 263 € (-825 €). À l’inverse, une hausse à 7,30% porte la mensualité à 399 € et les intérêts à 3 932 €."
+  - question: "Comment le taux d’usure protège-t-il l’emprunteur en France ?"
+    answer: "La Banque de France publie chaque trimestre des plafonds légaux appelés taux d’usure selon le montant et la catégorie du crédit. Le TAEG d’une offre (intérêts + frais de dossier + assurance obligatoire) ne peut légalement dépasser ce plafond."
 ---
 
-Un prêt met un capital à la disposition d'un emprunteur contre son remboursement majoré d'intérêts, mais son coût réel dépend étroitement de sa mécanique d'amortissement. Verser une mensualité fixe chaque mois, solder capital et intérêts composés en une fois à maturité ou actualiser une valeur faciale prédéterminée produisent des charges financières sans commune mesure.
+## Comment Calculer Mensualité, TAEG Réel et Coût Total en 2026
 
-Notre **calculatrice de prêt** réunit ces **trois régimes** sur une même page — **prêt amortissable**, **prêt à paiement différé unique** et **obligation zéro-coupon** — avec réglage de la durée (années et mois), du taux annuel et de la **fréquence de capitalisation** (annuelle, semestrielle, trimestrielle ou mensuelle). Utilisable en euros (`€`), francs suisses (`CHF`) ou dollars canadiens (`CAD`), elle décompose capital, intérêts cumulés et valeur à l'échéance.
+Tout contrat de financement repose sur l’une des trois architectures classiques : le **Prêt Amortissable** (mensualités constantes amortissant capital et intérêts), le **Crédit Différé / In Fine** (remboursement unique à l’échéance) ou l’**Obligation Zéro-Coupon** (capital escompté perçu au départ pour un nominal fixé à terme).
 
-## Formules mathématiques des trois régimes de prêt
+Notre calculatrice 2026 réunit ces trois structures et calcule votre **TAEG Réel** intégrant les **frais de dossier** déduits du capital net, les économies de **remboursement anticipé** et le **tableau d’amortissement annuel exportable en CSV**.
 
-Soient $C$ le capital initial, $r$ le taux nominal annuel (en décimal, soit $0{,}06$ pour $6\,\%$), $k \in \{1\,;\,2\,;\,4\,;\,12\}$ le nombre de capitalisations par an, $t = a + m/12$ la durée en années et $N = 12a + m$ le nombre de mensualités.
+$$PMT = P \cdot \frac{i(1+i)^N}{(1+i)^N - 1}$$
 
-### 1. Prêt amortissable à échéances constantes
+Où `P` désigne le capital emprunté, `i` le taux effectif par période d’échéance et `N` le nombre total de paiements.
 
-On convertit d'abord le taux nominal en **taux mensuel équivalent** $i_m$, puis on applique la formule d'annuité constante :
+---
 
-$$i_m = \left(1 + \frac{r}{k}\right)^{k/12} - 1 \qquad M = C \cdot \frac{i_m\,(1 + i_m)^N}{(1 + i_m)^N - 1}$$
+## Exemple Chiffré 2026 en France (`20 000 €` · `5` Ans · `5,80%` · `1,0%` Frais)
 
-* Avec $k = 12$ (taux proportionnel mensuel en France et en Europe), $i_m = r / 12$.
-* Avec $k = 2$ (pratique légale des hypothèques fixes au Canada), $i_m = (1 + r/2)^{1/6} - 1$, légèrement inférieur à $r / 12$.
-* Les intérêts cumulés valent $I_{\text{amort}} = N \cdot M - C$ (et $M = C / N$ si $i_m = 0$).
+Avec le profil par défaut **France 2026 (`Prêt Personnel TAEG`)** — `20 000 €` sur `5` ans (`60` mensualités), `5,80%` nominal mensuel et `1,0%` de frais de dossier (`200 €`, net versé `19 800 €`) :
 
-### 2. Prêt à paiement différé unique
+| Structure / Indicateur | Résultat sur 5 Ans | Enseignement Clé |
+| :--- | :---: | :--- |
+| **Mensualité Amortissable** | **`385 €/mois`** | `60` échéances fixes (`23 088 €` remboursés) |
+| **Intérêts Totaux Amortissable** | **`3 088 €`** | Plus `200 €` de frais = **`23 288 €`** coût global |
+| **TAEG Réel (Frais Inclus)** | **`6,40%`** | Contre `5,80%` nominal (`+0,60%` d’écart réel) |
+| **Crédit Différé (Échéance Unique)** | **`26 710 €`** | `6 710 €` d’intérêts (`2,17×` le coût amortissable) |
+| **Obligation Zéro-Coupon (`20 000 €`)** | **`14 976 €` reçus** | `5 024 €` de décote / intérêts implicites |
 
-Aucun remboursement n'intervient avant la date finale ; les intérêts se capitalisent périodiquement sur le capital pour donner la somme due à l'échéance $V_f$ :
+---
 
-$$V_f = C \left(1 + \frac{r}{k}\right)^{k \cdot t} \qquad I_{\text{diff}} = V_f - C$$
+## Comparatif des Durées (`3 / 5 / 7 / 10` Ans) & Sensibilité aux Taux
 
-### 3. Obligation zéro-coupon (valeur faciale prédéterminée)
+| Durée | Mensualité | Intérêts Totaux | Coût Total + Frais | TAEG Réel |
+| :--- | :---: | :---: | :---: | :---: |
+| **3 Ans (`36` mois)** | `607 €` | `1 839 €` | `22 039 €` | `6,67%` |
+| **5 Ans (`60` mois)** | **`385 €`** | **`3 088 €`** | **`23 288 €`** | **`6,40%`** |
+| **7 Ans (`84` mois)** | `290 €` | `4 382 €` | `24 582 €` | `6,28%` |
+| **10 Ans (`120` mois)** | `220 €` | `6 405 €` | `26 605 €` | `6,19%` |
 
-On fixe la valeur faciale $V_n$ versée à maturité et l'on calcule sa valeur actuelle reçue au départ (prix d'émission $V_0$) :
+### Sensibilité au Taux Nominal (`±1,5%` sur `20 000 €` · `5` Ans)
 
-$$V_0 = \frac{V_n}{\left(1 + \frac{r}{k}\right)^{k \cdot t}} \qquad I_{\text{obl}} = V_n - V_0$$
+| Taux Nominal | Mensualité | Intérêts Totaux |
+| :--- | :---: | :---: |
+| **Taux Bas (`4,30%`)** | `371 €` | `2 263 €` |
+| **Base (`5,80%`)** | **`385 €`** | **`3 088 €`** |
+| **Taux Haut (`7,30%`)** | `399 €` | `3 932 €` |
 
-## Exemple chiffré pas à pas : 100 000 € à 6,00 % sur 10 ans
+---
 
-Comparons les trois modules sur **$100\,000\text{ €}$** à **$6{,}00\,\%$** nominal sur **$10\text{ ans}$** ($N = 120$ mois).
+## Outils de Crédit, TAEG et Désendettement Associés
 
-1. **Prêt amortissable ($k = 12$, capitalisation mensuelle)** :
-   * Taux mensuel : $i_m = 0{,}06 / 12 = \mathbf{0{,}005}$ ($0{,}50\,\%$) et $(1{,}005)^{120} \approx \mathbf{1{,}819397}$.
-   * Mensualité fixe : $M = 100\,000 \times \frac{0{,}005 \times 1{,}819397}{1{,}819397 - 1} \approx \mathbf{1\,110{,}21\text{ €}}$ *(exactement $1\,110{,}2050\text{ €}$)*.
-   * Total remboursé : **$133\,224{,}60\text{ €}$**, soit **$33\,224{,}60\text{ €}$** d'intérêts.
-   * **Tableau d'amortissement** : au **mois 1**, les intérêts s'élèvent à **$500{,}00\text{ €}$** ($45{,}0\,\%$ de l'échéance) contre **$610{,}21\text{ €}$** de capital amorti. À mi-parcours (**mois 60**), le capital restant dû atteint encore **$57\,425{,}98\text{ €}$** ($291{,}22\text{ €}$ d'intérêts et $818{,}98\text{ €}$ de capital). Au **mois 120**, les intérêts tombent à **$5{,}52\text{ €}$** ($0{,}5\,\%$).
-2. **Prêt à paiement différé unique ($k = 1$, capitalisation annuelle)** :
-   * Somme due à l'échéance : $V_f = 100\,000 \times (1{,}06)^{10} = \mathbf{179\,084{,}77\text{ €}}$.
-   * Intérêts cumulés : **$79\,084{,}77\text{ €}$**, soit plus du double du prêt amortissable, puisque le principal n'est jamais entamé avant la 10e année.
-3. **Obligation zéro-coupon ($V_n = 100\,000\text{ €}$, $k = 1$)** :
-   * Montant reçu au départ : $V_0 = 100\,000 / (1{,}06)^{10} = \mathbf{55\,839{,}48\text{ €}}$, soit **$44\,160{,}52\text{ €}$** d'intérêts implicites (décote d'émission).
+Affinez vos simulations d’emprunt et de remboursement avec nos outils financiers 2026 connectés :
 
-## Tableau comparatif : impact de la fréquence de capitalisation
+- **Crédits Spécialisés :** Comparez un [Prêt Personnel](/fr/calculatrices/calculateur-pret-personnel), un financement mobilité via [Prêt Auto](/fr/calculatrices/calculatrice-pret-auto), [Prêt Moto](/fr/calculatrices/calculatrice-de-pret-moto), [Prêt Bateau](/fr/calculatrices/calculateur-pret-bateau), [Prêt Camping-Car](/fr/calculatrices/calculatrice-de-pret-camping-car) ou [Location / Leasing](/fr/calculatrices/calculatrice-de-location), un [Prêt Étudiant](/fr/calculatrices/calculatrice-pret-etudiant) et un [Prêt Professionnel](/fr/calculatrices/calculateur-pret-professionnel).
+- **Immobilier & Garantie :** Estimez un crédit logement avec la [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire) ou une ligne de crédit garantie sur [HELOC](/fr/calculatrices/calculateur-heloc).
+- **Amortissement, Taux & Obligations :** Analysez vos échéanciers via la [Calculatrice d’Amortissement](/fr/calculatrices/calculatrice-amortissement) et [Calculatrice de Paiement](/fr/calculatrices/calculatrice-de-paiement), vérifiez votre [TAEG](/fr/calculatrices/calculateur-taeg) et votre [Taux d’Intérêt](/fr/calculatrices/calculatrice-taux-interet), valorisez vos titres sur le [Calculateur d’Obligations](/fr/calculatrices/calculateur-d-obligations), ou comparez les méthodes avec [Intérêts](/fr/calculatrices/calculatrice-interets), [Intérêt Simple](/fr/calculatrices/calculateur-d-interet-simple) et [Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes).
+- **Gestion de Dettes & Capacité :** Planifiez le solde de vos emprunts avec [Remboursement de Dette](/fr/calculatrices/calculateur-remboursement-dette), regroupez vos crédits dans [Consolidation de Dettes](/fr/calculatrices/calculateur-de-consolidation-de-dettes), soldez vos cartes sur [Remboursement Cartes de Crédit](/fr/calculatrices/remboursement-cartes-de-credit) et contrôlez les `35%` HCSF via le [Taux d’Endettement](/fr/calculatrices/calculateur-ratio-endettement).
 
-Pour **$100\,000\text{ €}$** à **$6{,}00\,\%$** sur **10 ans**, la fréquence de capitalisation modifie le taux effectif annuel (TEA) et les résultats de chaque régime :
+---
 
-| Capitalisation ($k$) | Taux effectif annuel | Amortissable : mensualité | Amortissable : intérêts | Différé : dû à l'échéance | Obligation : reçu au départ |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Annuelle ($k = 1$)** | 6,000 % | 1 102,24 € | 32 268,83 € | 179 084,77 € | 55 839,48 € |
-| **Semestrielle ($k = 2$)** | 6,090 % | 1 106,51 € | 32 781,19 € | 180 611,12 € | 55 367,58 € |
-| **Trimestrielle ($k = 4$)** | 6,136 % | 1 108,71 € | 33 045,38 € | 181 401,84 € | 55 126,23 € |
-| **Mensuelle ($k = 12$)** | 6,168 % | 1 110,21 € | 33 224,60 € | 181 939,67 € | 54 963,27 € |
+## Foire aux Questions
 
-Passer d'une capitalisation annuelle à mensuelle ajoute **$955{,}77\text{ €}$** d'intérêts sur le prêt amortissable et **$2\,854{,}90\text{ €}$** sur le prêt différé.
+### Quelle est la différence entre le taux débiteur nominal et le TAEG réel ?
+Le taux nominal ne mesure que les intérêts bruts, alors que le TAEG (Taux Annuel Effectif Global) intègre la capitalisation et les frais de dossier retenus au départ. Sur un prêt de `20 000 €` sur `5` ans à `5,80%` nominal avec `1,0%` de frais de dossier (`200 €`, net versé `19 800 €`), le TAEG réel ressort à `6,40%`.
 
-## Pièges fréquents avant de s'engager
+### Quelle différence entre prêt amortissable et crédit différé (in fine) ?
+Dans un prêt amortissable, chaque mensualité rembourse une part de capital et d’intérêts, réduisant la dette mois après mois. Dans un prêt différé à échéance unique, les intérêts se capitalisent sur la totalité jusqu’au terme : sur `20 000 €` à `5,80%` sur `5` ans, vous remboursez `26 710 €` (`6 710 €` d’intérêts) contre `3 088 €` en amortissable.
 
-* **Confondre taux nominal et TAEG** : le taux nominal exclut l'assurance emprunteur, les frais de dossier et les garanties (hypothèque ou caution). Comparez toujours les offres à partir du **TAEG** légal.
-* **Sous-estimer l'anatocisme d'un différé total** : en franchise totale (prêt-relais, prêt étudiant), les intérêts non payés génèrent à leur tour des intérêts. Préférez un différé partiel (paiement mensuel des intérêts) dès que votre trésorerie le permet.
-* **Oublier les indemnités de remboursement anticipé (IRA) et l'endettement** : en crédit immobilier français, les IRA sont plafonnées à $6\text{ mois}$ d'intérêts ou $3\,\%$ du capital restant dû. Vérifiez également le plafond d'endettement ($35\,\%$ assurance incluse en France, ratios ABD/ATD au Canada, taux théorique de $5\,\%$ en Suisse).
-* **Allonger la durée lors d'un rachat de prêt** : un taux plus bas sur une durée rallongée réduit la mensualité mais peut augmenter le total des intérêts restants. Comparez toujours le coût global restant dû, frais inclus.
+### Comment fonctionne une obligation zéro-coupon ou un billet escompté ?
+L’emprunteur perçoit dès le départ une somme actualisée inférieure à la valeur nominale remboursée à l’échéance. Pour un nominal de `20 000 €` à `5` ans au rendement de `5,80%` mensuel, le capital versé au départ est de `14 976 €` (`5 024 €` de décote implicite).
+
+### Pourquoi le TAEG augmente-t-il sur les durées courtes en cas de frais de dossier ?
+Parce que les frais fixes de départ sont amortis sur moins d’années, leur poids annualisé croît même si le coût total en euros diminue. Avec `1,0%` de frais sur `20 000 €` à `5,80%`, le TAEG passe de `6,67%` sur `3` ans (`1 839 €` d’intérêts) à `6,19%` sur `10` ans (`6 405 €` d’intérêts).
+
+### Le remboursement anticipé partiel réduit-il vraiment le coût total ?
+Oui. Chaque euro supplémentaire affecté au capital élimine les intérêts futurs sur cette fraction et raccourcit la durée du prêt. En crédit consommation français, aucun frais de remboursement anticipé n’est dû sous `10 000 €` remboursés sur `12` mois.
+
+### Payer toutes les deux semaines fait-il économiser des intérêts ?
+Oui. Des échéances bi-hebdomadaires (`26/an`) ou hebdomadaires (`52/an`) diminuent le capital restant dû plus fréquemment que le rythme mensuel, abaissant légèrement le coût total des intérêts.
+
+### Quel est l’impact d’une variation de taux de 1,5% sur un crédit de 20 000 € ?
+Sur `5` ans, passer de `5,80%` à `4,30%` ramène la mensualité de `385 €` à `371 €` et réduit les intérêts de `3 088 €` à `2 263 €` (`-825 €`). À l’inverse, une hausse à `7,30%` porte la mensualité à `399 €` et les intérêts à `3 932 €`.
+
+### Comment le taux d’usure protège-t-il l’emprunteur en France ?
+La Banque de France publie chaque trimestre des plafonds légaux appelés taux d’usure selon le montant et la catégorie du crédit. Le TAEG d’une offre (intérêts + frais de dossier + assurance obligatoire) ne peut légalement dépasser ce plafond.
