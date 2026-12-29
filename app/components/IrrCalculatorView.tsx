@@ -689,21 +689,21 @@ export function IrrCalculatorView({ calcDef }: { calcDef?: CalculatorDef }) {
 
           {/* RIGHT: Executive KPI Dashboard (6 cols) */}
           <div className="xl:col-span-6 p-5 sm:p-6 space-y-5">
-            {/* Dark Hero IRR + NPV Panel */}
-            <div className="bg-slate-900 dark:bg-slate-950 border border-slate-800 rounded-2xl p-5 text-white space-y-4 shadow-lg">
+            {/* Adaptive Light + Dark Hero IRR + NPV Panel */}
+            <div className="bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 text-slate-900 dark:text-white space-y-4 shadow-sm">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {/* Hero IRR / XIRR */}
-                <div className="p-4 rounded-xl bg-slate-800/70 border border-slate-700/70 space-y-1.5">
+                <div className="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700/70 space-y-1.5">
                   <div className="flex items-center justify-between gap-2">
-                    <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
                       {mode === "xirr" ? t("xirrLabel") : t("irrLabel")}
                     </span>
                     {result.isCalculable && (
                       <span
                         className={`px-2 py-0.5 rounded-full text-[9px] font-bold uppercase ${
                           result.beatsHurdle
-                            ? "bg-emerald-500/20 text-emerald-300 border border-emerald-500/40"
-                            : "bg-amber-500/20 text-amber-300 border border-amber-500/40"
+                            ? "bg-emerald-100 dark:bg-emerald-500/20 text-emerald-800 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-500/40"
+                            : "bg-amber-100 dark:bg-amber-500/20 text-amber-800 dark:text-amber-300 border border-amber-300 dark:border-amber-500/40"
                         }`}
                       >
                         {result.beatsHurdle ? t("beatsHurdleBadge") : t("belowHurdleBadge")}
@@ -711,35 +711,35 @@ export function IrrCalculatorView({ calcDef }: { calcDef?: CalculatorDef }) {
                     )}
                   </div>
                   {result.isCalculable && result.annualizedIrrPct !== null ? (
-                    <div className="text-3xl font-black font-mono text-[#9ad96e]">
+                    <div className="text-3xl font-black font-mono text-[#518231] dark:text-[#9ad96e]">
                       {result.annualizedIrrPct.toFixed(2)}%
                     </div>
                   ) : (
-                    <div className="text-lg font-extrabold text-red-400">{t("cannotCalculate")}</div>
+                    <div className="text-lg font-extrabold text-red-600 dark:text-red-400">{t("cannotCalculate")}</div>
                   )}
                   {result.isCalculable && result.periodsPerYear > 1 && result.periodicIrrPct !== null && (
-                    <p className="text-[11px] text-slate-300 font-mono">
+                    <p className="text-[11px] text-slate-600 dark:text-slate-300 font-mono">
                       {t("periodicIrrNote", { rate: result.periodicIrrPct.toFixed(2) })}
                     </p>
                   )}
                   {!result.isCalculable && (
-                    <p className="text-[11px] text-slate-400">
+                    <p className="text-[11px] text-slate-500 dark:text-slate-400">
                       {result.reason === "no-sign-change" ? t("noSignChangeHint") : t("noConvergenceHint")}
                     </p>
                   )}
                 </div>
 
                 {/* Hero NPV / XNPV */}
-                <div className="p-4 rounded-xl bg-slate-800/70 border border-slate-700/70 space-y-1.5">
+                <div className="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700/70 space-y-1.5">
                   <div className="flex items-center justify-between gap-2">
-                    <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
                       {mode === "xirr" ? t("xnpvLabel") : t("npvLabel")}
                     </span>
                     <span
                       className={`px-2 py-0.5 rounded-full text-[9px] font-bold uppercase ${
                         result.npv >= 0
-                          ? "bg-blue-500/20 text-blue-300 border border-blue-500/40"
-                          : "bg-red-500/20 text-red-300 border border-red-500/40"
+                          ? "bg-blue-100 dark:bg-blue-500/20 text-blue-800 dark:text-blue-300 border border-blue-300 dark:border-blue-500/40"
+                          : "bg-red-100 dark:bg-red-500/20 text-red-800 dark:text-red-300 border border-red-300 dark:border-red-500/40"
                       }`}
                     >
                       {result.npv >= 0 ? t("valueAddedBadge") : t("valueDestroyedBadge")}
@@ -747,12 +747,12 @@ export function IrrCalculatorView({ calcDef }: { calcDef?: CalculatorDef }) {
                   </div>
                   <div
                     className={`text-3xl font-black font-mono ${
-                      result.npv >= 0 ? "text-blue-300" : "text-red-400"
+                      result.npv >= 0 ? "text-blue-700 dark:text-blue-300" : "text-red-600 dark:text-red-400"
                     }`}
                   >
                     {formatMoney(result.npv, 0)}
                   </div>
-                  <p className="text-[11px] text-slate-400 font-mono">
+                  <p className="text-[11px] text-slate-500 dark:text-slate-400 font-mono">
                     @ {result.discountRatePct.toFixed(2)}% WACC
                   </p>
                 </div>
@@ -760,8 +760,8 @@ export function IrrCalculatorView({ calcDef }: { calcDef?: CalculatorDef }) {
 
               {/* Multiple-IRR Descartes Sign-Change Warning */}
               {result.multipleIrrWarning && (
-                <div className="p-3 rounded-xl bg-amber-500/15 border border-amber-500/35 text-xs text-amber-200 flex gap-2.5">
-                  <AlertTriangle size={16} className="text-amber-400 shrink-0 mt-0.5" />
+                <div className="p-3 rounded-xl bg-amber-50 dark:bg-amber-500/15 border border-amber-300 dark:border-amber-500/35 text-xs text-amber-900 dark:text-amber-200 flex gap-2.5">
+                  <AlertTriangle size={16} className="text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" />
                   <div>
                     <p className="font-bold">{t("multipleIrrTitle", { count: result.signChanges })}</p>
                     <p className="text-[11px] opacity-90">{t("multipleIrrBody", { count: result.signChanges })}</p>
@@ -770,48 +770,48 @@ export function IrrCalculatorView({ calcDef }: { calcDef?: CalculatorDef }) {
               )}
 
               {/* 6-Cell Institutional Capital Budgeting Metrics */}
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2 border-t border-slate-800 text-xs">
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2 border-t border-slate-200 dark:border-slate-800 text-xs">
                 <div>
-                  <span className="text-[10px] text-slate-400 uppercase block">{t("mirrLabel")}</span>
-                  <span className="font-mono font-extrabold text-sm text-white">
+                  <span className="text-[10px] text-slate-500 dark:text-slate-400 uppercase block">{t("mirrLabel")}</span>
+                  <span className="font-mono font-extrabold text-sm text-slate-900 dark:text-white">
                     {result.mirrPct !== null ? `${result.mirrPct.toFixed(2)}%` : "—"}
                   </span>
                 </div>
                 <div>
-                  <span className="text-[10px] text-slate-400 uppercase block">{t("piLabel")}</span>
-                  <span className="font-mono font-extrabold text-sm text-white">
+                  <span className="text-[10px] text-slate-500 dark:text-slate-400 uppercase block">{t("piLabel")}</span>
+                  <span className="font-mono font-extrabold text-sm text-slate-900 dark:text-white">
                     {result.profitabilityIndex !== null ? `${result.profitabilityIndex.toFixed(2)}×` : "—"}
                   </span>
                 </div>
                 <div>
-                  <span className="text-[10px] text-slate-400 uppercase block">{t("moicLabel")}</span>
-                  <span className="font-mono font-extrabold text-sm text-emerald-300">
+                  <span className="text-[10px] text-slate-500 dark:text-slate-400 uppercase block">{t("moicLabel")}</span>
+                  <span className="font-mono font-extrabold text-sm text-emerald-700 dark:text-emerald-300">
                     {result.equityMultiple !== null ? `${result.equityMultiple.toFixed(2)}×` : "—"}
                   </span>
                 </div>
                 <div>
-                  <span className="text-[10px] text-slate-400 uppercase block">{t("paybackLabel")}</span>
-                  <span className="font-mono font-bold text-sm text-white">
+                  <span className="text-[10px] text-slate-500 dark:text-slate-400 uppercase block">{t("paybackLabel")}</span>
+                  <span className="font-mono font-bold text-sm text-slate-900 dark:text-white">
                     {result.paybackYears !== null
                       ? `${result.paybackYears.toFixed(2)} ${t("yearsSuffix")}`
                       : t("notRecovered")}
                   </span>
                 </div>
                 <div>
-                  <span className="text-[10px] text-slate-400 uppercase block">{t("discPaybackLabel")}</span>
-                  <span className="font-mono font-bold text-sm text-white">
+                  <span className="text-[10px] text-slate-500 dark:text-slate-400 uppercase block">{t("discPaybackLabel")}</span>
+                  <span className="font-mono font-bold text-sm text-slate-900 dark:text-white">
                     {result.discountedPaybackYears !== null
                       ? `${result.discountedPaybackYears.toFixed(2)} ${t("yearsSuffix")}`
                       : t("notRecovered")}
                   </span>
                 </div>
                 <div>
-                  <span className="text-[10px] text-slate-400 uppercase block">
+                  <span className="text-[10px] text-slate-500 dark:text-slate-400 uppercase block">
                     {t("netProfitLabel")} / {t("totalRoiLabel")}
                   </span>
                   <span
                     className={`font-mono font-bold text-sm ${
-                      result.netProfit >= 0 ? "text-emerald-300" : "text-red-400"
+                      result.netProfit >= 0 ? "text-emerald-700 dark:text-emerald-300" : "text-red-600 dark:text-red-400"
                     }`}
                   >
                     {formatMoney(result.netProfit, 0)} ({result.totalRoiPct.toFixed(1)}%)
@@ -824,21 +824,21 @@ export function IrrCalculatorView({ calcDef }: { calcDef?: CalculatorDef }) {
                 <button
                   type="button"
                   onClick={handleShareLink}
-                  className="inline-flex items-center justify-center gap-1.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold"
+                  className="inline-flex items-center justify-center gap-1.5 py-2 rounded-xl bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 border border-slate-300 dark:border-slate-700 text-xs font-semibold text-slate-800 dark:text-white"
                 >
                   <Share2 size={14} /> {t("shareBtn")}
                 </button>
                 <button
                   type="button"
                   onClick={() => typeof window !== "undefined" && window.print()}
-                  className="inline-flex items-center justify-center gap-1.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold"
+                  className="inline-flex items-center justify-center gap-1.5 py-2 rounded-xl bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 border border-slate-300 dark:border-slate-700 text-xs font-semibold text-slate-800 dark:text-white"
                 >
                   <Printer size={14} /> {t("printBtn")}
                 </button>
                 <button
                   type="button"
                   onClick={handleExportCsv}
-                  className="inline-flex items-center justify-center gap-1.5 py-2 rounded-xl bg-[#518231] hover:bg-[#436a28] text-xs font-bold"
+                  className="inline-flex items-center justify-center gap-1.5 py-2 rounded-xl bg-[#518231] hover:bg-[#436a28] text-white text-xs font-bold"
                 >
                   <Download size={14} /> {t("exportCsvBtn")}
                 </button>
@@ -910,7 +910,7 @@ export function IrrCalculatorView({ calcDef }: { calcDef?: CalculatorDef }) {
                         cy={npvSvg.zeroY}
                         r="5.5"
                         fill="#518231"
-                        stroke="#ffffff"
+                        className="stroke-white dark:stroke-slate-950"
                         strokeWidth="2"
                       />
                       <text

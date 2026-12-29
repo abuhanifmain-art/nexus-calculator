@@ -177,16 +177,51 @@ const baseCalculators: CalculatorDef[] = [
     category: "Financial",
     description: "Calculate Internal Rate of Return (IRR), Modified IRR (MIRR), Irregular-Date XIRR, Net Present Value (NPV), Profitability Index, MOIC, and Payback Period.",
     meta: {
-      title: "IRR, MIRR & XIRR Calculator (2026) — NPV & Payback",
-      description: "Free Internal Rate of Return (IRR), MIRR, XIRR & NPV Calculator. Model irregular dates, WACC hurdle tests, Profitability Index, MOIC & DCF tables.",
-      keywords: "irr calculator, internal rate of return calculator, mirr calculator, xirr calculator, npv calculator, financial calculator IRR",
-      lastUpdated: "2026-12-18"
+      title: "IRR Calculator 2026: MIRR, XIRR, NPV & Payback",
+      description: "Free 2026 IRR, MIRR, XIRR & NPV Calculator: solve irregular-date cash flows, multiple-IRR warnings, WACC hurdle tests, Profitability Index, MOIC & payback.",
+      keywords: "irr calculator 2026, internal rate of return, mirr calculator, xirr calculator, npv wacc hurdle, moic payback period",
+      lastUpdated: "2026-12-25"
+    },
+    translations: {
+      es: {
+        title: "Calculadora de TIR",
+        description: "Calcula la Tasa Interna de Retorno (TIR), TIR Modificada (TIRM), XIRR con fechas irregulares, Valor Actual Neto (VAN), Índice de Rentabilidad, MOIC y Payback.",
+        meta: {
+          title: "Calculadora TIR 2026: VAN, TIRM, XIRR y Payback",
+          description: "Calculadora financiera 2026 de TIR, TIRM, XIRR y VAN: analiza flujos irregulares, múltiples TIR, WACC, Índice de Rentabilidad, MOIC y plazo de recuperación.",
+          keywords: "calculadora tir 2026, tasa interna de retorno, tirm mirr, xirr fechas irregulares, van wacc",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculatrice TRI",
+        description: "Calculez le Taux de Rendement Interne (TRI), le TRIM (MIRR), le XIRR à dates irrégulières, la Valeur Actuelle Nette (VAN), l'indice de profitabilité et le MOIC.",
+        meta: {
+          title: "Calculatrice TRI 2026 : VAN, TRIM, XIRR & Délai",
+          description: "Calculatrice 2026 de TRI, TRIM, XIRR et VAN : simulez des flux irréguliers, détectez les TRI multiples, testez votre WACC, indice de profitabilité et MOIC.",
+          keywords: "calculatrice tri 2026, taux de rendement interne, trim mirr, xirr dates irregulieres, van wacc",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "IRR-Rechner (Interner Zinsfuß)",
+        description: "Berechnen Sie den Internen Zinsfuß (IRR), Modifizierten IRR (MIRR), XIRR für unregelmäßige Daten, Kapitalwert (NPV), Profitabilitätsindex, MOIC und Amortisation.",
+        meta: {
+          title: "IRR-Rechner 2026: Interner Zinsfuß, MIRR & NPV",
+          description: "Kostenloser 2026 IRR-, MIRR-, XIRR- und Kapitalwert-Rechner (NPV): unregelmäßige Cashflows, Mehrfach-IRR-Prüfung, WACC-Hürde, MOIC und Amortisationszeit.",
+          keywords: "irr rechner 2026, interner zinsfuss berechnen, mirr xirr rechner, kapitalwert npv wacc",
+          lastUpdated: "2026-12-25"
+        }
+      }
     },
     fields: [
       { id: "initialInvestment", label: "Initial Investment (Period 0)", type: "currency", defaultValue: 100000, min: 0, max: 1000000000 },
       { id: "discountRate", label: "Discount / Hurdle Rate (WACC %)", type: "percent", defaultValue: 8, min: -50, max: 200 },
       { id: "financeRate", label: "MIRR Finance Rate (%)", type: "percent", defaultValue: 8, min: -50, max: 200 },
-      { id: "reinvestRate", label: "MIRR Reinvestment Rate (%)", type: "percent", defaultValue: 8, min: -50, max: 200 }
+      { id: "reinvestRate", label: "MIRR Reinvestment Rate (%)", type: "percent", defaultValue: 8, min: -50, max: 200 },
+      { id: "cashFlow1", label: "Year 1 Cash Flow", type: "currency", defaultValue: 30000 },
+      { id: "cashFlow2", label: "Year 2 Cash Flow", type: "currency", defaultValue: 35000 },
+      { id: "cashFlow3", label: "Year 3 Cash Flow", type: "currency", defaultValue: 40000 }
     ],
     logicModule: "financial"
   },
