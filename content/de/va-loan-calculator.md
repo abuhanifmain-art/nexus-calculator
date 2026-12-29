@@ -1,74 +1,129 @@
 ---
-title: "VA-Kreditrechner für Veteranen"
-metaTitle: "VA-Kreditrechner: Rate & Gebühren für Veteranen berechnen"
-description: "Berechnen Sie monatliche Raten, Gesamtzinsen und Nebenkosten für US-VA-Hypotheken ohne Eigenkapitalpflicht und ohne private Hypothekenversicherung (PMI)."
-metaDescription: "Berechnen Sie US-VA-Darlehen mit 0 % Eigenkapital, ohne PMI und inklusive VA-Finanzierungsgebühr. Mit Rechenbeispiel und Vergleich zu FHA-Krediten."
-metaKeywords: "va kreditrechner, va darlehen rechner, va hypothek deutschland, us immobilienfinanzierung veteranen, va funding fee, hypothek ohne eigenkapital usa"
+metaTitle: "VA-Darlehensrechner 2026: IRRRL & 0% Anzahlung"
+metaDescription: "Kostenloser VA-Darlehensrechner 2026: 0 % Anzahlung ohne PMI, Funding Fee & Befreiung, IRRRL 36-Monats-Test, 4 % Verkäuferzuschuss, BAH-Budget & VA vs. FHA."
 faqs:
-  - question: "Wer hat Anspruch auf ein staatlich garantiertes VA-Darlehen?"
-    answer: "Anspruchsberechtigt sind aktive Angehörige der US-Streitkräfte (in der Regel nach 90 Tagen ununterbrochenem aktiven Dienst), Veteranen mit ehrenhafter Entlassung, Mitglieder der Nationalgarde und Reserve nach sechs Dienstjahren oder 90 Tagen aktiviertem Einsatz sowie bestimmte überlebende Ehepartner. Als Nachweis benötigt der Kreditgeber das offizielle Certificate of Eligibility (COE) des US-Veteranenministeriums."
-  - question: "Warum entfällt bei einer VA-Hypothek die private Hypothekenversicherung (PMI)?"
-    answer: "Bei regulären US-Hypotheken mit weniger als 20 % Eigenkapital verlangen Banken eine monatliche Ausfallversicherung (PMI). Bei einem VA-Darlehen übernimmt stattdessen das US Department of Veterans Affairs eine staatliche Teilgarantie von typischerweise 25 % der Darlehenssumme. Dadurch sinkt das Ausfallrisiko der Bank so stark, dass keine laufende PMI erhoben wird."
-  - question: "Wie hoch ist die einmalige VA-Finanzierungsgebühr und wer ist davon befreit?"
-    answer: "Die VA-Finanzierungsgebühr (VA Funding Fee) richtet sich nach Anzahlung und Nutzungsanzahl: Bei unter 5 % Eigenkapital beträgt sie 2,15 % bei Erstnutzung und 3,30 % ab der zweiten Nutzung. Ab 5 % Anzahlung sinkt sie einheitlich auf 1,50 %, ab 10 % auf 1,25 %. Befreit sind Veteranen mit anerkannter dienstbedingter Behinderungsrente, aktive Soldaten mit Purple Heart sowie anspruchsberechtigte Hinterbliebene."
-  - question: "Kann ich ein VA-Darlehen für eine Immobilie in Deutschland oder Europa nutzen?"
-    answer: "Nein. VA-garantierte Immobilienkredite dürfen ausschließlich für selbstgenutztes Wohneigentum in den USA oder in US-Außengebieten wie Puerto Rico und Guam verwendet werden. Für US-Militärangehörige, die etwa in Ramstein, Stuttgart oder Grafenwöhr stationiert sind, eignet sich der Rechner jedoch ideal zur Planung eines Immobilienkaufs in den USA vor der Rückkehr oder für den Familienwohnsitz."
-  - question: "Gibt es bei VA-Darlehen eine Obergrenze für die Kreditsumme?"
-    answer: "Seit dem Jahr 2020 gelten für Kreditnehmer mit vollem VA-Anspruch (Full Entitlement) keine gesetzlichen Darlehensobergrenzen mehr – auch oberhalb der regulären US-Konformitätsgrenzen ist eine 100-%-Finanzierung möglich, sofern Einkommen und Bonität ausreichen. Nur wenn bereits ein anderes VA-Darlehen aktiv ist oder ein früherer Ausfall vorlag, greift das regionale County-Limit."
+  - question: "Wie hoch ist die VA Funding Fee 2026 und wer ist vollständig zu 0 % befreit?"
+    answer: "Nach 38 U.S.C. 3729 beträgt die VA-Finanzierungsgebühr beim Kauf 2026 genau 2,15 % bei Erstnutzung und 3,30 % ab der zweiten Nutzung mit unter 5 % Anzahlung; bei 5 % bis 9,99 % Eigenkapital sinkt sie auf 1,50 %, ab 10 % auf 1,25 %, und bei einer VA-IRRRL-Umschuldung liegt sie bei 0,50 %. Veteranen mit anerkannter dienstbedingter Behinderungsrente, berechtigte Ruheständler, aktive Purple-Heart-Träger und DIC-Hinterbliebene zahlen 0 % und sparen bei USD 425.000 Kaufpreis sofort USD 9.137,50 sowie USD 19.458,63 über 30 Jahre."
+  - question: "Warum verlangen VA-Darlehen 0 % Anzahlung und keine monatliche PMI gegenüber FHA und Konventionell?"
+    answer: "Das US Department of Veterans Affairs übernimmt eine staatliche Teilbürgschaft (typischerweise 25 % der Darlehenssumme) direkt gegenüber der finanzierenden Bank, sodass weder private Hypothekenversicherung (PMI) noch monatliche FHA-MIP anfallen. Bei einem Haus für USD 425.000 spart das VA-Darlehen USD 187,97/Monat Versicherung gegenüber FHA (3,5 % Anzahlung) und USD 252,34/Monat gegenüber Konventionell (5 % Anzahlung)."
+  - question: "Wie funktioniert der gesetzliche 36-Monats-Amortisationstest beim VA-IRRRL-Refinancing?"
+    answer: "Gemäß VA Circular 26-19-22 und 38 U.S.C. 3709 muss eine Festzins-zu-Festzins-VA-IRRRL-Umschuldung den Zins um mindestens 0,50 % senken (Net Tangible Benefit) und alle Abschlusskosten plus 0,50 % IRRRL-Gebühr binnen 36 Monaten über die Monatsersparnis zurückgewinnen. Eine Senkung auf USD 380.000 Restschuld von 6,875 % auf 5,75 % mit USD 5.100 mitfinanzierten Kosten spart USD 248,99/Monat, amortisiert sich in 20,48 Monaten (besteht beide Tests) und erzielt USD 9.839,43 Nettogewinn in 5 Jahren."
+  - question: "Wie lässt sich die 4-%-Obergrenze für Verkäuferzuschüsse für einen 2-1-Buydown nutzen?"
+    answer: "VA-Richtlinien erlauben neben üblichen Verkäufer-Abschlusskosten bis zu 4 % des Immobilienwerts (USD 17.000 bei USD 425.000) als Verkäuferzuschuss für VA Funding Fee, Vorauszahlungen, Schuldentilgung oder einen temporären 2-1-Zins-Buydown. Ein 2-1-Buydown kostet USD 9.566,49 — lässt also USD 7.433,51 Spielraum im 4-%-Limit — und senkt die monatliche Zins-und-Tilgungsrate von USD 2.568,09 auf USD 2.041,48 im 1. Jahr und USD 2.297,49 im 2. Jahr."
+  - question: "Wie beeinflussen steuerfreies BAH-Wohngeld und das VA-Resteinkommen die Kreditprüfung?"
+    answer: "Banken rechnen die steuerfreie Basic Allowance for Housing (BAH) voll an, während das VA ein regionales monatliches Resteinkommen nach Steuern, PITI, Krediten und USD 0,14 pro Quadratfuß Instandhaltung vorschreibt. Für einen E-6 in der Region West mit USD 3.150/Monat BAH, USD 8.200 Bruttoeinkommen, 3-Personen-Haushalt und 1.900 sq ft Wohnfläche trägt BAH allein ein Maximaldarlehen von USD 407.091,01, und das Resteinkommen von USD 2.632,62 übertrifft das West-Minimum von USD 990 klar."
+  - question: "Gibt es 2026 eine Obergrenze für VA-Darlehen mit 0 % Anzahlung?"
+    answer: "Anspruchsberechtigte Soldaten und Veteranen mit vollem VA-Anspruch (Full Entitlement) unterliegen 2026 keiner bundesweiten Darlehensobergrenze und können 100 % jedes von Einkommen und Bonität gedeckten Kaufpreises finanzieren. Regionale County-Limits greifen nur bei Teilanspruch, etwa wenn bereits ein aktives VA-Darlehen auf einer früheren Immobilie besteht."
+  - question: "Wann lohnt sich bei einer Zweitnutzung des VA-Programms eine Anzahlung von 5 %?"
+    answer: "Da die VA Funding Fee ab der zweiten Nutzung ohne Eigenkapital auf 3,30 % steigt (USD 14.025 auf USD 425.000), halbiert eine 5-%-Anzahlung (USD 21.250) den Gebührensatz sofort auf 1,50 % (USD 6.056,25 auf USD 403.750 Basisdarlehen). Allein diese Schwelle spart USD 7.968,75 Gebühren zuzüglich dreier Jahrzehnte Zinseszins."
+  - question: "Sind VA-Darlehen übernehmbar und was passiert mit meinem Anspruch bei einem zivilen Käufer?"
+    answer: "Ja, jedes VA-Darlehen kann von bonitätsgeprüften Käufern — Veteranen wie Zivilisten — gegen eine 0,50-%-Übernahmegebühr übernommen werden (Assumable Loan). Übernimmt jedoch ein Nicht-Veteran den Kredit, bleibt Ihr VA-Anspruch bis zur vollständigen Tilgung gebunden; nur ein anderer Veteran mit eigenem Anspruch stellt Ihren Anspruch sofort wieder her."
 ---
 
-Für aktive Angehörige der US-Streitkräfte, Veteranen und binationale Familien im deutschsprachigen Raum zählt das staatlich abgesicherte **VA-Darlehen** (*VA Home Loan*) zu den attraktivsten Immobilienfinanzierungen weltweit. Während im DACH-Raum bei klassischen Baufinanzierungen regelmäßig 15 % bis 20 % Eigenkapital zuzüglich Kaufnebenkosten erwartet werden, ermöglicht die Bürgschaft des US-Veteranenministeriums (*Department of Veterans Affairs*) den Immobilienerwerb in den USA bereits ab **0 % Anzahlung** – und das dauerhaft ohne monatliche Ausfallversicherung (*Private Mortgage Insurance*, kurz PMI). Gleichzeitig gelten Besonderheiten wie die einmalige Finanzierungsgebühr (*VA Funding Fee*), treuhänderisch verwaltete Grundsteuern und strengere Bewertungsregeln für das Objekt, die bei einer seriösen Budgetplanung exakt einbezogen werden müssen.
+# VA-Darlehensrechner 2026: 0 % Anzahlung, Funding Fee, IRRRL-Test & BAH-Budget
 
-## Wie die VA-Hypothekenrate und Nebenkosten berechnet werden
+Das staatlich verbürgte **VA-Darlehen** des US-Veteranenministeriums (*Department of Veterans Affairs*) zählt für aktive US-Streitkräfte — auch für in Deutschland oder Europa stationierte Soldaten vor der Rückkehr in die USA —, Veteranen, Reservisten, Mitglieder der Nationalgarde sowie berechtigte Hinterbliebene zu den weltweit günstigsten Baufinanzierungen. Statt hoher Eigenkapitalhürden vereint die VA-Hypothek **0 % Anzahlung**, **USD 0 monatliche Hypothekenversicherung (PMI)**, bevorzugte Marktzinsen und **bis zu 4 % Verkäuferzuschuss** (*Seller Concessions*), um Abschlusskosten oder Zinszuschüsse ohne Eigenmittelverlust abzufedern.
 
-Die monatliche Gesamtbelastung einer US-Hypothek setzt sich aus vier Kernbausteinen zusammen: Kapitaltilgung, Zinsen, anteilige Grundsteuer sowie Wohngebäudeversicherung (im US-Bankwesen unter dem Kürzel **PITI** bekannt), ergänzt um eventuelle monatliche Gemeinschaftsgebühren (*Hausgeld* bzw. HOA-Beiträge bei Eigentumswohnungen oder verwalteten Siedlungen).
+Unser **VA-Darlehensrechner 2026** bildet alle gesetzlichen Vorgaben nach `38 U.S.C. 3729` und `VA Circular 26-19-22` exakt ab: mitfinanzierte oder wegen Behinderung erlassene Funding Fee, vollständige Monatsrate **PITI + HOA**, den **4-Programme-Vergleich (VA Standard, VA Befreit, FHA, Konventionell)**, die gesetzliche **36-Monats-Regel für VA-IRRRL-Umschuldungen**, **2-1-Temporary-Buydowns** sowie **BAH-Kaufkraft und Resteinkommensprüfung**. Ergänzen Sie Ihre Kalkulation mit unserem [VA-Hypothekenrechner](/de/rechner/va-hypothekenrechner), dem [Hypothekenrechner](/de/rechner/hypothekenrechner), dem [FHA-Kredit-Rechner](/de/rechner/fha-kredit-rechner) und dem [Haus-Erschwinglichkeits-Rechner](/de/rechner/haus-erschwinglichkeits-rechner).
 
-Für den reinen Kapitaldienst – also Zins und Tilgung eines Annuitätendarlehens mit festem Sollzins – gilt die klassische Annuitätenformel:
+## Formel für mitfinanzierte VA Funding Fee und volle monatliche PITI-Rate
 
-```text
-M = K × [ i × (1 + i)^n ] / [ (1 + i)^n − 1 ]
-```
+Wird die gesetzliche VA-Finanzierungsgebühr (`f_VA`) nicht bar gezahlt, sondern in die Darlehenssumme eingerechnet, folgt die gesamte monatliche Wohnbelastung aus Zins, Tilgung, anteiliger Grundsteuer, Gebäudeversicherung und Hausgeld (`M_PITI`) der Annuitätengleichung:
 
-Dabei stehen die Variablen für:
-- **M**: konstante monatliche Rate aus Zins und Tilgung
-- **K**: finanzierter Nettodarlehensbetrag (Kaufpreis minus Anzahlung, zuzüglich einer eventuell mitfinanzierten VA-Finanzierungsgebühr)
-- **i**: monatlicher Zinssatz, also jährlicher gebundener Sollzins geteilt durch 12 (`r / 12`)
-- **n**: Gesamtzahl der Monatsraten (bei 30 Jahren Laufzeit genau `360`)
+$$M_{\text{PITI}} = \left[ (H - D)(1 + f_{\text{VA}}) \right] \frac{r(1 + r)^n}{(1 + r)^n - 1} + \frac{T_{\text{Jahr}} + V_{\text{Jahr}}}{12} + \text{HOA}$$
 
-Zu dieser Annuität `M` addiert der Rechner ein Zwölftel der jährlichen Grundsteuer, ein Zwölftel der jährlichen Gebäudeversicherung sowie etwaige monatliche Hausgeldbeiträge. Bei einer regulären US-Finanzierung wird dieser Nebenkostenanteil über ein Treuhandkonto (*Escrow Account*) direkt mit der Kreditrate eingezogen. Da bei VA-Krediten **keine laufende PMI** anfällt, bleibt der monatliche Kapitalfluss gegenüber vergleichbaren Null- oder Niedriganzahlungsdarlehen spürbar niedriger.
+Dabei bezeichnet `H` den Kaufpreis, `D` die Anzahlung (`0` bei 100-%-Finanzierung), `f_VA` den Gebührensatz nach `38 U.S.C. 3729` (`0,0215` bei Erstnutzung ohne Anzahlung oder `0` bei Befreiung), `r` den monatlichen Sollzinssatz (`Jahreszins / 12`), `n` die Ratenanzahl (`360` bei 30 Jahren bzw. `180` bei 15 Jahren), `T_Jahr` die jährliche Grundsteuer, `V_Jahr` die jährliche Gebäudeversicherung und `HOA` das monatliche Hausgeld.
 
-## Rechenbeispiel: 380.000 $ Immobilienkauf ohne Eigenkapital
+Prüfen wir unseren **verifizierten 2026-Referenzkauf**: Einfamilienhaus für **USD 425.000**, **0 % Anzahlung**, **Erstnutzung**, **5,875 % Festzins** (`r = 0,00489583`) über **30 Jahre**, **1,15 % Grundsteuer p. a.** (`USD 4.887,50/Jahr` bzw. `USD 407,29/Monat`), **USD 1.800/Jahr Versicherung** (`USD 150,00/Monat`) und **USD 150/Monat HOA**:
 
-Angenommen, eine in Deutschland stationierte US-Militärfamilie plant vor der Versetzung zurück in die USA den Kauf eines Einfamilienhauses für **380.000 $** mit **0 $ Anzahlung**, **30 Jahren Laufzeit** (`n = 360`) und einem gebundenen **Sollzins von 6,25 % p. a.** Hinzu kommen **4.800 $ jährliche Grundsteuer** (400 $/Monat) sowie **1.200 $ jährliche Gebäudeversicherung** (100 $/Monat) und kein Hausgeld.
+- **VA Standard Erstnutzung (`2,15 %` Funding Fee mitfinanziert):** Die Gebühr beträgt **USD 9.137,50** und erhöht das Darlehen auf **USD 434.137,50**. Daraus resultieren **USD 2.568,09** monatlicher Kapitaldienst (P&I) sowie inklusive `USD 707,29` Steuer, Versicherung und HOA eine **monatliche PITI-Gesamtrate von USD 3.275,38**; die Abschlusskosten (`2 %`) liegen bei **USD 8.500** Eigenbedarf (sofern kein Verkäuferzuschuss greift).
+- **VA Gebührenbefreit wegen Dienstbehinderung (`0 %` Funding Fee):** Bei anerkanntem Behinderungsgrad bleibt das Darlehen bei **USD 425.000**, die P&I-Rate sinkt auf **USD 2.514,04** und die PITI-Gesamtrate auf **USD 3.221,33** (`USD 54,05/Monat` weniger). Über 30 Jahre spart der Wegfall von Gebühr und Zinseszins exakt **USD 19.458,63**.
 
-**Schritt 1 – Monatszins und Aufzinsungsfaktor bestimmen:**
-Der periodische Zinssatz beträgt `i = 0,0625 / 12 = 0,00520833`. Über 360 Monate ergibt der Zinseszinsfaktor `(1 + 0,00520833)^360 ≈ 6,489166`. Der Annuitätenfaktor `[ i × 6,489166 ] / [ 6,489166 − 1 ]` liegt somit bei `0,00615717`.
+| Gesetzliche Stufe `38 U.S.C. 3729` (2026) | Anzahlungsstufe | Erstnutzung | Folgenutzung | Auswirkung bei USD 425.000 Kaufpreis |
+| :--- | :--- | :---: | :---: | :--- |
+| **VA-Kauf (0 % / Niedriganzahlung)** | Unter `5 %` (`0 %`) | **2,15 %** | **3,30 %** | `USD 9.137,50` (Erst.) / `USD 14.025,00` (Folge.) |
+| **VA-Kauf (Mittlere Anzahlung)** | `5 %` bis `9,99 %` | **1,50 %** | **1,50 %** | `USD 6.056,25` auf `USD 403.750` (`5 %` EK) |
+| **VA-Kauf (Hohe Anzahlung)** | `10 %` oder mehr | **1,25 %** | **1,25 %** | `USD 4.781,25` auf `USD 382.500` (`10 %` EK) |
+| **VA-IRRRL-Umschuldung** | Jede Beleihung | **0,50 %** | **0,50 %** | `USD 1.900,00` bei `USD 380.000` Restschuld |
+| **Befreiung wegen Dienstbehinderung** | Jede Anzahlung | **0,00 %** | **0,00 %** | **USD 0 Gebühr**; spart **USD 19.458,63** über 30 J. |
 
-**Schritt 2 – Fall A (Befreiung von der VA-Gebühr oder Barzahlung bei Abschluss):**
-Bei einem unveränderten Darlehensbetrag von `K = 380.000 $` beträgt die reine Zins- und Tilgungsrate `380.000 $ × 0,00615717 = 2.339,73 $` pro Monat. Zuzüglich 400 $ Grundsteuer und 100 $ Versicherung liegt die gesamte monatliche Wohnbelastung bei **2.839,73 $**. Über 30 Jahre summieren sich die reinen Zinskosten auf **462.301,13 $**.
+Vergleichen Sie Laufzeitvarianten, Eigenkapitalschwellen und detaillierte Tilgungsverläufe direkt im [30-Jahre-Hypothekenrechner](/de/rechner/30-jahre-hypothekenrechner), [15-Jahre-Hypothekenrechner](/de/rechner/15-jahre-hypothekenrechner), [Anzahlung-Rechner](/de/rechner/anzahlung-rechner), [Hypothekentilgung-Rechner](/de/rechner/hypothekentilgung-rechner) und [Tilgungsrechner](/de/rechner/tilgungsrechner).
 
-**Schritt 3 – Fall B (Erstnutzung mit mitfinanzierter 2,15-%-Gebühr):**
-Wird die reguläre Erstnutzungsgebühr von **2,15 %** (`8.170 $`) nicht bar bezahlt, sondern in das Darlehen eingerechnet, steigt der Kreditbetrag auf `K = 388.170 $`. Die Zins- und Tilgungsrate erhöht sich auf **2.390,03 $** monatlich, die Gesamtbelastung inklusive Steuer und Versicherung auf **2.890,03 $**. Durch die Mitfinanzierung fallen über die volle Laufzeit **472.240,60 $** an Gesamtzinsen an – die einmalige Gebühr verursacht inklusive Zinseszins also rund **18.109 $** Mehrkosten gegenüber der Gebührenbefreiung.
+## 4-Programme-Kostenvergleich 2026: VA Standard vs. VA Befreit vs. FHA vs. Konventionell
 
-## VA-Darlehen, FHA und klassische US-Hypothek im Direktvergleich
+Durch den dauerhaften Wegfall der Hypothekenversicherung und typische Zinsvorteile (`-0,15 %` gegenüber FHA, `-0,45 %` gegenüber konventionellen Niedriganzahlungsdarlehen) entsteht bei **USD 425.000** Kaufpreis ein massiver Kostenvorsprung:
 
-Die folgende Gegenüberstellung zeigt für denselben Kaufpreis von **380.000 $** über **30 Jahre** (inklusive 500 $ monatlich für Steuer und Versicherung), wie stark der Verzicht auf PMI und der typischerweise um 0,30 bis 0,50 Prozentpunkte günstigere VA-Zinssatz ins Gewicht fallen:
+| Finanzierungsprogramm (`USD 425.000`, 30 J.) | Anzahlung | Zins & Einmalgebühr | Monatl. MI | Monatl. PITI gesamt | 5-Jahres-Abfluss | Zinsen + Gebühren (30 J.) |
+| :--- | :---: | :--- | :---: | :---: | :---: | :---: |
+| **VA Standard (Erstnutzung)** | **USD 0** (`0 %`) | `5,875 %` + `2,15 %` VA | **USD 0,00** | **USD 3.275,38** | **USD 196.522,74** | **USD 499.511,41** |
+| **VA Gebührenbefreit** | **USD 0** (`0 %`) | `5,875 %` + `0,00 %` VA | **USD 0,00** | **USD 3.221,33** | **USD 193.279,63** | **USD 480.052,78** |
+| **FHA 3,5 % Anzahlung** | `USD 14.875` | `+0,15 %` + `1,75 %` UFMIP | `USD 187,97` | `USD 3.403,91` | `USD 219.109,86` | `USD 560.659,15` |
+| **Konventionell 5 % Anzahlung** | `USD 21.250` | `+0,45 %` + `0 %` Einmal | `USD 252,34` | `USD 3.465,32` | `USD 229.169,28` | `USD 525.550,07` |
 
-| Finanzierungsart (380.000 $ Kaufpreis) | Eigenkapital | Einmalige Gebühr (finanziert) | Sollzins p. a. | Monatliche PMI / MIP | Monatliche Gesamtbelastung | Gesamtzinsen (30 Jahre) |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **VA-Darlehen (Erstnutzung, 0 % EK)** | 0 $ (0 %) | 8.170 $ (2,15 %) | 6,25 % | 0,00 $ | 2.890,03 $ | 472.240,60 $ |
-| **VA-Darlehen (5 % EK)** | 19.000 $ (5 %) | 5.415 $ (1,50 %) | 6,25 % | 0,00 $ | 2.756,08 $ | 445.773,86 $ |
-| **FHA-Darlehen (3,5 % EK)** | 13.300 $ (3,5 %) | 6.417 $ (1,75 %) | 6,35 % | 168,07 $ | 2.989,74 $ | 462.683,50 $ |
-| **Konventionell (5 % EK)** | 19.000 $ (5 %) | 0 $ | 6,75 % | 210,58 $ | 3.052,02 $ | 481.918,09 $ |
-| **Konventionell (20 % EK)** | 76.000 $ (20 %) | 0 $ | 6,65 % | 0,00 $ | 2.451,57 $ | 398.566,36 $ |
+Selbst ohne Eigenkapital und inklusive mitfinanzierter `2,15 %`-Gebühr spart **VA Standard** monatlich **USD 128,53** und innerhalb von 5 Jahren **USD 22.587,12** gegenüber FHA (`3,5 %` Anzahlung) — sowie **USD 61.147,74** an Gesamtzinsen und Gebühren, weil die FHA-MIP von `0,55 %` unter `10 %` Anzahlung über die volle Laufzeit bestehen bleibt. Gegenüber **Konventionell mit 5 % Anzahlung** (`0,75 %` PMI) sinkt die Monatsrate um **USD 189,94**, es bleiben **USD 21.250** Liquidität erhalten, und der 5-Jahres-Gesamtabfluss fällt um **USD 32.646,54** niedriger aus (**USD 26.038,66** Gesamtvorteil über 30 Jahre).
 
-Selbst ohne einen einzigen Dollar Eigenkapital liegt die Monatsbelastung des VA-Darlehens um fast **100 $** unter dem FHA-Kredit und um über **160 $** unter einer konventionellen 5-%-Finanzierung. Gleichzeitig verdeutlicht die zweite Zeile einen wichtigen Hebel für die Praxis: Schon **5 % Anzahlung** drücken die VA-Finanzierungsgebühr bei Erstnutzung von 2,15 % auf **1,50 %** – und bei einer zweiten oder weiteren Nutzung des VA-Programms sogar drastisch von **3,30 % auf 1,50 %**. Ab 10 % Anzahlung reduziert sich der Gebührensatz weiter auf **1,25 %**.
+Für hochpreisige US-Küstenmärkte, kurze Stationierungszeiträume oder nordamerikanische Vergleichsregeln helfen unser [Jumbo-Hypothekenrechner](/de/rechner/jumbo-hypothekenrechner), der [Mieten-vs-Kaufen-Rechner](/de/rechner/mieten-vs-kaufen-rechner) und der [Kanadische Hypothekenrechner](/de/rechner/kanadischer-hypothekenrechner).
 
-## Voraussetzungen und Stolpersteine in der Praxis
+## VA-IRRRL-Umschuldung und gesetzlicher 36-Monats-Amortisationstest
 
-Wer ein VA-Darlehen plant, sollte neben dem Zinssatz vier Besonderheiten frühzeitig einkalkulieren:
+Bestehende VA-Darlehen lassen sich über das **Interest Rate Reduction Refinance Loan (VA IRRRL)** unbürokratisch — meist ohne neues Wertgutachten und mit nur **0,50 %** Funding Fee (`0 %` bei Befreiung) — auf ein niedrigeres Festzinsniveau umschulden. Zum Schutz vor kostenintensivem Umschuldungsmissbrauch schreiben `VA Circular 26-19-22` und `38 U.S.C. 3709` bei Festzins-zu-Festzins-IRRRL zwei verbindliche Hürden vor:
 
-1. **Resteinkommen statt starrer Schuldenquote:** Anders als konventionelle US-Banken verlangt das VA-Programm zwingend den Nachweis über ausreichendes monatliches Resteinkommen (*Residual Income*) nach Steuern, Wohnkosten und Unterhalt, gestaffelt nach Region und Haushaltsgröße.
-2. **Strenge Objektprüfung durch VA-Gutachter:** Das Haus muss als Hauptwohnsitz dienen und die *Minimum Property Requirements* erfüllen (intaktes Dach, sichere Elektrik, funktionierende Heizung). Sanierungsobjekte scheitern häufig an der VA-Bewertung.
-3. **Abschlusskosten bleiben trotz 0 % Anzahlung fällig:** Notar-, Titelversicherungs- und Kreditgebühren summieren sich in den USA auf 2 % bis 4 % des Kaufpreises, lassen sich aber teils über Verkäuferzuschüsse (*Seller Concessions* bis 4 %) abfedern.
-4. **Währungsrisiko für Rücklagen in Euro:** Wer Eigenkapital oder Einkommen im DACH-Raum in Euro hält, trägt gegenüber dem US-Dollar-Darlehen das volle Wechselkursrisiko. Eine zehnprozentige Dollar-Aufwertung verteuert die effektive Rate aus Euro-Sicht unmittelbar um denselben Satz.
+1. **Net-Tangible-Benefit-Regel (NTB):** Der neue Festzins muss um mindestens **`0,50 %` (`50` Basispunkte)** sinken.
+2. **Gesetzliche 36-Monats-Rückflussregel:** Alle zulässigen Abschlusskosten zuzüglich der `0,50 %`-IRRRL-Gebühr müssen sich über die monatliche Ratenersparnis innerhalb von **höchstens 36,0 Monaten** vollständig amortisieren.
+
+| Verifizierte VA-IRRRL-Kennzahl (2026) | Ergebnis der Rechenengine | Gesetzlicher Prüfstatus |
+| :--- | :--- | :--- |
+| **Restschuld & Zinssenkung** | `USD 380.000` von `6,875 %` -> **`5,75 %`** (`-1,125 %`) | **BESTANDEN** (`>= 0,50 %` NTB) |
+| **Abschlusskosten + `0,50 %`-Gebühr** | `USD 3.200` Kosten + `USD 1.900` Gebühr = **`USD 5.100`** | In neues Darlehen eingerechnet |
+| **Monatliche P&I-Ersparnis** | **`USD 248,99 / Monat`** | Sofortige Cashflow-Entlastung |
+| **Gesetzliche Amortisationsdauer** | **`20,48 Monate`** (`USD 5.100 / USD 248,99`) | **BESTANDEN** (`<= 36 Monate`, VA 26-19-22) |
+| **5-Jahres-Nettogewinn** | **`USD 9.839,43`** (nach Gebühren) | Wirtschaftlich stark vorteilhaft |
+
+Testen Sie alternative Umschuldungsszenarien, Sondertilgungen oder nachrangige Beleihungslinien ohne Aufgabe eines historischen Niedrigzins-VA-Kredits im [Hypothek-Umschulden-Rechner](/de/rechner/hypothek-umschulden-rechner), [Hypotheken-Tilgungsrechner](/de/rechner/hypotheken-tilgungsrechner) und [HELOC-Rechner](/de/rechner/heloc-rechner).
+
+## 4 % Verkäuferzuschuss, 2-1-Buydown, BAH-Kaufkraft & Resteinkommen
+
+Zwei besondere VA-Instrumente erhöhen sowohl die Liquidität beim Kauf als auch die Bewilligungswahrscheinlichkeit deutlich:
+
+- **4 % Verkäuferzuschüsse & Temporärer 2-1-Buydown:** Zusätzlich zu regulären Verkäuferkosten erlaubt das VA-Programm Verkäuferzuschüsse bis **4 % des Kaufpreises** — exakt **USD 17.000** bei `USD 425.000` — für die VA Funding Fee, Steuer- und Versicherungsvorauszahlungen, Schuldentilgung oder einen treuhänderischen **2-1-Buydown**. Auf unser `USD 434.137,50`-Darlehen zu `5,875 %` kostet der 2-1-Zinszuschuss **USD 9.566,49** (lässt also **USD 7.433,51** innerhalb der `4 %`-Grenze frei) und drückt die monatliche P&I-Rate im **1. Jahr auf USD 2.041,48** (`3,875 %` effektiv) und im **2. Jahr auf USD 2.297,49** (`4,875 %` effektiv), bevor ab Jahr 3 wieder `USD 2.568,09` anfallen.
+- **Steuerfreies BAH-Budget & Regionales VA-Resteinkommen:** Statt starrer `41 %`-Schuldenquoten prüft das VA das monatliche **Resteinkommen** nach Steuern, PITI, laufenden Krediten und `USD 0,14/sq ft` für Nebenkosten und Instandhaltung. Für einen **E-6 in der US-Region West** mit **USD 3.150/Monat steuerfreiem BAH**, **USD 8.200/Monat Bruttoeinkommen**, **3-Personen-Haushalt** und **1.900 sq ft Wohnfläche** deckt allein das BAH ein **Maximaldarlehen von USD 407.091,01**, während das geschätzte Resteinkommen **USD 2.632,62/Monat** erreicht und das West-Minimum von **USD 990/Monat** souverän **BESTEHT** (`+USD 1.642,62` Puffer).
+
+Prüfen Sie Ihre Gesamtverschuldungsquote, Ihre Nettobezüge, Ihren monatlichen Haushaltsplan und Ihre Rücklagen ergänzend im [Schulden-Einkommens-Verhältnis-Rechner](/de/rechner/schulden-einkommens-verhaeltnis-rechner), [Brutto-Netto-Rechner](/de/rechner/brutto-netto-rechner), [Budgetrechner](/de/rechner/budgetrechner) und [Spar-Rechner](/de/rechner/spar-rechner).
+
+## Versetzung (PCS), Vermietung & Langfristige Immobilienstrategie
+
+Militärfamilien wechseln ihren Standort regelmäßig durch Versetzungsbefehle (*Permanent Change of Station*, PCS). Obwohl VA-Darlehen den anfänglichen Selbstbezug als Hauptwohnsitz (üblicherweise innerhalb von `60` Tagen) voraussetzen, müssen Sie bei einer neuen Versetzung nicht verkaufen: Sie können das Haus vermieten und am nächsten Standort über Ihren verbleibenden **Zweitrang-Anspruch** (*Second-Tier Entitlement*) erneut kaufen. Vor der Umwandlung in ein Renditeobjekt oder dem Kauf eines 2- bis 4-Familienhauses mit selbstgenutzter Hauptwohnung bewerten Sie Cashflow und Mietrendite professionell im [Immobilienrechner](/de/rechner/immobilienrechner), [Mietobjekt-Rechner](/de/rechner/mietobjekt-rechner) und [Mietrendite-Rechner](/de/rechner/mietrendite-rechner).
+
+## Häufig gestellte Fragen
+
+### Wie hoch ist die VA Funding Fee 2026 und wer ist vollständig zu 0 % befreit?
+
+Nach `38 U.S.C. 3729` beträgt die VA-Finanzierungsgebühr beim Kauf 2026 genau `2,15 %` bei Erstnutzung und `3,30 %` ab der zweiten Nutzung mit unter `5 %` Anzahlung; bei `5 %` bis `9,99 %` Eigenkapital sinkt sie auf `1,50 %`, ab `10 %` auf `1,25 %`, und bei einer VA-IRRRL-Umschuldung liegt sie bei `0,50 %`. Veteranen mit anerkannter dienstbedingter Behinderungsrente, berechtigte Ruheständler, aktive Purple-Heart-Träger und DIC-Hinterbliebene zahlen `0 %` und sparen bei `USD 425.000` Kaufpreis sofort `USD 9.137,50` sowie `USD 19.458,63` über 30 Jahre.
+
+### Warum verlangen VA-Darlehen 0 % Anzahlung und keine monatliche PMI gegenüber FHA und Konventionell?
+
+Das US Department of Veterans Affairs übernimmt eine staatliche Teilbürgschaft (typischerweise `25 %` der Darlehenssumme) direkt gegenüber der finanzierenden Bank, sodass weder private Hypothekenversicherung (PMI) noch monatliche FHA-MIP anfallen. Bei einem Haus für `USD 425.000` spart das VA-Darlehen `USD 187,97/Monat` Versicherung gegenüber FHA (`3,5 %` Anzahlung) und `USD 252,34/Monat` gegenüber Konventionell (`5 %` Anzahlung).
+
+### Wie funktioniert der gesetzliche 36-Monats-Amortisationstest beim VA-IRRRL-Refinancing?
+
+Gemäß `VA Circular 26-19-22` und `38 U.S.C. 3709` muss eine Festzins-zu-Festzins-VA-IRRRL-Umschuldung den Zins um mindestens `0,50 %` senken (*Net Tangible Benefit*) und alle Abschlusskosten plus `0,50 %` IRRRL-Gebühr binnen `36` Monaten über die Monatsersparnis zurückgewinnen. Eine Senkung auf `USD 380.000` Restschuld von `6,875 %` auf `5,75 %` mit `USD 5.100` mitfinanzierten Kosten spart `USD 248,99/Monat`, amortisiert sich in `20,48` Monaten (besteht beide Tests) und erzielt `USD 9.839,43` Nettogewinn in 5 Jahren.
+
+### Wie lässt sich die 4-%-Obergrenze für Verkäuferzuschüsse für einen 2-1-Buydown nutzen?
+
+VA-Richtlinien erlauben neben üblichen Verkäufer-Abschlusskosten bis zu `4 %` des Immobilienwerts (`USD 17.000` bei `USD 425.000`) als Verkäuferzuschuss für VA Funding Fee, Vorauszahlungen, Schuldentilgung oder einen temporären 2-1-Zins-Buydown. Ein 2-1-Buydown kostet `USD 9.566,49` — lässt also `USD 7.433,51` Spielraum im `4-%`-Limit — und senkt die monatliche Zins-und-Tilgungsrate von `USD 2.568,09` auf `USD 2.041,48` im 1. Jahr und `USD 2.297,49` im 2. Jahr.
+
+### Wie beeinflussen steuerfreies BAH-Wohngeld und das VA-Resteinkommen die Kreditprüfung?
+
+Banken rechnen die steuerfreie Basic Allowance for Housing (BAH) voll an, während das VA ein regionales monatliches Resteinkommen nach Steuern, PITI, Krediten und `USD 0,14` pro Quadratfuß Instandhaltung vorschreibt. Für einen E-6 in der Region West mit `USD 3.150/Monat` BAH, `USD 8.200` Bruttoeinkommen, `3`-Personen-Haushalt und `1.900 sq ft` Wohnfläche trägt BAH allein ein Maximaldarlehen von `USD 407.091,01`, und das Resteinkommen von `USD 2.632,62` übertrifft das West-Minimum von `USD 990` klar.
+
+### Gibt es 2026 eine Obergrenze für VA-Darlehen mit 0 % Anzahlung?
+
+Anspruchsberechtigte Soldaten und Veteranen mit vollem VA-Anspruch (*Full Entitlement*) unterliegen 2026 keiner bundesweiten Darlehensobergrenze und können `100 %` jedes von Einkommen und Bonität gedeckten Kaufpreises finanzieren. Regionale County-Limits greifen nur bei Teilanspruch, etwa wenn bereits ein aktives VA-Darlehen auf einer früheren Immobilie besteht.
+
+### Wann lohnt sich bei einer Zweitnutzung des VA-Programms eine Anzahlung von 5 %?
+
+Da die VA Funding Fee ab der zweiten Nutzung ohne Eigenkapital auf `3,30 %` steigt (`USD 14.025` auf `USD 425.000`), halbiert eine `5-%`-Anzahlung (`USD 21.250`) den Gebührensatz sofort auf `1,50 %` (`USD 6.056,25` auf `USD 403.750` Basisdarlehen). Allein diese Schwelle spart `USD 7.968,75` Gebühren zuzüglich dreier Jahrzehnte Zinseszins.
+
+### Sind VA-Darlehen übernehmbar und was passiert mit meinem Anspruch bei einem zivilen Käufer?
+
+Ja, jedes VA-Darlehen kann von bonitätsgeprüften Käufern — Veteranen wie Zivilisten — gegen eine `0,50-%`-Übernahmegebühr übernommen werden (*Assumable Loan*). Übernimmt jedoch ein Nicht-Veteran den Kredit, bleibt Ihr VA-Anspruch bis zur vollständigen Tilgung gebunden; nur ein anderer Veteran mit eigenem Anspruch stellt Ihren Anspruch sofort wieder her.

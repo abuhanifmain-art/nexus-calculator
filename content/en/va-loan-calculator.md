@@ -1,69 +1,129 @@
 ---
-title: "VA Mortgage Calculator"
-metaTitle: "VA Mortgage Calculator — 2026 Zero-Down Payment & Fee Guide"
-description: "Calculate zero-down monthly mortgage payments for eligible US military service members, veterans, and surviving spouses with 0% PMI."
-metaDescription: "Estimate zero-down VA mortgage payments with 0% PMI. Includes 2026 VA funding fee math, residual income rules, and FHA vs. conventional comparisons."
-metaKeywords: "va mortgage calculator, va loan calculator, va home loan payment, va funding fee 2026, zero down va mortgage, va residual income, va vs fha loan"
+metaTitle: "VA Loan Calculator 2026: IRRRL, BAH & 0% Down"
+metaDescription: "Free 2026 VA loan calculator: 0% down PITI, VA funding fee & disability exemption, IRRRL 36-month recoupment, 4% seller concessions, BAH power & VA vs. FHA."
 faqs:
-  - question: "Do I have to pay Private Mortgage Insurance (PMI) on a zero-down VA loan?"
-    answer: "No. Eligible VA borrowers never pay monthly PMI regardless of down payment size because the U.S. Department of Veterans Affairs guarantees a portion of the mortgage against default. Instead of monthly insurance, non-exempt borrowers pay a one-time VA funding fee that can be paid at closing or rolled into the loan balance."
-  - question: "Who is exempt from the 2026 VA funding fee?"
-    answer: "You are exempt from the VA funding fee if you receive VA compensation for a service-connected disability, are eligible for VA disability pay but receive retirement or active-duty pay instead, are an active-duty Purple Heart recipient providing proof before closing, or are a surviving spouse receiving Dependency and Indemnity Compensation (DIC)."
-  - question: "Is there a VA loan limit in 2026 for zero-down purchases?"
-    answer: "Veterans with full VA entitlement have no VA-imposed loan cap in 2026 and can finance 100% of any purchase price a lender approves based on income and credit. Borrowers with partial entitlement—for example, those keeping an active VA loan on a prior home—are bound by the 2026 FHFA county conforming limit ($832,750 baseline, up to $1,249,125 in designated high-cost counties) to determine any required down payment."
-  - question: "How do I include a financed VA funding fee in this calculator?"
-    answer: "Because the calculator computes principal and interest from Home Price minus Down Payment, you can model a financed funding fee by adding the dollar fee to the Home Price while keeping Down Payment at $0. For a $380,000 first-time purchase with 0% down, multiply $380,000 by 2.15% ($8,170) and enter $388,170 as the financed price."
-  - question: "What credit score and debt-to-income ratio do VA lenders require?"
-    answer: "The VA sets no official minimum credit score, though most lenders apply an internal overlay of 580 to 620. Rather than enforcing a rigid DTI cutoff, VA underwriting pairs a 41% DTI benchmark with a regional residual income test; borrowers above 41% DTI routinely qualify when their monthly leftover cash exceeds VA regional floors by at least 20%."
+  - question: "What are the 2026 VA funding fee rates and who qualifies for a 0% exemption?"
+    answer: "Under 38 U.S.C. 3729, 2026 VA purchase funding fees are 2.15% for first-time use and 3.30% for subsequent use with less than 5% down, dropping to 1.50% with 5% to 9.99% down and 1.25% at 10% or more down, while VA IRRRL streamline refinances charge 0.50%. Veterans receiving VA compensation for a service-connected disability, eligible retirees, active-duty Purple Heart recipients, and DIC surviving spouses pay 0%—saving USD 9,137.50 upfront and USD 19,458.63 over 30 years on a USD 425,000 purchase."
+  - question: "Why do VA loans have 0% down payment and zero monthly PMI compared with FHA and conventional loans?"
+    answer: "The U.S. Department of Veterans Affairs backs a statutory guaranty (typically 25% of the loan amount) directly to approved private lenders, eliminating default exposure that normally triggers Private Mortgage Insurance or FHA annual MIP. On a USD 425,000 home, VA saves USD 187.97/month in mortgage insurance versus FHA 3.5% down and USD 252.34/month versus conventional 5% down while keeping cash reserves intact."
+  - question: "How does the VA IRRRL streamline refinance 36-month statutory recoupment test work?"
+    answer: "Under VA Circular 26-19-22 and 38 U.S.C. 3709, a fixed-to-fixed VA IRRRL refinance must lower the interest rate by at least 0.50% (Net Tangible Benefit) and recoup all allowable closing fees, lender charges, and the 0.50% IRRRL funding fee within 36 months. Dropping a USD 380,000 balance from 6.875% to 5.75% with USD 5,100 rolled costs saves USD 248.99/month, recoups in 20.48 months (passing both rules), and delivers a USD 9,839.43 5-year net gain."
+  - question: "How can buyers use the 4% VA seller concessions cap for a 2-1 temporary rate buydown?"
+    answer: "VA guidelines allow sellers to pay customary closing costs plus up to 4% of the home's reasonable value (USD 17,000 on a USD 425,000 purchase) in concessions covering the VA funding fee, prepaid taxes and insurance, debt payoff, or a temporary rate buydown. Funding a 2-1 buydown costs USD 9,566.49—leaving USD 7,433.51 inside the 4% cap—and lowers monthly P&I from USD 2,568.09 to USD 2,041.48 in Year 1 and USD 2,297.49 in Year 2."
+  - question: "How do tax-free Military BAH and VA regional residual income affect loan approval?"
+    answer: "Lenders count tax-free Basic Allowance for Housing (BAH) directly toward qualifying income and often gross it up by 25% for underwriting ratios, while VA requires a regional residual income cushion after taxes, PITI, debts, and USD 0.14/sq ft maintenance. For an E-6 in the West region with USD 3,150/month BAH, USD 8,200 gross income, family of 3, and a 1,900 sq ft home, BAH alone supports a USD 407,091.01 loan and estimated residual income hits USD 2,632.62 versus the USD 990 West minimum."
+  - question: "Is there a VA loan limit in 2026 for zero-down home purchases?"
+    answer: "Eligible service members and veterans with full VA entitlement face no federal VA loan cap in 2026 and can finance 100% of any purchase price approved by their lender's income and credit underwriting. County conforming limits apply only to borrowers with partial entitlement—for instance, those retaining an existing active VA mortgage on a prior duty-station property."
+  - question: "When does putting 5% down make financial sense on a subsequent-use VA loan?"
+    answer: "Because subsequent-use zero-down VA purchases carry a 3.30% funding fee (USD 14,025 on USD 425,000), contributing 5% down (USD 21,250) immediately slashes the statutory fee rate by more than half to 1.50% (USD 6,056.25 on the USD 403,750 base loan). That single threshold eliminates USD 7,968.75 in upfront fee cost before counting decades of avoided compounding interest."
+  - question: "Are VA loans assumable and what happens to my entitlement if a non-veteran assumes my mortgage?"
+    answer: "Yes, every VA-backed mortgage is legally assumable by qualified buyers—veteran or civilian—subject to lender credit approval and a 0.50% assumption funding fee. However, if a non-veteran assumes your loan, your VA entitlement remains tied to that property until the mortgage is paid in full or refinanced; only a qualified veteran substituting their own entitlement restores yours immediately."
 ---
 
-Backed by the U.S. Department of Veterans Affairs, a VA home loan gives eligible active-duty service members, veterans, National Guard and Reserve members, and qualifying surviving spouses a rare dual advantage: **$0 down payment and $0 monthly Private Mortgage Insurance (PMI)**. That single structural difference typically shaves $150 to $300 off monthly housing bills compared to low-down-payment FHA or conventional mortgages, while keeping tens of thousands of dollars in cash reserves intact at closing.
+# VA Loan Calculator 2026: Zero-Down PITI, Funding Fee, IRRRL Recoupment & BAH Buying Power
 
-Your true monthly obligation extends beyond principal and interest (P&I). This calculator totals **principal, interest, escrowed property taxes, homeowners insurance (PITI)**, and any **monthly HOA dues**. If you are not exempt from the one-time **VA funding fee**, you must also decide whether to pay it at closing, negotiate seller concessions (which VA caps at 4% of the home price for closing costs, rate buydowns, or debt payoff), or roll it directly into your loan principal.
+Backed by the U.S. Department of Veterans Affairs, a **VA home loan** remains the strongest residential financing benefit available to active-duty military members, honorably discharged veterans, National Guard and Reserve personnel, and eligible surviving spouses. Unlike FHA or conventional financing, a VA mortgage combines **0% down payment**, **USD 0 monthly Private Mortgage Insurance (PMI)**, competitive government-backed interest rates, and a **4% seller concession ceiling** that can fund a 2-1 rate buydown or closing prepaids while preserving your cash reserves.
 
-## VA vs. FHA vs. Conventional: The 2026 Cost Advantage
+Our 2026 **VA Loan Calculator** models every statutory rule under `38 U.S.C. 3729` and `VA Circular 26-19-22`—including financed vs. exempt VA funding fees, full monthly **PITI + HOA**, side-by-side **VA vs. FHA vs. Conventional** 5-year and lifetime cost comparisons, **VA IRRRL streamline refinance** 36-month recoupment tests, **4% seller concession 2-1 buydowns**, and **Military BAH + regional residual income** qualification. Pair your purchase plan with our [VA Mortgage Calculator](/en/calculators/va-mortgage-calculator), [Mortgage Calculator](/en/calculators/mortgage-calculator), [FHA Loan Calculator](/en/calculators/fha-loan-calculator), and [House Affordability Calculator](/en/calculators/house-affordability-calculator) to stress-test every angle of your home-buying budget.
 
-Before unpacking the amortization formula, look at why VA financing outperforms competing low-down-payment programs on a **$380,000 purchase** over 30 years (excluding identical tax and insurance escrows; modeled at 6.25% APR for VA/FHA and 6.50% for Conventional reflecting standard VA rate pricing advantages):
+## Financed VA Funding Fee & Full Monthly PITI Formula
 
-| Loan Program | Min. Down Payment | Upfront Fee (Financed) | Monthly Mortgage Insurance | Monthly P&I + MI | Cash Down + 5-Year Payments |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **VA (Exempt, 0% Down)** | $0 (0%) | $0 (0%) | $0.00 | **$2,339.73** | **$140,384** |
-| **VA (First Use, 0% Down)** | $0 (0%) | $8,170 (2.15%) | $0.00 | **$2,390.03** | **$143,402** |
-| **FHA (3.5% Down, 0.55% MIP)** | $13,300 (3.5%) | $6,417 (1.75%) | $168.07 | **$2,465.42** | **$161,225** |
-| **Conventional (5% Down, 0.60% PMI)** | $19,000 (5.0%) | $0 | $180.50 | **$2,462.27** | **$166,736** |
+When a non-exempt VA borrower finances the statutory funding fee (`f_VA`) into the loan principal instead of paying it in cash at closing, monthly Principal, Interest, Taxes, Insurance, and HOA (`M_PITI`) follow the exact level-payment amortization equation:
 
-Even after rolling a 2.15% funding fee into the loan with zero down, the VA buyer pays **$75.39 less per month** than FHA and **$72.24 less per month** than Conventional—saving **$17,823 to $23,334** in combined down payment and loan outflows over the first five years. Unlike FHA annual MIP—which stays on the loan for life whenever you put under 10% down—VA never adds a monthly insurance surcharge.
+$$M_{\text{PITI}} = \left[ (H - D)(1 + f_{\text{VA}}) \right] \frac{r(1 + r)^n}{(1 + r)^n - 1} + \frac{T_{\text{yr}} + I_{\text{yr}}}{12} + \text{HOA}$$
 
-## How VA Amortization and Rolled-In Funding Fees Work
+Here `H` is home purchase price, `D` is down payment (`0` on a 100% zero-down VA purchase), `f_VA` is the `38 U.S.C. 3729` funding fee rate (`0.0215` for first-time zero-down use or `0` when disability-exempt), `r` is the monthly nominal interest rate (`APR / 12`), `n` is total monthly installments (`360` for a 30-year fixed loan or `180` for a 15-year loan), `T_yr` is annual property tax, `I_yr` is annual homeowners insurance, and `HOA` is monthly homeowners association dues.
 
-A fixed-rate VA mortgage amortizes on a level monthly schedule governed by the standard annuity equation:
+Walk through our **2026 verified purchase benchmark**: a **USD 425,000** home with **0% down**, **First Use**, **5.875% fixed APR** (`r = 0.00489583`), **30-year term**, **1.15% annual property tax** (`USD 4,887.50/yr` or `USD 407.29/mo`), **USD 1,800/yr homeowners insurance** (`USD 150.00/mo`), and **USD 150/mo HOA**:
 
-```
-M = P × [ r(1 + r)^n ] / [ (1 + r)^n - 1 ]
-Total Monthly Housing Payment = M + (Annual Property Tax / 12) + (Annual Home Insurance / 12) + Monthly HOA
-```
+- **Standard First-Use VA (`2.15%` funding fee financed):** The statutory funding fee adds **USD 9,137.50**, raising the financed loan balance to **USD 434,137.50**. Monthly P&I equals **USD 2,568.09**, and adding `USD 707.29` in escrowed taxes, insurance, and HOA produces a total monthly PITI of **USD 3,275.38**, with estimated **Cash to Close of USD 8,500** (`2%` buyer closing costs if not offset by seller credits).
+- **Disability-Exempt VA (`0%` funding fee):** An eligible veteran with a service-connected disability rating finances strictly **USD 425,000**, lowering monthly P&I to **USD 2,514.04** and total monthly PITI to **USD 3,221.33** (`USD 54.05/mo` lower). Over 30 years, eliminating the `USD 9,137.50` fee and its compounding interest saves exactly **USD 19,458.63** in total lifetime cost.
 
-- **P (Financed Principal):** Home Price minus Down Payment. When financing the funding fee, principal adjusts to `P_funded = (Home Price - Down Payment) × (1 + Funding Fee Rate)`.
-- **r (Monthly Interest Rate):** Nominal annual interest rate divided by 12 (`6.25% / 12 = 0.00520833`).
-- **n (Total Payments):** Loan term in years multiplied by 12 (`30 × 12 = 360`).
+| 2026 `38 U.S.C. 3729` Category | Down Payment Tier | First-Time Use Rate | Subsequent Use Rate | Impact on USD 425,000 Loan |
+| :--- | :--- | :---: | :---: | :--- |
+| **VA Purchase (Zero / Low Down)** | Less than `5%` (`0%` down) | **2.15%** | **3.30%** | `USD 9,137.50` (1st) / `USD 14,025.00` (Subseq.) |
+| **VA Purchase (Mid Down)** | `5%` to `9.99%` down | **1.50%** | **1.50%** | `USD 6,056.25` on `USD 403,750` base (`5%` down) |
+| **VA Purchase (High Down)** | `10%` or more down | **1.25%** | **1.25%** | `USD 4,781.25` on `USD 382,500` base (`10%` down) |
+| **VA IRRRL Streamline Refinance** | Any equity level | **0.50%** | **0.50%** | `USD 1,900.00` on `USD 380,000` refinance balance |
+| **Service-Connected Disability Exempt** | Any down payment | **0.00%** | **0.00%** | **USD 0 fee**; saves **USD 19,458.63** lifetime |
 
-In 2026, standard VA purchase funding fees remain **2.15%** for first-time use and **3.30%** for subsequent use with less than 5% down, dropping to **1.50%** with 5%–9.99% down and **1.25%** at 10% or more down (VA IRRRL streamline refinances carry a flat **0.50%** fee).
+Compare term trade-offs, down-payment fee cliffs, and full principal-versus-interest schedules using our [30-Year Mortgage Calculator](/en/calculators/30-year-mortgage-calculator), [15-Year Mortgage Calculator](/en/calculators/15-year-mortgage-calculator), [Down Payment Calculator](/en/calculators/down-payment-calculator), [Mortgage Amortization Calculator](/en/calculators/mortgage-amortization-calculator), and [Amortization Calculator](/en/calculators/amortization-calculator).
 
-### Worked Example: $380,000 Zero-Down Purchase (Exempt vs. Non-Exempt)
+## 2026 4-Program Cost Comparison: VA vs. VA Exempt vs. FHA vs. Conventional
 
-Walk through the pre-loaded baseline: **$380,000 purchase price, $0 down, 30-year term, 6.25% APR, $4,800 annual property tax ($400/mo), $1,200 annual homeowners insurance ($100/mo), and $0 HOA**.
+Because VA mortgages eliminate monthly mortgage insurance and typically price `0.15%` below FHA and `0.45%` below low-down-payment conventional loans, the multi-year financial spread on a **USD 425,000** home is dramatic:
 
-1. **Monthly rate & factor:** `r = 0.0625 / 12 = 0.00520833`, and `(1 + 0.00520833)^360 = 6.489166`.
-2. **Exempt veteran P&I (`P = $380,000`):** `M = 380,000 × (0.00520833 × 6.489166) / (6.489166 - 1) = $2,339.73`.
-3. **Full PITI & lifetime totals:** Adding `$400.00` tax and `$100.00` insurance brings PITI to **$2,839.73**. Month 1 splits into `$1,979.17` interest and `$360.56` principal; 30-year interest totals **$462,301.13** (`$842,301.13` total P&I).
-4. **Financed 2.15% fee (`P = $388,170`):** Rolling `$8,170` into the balance lifts monthly P&I to **$2,390.03** (`+$50.30/mo`, PITI `$2,890.03`) and raises lifetime interest to **$472,240.60** (`+$9,939.47` extra interest)—making the true 30-year cost of financing that `$8,170` fee **$18,109.47**.
+| Loan Program (`USD 425,000`, 30-Yr) | Down Payment | Rate & Upfront Fee | Monthly MI | Total Monthly PITI | 5-Year Cash Outlay | Lifetime Interest + Fees |
+| :--- | :---: | :--- | :---: | :---: | :---: | :---: |
+| **VA Standard (First Use)** | **USD 0** (`0%`) | `5.875%` + `2.15%` fee | **USD 0.00** | **USD 3,275.38** | **USD 196,522.74** | **USD 499,511.41** |
+| **VA Disability Exempt** | **USD 0** (`0%`) | `5.875%` + `0.00%` fee | **USD 0.00** | **USD 3,221.33** | **USD 193,279.63** | **USD 480,052.78** |
+| **FHA 3.5% Down** | `USD 14,875` | `+0.15%` + `1.75%` UFMIP | `USD 187.97` | `USD 3,403.91` | `USD 219,109.86` | `USD 560,659.15` |
+| **Conventional 5% Down** | `USD 21,250` | `+0.45%` + `0%` upfront | `USD 252.34` | `USD 3,465.32` | `USD 229,169.28` | `USD 525,550.07` |
 
-## Qualifying Beyond Credit Scores: Residual Income & Entitlement Rules
+Look closely at the verified engine numbers: even with zero money down and the full `2.15%` funding fee rolled in, **VA Standard** saves **USD 128.53/month** and **USD 22,587.12 over 5 years** compared with FHA (`3.5%` down)—and slashes lifetime interest plus fees by **USD 61,147.74** because FHA annual `0.55%` MIP never drops off automatically when putting under `10%` down. Against **Conventional 5% Down** (`0.75%` PMI), VA Standard lowers monthly outlay by **USD 189.94**, preserves **USD 21,250** in upfront cash, and saves **USD 32,646.54** in 5-year outlay (**USD 26,038.66** over 30 years).
 
-### Regional Residual Income Benchmarks
-VA underwriters look well beyond a 41% debt-to-income guideline by checking **residual income**—net take-home cash left each month after taxes, PITI, recurring debts, and `$0.14` per square foot for estimated utilities and maintenance. For loans of `$80,000+`, a family of four needs at least **$1,025/month** in the Northeast, **$1,003** in the Midwest and South, and **$1,117** in the West. Strong residual income routinely unlocks approvals even above 45%–50% DTI, which helps explain why VA mortgages consistently post the lowest foreclosure rates among major U.S. loan types.
+Evaluating high-cost coastal markets above standard conforming caps, short duty-station horizons, or cross-border financing rules? Cross-check your numbers with our [Jumbo Mortgage Calculator](/en/calculators/jumbo-mortgage-calculator), [Rent vs. Buy Calculator](/en/calculators/rent-vs-buy-calculator), and [Canadian Mortgage Calculator](/en/calculators/canadian-mortgage-calculator).
 
-### Subsequent-Use Fee Strategy, MPRs, and Assumability
-- **The 5% Down Tipping Point:** A second VA purchase with 0% down triggers a **3.30%** fee (`$12,540` on `$380,000`). Putting **5% down ($19,000)** cuts the fee rate to **1.50%** (`$5,415` on `$361,000`), delivering an instant **$7,125** upfront savings.
-- **Minimum Property Requirements (MPRs):** VA appraisals enforce strict safety and habitability standards—older roofs, peeling lead-era paint, or faulty heating systems require repairs before closing, and low valuations trigger the VA Tidewater rebuttal process.
-- **Protect Your Entitlement on Assumptions:** VA loans are assumable by future buyers, a major resale perk in higher-rate markets. However, letting a **non-veteran** assume your mortgage ties up your VA entitlement until that loan is paid off, potentially restricting zero-down buying power on your next purchase under the 2026 `$832,750` partial-entitlement cap.
+## VA IRRRL Streamline Refinance & 36-Month Statutory Recoupment Test
+
+Existing VA homeowners can refinance into a lower fixed rate through the **Interest Rate Reduction Refinance Loan (VA IRRRL)**—typically without a new appraisal, income re-verification, or high underwriting fees, and at a reduced **0.50% funding fee** (still `0%` for disability-exempt veterans). To protect service members from predatory churning, **VA Circular 26-19-22** and `38 U.S.C. 3709` enforce two strict statutory gates on fixed-to-fixed IRRRLs:
+
+1. **Net Tangible Benefit (NTB) Rule:** The new fixed interest rate must drop by **at least `0.50%` (`50 bps`)**.
+2. **36-Month Statutory Fee Recoupment Rule:** All allowable closing costs, lender origination charges, and the `0.50%` IRRRL funding fee divided by monthly P&I savings must be recouped in **36.0 months or fewer**.
+
+| VA IRRRL Refinance Benchmark | Verified 2026 Engine Output | Statutory Status |
+| :--- | :--- | :--- |
+| **Current Loan Balance & Rate Drop** | `USD 380,000` at `6.875%` -> **`5.75%`** (`-1.125%`) | **PASSES** `>= 0.50%` NTB Rule |
+| **Closing Costs + `0.50%` IRRRL Fee** | `USD 3,200` closing + `USD 1,900` fee = **`USD 5,100` rolled** | Financed into new balance |
+| **Monthly P&I Savings** | **`USD 248.99 / month`** | Immediate cash-flow relief |
+| **Statutory Recoupment Period** | **`20.48 months`** (`USD 5,100 / USD 248.99`) | **PASSES** `<= 36-month` VA Circular 26-19-22 |
+| **5-Year Net Refinance Gain** | **`USD 9,839.43`** (net of rolled costs) | High-conviction refinance |
+
+Model alternative rate-drop scenarios, extra principal curtailment strategies, or home-equity liquidity without touching a low first-lien VA rate via our [Mortgage Refinance Calculator](/en/calculators/mortgage-refinance-calculator), [Mortgage Payoff Calculator](/en/calculators/mortgage-payoff-calculator), and [HELOC Calculator](/en/calculators/heloc-calculator).
+
+## 4% Seller Concessions, 2-1 Temporary Buydowns, BAH Power & Residual Income
+
+Two underutilized VA underwriting advantages separate savvy military buyers from civilian borrowers:
+
+- **VA 4% Seller Concessions & 2-1 Temporary Rate Buydown:** Beyond customary seller-paid closing costs, VA permits seller concessions up to **4% of the property's value**—**USD 17,000** on our `USD 425,000` benchmark. Sellers can apply those funds toward the VA funding fee, tax and insurance prepaids, paying off buyer installment debts to improve DTI, or funding an escrowed **2-1 Temporary Buydown**. On our `USD 434,137.50` financed loan at `5.875%`, a 2-1 buydown requires a **USD 9,566.49** upfront seller subsidy (leaving **USD 7,433.51** unused inside the `4%` cap) and drops monthly P&I to **USD 2,041.48 in Year 1** (`3.875%` effective) and **USD 2,297.49 in Year 2** (`4.875%` effective) before stepping to `USD 2,568.09` in Year 3.
+- **Military BAH Purchasing Power & VA Regional Residual Income:** VA does not enforce a rigid `41%` debt-to-income cutoff when borrowers exceed regional **residual income** floors—the monthly net cash left after federal/state/FICA taxes, full PITI, recurring debts, and `USD 0.14/sq ft` estimated utilities and maintenance. For an **E-6 stationed in the West region** receiving **USD 3,150/month tax-free BAH** and **USD 8,200/month gross income** (family of `3`, `1,900 sq ft` home), BAH alone supports a **BAH Max Loan of USD 407,091.01**. Meanwhile, estimated monthly residual income reaches **USD 2,632.62** against the VA West region minimum requirement of **USD 990**—a comfortable **PASS** (`+USD 1,642.62` above floor) that strengthens underwriting approval.
+
+Verify your complete debt ratios, tax-free BAH paycheck structure, monthly household budget, and emergency closing reserves using our [Debt-to-Income Ratio Calculator](/en/calculators/debt-to-income-ratio-calculator), [Take-Home Pay Calculator](/en/calculators/take-home-pay-calculator), [Budget Calculator](/en/calculators/budget-calculator), and [Savings Calculator](/en/calculators/savings-calculator).
+
+## PCS Moves, Second-Tier Entitlement & Real Estate Wealth Planning
+
+Military households relocate frequently under Permanent Change of Station (PCS) orders. Although VA loans require owner occupancy (typically within `60` days of closing), you are not forced to sell your home when orders arrive: you may convert the property into a long-term rental and purchase your next primary residence using **second-tier (partial) VA entitlement**, subject to county conforming limits on the remaining guarantee. Before keeping a duty-station property as a rental or evaluating a VA-financed 2-to-4 unit multi-family house hack, analyze projected cash flow, operating expenses, and stabilized investment yield with our [Real Estate Calculator](/en/calculators/real-estate-calculator), [Rental Property Calculator](/en/calculators/rental-property-calculator), and [Cap Rate Calculator](/en/calculators/cap-rate-calculator).
+
+## Frequently Asked Questions
+
+### What are the 2026 VA funding fee rates and who qualifies for a 0% exemption?
+
+Under `38 U.S.C. 3729`, 2026 VA purchase funding fees are `2.15%` for first-time use and `3.30%` for subsequent use with less than `5%` down, dropping to `1.50%` with `5%` to `9.99%` down and `1.25%` at `10%` or more down, while VA IRRRL streamline refinances charge `0.50%`. Veterans receiving VA compensation for a service-connected disability, eligible retirees, active-duty Purple Heart recipients, and DIC surviving spouses pay `0%`—saving `USD 9,137.50` upfront and `USD 19,458.63` over 30 years on a `USD 425,000` purchase.
+
+### Why do VA loans have 0% down payment and zero monthly PMI compared with FHA and conventional loans?
+
+The U.S. Department of Veterans Affairs backs a statutory guaranty (typically `25%` of the loan amount) directly to approved private lenders, eliminating default exposure that normally triggers Private Mortgage Insurance or FHA annual MIP. On a `USD 425,000` home, VA saves `USD 187.97/month` in mortgage insurance versus FHA `3.5%` down and `USD 252.34/month` versus conventional `5%` down while keeping cash reserves intact.
+
+### How does the VA IRRRL streamline refinance 36-month statutory recoupment test work?
+
+Under `VA Circular 26-19-22` and `38 U.S.C. 3709`, a fixed-to-fixed VA IRRRL refinance must lower the interest rate by at least `0.50%` (Net Tangible Benefit) and recoup all allowable closing fees, lender charges, and the `0.50%` IRRRL funding fee within `36` months. Dropping a `USD 380,000` balance from `6.875%` to `5.75%` with `USD 5,100` rolled costs saves `USD 248.99/month`, recoups in `20.48` months (passing both rules), and delivers a `USD 9,839.43` 5-year net gain.
+
+### How can buyers use the 4% VA seller concessions cap for a 2-1 temporary rate buydown?
+
+VA guidelines allow sellers to pay customary closing costs plus up to `4%` of the home's reasonable value (`USD 17,000` on a `USD 425,000` purchase) in concessions covering the VA funding fee, prepaid taxes and insurance, debt payoff, or a temporary rate buydown. Funding a 2-1 buydown costs `USD 9,566.49`—leaving `USD 7,433.51` inside the `4%` cap—and lowers monthly P&I from `USD 2,568.09` to `USD 2,041.48` in Year 1 and `USD 2,297.49` in Year 2.
+
+### How do tax-free Military BAH and VA regional residual income affect loan approval?
+
+Lenders count tax-free Basic Allowance for Housing (BAH) directly toward qualifying income and often gross it up by `25%` for underwriting ratios, while VA requires a regional residual income cushion after taxes, PITI, debts, and `USD 0.14/sq ft` maintenance. For an E-6 in the West region with `USD 3,150/month` BAH, `USD 8,200` gross income, family of `3`, and a `1,900 sq ft` home, BAH alone supports a `USD 407,091.01` loan and estimated residual income hits `USD 2,632.62` versus the `USD 990` West minimum.
+
+### Is there a VA loan limit in 2026 for zero-down home purchases?
+
+Eligible service members and veterans with full VA entitlement face no federal VA loan cap in 2026 and can finance `100%` of any purchase price approved by their lender's income and credit underwriting. County conforming limits apply only to borrowers with partial entitlement—for instance, those retaining an existing active VA mortgage on a prior duty-station property.
+
+### When does putting 5% down make financial sense on a subsequent-use VA loan?
+
+Because subsequent-use zero-down VA purchases carry a `3.30%` funding fee (`USD 14,025` on `USD 425,000`), contributing `5%` down (`USD 21,250`) immediately slashes the statutory fee rate by more than half to `1.50%` (`USD 6,056.25` on the `USD 403,750` base loan). That single threshold eliminates `USD 7,968.75` in upfront fee cost before counting decades of avoided compounding interest.
+
+### Are VA loans assumable and what happens to my entitlement if a non-veteran assumes my mortgage?
+
+Yes, every VA-backed mortgage is legally assumable by qualified buyers—veteran or civilian—subject to lender credit approval and a `0.50%` assumption funding fee. However, if a non-veteran assumes your loan, your VA entitlement remains tied to that property until the mortgage is paid in full or refinanced; only a qualified veteran substituting their own entitlement restores yours immediately.

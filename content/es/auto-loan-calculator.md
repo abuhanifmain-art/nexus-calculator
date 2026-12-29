@@ -1,54 +1,90 @@
 ---
-title: "Calculadora de Préstamo de Auto"
-description: "Calcula la cuota mensual de tu préstamo automotriz con impuestos, auto a cuenta, bono en efectivo vs 0% APR, comparativa de plazos y cuadro de amortización CSV."
-metaTitle: "Calculadora Préstamo Auto — Cuota, Impuestos y Plazos"
-metaDescription: "Calcula la cuota mensual de tu préstamo de auto con impuestos, auto a cuenta, bono vs 0% APR, comparativa de 36–84 meses y tabla de amortización CSV."
-metaKeywords: "calculadora préstamo auto, calcular cuota auto, financiamiento vehicular, préstamo automotriz con impuestos, bono vs 0 apr, tabla de amortización auto"
+metaTitle: "Calculadora Préstamo Auto 2026: Cuota e Imp."
+metaDescription: "Calcula cuotas de préstamo automotriz 2026 con impuestos, intercambio, saldo negativo, asequibilidad inversa, bono efectivo vs. 0% APR y tabla 36–84 meses."
 faqs:
-  - question: "¿Qué porcentaje de enganche o entrada se recomienda al financiar un automóvil?"
-    answer: "Los planificadores financieros recomiendan aportar al menos un 20 % del precio del vehículo nuevo como enganche (o un 10 % en vehículos seminuevos). Este pago inicial absorbe la depreciación del primer año y evita que el saldo de la deuda supere el valor comercial del coche."
-  - question: "¿Por qué la TAE o el CAT es más relevante que el tipo de interés nominal (TIN)?"
-    answer: "El TIN solo refleja el interés puro aplicado al capital prestado, mientras que la Tasa Anual Equivalente (TAE) o el Costo Anual Total (CAT) incluye comisiones de apertura, gastos de estudio y seguros obligatorios vinculados, mostrando el costo financiero real."
-  - question: "¿Qué conviene más en el concesionario: un bono en efectivo o financiamiento al 0 % APR?"
-    answer: "Usa nuestra pestaña 'Bono en Efectivo vs 0% APR' para calcular el ganador exacto. En plazos cortos (36–48 meses) o si tienes una preaprobación bancaria moderada, un bono directo de $2.500–$4.000 suele ahorrar más que el 0 % sobre precio de lista; en plazos largos (60–72 meses) con saldos altos, suele ganar el 0 %."
-  - question: "¿Qué significa tener capital negativo o deuda 'bajo el agua' en un auto a cuenta?"
-    answer: "Ocurre cuando el saldo pendiente del préstamo supera el valor comercial actual del vehículo. Si entregas un coche con capital negativo, la diferencia se suma al nuevo préstamo, pagas intereses sobre esa deuda previa y tu relación LTV supera el 100 %."
-  - question: "¿Cómo reduce el vehículo entregado a cuenta los impuestos de compra?"
-    answer: "En la mayoría de estados de EE. UU. (más de 42), el valor del vehículo entregado a cuenta se descuenta antes de aplicar el impuesto sobre las ventas. Puedes activar o desactivar la casilla fiscal en nuestra calculadora según tu región."
-  - question: "¿Conviene hacer pagos quincenales o abonos extra mensuales al crédito automotriz?"
-    answer: "Sí. Pagar la mitad de tu cuota cada dos semanas equivale a 13 mensualidades al año en lugar de 12, recortando 4 a 6 meses de plazo y ahorrando cientos en intereses si el banco aplica los pagos inmediatamente a capital."
-  - question: "¿Cómo saber cuánto auto puedo pagar según mi presupuesto mensual?"
-    answer: "Abre la pestaña '¿Cuánto Auto Puedo Pagar?' e introduce tu cuota mensual deseada, plazo, tasa y enganche: la herramienta despeja el precio máximo del vehículo considerando impuestos y comisiones."
-  - question: "¿Qué es la regla financiera 20/4/10 al comprar un coche?"
-    answer: "Consiste en dar al menos un 20 % de enganche, financiar a un máximo de 4 años (48 meses) y mantener el gasto automotriz total (cuota, seguro y combustible) por debajo del 10 % de tu ingreso mensual bruto."
+  - question: "¿Cómo se calcula la cuota llave en mano (OTD) de un préstamo de auto con impuestos e intercambio?"
+    answer: "Se parte del precio negociado, se aplica el crédito fiscal por intercambio donde proceda (unos 42 estados de EE. UU. descuentan el valor del vehículo entregado antes del impuesto), se suman impuestos y tasas de título y se restan el enganche y el capital neto del intercambio. En un auto de USD 38.000 con USD 5.000 de enganche, intercambio de USD 8.000 (USD 3.000 adeudados), 7 por ciento de impuesto y USD 850 en tasas, el precio OTD es USD 40.950 y el capital financiado USD 30.950 (USD 605,43/mes al 6,49 por ciento a 60 meses)."
+  - question: "¿Cuánto ahorra realmente el crédito fiscal estatal por auto a cuenta?"
+    answer: "En cerca de 42 estados (como Texas, Florida, Nueva York e Illinois), entregar un auto valuado en USD 8.000 reduce la base imponible de USD 38.000 a USD 30.000, ahorrando USD 560,00 con un impuesto del 7 por ciento frente a estados sin crédito como California."
+  - question: "¿Qué sucede si transfieres capital negativo de tu préstamo anterior al nuevo?"
+    answer: "Cuando debes más de lo que vale tu auto entregado, la diferencia negativa se suma directamente al capital del nuevo préstamo, elevando la relación LTV, la cuota mensual, los intereses totales y el riesgo de quedar por debajo del valor de mercado."
+  - question: "¿Conviene más un bono en efectivo de USD 3.000 o un APR promocional del 1,9 por ciento?"
+    answer: "Compare el costo total frente a su tasa bancaria. En un vehículo de USD 38.000 con USD 5.000 de enganche a 60 meses, la promoción del 1,9 por ciento APR (USD 638,34/mes) supera al bono de USD 3.000 financiado al 6,49 por ciento (USD 655,50/mes) por USD 1.029,73. La tasa de equilibrio exacta es 5,39 por ciento."
+  - question: "¿Qué auto puedo pagar con un presupuesto mensual de USD 550?"
+    answer: "Con nuestro calculador inverso de asequibilidad al 6,49 por ciento APR a 60 meses, USD 5.000 de enganche, USD 6.000 de intercambio, 7 por ciento de impuesto y USD 850 de tasas, una cuota de USD 550/mes financia un precio máximo de vehículo de USD 36.155,61 (préstamo de USD 28.116,50)."
+  - question: "¿Cuánto ahorran los abonos mensuales adicionales o el pago quincenal acelerado?"
+    answer: "Sobre USD 30.950 al 6,49 por ciento a 60 meses (USD 5.375,64 de interés base), sumar USD 100/mes adicionales acorta el préstamo en 9 meses y ahorra USD 899,11 en intereses. El pago quincenal acelerado (26 medias cuotas al año) recorta 5 meses y ahorra USD 547,62."
+  - question: "¿Por qué los préstamos de auto a 72 u 84 meses resultan mucho más caros?"
+    answer: "Extender el plazo reduce el pago mensual aparente, pero ralentiza la amortización del capital y suele conllevar tasas APR más altas, duplicando el gasto total en intereses y prolongando años el riesgo de capital negativo."
+  - question: "¿En qué se diferencia esta calculadora de las específicas para Autos Nuevos o Usados?"
+    answer: "Esta Calculadora de Préstamo de Auto universal cubre cualquier compra con impuestos estatales, intercambio, saldo negativo, asequibilidad inversa y duelo bono vs. APR promocional, mientras que la de Auto Nuevo analiza MSRP, deducción OBBBA, GAP y leasing."
 ---
 
-Financiar la compra de un vehículo exige analizar mucho más que la cuota mensual publicitada por el concesionario. La estructura real de un crédito automotriz combina el precio negociado, el enganche, el valor neto de un vehículo entregado a cuenta (incluyendo posible saldo pendiente), impuestos sobre ventas, gastos de matriculación y la tasa de interés efectiva.
+# Calculadora de Préstamo de Auto 2026: Pago Llave en Mano, Impuestos, Intercambio y Bono vs. 0% APR
 
-Nuestra **Calculadora de Préstamo de Auto** incluye **3 modos interactivos** (Préstamo con Impuestos y Abonos Extra, ¿Cuánto Auto Puedo Pagar?, y Bono en Efectivo vs 0% APR), tabla comparativa de **36 a 84 meses**, diagnóstico de la **regla 20/4/10** y **cuadro de amortización exportable a CSV**.
+Negociar un vehículo mirando únicamente la cuota mensual suele ocultar miles en intereses, cargos añadidos y plazos excesivos. Una **simulación automotriz rigurosa en 2026** integra el **precio llave en mano (Out-the-Door / OTD)** completo: impuestos estatales con **crédito fiscal por intercambio**, **capital negativo arrastrado**, tasas de matrícula, **asequibilidad inversa** desde una cuota objetivo y la comparación exacta entre **bono en efectivo vs. APR promocional**.
 
-## Fórmula del Préstamo Automotriz y Capital Financiado
+Compare esta herramienta universal junto a nuestra [Calculadora de Autos Nuevos](/es/calculadoras/calculadora-de-prestamos-de-autos-nuevos), [Calculadora de Autos Usados](/es/calculadoras/calculadora-de-prestamos-de-autos-usados), [Reembolso vs. Bajo Interés](/es/calculadoras/calculadora-reembolso-vs-bajo-interes) y [Calculadora de Arrendamiento](/es/calculadoras/calculadora-de-arrendamiento) para elegir la mejor estructura de financiamiento.
 
-El cálculo se divide en determinar el capital neto financiado ($P$) y aplicar la fórmula de cuota fija (sistema francés):
+## Fórmula de Capital Financiado Llave en Mano y Cuota Mensual Fija
 
-$$P = V_{\text{auto}} + G_{\text{imp}} + C_{\text{gastos}} - E - (V_{\text{retoma}} - S_{\text{adeudo}})$$
+Para un precio negociado `P_v`, impuesto de venta `\tau`, valor de intercambio `T`, saldo pendiente del auto anterior `O_t`, tasas `F`, enganche `D`, tasa mensual `r = \text{APR}/12` y plazo `n` meses, el principal financiado `L` y la cuota fija `M` se calculan como:
 
-$$M = P \times \frac{r(1 + r)^n}{(1 + r)^n - 1}, \qquad r = \frac{\text{APR}}{12 \times 100}$$
+$$M = \frac{L \cdot r(1 + r)^n}{(1 + r)^n - 1}, \qquad L = P_v + \tau \cdot \max(0, P_v - \mathbb{I}_{\text{imp}} T) + F - D - (T - O_t)$$
 
-*   **$M$ (Cuota mensual fija):** Pago periódico de capital más intereses.
-*   **$P$ (Capital neto financiado):** Importe real del préstamo tras restar enganche ($E$) y capital neto de retoma, y sumar impuestos ($G_{\text{imp}}$) y gastos financiados ($C_{\text{gastos}}$).
-*   **$n$ (Plazo total en meses):** Número de cuotas ($36$, $48$, $60$, $72$ u $84$ meses).
+El indicador `\mathbb{I}_{\text{imp}} = 1` aplica en cerca de `42` estados (Texas, Florida, Nueva York, Illinois) donde el intercambio reduce la base imponible, y `0` en jurisdicciones sin crédito como California. Si `O_t > T`, el capital negativo incrementa automáticamente el saldo financiado `L`.
 
-## Impacto del Plazo sobre un Préstamo de $24.000 al 6,00 %
+## Escenarios Verificados 2026: OTD, Abonos Extra, Asequibilidad y Duelo Bono vs. APR
 
-| Plazo ($n$) | Cuota Mensual ($M$) | Interés Total | Total en Cuotas | Sobrecosto sobre Capital |
-| :--- | :--- | :--- | :--- | :--- |
-| **36 meses** (3 años) | $730,13 | $2.284,68 | $26.284,68 | 9,52 % |
-| **48 meses** (4 años) | $563,64 | $3.054,72 | $27.054,72 | 12,73 % |
-| **60 meses** (5 años) | $463,99 | $3.839,40 | $27.839,40 | 16,00 % |
-| **72 meses** (6 años) | $397,75 | $4.638,00 | $28.638,00 | 19,33 % |
-| **84 meses** (7 años) | $350,61 | $5.451,24 | $29.451,24 | 22,71 % |
+Todos los valores siguientes proceden directamente de nuestro motor `autoLoanEngine.ts` (vehículo de `USD 38.000`, `7,0%` impuesto con crédito por intercambio, `USD 850` en tasas, `60` meses al `6,49%` APR):
 
-## Herramientas Relacionadas de Financiamiento Vehicular
+| Escenario Verificado 2026 | Parámetros Clave | Pago Mensual | Préstamo / Precio OTD | Intereses y Ahorro Real |
+| :--- | :--- | :---: | :---: | :--- |
+| **Préstamo Auto OTD Estándar** | `USD 38k`, `USD 5k` eng., `USD 8k` cambio (`USD 3k` deuda), `6,49%` / `60m` | **USD 605,43** | `USD 30.950` / `USD 40.950` | Impuesto `USD 2.100`; interés base **USD 5.375,64** |
+| **Abono Extra (`+USD 100/mes`)** | Mismo préstamo `USD 30.950` + `USD 100/mes` a capital | `USD 705,43` ef. | `USD 30.950` | Recorta **9 meses** y ahorra **USD 899,11** en intereses |
+| **Pago Quincenal Acelerado** | `26` medias cuotas de `USD 302,72` al año | `USD 302,72` / 2s | `USD 30.950` | Recorta **5 meses** y ahorra **USD 547,62** en intereses |
+| **Asequibilidad Inversa (`USD 550`)** | Cuota `USD 550/mes`, `USD 5k` eng., `USD 6k` cambio, `6,49%` / `60m` | **USD 550,00** | Préstamo máx. `USD 28.116,50` | Precio máximo de vehículo **USD 36.155,61** |
+| **Bono `USD 3k` vs `1,9%` APR** | `USD 38k`, `USD 5k` eng., `60m` (`6,49%` banco vs `1,9%` promo) | `USD 655,50` vs **USD 638,34** | Promo ahorra **USD 1.029,73** | Tasa APR de equilibrio = **5,39%** |
 
-Explora escenarios específicos con nuestra [Calculadora de Préstamos de Autos Usados](/es/calculadoras/calculadora-de-prestamos-de-autos-usados), compara comprar vs rentar con la [Calculadora de Arrendamiento](/es/calculadoras/calculadora-de-arrendamiento), o analiza pagos extraordinarios en la [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion).
+La **tasa APR de equilibrio (`5,39%`)** elimina cualquier duda en la agencia: si su cooperativa o banco aprueba una tasa inferior al `5,39%`, el bono en efectivo de `USD 3.000` resulta ganador; por encima del `5,39%`, conviene aceptar el financiamiento promocional del `1,9%`.
+
+## Conecte su Préstamo Automotriz con Amortización, Impuestos y Presupuesto
+
+- **Mecánica de Préstamos y Tasas:** Revise cuadros de amortización y TAE real con la [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos), [Calculadora de Pagos](/es/calculadoras/calculadora-de-pagos), [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion), [Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes) y [Calculadora TAE](/es/calculadoras/calculadora-tae).
+- **Otros Vehículos y Alternativas de Crédito:** Compare plazos y costos en [Préstamos de Motos](/es/calculadoras/calculadora-de-prestamos-de-motos), [Casas Rodantes (RV)](/es/calculadoras/calculadora-de-prestamos-para-casas-rodantes), [Préstamo de Barco](/es/calculadoras/calculadora-prestamo-barco) y [Préstamos Personales](/es/calculadoras/calculadora-prestamos-personales).
+- **Impuestos, Depreciación e Ingresos:** Verifique la regla `20/4/10` con [Impuesto sobre Ventas](/es/calculadoras/calculadora-impuesto-ventas), [Depreciación](/es/calculadoras/calculadora-depreciacion), [Presupuesto](/es/calculadoras/calculadora-presupuesto), [Salario Neto](/es/calculadoras/calculadora-de-salario-neto) y [Ratio Deuda-Ingreso](/es/calculadoras/calculadora-ratio-deuda-ingreso).
+- **Eliminación de Deuda y Ahorro:** Evalúe amortizar antes frente a ahorrar o liquidar tarjetas mediante [Pago de Deudas](/es/calculadoras/calculadora-pago-deudas), [Pago de Tarjetas](/es/calculadoras/pago-tarjetas-de-credito), [Ahorros](/es/calculadoras/calculadora-de-ahorros) e [Inflación](/es/calculadoras/calculadora-de-inflacion).
+
+## Preguntas Frecuentes
+
+### ¿Cómo se calcula la cuota llave en mano (OTD) de un préstamo de auto con impuestos e intercambio?
+
+Se parte del precio negociado, se aplica el crédito fiscal por intercambio donde proceda (unos `42` estados de EE. UU. descuentan el valor del vehículo entregado antes del impuesto), se suman impuestos y tasas de título y se restan el enganche y el capital neto del intercambio. En un auto de `USD 38.000` con `USD 5.000` de enganche, intercambio de `USD 8.000` (`USD 3.000` adeudados), `7%` de impuesto y `USD 850` en tasas, el precio OTD es `USD 40.950` y el capital financiado `USD 30.950` (`USD 605,43/mes` al `6,49%` a `60` meses).
+
+### ¿Cuánto ahorra realmente el crédito fiscal estatal por auto a cuenta?
+
+En cerca de `42` estados (como Texas, Florida, Nueva York e Illinois), entregar un auto valuado en `USD 8.000` reduce la base imponible de `USD 38.000` a `USD 30.000`, ahorrando `USD 560,00` con un impuesto del `7%` frente a estados sin crédito como California.
+
+### ¿Qué sucede si transfieres capital negativo de tu préstamo anterior al nuevo?
+
+Cuando debes más de lo que vale tu auto entregado, la diferencia negativa se suma directamente al capital del nuevo préstamo, elevando la relación LTV, la cuota mensual, los intereses totales y el riesgo de quedar por debajo del valor de mercado.
+
+### ¿Conviene más un bono en efectivo de USD 3.000 o un APR promocional del 1,9 por ciento?
+
+Compare el costo total frente a su tasa bancaria. En un vehículo de `USD 38.000` con `USD 5.000` de enganche a `60` meses, la promoción del `1,9%` APR (`USD 638,34/mes`) supera al bono de `USD 3.000` financiado al `6,49%` (`USD 655,50/mes`) por `USD 1.029,73`. La tasa de equilibrio exacta es `5,39%`.
+
+### ¿Qué auto puedo pagar con un presupuesto mensual de USD 550?
+
+Con nuestro calculador inverso de asequibilidad al `6,49%` APR a `60` meses, `USD 5.000` de enganche, `USD 6.000` de intercambio, `7%` de impuesto y `USD 850` de tasas, una cuota de `USD 550/mes` financia un precio máximo de vehículo de `USD 36.155,61` (préstamo de `USD 28.116,50`).
+
+### ¿Cuánto ahorran los abonos mensuales adicionales o el pago quincenal acelerado?
+
+Sobre `USD 30.950` al `6,49%` a `60` meses (`USD 5.375,64` de interés base), sumar `USD 100/mes` adicionales acorta el préstamo en `9` meses y ahorra `USD 899,11` en intereses. El pago quincenal acelerado (`26` medias cuotas al año) recorta `5` meses y ahorra `USD 547,62`.
+
+### ¿Por qué los préstamos de auto a 72 u 84 meses resultan mucho más caros?
+
+Extender el plazo reduce el pago mensual aparente, pero ralentiza la amortización del capital y suele conllevar tasas APR más altas, duplicando el gasto total en intereses y prolongando años el riesgo de capital negativo.
+
+### ¿En qué se diferencia esta calculadora de las específicas para Autos Nuevos o Usados?
+
+Esta Calculadora de Préstamo de Auto universal cubre cualquier compra con impuestos estatales, intercambio, saldo negativo, asequibilidad inversa y duelo bono vs. APR promocional, mientras que la de Auto Nuevo analiza MSRP, deducción OBBBA, GAP y leasing.

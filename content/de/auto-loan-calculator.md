@@ -1,52 +1,90 @@
 ---
-title: "Autokreditrechner"
-metaTitle: "Autokreditrechner — Rate, Zinsen & Tilgungsplan 2026"
-description: "Berechnen Sie Monatsrate, Gesamtzinsen, Inzahlungnahme, Sondertilgung, Barzahlerrabatt vs. 0-%-Finanzierung und CSV-Tilgungsplan für Ihren Autokredit."
-metaDescription: "Berechnen Sie Monatsrate, Gesamtzinsen, Inzahlungnahme, Sondertilgung, Barzahlerrabatt vs. 0-%-Finanzierung und Tilgungsplan (CSV) für Ihren Autokredit."
-metaKeywords: "autokreditrechner, autofinanzierung rechner, autorate berechnen, kfz kredit rechner, tilgungsplan auto, barzahlerrabatt vs 0 prozent, wie viel auto kann ich mir leisten"
+metaTitle: "Autokreditrechner 2026: Rate, Zinsen & Tausch"
+metaDescription: "Kostenloser Autokreditrechner 2026: Monatsrate, Steuern, Inzahlungnahme, Maximalbudget, Bar-Rabatt vs. 0 %-Aktionszins, 36–84 Monate & Tilgungsplan CSV."
 faqs:
-  - question: "Wie stark senkt eine höhere Anzahlung die Autorate und die Zinskosten?"
-    answer: "Jeder zusätzlich angezahlte Euro reduziert unmittelbar den Nettodarlehensbetrag. Bei 5,49 % Zins über 48 Monate spart eine um 5.000 € höhere Anzahlung rund 116,26 € pro Monat und 580,46 € an reinen Zinskosten."
-  - question: "Was ist günstiger: 0-%-Händlerfinanzierung oder Barzahlerrabatt über die Hausbank?"
-    answer: "Nutzen Sie den Tab 'Barzahlerrabatt vs. 0-%-Finanzierung': Wer als Barzahler über eine Direktbank 8 % bis 12 % Preisnachlass heraushandelt, zahlt trotz höherem Bankzins häufig 1.000 € bis 2.500 € weniger Gesamtkosten als bei der 0-%-Finanzierung auf den Listenpreis."
-  - question: "Wie berechne ich den maximalen Fahrzeugpreis für meine Wunsch-Monatsrate?"
-    answer: "Wählen Sie den Tab 'Wie viel Auto kann ich mir leisten?' und geben Sie Ihre Wunschrate, Laufzeit, Anzahlung und den Zinssatz ein – der Rechner ermittelt sofort den maximal finanzierbaren Kaufpreis."
-  - question: "Lohnt sich eine monatliche Sondertilgung beim Autokredit?"
-    answer: "Ja. Schon 50 € bis 100 € zusätzliche monatliche Tilgung verkürzen die Laufzeit um mehrere Monate und sparen spürbar Zinsen. Im Tab 'Autokredit' sehen Sie direkt die eingesparten Monate und Euro."
-  - question: "Welche Gebühren gelten bei vorzeitiger Ablösung eines Autokredits im DACH-Raum?"
-    answer: "In Deutschland (§ 502 BGB) und Österreich (§ 16 VKrG) darf die Vorfälligkeitsentschädigung maximal 1,0 % der Restschuld betragen (bei unter 12 Monaten Restlaufzeit höchstens 0,5 %). In der Schweiz (Art. 17 KKG) ist die vorzeitige Ablösung gesetzlich kostenfrei."
-  - question: "Warum ist eine Laufzeit von 72 oder 84 Monaten bei Autos riskant?"
-    answer: "Neuwagen verlieren in den ersten drei Jahren häufig 35 % bis 45 % ihres Werts. Bei langer Laufzeit und kleiner Anzahlung übersteigt die offene Restschuld schnell den Zeitwert (Unterdeckung bei Unfall oder Verkauf)."
-  - question: "Was passiert, wenn mein Altfahrzeug bei Inzahlungnahme noch eine Restschuld hat?"
-    answer: "Übersteigt die Restschuld den Inzahlungnahmewert, wird die Differenz als negativer Saldo in das neue Darlehen eingerechnet. Unser Rechner warnt automatisch vor mitfinanzierter Altschuld und erhöhtem LTV-Risiko."
-  - question: "Was besagt die 20/4/10-Faustregel für den Autokauf?"
-    answer: "Mindestens 20 % Anzahlung, maximal 4 Jahre (48 Monate) Laufzeit und laufende Gesamtkosten (Rate, Versicherung, Steuer, Energie/Kraftstoff) von höchstens 10 % des Brutto-Monatseinkommens."
+  - question: "Wie berechnet sich die echte Gesamt-Autokreditrate inkl. Steuern und Inzahlungnahme?"
+    answer: "Ausgehend vom verhandelten Fahrzeugpreis wird—sofern zulässig (etwa in 42 US-Bundesstaaten)—der Inzahlungnahmewert vor der Steuer abgezogen, anschließend werden Steuer und Zulassungsgebühren addiert sowie Anzahlung und Netto-Tauschwert abgezogen. Bei USD 38.000 Preis, USD 5.000 Anzahlung, USD 8.000 Inzahlungnahme (USD 3.000 Restschuld), 7 Prozent Steuer und USD 850 Gebühren liegt der OTD-Preis bei USD 40.950 und das Darlehen bei USD 30.950 (USD 605,43/Monat bei 6,49 Prozent auf 60 Monate)."
+  - question: "Wie viel spart die steuerliche Anrechnung der Inzahlungnahme?"
+    answer: "In rund 42 US-Staaten (darunter Texas, Florida, New York und Illinois) senkt ein Altfahrzeug im Wert von USD 8.000 die Bemessungsgrundlage von USD 38.000 auf USD 30.000 und spart bei 7 Prozent Steuersatz exakt USD 560,00 gegenüber Staaten ohne Anrechnung wie Kalifornien."
+  - question: "Was passiert, wenn eine negative Restschuld in den neuen Autokredit übernommen wird?"
+    answer: "Übersteigt die offene Restschuld den Ankaufswert des Altwagens, wird die Unterdeckung direkt auf die neue Kreditsumme aufgeschlagen. Das erhöht Beleihungsauslauf (LTV), Monatsrate, Zinskosten und das Risiko jahrelanger Unterdeckung."
+  - question: "Lohnt sich ein Bar-Rabatt von USD 3.000 oder ein Aktionszins von 1,9 Prozent mehr?"
+    answer: "Vergleichen Sie die Gesamtkosten mit Ihrem Hausbankzins. Bei USD 38.000 Preis, USD 5.000 Anzahlung und 60 Monaten schlägt der 1,9-Prozent-Aktionszins (USD 638,34/Monat) den USD 3.000 Bar-Rabatt bei 6,49 Prozent Bankzins (USD 655,50/Monat) um exakt USD 1.029,73. Der exakte Break-Even-Bankzins liegt bei 5,39 Prozent."
+  - question: "Welches Auto kann ich mir mit einer Zielrate von USD 550 pro Monat leisten?"
+    answer: "Bei 6,49 Prozent Effektivzins auf 60 Monate mit USD 5.000 Anzahlung, USD 6.000 Inzahlungnahme, 7 Prozent Steuer und USD 850 Gebühren ermöglicht eine Rate von USD 550/Monat einen maximalen Fahrzeugpreis von USD 36.155,61 (maximales Darlehen USD 28.116,50)."
+  - question: "Wie viel Zinsen sparen monatliche Sondertilgungen oder 14-tägige Zahlungen?"
+    answer: "Bei USD 30.950 Darlehen zu 6,49 Prozent über 60 Monate (USD 5.375,64 Basiszinsen) verkürzt eine monatliche Sondertilgung von nur USD 100 die Laufzeit um 9 Monate und spart USD 899,11 Zinsen. 14-tägige Teilzahlungen (26 Raten/Jahr) sparen 5 Monate und USD 547,62."
+  - question: "Warum sind Autokredite über 72 oder 84 Monate deutlich teurer?"
+    answer: "Lange Laufzeiten drücken zwar die optische Monatsrate, verlangsamen aber die Tilgung bei meist höherem Effektivzins—dadurch verdoppeln sich häufig die Zinskosten und die Restschuld bleibt lange über dem Fahrzeugwert."
+  - question: "Worin unterscheidet sich dieser Autokreditrechner vom Neuwagen- und Gebrauchtwagen-Rechner?"
+    answer: "Dieser universelle Autokreditrechner deckt jeden Fahrzeugkauf ab (OTD-Steuern, Inzahlungnahme, Restschuld-Übertrag, Maximalbudget und Bar-Rabatt vs. 0-Prozent-Aktionszins), während der Neuwagen-Rechner UVP, OBBBA-Zinsabzug, GAP und Leasing vertieft."
 ---
 
-Beim Fahrzeugkauf entscheidet nicht allein der Kaufpreis, sondern die gesamte Finanzierungsstruktur über die echte Belastung. Unser **Autokreditrechner** bietet **3 spezialisierte Modi** — klassische **Kfz-Finanzierung mit Inzahlungnahme & Sondertilgung**, umgekehrte **Budget-Berechnung („Wie viel Auto kann ich mir leisten?“)** sowie den direkten Vergleich **Barzahlerrabatt vs. 0-%-Händlerfinanzierung** — inklusive Laufzeitvergleich (36–84 Monate) und **CSV-Tilgungsplan**.
+# Autokreditrechner 2026: Monatsrate, Steuern, Inzahlungnahme & Bar-Rabatt vs. 0 % Zins
 
-## Annuitätenformel für den klassischen Autokredit
+Wer beim Autokauf nur auf die monatliche Rate achtet, zahlt im Autohaus fast immer drauf. Eine belastbare **Autokredit-Kalkulation 2026** erfasst sämtliche **Gesamtkosten (Out-the-Door / OTD)**: Steuersatz inklusive **Anrechnung der Inzahlungnahme**, eventuelle **Altkredit-Restschuld**, Zulassungsgebühren, **Rückwärtsrechnung des Maximalbudgets** aus einer Wunschrate sowie den exakten Vergleich **Bar-Rabatt vs. Händler-Aktionszins (`0%`–`1,9%`)**.
 
-Ein klassischer Ratenkredit fürs Auto ist ein **Annuitätendarlehen** mit konstanter Monatsrate $R$:
+Vergleichen Sie diese universelle Kfz-Finanzierung mit unserem [Neuwagen-Kreditrechner](/de/rechner/neuwagen-kreditrechner), [Gebrauchtwagen-Kreditrechner](/de/rechner/gebrauchtwagen-kreditrechner), [Cashback oder niedriger Zins](/de/rechner/cashback-oder-niedriger-zinssatz-rechner) und [Leasingrechner](/de/rechner/leasingrechner), um das wirtschaftlich stärkste Angebot zu sichern.
 
-$$K = P + G_{\text{Geb}} - A - (W_{\text{Inz}} - S_{\text{Alt}})$$
+## Formel für Nettodarlehensbetrag (OTD) und Feste Monatsrate
 
-$$R = K \times \frac{i(1 + i)^n}{(1 + i)^n - 1}, \qquad i = \frac{\text{Sollzins p. a.}}{12 \times 100}$$
+Bei verhandeltem Kaufpreis `P_v`, Steuersatz `\tau`, Inzahlungnahme `T`, Altkredit-Restschuld `O_t`, Gebühren `F`, Anzahlung `D`, Monatszins `r = \text{Zins}/12` und Laufzeit `n` Monaten gelten für Darlehen `L` und Rate `M`:
 
-*   **$P$**: Verhandelter Fahrzeugpreis in Euro (`€`, inkl. MwSt.).
-*   **$A$ & $W_{\text{Inz}}$**: Baranzahlung und Inzahlungnahmewert abzüglich eventueller Altschuld $S_{\text{Alt}}$.
-*   **$n$**: Kreditlaufzeit in Monaten (typischerweise `36`, `48`, `60`, `72` oder `84`).
+$$M = \frac{L \cdot r(1 + r)^n}{(1 + r)^n - 1}, \qquad L = P_v + \tau \cdot \max(0, P_v - \mathbb{I}_{\text{St}} T) + F - D - (T - O_t)$$
 
-## Laufzeiten im direkten Kostenvergleich (25.600 € Nettodarlehen zu 5,49 %)
+Dabei gilt `\mathbb{I}_{\text{St}} = 1` in rund `42` US-Bundesstaaten mit steuerlicher Tauschanrechnung und `0` in Staaten ohne Anrechnung wie Kalifornien. Übersteigt `O_t` den Wert `T`, erhöht die Unterdeckung automatisch das Nettodarlehen `L`.
 
-| Laufzeit | Monatsrate | Gesamtrückzahlung | Gesamtzinsen | Mehrzinsen vs. 36 Mon. |
-| :--- | :--- | :--- | :--- | :--- |
-| **36 Monate** | 772,90 € | 27.824,39 € | 2.224,39 € | — |
-| **48 Monate** | 595,25 € | 28.571,96 € | 2.971,96 € | +747,57 € |
-| **60 Monate** | 488,87 € | 29.332,30 € | 3.732,30 € | +1.507,91 € |
-| **72 Monate** | 418,13 € | 30.105,37 € | 4.505,37 € | +2.280,98 € |
-| **84 Monate** | 367,75 € | 30.891,13 € | 5.291,13 € | +3.066,74 € |
+## Verifizierte 2026 Benchmarks: OTD-Rate, Sondertilgung, Budget & Rabatt-Duell
 
-## Weiterführende Rechner
+Sämtliche Kennzahlen sind direkt mit unserem Motor `autoLoanEngine.ts` verifiziert (`USD 38.000` Kaufpreis, `7,0%` Steuer mit Tauschanrechnung, `USD 850` Gebühren, `60` Monate zu `6,49%`):
 
-Planen Sie einen Gebrauchtwagenkauf mit unserem [Gebrauchtwagen-Kreditrechner](/de/rechner/gebrauchtwagen-kreditrechner), vergleichen Sie Kauf vs. Leasing im [Leasingrechner](/de/rechner/leasingrechner), oder erstellen Sie individuelle Sonderzahlungspläne im [Tilgungsrechner](/de/rechner/tilgungsrechner).
+| Verifiziertes 2026 Szenario | Deal-Parameter | Monatsrate | Darlehen / OTD-Preis | Zinskosten & Ersparnis |
+| :--- | :--- | :---: | :---: | :--- |
+| **Standard OTD-Autokredit** | `USD 38k`, `USD 5k` EK, `USD 8k` Tausch (`USD 3k` Schuld), `6,49%` / `60m` | **USD 605,43** | `USD 30.950` / `USD 40.950` | Steuer `USD 2.100`; Basiszinsen **USD 5.375,64** |
+| **Sondertilgung (`+USD 100/M.`)** | Gleiches Darlehen `USD 30.950` + `USD 100/Monat` extra | `USD 705,43` eff. | `USD 30.950` | Verkürzt um **9 Monate**, spart **USD 899,11** Zinsen |
+| **14-Tägige Zahlung (`26/Jahr`)** | Halbe Rate (`USD 302,72`) alle zwei Wochen | `USD 302,72` / 2W | `USD 30.950` | Verkürzt um **5 Monate**, spart **USD 547,62** Zinsen |
+| **Maximalbudget (`USD 550/M.`)** | Wunschrate `USD 550`, `USD 5k` EK, `USD 6k` Tausch, `6,49%` / `60m` | **USD 550,00** | Max. Kredit `USD 28.116,50` | Max. Fahrzeugpreis **USD 36.155,61** |
+| **Duell `USD 3k` Rabatt vs `1,9%`** | `USD 38k`, `USD 5k` EK, `60m` (`6,49%` Bank vs `1,9%` Aktion) | `USD 655,50` vs **USD 638,34** | Aktion spart **USD 1.029,73** | Break-Even-Bankzins = **5,39%** |
+
+Der **Break-Even-Bankzins (`5,39%`)** liefert die klare Entscheidungsregel: Bietet Ihre Hausbank einen Autokredit unter `5,39%`, nehmen Sie den `USD 3.000` Bar-Rabatt und finanzieren extern; liegt der Bankzins über `5,39%`, gewinnt die `1,9%`-Händlerfinanzierung.
+
+## Autokredit mit Tilgungsplan, Haushaltsbudget & Entschuldung Verknüpfen
+
+- **Kreditmathematik & Effektivzins:** Prüfen Sie jeden Tilgungsverlauf im [Kreditrechner](/de/rechner/kreditrechner), [Zahlungsrechner](/de/rechner/zahlungsrechner), [Tilgungsrechner](/de/rechner/tilgungsrechner), [Zinssatzrechner](/de/rechner/zinssatzrechner) und [Effektivzins-Rechner](/de/rechner/effektivzins-rechner).
+- **Weitere Fahrzeuge & Konsumkredite:** Vergleichen Sie Konditionen im [Motorrad-Kreditrechner](/de/rechner/motorrad-kreditrechner), [Wohnmobil-Kreditrechner](/de/rechner/wohnmobil-kreditrechner), [Bootskredit-Rechner](/de/rechner/bootskredit-rechner) und [Privatkredit-Rechner](/de/rechner/privatkredit-rechner).
+- **Steuern, Wertverlust & 20/4/10-Budget:** Kontrollieren Sie Tragfähigkeit und Nebenkosten mit [Umsatzsteuerrechner](/de/rechner/umsatzsteuerrechner), [Abschreibungsrechner](/de/rechner/abschreibungsrechner), [Budgetrechner](/de/rechner/budgetrechner), [Brutto-Netto-Rechner](/de/rechner/brutto-netto-rechner) und [Schulden-Einkommens-Verhältnis](/de/rechner/schulden-einkommens-verhaeltnis-rechner).
+- **Tilgungsstrategie & Kaufkraft:** Wägen Sie Sondertilgung gegen Sparen und teure Karten ab mit [Schulden-Tilgungs-Rechner](/de/rechner/schulden-tilgungs-rechner), [Kreditkarten Abbezahlen](/de/rechner/kreditkarten-abbezahlen), [Spar-Rechner](/de/rechner/spar-rechner) und [Inflationsrechner](/de/rechner/inflationsrechner).
+
+## Häufig Gestellte Fragen
+
+### Wie berechnet sich die echte Gesamt-Autokreditrate inkl. Steuern und Inzahlungnahme?
+
+Ausgehend vom verhandelten Fahrzeugpreis wird—sofern zulässig (etwa in `42` US-Bundesstaaten)—der Inzahlungnahmewert vor der Steuer abgezogen, anschließend werden Steuer und Zulassungsgebühren addiert sowie Anzahlung und Netto-Tauschwert abgezogen. Bei `USD 38.000` Preis, `USD 5.000` Anzahlung, `USD 8.000` Inzahlungnahme (`USD 3.000` Restschuld), `7%` Steuer und `USD 850` Gebühren liegt der OTD-Preis bei `USD 40.950` und das Darlehen bei `USD 30.950` (`USD 605,43/Monat` bei `6,49%` auf `60` Monate).
+
+### Wie viel spart die steuerliche Anrechnung der Inzahlungnahme?
+
+In rund `42` US-Staaten (darunter Texas, Florida, New York und Illinois) senkt ein Altfahrzeug im Wert von `USD 8.000` die Bemessungsgrundlage von `USD 38.000` auf `USD 30.000` und spart bei `7%` Steuersatz exakt `USD 560,00` gegenüber Staaten ohne Anrechnung wie Kalifornien.
+
+### Was passiert, wenn eine negative Restschuld in den neuen Autokredit übernommen wird?
+
+Übersteigt die offene Restschuld den Ankaufswert des Altwagens, wird die Unterdeckung direkt auf die neue Kreditsumme aufgeschlagen. Das erhöht Beleihungsauslauf (LTV), Monatsrate, Zinskosten und das Risiko jahrelanger Unterdeckung.
+
+### Lohnt sich ein Bar-Rabatt von USD 3.000 oder ein Aktionszins von 1,9 Prozent mehr?
+
+Vergleichen Sie die Gesamtkosten mit Ihrem Hausbankzins. Bei `USD 38.000` Preis, `USD 5.000` Anzahlung und `60` Monaten schlägt der `1,9%`-Aktionszins (`USD 638,34/Monat`) den `USD 3.000` Bar-Rabatt bei `6,49%` Bankzins (`USD 655,50/Monat`) um exakt `USD 1.029,73`. Der exakte Break-Even-Bankzins liegt bei `5,39%`.
+
+### Welches Auto kann ich mir mit einer Zielrate von USD 550 pro Monat leisten?
+
+Bei `6,49%` Effektivzins auf `60` Monate mit `USD 5.000` Anzahlung, `USD 6.000` Inzahlungnahme, `7%` Steuer und `USD 850` Gebühren ermöglicht eine Rate von `USD 550/Monat` einen maximalen Fahrzeugpreis von `USD 36.155,61` (maximales Darlehen `USD 28.116,50`).
+
+### Wie viel Zinsen sparen monatliche Sondertilgungen oder 14-tägige Zahlungen?
+
+Bei `USD 30.950` Darlehen zu `6,49%` über `60` Monate (`USD 5.375,64` Basiszinsen) verkürzt eine monatliche Sondertilgung von nur `USD 100` die Laufzeit um `9` Monate und spart `USD 899,11` Zinsen. 14-tägige Teilzahlungen (`26` Raten/Jahr) sparen `5` Monate und `USD 547,62`.
+
+### Warum sind Autokredite über 72 oder 84 Monate deutlich teurer?
+
+Lange Laufzeiten drücken zwar die optische Monatsrate, verlangsamen aber die Tilgung bei meist höherem Effektivzins—dadurch verdoppeln sich häufig die Zinskosten und die Restschuld bleibt lange über dem Fahrzeugwert.
+
+### Worin unterscheidet sich dieser Autokreditrechner vom Neuwagen- und Gebrauchtwagen-Rechner?
+
+Dieser universelle Autokreditrechner deckt jeden Fahrzeugkauf ab (OTD-Steuern, Inzahlungnahme, Restschuld-Übertrag, Maximalbudget und Bar-Rabatt vs. `0%`-Aktionszins), während der Neuwagen-Rechner UVP, OBBBA-Zinsabzug, GAP und Leasing vertieft.

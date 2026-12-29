@@ -1,75 +1,90 @@
 ---
-title: "Auto Loan Calculator"
-metaTitle: "Auto Loan Calculator — Car Payment, Tax & Trade-In"
-metaDescription: "Free 2026 Auto Loan Calculator with sales tax, trade-in credit, negative equity, 36–84 mo comparison, affordability & cash rebate vs 0% APR + amortization."
-metaKeywords: "auto loan calculator, car payment calculator, car loan calculator, calculate car payment with tax and trade in, auto loan amortization, how much car can i afford, cash rebate vs 0 apr"
-features:
-  - "True Out-the-Door (OTD) car payment engine with Sales Tax, State Trade-In Tax Credit, Negative Equity rollover, and Title/Dealer Fees"
-  - "3 Built-In Modes: Standard Car Loan & Tax, Reverse Affordability ('How Much Car Can I Afford?'), and Cash Rebate vs 0% Promo APR Duel"
-  - "2026 Credit-Score APR presets (Super Prime 781+ through Subprime) for both New and Used vehicles, plus 0% APR support"
-  - "Monthly vs Biweekly payment toggle and Extra Monthly Payment simulator calculating exact months and interest saved"
-  - "Side-by-side 36, 48, 60, 72, and 84-month comparison table exposing the dealer monthly-payment trap"
-  - "20/4/10 Financial Health Rule check, LTV Underwater Risk meter, interactive Donut & Balance Area charts, and CSV amortization export"
+metaTitle: "Auto Loan Calculator 2026: OTD, Tax & Trade-In"
+metaDescription: "Free 2026 auto loan calculator with sales tax, trade-in credit, negative equity, reverse affordability, rebate vs. 0% APR, 36–84 mo terms & CSV export."
 faqs:
-  - question: "How do I calculate my real monthly car payment with sales tax and trade-in?"
-    answer: "Start with the negotiated vehicle price, subtract your trade-in value before applying state sales tax (in the 42+ US states with a trade-in tax credit), add title/registration/doc fees, then subtract your cash down payment and net trade-in equity (adding back any remaining trade-in payoff balance). Apply the fixed-rate amortization formula M = P × [r(1 + r)^n] / [(1 + r)^n − 1] to that financed principal."
-  - question: "Does a longer 72 or 84-month auto loan save money?"
-    answer: "No. Stretching an auto loan from 48 to 72 or 84 months lowers the monthly payment, but increases total interest by 50% to 100%+ and dramatically raises your risk of being underwater (owing more than the car's resale value) during the first 3–4 years."
-  - question: "What is a good auto loan APR in 2026 by credit score?"
-    answer: "In 2026, Super Prime borrowers (781–850) typically see ~5.0%–5.5% APR on new cars (~6.5%–7.2% used), Prime borrowers (661–780) average ~6.4%–7.0% new (~8.8%–9.5% used), Near Prime (601–660) averages ~9.5%–10.5% new, and Subprime scores (501–600) often exceed 13%–18%. Getting pre-approved at a local credit union before visiting the dealer almost always beats dealership markup."
-  - question: "Which is better at the dealership: a manufacturer cash rebate or 0% APR financing?"
-    answer: "Use our 'Cash Rebate vs 0% APR' tab to compare exact total cost. On shorter loans (36–48 months) or when you can secure a moderate bank/credit-union APR (~5%–6%), taking a $2,500–$4,000 cash rebate often saves more money than 0% APR at full MSRP. On longer 60–72 month loans with large balances, 0% APR typically wins."
-  - question: "How does rolling negative equity from a trade-in affect my car loan?"
-    answer: "If you owe more on your trade-in than the dealer offers (e.g., $15,000 owed vs $12,000 value), the $3,000 negative equity gets added directly onto your new loan principal. You immediately pay interest on that rolled-over debt and start above 100% Loan-to-Value (LTV), making GAP insurance strongly advisable."
-  - question: "Does paying an auto loan biweekly really save interest?"
-    answer: "Yes. Paying half your monthly payment every two weeks equals 26 half-payments (13 full monthly payments) per year instead of 12. That extra annual payment goes straight to principal, typically cutting 4–6 months off a 60-month loan and saving hundreds in interest—provided your lender applies biweekly payments immediately rather than holding them."
-  - question: "What is the 20/4/10 rule for buying a car?"
-    answer: "The 20/4/10 rule recommends putting at least 20% down (cash plus net trade-in equity), financing for no more than 4 years (48 months), and keeping total monthly transportation expenses (loan payment, insurance, fuel/charging) at or below 10% of your gross monthly income."
-  - question: "Should I roll sales tax and dealer fees into my auto loan or pay them upfront?"
-    answer: "Paying sales tax, title, and registration upfront avoids paying 5%–10% APR interest on taxes over 5–6 years and keeps your Loan-to-Value (LTV) ratio lower. Toggle 'Roll sales tax & fees into loan' off in our calculator to compare exact cash due at signing versus lifetime interest savings."
+  - question: "How is an Out-the-Door (OTD) auto loan payment calculated with sales tax and trade-in?"
+    answer: "Start with the negotiated vehicle price, apply state trade-in sales tax credit where eligible (about 42 US states subtract trade-in value before taxing), add sales tax plus title and registration fees, and subtract cash down plus net trade-in equity (trade-in value minus any remaining loan balance). On a USD 38,000 car with USD 5,000 down, USD 8,000 trade-in (USD 3,000 owed), 7 percent tax, and USD 850 fees, the OTD price is USD 40,950 and the financed loan is USD 30,950 (USD 605.43/mo at 6.49 percent for 60 months)."
+  - question: "How much does a state trade-in sales tax credit actually save?"
+    answer: "In roughly 42 US states (including Texas, Florida, New York, and Illinois), trading in an USD 8,000 vehicle toward a USD 38,000 purchase cuts the taxable price to USD 30,000, saving USD 560.00 in 7 percent sales tax compared to non-credit states like California."
+  - question: "What happens when you roll negative equity from an old car loan into a new auto loan?"
+    answer: "If you owe more on your trade-in than its appraisal value, the negative equity rolls directly onto the new loan principal, raising loan-to-value (LTV), monthly payments, and total interest while increasing underwater risk."
+  - question: "Should I choose a USD 3,000 manufacturer cash rebate or a 1.9 percent promotional APR?"
+    answer: "Compare total out-of-pocket cost at your credit-union rate. On a USD 38,000 vehicle with USD 5,000 down over 60 months, a 1.9 percent promo APR (USD 638.34/mo) beats a USD 3,000 cash rebate financed at 6.49 percent (USD 655.50/mo) by USD 1,029.73. The exact break-even standard APR is 5.39 percent: take the rebate only if your outside lender offers below 5.39 percent."
+  - question: "How much car can I afford with a USD 550 monthly payment budget?"
+    answer: "Using our reverse affordability solver at 6.49 percent APR for 60 months with USD 5,000 cash down, USD 6,000 trade-in equity, 7 percent sales tax (with trade-in credit), and USD 850 fees, a USD 550/mo budget supports a maximum vehicle price of USD 36,155.61 and a USD 28,116.50 financed loan."
+  - question: "How much interest do extra monthly or biweekly auto payments save?"
+    answer: "On a USD 30,950 loan at 6.49 percent for 60 months (USD 5,375.64 baseline interest), adding just USD 100/mo extra principal cuts 9 months off the term and saves USD 899.11 in interest. Switching to accelerated biweekly payments (26 half-payments per year) trims 5 months and saves USD 547.62."
+  - question: "Why do 72-month and 84-month car loans cost dramatically more in interest?"
+    answer: "Stretching repayment from 48 to 72 or 84 months lowers the monthly bill but slows principal paydown while typically carrying higher APRs—causing interest expense to double and leaving drivers underwater for years."
+  - question: "How is this Auto Loan Calculator different from New Car or Used Car Loan Calculators?"
+    answer: "This universal Auto Loan Calculator handles any vehicle purchase with state trade-in tax credits, negative-equity rollovers, reverse monthly-payment affordability, and cash rebate vs. 0 percent APR duels, whereas our New Car tool isolates MSRP/OBBBA tax deductions/GAP/leasing and our Used Car tool models older-vehicle APR spreads."
 ---
 
-## Out-the-Door Auto Loan & Car Payment Calculator (2026)
+# Auto Loan Calculator 2026: Out-the-Door Car Payment, Trade-In Tax Credit & Rebate vs. 0% APR
 
-Most simple car payment widgets only multiply a sticker price by an interest rate—ignoring the **sales tax, trade-in tax credit, negative equity payoff, and title/doc fees** that add **$2,500 to $5,500+** to the real contract you sign at the dealership.
+Negotiating a car purely on monthly payment is the fastest way to overpay at a dealership. A rigorous **2026 auto loan calculation** must model the complete **Out-the-Door (OTD) structure**: state sales tax rules (including whether your state grants a **trade-in sales tax credit**), **negative equity rollovers**, title and registration fees, **reverse affordability** from a target monthly payment, and the exact break-even math behind **cash rebate vs. promotional `0%`–`1.9%` APR** dealer offers.
 
-Our **Auto Loan Calculator** models the complete **Out-the-Door (OTD)** financing contract in real time across three modes:
-1. **Car Loan & Tax:** Exact monthly or biweekly payment, state trade-in tax credit, upfront cash due at signing, extra monthly payoff savings, 36–84 month term comparison, and downloadable CSV amortization schedule.
-2. **How Much Car Can I Afford? (Reverse Solver):** Enter your comfortable target monthly payment to back-solve the exact maximum vehicle sticker price after tax, fees, down payment, and trade-in.
-3. **Cash Rebate vs 0% APR Duel:** Compares taking a manufacturer cash rebate with your own bank/credit-union loan against taking the dealer's promotional 0%–1.9% APR—plus the exact break-even APR.
+Compare universal vehicle financing here alongside our specialized [New Car Loan Calculator](/en/calculators/new-car-loan-calculator), [Used Car Loan Calculator](/en/calculators/used-car-loan-calculator), [Cash Back vs. Low Interest Calculator](/en/calculators/cash-back-vs-low-interest-calculator), and [Lease Calculator](/en/calculators/lease-calculator) to verify every angle before signing a retail installment contract.
 
----
+## Out-the-Door Loan Principal & Fixed-Rate Auto Amortization Formula
 
-## Real Out-the-Door Auto Loan Formula
+For a negotiated vehicle price `P_v`, sales tax rate `\tau`, trade-in value `T`, trade-in payoff owed `O_t`, fees `F`, cash down payment `D`, monthly interest rate `r = \text{APR}/12`, and term `n` months, the financed principal `L` and monthly payment `M` are:
 
-Dealership finance desks compute your financed principal ($P$) first, then apply fixed-rate monthly amortization:
+$$M = \frac{L \cdot r(1 + r)^n}{(1 + r)^n - 1}, \qquad L = P_v + \tau \cdot \max(0, P_v - \mathbb{I}_{\text{tax}} T) + F - D - (T - O_t)$$
 
-$$P = V_{\text{price}} + T_{\text{tax}} + F_{\text{fees}} - D_{\text{down}} - (V_{\text{trade}} - O_{\text{owed}})$$
+Here `\mathbb{I}_{\text{tax}} = 1` in roughly `42` US states (Texas, Florida, New York, Illinois, Ohio) where trade-in value reduces taxable price, and `0` in non-credit states such as California, Hawaii, and Virginia. When `O_t > T`, net trade-in equity turns negative and automatically rolls onto `L`.
 
-$$M = P \times \frac{r(1 + r)^n}{(1 + r)^n - 1}, \qquad r = \frac{\text{APR}}{12 \times 100}$$
+## Verified 2026 Auto Financing Benchmarks (OTD, Affordability & Rebate Duel)
 
-* **State Trade-In Tax Credit:** In 42+ US states (including Texas, Florida, New York, Illinois, Pennsylvania, and Ohio), sales tax is charged only on $(V_{\text{price}} - V_{\text{trade}})$. In states without a trade-in credit (such as California, Hawaii, and Virginia), uncheck *"Trade-in reduces taxable price"* to tax the full vehicle price.
-* **Negative Equity ($O_{\text{owed}} > V_{\text{trade}}$):** Any unpaid balance remaining on your trade-in adds directly to $P$ and raises your Loan-to-Value (LTV) ratio.
+Every number below is verified directly against our `autoLoanEngine.ts` engine (`USD 38,000` baseline vehicle, `7.0%` sales tax with trade-in credit, `USD 850` fees, `60` months at `6.49%` APR):
 
----
+| Verified 2026 Scenario | Key Deal Inputs | Monthly Payment | Loan Principal / OTD | Interest & Savings Outcome |
+| :--- | :--- | :---: | :---: | :--- |
+| **Standard OTD Auto Loan** | `USD 38k` price, `USD 5k` down, `USD 8k` trade (`USD 3k` owed), `6.49%` / `60m` | **USD 605.43** | `USD 30,950` / `USD 40,950` | Sales tax `USD 2,100`; base interest **USD 5,375.64** |
+| **Extra Payoff (`+USD 100/mo`)** | Same `USD 30,950` loan + `USD 100/mo` extra principal | `USD 705.43` eff. | `USD 30,950` | Cuts **9 months** and saves **USD 899.11** in interest |
+| **Accelerated Biweekly (`26/yr`)** | Half-monthly payment (`USD 302.72`) every 2 weeks | `USD 302.72` / 2w | `USD 30,950` | Cuts **5 months** and saves **USD 547.62** in interest |
+| **Reverse Affordability (`USD 550`)** | Target `USD 550/mo`, `USD 5k` down, `USD 6k` trade, `6.49%` / `60m` | **USD 550.00** | Max loan `USD 28,116.50` | Supports max vehicle price **USD 36,155.61** |
+| **Duel: `USD 3k` Rebate vs `1.9%` APR** | `USD 38k`, `USD 5k` down, `60m` (`6.49%` std vs `1.9%` promo) | `USD 655.50` vs **USD 638.34** | Promo wins by **USD 1,029.73** | Break-even standard APR = **5.39%** |
 
-## 2026 Auto Loan Reference Table (6.25% APR, After Down Payment & Trade-In)
+Notice how decisively the **Break-Even Standard APR (`5.39%`)** resolves dealer finance-office pressure: if your bank or credit union pre-approval beats `5.39%`, taking the `USD 3,000` factory cash rebate yields the lowest total cost; above `5.39%`, the `1.9%` promotional financing wins cleanly.
 
-Compare how **amount financed** and **loan term** change both your monthly payment and total interest paid at **6.25% APR**:
+## Link Your Auto Financing Across Loans, Taxes & Household Cash Flow
 
-| Amount Financed | 36 Months (Mo / Interest) | 48 Months (Mo / Interest) | 60 Months (Mo / Interest) | 72 Months (Mo / Interest) |
-| :--- | :--- | :--- | :--- | :--- |
-| **$20,000** | $610.70 / $1,985 | $472.00 / $2,656 | $388.99 / $3,339 | $333.82 / $4,035 |
-| **$30,000** | $916.05 / $2,978 | $708.00 / $3,984 | $583.48 / $5,009 | $500.73 / $6,053 |
-| **$40,000** | $1,221.40 / $3,970 | $944.00 / $5,312 | $777.97 / $6,678 | $667.64 / $8,070 |
-| **$50,000** | $1,526.75 / $4,963 | $1,180.00 / $6,640 | $972.46 / $8,348 | $834.55 / $10,088 |
+- **Core Loan & Rate Mechanics:** Cross-check payment schedules and true borrowing costs in our [Loan Calculator](/en/calculators/loan-calculator), [Payment Calculator](/en/calculators/payment-calculator), [Amortization Calculator](/en/calculators/amortization-calculator), [Interest Rate Calculator](/en/calculators/interest-rate-calculator), and [APR Calculator](/en/calculators/apr-calculator).
+- **Other Vehicles & Alternative Credit:** Compare financing terms across vehicle classes and unsecured loans with the [Motorcycle Loan Calculator](/en/calculators/motorcycle-loan-calculator), [RV Loan Calculator](/en/calculators/rv-loan-calculator), [Boat Loan Calculator](/en/calculators/boat-loan-calculator), and [Personal Loan Calculator](/en/calculators/personal-loan-calculator).
+- **Taxes, Depreciation & Household Affordability:** Enforce the `20/4/10` rule and verify monthly budget room using our [Sales Tax Calculator](/en/calculators/sales-tax-calculator), [Depreciation Calculator](/en/calculators/depreciation-calculator), [Budget Calculator](/en/calculators/budget-calculator), [Take-Home Pay Calculator](/en/calculators/take-home-pay-calculator), and [Debt-to-Income Ratio Calculator](/en/calculators/debt-to-income-ratio-calculator).
+- **Debt Elimination & Savings Trade-Offs:** Weigh faster auto payoff against saving and high-APR debt using the [Debt Payoff Calculator](/en/calculators/debt-payoff-calculator), [Credit Cards Payoff Calculator](/en/calculators/credit-cards-payoff), [Savings Calculator](/en/calculators/savings-calculator), and [Inflation Calculator](/en/calculators/inflation-calculator).
 
----
+## Frequently Asked Questions
 
-## How to Beat the Dealership "Monthly Payment Trap"
+### How is an Out-the-Door (OTD) auto loan payment calculated with sales tax and trade-in?
 
-When a salesperson opens with *"What monthly payment are you hoping for?"*, negotiate the **Out-the-Door Cash Price** first instead:
+Start with the negotiated vehicle price, apply state trade-in sales tax credit where eligible (about `42` US states subtract trade-in value before taxing), add sales tax plus title and registration fees, and subtract cash down plus net trade-in equity (trade-in value minus any remaining loan balance). On a `USD 38,000` car with `USD 5,000` down, `USD 8,000` trade-in (`USD 3,000` owed), `7%` tax, and `USD 850` fees, the OTD price is `USD 40,950` and the financed loan is `USD 30,950` (`USD 605.43/mo` at `6.49%` for `60` months).
 
-1. **Get Pre-Approved Before Visiting:** Lock a written auto-loan pre-approval from a local credit union or online bank. Let the dealership finance office try to beat that APR.
-2. **Watch the Term Stretch:** Dropping a payment from **$708/mo (48 mo)** to **$501/mo (72 mo)** on a $30,000 loan looks like $207/mo in relief—but silently adds **$2,069 in extra interest** and keeps you underwater for years.
-3. **Compare Buying vs. Leasing & Specialized Vehicles:** Shopping pre-owned or alternative vehicles? Check our [Used Car Loan Calculator](/en/calculators/used-car-loan-calculator), [New Car Loan Calculator](/en/calculators/new-car-loan-calculator), [Auto Lease Calculator](/en/calculators/lease-calculator), or full [Amortization Calculator](/en/calculators/amortization-calculator).
+### How much does a state trade-in sales tax credit actually save?
+
+In roughly `42` US states (including Texas, Florida, New York, and Illinois), trading in an `USD 8,000` vehicle toward a `USD 38,000` purchase cuts the taxable price to `USD 30,000`, saving `USD 560.00` in `7%` sales tax compared to non-credit states like California.
+
+### What happens when you roll negative equity from an old car loan into a new auto loan?
+
+If you owe more on your trade-in than its appraisal value, the negative equity rolls directly onto the new loan principal, raising loan-to-value (LTV), monthly payments, and total interest while increasing underwater risk.
+
+### Should I choose a USD 3,000 manufacturer cash rebate or a 1.9 percent promotional APR?
+
+Compare total out-of-pocket cost at your credit-union rate. On a `USD 38,000` vehicle with `USD 5,000` down over `60` months, a `1.9%` promo APR (`USD 638.34/mo`) beats a `USD 3,000` cash rebate financed at `6.49%` (`USD 655.50/mo`) by `USD 1,029.73`. The exact break-even standard APR is `5.39%`: take the rebate only if your outside lender offers below `5.39%`.
+
+### How much car can I afford with a USD 550 monthly payment budget?
+
+Using our reverse affordability solver at `6.49%` APR for `60` months with `USD 5,000` cash down, `USD 6,000` trade-in equity, `7%` sales tax (with trade-in credit), and `USD 850` fees, a `USD 550/mo` budget supports a maximum vehicle price of `USD 36,155.61` and a `USD 28,116.50` financed loan.
+
+### How much interest do extra monthly or biweekly auto payments save?
+
+On a `USD 30,950` loan at `6.49%` for `60` months (`USD 5,375.64` baseline interest), adding just `USD 100/mo` extra principal cuts `9` months off the term and saves `USD 899.11` in interest. Switching to accelerated biweekly payments (`26` half-payments per year) trims `5` months and saves `USD 547.62`.
+
+### Why do 72-month and 84-month car loans cost dramatically more in interest?
+
+Stretching repayment from `48` to `72` or `84` months lowers the monthly bill but slows principal paydown while typically carrying higher APRs—causing interest expense to double and leaving drivers underwater for years.
+
+### How is this Auto Loan Calculator different from New Car or Used Car Loan Calculators?
+
+This universal Auto Loan Calculator handles any vehicle purchase with state trade-in tax credits, negative-equity rollovers, reverse monthly-payment affordability, and cash rebate vs. `0%` APR duels, whereas our New Car tool isolates MSRP/OBBBA tax deductions/GAP/leasing and our Used Car tool models older-vehicle APR spreads.

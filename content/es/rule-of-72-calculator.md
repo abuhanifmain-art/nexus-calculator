@@ -1,64 +1,91 @@
 ---
-title: "Calculadora de la Regla del 72: Tiempo de Duplicación de Capital"
-description: "Calcule en cuántos años se duplicará su inversión con la Regla del 72, compárela con el cálculo logarítmico exacto y mida el impacto real de la inflación."
+metaTitle: "Calculadora Regla del 72 2026: Tiempo Exacto"
+metaDescription: "Compara la Regla del 72 con el logaritmo exacto ln(2)/ln(1+r), Regla del 69,3, 114/144 para triplicar, inflación (Regla del 70) y tasa requerida inversa."
 faqs:
-  - question: "¿Por qué se utiliza el número 72 en lugar de 69,3 o 70 para estimar la duplicación?"
-    answer: "Aunque el logaritmo natural de 2 equivale aproximadamente a 0,693 —lo que haría de 69,3 el numerador exacto bajo capitalización continua—, en la práctica financiera cotidiana la capitalización suele ser anual. Con tasas anuales habituales entre el 5 % y el 10 %, el número 72 ofrece un ajuste notablemente más cercano al cálculo exacto y posee además muchos divisores enteros (2, 3, 4, 6, 8, 9 y 12), lo que agiliza enormemente el cálculo mental."
-  - question: "¿La Regla del 72 sirve también para medir cuánto tarda la inflación en reducir mi poder adquisitivo a la mitad?"
-    answer: "Sí. Si divide 72 entre la tasa anual de inflación esperada, obtendrá el número aproximado de años necesarios para que el poder de compra de un importe fijo se reduzca exactamente a la mitad. Por ejemplo, con una inflación sostenida del 3 % anual en la zona euro o en economías latinoamericanas estabilizadas, unos 20.000 € o dólares actuales perderán la mitad de su capacidad adquisitiva real en aproximadamente 24 años."
-  - question: "¿En qué rango de tasas de interés resulta más precisa la Regla del 72?"
-    answer: "Su máxima precisión se observa entre el 6 % y el 10 % de rentabilidad anual compuesta, donde el margen de error respecto a la fórmula logarítmica exacta es inferior al 1 % (apenas unos días o semanas de diferencia). Por debajo del 4 % conviene recurrir a la Regla del 70, y por encima del 15 % resulta recomendable aplicar directamente la ecuación logarítmica o añadir un punto al numerador por cada tres puntos por encima del 8 %."
-  - question: "¿Cómo se aplica la Regla del 72 cuando los intereses se capitalizan de forma continua o mensual?"
-    answer: "Cuando un producto financiero capitaliza de forma continua —un modelo teórico habitual en derivados y valoración financiera— debe emplear la Regla del 69,3. Si la capitalización es mensual, como ocurre en hipotecas o tarjetas de crédito rotativas, la tasa nominal anual subestima el coste real; en ese caso, convierta primero el tipo nominal en tasa anual equivalente (TAE) antes de dividir 72 entre el porcentaje resultante."
-  - question: "¿Qué ocurre si realizo aportaciones periódicas mensuales en lugar de invertir un capital único?"
-    answer: "La Regla del 72 asume un capital inicial único sin aportaciones ni retiradas adicionales durante todo el horizonte temporal. Si usted realiza aportaciones periódicas —por ejemplo, 300 € al mes en un fondo indexado—, su patrimonio total se duplicará mucho antes de lo que predice la fórmula, ya que el ahorro acumulado se suma al rendimiento compuesto del capital previo."
+  - question: "¿Qué tan precisa es la Regla del 72 frente al cálculo logarítmico exacto?"
+    answer: "La Regla del 72 alcanza su máxima precisión al 8,0 por ciento anual, estimando 9,00 años frente al tiempo logarítmico exacto de 9,01 años (un error de apenas -0,07 por ciento). En tasas extremas la desviación crece: al 4,5 por ciento sobreestima +0,25 años (16,00 vs 15,75 años) y al 24,0 por ciento subestima -0,22 años (3,00 vs 3,22 años, error del -6,90 por ciento)."
+  - question: "¿Cuándo conviene usar la Regla del 69,3 o la Regla del 70 en lugar de la del 72?"
+    answer: "Use la Regla del 69,3 (69,3 / r + 0,35) en capitalización continua o diaria, gobernada por ln(2) = 0,6931. Use la Regla del 70 (70 / inflación) en tasas bajas del 1 al 5 por ciento: con 3,0 por ciento de inflación el poder adquisitivo se reduce a la mitad en 23,33 años según la Regla del 70 frente a 23,45 años exactos."
+  - question: "¿Cómo calculan la Regla del 114 y la Regla del 144 el tiempo para triplicar o cuadruplicar?"
+    answer: "Divida 114 entre su tasa anual para estimar cuánto tarda en triplicarse su capital (3x) y 144 para cuadruplicarlo (4x). Al 10,0 por ciento anual, la Regla del 114 arroja 11,40 años frente a 11,53 años exactos; al 8,0 por ciento estima 14,25 años frente a 14,27 años exactos."
+  - question: "¿Cómo afectan la inflación y los impuestos al tiempo real de duplicación?"
+    answer: "Duplicar dinero nominal no equivale a duplicar poder adquisitivo. Al 8,0 por ciento anual con 15 por ciento de carga fiscal quedan 6,80 por ciento netos; al descontar 3,0 por ciento de inflación mediante la ecuación de Fisher, el crecimiento real neto baja al 3,69 por ciento y la duplicación real se alarga de 9,01 a 19,13 años."
+  - question: "¿Cómo calcular a la inversa la rentabilidad necesaria para duplicar capital en 10 años?"
+    answer: "Divida 72 entre el plazo objetivo (72 / 10 = 7,20 por ciento) o aplique la raíz geométrica exacta (2^(1/10) - 1) = 7,18 por ciento. Este cálculo inverso revela de inmediato si su meta financiera es realista o exige aumentar aportaciones."
+  - question: "¿Cómo se aplica la Regla del 72 a deudas de tarjetas de crédito con alto interés?"
+    answer: "El interés compuesto actúa igual en contra del deudor. Un saldo impagado al 24,0 por ciento TAE duplica la deuda en apenas 3,22 años exactos (3,00 años por la Regla del 72), demostrando por qué liquidar deuda cara supera casi cualquier inversión sin riesgo."
+  - question: "¿Qué logra una escalera de múltiples duplicaciones en un horizonte de 30 años?"
+    answer: "Invertir USD 20.000 al 8,0 por ciento anual produce aproximadamente 3,33 duplicaciones en 30 años, alcanzando USD 201.253,14 nominales. Incluso descontando un 2,5 por ciento de inflación anual, el poder adquisitivo real llega a USD 95.945,96."
+  - question: "¿La capitalización mensual o diaria reduce el tiempo necesario para duplicar?"
+    answer: "Sí, ligeramente. Al reinvertirse los intereses cada mes, una tasa nominal del 8,0 por ciento genera una tasa efectiva anual del 8,30 por ciento, reduciendo la duplicación de 9,01 años a 8,69 años."
 ---
 
-La Regla del 72 es una herramienta de cálculo mental que permite estimar cuántos años tardará un capital en duplicarse bajo una tasa de rendimiento compuesto anual constante. Basta con dividir 72 entre la tasa anual expresada en porcentaje para obtener una aproximación inmediata sin hojas de cálculo ni calculadoras científicas.
+# Calculadora de la Regla del 72 (2026): Duplicación Exacta, Reglas 69,3 / 70 / 114 e Inflación
 
-Además de proyectar ahorros e inversiones a largo plazo, este principio funciona en sentido inverso para medir la erosión de la inflación sobre el dinero inmovilizado o el crecimiento de una deuda con intereses elevados. Comprender sus fundamentos y límites evita errores habituales al comparar productos financieros en euros u otras divisas.
+La **Regla del 72** es el atajo mental más célebre de las finanzas personales para estimar cuántos años tarda una inversión, cuenta de ahorros o deuda en duplicarse (`72 / r`). Sin embargo, en la **planificación patrimonial de 2026**, limitarse a dividir `72` entre la tasa nominal oculta factores decisivos: el error en tasas bajas o tarjetas al `24%`, la frecuencia de capitalización, la **Regla del 70 para pérdida de poder adquisitivo**, la **Regla del 114 para triplicar** y el peso combinado de **impuestos e inflación** sobre la duplicación real neta.
 
-## Fórmula matemática, variables y comparación metodológica
+Complemente esta evaluación rápida con nuestra [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto), [Calculadora de CAGR](/es/calculadoras/calculadora-de-cagr), [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones) y [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion) para proyectar escenarios completos de largo plazo.
 
-La expresión abreviada de la Regla del 72 es:
+## Fórmula Logarítmica Exacta frente a las Reglas Heurísticas (72, 70, 69,3, 114, 144)
 
-`Años de duplicación ≈ 72 ÷ r (%)`
+Mientras la Regla del 72 aproxima `t ≈ 72 / (100r)`, el plazo exacto `t` para multiplicar un capital por cualquier factor `k` (`k = 2` duplicar, `k = 3` triplicar, `k = 4` cuadruplicar) a una tasa anual efectiva `r_{\text{eff}}` y la tasa requerida inversa se calculan exactamente mediante logaritmos:
 
-Aquí `r` representa la tasa anual compuesta expresada como entero porcentual (por ejemplo, `8` para un 8 %). Para hallar el resultado exacto bajo capitalización anual discreta —el estándar en cuentas remuneradas, bonos y fondos indexados—, se resuelve `(1 + r)^t = 2` mediante logaritmos naturales:
+$$t_{\text{exacto}}(k, r_{\text{eff}}) = \frac{\ln(k)}{\ln(1 + r_{\text{eff}})}, \qquad r_{\text{req}}(k, t) = k^{1/t} - 1$$
 
-`Años exactos = ln(2) ÷ ln(1 + r)`
+Como `ln(2) ≈ 0,693147`, la capitalización continua obedece a **`69,3 / r`**. En capitalización anual discreta, la expansión de Taylor alrededor del `8%` produce `69,3 × (1 + r/2) ≈ 72,08`, motivo por el cual el número `72` logra un error casi nulo (`-0,07%`) exactamente en el `8,0%` y resulta divisible por `2, 3, 4, 6, 8, 9, 12, 18 y 24`.
 
-En esta ecuación `r` se expresa en decimal (`0,08` para un 8 %) y `ln(2)` equivale aproximadamente a `0,693147`. De ahí surgen dos variantes cercanas: la **Regla del 69,3** (`69,3 ÷ r`), exacta bajo capitalización continua instantánea, y la **Regla del 70** (`70 ÷ r`), preferida para tasas bajas de crecimiento económico o inflación moderada entre el 1 % y el 4 %.
+## Referencias Verificadas 2026: Duplicación Nominal, Triplicación y Real Neta
 
-La ventaja práctica del 72 radica en que, al pasar de capitalización continua a anual, el denominador `ln(1 + r)` crece más lento que `r`, desplazando el numerador óptimo hacia 72 para rendimientos del 6 % al 10 %, además de contar con diez divisores enteros que facilitan el cálculo mental.
+Todos los resultados siguientes están verificados con nuestro motor logarítmico 2026 (suponiendo `3,0%` de inflación y `15%` de carga fiscal anual para el plazo real neto):
 
-## Ejemplo práctico paso a paso en euros
+| Tasa Anual (`r`) | Regla del 72 (`72/r`) | Log Exacto (`2x`) | Error (`años` / `%`) | Regla del 114 (`3x`) | Log Exacto (`3x`) | Duplicación Real Neta (`3%` Infl, `15%` Imp.) |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **4,5% (Ahorro / CD)** | `16,00 a` | **15,75 a** | `+0,25 a` (`+1,60%`) | `25,33 a` | **24,96 a** | **86,88 a** *(apenas supera inflación)* |
+| **8,0% (Máx. Precisión)** | `9,00 a` | **9,01 a** | `-0,01 a` (`-0,07%`) | `14,25 a` | **14,27 a** | **19,13 a** *(más del doble del nominal)* |
+| **10,0% (Renta Variable)** | `7,20 a` | **7,27 a** | `-0,07 a` (`-1,00%`) | `11,40 a` | **11,53 a** | **13,32 a** |
+| **24,0% (Tarjeta Crédito)** | `3,00 a` | **3,22 a** | `-0,22 a` (`-6,90%`) | `4,75 a` | **5,11 a** | **4,44 a** *(riesgo de deuda compuesta)* |
 
-Suponga que un inversor destina `25.000 €` a una cartera global de fondos indexados con una rentabilidad neta esperada del `8 %` anual compuesto, reinvirtiendo todos los dividendos.
+Dos hallazgos destacan de inmediato:
+1. **El impacto oculto de impuestos e inflación:** Un depósito al `4,5%` con `15%` de impuestos rinde `3,825%` neto; con `3,0%` de inflación el rendimiento real cae al `0,80%`, estirando la duplicación real de `15,75` a **`86,88` años**. Incluso con un `8,0%` en bolsa, duplicar poder adquisitivo neto exige **`19,13` años**, no `9,01`.
+2. **Erosión del efectivo y cálculo inverso:** Con `3,0%` de inflación, el efectivo inactivo pierde la mitad de su valor en **`23,45` años exactos** (`23,33` años con la Regla del 70). A la inversa, duplicar capital en **`10` años** exige exactamente **`7,18%`** anual (`7,20%` según la Regla del 72). Invertir `USD 20.000` al `8,0%` durante `30` años alcanza **`USD 201.253,14` nominales** (`USD 95.945,96` reales con `2,5%` de inflación).
 
-1. **Estimación con la Regla del 72:** se divide el numerador entre el porcentaje anual: `72 ÷ 8 = 9,00 años`. El capital pasaría de `25.000 €` a `50.000 €` en nueve años.
-2. **Comprobación logarítmica exacta:** aplicando `ln(2) ÷ ln(1 + 0,08)`, con `ln(2) ≈ 0,693147` y `ln(1,08) ≈ 0,076961`, resulta `0,693147 ÷ 0,076961 = 9,0065 años`, una desviación de apenas dos días. Al noveno año el saldo exacto sería `25.000 × (1,08)^9 = 49.975,12 €`.
-3. **Ajuste por inflación:** con una inflación media del `3 %` anual, la rentabilidad real aproximada desciende al `5 %` (`8 % − 3 %`; exactamente `(1,08 ÷ 1,03) − 1 = 4,854 %` según Fisher). A ese `5 %` real (`72 ÷ 5 = 14,4 años`), se requieren más de catorce años para duplicar el **poder adquisitivo real**, mientras que el efectivo inmovilizado pierde la mitad de su valor en `72 ÷ 3 = 24 años`.
+## Integra la Regla del 72 en tu Estrategia Financiera Completa
 
-## Tabla comparativa de escenarios y precisión por regla
+- **Valor del Dinero en el Tiempo y Tasas:** Profundice sus cálculos con nuestra [Calculadora de Valor Futuro](/es/calculadoras/calculadora-valor-futuro), [Valor Presente](/es/calculadoras/calculadora-valor-presente), [Interés Simple](/es/calculadoras/calculadora-de-interes-simple) y [Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes).
+- **Ahorro Seguro, Depósitos y Renta Fija:** Compare liquidez frente a la inflación con la [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros), [Cuenta de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento), [Certificado de Depósito (CD)](/es/calculadoras/calculadora-de-cd) y [Bonos](/es/calculadoras/calculadora-de-bonos).
+- **Bolsa, Dividendos y Rentabilidad:** Analice crecimiento bursátil y proyectos en [Rendimiento S&P 500](/es/calculadoras/calculadora-de-rendimiento-sp500), [Reinversión de Dividendos](/es/calculadoras/calculadora-de-reinversion-de-dividendos), [Rendimiento Promedio](/es/calculadoras/calculadora-rendimiento-promedio), [ROI](/es/calculadoras/calculadora-de-roi) y [TIR (IRR)](/es/calculadoras/calculadora-tir).
+- **Jubilación Fiscalmente Eficiente y Patrimonio:** Reduzca la fricción fiscal para acercar su duplicación real a la nominal con [Crecimiento 401(k)](/es/calculadoras/calculadora-de-crecimiento-401k), [Roth IRA](/es/calculadoras/calculadora-roth-ira), [Retiro Anticipado FIRE](/es/calculadoras/calculadora-fire-retiro-anticipado), [Jubilación](/es/calculadoras/calculadora-de-jubilacion) y [Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto).
 
-La siguiente tabla contrasta el tiempo estimado de duplicación según las tres reglas rápidas frente al cálculo logarítmico exacto bajo capitalización anual:
+## Preguntas Frecuentes
 
-| Tasa anual (`r`) | Contexto financiero habitual | Regla del 72 | Regla del 70 | Regla del 69,3 | Cálculo exacto |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| 2 % | Depósito conservador o inflación baja | 36,00 años | 35,00 años | 34,65 años | 35,00 años |
-| 4 % | Deuda pública o renta fija de calidad | 18,00 años | 17,50 años | 17,33 años | 17,67 años |
-| 6 % | Cartera mixta equilibrada | 12,00 años | 11,67 años | 11,55 años | 11,90 años |
-| 8 % | Renta variable global diversificada | 9,00 años | 8,75 años | 8,66 años | 9,01 años |
-| 10 % | Renta variable histórica nominal | 7,20 años | 7,00 años | 6,93 años | 7,27 años |
-| 15 % | Deuda rotativa o tarjetas de crédito | 4,80 años | 4,67 años | 4,62 años | 4,96 años |
+### ¿Qué tan precisa es la Regla del 72 frente al cálculo logarítmico exacto?
 
-Como muestra la comparativa, en tasas bajas del 2 % al 4 % la Regla del 70 refleja con mayor fidelidad el comportamiento exacto, mientras que alrededor del 8 % la Regla del 72 resulta prácticamente indistinguible del logaritmo natural. En tipos del 15 % o superiores, todas las reglas mentales tienden a subestimar ligeramente el tiempo real de duplicación, aunque siguen siendo válidas para dimensionar con urgencia el coste de una deuda onerosa.
+La Regla del 72 alcanza su máxima precisión al `8,0%` anual, estimando `9,00` años frente al tiempo logarítmico exacto de `9,01` años (un error de apenas `-0,07%`). En tasas extremas la desviación crece: al `4,5%` sobreestima `+0,25` años (`16,00` vs `15,75` años) y al `24,0%` subestima `-0,22` años (`3,00` vs `3,22` años, error del `-6,90%`).
 
-## Estrategias, errores comunes y advertencias fiscales
+### ¿Cuándo conviene usar la Regla del 69,3 o la Regla del 70 en lugar de la del 72?
 
-Un error frecuente al aplicar esta regla consiste en utilizar la rentabilidad bruta anunciada por un producto financiero sin descontar comisiones de gestión, inflación ni tributación. En jurisdicciones como España o la mayoría de países de Latinoamérica, las plusvalías y rendimientos del capital mobiliario tributan al materializarse o de forma periódica según el vehículo elegido. Un fondo que rinde un 7 % bruto pero soporta un 1,5 % en comisiones anuales ofrece en realidad un 5,5 % neto antes de impuestos, lo que alarga la duplicación de 10,3 años a más de 13 años.
+Use la Regla del 69,3 (`69,3 / r + 0,35`) en capitalización continua o diaria, gobernada por `ln(2) = 0,6931`. Use la Regla del 70 (`70 / inflación`) en tasas bajas del `1%` al `5%`: con `3,0%` de inflación el poder adquisitivo se reduce a la mitad en `23,33` años según la Regla del 70 frente a `23,45` años exactos.
 
-Tampoco debe confundirse la tasa nominal con la tasa efectiva anual cuando los intereses se liquidan de forma mensual o trimestral, ni olvidar que los mercados financieros presentan volatilidad. Una cartera con rentabilidad media aritmética del 8 % pero fuertes caídas intermedias obtendrá una tasa compuesta anual inferior debido al efecto de la secuencia de retornos.
+### ¿Cómo calculan la Regla del 114 y la Regla del 144 el tiempo para triplicar o cuadruplicar?
 
-**Aviso informativo:** los cálculos expuestos tienen carácter estrictamente educativo y orientativo. No constituyen asesoramiento financiero, fiscal ni de inversión personalizado; consulte siempre la normativa tributaria vigente en su país y evalúe su perfil de riesgo antes de tomar decisiones patrimoniales.
+Divida `114` entre su tasa anual para estimar cuánto tarda en triplicarse su capital (`3x`) y `144` para cuadruplicarlo (`4x`). Al `10,0%` anual, la Regla del 114 arroja `11,40` años frente a `11,53` años exactos; al `8,0%` estima `14,25` años frente a `14,27` años exactos.
+
+### ¿Cómo afectan la inflación y los impuestos al tiempo real de duplicación?
+
+Duplicar dinero nominal no equivale a duplicar poder adquisitivo. Al `8,0%` anual con `15%` de carga fiscal quedan `6,80%` netos; al descontar `3,0%` de inflación mediante la ecuación de Fisher, el crecimiento real neto baja al `3,69%` y la duplicación real se alarga de `9,01` a `19,13` años.
+
+### ¿Cómo calcular a la inversa la rentabilidad necesaria para duplicar capital en 10 años?
+
+Divida `72` entre el plazo objetivo (`72 / 10 = 7,20%`) o aplique la raíz geométrica exacta `(2^(1/10) - 1) = 7,18%`. Este cálculo inverso revela de inmediato si su meta financiera es realista o exige aumentar aportaciones.
+
+### ¿Cómo se aplica la Regla del 72 a deudas de tarjetas de crédito con alto interés?
+
+El interés compuesto actúa igual en contra del deudor. Un saldo impagado al `24,0%` TAE duplica la deuda en apenas `3,22` años exactos (`3,00` años por la Regla del 72), demostrando por qué liquidar deuda cara supera casi cualquier inversión sin riesgo.
+
+### ¿Qué logra una escalera de múltiples duplicaciones en un horizonte de 30 años?
+
+Invertir `USD 20.000` al `8,0%` anual produce aproximadamente `3,33` duplicaciones en `30` años, alcanzando `USD 201.253,14` nominales. Incluso descontando un `2,5%` de inflación anual, el poder adquisitivo real llega a `USD 95.945,96`.
+
+### ¿La capitalización mensual o diaria reduce el tiempo necesario para duplicar?
+
+Sí, ligeramente. Al reinvertirse los intereses cada mes, una tasa nominal del `8,0%` genera una tasa efectiva anual del `8,30%`, reduciendo la duplicación de `9,01` años a `8,69` años.

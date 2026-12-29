@@ -1,92 +1,129 @@
 ---
-title: "Calculadora de Préstamos VA para Veteranos"
-metaTitle: "Calculadora de Préstamos VA: Cuota sin Enganche ni PMI"
-description: "Calcula tu cuota mensual en préstamos hipotecarios VA con opción de $0 de entrada, exención total de seguro hipotecario privado (PMI) y desglose de impuestos."
-metaDescription: "Simula tu hipoteca VA con $0 de enganche y sin PMI. Calcula capital, intereses, impuestos, seguro y la tarifa de financiamiento (VA Funding Fee) al día."
-metaKeywords: "calculadora prestamos va, hipoteca para veteranos, prestamo va sin enganche, va funding fee en espanol, calcular cuota hipoteca militar, exencion pmi veteranos"
+metaTitle: "Calculadora Préstamo VA 2026: IRRRL y 0% Pago"
+metaDescription: "Simulador VA 2026 con 0% enganche y sin PMI: tarifa VA y exención, refinanciamiento IRRRL 36 meses, concesiones vendedor 4%, presupuesto BAH y VA vs. FHA."
 faqs:
-  - question: "¿Quién está exento de pagar la tarifa de financiamiento (VA Funding Fee) en una hipoteca VA?"
-    answer: "Están exentos del pago de la tarifa de financiamiento los veteranos que reciben compensación por discapacidad relacionada con el servicio militar (con un grado de incapacidad del 10 % o superior), quienes tendrían derecho a recibirla si no cobraran pensión de retiro, los miembros en servicio activo condecorados con el Corazón Púrpura (Purple Heart) y los cónyuges sobrevivientes elegibles (DIC). Esta exención ahorra entre el 1,25 % y el 3,30 % del capital total del préstamo."
-  - question: "¿Por qué los préstamos VA no exigen seguro hipotecario privado (PMI) aunque no se aporte entrada?"
-    answer: "En una hipoteca convencional, cualquier pago inicial inferior al 20 % obliga a contratar un seguro hipotecario privado (PMI) para proteger al banco. En los préstamos VA, el Departamento de Asuntos de Veteranos de EE. UU. otorga una garantía federal directa a la entidad prestamista (normalmente sobre el 25 % del importe del crédito), lo que sustituye al seguro privado y reduce la cuota mensual en cientos de dólares."
-  - question: "¿Existe un límite máximo de préstamo para comprar una vivienda con $0 de enganche?"
-    answer: "Desde la entrada en vigor de la ley Blue Water Navy Vietnam Veterans Act, los veteranos con derecho de garantía completo (Full Entitlement, es decir, sin otro préstamo VA activo) no tienen un tope federal máximo de préstamo para financiar el 100 % del valor tasado, siempre que sus ingresos y perfil crediticio respalden la cuota. Los límites de préstamo por condado de la FHFA solo se aplican a veteranos con derecho parcial o remanente."
-  - question: "¿Qué es el requisito de ingreso residual en la evaluación de un préstamo VA?"
-    answer: "Además de revisar la relación deuda-ingresos (DTI, habitualmente con referencia en el 41 %), el programa VA exige un umbral mínimo de ingreso residual: el dinero neto que le queda a la familia cada mes tras pagar la hipoteca completa, impuestos, préstamos vigentes y gastos estimados de mantenimiento según la región geográfica y el número de integrantes del hogar."
-  - question: "¿Se puede refinanciar una hipoteca VA existente si bajan las tasas de interés?"
-    answer: "Sí, mediante el programa IRRRL (Interest Rate Reduction Refinance Loan), conocido como refinanciamiento simplificado VA. Permite reducir el tipo de interés nominal o pasar de una tasa variable a una fija con trámites mínimos, sin necesidad de una nueva tasación en la mayoría de los casos y con una tarifa de financiamiento reducida al 0,50 %."
+  - question: "¿Cuáles son las tarifas de financiamiento VA en 2026 y quién queda exento al 0%?"
+    answer: "Según la sección 38 U.S.C. 3729, en 2026 la tarifa VA de compra es 2,15% en primer uso y 3,30% en uso posterior con menos de 5% de enganche, bajando a 1,50% con 5% a 9,99% de enganche y a 1,25% desde 10% o más, mientras el refinanciamiento IRRRL cobra 0,50%. Los veteranos con compensación por discapacidad ligada al servicio, retirados elegibles, condecorados con Purple Heart en servicio activo y cónyuges sobrevivientes con DIC pagan 0%, ahorrando USD 9.137,50 iniciales y USD 19.458,63 a 30 años en una compra de USD 425.000."
+  - question: "¿Por qué los préstamos VA ofrecen 0% de enganche y cero PMI frente a hipotecas FHA y convencionales?"
+    answer: "El Departamento de Asuntos de Veteranos de EE. UU. otorga una garantía federal directa (generalmente del 25% del capital) al prestamista privado, eliminando el seguro hipotecario privado (PMI) y la prima mensual MIP de FHA. En una casa de USD 425.000, el préstamo VA ahorra USD 187,97/mes en seguro hipotecario frente a FHA con 3,5% de enganche y USD 252,34/mes frente a un préstamo convencional con 5% de enganche."
+  - question: "¿Cómo funciona la regla estatutaria de recuperación de 36 meses en un refinanciamiento VA IRRRL?"
+    answer: "Bajo la Circular VA 26-19-22 y 38 U.S.C. 3709, un refinanciamiento VA IRRRL de tasa fija a fija debe bajar la tasa al menos 0,50% (Beneficio Tangible Neto) y recuperar todos los costos de cierre más la tarifa IRRRL del 0,50% en máximo 36 meses. Bajar un saldo de USD 380.000 de 6,875% a 5,75% con USD 5.100 financiados ahorra USD 248,99/mes, recupera el costo en 20,48 meses (cumple ambas reglas) y deja USD 9.839,43 de ganancia neta en 5 años."
+  - question: "¿Cómo aprovechar el tope del 4% en concesiones del vendedor para un buydown temporal 2-1?"
+    answer: "El programa VA permite que el vendedor pague costos de cierre habituales más hasta el 4% del valor de la vivienda (USD 17.000 en USD 425.000) en concesiones para cubrir tarifa VA, impuestos prepagados, liquidación de deudas o un buydown temporal de tasa. Financiar un buydown 2-1 cuesta USD 9.566,49 —dejando USD 7.433,51 libres dentro del tope del 4%— y reduce la cuota P&I de USD 2.568,09 a USD 2.041,48 en el Año 1 y a USD 2.297,49 en el Año 2."
+  - question: "¿Cómo influyen el subsidio militar BAH libre de impuestos y el ingreso residual VA en la aprobación?"
+    answer: "Los prestamistas cuentan el subsidio BAH libre de impuestos dentro del ingreso calificable y el VA exige un excedente mensual de ingreso residual tras impuestos, PITI, deudas y USD 0,14 por pie cuadrado de mantenimiento. Para un rango E-6 en la región Oeste con USD 3.150/mes de BAH, USD 8.200 de ingreso bruto, familia de 3 personas y casa de 1.900 pies cuadrados, el BAH respalda un préstamo máximo de USD 407.091,01 y el ingreso residual alcanza USD 2.632,62 frente al mínimo Oeste de USD 990."
+  - question: "¿Existe un límite máximo de préstamo VA en 2026 para comprar con 0% de pago inicial?"
+    answer: "Los militares y veteranos con derecho completo (Full Entitlement) no tienen tope federal de monto en 2026 y pueden financiar el 100% del precio que apruebe el banco según sus ingresos y crédito. Los límites por condado solo aplican cuando existe derecho parcial, por ejemplo al conservar una hipoteca VA previa activa en otra vivienda."
+  - question: "¿Cuándo conviene aportar un 5% de enganche en un segundo uso del beneficio VA?"
+    answer: "En usos posteriores con 0% de enganche, la tarifa VA sube a 3,30% (USD 14.025 sobre USD 425.000). Aportar un 5% de enganche (USD 21.250) recorta la tarifa a menos de la mitad hasta 1,50% (USD 6.056,25 sobre el préstamo base de USD 403.750), ahorrando USD 7.968,75 de entrada más intereses compuestos durante tres décadas."
+  - question: "¿Son asumibles las hipotecas VA y qué ocurre con mi derecho si la asume un comprador civil?"
+    answer: "Sí, todo préstamo VA es legalmente asumible por compradores calificados —veteranos o civiles— con aprobación crediticia del prestamista y una tarifa de asunción del 0,50%. Sin embargo, si un no veterano asume tu préstamo, tu derecho de garantía queda retenido en esa casa hasta su liquidación total; solo otro veterano que sustituya su propio derecho libera el tuyo de inmediato."
 ---
 
-## Cómo Funciona una Hipoteca Respaldada por el Departamento de Asuntos de Veteranos (VA)
+# Calculadora de Préstamo VA 2026: 0% Enganche, Tarifa VA, Refinanciamiento IRRRL y Poder de Compra BAH
 
-El programa de préstamos hipotecarios del Departamento de Asuntos de Veteranos de los Estados Unidos (VA) es uno de los instrumentos de financiación residencial más ventajosos para miembros en servicio activo, veteranos, reservistas, integrantes de la Guardia Nacional y cónyuges sobrevivientes elegibles. A diferencia de los préstamos convencionales o de la FHA, una hipoteca VA permite adquirir una residencia principal con **0 $ de pago inicial (enganche)**, elimina por completo el sobrecoste mensual del **seguro hipotecario privado (PMI)** y ofrece tipos de interés nominales inferiores al promedio bancario gracias al respaldo soberano federal.
+Respaldado por el Departamento de Asuntos de Veteranos de los Estados Unidos, el **préstamo hipotecario VA** constituye la herramienta más competitiva del mercado residencial para miembros en servicio activo, veteranos con baja honorable, reservistas, Guardia Nacional y cónyuges sobrevivientes elegibles. A diferencia de los programas FHA o convencionales, una hipoteca VA combina **0% de pago inicial (enganche)**, **USD 0 de seguro hipotecario privado mensual (PMI)**, tasas nominales más bajas y un **límite del 4% en concesiones del vendedor** utilizable para subsidiar tasas o gastos prepagados sin sacrificar liquidez.
 
-Para dimensionar con exactitud el compromiso financiero antes de presentar una oferta de compra, resulta imprescindible proyectar no solo el capital y los intereses bancarios, sino el desembolso mensual completo —conocido como **PITI** (Principal, Intereses, Impuestos y Seguro)— junto con eventuales cuotas de comunidad (HOA) y el impacto de la tarifa de financiamiento oficial.
+Esta **Calculadora de Préstamo VA 2026** integra toda la normativa vigente bajo `38 U.S.C. 3729` y la `Circular VA 26-19-22`: tarifa de financiamiento capitalizada o exenta por discapacidad, desglose **PITI + HOA**, comparativa directa de **4 programas (VA Estándar, VA Exento, FHA y Convencional)**, prueba estatutaria de recuperación a **36 meses para refinanciamiento IRRRL**, **buydown temporal 2-1** y capacidad de compra según **subsidio militar BAH e ingreso residual**. Complementa tu análisis con nuestra [Calculadora de Hipotecas VA](/es/calculadoras/calculadora-de-hipotecas-va), la [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas), la [Calculadora de Préstamo FHA](/es/calculadoras/calculadora-prestamo-fha) y la [Calculadora de Asequibilidad de Vivienda](/es/calculadoras/calculadora-asequibilidad-vivienda).
 
----
+## Fórmula de Amortización con Tarifa VA Financiada y Pago PITI Total
 
-## Ecuación de Amortización Hipotecaria y Cálculo del Pago Mensual Total
+Cuando un prestatario sin exención médica incorpora la tarifa oficial de garantía (`f_VA`) dentro del capital del préstamo en vez de abonarla en efectivo al cierre, el pago mensual total de capital, intereses, impuestos prediales, seguro del hogar y cuotas de comunidad (`M_PITI`) responde a la siguiente ecuación:
 
-El cálculo del pago periódico de una hipoteca VA de tasa fija utiliza el sistema de amortización francés de cuotas constantes sobre el capital financiado, sumando las partidas prorrateadas de la cuenta de depósito en garantía (*escrow*):
+$$M_{\text{PITI}} = \left[ (H - D)(1 + f_{\text{VA}}) \right] \frac{r(1 + r)^n}{(1 + r)^n - 1} + \frac{T_{\text{anual}} + S_{\text{anual}}}{12} + \text{HOA}$$
 
-$$M_{\text{total}} = P \cdot \frac{r(1 + r)^n}{(1 + r)^n - 1} + \frac{T_{\text{anual}}}{12} + \frac{S_{\text{anual}}}{12} + C_{\text{HOA}}$$
+Aquí `H` representa el precio de compra, `D` el enganche (`0` en financiamiento al 100%), `f_VA` la tasa de tarifa VA bajo `38 U.S.C. 3729` (`0,0215` en primer uso sin enganche o `0` con exención por discapacidad), `r` la tasa mensual nominal (`tasa anual / 12`), `n` el total de mensualidades (`360` a 30 años o `180` a 15 años), `T_anual` el impuesto predial anual, `S_anual` el seguro anual del hogar y `HOA` la cuota mensual de comunidad.
 
-Donde cada variable representa:
-* **$M_{\text{total}}$**: Cuota mensual total estimada (capital, intereses, impuestos, seguro de hogar y comunidad).
-* **$P$**: Capital principal financiado, equivalente al **precio de la vivienda** menos el **pago inicial** aportado (más la tarifa de financiamiento VA si se capitaliza en el préstamo).
-* **$r$**: Tipo de interés mensual efectivo, obtenido al dividir la **tasa de interés anual** en tanto por uno entre 12 meses ($r = \text{TIN} / 12$).
-* **$n$**: Número total de cuotas mensuales (**plazo del préstamo en años** $\times 12$; 30 años equivalen a 360 pagos).
-* **$T_{\text{anual}}$ y $S_{\text{anual}}$**: **Impuesto anual sobre la propiedad** y prima del **seguro anual del hogar**.
-* **$C_{\text{HOA}}$**: **Cuotas mensuales de la comunidad de propietarios** o asociación vecinal.
+Revisemos nuestro **caso de referencia verificado 2026**: vivienda de **USD 425.000**, **0% de enganche**, **primer uso**, tasa fija del **5,875%** (`r = 0,00489583`) a **30 años**, impuesto predial anual del **1,15%** (`USD 4.887,50/año` o `USD 407,29/mes`), seguro de hogar de **USD 1.800/año** (`USD 150,00/mes`) y **HOA de USD 150/mes**:
 
----
+- **VA Estándar Primer Uso (tarifa `2,15%` financiada):** La tarifa añade **USD 9.137,50**, elevando el capital financiado a **USD 434.137,50**. La cuota mensual de capital e intereses (P&I) es **USD 2.568,09**; al sumar `USD 707,29` de impuestos, seguro y HOA, el **PITI mensual total alcanza USD 3.275,38**, con un efectivo estimado al cierre de **USD 8.500** (`2%` de costos de cierre si no se cubren con créditos del vendedor).
+- **VA Exento por Discapacidad (tarifa `0%`):** Un veterano con discapacidad reconocida vinculada al servicio financia exactamente **USD 425.000**, bajando la cuota P&I a **USD 2.514,04** y el PITI total a **USD 3.221,33** (`USD 54,05/mes` menos). A lo largo de 30 años, evitar la tarifa y su interés compuesto genera un ahorro vitalicio exacto de **USD 19.458,63**.
 
-## Estructura Oficial de la Tarifa de Financiamiento (VA Funding Fee)
+| Categoría Oficial `38 U.S.C. 3729` (2026) | Nivel de Enganche | Primer Uso | Uso Posterior | Impacto sobre Compra de USD 425.000 |
+| :--- | :--- | :---: | :---: | :--- |
+| **Compra VA (Sin Enganche / Bajo)** | Menos del `5%` (`0%`) | **2,15%** | **3,30%** | `USD 9.137,50` (1.er uso) / `USD 14.025,00` (Post.) |
+| **Compra VA (Enganche Intermedio)** | Del `5%` al `9,99%` | **1,50%** | **1,50%** | `USD 6.056,25` sobre `USD 403.750` (`5%` enganche) |
+| **Compra VA (Enganche Alto)** | `10%` o superior | **1,25%** | **1,25%** | `USD 4.781,25` sobre `USD 382.500` (`10%` enganche) |
+| **Refinanciamiento Simplificado IRRRL** | Cualquier plusvalía | **0,50%** | **0,50%** | `USD 1.900,00` en refinanciamiento de `USD 380.000` |
+| **Exención por Discapacidad de Servicio** | Cualquier enganche | **0,00%** | **0,00%** | **USD 0 de tarifa**; ahorra **USD 19.458,63** en 30 años |
 
-Aunque las hipotecas VA carecen de seguro hipotecario mensual, los prestatarios sin exención médica por discapacidad vinculada al servicio deben abonar una comisión única denominada *VA Funding Fee*. Esta tarifa sostiene el fondo público de garantía y puede pagarse al cierre o integrarse en el capital del préstamo:
+Evalúa el impacto de reducir el plazo, modelar enganches estratégicos o inspeccionar cada abono a capital usando nuestra [Calculadora de Hipoteca a 30 Años](/es/calculadoras/calculadora-de-hipoteca-a-30-anos), la [Calculadora de Hipoteca a 15 Años](/es/calculadoras/calculadora-de-hipoteca-a-15-anos), la [Calculadora de Pago Inicial](/es/calculadoras/calculadora-pago-inicial), la [Calculadora de Amortización de Hipoteca](/es/calculadoras/calculadora-amortizacion-hipoteca) y la [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion).
 
-| Pago Inicial (Enganche) | Primer Uso del Beneficio VA | Segundo Uso o Posteriores | Efecto sobre la Cuota Mensual |
-| :--- | :--- | :--- | :--- |
-| **Menos del 5 % (incluye 0 %)** | **2,15 %** del préstamo | **3,30 %** del préstamo | Máxima liquidez inicial; ligero aumento si se financia |
-| **Entre el 5 % y el 9,99 %** | **1,50 %** del préstamo | **1,50 %** del préstamo | Reducción notable de tarifa e igualación entre usos |
-| **10 % o superior** | **1,25 %** del préstamo | **1,25 %** del préstamo | Tarifa mínima oficial y menor devengo de intereses |
-| **Refinanciamiento Simplificado (IRRRL)** | **0,50 %** del préstamo | **0,50 %** del préstamo | Tarifa reducida para rebajar el tipo de interés vigente |
-| **Veteranos con Exención por Discapacidad** | **0,00 % (Exento)** | **0,00 % (Exento)** | Ahorro del 100 % en gastos de garantía federal |
+## Comparativa de 4 Programas en 2026: VA Estándar, VA Exento, FHA y Convencional
 
----
+Al prescindir de seguro hipotecario mensual y ofrecer tasas típicamente `0,15%` menores que FHA y `0,45%` menores que hipotecas convencionales de enganche bajo, el beneficio acumulado en una propiedad de **USD 425.000** a 30 años resulta contundente:
 
-## Ejemplo Práctico Paso a Paso: Compra de Vivienda de $380.000 con $0 de Entrada
+| Programa Hipotecario (`USD 425.000`, 30 Años) | Enganche | Tasa y Tarifa Inicial | Seguro MI/Mes | PITI Mensual Total | Desembolso a 5 Años | Intereses + Tarifas Totales |
+| :--- | :---: | :--- | :---: | :---: | :---: | :---: |
+| **VA Estándar (Primer Uso)** | **USD 0** (`0%`) | `5,875%` + `2,15%` VA | **USD 0,00** | **USD 3.275,38** | **USD 196.522,74** | **USD 499.511,41** |
+| **VA Exento por Discapacidad** | **USD 0** (`0%`) | `5,875%` + `0,00%` VA | **USD 0,00** | **USD 3.221,33** | **USD 193.279,63** | **USD 480.052,78** |
+| **FHA 3,5% de Enganche** | `USD 14.875` | `+0,15%` + `1,75%` UFMIP | `USD 187,97` | `USD 3.403,91` | `USD 219.109,86` | `USD 560.659,15` |
+| **Convencional 5% de Enganche** | `USD 21.250` | `+0,45%` + `0%` inicial | `USD 252,34` | `USD 3.465,32` | `USD 229.169,28` | `USD 525.550,07` |
 
-Supongamos que un veterano adquiere su vivienda familiar con los parámetros base de referencia:
-* **Precio de la vivienda**: $380.000
-* **Pago inicial**: $0 (financiación al 100 %)
-* **Plazo del préstamo**: 30 años ($n = 360$ meses)
-* **Tasa de interés anual**: 6,25 % ($\text{TIN} = 0,0625 \implies r = 0,0625 / 12 \approx 0,00520833$)
-* **Impuesto anual sobre la propiedad**: $4.800 ($400,00 al mes)
-* **Seguro anual del hogar**: $1.200 ($100,00 al mes)
-* **Cuotas mensuales de HOA**: $0
+Incluso financiando el 100% del precio más la tarifa del `2,15%`, el **préstamo VA Estándar** reduce el desembolso en **USD 128,53 mensuales** y **USD 22.587,12 en los primeros 5 años** frente a FHA (`3,5%` de enganche), además de recortar **USD 61.147,74** en intereses y comisiones vitalicias porque la prima MIP del `0,55%` en FHA persiste durante toda la vida del crédito cuando se aporta menos del `10%`. Frente a la hipoteca **Convencional con 5% de enganche** (`0,75%` de PMI), el VA Estándar ahorra **USD 189,94/mes**, conserva **USD 21.250** en caja inicial y ahorra **USD 32.646,54** en 5 años (**USD 26.038,66** en costos de financiamiento vitalicios).
 
-### Paso 1: Cálculo de la cuota base de capital e intereses
-Aplicamos la fórmula de amortización sobre un capital principal $P = \$380.000$:
+Si analizas propiedades de alto valor, horizontes de residencia breves o sistemas hipotecarios norteamericanos vecinos, compara tus cifras con nuestra [Calculadora de Hipotecas Jumbo](/es/calculadoras/calculadora-de-hipotecas-jumbo), la [Calculadora de Alquilar vs. Comprar](/es/calculadoras/calculadora-alquilar-vs-comprar) y la [Calculadora de Hipotecas Canadiense](/es/calculadoras/calculadora-de-hipotecas-canadiense).
 
-$$(1 + r)^{360} = (1,00520833)^{360} \approx 6,521501$$
+## Refinanciamiento Simplificado VA IRRRL y Prueba Estatutaria de 36 Meses
 
-$$M_{\text{capital+intereses}} = 380.000 \cdot \frac{0,00520833 \times 6,521501}{6,521501 - 1} = 380.000 \cdot 0,00615717 = \$2.339,72\text{ / mes}$$
+Quienes ya poseen una hipoteca VA pueden rebajar su tipo fijo mediante el **Interest Rate Reduction Refinance Loan (VA IRRRL)** con documentación mínima, generalmente sin nueva tasación y con una tarifa reducida al **0,50%** (`0%` si existe exención por discapacidad). Para impedir refinanciamientos abusivos, la **Circular VA 26-19-22** y `38 U.S.C. 3709` imponen dos requisitos legales obligatorios en operaciones de tasa fija a fija:
 
-### Paso 2: Integración de impuestos y seguro en la cuenta de depósito (Escrow)
-Sumamos las obligaciones mensuales prorrateadas:
-* **Capital e intereses**: $2.339,72
-* **Impuesto predial mensual**: $\$4.800 / 12 = \$400,00$
-* **Seguro de vivienda mensual**: $\$1.200 / 12 = \$100,00$
-* **Pago mensual total estimado (PITI)**: **$2.839,72 al mes**
+1. **Beneficio Tangible Neto (NTB):** La nueva tasa fija debe bajar al menos **`0,50%` (`50` puntos básicos)**.
+2. **Recuperación Estatutaria en 36 Meses:** La suma de gastos de cierre permitidos y la tarifa IRRRL del `0,50%`, dividida por el ahorro mensual en P&I, debe recuperarse en **36,0 meses o menos**.
 
-En 360 meses, el prestatario abonará $380.000 de capital y $462.300,82 en intereses. Si no está exento de la tarifa del 2,15 % ($8.170) y la financia dentro del crédito ($P = \$388.170$), la cuota de capital e intereses pasa a **$2.390,03 al mes** (+$50,31), cifra unos $200 mensuales más económica que un préstamo convencional o FHA con seguro hipotecario obligatorio.
+| Indicador VA IRRRL Verificado (2026) | Resultado del Motor | Validación Normativa |
+| :--- | :--- | :--- |
+| **Saldo Actual y Recorte de Tasa** | `USD 380.000` de `6,875%` -> **`5,75%`** (`-1,125%`) | **APRUEBA** regla NTB `>= 0,50%` |
+| **Costos de Cierre + Tarifa `0,50%`** | `USD 3.200` cierre + `USD 1.900` tarifa = **`USD 5.100`** | Capitalizado en el nuevo saldo |
+| **Ahorro Mensual P&I** | **`USD 248,99 / mes`** | Alivio inmediato de flujo de caja |
+| **Periodo Estatutario de Recuperación** | **`20,48 meses`** (`USD 5.100 / USD 248,99`) | **APRUEBA** límite `<= 36 meses` (VA 26-19-22) |
+| **Ganancia Neta a 5 Años** | **`USD 9.839,43`** (descontando gastos) | Refinanciamiento altamente rentable |
 
----
+Proyecta escenarios alternativos de refinanciamiento, abonos extraordinarios a capital o líneas de crédito sobre plusvalía sin tocar una hipoteca VA de tasa baja con nuestra [Calculadora de Refinanciamiento Hipotecario](/es/calculadoras/calculadora-de-refinanciamiento-hipotecario), la [Calculadora de Pago de Hipoteca](/es/calculadoras/calculadora-pago-hipoteca) y la [Calculadora HELOC](/es/calculadoras/calculadora-heloc).
 
-## Criterios Clave de Aprobación y Errores Frecuentes que Debes Evitar
+## Concesiones del Vendedor del 4%, Buydown 2-1, Poder BAH e Ingreso Residual
 
-1. **Descuidar el Ingreso Residual (Residual Income)**: Además de evaluar la ratio deuda-ingresos (DTI), el VA exige que, tras restar hipoteca, impuestos, deudas y un coste estimado de mantenimiento ($0,14 por pie cuadrado), el hogar conserve un excedente monetario fijo según la región y el tamaño familiar.
-2. **Ignorar los Requisitos Mínimos de Propiedad (MPRs)**: El tasador certificado por el VA verifica que la propiedad sea segura, sólida y salubre (*Safe, Sound, and Sanitary*). Techos deteriorados o fallos eléctricos deben subsanarse antes del cierre.
-3. **No aprovechar el segundo tramo de garantía (Second-Tier Entitlement)**: Si eres trasladado de base, puedes conservar tu primera vivienda en alquiler y comprar una segunda residencia principal con otro préstamo VA usando tu derecho remanente.
-4. **Olvidar las exenciones estatales de impuestos prediales**: Muchos estados conceden rebajas o la exención del 100 % del impuesto anual sobre la propiedad a veteranos con discapacidad certificada.
+Dos mecanismos exclusivos del programa VA amplifican de forma decisiva el presupuesto familiar militar:
+
+- **Tope de Concesiones del Vendedor del 4% y Buydown 2-1:** Además de los costos de cierre ordinarios asumidos por el vendedor, el VA autoriza concesiones de hasta el **4% del precio de compra** —**USD 17.000** sobre `USD 425.000`— aplicables a la tarifa VA, impuestos y seguros prepagados, liquidación de deudas de consumo o un **buydown temporal 2-1**. En el crédito financiado de `USD 434.137,50` al `5,875%`, el subsidio del buydown 2-1 cuesta **USD 9.566,49** (dejando **USD 7.433,51** disponibles dentro del tope del `4%`) y reduce la cuota P&I a **USD 2.041,48 durante el Año 1** (`3,875%` efectivo) y a **USD 2.297,49 en el Año 2** (`4,875%` efectivo) antes de estabilizarse en `USD 2.568,09` desde el Año 3.
+- **Presupuesto BAH e Ingreso Residual Regional:** En vez de rechazar automáticamente expedientes por superar un `41%` de relación deuda-ingreso (DTI), el VA evalúa el **ingreso residual**: el dinero neto que conserva el hogar cada mes tras pagar impuestos, PITI completo, deudas vigentes y `USD 0,14/pie cuadrado` de mantenimiento y servicios. Para un militar rango **E-6 destinado en la región Oeste** con **USD 3.150/mes de BAH libre de impuestos**, **USD 8.200/mes de ingreso bruto**, familia de **3 integrantes** y casa de **1.900 pies cuadrados**, el subsidio BAH por sí solo soporta un **préstamo máximo de USD 407.091,01**, mientras el ingreso residual estimado alcanza **USD 2.632,62/mes** frente al mínimo regional Oeste de **USD 990/mes** (**APRUEBA** con `USD 1.642,62` de holgura).
+
+Verifica tus ratios de deuda, ingresos netos con asignaciones exentas, presupuesto familiar mensual y reservas de emergencia mediante nuestra [Calculadora de Ratio Deuda-Ingreso](/es/calculadoras/calculadora-ratio-deuda-ingreso), la [Calculadora de Salario Neto](/es/calculadoras/calculadora-de-salario-neto), la [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto) y la [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros).
+
+## Traslados Militares (PCS), Conversión a Alquiler y Patrimonio Inmobiliario
+
+Las familias militares enfrentan traslados periódicos bajo órdenes PCS (*Permanent Change of Station*). Aunque los préstamos VA exigen ocupación inicial como vivienda principal (normalmente en los primeros `60` días tras el cierre), recibir nuevas órdenes no obliga a vender: puedes arrendar la vivienda anterior y comprar en tu siguiente destino utilizando el **derecho remanente (segundo tramo de garantía)** sujeto al límite por condado aplicable. Antes de conservar una propiedad en alquiler o adquirir un inmueble multifamiliar de 2 a 4 unidades ocupando una de ellas, proyecta flujo de caja neto y rentabilidad con nuestra [Calculadora de Bienes Raíces](/es/calculadoras/calculadora-bienes-raices), la [Calculadora de Propiedad en Alquiler](/es/calculadoras/calculadora-propiedad-alquiler) y la [Calculadora de Cap Rate](/es/calculadoras/calculadora-de-cap-rate).
+
+## Preguntas Frecuentes
+
+### ¿Cuáles son las tarifas de financiamiento VA en 2026 y quién queda exento al 0%?
+
+Según la sección `38 U.S.C. 3729`, en 2026 la tarifa VA de compra es `2,15%` en primer uso y `3,30%` en uso posterior con menos de `5%` de enganche, bajando a `1,50%` con `5%` a `9,99%` de enganche y a `1,25%` desde `10%` o más, mientras el refinanciamiento IRRRL cobra `0,50%`. Los veteranos con compensación por discapacidad ligada al servicio, retirados elegibles, condecorados con Purple Heart en servicio activo y cónyuges sobrevivientes con DIC pagan `0%`, ahorrando `USD 9.137,50` iniciales y `USD 19.458,63` a 30 años en una compra de `USD 425.000`.
+
+### ¿Por qué los préstamos VA ofrecen 0% de enganche y cero PMI frente a hipotecas FHA y convencionales?
+
+El Departamento de Asuntos de Veteranos de EE. UU. otorga una garantía federal directa (generalmente del `25%` del capital) al prestamista privado, eliminando el seguro hipotecario privado (PMI) y la prima mensual MIP de FHA. En una casa de `USD 425.000`, el préstamo VA ahorra `USD 187,97/mes` en seguro hipotecario frente a FHA con `3,5%` de enganche y `USD 252,34/mes` frente a un préstamo convencional con `5%` de enganche.
+
+### ¿Cómo funciona la regla estatutaria de recuperación de 36 meses en un refinanciamiento VA IRRRL?
+
+Bajo la `Circular VA 26-19-22` y `38 U.S.C. 3709`, un refinanciamiento VA IRRRL de tasa fija a fija debe bajar la tasa al menos `0,50%` (Beneficio Tangible Neto) y recuperar todos los costos de cierre más la tarifa IRRRL del `0,50%` en máximo `36` meses. Bajar un saldo de `USD 380.000` de `6,875%` a `5,75%` con `USD 5.100` financiados ahorra `USD 248,99/mes`, recupera el costo en `20,48` meses (cumple ambas reglas) y deja `USD 9.839,43` de ganancia neta en 5 años.
+
+### ¿Cómo aprovechar el tope del 4% en concesiones del vendedor para un buydown temporal 2-1?
+
+El programa VA permite que el vendedor pague costos de cierre habituales más hasta el `4%` del valor de la vivienda (`USD 17.000` en `USD 425.000`) en concesiones para cubrir tarifa VA, impuestos prepagados, liquidación de deudas o un buydown temporal de tasa. Financiar un buydown 2-1 cuesta `USD 9.566,49` —dejando `USD 7.433,51` libres dentro del tope del `4%`— y reduce la cuota P&I de `USD 2.568,09` a `USD 2.041,48` en el Año 1 y a `USD 2.297,49` en el Año 2.
+
+### ¿Cómo influyen el subsidio militar BAH libre de impuestos y el ingreso residual VA en la aprobación?
+
+Los prestamistas cuentan el subsidio BAH libre de impuestos dentro del ingreso calificable y el VA exige un excedente mensual de ingreso residual tras impuestos, PITI, deudas y `USD 0,14` por pie cuadrado de mantenimiento. Para un rango E-6 en la región Oeste con `USD 3.150/mes` de BAH, `USD 8.200` de ingreso bruto, familia de `3` personas y casa de `1.900` pies cuadrados, el BAH respalda un préstamo máximo de `USD 407.091,01` y el ingreso residual alcanza `USD 2.632,62` frente al mínimo Oeste de `USD 990`.
+
+### ¿Existe un límite máximo de préstamo VA en 2026 para comprar con 0% de pago inicial?
+
+Los militares y veteranos con derecho completo (*Full Entitlement*) no tienen tope federal de monto en 2026 y pueden financiar el `100%` del precio que apruebe el banco según sus ingresos y crédito. Los límites por condado solo aplican cuando existe derecho parcial, por ejemplo al conservar una hipoteca VA previa activa en otra vivienda.
+
+### ¿Cuándo conviene aportar un 5% de enganche en un segundo uso del beneficio VA?
+
+En usos posteriores con `0%` de enganche, la tarifa VA sube a `3,30%` (`USD 14.025` sobre `USD 425.000`). Aportar un `5%` de enganche (`USD 21.250`) recorta la tarifa a menos de la mitad hasta `1,50%` (`USD 6.056,25` sobre el préstamo base de `USD 403.750`), ahorrando `USD 7.968,75` de entrada más intereses compuestos durante tres décadas.
+
+### ¿Son asumibles las hipotecas VA y qué ocurre con mi derecho si la asume un comprador civil?
+
+Sí, todo préstamo VA es legalmente asumible por compradores calificados —veteranos o civiles— con aprobación crediticia del prestamista y una tarifa de asunción del `0,50%`. Sin embargo, si un no veterano asume tu préstamo, tu derecho de garantía queda retenido en esa casa hasta su liquidación total; solo otro veterano que sustituya su propio derecho libera el tuyo de inmediato.

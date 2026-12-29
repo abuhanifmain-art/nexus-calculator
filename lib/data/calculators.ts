@@ -599,52 +599,53 @@ const baseCalculators: CalculatorDef[] = [
     },
     title: "Amortization Calculator",
     category: "Financial",
-    description: "Generate monthly and annual loan amortization schedules with extra monthly, annual, or lump-sum payments, biweekly savings, and CSV export.",
+    description: "Generate monthly and annual loan amortization schedules comparing French fixed-payment vs. German fixed-principal loans, Canadian semi-annual compounding, 3-layer extra payoffs, biweekly savings, and CSV export.",
     meta: {
-      title: "Amortization Calculator — Schedule & Extra Payments",
-      description: "Free Amortization Calculator with monthly & yearly schedules, extra monthly/annual/lump-sum payoff savings, biweekly option, French/German methods & CSV.",
-      keywords: "amortization calculator, loan amortization schedule, extra payment amortization, mortgage amortization table, biweekly payoff, csv amortization schedule",
-      lastUpdated: "2026-12-18"
+      title: "Amortization Calculator 2026: Schedule & Payoff",
+      description: "Free 2026 amortization calculator with monthly & yearly schedules, French vs. German methods, Canadian compounding, extra payoffs, biweekly savings & CSV.",
+      keywords: "amortization calculator 2026, loan amortization schedule, extra payment payoff, french vs german amortization, sondertilgung, biweekly payoff csv",
+      lastUpdated: "2026-12-25"
+    },
+    translations: {
+      es: {
+        title: "Calculadora de Amortización",
+        description: "Genera tablas mensuales y anuales comparando sistema francés vs. alemán, capitalización canadiense, abonos extraordinarios, ahorro quincenal y exportación CSV.",
+        meta: {
+          title: "Calculadora Amortización 2026: Tabla y Abonos",
+          description: "Calcula cuadros de amortización 2026 mensuales y anuales: sistema francés vs. alemán, abonos extra mensuales o anuales, ahorro quincenal y descarga CSV.",
+          keywords: "calculadora amortizacion 2026, tabla amortizacion prestamo, sistema frances vs aleman, abono extra capital, pago quincenal",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculatrice d’Amortissement",
+        description: "Créez votre tableau d’amortissement mensuel et annuel : mensualités constantes (français) vs. amortissement constant (allemand), remboursements anticipés et CSV.",
+        meta: {
+          title: "Calculatrice Amortissement 2026 : Tableau Prêt",
+          description: "Générez votre tableau d’amortissement 2026 : mensualités constantes vs. amortissement constant, versements anticipés, bihebdomadaire, Canada et export CSV.",
+          keywords: "calculatrice amortissement 2026, tableau amortissement pret, annuite constante vs amortissement constant, remboursement anticipe",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Tilgungsrechner",
+        description: "Erstellen Sie exakte Monats- und Jahrestilgungspläne für Annuitätendarlehen vs. Ratentilgung inklusive 3-stufiger Sondertilgung, 14-tägiger Zahlung und CSV-Export.",
+        meta: {
+          title: "Tilgungsrechner 2026: Tilgungsplan & Sondert.",
+          description: "Kostenloser Tilgungsrechner 2026: Annuitätendarlehen vs. Ratentilgung, monatliche & jährliche Sondertilgung, Kipppunkt, kanadische Verzinsung & CSV-Export.",
+          keywords: "tilgungsrechner 2026, tilgungsplan erstellen, annuitaetendarlehen vs ratentilgung, sondertilgung berechnen, restschuld",
+          lastUpdated: "2026-12-25"
+        }
+      }
     },
     fields: [
-      {
-        id: "loanAmount",
-        label: "Loan Amount",
-        type: "currency",
-        defaultValue: 300000,
-        min: 0,
-        step: 1000,
-        helpText: "Total principal borrowed for mortgage, auto, or personal loan",
-      },
-      {
-        id: "interestRate",
-        label: "Interest Rate (APR %)",
-        type: "percent",
-        defaultValue: 6.25,
-        min: 0,
-        max: 50,
-        step: 0.05,
-        helpText: "Annual nominal interest rate (supports 0% promotional financing)",
-      },
-      {
-        id: "loanTerm",
-        label: "Loan Term (Years)",
-        type: "years",
-        defaultValue: 30,
-        min: 1,
-        max: 50,
-        step: 1,
-        helpText: "Total repayment term in years (e.g., 15 or 30 for mortgage, 5 for auto)",
-      },
-      {
-        id: "extraMonthly",
-        label: "Extra Monthly Payment",
-        type: "currency",
-        defaultValue: 0,
-        min: 0,
-        step: 50,
-        helpText: "Optional recurring extra principal applied each month to cut interest",
-      },
+      { id: "loanAmount", label: "Loan Amount", type: "currency", defaultValue: 350000, min: 0, step: 1000 },
+      { id: "interestRate", label: "Interest Rate (APR %)", type: "percent", defaultValue: 6.5, min: 0, max: 50, step: 0.05 },
+      { id: "termYears", label: "Loan Term (Years)", type: "years", defaultValue: 30, min: 1, max: 50, step: 1 },
+      { id: "method", label: "Amortization Method", type: "select", defaultValue: "fixedPayment" },
+      { id: "compounding", label: "Compounding Convention", type: "select", defaultValue: "monthly" },
+      { id: "extraMonthly", label: "Extra Monthly Payment", type: "currency", defaultValue: 250, min: 0, step: 50 },
+      { id: "extraYearly", label: "Extra Annual Payment", type: "currency", defaultValue: 2000, min: 0, step: 250 },
     ],
     logicModule: "financial"
   },
@@ -2174,71 +2175,53 @@ To engineer a flawless cross-border data transfer:
     },
     title: "Auto Loan Calculator",
     category: "Financial",
-    description: "Calculate monthly car payments with sales tax, trade-in credit, negative equity, 36–84 month comparisons, affordability, rebate vs 0% APR, and CSV amortization.",
+    description: "Calculate out-the-door car payments with state sales tax, trade-in tax credit, negative equity, 36–84 month comparisons, affordability, rebate vs. 0% APR, and CSV amortization.",
     meta: {
-      title: "Auto Loan Calculator — Car Payment, Tax & Trade-In",
-      description: "Free 2026 Auto Loan Calculator with sales tax, trade-in credit, negative equity, 36–84 mo comparison, affordability & cash rebate vs 0% APR + amortization.",
-      keywords: "auto loan calculator, car payment calculator, car loan calculator, sales tax trade in auto loan, cash rebate vs 0 apr, auto loan amortization",
-      lastUpdated: "2026-12-18"
+      title: "Auto Loan Calculator 2026: OTD, Tax & Trade-In",
+      description: "Free 2026 auto loan calculator with sales tax, trade-in credit, negative equity, reverse affordability, rebate vs. 0% APR, 36–84 mo terms & CSV export.",
+      keywords: "auto loan calculator 2026, car payment calculator, out the door car loan, sales tax trade in credit, rebate vs 0 apr, auto amortization",
+      lastUpdated: "2026-12-25"
+    },
+    translations: {
+      es: {
+        title: "Calculadora de Préstamo de Auto",
+        description: "Calcula cuotas llave en mano con impuestos, crédito por intercambio, capital negativo, asequibilidad inversa, bono efectivo vs. 0% APR y comparativa 36–84 meses.",
+        meta: {
+          title: "Calculadora Préstamo Auto 2026: Cuota e Imp.",
+          description: "Calcula cuotas de préstamo automotriz 2026 con impuestos, intercambio, saldo negativo, asequibilidad inversa, bono efectivo vs. 0% APR y tabla 36–84 meses.",
+          keywords: "calculadora prestamo auto 2026, cuota coche impuestos, bono efectivo vs 0 apr, intercambio vehiculo, tabla amortizacion auto",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculatrice de Prêt Auto",
+        description: "Calculez vos mensualités auto clé en main avec taxes, reprise, solde négatif, budget maximal inversé, remise cash vs. TAEG promo et tableau comparatif 36–84 mois.",
+        meta: {
+          title: "Calculatrice Prêt Auto 2026 : Mensualité & TAEG",
+          description: "Simulez votre prêt auto 2026 : prix clé en main, taxe, reprise, budget maximum, duel remise cash vs. TAEG promo 0 %, comparatif 36–84 mois et export CSV.",
+          keywords: "calculatrice pret auto 2026, mensualite credit voiture, reprise vehicule, remise cash vs taeg 0, tableau amortissement auto",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Autokreditrechner",
+        description: "Berechnen Sie Autokredit-Raten inkl. Steuern, Inzahlungnahme, Restschuld-Übertrag, Maximalbudget, Bar-Rabatt vs. Aktionszins und 36–84 Monats-Laufzeiten.",
+        meta: {
+          title: "Autokreditrechner 2026: Rate, Zinsen & Tausch",
+          description: "Kostenloser Autokreditrechner 2026: Monatsrate, Steuern, Inzahlungnahme, Maximalbudget, Bar-Rabatt vs. 0 %-Aktionszins, 36–84 Monate & Tilgungsplan CSV.",
+          keywords: "autokreditrechner 2026, kfz kredit berechnen, bar rabatt vs 0 prozent finanzierung, inzahlungnahme autokredit, tilgungsplan auto",
+          lastUpdated: "2026-12-25"
+        }
+      }
     },
     fields: [
-      {
-        id: "vehiclePrice",
-        label: "Vehicle Price",
-        type: "currency",
-        defaultValue: 35000,
-        min: 0,
-        step: 500,
-        helpText: "Negotiated sticker or out-the-door price of the vehicle",
-      },
-      {
-        id: "downPayment",
-        label: "Down Payment",
-        type: "currency",
-        defaultValue: 7000,
-        min: 0,
-        step: 500,
-        helpText: "Upfront cash down payment (20% recommended to avoid negative equity)",
-      },
-      {
-        id: "loanTerm",
-        label: "Loan Term (Months)",
-        type: "number",
-        defaultValue: 60,
-        min: 1,
-        max: 240,
-        step: 12,
-        helpText: "Number of monthly installments (typically 36, 48, 60, 72, or 84 months)",
-      },
-      {
-        id: "interestRate",
-        label: "Interest Rate (APR %)",
-        type: "percent",
-        defaultValue: 6.25,
-        min: 0,
-        max: 45,
-        step: 0.05,
-        helpText: "Annual Percentage Rate (supports 0% promotional dealer financing)",
-      },
-      {
-        id: "salesTaxRate",
-        label: "Sales Tax Rate (%)",
-        type: "percent",
-        defaultValue: 7,
-        min: 0,
-        max: 35,
-        step: 0.25,
-        helpText: "State and local auto sales tax percentage",
-      },
-      {
-        id: "tradeInValue",
-        label: "Trade-In Value",
-        type: "currency",
-        defaultValue: 0,
-        min: 0,
-        step: 500,
-        helpText: "Dealer trade-in appraisal for your current vehicle",
-      },
+      { id: "vehiclePrice", label: "Vehicle Price", type: "currency", defaultValue: 38000, min: 0, step: 500 },
+      { id: "downPayment", label: "Down Payment", type: "currency", defaultValue: 5000, min: 0, step: 500 },
+      { id: "tradeInValue", label: "Trade-In Value", type: "currency", defaultValue: 8000, min: 0, step: 500 },
+      { id: "loanTerm", label: "Loan Term (Months)", type: "number", defaultValue: 60, min: 12, max: 84, step: 12 },
+      { id: "interestRate", label: "Interest Rate (APR %)", type: "percent", defaultValue: 6.49, min: 0, max: 35, step: 0.05 },
+      { id: "salesTaxRate", label: "Sales Tax Rate (%)", type: "percent", defaultValue: 7, min: 0, max: 25, step: 0.25 },
+      { id: "extraMonthlyPayment", label: "Extra Monthly Payment", type: "currency", defaultValue: 100, min: 0, step: 25 },
     ],
     logicModule: "financial"
   },
