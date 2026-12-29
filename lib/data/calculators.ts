@@ -4658,14 +4658,54 @@ An amortization schedule is a complete table of periodic loan payments. It provi
     },
     title: "CD Calculator",
     category: "Financial",
-    description: "Calculate the growth and maturity value of your Certificate of Deposit (CD) with compound interest, early withdrawal penalty details, and laddering planning.",
+    description: "Calculate Certificate of Deposit (CD) maturity value, APY vs. APR, rollover compounding, CD vs. HYSA rate-cut crossover, early withdrawal switch break-even, and CD ladders.",
     meta: {
-      title: "CD Calculator | Certificate of Deposit Growth & Penalty Solver",
-      description: "Estimate your Certificate of Deposit (CD) maturity value, APY returns, compound interest, early withdrawal penalties, and savings projections.",
-      keywords: "cd calculator, certificate of deposit, cd penalty calculator, cd ladder, compounding interest, cd yield, fixed income banking",
-      lastUpdated: "2026-05-27"
+      title: "CD Calculator 2026: APY, Rollover & Break-Even",
+      description: "Calculate 2026 CD maturity value, APY vs. APR, multi-cycle rollover, after-tax and real returns, CD vs. HYSA rate-cut crossover, and early-break arbitrage.",
+      keywords: "cd calculator 2026, certificate of deposit apy calculator, cd vs hysa rate cuts, cd early withdrawal break even, cd rollover calculator",
+      lastUpdated: "2026-12-25"
     },
-    fields: [],
+    translations: {
+      es: {
+        title: "Calculadora de CD",
+        description: "Calcula el vencimiento de tu Certificado de Depósito (CD), APY vs. tasa nominal, renovación compuesta, cruce frente a cuentas de ahorro y penalidad por rescate.",
+        meta: {
+          title: "Calculadora de CD 2026: Interés, Plazo y Rescate",
+          description: "Calcula en 2026 el vencimiento de tu CD, APY vs. tasa nominal, renovación automática, rendimiento neto tras impuestos e inflación y penalidad por rescate.",
+          keywords: "calculadora de cd 2026, certificado de deposito apy, penalidad retiro anticipado cd, escalera de cd",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculateur de Compte de Dépôt",
+        description: "Calculez l'échéance de votre compte de dépôt à terme (DAT / CAT), le renouvellement composé, le rendement net après PFU 30 % et le seuil de sortie anticipée.",
+        meta: {
+          title: "Compte de Dépôt 2026 : Intérêts, PFU & Arbitrage",
+          description: "Simulez en 2026 votre compte de dépôt à terme (DAT / CAT) : intérêts composés, renouvellement, net après PFU 30 %, échelle de maturités et sortie anticipée.",
+          keywords: "calculateur compte de depot 2026, compte a terme pfu 30, interets composes dat, arbitrage sortie anticipee",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Festgeldrechner",
+        description: "Berechnen Sie Festgeld-Endkapital, Zinseszins bei Wiederanlage, Nettoertrag mit Sparer-Pauschbetrag, Festgeld vs. Tagesgeld bei Zinssenkungen und Zinstreppen.",
+        meta: {
+          title: "Festgeldrechner 2026: Zinsen, Anlage & Vergleich",
+          description: "Berechnen Sie 2026 Festgeld-Zinsen, Zinseszins und Wiederanlage inkl. Abgeltungsteuer, Sparer-Pauschbetrag, Festgeld vs. Tagesgeld und Zinstreppe.",
+          keywords: "festgeldrechner 2026, festgeld zinsen wiederanlage, festgeld vs tagesgeld, sparer pauschbetrag abgeltungsteuer",
+          lastUpdated: "2026-12-25"
+        }
+      }
+    },
+    fields: [
+      { id: "initialDeposit", label: "Initial Deposit", type: "currency", defaultValue: 25000, min: 100 },
+      { id: "apyPct", label: "Annual Percentage Yield (APY %)", type: "percent", defaultValue: 4.4, min: 0, max: 25, step: 0.05 },
+      { id: "termMonths", label: "CD Term (Months)", type: "number", defaultValue: 12, min: 3, max: 120, step: 3 },
+      { id: "rolloverCycles", label: "Rollover Cycles", type: "number", defaultValue: 1, min: 1, max: 5, step: 1 },
+      { id: "monthlyAddOn", label: "Monthly Add-On Deposit", type: "currency", defaultValue: 0, min: 0 },
+      { id: "taxRatePct", label: "Marginal Tax Rate (%)", type: "percent", defaultValue: 24, min: 0, max: 60, step: 0.5 },
+      { id: "inflationRatePct", label: "Expected Inflation (%)", type: "percent", defaultValue: 2.5, min: 0, max: 20, step: 0.1 }
+    ],
     logicModule: "financial"
   },
   {
