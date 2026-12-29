@@ -1,76 +1,88 @@
 ---
-title: "Calculadora de Salario Neto e Impuestos sobre la Nómina"
-description: "Estime su salario neto tras impuestos progresivos, seguridad social y pensión en España, Alemania, Francia y Estados Unidos con tramos vigentes en 2026."
+metaTitle: "Calculadora de Salario Neto 2026: IRPF y 14 Pagas"
+metaDescription: "Calcula tu salario neto 2026 en España (IRPF y Seguridad Social en 12 o 14 pagas), EE. UU., Alemania, Francia y Reino Unido, más sueldo bruto inverso y subidas."
 faqs:
-  - question: "¿Por qué dos empleados con el mismo salario bruto reciben importes netos tan distintos entre países?"
-    answer: "La diferencia responde al diseño de los tramos marginales progresivos del impuesto sobre la renta, el porcentaje de cotizaciones sociales del trabajador y los mínimos personales o deducciones familiares. Francia y Alemania descuentan mayores cuotas sociales que financian sanidad y pensiones públicas, mientras Estados Unidos combina impuestos federales moderados con seguros privados."
-  - question: "¿Cómo funciona el sistema alemán de clases fiscales (Steuerklasse I a VI)?"
-    answer: "En Alemania, la clase fiscal determina la retención mensual en nómina según la situación familiar: la clase I aplica a solteros, la II a familias monoparentales, la combinación III/V favorece a matrimonios con ingresos desiguales, la IV es simétrica para cónyuges y la VI grava segundos empleos sin mínimo exento. Al presentar la declaración anual, el impuesto se regulariza."
-  - question: "¿Qué distingue en Francia al trabajador Cadre del Non-Cadre al calcular el salario neto?"
-    answer: "La categoría de Cadre corresponde a directivos y técnicos titulados, lo que conlleva cotizaciones adicionales a la pensión complementaria y seguro de previsión obligatorio. Por ello, los descuentos sociales totales rondan el 25 % en un perfil Cadre frente al entorno del 22 % en un trabajador Non-Cadre."
-  - question: "¿Las aportaciones a un plan de pensiones de empresa reducen los impuestos en el mismo ejercicio?"
-    answer: "Sí. En la mayoría de sistemas fiscales, las contribuciones del trabajador a planes de pensiones de empleo cualificados o planes 401(k) se deducen antes de aplicar la escala progresiva del impuesto sobre la renta, rebajando el tipo marginal efectivo sin reducir necesariamente la base de cotización social."
-  - question: "¿En España es mejor recibir el salario neto en 12 o en 14 pagas anuales?"
-    answer: "El importe neto anual total y la tributación por IRPF son exactamente idénticos en ambas modalidades, ya que el impuesto grava la renta anual acumulada. La única diferencia reside en la distribución de tesorería: con 12 pagas prorrateadas percibe mayor liquidez mensual, mientras que con 14 pagas concentra dos mensualidades dobles en verano y diciembre."
+  - question: "¿Cuánto sueldo neto mensual queda con EUR 42.000 brutos en España en 2026?"
+    answer: "Con EUR 42.000 brutos anuales en España (6,47 por ciento Seguridad Social = EUR 2.717,40 e IRPF progresivo estimado de EUR 8.441,56), tu salario neto anual es EUR 30.841,04 (73,43 por ciento conservado): EUR 2.570,09 al mes en 12 pagas o EUR 2.202,93 en 14 pagas."
+  - question: "¿Qué diferencia real hay entre cobrar en 12 pagas o en 14 pagas?"
+    answer: "El sueldo neto anual total y el IRPF son idénticos en ambas modalidades. En 14 pagas las dos pagas extraordinarias de verano y Navidad se perciben aparte (EUR 2.202,93 por paga sobre EUR 42.000 brutos), mientras que en 12 pagas vienen prorrateadas cada mes (EUR 2.570,09)."
+  - question: "¿Qué salario bruto anual necesito negociar para cobrar EUR 2.500 netos al mes?"
+    answer: "Con nuestro calculador inverso de neto a bruto para España en 2026, recibir EUR 2.500 netos mensuales en 12 pagas (EUR 30.000 netos al año) requiere negociar aproximadamente EUR 40.573 brutos anuales, equivalente a un multiplicador bruto/neto de 1,35x."
+  - question: "¿Por qué de una subida salarial conservo un porcentaje menor que de mi sueldo base?"
+    answer: "El IRPF progresivo aplica tu tramo marginal más alto sobre cada euro adicional mientras tu sueldo base aprovecha el mínimo personal y los tramos inferiores. En España sobre EUR 42.000 brutos, una subida de EUR 5.000 genera EUR 2.946,19 netos (58,9 por ciento conservado frente al 73,4 por ciento base)."
+  - question: "¿Cuánto neto queda en Estados Unidos con USD 85.000 brutos en 2026?"
+    answer: "En EE. UU. (soltero, 6 por ciento plan 401k = USD 5.100, USD 2.400 seguro médico y 5 por ciento impuesto estatal), los impuestos federales (USD 8.220), estatales (USD 3.875) y FICA (USD 6.318,90) dejan USD 59.086,10 netos al año (USD 4.923,84 al mes o USD 2.272,54 catorcenales)."
+  - question: "¿Cómo afecta la clase fiscal (Steuerklasse I vs. III) al sueldo neto en Alemania?"
+    answer: "Con EUR 60.000 brutos en Alemania (2 por ciento bAV), Steuerklasse I/IV deja EUR 3.081,13 netos mensuales (61,62 por ciento), mientras que Steuerklasse III eleva el neto mensual a EUR 3.461,71 (69,23 por ciento, es decir +EUR 380,58 extra cada mes)."
+  - question: "¿Qué diferencia existe en Francia entre estatus Cadre y Non-Cadre?"
+    answer: "Los trabajadores Cadre cotizan en torno al 25 por ciento en seguridad social frente al 22 por ciento aproximado de Non-Cadre antes del impuesto sobre la renta (PAS). Sobre EUR 52.000 brutos como Cadre quedan EUR 35.050,11 netos al año (EUR 2.920,84 al mes)."
+  - question: "¿Cómo funciona la trampa fiscal británica de las GBP 100.000 en 2026/27?"
+    answer: "En Reino Unido el mínimo exento de GBP 12.570 se reduce en GBP 1 por cada GBP 2 ganados entre GBP 100.000 y GBP 125.140, generando un tipo marginal efectivo del 62 por ciento (60 por ciento renta + 2 por ciento NI) que deja solo GBP 3.800 netos de un aumento de GBP 10.000."
 ---
 
-Conocer la diferencia exacta entre el salario bruto contractual y el salario neto resulta esencial para negociar ofertas laborales, planificar presupuestos familiares o evaluar una reubicación internacional. Las retenciones fiscales, cotizaciones sociales y aportaciones a planes de pensión pueden absorber entre el `20 %` y el `45 %` del bruto según el país y los ingresos.
+# Calculadora de Salario Neto 2026: IRPF, Seguridad Social, 14 Pagas y Neto a Bruto
 
-Nuestra calculadora desglosa cada deducción para mostrar el salario líquido anual y mensual. Integra la lógica progresiva aplicada en España (IRPF), Alemania (*Steuerklasse* y *Sozialversicherung*), Francia (*Salaire Brut Net*, estatuto *Cadre* y *Non-Cadre*) y Estados Unidos 2026 junto con las cuotas FICA, permitiendo comparar escenarios internacionales con precisión.
+Conocer tu **salario neto real** antes de aceptar una oferta laboral o negociar una subida salarial es imprescindible en 2026. Entre la **Seguridad Social** (`6,47%` en España con tope de `EUR 58.914`, FICA en EE. UU. o cotizaciones alemanas y francesas) y la escala progresiva del **IRPF**, la brecha entre el sueldo bruto pactado y el ingreso en tu cuenta bancaria oscila entre el `25%` y el `40%`.
 
-## Fórmula general, variables y metodologías nacionales
+Combina este motor de 5 países con nuestra [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos), [Calculadora de Salario](/es/calculadoras/calculadora-de-salario) y [Calculadora de Salario Quincenal](/es/calculadoras/calculadora-de-salario-quincenal) para auditar tu nómina euro a euro.
 
-La conversión del salario bruto anual en remuneración neta disponible sigue una estructura sustractiva común en todas las economías desarrolladas:
+## Fórmula del Salario Neto Anual y Cotizaciones Topadas
 
-`Salario neto = Salario bruto − Impuesto sobre la renta progresivo − Seguridad social − Aportación pre-impuestos a pensión`
+Tu ingreso neto anual resulta de restar al salario bruto `G` los aportes previos a impuestos (`B_pre`), el impuesto progresivo sobre la renta (`T_inc`) y las cotizaciones sociales del empleado sujetas al tope máximo legal (`C_tope`):
 
-Cada jurisdicción aplica reglas diferenciadas sobre estos cuatro componentes:
+$$\text{Neto}_{\text{anual}} = G - B_{\text{pre}} - T_{\text{inc}}(G - B_{\text{pre}} - D_{\text{est}}) - S_{\text{emp}}(\min(G, C_{\text{tope}}))$$
 
-- **España (IRPF y Seguridad Social)**: el Impuesto sobre la Renta combina tarifa estatal y autonómica progresivas por tramos, minoradas por el mínimo personal y familiar. Las cuotas del trabajador indefinido incluyen contingencias comunes (`4,70 %`), desempleo (`1,55 %`), formación profesional (`0,10 %`) y Mecanismo de Equidad Intergeneracional (`0,13 %`), sumando en torno al `6,48 %` hasta la base máxima.
-- **Alemania (*Steuerklasse* y *Sozialversicherung*)**: asigna seis clases fiscales (`I` a `VI`) para modular la retención mensual. Paralelamente, la *Sozialversicherung* reparte casi al `50 %` entre empresa y empleado las cuotas de pensión, salud, dependencia y desempleo, rondando el `20 %` a cargo del trabajador dentro de los topes salariales.
-- **Francia (*Cadre* frente a *Non-Cadre*)**: tras deducir las cotizaciones salariales —cercanas al `22 %` para empleados *Non-Cadre* y al `25 %` para ejecutivos *Cadre*— se obtiene el salario neto previo al impuesto, sobre el que se aplica la retención progresiva en origen.
-- **Estados Unidos 2026 (Federal + FICA)**: el contribuyente aplica la deducción estándar federal y sus aportaciones pre-impuestos a planes `401(k)` o cuentas sanitarias antes de calcular los tramos federales de 2026. Adicionalmente, FICA descuenta un `6,20 %` para Seguridad Social hasta el tope anual y un `1,45 %` sin límite para Medicare (más un `0,90 %` extra en rentas altas).
+## Comparativa Internacional 2026: España, Alemania, Francia, EE. UU. y Reino Unido
 
-## Ejemplo práctico paso a paso en España (euros)
+| Escenario Motor 2026 | Bruto Anual | IRPF / Renta | Seguridad Social | Aporte Retiro | Neto Anual | Neto Mensual (`12x`) | % Neto | Bruto Inverso Meta |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **España (`14` Pagas, IRPF + SS)** | EUR 42.000 | EUR 8.442 | EUR 2.717 | EUR 0 | **EUR 30.841** | **EUR 2.570** (`2.203` × 14) | 73,4% | `EUR 40.573` para `2.500/mes` |
+| **EE. UU. Soltero (`6%` 401k, `5%` Est.)** | USD 85.000 | USD 12.095 | USD 6.319 | USD 5.100 | **USD 59.086** | **USD 4.924** | 69,5% | `USD 96.340` para `5.500/mes` |
+| **Alemania Stkl. I/IV (`2%` bAV)** | EUR 60.000 | EUR 9.390 | EUR 12.436 | EUR 1.200 | **EUR 36.974** | **EUR 3.081** | 61,6% | `EUR 70.246` para `3.500/mes` |
+| **Alemania Stkl. III (`2%` bAV)** | EUR 60.000 | EUR 4.823 | EUR 12.436 | EUR 1.200 | **EUR 41.541** | **EUR 3.462** | 69,2% | Ventaja `+EUR 381/mes` |
+| **Francia Cadre (`25%` Cotis.)** | EUR 52.000 | EUR 3.950 | EUR 13.000 | EUR 0 | **EUR 35.050** | **EUR 2.921** | 67,4% | `EUR 58.187` para `3.200/mes` |
+| **Reino Unido PAYE (`5%` Pensión)** | GBP 55.000 | GBP 8.332 | GBP 3.056 | GBP 2.750 | **GBP 40.862** | **GBP 3.405** | 74,3% | `GBP 57.065` para `3.500/mes` |
 
-Considere un profesional residente en España con contrato indefinido, sin hijos a cargo, un salario bruto anual de `42 000,00 €` y una aportación anual de `1 500,00 €` a un plan de pensiones de empleo que reduce su base del IRPF.
+## El Impacto Marginal Real de Una Subida Salarial o Bono
 
-1. **Cotizaciones a la Seguridad Social**:
-   Aplicando el tipo conjunto de trabajador indefinido del `6,48 %`:
-   `Seguridad Social = 42 000,00 × 0,0648 = 2 721,60 €` anuales.
+En cualquier sistema fiscal progresivo, los aumentos salariales tributan en tu tramo más alto: en España una subida de `EUR 5.000` sobre `EUR 42.000` conserva **`EUR 2.946,19` (`58,9%`)**; en Alemania sobre `EUR 60.000` una subida de `EUR 6.000` conserva **`EUR 2.971,44` (`49,5%`)**; y en EE. UU. sobre `USD 85.000` un bono de `USD 10.000` retiene **`USD 6.097,00` (`61,0%`)**.
 
-2. **Base liquidable aproximada**:
-   Al salario bruto se le restan las cotizaciones sociales (`2 721,60 €`), la aportación al plan de pensiones (`1 500,00 €`) y la reducción general de `2 000,00 €` por otros gastos deducibles:
-   `Base liquidable = 42 000,00 − 2 721,60 − 1 500,00 − 2 000,00 = 35 778,40 €`.
+## Planifica Tu Economía Personal a Partir de Tu Salario Neto
 
-3. **Escala progresiva agregada (referencia 2026)**:
-   - Primeros `12 450,00 €` al `19 %`: `2 365,50 €`
-   - De `12 450,00 €` a `20 200,00 €` (`7 750,00 €`) al `24 %`: `1 860,00 €`
-   - De `20 200,00 €` a `35 200,00 €` (`15 000,00 €`) al `30 %`: `4 500,00 €`
-   - De `35 200,00 €` a `35 778,40 €` (`578,40 €`) al `37 %`: `214,01 €`
-   La cuota bruta suma `8 939,51 €`. Restando el mínimo personal (`5 550,00 € × 19 % = 1 054,50 €`), el IRPF anual asciende a `7 885,01 €` (retención efectiva del `18,77 %`).
+- **Tarifas Horarias y Remuneración Variable:** Evalúa tu valor real por hora, recargos y comisiones con [Salario Anual a Hora](/es/calculadoras/calculadora-de-salario-anual-a-por-hora), [Salario por Hora a Anual](/es/calculadoras/calculadora-de-salario-por-hora-a-anual), [Horas Extras](/es/calculadoras/calculadora-de-horas-extras), [Comisiones](/es/calculadoras/calculadora-de-comisiones) e [Impuesto por Matrimonio](/es/calculadoras/calculadora-impuesto-matrimonio).
+- **Retiro y Ahorro Fiscal:** Optimiza aportes deducibles y proyecciones de jubilación mediante [Crecimiento 401(k)](/es/calculadoras/calculadora-de-crecimiento-401k), [Calculadora 401(k)](/es/calculadoras/calculadora-401k), [Jubilación](/es/calculadoras/calculadora-de-jubilacion), [FIRE Retiro Anticipado](/es/calculadoras/calculadora-fire-retiro-anticipado) y [Seguro Social](/es/calculadoras/calculadora-de-seguro-social).
+- **Presupuesto, Vivienda e Inflación:** Asigna tu neto mensual con precisión utilizando la [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto), [Ahorros](/es/calculadoras/calculadora-de-ahorros), [Cuenta de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento), [Asequibilidad de Vivienda](/es/calculadoras/calculadora-asequibilidad-vivienda), [Alquiler](/es/calculadoras/calculadora-de-alquiler), [Ratio Deuda-Ingreso](/es/calculadoras/calculadora-ratio-deuda-ingreso), [Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto), [Inflación](/es/calculadoras/calculadora-de-inflacion) e [IVA](/es/calculadoras/calculadora-iva).
 
-4. **Salario neto resultante**:
-   `Salario neto anual = 42 000,00 − 7 885,01 − 2 721,60 − 1 500,00 = 29 893,39 €`.
-   Equivale a `2 491,12 €` mensuales en `12 pagas` o `2 135,24 €` en `14 pagas`.
+## Preguntas Frecuentes
 
-## Comparativa internacional de carga fiscal y cotizaciones (soltero sin hijos)
+### ¿Cuánto sueldo neto mensual queda con EUR 42.000 brutos en España en 2026?
 
-La tabla resume las diferencias estructurales para un salario de referencia de `50 000 €` (o `55 000 USD` en Estados Unidos):
+Con `EUR 42.000` brutos anuales en España (`6,47%` Seguridad Social = `EUR 2.717,40` e IRPF progresivo estimado de `EUR 8.441,56`), tu salario neto anual es `EUR 30.841,04` (`73,43%` conservado): `EUR 2.570,09` al mes en `12` pagas o `EUR 2.202,93` en `14` pagas.
 
-| Jurisdicción y régimen | Bruto referencia | Seguridad social | Impuesto renta | Neto aproximado | Porcentaje neto | Rasgo distintivo |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| España (IRPF general) | 50 000 € | ~3 240 € (6,48 %) | ~11 250 € | ~35 510 € | 71,0 % | Tarifa dual estatal y autonómica |
-| Alemania (*Steuerklasse I*) | 50 000 € | ~10 350 € (~20,7 %) | ~7 350 € | ~32 300 € | 64,6 % | Alta carga de *Sozialversicherung* |
-| Alemania (*Steuerklasse III*) | 50 000 € | ~10 350 € (~20,7 %) | ~2 850 € | ~36 800 € | 73,6 % | Menor retención para matrimonio |
-| Francia (*Non-Cadre*) | 50 000 € | ~11 000 € (~22,0 %) | ~4 600 € | ~34 400 € | 68,8 % | Cuotas elevadas más retención CSG |
-| Francia (*Cadre*) | 50 000 € | ~12 500 € (~25,0 %) | ~4 200 € | ~33 300 € | 66,6 % | Pensión complementaria obligatoria |
-| EE. UU. Federal 2026 + FICA | 55 000 USD | 4 208 USD (7,65 %) | ~4 450 USD | ~46 342 USD | 84,3 % | Sin impuesto estatal ni seguro médico |
+### ¿Qué diferencia real hay entre cobrar en 12 pagas o en 14 pagas?
 
-## Estrategias de optimización, errores habituales y advertencias
+El sueldo neto anual total y el IRPF son idénticos en ambas modalidades. En `14` pagas las dos pagas extraordinarias de verano y Navidad se perciben aparte (`EUR 2.202,93` por paga sobre `EUR 42.000` brutos), mientras que en `12` pagas vienen prorrateadas cada mes (`EUR 2.570,09`).
 
-Un error frecuente es rechazar un aumento salarial por miedo a «saltar de tramo». En todos los sistemas progresivos, el tipo marginal superior grava únicamente el exceso sobre el umbral anterior, nunca el salario completo; un mayor sueldo bruto siempre eleva el neto disponible, salvo casos aislados de pérdida brusca de subsidios condicionados.
+### ¿Qué salario bruto anual necesito negociar para cobrar EUR 2.500 netos al mes?
 
-Conviene también distinguir entre retención mensual y cuota definitiva. En Alemania, elegir `III/V` mejora la liquidez mensual, pero obliga a declarar conjuntamente y puede exigir pagos posteriores. En España, ajustar voluntariamente la retención cuando ha tenido dos pagadores en el año evita liquidaciones adversas en la declaración de la Renta.
+Con nuestro calculador inverso de neto a bruto para España en 2026, recibir `EUR 2.500` netos mensuales en `12` pagas (`EUR 30.000` netos al año) requiere negociar aproximadamente `EUR 40.573` brutos anuales, equivalente a un multiplicador bruto/neto de `1,35x`.
 
-*Nota informativa: las cifras tienen carácter orientativo y no sustituyen el asesoramiento fiscal profesional. Comunidades autónomas españolas, estados estadounidenses y aseguradoras alemanas aplican coeficientes propios.*
+### ¿Por qué de una subida salarial conservo un porcentaje menor que de mi sueldo base?
+
+El IRPF progresivo aplica tu tramo marginal más alto sobre cada euro adicional mientras tu sueldo base aprovecha el mínimo personal y los tramos inferiores. En España sobre `EUR 42.000` brutos, una subida de `EUR 5.000` genera `EUR 2.946,19` netos (`58,9%` conservado frente al `73,4%` base).
+
+### ¿Cuánto neto queda en Estados Unidos con USD 85.000 brutos en 2026?
+
+En EE. UU. (soltero, `6%` plan 401k = `USD 5.100`, `USD 2.400` seguro médico y `5%` impuesto estatal), los impuestos federales (`USD 8.220`), estatales (`USD 3.875`) y FICA (`USD 6.318,90`) dejan `USD 59.086,10` netos al año (`USD 4.923,84` al mes o `USD 2.272,54` catorcenales).
+
+### ¿Cómo afecta la clase fiscal (Steuerklasse I vs. III) al sueldo neto en Alemania?
+
+Con `EUR 60.000` brutos en Alemania (`2%` bAV), Steuerklasse I/IV deja `EUR 3.081,13` netos mensuales (`61,62%`), mientras que Steuerklasse III eleva el neto mensual a `EUR 3.461,71` (`69,23%`, es decir `+EUR 380,58` extra cada mes).
+
+### ¿Qué diferencia existe en Francia entre estatus Cadre y Non-Cadre?
+
+Los trabajadores Cadre cotizan en torno al `25%` en seguridad social frente al `22%` aproximado de Non-Cadre antes del impuesto sobre la renta (PAS). Sobre `EUR 52.000` brutos como Cadre quedan `EUR 35.050,11` netos al año (`EUR 2.920,84` al mes).
+
+### ¿Cómo funciona la trampa fiscal británica de las GBP 100.000 en 2026/27?
+
+En Reino Unido el mínimo exento de `GBP 12.570` se reduce en `GBP 1` por cada `GBP 2` ganados entre `GBP 100.000` y `GBP 125.140`, generando un tipo marginal efectivo del `62%` (`60%` renta + `2%` NI) que deja solo `GBP 3.800` netos de un aumento de `GBP 10.000`.

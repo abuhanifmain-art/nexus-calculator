@@ -1,70 +1,88 @@
 ---
-title: "Brutto-Netto-Rechner – Nettogehalt, Steuerklassen & Abzüge exakt berechnen"
-description: "Berechnen Sie Ihr Nettogehalt präzise: Lohnsteuer, Sozialversicherung, Steuerklassen I bis VI sowie internationale Systeme (USA 2026, Frankreich, Spanien)."
+metaTitle: "Brutto-Netto-Rechner 2026: Steuerklasse & Abzüge"
+metaDescription: "Berechnen Sie 2026 Ihr Nettogehalt in Deutschland (Steuerklasse I/IV & III, Lohnsteuer, SV, bAV) sowie USA, Frankreich, Spanien & UK inkl. Netto-zu-Brutto."
 faqs:
-  - question: "Wie unterscheiden sich die deutschen Steuerklassen I bis VI bei der Gehaltsabrechnung?"
-    answer: "Die Steuerklassen regeln den monatlichen Lohnsteuerabzug: Klasse I gilt für Ledige, Klasse II berücksichtigt den Entlastungsbetrag für Alleinerziehende, Klasse III/V sowie IV/IV (mit oder ohne Faktor) richten sich an Verheiratete und eingetragene Lebenspartner, während Klasse VI bei einem zweiten oder weiteren steuerpflichtigen Arbeitsverhältnis greift."
-  - question: "Warum verringert die betriebliche Altersvorsorge (bAV) meine Abzüge?"
-    answer: "Beiträge zur betrieblichen Altersvorsorge per Entgeltumwandlung werden direkt vom Bruttogehalt abgezogen, bevor Lohnsteuer und Sozialversicherungsbeiträge berechnet werden. Innerhalb der gesetzlichen Höchstgrenzen nach § 3 Nr. 63 EStG sinkt damit Ihr zu versteuerndes Einkommen und Sie sparen im Vergleich zum Netto-Sparen spürbar Steuern und Abgaben."
-  - question: "Wie berechnet sich das Nettogehalt in den USA 2026 im Vergleich zu Deutschland?"
-    answer: "In den USA ziehen Arbeitgeber neben der progressiven Bundessteuer (Federal Income Tax 2026 unter Berücksichtigung des Standardabzugs) die gesetzlichen FICA-Abgaben ab: 6,2 % Social Security bis zur Beitragsbemessungsgrenze und 1,45 % Medicare ohne Obergrenze, plus eventuelle Staatssteuern. Vorsteuer-Beiträge wie ein 401(k)-Plan senken das steuerpflichtige Einkommen."
-  - question: "Welche Besonderheit gilt in Frankreich bei Cadre und Non-Cadre?"
-    answer: "Das französische Arbeits- und Sozialrecht unterscheidet zwischen einfachen Angestellten (Non-Cadre) und leitenden bzw. hochqualifizierten Fachkräften (Cadre). Beschäftigte im Cadre-Status zahlen höhere Beiträge an die Zusatzrentenkasse AGIRC-ARRCO und eine spezifische Rücklage (APEC), wodurch die gesamten Sozialabgaben bei rund 23 % bis 25 % liegen, bevor die Quellensteuer (Prélèvement à la source) greift."
-  - question: "Wie funktioniert die Einkommensteuer (IRPF) beim Nettogehalt in Spanien?"
-    answer: "In Spanien werden vom Bruttolohn zunächst rund 6,35 % bis 6,48 % Arbeitnehmerbeiträge zur Seguridad Social abgezogen. Darauf folgt der Einbehalt für die progressive Einkommensteuer (IRPF), die sich aus einem staatlichen Tarif und einem je nach Autonomer Gemeinschaft (z. B. Madrid oder Katalonien) leicht abweichenden Regionaltarif zusammensetzt."
+  - question: "Wie viel Netto bleibt 2026 bei EUR 60.000 Brutto in Steuerklasse I?"
+    answer: "Bei EUR 60.000 Jahresbrutto in Deutschland (Steuerklasse I/IV, 2 Prozent bAV = EUR 1.200, ohne Kirchensteuer) fallen rund EUR 9.390,30 Lohnsteuer und EUR 12.436,20 Sozialabgaben (RV, AV, KV, PV) an—übrig bleiben EUR 36.973,50 Jahresnetto bzw. EUR 3.081,13 netto pro Monat (61,62 Prozent Netto-Quote)."
+  - question: "Wie stark steigt das monatliche Netto in Steuerklasse III gegenüber Steuerklasse I?"
+    answer: "Durch das Ehegattensplitting in Steuerklasse III halbiert sich die Lohnsteuerlast bei EUR 60.000 Brutto von EUR 9.390,30 auf EUR 4.823,22. Das Monatsnetto steigt von EUR 3.081,13 auf EUR 3.461,71—exakt EUR 380,58 mehr Netto pro Monat (69,23 Prozent Quote)."
+  - question: "Welches Bruttogehalt brauche ich 2026 für EUR 3.500 Netto im Monat?"
+    answer: "Mit unserem Netto-zu-Brutto-Rückwärtsrechner erfordert ein Wunsch-Monatsnetto von EUR 3.500 in Steuerklasse I (EUR 42.000 Jahresnetto, 2 Prozent bAV) ein Jahresbruttogehalt von rund EUR 70.246—entsprechend einem Brutto-Netto-Faktor von 1,67x."
+  - question: "Was bleibt bei einer Gehaltserhöhung von EUR 6.000 in Deutschland netto übrig?"
+    answer: "Weil jeder zusätzliche Euro im hohen Grenzsteuersatz liegt und bis zu den Beitragsbemessungsgrenzen (EUR 69.750 KV/PV bzw. EUR 101.400 RV/AV) voll sozialversicherungspflichtig ist, bleiben von EUR 6.000 Gehaltserhöhung auf EUR 60.000 nur EUR 2.971,44 netto (49,5 Prozent Verbleibsquote)."
+  - question: "Wie senkt die betriebliche Altersvorsorge (bAV) meine Lohnsteuer und SV-Beiträge?"
+    answer: "Beiträge per Entgeltumwandlung in eine bAV bleiben 2026 bis 8 Prozent der BBG Rentenversicherung (EUR 8.112/Jahr) steuerfrei und bis 4 Prozent (EUR 4.056/Jahr) sozialversicherungsfrei, wodurch sich das steuerpflichtige Brutto spürbar reduziert."
+  - question: "Wie viel Netto bleibt im Vergleich in den USA bei USD 85.000 Brutto?"
+    answer: "Ein Single in den USA mit USD 85.000 Brutto (6 Prozent 401k = USD 5.100, USD 2.400 Health/HSA, 5 Prozent State Tax) behält nach USD 8.220 Federal Tax, USD 3.875 State Tax und USD 6.318,90 FICA exakt USD 59.086,10 Jahresnetto bzw. USD 4.923,84/Monat (69,51 Prozent)."
+  - question: "Wie fallen die Abzüge in Frankreich (Cadre) und Spanien (14 Gehälter) aus?"
+    answer: "In Frankreich behält ein Cadre bei EUR 52.000 Brutto nach 25 Prozent Sozialabgaben und Einkommensteuer EUR 35.050,11 netto (EUR 2.920,84/Monat, 67,4 Prozent). In Spanien ergeben EUR 42.000 Brutto nach 6,47 Prozent SS und IRPF genau EUR 30.841,04 netto (EUR 2.570,09 × 12 oder EUR 2.202,93 × 14)."
+  - question: "Was ist die britische GBP 100.000-Steuerfalle im PAYE-System 2026/27?"
+    answer: "Ab GBP 100.000 Einkommen schmilzt der britische Grundfreibetrag von GBP 12.570 um GBP 1 je GBP 2 Zusatzverdienst ab. Zusammen mit 2 Prozent National Insurance entsteht zwischen GBP 100.000 und GBP 125.140 eine Grenzbelastung von 62 Prozent (nur GBP 3.800 netto bei GBP 10.000 Erhöhung)."
 ---
 
-Ihr tatsächliches Nettogehalt ergibt sich, indem vom vereinbarten Bruttoarbeitslohn sämtliche gesetzlichen Abzüge für progressive Einkommensteuer, Sozialversicherung sowie steuerbegünstigte Vorsteuer-Abzüge wie die betriebliche Altersvorsorge abgezogen werden. Je nach Steuerklasse, Familienstand, Krankenversicherungsbeitrag und Land können zwischen `22 %` und über `45 %` Ihres Bruttoeinkommens einbehalten werden.
+# Brutto-Netto-Rechner 2026: Lohnsteuer, Steuerklasse, Sozialabgaben & Netto-zu-Brutto
 
-Eine exakte Brutto-Netto-Kalkulation schafft Planungssicherheit bei Gehaltsverhandlungen, einem Arbeitsplatzwechsel oder einer Entsendung ins Ausland. Da Lohnsteuertarife progressiv verlaufen und Sozialabgaben oft an feste Beitragsbemessungsgrenzen gekoppelt sind, weicht der Grenzsteuersatz auf eine Gehaltserhöhung deutlich vom durchschnittlichen Abzugssatz ab.
+Das vertragliche Jahresbrutto ist nur die Ausgangszahl—entscheidend für Lebensstandard, Miete und Vermögensaufbau ist das **tatsächliche Monatsnetto auf dem Konto**. In Deutschland bestimmen 2026 der angehobene **Grundfreibetrag (`EUR 12.348`)**, die gewählte **Steuerklasse (`I/IV` vs. `III`)**, die **Beitragsbemessungsgrenzen** (`EUR 101.400` RV/AV und `EUR 69.750` KV/PV) sowie Zusatzbeitrag, Pflegeversicherung und bAV-Entgeltumwandlung über jeden Euro Abzug.
 
-## Mathematische Formel, Variablen und Abzugssystematik
+Verbinden Sie diesen 5-Länder-Gehaltsrechner mit unserem [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner), dem [Gehaltsrechner](/de/rechner/gehaltsrechner) und dem [Zweiwöchentlichen Gehaltsrechner](/de/rechner/zweiwochentliches-gehalt-rechner), um Angebote im In- und Ausland objektiv zu vergleichen.
 
-Die Grundstruktur jeder Gehaltsabrechnung im DACH-Raum sowie in großen westlichen Wirtschaftsräumen folgt einer klaren Abzugskaskade:
+## Grundformel für das Jahresnetto mit Beitragsbemessungsgrenzen
 
-`Nettogehalt = Bruttogehalt − Vorsteuer-Vorsorge − Progressive Einkommensteuer − Sozialversicherung`
+Das verfügbare Jahresnetto ergibt sich aus dem Bruttogehalt `G` abzüglich steuerbegünstigter Vorsorge (`B_pre`), progressiver Lohnsteuer (`T_inc` nach Grundfreibetrag und Pauschbeträgen `D_std`) sowie gedeckelter Arbeitnehmer-Sozialabgaben (`S_emp`):
 
-Maßgeblich für das Ergebnis sind folgende fünf Komponenten, wobei das steuerliche und sozialversicherungsrechtliche Brutto je nach Vorsorgebetrag voneinander abweichen können:
+$$\text{Netto}_{\text{Jahr}} = G - B_{\text{pre}} - T_{\text{inc}}(G - B_{\text{pre}} - D_{\text{std}}) - S_{\text{emp}}(\min(G, C_{\text{BBG}}))$$
 
-* **Bruttogehalt:** Vertraglich vereinbartes Grundgehalt zuzüglich steuer- und beitragspflichtiger Zulagen, Sachbezüge oder variabler Boni.
-* **Vorsteuer-Abzüge (z. B. Entgeltumwandlung / bAV):** Sparbeiträge für die betriebliche Altersvorsorge (in Deutschland bis zu `8 %` der Beitragsbemessungsgrenze der Rentenversicherung steuerfrei und `4 %` sozialversicherungsfrei; in den USA vergleichbar mit Vorsteuer-Beiträgen in einen `401(k)`-Plan).
-* **Progressive Einkommensteuer:** In Deutschland die Lohnsteuer nach § 32a EStG inklusive gegebenenfalls anfallendem Solidaritätszuschlag (erst ab hoher Steuerlast für Spitzenverdiener) und `8 %` bzw. `9 %` Kirchensteuer. Die Steuerklassen I bis VI steuern dabei lediglich den monatlichen Vorauszahlungsabzug.
-* **Sozialversicherung (Arbeitnehmeranteil):** Umfasst in Deutschland die Rentenversicherung (`9,30 %`), Arbeitslosenversicherung (`1,30 %`), gesetzliche Krankenversicherung (`7,30 %` Grundbeitrag plus halber kassenindividueller Zusatzbeitrag) sowie die Pflegeversicherung (mit Zuschlag für Kinderlose oder Abschlägen ab dem zweiten Kind). Oberhalb der jeweiligen Beitragsbemessungsgrenzen steigen diese Abzüge nicht weiter an.
-* **Internationale Systeme im Überblick:** Das **US-Bundessteuersystem 2026** kombiniert sieben progressive Tarifstufen nach Abzug der Standardpauschale mit den **FICA-Abgaben** (`6,2 %` Rentenbeitrag bis zur Obergrenze plus `1,45 %` Krankenbeitrag sowie `0,9 %` Zusatzabgabe für Spitzenverdiener). **Frankreich** trennt bei den Sozialabgaben zwischen einfachen Angestellten (*Non-Cadre*, ca. `21 %–22 %`) und leitenden Angestellten (*Cadre*, ca. `23 %–25 %` durch höhere Zusatzrentenbeiträge) vor Abzug der Einkommensteuer. **Spanien** kombiniert rund `6,48 %` Sozialabgaben mit der progressiven **IRPF** aus staatlichem und regionalem Tarif.
+## 5-Länder-Gehaltsvergleich 2026 (Motor-Benchmarks Verifiziert)
 
-## Schritt-für-Schritt-Rechenbeispiel in Euro (Deutschland)
+| Profil (Motor 2026) | Jahresbrutto | Einkommenst. | Sozialabgaben | Vorsorge / bAV | Jahresnetto | Monatsnetto (`12x`) | Netto-Quote | Rückwärts-Brutto Ziel |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **DE Steuerklasse I/IV (`2%` bAV)** | EUR 60.000 | EUR 9.390 | EUR 12.436 | EUR 1.200 | **EUR 36.974** | **EUR 3.081** | 61,6% | `EUR 70.246` für `3.500/M.` |
+| **DE Steuerklasse III (`2%` bAV)** | EUR 60.000 | EUR 4.823 | EUR 12.436 | EUR 1.200 | **EUR 41.541** | **EUR 3.462** | 69,2% | Splitting `+EUR 381/M.` |
+| **Frankreich Cadre (`25%` SV)** | EUR 52.000 | EUR 3.950 | EUR 13.000 | EUR 0 | **EUR 35.050** | **EUR 2.921** | 67,4% | `EUR 58.187` für `3.200/M.` |
+| **Spanien IRPF (`14` Gehälter)** | EUR 42.000 | EUR 8.442 | EUR 2.717 | EUR 0 | **EUR 30.841** | **EUR 2.570** (`2.203` × 14) | 73,4% | `EUR 40.573` für `2.500/M.` |
+| **USA Single (`6%` 401k, `5%` State)** | USD 85.000 | USD 12.095 | USD 6.319 | USD 5.100 | **USD 59.086** | **USD 4.924** | 69,5% | `USD 96.340` für `5.500/M.` |
+| **UK PAYE (`5%` Pension)** | GBP 55.000 | GBP 8.332 | GBP 3.056 | GBP 2.750 | **GBP 40.862** | **GBP 3.405** | 74,3% | `GBP 57.065` für `3.500/M.` |
 
-Betrachten wir eine alleinstehende Arbeitnehmerin (keine Kinder, nicht kirchensteuerpflichtig) in Deutschland mit **Steuerklasse I**, einem Bruttomonatsgehalt von `5.000,00 €` (`60.000,00 €` jährlich) und `200,00 €` Entgeltumwandlung in die betriebliche Altersvorsorge.
+## Warum Bei Gehaltserhöhungen Oft Nur die Hälfte Netto Ankommt
 
-1. **Steuer- und SV-Brutto ermitteln:** Von `5.000,00 €` Brutto fließen `200,00 €` steuer- und abgabenfrei in die Entgeltumwandlung. Das maßgebliche Bemessungsbrutto beträgt `5.000,00 € − 200,00 € = 4.800,00 €`.
-2. **Sozialversicherung berechnen:** Auf Basis von `4.800,00 €` fallen folgende Arbeitnehmeranteile an: Rentenversicherung (`9,30 %`) `446,40 €`, Arbeitslosenversicherung (`1,30 %`) `62,40 €`, Krankenversicherung inkl. halbem Zusatzbeitrag (`8,55 %`) `410,40 €` sowie Pflegeversicherung inkl. Kinderlosenzuschlag (`2,40 %`) `115,20 €`. Die **Summe der Sozialabgaben** beträgt `1.034,40 €` (`21,55 %`).
-3. **Lohnsteuer und Nebenzuschläge bestimmen:** Nach Abzug von Werbungskostenpauschale, Grundfreibetrag und Vorsorgepauschale ergibt sich für `4.800,00 €` Steuerbrutto in Steuerklasse I eine Lohnsteuer von `785,60 €` (Richtwert nach EStG-Tarif). Solidaritätszuschlag (`0,00 €`) und Kirchensteuer (`0,00 €`) fallen nicht an.
-4. **Nettogehalt ausrechnen:** `5.000,00 € − 200,00 € − 1.034,40 € − 785,60 € = 2.980,00 €`. Ihr verfügbares Netto beträgt `2.980,00 €` (`59,6 %` des Bruttos), während zusätzlich `200,00 €` in die Altersvorsorge fließen.
+Auf `EUR 60.000` Brutto in Steuerklasse I liegt die durchschnittliche Gesamtbelastung bei `38,4%`, die **Grenzbelastung einer Gehaltserhöhung** aber bereits bei **`50,5%`**: von `+EUR 6.000` bleiben exakt **`EUR 2.971,44` netto** (`+EUR 247,62/Monat`). Erst oberhalb der Krankenversicherungs-BBG (`EUR 69.750`) und Rentenversicherungs-BBG (`EUR 101.400`) sinkt die prozentuale Sozialabgabenlast auf weitere Gehaltssteigerungen spürbar.
 
-## Vergleich der deutschen Steuerklassen & internationaler Lohnabzüge
+## Vom Monatsnetto zur Durchdachten Finanzplanung
 
-Die folgende Tabelle zeigt modellhaft bei `5.000,00 €` Monatsbrutto (`60.000,00 €` jährlich, ohne Entgeltumwandlung), wie stark Steuerklassen und internationale Systeme das Nettogehalt prägen:
+- **Stundenlohn, Überstunden & Variable:** Prüfen Sie Ihren realen Netto-Stundenlohn und Boni mit [Jahresgehalt in Stundenlohn](/de/rechner/jahresgehalt-in-stundenlohn-rechner), [Stundenlohn in Jahresgehalt](/de/rechner/stundenlohn-in-jahresgehalt-rechner), [Überstunden-Rechner](/de/rechner/ueberstunden-rechner), [Provisionsrechner](/de/rechner/provisionsrechner) und [Heiratsstrafe-Rechner](/de/rechner/heiratsstrafe-rechner).
+- **Vorsorge & Rente:** Kalkulieren Sie steuerbegünstigte Altersvorsorge im [401(k)-Wachstumsrechner](/de/rechner/401k-wachstumsrechner), [401(k)-Rechner](/de/rechner/401k-rechner), [Rentenrechner](/de/rechner/rentenrechner), [FIRE-Rechner für frühe Rente](/de/rechner/fire-rechner-fruhe-rente) und [Sozialversicherungsrechner](/de/rechner/sozialversicherungsrechner).
+- **Budget, Wohnen & Kaufkraft:** Planen Sie Miete, Immobilienkauf und Rücklagen direkt aus dem Monatsnetto mit dem [Budgetrechner](/de/rechner/budgetrechner), [Spar-Rechner](/de/rechner/spar-rechner), [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner), [Haus-Erschwinglichkeits-Rechner](/de/rechner/haus-erschwinglichkeits-rechner), [Mietrechner](/de/rechner/mietrechner), [Schulden-Einkommens-Verhältnis](/de/rechner/schulden-einkommens-verhaeltnis-rechner), [Nettovermögen-Rechner](/de/rechner/nettovermoegen-rechner), [Inflationsrechner](/de/rechner/inflationsrechner) und [Mehrwertsteuer-Rechner](/de/rechner/mehrwertsteuer-rechner).
 
-| System / Steuerklasse | Monatsbrutto | Einkommensteuer (ca.) | Sozialabgaben (ca.) | Geschätztes Netto | Effektive Abzugsquote | Besonderheit |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Deutschland – Klasse I (ledig) | 5.000,00 € | 839,00 € | 1.077,50 € | 3.083,50 € | 38,3 % | Standardfall für Ledige ohne Kind |
-| Deutschland – Klasse II (alleinerz.) | 5.000,00 € | 712,00 € | 1.047,50 € | 3.240,50 € | 35,2 % | Entlastungsbetrag + kein PV-Zuschlag |
-| Deutschland – Klasse III (verh.) | 5.000,00 € | 428,00 € | 1.047,50 € | 3.524,50 € | 29,5 % | Verdoppelt Grundfreibetrag im Monat |
-| Deutschland – Klasse V (verh.) | 5.000,00 € | 1.495,00 € | 1.047,50 € | 2.457,50 € | 50,9 % | Hoher Vorabzug bei Partner in III |
-| Deutschland – Klasse VI (Zweitjob) | 5.000,00 € | 1.690,00 € | 1.077,50 € | 2.232,50 € | 55,4 % | Ohne Grundfreibetrag besteuert |
-| USA 2026 (Bundessteuer + FICA) | 5.000,00 €* | 585,00 €* | 382,50 €* | 4.032,50 €* | 19,4 % | Ohne Bundesstaatensteuer & private KV |
-| Frankreich (Cadre, ledig) | 5.000,00 € | 490,00 € | 1.185,00 € | 3.325,00 € | 33,5 % | Hohe Zusatzrente inklusive |
-| Spanien (IRPF Madrid + Seg. Soc.) | 5.000,00 € | 915,00 € | 324,00 € | 3.761,00 € | 24,8 % | Niedrige AN-SV, höhere AG-Last |
+## Häufig Gestellte Fragen
 
-*\*Hinweis zum US-Vergleich: USD-Werte wurden paritätisch auf `5.000,00 €` dargestellt; reale US-Nettobeträge sinken zusätzlich um Bundesstaatensteuern und private Krankenversicherungsbeiträge.*
+### Wie viel Netto bleibt 2026 bei EUR 60.000 Brutto in Steuerklasse I?
 
-## Strategische Hinweise, häufige Irrtümer und Steuerhinweis
+Bei `EUR 60.000` Jahresbrutto in Deutschland (Steuerklasse I/IV, `2%` bAV = `EUR 1.200`, ohne Kirchensteuer) fallen rund `EUR 9.390,30` Lohnsteuer und `EUR 12.436,20` Sozialabgaben (RV, AV, KV, PV) an—übrig bleiben `EUR 36.973,50` Jahresnetto bzw. `EUR 3.081,13` netto pro Monat (`61,62%` Netto-Quote).
 
-Rund um die monatliche Gehaltsabrechnung kursieren hartnäckige Missverständnisse, die bei der Finanzplanung schnell zu Fehlentscheidungen führen:
+### Wie stark steigt das monatliche Netto in Steuerklasse III gegenüber Steuerklasse I?
 
-* **Steuerklasse III/V vs. tatsächliche Jahressteuer:** Die Kombination aus Steuerklasse III und V ändert **nicht** Ihre endgültige Jahressteuerschuld, sondern verschiebt lediglich die monatliche Vorauszahlung. Bei Nutzung von Klasse III/V besteht Pflicht zur Einkommensteuererklärung, wodurch es regelmäßig zu Nachzahlungen kommt. Für eine faire monatliche Aufteilung eignet sich Steuerklasse IV mit Faktor.
-* **Nettoverlust durch Gehaltserhöhung unmöglich:** Durch den progressiven Steuertarif gilt ein höherer Steuersatz immer nur für den jeweils darüber liegenden Euro – niemals rückwirkend für das gesamte Einkommen. Ein höheres Brutto führt im regulären Tarif stets zu einem höheren Netto, es sei denn, bestimmte Transferleistungen oder Einkommensgrenzen werden überschritten.
-* **Zusatzbeitrag der Krankenkasse prüfen:** Da gesetzliche Krankenkassen unterschiedliche Zusatzbeiträge erheben, wirkt sich ein Kassenwechsel direkt auf Ihr monatliches Nettogehalt aus.
-* **Gesamtpaket bei Auslandstätigkeit vergleichen:** Ein scheinbar niedrigerer Abzugssatz wie in den USA oder Spanien täuscht oft darüber hinweg, ob Altersvorsorge, Krankenversicherung oder Pflegeleistungen privat abgesichert werden müssen.
+Durch das Ehegattensplitting in Steuerklasse III halbiert sich die Lohnsteuerlast bei `EUR 60.000` Brutto von `EUR 9.390,30` auf `EUR 4.823,22`. Das Monatsnetto steigt von `EUR 3.081,13` auf `EUR 3.461,71`—exakt `EUR 380,58` mehr Netto pro Monat (`69,23%` Quote).
 
-*Hinweis: Diese Erläuterungen und Modellrechnungen dienen der allgemeinen Information und ersetzen keine individuelle Steuerberatung oder amtliche Lohnabrechnung.*
+### Welches Bruttogehalt brauche ich 2026 für EUR 3.500 Netto im Monat?
+
+Mit unserem Netto-zu-Brutto-Rückwärtsrechner erfordert ein Wunsch-Monatsnetto von `EUR 3.500` in Steuerklasse I (`EUR 42.000` Jahresnetto, `2%` bAV) ein Jahresbruttogehalt von rund `EUR 70.246`—entsprechend einem Brutto-Netto-Faktor von `1,67x`.
+
+### Was bleibt bei einer Gehaltserhöhung von EUR 6.000 in Deutschland netto übrig?
+
+Weil jeder zusätzliche Euro im hohen Grenzsteuersatz liegt und bis zu den Beitragsbemessungsgrenzen (`EUR 69.750` KV/PV bzw. `EUR 101.400` RV/AV) voll sozialversicherungspflichtig ist, bleiben von `EUR 6.000` Gehaltserhöhung auf `EUR 60.000` nur `EUR 2.971,44` netto (`49,5%` Verbleibsquote).
+
+### Wie senkt die betriebliche Altersvorsorge (bAV) meine Lohnsteuer und SV-Beiträge?
+
+Beiträge per Entgeltumwandlung in eine bAV bleiben 2026 bis `8%` der BBG Rentenversicherung (`EUR 8.112/Jahr`) steuerfrei und bis `4%` (`EUR 4.056/Jahr`) sozialversicherungsfrei, wodurch sich das steuerpflichtige Brutto spürbar reduziert.
+
+### Wie viel Netto bleibt im Vergleich in den USA bei USD 85.000 Brutto?
+
+Ein Single in den USA mit `USD 85.000` Brutto (`6%` 401k = `USD 5.100`, `USD 2.400` Health/HSA, `5%` State Tax) behält nach `USD 8.220` Federal Tax, `USD 3.875` State Tax und `USD 6.318,90` FICA exakt `USD 59.086,10` Jahresnetto bzw. `USD 4.923,84/Monat` (`69,51%`).
+
+### Wie fallen die Abzüge in Frankreich (Cadre) und Spanien (14 Gehälter) aus?
+
+In Frankreich behält ein Cadre bei `EUR 52.000` Brutto nach `25%` Sozialabgaben und Einkommensteuer `EUR 35.050,11` netto (`EUR 2.920,84/Monat`, `67,4%`). In Spanien ergeben `EUR 42.000` Brutto nach `6,47%` SS und IRPF genau `EUR 30.841,04` netto (`EUR 2.570,09` × `12` oder `EUR 2.202,93` × `14`).
+
+### Was ist die britische GBP 100.000-Steuerfalle im PAYE-System 2026/27?
+
+Ab `GBP 100.000` Einkommen schmilzt der britische Grundfreibetrag von `GBP 12.570` um `GBP 1` je `GBP 2` Zusatzverdienst ab. Zusammen mit `2%` National Insurance entsteht zwischen `GBP 100.000` und `GBP 125.140` eine Grenzbelastung von `62%` (nur `GBP 3.800` netto bei `GBP 10.000` Erhöhung).
