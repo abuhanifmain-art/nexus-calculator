@@ -1,115 +1,101 @@
 ---
-title: "Provisionsrechner"
-metaTitle: "Provisionsrechner: Staffel, Makler-Split & Zielumsatz"
-description: "Kalkulieren Sie Verkaufsprovisionen, progressive Provisionsstaffeln, Immobilienmakler-Splits, Affiliate-Vergütungen sowie den erforderlichen Zielumsatz präzise."
-metaDescription: "Provisionsrechner für Vertrieb, Immobilienmakler und Affiliates: Staffelprovision, Rückwärtsrechnung, Makler-Split und Netto-Auszahlung exakt berechnen."
-metaKeywords: "Provisionsrechner, Staffelprovision berechnen, Maklerprovision Split, Verkaufsprovision Formel, Zielumsatz berechnen, Affiliate Provision, Handelsvertreter Provision, Vertriebsvergütung"
+metaTitle: "Provisionsrechner 2026: Staffel, OTE & Makler"
+metaDescription: "Berechnen Sie 2026 Verkaufsprovisionen, Staffel-Akzeleratoren, OTE-Zielgehalt, Vorschüsse, Makler-Splits, Netto-Auszahlung und Deckungsbeitrags-Provision."
 faqs:
-  - question: "Worin unterscheiden sich durchgerechnete und durchstoßende Staffelprovisionen?"
-    answer: "Bei einer durchgerechneten (progressiven) Staffel gilt der höhere Prozentsatz jeweils nur für den Umsatzanteil innerhalb der neuen Stufe – ähnlich der Einkommensteuerprogression. Bei einer durchstoßenden Staffel greift der höhere Satz rückwirkend ab dem ersten Euro des Gesamtumsatzes, was an Stufengrenzen sprunghafte Auszahlungsdifferenzen auslöst."
-  - question: "Wie wird die Immobilienmakler-Provision im DACH-Raum aufgeteilt?"
-    answer: "In Deutschland gilt beim Verkauf von Einfamilienhäusern und Eigentumswohnungen an Verbraucher seit Dezember 2020 das Halbteilungsprinzip (§ 656c BGB): Käufer und Verkäufer teilen sich die Courtage hälftig, häufig je 3,57 % inkl. 19 % MwSt. In Österreich gilt bei Mietwohnungen seit 2023 das Bestellerprinzip, beim Kauf meist bis zu 3 % plus 20 % USt. je Seite. In der Schweiz trägt meist der Verkäufer 2 % bis 3 %."
-  - question: "Wie berechne ich rückwärts den nötigen Umsatz für mein Wunsch-Einkommen?"
-    answer: "Ziehen Sie zunächst feste Zielboni von Ihrer gewünschten Brutto-Provision ab und teilen Sie den Rest durch den Provisionssatz als Dezimalzahl: Zielumsatz = (Wunschprovision − Fixbonus) ÷ (Provisionssatz ÷ 100). Für ein Netto-Ziel müssen Sie vorab Ihren persönlichen Grenzsteuersatz und eventuelle Sozialabgaben hinzurechnen."
-  - question: "Wie werden Provisionen in Deutschland steuerlich behandelt?"
-    answer: "Bei angestellten Vertriebsmitarbeitern gelten Provisionen als steuer- und sozialversicherungspflichtiger Arbeitslohn; unregelmäßige Quartals- oder Jahresboni werden als sonstiger Bezug versteuert. Selbstständige Handelsvertreter nach § 84 HGB versteuern Provisionen als gewerbliche Einkünfte, zahlen ggf. Gewerbesteuer und weisen in der Regel 19 % Umsatzsteuer aus."
-  - question: "Warum koppeln viele Unternehmen Provisionen an den Deckungsbeitrag statt an den Umsatz?"
-    answer: "Reine Umsatzprovisionen verleiten Verkäufer dazu, hohe Rabatte zu gewähren, um Abschlüsse schnell zu sichern – selbst wenn die Marge dabei schrumpft. Deckungsbeitragsprovisionen bemessen den Anteil am verbleibenden Rohertrag nach Abzug variabler Kosten und richten den Vertrieb direkt auf profitables Wachstum aus."
+  - question: "Was unterscheidet eine progressive Staffelprovision von einer rückwirkenden Kliff-Staffel?"
+    answer: "Bei einer progressiven Staffel gilt jeder höhere Provisionssatz nur für den Umsatz innerhalb der jeweiligen Quotenstufe—analog zu Einkommensteuerstufen. Eine rückwirkende Kliff-Staffel hebt dagegen den Satz ab dem ersten Euro an. Bei 115 Prozent Zielerreichung im EU-B2B-Modell (EUR 690.000 auf EUR 600.000 Quote mit 5/8/12/16 Prozent) zahlt die progressive Staffel EUR 49.800 statt EUR 82.800."
+  - question: "Wie funktionieren OTE-Zielgehalt und Quoten-Akzeleratoren im B2B-Vertrieb 2026?"
+    answer: "OTE (On-Target Earnings) vereint Fixgehalt und variable Provision bei exakt 100 Prozent Zielerreichung. Bei EUR 65.000 Fixum und EUR 39.000 Zielprovision auf EUR 600.000 Quote liegt das Ziel-OTE bei EUR 104.000. Über 100 Prozent belohnen Akzeleratoren (12 und 16 Prozent) Übererfüllung deutlich stärker als lineare Modelle."
+  - question: "Wie unterscheidet sich ein verrechenbarer Provisionsvorschuss von einer Garantie?"
+    answer: "Ein verrechenbarer Vorschuss (Recoverable Draw) ist ein Vorgriff auf künftige Provisionen. Verdient ein Vertriebler nur USD 10.800 Provision gegen USD 15.000 verrechenbaren Vorschuss, erhält er zwar USD 15.000 Liquidität, trägt jedoch USD 4.200 Minus in die nächste Periode vor. Ein garantierter Vorschuss entfällt ohne Rückforderung."
+  - question: "Wie werden Provisionen 2026 steuerlich in Deutschland und den USA behandelt?"
+    answer: "In Deutschland unterliegen Verkaufsprovisionen als laufender oder sonstiger Arbeitslohn der vollen Lohnsteuer und Sozialversicherung (z. B. 35 Prozent Abzüge auf EUR 49.800 = EUR 32.370 netto). In den USA greift 2026 die pauschale IRS-Quellensteuer von 22 Prozent bis USD 1.000.000 und 37 Prozent darüber."
+  - question: "Wie berechnet man den Makler-Split bei Immobilienprovisionen inklusive Büroanteil?"
+    answer: "Bei einem deutschen Immobilienverkauf über EUR 420.000 mit 3,57 Prozent Verkäufer-Courtage (EUR 14.994 Brutto-Provision) verbleiben nach 5 Prozent Franchise-Gebühr (EUR 749,70), einem 75/25-Büro-Split (EUR 3.561,07 Büroanteil) und EUR 350 Abwicklungspauschale genau EUR 10.333,22 vor Steuern beim Makler."
+  - question: "Warum stellen Unternehmen von Umsatzprovision auf Deckungsbeitrags-Provision um?"
+    answer: "Umsatzprovisionen belohnen hohe Rabatte auf Kosten der Unternehmensmarge. Bei USD 100.000 Listenpreis und 55 Prozent Wareneinsatz drückt ein Rabatt von 15 Prozent den Deckungsbeitrag um ein Drittel auf USD 30.000. Eine 8-Prozent-Umsatzprovision kostet noch USD 6.800 (22,7 Prozent des DB), während 20 Prozent DB-Provision fair auf USD 6.000 sinken."
+  - question: "Wie errechnet man rückwärts den nötigen Zielumsatz für eine Wunschprovision?"
+    answer: "Füllen Sie die progressiven Quotenstufen nacheinander auf und teilen Sie die verbleibende Wunschprovision durch den aktiven Grenz-Provisionssatz. Im EU-B2B-Plan (EUR 600.000 Quote, 5/8/12/16 Prozent) erfordert eine Zielprovision von EUR 60.000 exakt EUR 768.750 Abschlussumsatz."
+  - question: "Wie sollten Co-Seller- oder Tippgeber-Splits vertraglich geregelt werden?"
+    answer: "Legen Sie klar fest, ob der Partner-Anteil auf die Brutto-Provision oder den Netto-Betrag nach Abzug von Büro- und Rabattkosten berechnet wird. Bei USD 6.800 Provision und 30 Prozent Partner-Split erhält der Lead-Verkäufer USD 4.760 und der Partner USD 2.040."
 ---
 
-## Leistungsabhängige Vergütung transparent planen und vergleichen
+# Provisionsrechner 2026: Staffelprovision, OTE, Vorschuss & Makler-Split
 
-Ob im B2B-Softwarevertrieb, als selbstständiger Handelsvertreter nach § 84 HGB, im Immobilienbüro oder im Affiliate-Marketing: Variable Vergütungsmodelle steuern maßgeblich das Einkommen auf Vertriebsseite sowie die Akquisekosten auf Unternehmensseite. In der betrieblichen Praxis reicht ein einfacher Prozentaufschlag selten aus, weil Staffelsprünge, Büro-Splits, Franchisegebühren, Plattformmargen und Zielboni unmittelbar ineinandergreifen. Mit dem **Provisionsrechner** prüfen Sie sowohl die direkte Auszahlung als auch den erforderlichen Zielumsatz für ein definiertes Einkommensziel.
+Moderne Vertriebsvergütung im Jahr 2026 besteht längst nicht mehr aus einem starren Prozentsatz. Ob **SaaS-Account-Executive mit OTE und Quoten-Akzeleratoren**, **Provisionsvorschuss in der Einarbeitung**, **Immobilienmakler mit Büro- und Franchise-Split** oder **Deckungsbeitrags-Provision gegen Rabattschlachten**: kleine Vertragsdetails entscheiden schnell über fünfstellige Einkommensdifferenzen.
 
-## Berechnungsformeln für Basisprovision, Rückwärtsrechnung und Makler-Split
+Nutzen Sie diesen Rechner zusammen mit dem [Gehaltsrechner](/de/rechner/gehaltsrechner), dem [Jahresgehalt-in-Stundenlohn-Rechner](/de/rechner/jahresgehalt-in-stundenlohn-rechner) und dem [Brutto-Netto-Rechner](/de/rechner/brutto-netto-rechner), um variable Abschlussprämien realistisch ins Monatsbudget zu übersetzen.
 
-### Grundprovision und Rückwärtsrechnung (Zielumsatz)
+## Formel für Progressive Staffelprovision und Netto-Auszahlung
 
-Bei einem linearen Vergütungsmodell ergibt sich die Brutto-Provision aus dem provisionsfähigen Nettoumsatz `U`, dem Provisionssatz `s` (in Prozent) und einem vertraglichen Fixbonus `B` bei Zielerreichung:
+Bei gestaffelten Quotenstufen `B_k`, Stufensätzen `r_k`, möglichem Mindestvorschuss `D_min` und individuellem Steuer- und Abgabensatz `tau` gilt für die Netto-Provision:
 
-```
-Bruttoprovision       = U × (s ÷ 100) + B
-Erforderlicher Umsatz = (Zielprovision − B) ÷ (s ÷ 100)
-```
+$$P_{\text{netto}} = (1 - \tau)\,\max\!\left(D_{\text{min}},\, \sum_{k=1}^{4} r_k \cdot \max\!\left(0,\, \min(R, B_k) - B_{k-1}\right)\right)$$
 
-Im kaufmännischen Abrechnungsalltag bezieht sich `U` fast immer auf den **Nettoumsatz ohne Umsatzsteuer** abzüglich Retouren, Rabatten und Skonti.
+Überprüfen Sie Ihre persönliche Steuerlast im [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner) sowie Auszahlungsrhythmen im [Zweiwöchentlichen Gehaltsrechner](/de/rechner/zweiwochentliches-gehalt-rechner).
 
-### Progressive (durchgerechnete) Staffelprovision
+## Quoten-Auszahlungsmatrix 2026 (`USD 80k` Fixum · `USD 800k` Quote · `6/10/15/20%`)
 
-Bei gestaffelten Vertriebszielen wird jede Umsatztranche zwischen Untergrenze `U_i` und Obergrenze `O_i` mit ihrem eigenen Prozentsatz `s_i` bewertet:
+Die Tabelle verdeutlicht den Hebel progressiver Akzeleratoren oberhalb von `100%` Zielerreichung gegenüber einer starren `8%`-Durchschnittsprovision:
 
-```
-Staffelprovision = Summe über alle Stufen i von:
-                   max(0, min(U, O_i) − U_i) × (s_i ÷ 100)
-```
+| Zielerreichung | Umsatz | Staffel Progressiv | Linear (`8%`) | Kliff Rückwirkend | Gesamtbrutto | Netto-Prov. (`22%`) |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **25%** | USD 200.000 | USD 12.000 | USD 16.000 | USD 12.000 | USD 92.000 | USD 9.360 |
+| **50%** | USD 400.000 | USD 24.000 | USD 32.000 | USD 40.000 | USD 104.000 | USD 18.720 |
+| **75%** | USD 600.000 | USD 44.000 | USD 48.000 | USD 60.000 | USD 124.000 | USD 34.320 |
+| **100% (OTE)** | USD 800.000 | **USD 64.000** | USD 64.000 | USD 120.000 | **USD 144.000** | USD 49.920 |
+| **120% (SaaS)** | USD 960.000 | **USD 88.000** | USD 76.800 | USD 144.000 | **USD 168.000** | **USD 68.640** |
+| **150%** | USD 1.200.000 | **USD 134.000** | USD 96.000 | USD 240.000 | **USD 214.000** | USD 104.520 |
+| **200%** | USD 1.600.000 | **USD 214.000** | USD 128.000 | USD 320.000 | **USD 294.000** | USD 166.920 |
 
-Der **effektive Mischsatz** ergibt sich anschließend aus `Staffelprovision ÷ U × 100`.
+## Praxis-Benchmarks 2026: EU-Vertrieb, Makler-Split, Vorschuss & Deckungsbeitrag
 
-### Immobilienmakler-Split inklusive Franchise-Abzug
+| Szenario (Motor 2026 verifiziert) | Abschlussvolumen | Brutto-Basis | Abzüge / Splits | Ergebnis | Finanz-Erkenntnis |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **EU B2B-Vertrieb (`EUR 65k` · `115%`)** | EUR 690.000 | EUR 49.800 Prov. | Abgaben `35%` `-17.430` | **EUR 32.370,00** netto | Jahresbrutto gesamt `EUR 114.800` |
+| **DE Makler-Split (`3,57%` + `3,57%`)** | EUR 420.000 | EUR 14.994 Seite | Franchise `-749,70`, Büro `-3.561,07`, Desk `-350` | **EUR 10.333,22** vor St. | `68,9%` der Seiten-Courtage verbleiben |
+| **Verrechenbarer Vorschuss (`36%`)** | USD 180.000 | USD 10.800 Verdient | Vorschuss `15.000` -> Minus `-4.200` | **USD 0** Zusatzzahlung | `USD 4.200` Vortrag auf Folgeabschlüsse |
+| **Rabatt-Deal (`15%` Nachlass, `55%` WE)** | USD 85.000 Netto | USD 30.000 DB (`35,3%`) | Umsatz `8%` = `6.800` vs. DB `20%` = `6.000` | **USD 800** Ersparnis | Schützt Marge vor Rabatt-Erosion |
 
-Arbeiten selbstständige Immobilienberater unter dem Dach eines Maklerhauses oder Franchise-Netzwerks, durchläuft die Gesamtprovision mehrere vertragliche Teilungsstufen:
+Hinweis für angestellte Vertriebler und selbstständige Handelsvertreter (`§ 87 HGB`): In Deutschland entsteht der Provisionsanspruch regulär mit Ausführung des Geschäfts durch das Unternehmen, sofern vertraglich kein abweichender Zahlungseingangsvorbehalt vereinbart wurde. Prüfen Sie bei internationalen Verträgen zudem stets, ob die Zielquote auf den Netto-Auftragswert ohne Umsatzsteuer bezogen ist.
 
-```
-Netto-Auszahlung Makler = Gesamtprovision_netto × Büroteilung × (1 − Franchisegebühr) × Makleranteil
-```
+## Vertriebsvergütung mit Preiskalkulation, Immobilien & Vermögen Verknüpfen
 
-Dabei bezeichnet `Büroteilung` den Anteil bei Gemeinschaftsgeschäften (oft `0,50` zwischen Verkäufer- und Käuferbüro), `Franchisegebühr` die Markenlizenz (häufig `0,05` bis `0,08`) und `Makleranteil` den individuellen Split mit dem Büro (üblich `0,50` bis `0,75`).
+- **Margen- & Rabatt-Kontrolle:** Bewerten Sie jeden Kundenrabatt vor Freigabe mit dem [Margenrechner](/de/rechner/margenrechner), [Prozent-Rabatt-Rechner](/de/rechner/prozentsatz-rabatt-rechner), [Break-Even-Rechner](/de/rechner/break-even-rechner), [ROI-Rechner](/de/rechner/roi-rechner) und [Prozentrechner](/de/rechner/prozentrechner).
+- **Steuern & Fremdwährungen:** Trennen Sie Netto-Umsatz sauber von Steuern im [Mehrwertsteuer-Rechner](/de/rechner/mehrwertsteuer-rechner), [Umsatzsteuerrechner](/de/rechner/umsatzsteuerrechner) und [Währungsrechner](/de/rechner/waehrungsrechner).
+- **Immobilien- & Finanzierungsrechnung:** Kombinieren Sie Maklercourtage direkt mit Kaufpreisen im [Immobilienrechner](/de/rechner/immobilienrechner), [Haus-Erschwinglichkeits-Rechner](/de/rechner/haus-erschwinglichkeits-rechner) und [Hypothekenrechner](/de/rechner/hypothekenrechner).
+- **Schwankende Provisionen Klug Managen:** Vergleichen Sie effektive Stundensätze über den [Stundenlohn-in-Jahresgehalt-Rechner](/de/rechner/stundenlohn-in-jahresgehalt-rechner) und [Überstunden-Rechner](/de/rechner/ueberstunden-rechner), decken Sie Fixkosten über den [Budgetrechner](/de/rechner/budgetrechner) und legen Sie Spitzenquartale gezielt über den [401(k)-Wachstumsrechner](/de/rechner/401k-wachstumsrechner), [Spar-Rechner](/de/rechner/spar-rechner) und [Nettovermögen-Rechner](/de/rechner/nettovermoegen-rechner) an.
 
-## Zwei Praxisbeispiele: B2B-Staffelprovision und Immobilien-Split
+## Häufig Gestellte Fragen
 
-### Beispiel 1: Durchgerechnete vs. durchstoßende Staffel im B2B-Vertrieb
+### Was unterscheidet eine progressive Staffelprovision von einer rückwirkenden Kliff-Staffel?
 
-Eine Vertriebsmanagerin erzielt im Quartal `140.000,00 €` provisionsfähigen Neukundenumsatz (netto). Ihr Vergütungsplan sieht drei Stufen vor:
+Bei einer progressiven Staffel gilt jeder höhere Provisionssatz nur für den Umsatz innerhalb der jeweiligen Quotenstufe—analog zu Einkommensteuerstufen. Eine rückwirkende Kliff-Staffel hebt dagegen den Satz ab dem ersten Euro an. Bei `115%` Zielerreichung im EU-B2B-Modell (`EUR 690.000` auf `EUR 600.000` Quote mit `5/8/12/16%`) zahlt die progressive Staffel `EUR 49.800` statt `EUR 82.800`.
 
-- **Stufe 1** (`0 €` bis `50.000 €`): `5 %`
-- **Stufe 2** (`50.001 €` bis `100.000 €`): `8 %`
-- **Stufe 3** (ab `100.001 €`): `12 %`
+### Wie funktionieren OTE-Zielgehalt und Quoten-Akzeleratoren im B2B-Vertrieb 2026?
 
-**Berechnung bei durchgerechneter (progressiver) Staffel:**
-1. Erste `50.000 € × 0,05 = 2.500,00 €`
-2. Nächste `50.000 € × 0,08 = 4.000,00 €`
-3. Verbleibende `40.000 € × 0,12 = 4.800,00 €`
-4. **Summe**: `11.300,00 €` brutto → effektiver Mischsatz `11.300 ÷ 140.000 = 8,07 %`.
+OTE (On-Target Earnings) vereint Fixgehalt und variable Provision bei exakt `100%` Zielerreichung. Bei `EUR 65.000` Fixum und `EUR 39.000` Zielprovision auf `EUR 600.000` Quote liegt das Ziel-OTE bei `EUR 104.000`. Über `100%` belohnen Akzeleratoren (`12%` und `16%`) Übererfüllung deutlich stärker als lineare Modelle.
 
-**Vergleich mit durchstoßender Staffel:**
-Greift der höchste erreichte Satz (`12 %`) rückwirkend ab dem ersten Euro, steigt die Provision auf `140.000 € × 0,12 = 16.800,00 €` – eine Differenz von `5.500,00 €` bei identischer Vertriebsleistung. Unternehmen bevorzugen daher meist progressive Staffeln, weil sie keine extremen Sprünge an einzelnen Umsatzschwellen erzeugen.
+### Wie unterscheidet sich ein verrechenbarer Provisionsvorschuss von einer Garantie?
 
-### Beispiel 2: Makler-Auszahlung beim Hausverkauf in Deutschland
+Ein verrechenbarer Vorschuss (Recoverable Draw) ist ein Vorgriff auf künftige Provisionen. Verdient ein Vertriebler nur `USD 10.800` Provision gegen `USD 15.000` verrechenbaren Vorschuss, erhält er zwar `USD 15.000` Liquidität, trägt jedoch `USD 4.200` Minus in die nächste Periode vor. Ein garantierter Vorschuss entfällt ohne Rückforderung.
 
-Ein Einfamilienhaus wird für `500.000,00 €` verkauft. Vereinbart ist die in Deutschland verbreitete hälftige Courtage nach § 656c BGB: jeweils `3,57 %` brutto (`3,00 %` netto plus `19 %` MwSt.) für Verkäufer und Käufer. In Österreich gilt bei Immobilienkäufen meist eine ähnliche Höchstgrenze von `3 %` netto je Seite, während in der Schweiz typischerweise allein der Verkäufer `2 %` bis `3 %` trägt.
+### Wie werden Provisionen 2026 steuerlich in Deutschland und den USA behandelt?
 
-1. **Gesamt-Courtagepool**: `500.000 € × 0,06 = 30.000,00 €` netto (`35.700,00 €` brutto).
-2. **Gemeinschaftsgeschäft (`50 / 50`)**: Ein Partnerbüro brachte den Käufer ein; beim Verkäuferbüro verbleiben `15.000,00 €` netto.
-3. **Franchisegebühr (`6 %`)**: `15.000 € × 0,94 = 14.100,00 €` verbleibender Büro-Nettoertrag.
-4. **Makler-Büro-Split (`65 / 35`)**: Der ausführende Immobilienberater erhält `14.100 € × 0,65 = 9.165,00 €` netto vor Einkommensteuer und eigenen Betriebskosten wie Exposé-Erstellung, Portalinseraten und Fahrtkosten.
+In Deutschland unterliegen Verkaufsprovisionen als laufender oder sonstiger Arbeitslohn der vollen Lohnsteuer und Sozialversicherung (z. B. `35%` Abzüge auf `EUR 49.800` = `EUR 32.370` netto). In den USA greift 2026 die pauschale IRS-Quellensteuer von `22%` bis `USD 1.000.000` und `37%` darüber.
 
-## Branchen-Benchmark: Übliche Provisionssätze im DACH-Raum
+### Wie berechnet man den Makler-Split bei Immobilienprovisionen inklusive Büroanteil?
 
-Je nach Geschäftsmodell, Verkaufszyklus und Rohmarge variieren branchenübliche Sätze erheblich:
+Bei einem deutschen Immobilienverkauf über `EUR 420.000` mit `3,57%` Verkäufer-Courtage (`EUR 14.994` Brutto-Provision) verbleiben nach `5%` Franchise-Gebühr (`EUR 749,70`), einem `75/25`-Büro-Split (`EUR 3.561,07` Büroanteil) und `EUR 350` Abwicklungspauschale genau `EUR 10.333,22` vor Steuern beim Makler.
 
-| Branche / Vergütungsmodell | Typischer Provisionssatz | Bemessungsgrundlage | Wichtige Vertragsbesonderheit |
-| :--- | :--- | :--- | :--- |
-| B2B-Software & SaaS-Vertrieb | `8 % – 15 %` (mit Beschleuniger bis `20 %`) | Jährlicher Vertragswert | Häufig Fixgehalt `50–60 %` + variabler Anteil `40–50 %` |
-| Handelsvertreter (§ 84 HGB) | `3 % – 12 %` | Nettoumsatz nach Zahlungseingang | Gesetzlicher Ausgleichsanspruch (§ 89b HGB) bei Vertragsende |
-| Immobilienmakler (Wohnkauf DE) | `3,00 %` netto (`3,57 %` brutto) je Partei | Beurkundeter Kaufpreis | Halbteilungsprinzip (§ 656c BGB); interner Split `50/50–75/25` |
-| Versicherungs- & Finanzvermittlung | `25 – 45 ‰` Abschluss + `1 % – 3 %` Bestand | Beitragssumme bzw. Jahresprämie | Stornohaftungszeit meist `60` Monate (Rückforderungsrisiko) |
-| Affiliate-Marketing (Handel vs. SaaS) | `2 % – 8 %` (Handel) / `20 % – 30 %` (SaaS) | Warenkorb netto oder Abo-Umsatz | Cookie-Laufzeit (`1–90` Tage) und wiederkehrende Vergütung prüfen |
-| Freelancer- & Agenturvermittlung | `10 % – 20 %` Abzug | Projekthonorar / Tagessatz | Vermittlungsgebühr vorab auf den Ziel-Stundensatz aufschlagen |
+### Warum stellen Unternehmen von Umsatzprovision auf Deckungsbeitrags-Provision um?
 
-## Entscheidende Stellschrauben und Fallstricke bei Provisionsverträgen
+Umsatzprovisionen belohnen hohe Rabatte auf Kosten der Unternehmensmarge. Bei `USD 100.000` Listenpreis und `55%` Wareneinsatz drückt ein Rabatt von `15%` den Deckungsbeitrag um ein Drittel auf `USD 30.000`. Eine `8%`-Umsatzprovision kostet noch `USD 6.800` (`22,7%` des DB), während `20%` DB-Provision fair auf `USD 6.000` sinken.
 
-### Fälligkeit: Vertragsabschluss oder Zahlungseingang?
+### Wie errechnet man rückwärts den nötigen Zielumsatz für eine Wunschprovision?
 
-Nach § 87a HGB entsteht der unbedingte Provisionsanspruch für selbstständige Handelsvertreter grundsätzlich erst, wenn das Unternehmen das Geschäft ausgeführt hat und der Kunde bezahlt. Auch bei angestellten Außendienstlern lohnt ein genauer Blick in den Arbeitsvertrag: Bei langen Zahlungszielen oder Projektmeilensteinen vergeht zwischen Unterschrift und Auszahlung oft ein halbes Jahr. Vereinbaren Sie bei größeren Projekten nach Möglichkeit Abschlagszahlungen.
+Füllen Sie die progressiven Quotenstufen nacheinander auf und teilen Sie die verbleibende Wunschprovision durch den aktiven Grenz-Provisionssatz. Im EU-B2B-Plan (`EUR 600.000` Quote, `5/8/12/16%`) erfordert eine Zielprovision von `EUR 60.000` exakt `EUR 768.750` Abschlussumsatz.
 
-### Rückforderungsklauseln und Stornohaftung einkalkulieren
+### Wie sollten Co-Seller- oder Tippgeber-Splits vertraglich geregelt werden?
 
-Kündigt ein Abonnement-Kunde innerhalb der ersten Monate oder widerruft ein Versicherungsnehmer seinen Vertrag während der Stornohaftungszeit, fordern viele Unternehmen bereits gezahlte Provisionen anteilig zurück. Selbstständige Vermittler sollten dafür konsequent eine eigene Stornoreserve von `15 %` bis `25 %` der erhaltenen Abschlusscourtagen zurücklegen.
-
-### Klippeneffekte und Provisionsdeckel kritisch prüfen
-
-Durchstoßende Staffeln verleiten zu taktischen Auftragsverschiebungen: Wer kurz vor Quartalsende die nächste Schwelle knapp verfehlt, schiebt Abschlüsse bewusst in die nächste Periode. Ebenso kontraproduktiv sind harte Provisionsdeckel, da sie leistungsstarke Verkäufer nach Erreichen des Maximums ausbremsen. Transparente progressive Staffeln mit klaren Beschleunigungsfaktoren ab `100 %` Zielerreichung halten Anreize dauerhaft fair und planbar.
-
-### Netto-Wirkung vor jeder Verhandlung simulieren
-
-Verwechseln Sie niemals eine hohe Brutto-Provision mit frei verfügbarem Einkommen. Bei Freelancern auf Vermittlungsplattformen schmälern `15 %` Plattformgebühr, durchlaufende Umsatzsteuer (Liquiditätsfalle bei Sollversteuerung) sowie Einkommensteuer und Krankenversicherung den Auszahlungsbetrag spürbar. Nutzen Sie die Rückwärtsrechnung, um Ihren wirtschaftlich notwendigen Mindestumsatz oder Tagessatz vor Vertragsabschluss sauber herzuleiten.
+Legen Sie klar fest, ob der Partner-Anteil auf die Brutto-Provision oder den Netto-Betrag nach Abzug von Büro- und Rabattkosten berechnet wird. Bei `USD 6.800` Provision und `30%` Partner-Split erhält der Lead-Verkäufer `USD 4.760` und der Partner `USD 2.040`.

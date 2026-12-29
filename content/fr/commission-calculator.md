@@ -1,84 +1,97 @@
 ---
-title: "Calculateur de Commission"
-metaTitle: "Calculateur de Commission : Ventes, Paliers et Immobilier"
-description: "Estimez vos commissions commerciales, honoraires d'agence immobilière, grilles progressives par paliers et rémunérations variables brutes ou nettes."
-metaDescription: "Calculez vos commissions sur ventes, paliers progressifs, honoraires immobiliers et rémunération variable brute ou nette avec notre calculateur gratuit."
-metaKeywords: "calculateur de commission, calcul commission commerciale, commission par paliers progressifs, honoraires agence immobilière, salaire fixe plus variable, commission sur marge brute"
+metaTitle: "Calculateur de Commission 2026 : Paliers & Immo"
+metaDescription: "Simulez vos commissions commerciales en 2026 : paliers progressifs, accélérateurs de quota, OTE, avances récupérables, partage d'agence immobilière et marge."
 faqs:
-  - question: "Quelle est la différence entre une commission sur chiffre d'affaires et une commission sur marge brute ?"
-    answer: "Une commission sur le chiffre d'affaires (CA) récompense le volume total vendu (par exemple 5 % d'un contrat de 20 000 €, soit 1 000 €), quel que soit le coût de revient. À l'inverse, une commission sur la marge brute ne porte que sur le bénéfice dégagé après déduction du coût d'achat ou de production. Si le commercial accorde une remise excessive au client pour conclure la vente, sa marge brute chute et sa commission diminue proportionnellement, ce qui protège la rentabilité de l'entreprise."
-  - question: "Doit-on calculer la commission d'un commercial sur le montant hors taxes (HT) ou toutes taxes comprises (TTC) ?"
-    answer: "Sauf stipulation contraire dans le contrat de travail ou le mandat d'agent commercial, la jurisprudence constante (notamment de la Cour de cassation en France) et les usages professionnels établissent que les commissions se calculent sur le chiffre d'affaires hors taxes (HT) et hors frais accessoires (frais de port), car la TVA n'est qu'un impôt collecté pour l'État."
-  - question: "Comment fonctionne le partage d'honoraires en immobilier entre l'agence, le mandataire et l'inter-cabinet ?"
-    answer: "En immobilier, les honoraires affichés aux particuliers sont exprimés TTC. On retire d'abord la TVA (en divisant par 1,20 en France pour une TVA à 20 %) afin d'obtenir la commission hors taxes. En cas d'inter-cabinet (partage 50/50 entre l'agence qui détient le mandat et celle qui apporte l'acquéreur), l'enveloppe HT est divisée par deux. Ensuite, chaque négociateur salarié (15 % à 40 %) ou mandataire indépendant (70 % à 90 %) perçoit son pourcentage sur la part HT revenant à son enseigne."
-  - question: "Qu'est-ce qu'une avance sur commission récupérable dans un plan de rémunération variable ?"
-    answer: "Une avance sur commission récupérable garantit un versement mensuel minimal pendant les premiers mois d'activité, par exemple 1 500 €. Si le commercial ne génère que 900 € de commissions réelles le premier mois, l'employeur lui verse tout de même 1 500 €, mais le déficit de 600 € est reporté et déduit des commissions excédentaires des mois suivants."
-  - question: "Les commissions versées à un commercial salarié sont-elles prises en compte pour les congés payés ?"
-    answer: "Oui. En droit du travail français, belge et québécois, les commissions directement liées à l'activité personnelle du salarié entrent dans l'assiette de calcul de l'indemnité de congés payés (règle du dixième de la rémunération brute totale en France)."
+  - question: "Quelle différence entre une commission par tranches progressives et un palier rétroactif ?"
+    answer: "La commission progressive applique chaque taux majoré uniquement au chiffre d'affaires réalisé dans cette tranche, comme le barème fiscal. Le palier rétroactif applique le taux supérieur dès le premier euro. À 115 pour cent d'objectif en B2B UE (EUR 690 000 sur EUR 600 000 aux taux 5/8/12/16 pour cent), le progressif verse EUR 49 800 contre EUR 82 800 en rétroactif."
+  - question: "Comment fonctionnent le package OTE et les accélérateurs de quota en 2026 ?"
+    answer: "L'OTE (On-Target Earnings) additionne le salaire fixe et le variable versé à 100 pour cent d'atteinte d'objectif. Avec EUR 65 000 de fixe et EUR 39 000 de variable cible sur EUR 600 000 de quota, l'OTE cible est EUR 104 000. Au-delà de 100 pour cent, les accélérateurs dopent chaque euro signé jusqu'à EUR 114 800 brut dès 115 pour cent."
+  - question: "Quelle différence entre une avance récupérable et une avance garantie sur commission ?"
+    answer: "Une avance récupérable est une avance de trésorerie remboursée sur les commissions futures si l'objectif n'est pas atteint. Sur USD 10 800 acquis face à une avance récupérable de USD 15 000, le commercial conserve USD 15 000 immédiatement mais reporte un solde négatif de USD 4 200. Une avance non récupérable constitue un plancher acquis sans remboursement."
+  - question: "Comment sont imposées les commissions en Europe et aux États-Unis en 2026 ?"
+    answer: "En France et en Europe, les commissions s'ajoutent au salaire brut soumis aux cotisations sociales et au prélèvement à la source (par exemple 35 pour cent combinés sur EUR 49 800 = EUR 32 370 nets). Aux États-Unis, l'IRS applique un prélèvement forfaitaire de 22 pour cent jusqu'à USD 1 000 000 et 37 pour cent au-delà."
+  - question: "Comment calculer la rétrocession d'un agent commercial immobilier sur une vente ?"
+    answer: "Sur une vente de USD 550 000 à 3,0 pour cent vendeur (USD 16 500 d'honoraires bruts), après 6 pour cent de redevance réseau (USD 990), un partage 80/20 avec l'agence (USD 3 102) et USD 495 de frais de dossier, l'agent conserve USD 11 913,00 avant impôts (72,2 pour cent des honoraires côté)."
+  - question: "Pourquoi rémunérer les commerciaux sur la marge brute plutôt que sur le chiffre d'affaires ?"
+    answer: "Une commission sur le chiffre d'affaires incite aux remises excessives. Sur un prix catalogue de USD 100 000 avec 55 pour cent de coût de revient, une remise de 15 pour cent fait chuter la marge brute de USD 45 000 à USD 30 000. Une commission à 8 pour cent du CA coûte encore USD 6 800 (22,7 pour cent de la marge), alors que 20 pour cent de la marge ajuste le coût à USD 6 000."
+  - question: "Comment trouver le chiffre d'affaires nécessaire pour atteindre un objectif de commission ?"
+    answer: "Remplissez chaque tranche progressive jusqu'au montant visé puis divisez le solde par le taux marginal actif. Sur notre profil B2B européen (EUR 600 000 de quota, paliers 5/8/12/16 pour cent), décrocher EUR 60 000 bruts de commissions exige de signer exactement EUR 768 750."
+  - question: "Comment partager équitablement une commission entre apporteur d'affaires et commercial ?"
+    answer: "Précisez contractuellement si la rétrocession porte sur les honoraires bruts ou nets de frais d'agence. Sur une commission de USD 6 800 avec 30 pour cent pour le co-vendeur, le commercial principal perçoit USD 4 760 et le partenaire USD 2 040."
 ---
 
-La rémunération au résultat constitue le moteur financier des métiers de la vente interentreprises (B2B), de la transaction immobilière, du courtage financier et du marketing d'affiliation. Ce calculateur de commission modélise aussi bien un taux linéaire simple qu'une grille progressive par tranches marginales, un système de salaire fixe assorti de primes sur objectifs ou le partage d'honoraires entre une agence et ses négociateurs.
+# Calculateur de Commission 2026 : Paliers Progressifs, OTE, Immobilier & Marge
 
-## Les trois grandes architectures de commissionnement commercial
+Les rémunérations variables modernes en 2026 articulent **fixe, paliers accélérateurs de quota, avances sur commission**, rétrocessions d'agences immobilières et primes indexées sur la **marge brute**. Une simple nuance entre tranche progressive et seuil rétroactif, ou entre commission sur CA et commission sur marge, modifie radicalement le coût commercial et le revenu net du vendeur.
 
-Pour aligner la motivation d'une force de vente avec la stratégie financière d'une entreprise, les directions commerciales s'appuient sur trois mécanismes de calcul :
+Associez cet outil à notre [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire), [Salaire Annuel en Horaire](/fr/calculatrices/calculatrice-de-salaire-annuel-en-horaire) et [Salaire Brut Net](/fr/calculatrices/calculateur-salaire-brut-net) pour convertir votre variable en revenu mensuel disponible.
 
-1. **La commission linéaire (taux fixe)** : Un pourcentage constant s'applique dès le premier euro ou dollar facturé. C'est le modèle privilégié des agents commerciaux indépendants, des courtiers et des plateformes d'affiliation.
-2. **La commission progressive par paliers (tranches marginales)** : Inspirée du barème de l'impôt sur le revenu, elle augmente le taux de commission au fur et à mesure que le vendeur franchit des seuils de chiffre d'affaires. Lorsqu'un commercial dépasse $100\,\%$ de son quota périodique, un « accélérateur » majore fortement le taux sur les ventes excédentaires.
-3. **La structure mixte (Fixe + Variable + Prime de palier)** : Standard des ingénieurs d'affaires salariés (logiciels SaaS, industrie), elle combine un salaire de base sécurisant ($60\,\%$ à $70\,\%$ de la rémunération cible) et une part variable indexée sur le chiffre d'affaires ou la marge brute.
+## Formule de Commission Progressive par Tranches et Net Après Impôt
 
-## Formules de calcul : du chiffre d'affaires brut au revenu net
+Avec des seuils de quota `B_k`, des taux par tranche `r_k`, un plancher d'avance `D_min` et un taux global de charges et impôts `tau` :
 
-### 1. Commission linéaire sur chiffre d'affaires ou sur marge brute
-Selon que le plan porte sur le volume des ventes hors taxes ($V_{\text{HT}}$) ou sur la marge brute dégagée après déduction du coût de revient ($M_{\text{brute}} = V_{\text{HT}} - C_{\text{revient}}$), la formule s'écrit :
+$$C_{\text{nette}} = (1 - \tau)\,\max\!\left(D_{\text{min}},\, \sum_{k=1}^{4} r_k \cdot \max\!\left(0,\, \min(R, B_k) - B_{k-1}\right)\right)$$
 
-$$C_{\text{linéaire}} = V_{\text{HT}} \times \frac{\tau}{100} \qquad \text{ou} \qquad C_{\text{marge}} = (V_{\text{HT}} - C_{\text{revient}}) \times \frac{\tau}{100}$$
+Affinez votre tranche fiscale dans la [Calculatrice d'Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu) et l'échéancier des paies dans la [Calculatrice de Salaire Bihebdomadaire](/fr/calculatrices/calculatrice-de-salaire-bihebdomadaire).
 
-où $\tau$ représente le taux de commission exprimé en pourcentage.
+## Grille de Commission par Atteinte d'Objectif (`USD 80k` Fixe · `USD 800k` Quota · `6/10/15/20%`)
 
-### 2. Commission progressive par paliers marginaux
-Dans un barème à $n$ tranches délimitées par les seuils $S_0, S_1, \dots, S_n$ et associées aux taux marginaux $\tau_1, \tau_2, \dots, \tau_n$, chaque taux ne s'applique qu'à la portion de chiffre d'affaires comprise à l'intérieur de sa propre tranche :
+| Atteinte Objectif | CA Signé | Comm. Progressive | Linéaire (`8%`) | Seuil Rétroactif | Package Brut | Comm. Nette (`22%`) |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **25%** | USD 200 000 | USD 12 000 | USD 16 000 | USD 12 000 | USD 92 000 | USD 9 360 |
+| **50%** | USD 400 000 | USD 24 000 | USD 32 000 | USD 40 000 | USD 104 000 | USD 18 720 |
+| **75%** | USD 600 000 | USD 44 000 | USD 48 000 | USD 60 000 | USD 124 000 | USD 34 320 |
+| **100% (OTE)** | USD 800 000 | **USD 64 000** | USD 64 000 | USD 120 000 | **USD 144 000** | USD 49 920 |
+| **120% (SaaS)** | USD 960 000 | **USD 88 000** | USD 76 800 | USD 144 000 | **USD 168 000** | **USD 68 640** |
+| **150%** | USD 1 200 000 | **USD 134 000** | USD 96 000 | USD 240 000 | **USD 214 000** | USD 104 520 |
+| **200%** | USD 1 600 000 | **USD 214 000** | USD 128 000 | USD 320 000 | **USD 294 000** | USD 166 920 |
 
-$$C_{\text{totale}} = \sum_{i=1}^{n} \max\Big(0, \; \min(V_{\text{HT}}, S_i) - S_{i-1}\Big) \times \frac{\tau_i}{100}$$
+## Benchmarks 2026 : B2B Europe, Immobilier, Avances & Marge Brute
 
-### 3. Rétrocession et partage d'honoraires immobiliers
-Lorsqu'une commission d'agence est exprimée toutes taxes comprises ($H_{\text{TTC}}$), il convient d'extraire la TVA au taux en vigueur ($t_{\text{TVA}}$, soit $20\,\%$ en France ou $21\,\%$ en Belgique) avant d'appliquer la quote-part d'inter-cabinet ($p_{\text{inter}}$) et le taux de rétrocession du négociateur ($r_{\text{agent}}$) :
+| Profil Moteur 2026 | Volume Affaire | Brut Généré | Retenues / Partages | Net / Résultat | Enseignement Clé |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **Commercial B2B UE (`EUR 65k` · `115%`)** | EUR 690 000 | EUR 49 800 Comm. | Charges/Impôt `35%` `-17 430` | **EUR 32 370,00** net | Package brut `EUR 114 800` |
+| **Agent Immobilier (`3,0%` + `2,5%`)** | USD 550 000 | USD 16 500 Honor. | Réseau `-990`, Agence `-3 102`, Frais `-495` | **USD 11 913,00** avant imp. | `72,2%` des honoraires conservés |
+| **Avance Récupérable (`36%` Quota)** | USD 180 000 | USD 10 800 Acquis | Avance `15 000` -> Déficit `-4 200` | **USD 0** complément | `USD 4 200` déduits sur ventes futures |
+| **Affaire Remisée (`15%`, Coût `55%`)** | USD 85 000 HT | USD 30 000 Marge | CA `8%` = `6 800` vs. Marge `20%` = `6 000` | **USD 800** économisés | Préserve la rentabilité face aux remises |
 
-$$H_{\text{HT}} = \frac{H_{\text{TTC}}}{1 + \frac{t_{\text{TVA}}}{100}} \qquad \Longrightarrow \qquad \text{Gain Agent HT} = H_{\text{HT}} \times p_{\text{inter}} \times r_{\text{agent}}$$
+## Intégrer Vos Commissions dans Votre Pilotage Commercial et Patrimonial
 
-## Démonstration chiffrée : grille par paliers B2B et transaction immobilière
+- **Politique de Remise et Rentabilité :** Sécurisez votre rentabilité commerciale avec la [Calculatrice de Marge](/fr/calculatrices/calculatrice-de-marge), [Pourcentage de Réduction](/fr/calculatrices/calculateur-pourcentage-reduction), [Seuil de Rentabilité](/fr/calculatrices/calculateur-de-seuil-de-rentabilite), [ROI](/fr/calculatrices/calculateur-de-roi) et [Pourcentage](/fr/calculatrices/calculatrice-de-pourcentage).
+- **Fiscalité Indirecte et Export :** Vérifiez l'assiette hors taxes de vos contrats via le [Calculateur TVA](/fr/calculatrices/calculateur-tva), [Taxe de Vente](/fr/calculatrices/calculatrice-taxe-de-vente) et [Convertisseur de Devises](/fr/calculatrices/convertisseur-de-devises).
+- **Transactions Immobilières :** Complétez vos simulations d'honoraires avec les outils [Immobilier](/fr/calculatrices/calculatrice-immobilier), [Abordabilité Maison](/fr/calculatrices/calculateur-abordabilite-maison) et [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire).
+- **Lisser un Revenu Variable :** Évaluez votre équivalent horaire sur [Salaire Horaire en Annuel](/fr/calculatrices/calculatrice-de-salaire-horaire-en-annuel) et [Heures Supplémentaires](/fr/calculatrices/calculateur-heures-supplementaires), calibrez votre train de vie dans le [Budget](/fr/calculatrices/calculateur-budget) et capitalisez vos primes via [Croissance 401(k)](/fr/calculatrices/calculatrice-de-croissance-401k), [Épargne](/fr/calculatrices/calculatrice-epargne) et [Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net).
 
-### Exemple 1 : Ingénieur commercial B2B avec accélérateur par paliers
-Un responsable grands comptes perçoit un salaire fixe mensuel de **$2\,800\text{ €}$ brut** et bénéficie du barème trimestriel suivant sur son chiffre d'affaires HT signé :
-* **Tranche 1** (de $0\text{ €}$ à $50\,000\text{ €}$) : **$4\,\%$**
-* **Tranche 2** (de $50\,000\text{ €}$ à $100\,000\text{ €}$) : **$7\,\%$**
-* **Tranche 3** (au-delà de $100\,000\text{ €}$, accélérateur de surperformance) : **$12\,\%$**
+## Questions Fréquentes
 
-Au cours du trimestre, il réalise **$135\,000\text{ € HT}$** de ventes. Détaillons le calcul tranche par tranche :
-1. **Sur la 1re tranche** ($50\,000\text{ €}$) : $50\,000\text{ €} \times 0{,}04 = 2\,000{,}00\text{ €}$
-2. **Sur la 2e tranche** ($50\,000\text{ €}$) : $50\,000\text{ €} \times 0{,}07 = 3\,500{,}00\text{ €}$
-3. **Sur la 3e tranche** ($35\,000\text{ €}$) : $35\,000\text{ €} \times 0{,}12 = 4\,200{,}00\text{ €}$
-4. **Total des commissions variables** : $2\,000 + 3\,500 + 4\,200 = \mathbf{9\,700{,}00\text{ €}}$ (taux moyen effectif de $7{,}19\,\%$).
-Avec ses trois mois de salaire fixe ($8\,400\text{ €}$), sa rémunération brute trimestrielle atteint **$18\,100{,}00\text{ €}$**.
+### Quelle différence entre une commission par tranches progressives et un palier rétroactif ?
 
-### Exemple 2 : Vente immobilière et partage mandataire / réseau
-Un bien est vendu **$350\,000\text{ €}$** avec des honoraires d'agence de **$5\,\%$ TTC**, soit **$17\,500{,}00\text{ € TTC}$**.
-* **Conversion en hors taxes (TVA à 20 %)** : $17\,500{,}00\text{ €} \div 1{,}20 = 14\,583{,}33\text{ € HT}$
-* **Part du mandataire indépendant (75 % de rétrocession)** : $14\,583{,}33\text{ €} \times 0{,}75 = \mathbf{10\,937{,}50\text{ € HT}}$
-Le réseau conserve $25\,\%$ ($3\,645{,}83\text{ € HT}$). En cas d'inter-cabinet (50/50) avec un confrère, l'enveloppe HT est divisée par deux ($7\,291{,}67\text{ € HT}$) et notre mandataire facture **$5\,468{,}75\text{ € HT}$**.
+La commission progressive applique chaque taux majoré uniquement au chiffre d'affaires réalisé dans cette tranche, comme le barème fiscal. Le palier rétroactif applique le taux supérieur dès le premier euro. À `115%` d'objectif en B2B UE (`EUR 690 000` sur `EUR 600 000` aux taux `5/8/12/16%`), le progressif verse `EUR 49 800` contre `EUR 82 800` en rétroactif.
 
-## Structures de commissionnement par secteur d'activité
+### Comment fonctionnent le package OTE et les accélérateurs de quota en 2026 ?
 
-| Secteur / Métier | Assiette | Taux Usuel | Rétrocession | Fait Générateur |
-| :--- | :--- | :--- | :--- | :--- |
-| **Logiciels SaaS B2B** | Valeur annuelle HT (ACV) | 8 % à 12 % (18 % accéléré) | 100 % au titulaire | Signature ou 1er encaissement |
-| **Immobilier (Mandataire)** | Honoraires agence HT | 3 % à 6 % TTC du bien | 70 % à 90 % du HT | Acte authentique chez le notaire |
-| **Immobilier (Salarié)** | Honoraires agence HT | 3 % à 6 % TTC du bien | 15 % à 35 % du HT | Acte authentique chez le notaire |
-| **Négoce Industriel** | Marge brute réelle HT | 10 % à 25 % de la marge | 100 % au commercial | Encaissement intégral client |
-| **Affiliation E-commerce** | Panier client HT | 3 % à 15 % (20–40 % digital) | Direct plateforme | Fin du délai de retour (30 j) |
+L'OTE (On-Target Earnings) additionne le salaire fixe et le variable versé à `100%` d'atteinte d'objectif. Avec `EUR 65 000` de fixe et `EUR 39 000` de variable cible sur `EUR 600 000` de quota, l'OTE cible est `EUR 104 000`. Au-delà de `100%`, les accélérateurs dopent chaque euro signé jusqu'à `EUR 114 800` brut dès `115%`.
 
-## Clause d'exigibilité et bonnes pratiques contractuelles
+### Quelle différence entre une avance récupérable et une avance garantie sur commission ?
 
-* **Fait générateur (commande signée ou facture encaissée)** : Une commission acquise « à la commande » est due dès la signature du contrat, tandis qu'une commission « à l'encaissement » n'est payée qu'après le règlement du client. Pour les agents commerciaux indépendants en Europe (article L134-9 du Code de commerce en France), le paiement doit intervenir au plus tard le dernier jour du mois suivant le trimestre d'acquisition.
-* **Clauses de reprise sur annulation (*clawback*)** : Dans les abonnements, le courtage ou le recrutement, si le client résilie pendant la période de garantie, la commission versée peut être reprise sur les décomptes suivants.
-* **Déplafonnement des commissions** : Évitez les plans plafonnés, qui incitent les meilleurs vendeurs à reporter leurs signatures au trimestre suivant une fois le plafond atteint.
+Une avance récupérable est une avance de trésorerie remboursée sur les commissions futures si l'objectif n'est pas atteint. Sur `USD 10 800` acquis face à une avance récupérable de `USD 15 000`, le commercial conserve `USD 15 000` immédiatement mais reporte un solde négatif de `USD 4 200`. Une avance non récupérable constitue un plancher acquis sans remboursement.
+
+### Comment sont imposées les commissions en Europe et aux États-Unis en 2026 ?
+
+En France et en Europe, les commissions s'ajoutent au salaire brut soumis aux cotisations sociales et au prélèvement à la source (par exemple `35%` combinés sur `EUR 49 800` = `EUR 32 370` nets). Aux États-Unis, l'IRS applique un prélèvement forfaitaire de `22%` jusqu'à `USD 1 000 000` et `37%` au-delà.
+
+### Comment calculer la rétrocession d'un agent commercial immobilier sur une vente ?
+
+Sur une vente de `USD 550 000` à `3,0%` vendeur (`USD 16 500` d'honoraires bruts), après `6%` de redevance réseau (`USD 990`), un partage `80/20` avec l'agence (`USD 3 102`) et `USD 495` de frais de dossier, l'agent conserve `USD 11 913,00` avant impôts (`72,2%` des honoraires côté).
+
+### Pourquoi rémunérer les commerciaux sur la marge brute plutôt que sur le chiffre d'affaires ?
+
+Une commission sur le chiffre d'affaires incite aux remises excessives. Sur un prix catalogue de `USD 100 000` avec `55%` de coût de revient, une remise de `15%` fait chuter la marge brute de `USD 45 000` à `USD 30 000`. Une commission à `8%` du CA coûte encore `USD 6 800` (`22,7%` de la marge), alors que `20%` de la marge ajuste le coût à `USD 6 000`.
+
+### Comment trouver le chiffre d'affaires nécessaire pour atteindre un objectif de commission ?
+
+Remplissez chaque tranche progressive jusqu'au montant visé puis divisez le solde par le taux marginal actif. Sur notre profil B2B européen (`EUR 600 000` de quota, paliers `5/8/12/16%`), décrocher `EUR 60 000` bruts de commissions exige de signer exactement `EUR 768 750`.
+
+### Comment partager équitablement une commission entre apporteur d'affaires et commercial ?
+
+Précisez contractuellement si la rétrocession porte sur les honoraires bruts ou nets de frais d'agence. Sur une commission de `USD 6 800` avec `30%` pour le co-vendeur, le commercial principal perçoit `USD 4 760` et le partenaire `USD 2 040`.

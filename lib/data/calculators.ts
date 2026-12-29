@@ -4530,14 +4530,54 @@ An amortization schedule is a complete table of periodic loan payments. It provi
     },
     title: "Commission Calculator",
     category: "Financial",
-    description: "Calculate sales commissions, tiered commission splits, real estate agent splits, affiliate payouts, and profit-sharing distributions.",
+    description: "Calculate sales commissions, progressive quota accelerators, OTE, recoverable draws, 2026 IRS supplemental withholding, real estate splits, and margin commissions.",
     meta: {
-      title: "Commission Calculator | Sales, Splits & Tiers Payouts",
-      description: "Free online Commission Calculator. Compute sales commissions, tiered rate structures, brokerage splits, affiliate earnings, and partners profit sharing.",
-      keywords: "commission calculator, sales commission, tiered commission, real estate split, brokerage fee, affiliate commission, profit sharing, earnings projection",
-      lastUpdated: "2026-05-26"
+      title: "Commission Calculator 2026: Tiers, OTE & Splits",
+      description: "Calculate 2026 sales commissions, progressive quota accelerators, OTE, recoverable draws, 22% IRS supplemental tax, real estate splits, and margin payouts.",
+      keywords: "commission calculator 2026, sales commission tiers, quota accelerator ote, recoverable draw calculator, real estate brokerage split, supplemental tax 22 percent",
+      lastUpdated: "2026-12-25"
     },
-    fields: [],
+    translations: {
+      es: {
+        title: "Calculadora de Comisiones",
+        description: "Calcula comisiones por ventas, tramos progresivos con aceleradores, OTE, anticipos recuperables, retenciones fiscales, división inmobiliaria y margen bruto.",
+        meta: {
+          title: "Calculadora de Comisiones 2026: Tramos y Ventas",
+          description: "Calcula en 2026 comisiones por ventas, tramos aceleradores de cuota, OTE, anticipos recuperables, retenciones fiscales, división inmobiliaria y margen bruto.",
+          keywords: "calculadora de comisiones 2026, comisiones escalonadas ventas, acelerador de cuota ote, comision inmobiliaria",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculateur de Commission",
+        description: "Calculez vos commissions sur ventes, paliers progressifs avec accélérateurs, OTE, avances récupérables, partage d'agence immobilière et marge brute.",
+        meta: {
+          title: "Calculateur de Commission 2026 : Paliers & Immo",
+          description: "Simulez vos commissions commerciales en 2026 : paliers progressifs, accélérateurs de quota, OTE, avances récupérables, partage d'agence immobilière et marge.",
+          keywords: "calculateur de commission 2026, commission commerciale paliers, accelerateur quota ote, commission agence immobiliere",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Provisionsrechner",
+        description: "Berechnen Sie Verkaufsprovisionen, Staffelprovisionen mit Akzeleratoren, OTE-Zielgehalt, Provisionsvorschüsse, Makler-Splits und Deckungsbeitrags-Provision.",
+        meta: {
+          title: "Provisionsrechner 2026: Staffel, OTE & Makler",
+          description: "Berechnen Sie 2026 Verkaufsprovisionen, Staffel-Akzeleratoren, OTE-Zielgehalt, Vorschüsse, Makler-Splits, Netto-Auszahlung und Deckungsbeitrags-Provision.",
+          keywords: "provisionsrechner 2026, staffelprovision vertrieb, ote zielgehalt rechner, maklerprovision split",
+          lastUpdated: "2026-12-25"
+        }
+      }
+    },
+    fields: [
+      { id: "baseSalary", label: "Annual Base Salary", type: "currency", defaultValue: 80000, min: 0 },
+      { id: "annualQuota", label: "Annual Sales Quota", type: "currency", defaultValue: 800000, min: 1000 },
+      { id: "closedRevenue", label: "Closed Revenue", type: "currency", defaultValue: 960000, min: 0 },
+      { id: "tier1RatePct", label: "Tier 1 Rate (0-50% Quota)", type: "percent", defaultValue: 6, min: 0, max: 50, step: 0.5 },
+      { id: "tier2RatePct", label: "Tier 2 Rate (50-100% Quota)", type: "percent", defaultValue: 10, min: 0, max: 60, step: 0.5 },
+      { id: "tier3RatePct", label: "Accelerator Rate (100-125%)", type: "percent", defaultValue: 15, min: 0, max: 75, step: 0.5 },
+      { id: "drawAmount", label: "Commission Draw Amount", type: "currency", defaultValue: 0, min: 0 }
+    ],
     logicModule: "financial"
   },
   {

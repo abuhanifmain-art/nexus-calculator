@@ -1,83 +1,97 @@
 ---
-title: "Calculadora de Comisiones"
-metaTitle: "Calculadora de Comisiones | Ventas, Niveles y Ganancias"
-description: "Calcula comisiones por ventas, escalas progresivas o planas, repartos inmobiliarios, programas de afiliados, proyectos independientes y distribución de beneficios netos."
-metaDescription: "Calcula comisiones por ventas, tramos progresivos o planos, repartos inmobiliarios, afiliados y beneficios netos tras impuestos al instante."
-metaKeywords: "calculadora de comisiones, comision por ventas, comisiones escalonadas, comision inmobiliaria, afiliados, distribucion de ganancias, comision progresiva, calcular comision"
+metaTitle: "Calculadora de Comisiones 2026: Tramos y Ventas"
+metaDescription: "Calcula en 2026 comisiones por ventas, tramos aceleradores de cuota, OTE, anticipos recuperables, retenciones fiscales, división inmobiliaria y margen bruto."
 faqs:
-  - question: "¿Qué diferencia práctica existe entre una comisión escalonada progresiva y una plana retroactiva?"
-    answer: "En el modelo progresivo cada porcentaje superior se aplica únicamente al tramo de ventas que excede el umbral anterior, de forma análoga a los tramos del IRPF. En el modelo plano retroactivo, al superar una meta comercial, la tasa más alta pasa a aplicarse retroactivamente sobre la totalidad de las ventas del periodo, generando saltos bruscos de compensación."
-  - question: "¿Debe calcularse la comisión comercial sobre el importe con IVA o sobre la base imponible neta?"
-    answer: "Siempre sobre la base imponible neta, descontando el IVA u otros impuestos indirectos, devoluciones y descuentos comerciales. El impuesto recaudado corresponde a la administración tributaria y no constituye ingreso real para la empresa."
-  - question: "¿Cómo se reparte paso a paso una comisión inmobiliaria entre agencias, franquicia y agentes?"
-    answer: "Primero se calcula el fondo total sobre el precio de escrituración (habitualmente entre el 3 % y el 6 %) y se divide entre la agencia captadora y la compradora (a menudo 50/50). Sobre la porción de cada parte se deduce primero la regalía de franquicia si existe y, del remanente, se aplica el reparto pactado entre correduría y agente."
-  - question: "¿Para qué sirve el modo inverso de la calculadora de comisiones?"
-    answer: "El cálculo inverso parte de tu meta de ingresos brutos y despeja exactamente qué volumen de facturación debes cerrar para alcanzarla según tu porcentaje de comisión y tu bono fijo, facilitando la planificación de cuotas semanales o mensuales."
-  - question: "¿Cómo afectan las retenciones fiscales y las devoluciones al cobro neto de comisiones?"
-    answer: "Las comisiones forman parte de la renta gravable y están sujetas a retención de IRPF o impuestos sobre la renta locales, reduciendo el importe disponible en cuenta entre un 15 % y un 35 % según tramo. Además, muchos contratos devengan la comisión al cobro efectivo de la factura para evitar ajustes posteriores por impagos o cancelaciones."
+  - question: "¿Cuál es la diferencia entre comisiones escalonadas progresivas y retroactivas?"
+    answer: "Los tramos progresivos aplican cada porcentaje superior solo a las ventas cerradas dentro de ese rango de cuota, igual que los tramos de impuestos. Los tramos retroactivos aplican la tasa máxima desde el primer dólar. Al 120 por ciento de cuota (USD 960.000 sobre USD 800.000 con 6/10/15/20 por ciento), el modelo progresivo paga USD 88.000 (9,17 por ciento efectivo) frente a USD 144.000 en retroactivo."
+  - question: "¿Cómo funcionan el salario objetivo OTE y los aceleradores de cuota en 2026?"
+    answer: "El OTE suma el salario base fijo más la comisión variable al alcanzar el 100 por ciento de cuota. Con USD 80.000 de base y USD 64.000 variables sobre USD 800.000 de cuota, el OTE es USD 144.000. Al superar el 100 por ciento, los aceleradores (15 y 20 por ciento) elevan la comisión al 150 por ciento de cuota hasta USD 134.000."
+  - question: "¿En qué se diferencia un anticipo recuperable de uno no recuperable?"
+    answer: "Un anticipo recuperable (recoverable draw) es un préstamo contra comisiones futuras que se descuenta si no cubres el monto. Si ganas USD 10.800 de comisión frente a un anticipo recuperable de USD 15.000, cobras USD 15.000 hoy pero arrastras un déficit de USD 4.200. Un anticipo no recuperable es un piso garantizado sin deuda."
+  - question: "¿Qué retención fiscal aplica a las comisiones bajo reglas IRS 2026?"
+    answer: "En Estados Unidos, la Publicación 15 del IRS fija una retención federal suplementaria plana del 22 por ciento sobre comisiones hasta USD 1.000.000 anuales y del 37 por ciento sobre el excedente. Sobre USD 88.000 brutos, el 22 por ciento retiene USD 19.360, dejando USD 68.640 netos federales."
+  - question: "¿Cómo se reparte una comisión inmobiliaria entre agencia, franquicia y agente?"
+    answer: "Sobre una venta de USD 550.000 con 3,0 por ciento del lado vendedor y 2,5 por ciento del comprador (USD 30.250 totales), el lado vendedor factura USD 16.500 brutos; tras descontar 6 por ciento de franquicia (USD 990), reparto 80/20 con la agencia (USD 3.102) y USD 495 de gestión, el agente recibe USD 11.913,00 antes de impuestos."
+  - question: "¿Por qué muchas empresas pagan comisiones sobre margen bruto en lugar de ventas?"
+    answer: "Pagar sobre ingresos brutos incentiva descuentos agresivos que erosionan la utilidad. En un contrato de USD 100.000 con 55 por ciento de costo (USD 55.000), un descuento del 15 por ciento desploma la ganancia bruta de USD 45.000 a USD 30.000. Una comisión del 8 por ciento sobre ventas paga USD 6.800 (22,7 por ciento de la ganancia), mientras que un 20 por ciento sobre margen bruto ajusta a USD 6.000."
+  - question: "¿Cómo calcular las ventas exactas necesarias para lograr una comisión meta?"
+    answer: "Completa cada tramo progresivo secuencialmente hasta alcanzar tu meta de comisión y divide el saldo por la tasa del tramo activo. Con cuota de USD 800.000 y tasas 6/10/15/20 por ciento, ganar USD 100.000 brutos exige cerrar exactamente USD 1.030.000 (128,75 por ciento de cuota)."
+  - question: "¿Cómo estructurar un reparto de comisiones entre co-vendedores o socios?"
+    answer: "Acuerda previamente si el porcentaje del socio se aplica sobre la comisión bruta o tras gastos directos. En una comisión de USD 6.800 con 30 por ciento para el co-vendedor, el titular cobra USD 4.760 y el socio USD 2.040."
 ---
 
-En ventas corporativas, corretaje inmobiliario, plataformas digitales y programas de afiliados, la retribución variable define el grueso de los ingresos. Sin embargo, pasar del volumen facturado al ingreso real disponible en cuenta rara vez es una simple multiplicación: los **tramos marginales**, las **regalías de franquicia**, las **comisiones de plataforma** y las **retenciones fiscales** alteran el cobro neto en más de un 30 %.
+# Calculadora de Comisiones 2026: Tramos Progresivos, OTE, Anticipos y Split Inmobiliario
 
-Nuestra **Calculadora de Comisiones** cubre seis esquemas profesionales en `EUR €` o `USD $`: **comisión básica e inversa** (por objetivo), **escala por niveles** (progresiva o plana retroactiva), **reparto inmobiliario**, **afiliados con recurrencia**, **proyectos independientes** y **reparto de beneficios** entre socios, mostrando siempre el neto tras impuestos.
+En 2026 los planes de compensación comercial combinan **salario fijo, tramos aceleradores de cuota, anticipos recuperables** y reglas específicas para **bienes raíces y margen bruto**. Elegir entre un plan escalonado marginal, un esquema sobre utilidad bruta o un reparto `80/20` en agencia puede variar tus ingresos netos anuales en miles de dólares o euros.
 
-## Ecuaciones de los Modelos de Comisión
+Combina este simulador con la [Calculadora de Salario](/es/calculadoras/calculadora-de-salario), [Salario Anual a Hora](/es/calculadoras/calculadora-de-salario-anual-a-por-hora) y [Salario Neto](/es/calculadoras/calculadora-de-salario-neto) para traducir ingresos variables en flujo de caja predecible.
 
-### 1. Comisión Básica, Cálculo Inverso y Pago Neto
+## Fórmula de Comisión Progresiva y Pago Neto
 
-Sea $V$ el volumen de ventas netas (sin IVA), $t$ la tasa en decimal, $B$ el bono fijo y $r_{\text{imp}}$ la retención fiscal. El cobro bruto $C_{\text{bruta}}$, el neto $C_{\text{neta}}$ y las ventas requeridas $V_{\text{req}}$ para un objetivo bruto $G$ son:
+Con umbrales de cuota `B_k`, tasas marginales `r_k`, piso de anticipo `D_piso` y retención fiscal `tau` (`22%` federal suplementario IRS hasta `USD 1.000.000`):
 
-$$C_{\text{bruta}} = V \cdot t + B, \qquad C_{\text{neta}} = C_{\text{bruta}}(1 - r_{\text{imp}}), \qquad V_{\text{req}} = \frac{\max(0,\; G - B)}{t}$$
+$$C_{\text{neta}} = (1 - \tau)\,\max\!\left(D_{\text{piso}},\, \sum_{k=1}^{4} r_k \cdot \max\!\left(0,\, \min(R, B_k) - B_{k-1}\right)\right)$$
 
-### 2. Escala Progresiva frente a Tasa Plana Retroactiva
+Valida el impacto fiscal anual en nuestra [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos) y los ciclos de pago en la [Calculadora de Salario Quincenal](/es/calculadoras/calculadora-de-salario-quincenal).
 
-Con umbrales crecientes $0 = U_0 < U_1 < \dots < U_k$ y tasas $t_1, \dots, t_k$, el **modelo progresivo** aplica cada tipo solo a la fracción vendida dentro de su intervalo (y el exceso sobre $U_k$ liquida al último tipo $t_k$):
+## Matriz de Cumplimiento de Cuota 2026 (`USD 80k` Base · `USD 800k` Cuota · `6/10/15/20%`)
 
-$$C_{\text{prog}} = \sum_{i=1}^{k} \max\!\left(0,\; \min(V,\, U_i) - U_{i-1}\right)\cdot t_i + \max(0,\; V - U_k)\cdot t_k + B$$
+| Cumplimiento Cuota | Ventas Cerradas | Comisión Progresiva | Lineal (`8%`) | Retroactivo Total | Comp. Total Bruta | Comisión Neta (`22%`) |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **25%** | USD 200.000 | USD 12.000 | USD 16.000 | USD 12.000 | USD 92.000 | USD 9.360 |
+| **50%** | USD 400.000 | USD 24.000 | USD 32.000 | USD 40.000 | USD 104.000 | USD 18.720 |
+| **75%** | USD 600.000 | USD 44.000 | USD 48.000 | USD 60.000 | USD 124.000 | USD 34.320 |
+| **100% (OTE)** | USD 800.000 | **USD 64.000** | USD 64.000 | USD 120.000 | **USD 144.000** | USD 49.920 |
+| **120% (Base)** | USD 960.000 | **USD 88.000** | USD 76.800 | USD 144.000 | **USD 168.000** | **USD 68.640** |
+| **150%** | USD 1.200.000 | **USD 134.000** | USD 96.000 | USD 240.000 | **USD 214.000** | USD 104.520 |
+| **200%** | USD 1.600.000 | **USD 214.000** | USD 128.000 | USD 320.000 | **USD 294.000** | USD 166.920 |
 
-En el **modelo plano retroactivo**, al alcanzar el mayor umbral $V \ge U_j$ con tasa $t_{\text{activo}}$, todo el volumen liquida a esa tasa única: $C_{\text{plana}} = V \cdot t_{\text{activo}} + B$.
+## Escenarios Reales 2026: Inmobiliaria, B2B Europa, Anticipos y Margen
 
-### 3. Corretaje Inmobiliario y Afiliados Recurrentes
+| Escenario Verificado (Motor 2026) | Volumen Venta | Bruto Generado | Deducciones / Splits | Resultado Final | Clave Financiera |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **Inmobiliaria EE. UU. (`3,0%` + `2,5%`)** | USD 550.000 | USD 16.500 Lado | Franquicia `-990`, Agencia `-3.102`, Desk `-495` | **USD 11.913,00** bruto | Retiene `72,2%` del lado antes de imp. |
+| **Ventas B2B Europa (`EUR 65k` · `115%`)** | EUR 690.000 | EUR 49.800 Com. | Impuestos `35%` `-17.430` | **EUR 32.370,00** neto | Total bruto anual `EUR 114.800` |
+| **Anticipo Recuperable (`36%` Cuota)** | USD 180.000 | USD 10.800 Ganado | Anticipo `15.000` -> Déficit `-4.200` | **USD 0** cheque extra | Arrastre de `USD 4.200` a futuras ventas |
+| **Venta con Descuento (`15%`, COGS `55%`)** | USD 85.000 Neto | USD 30.000 Margen | Venta `8%` = `6.800` vs. Margen `20%` = `6.000` | **USD 800** ahorrados | Protege margen bruto frente a descuentos |
 
-Para un inmueble de precio $P$, comisión global $t_{\text{tot}}$, reparto entre agencias $s_{\text{lado}}$, regalía de franquicia $f_{\text{franq}}$ y participación del agente $s_{\text{agente}}$:
+## Conecta Tus Comisiones con Rentabilidad, Impuestos y Patrimonio
 
-$$C_{\text{agente}} = P \cdot t_{\text{tot}} \cdot s_{\text{lado}} \cdot (1 - f_{\text{franq}}) \cdot s_{\text{agente}}$$
+- **Control de Márgenes y Descuentos:** Verifica el impacto real de cada rebaja comercial usando la [Calculadora de Margen](/es/calculadoras/calculadora-de-margen), [Descuentos](/es/calculadoras/calculadora-descuento), [Punto de Equilibrio](/es/calculadoras/calculadora-de-punto-de-equilibrio), [ROI](/es/calculadoras/calculadora-de-roi) y [Porcentajes](/es/calculadoras/calculadora-de-porcentajes).
+- **Impuestos Indirectos y Divisas:** Descuenta impuestos antes de comisionar con la [Calculadora de IVA](/es/calculadoras/calculadora-iva), [Impuesto sobre Ventas](/es/calculadoras/calculadora-impuesto-ventas) y [Divisas](/es/calculadoras/calculadora-de-divisas).
+- **Economía Inmobiliaria:** Evalúa operaciones completas en [Bienes Raíces](/es/calculadoras/calculadora-bienes-raices), [Asequibilidad de Vivienda](/es/calculadoras/calculadora-asequibilidad-vivienda) e [Hipotecas](/es/calculadoras/calculadora-de-hipotecas).
+- **Estabilidad de Ingresos Variables:** Compara tu valor por hora en [Salario por Hora a Anual](/es/calculadoras/calculadora-de-salario-por-hora-a-anual) y [Horas Extras](/es/calculadoras/calculadora-de-horas-extras), organiza tus gastos fijos con el [Presupuesto](/es/calculadoras/calculadora-presupuesto) e invierte tus picos de comisión mediante [Crecimiento 401(k)](/es/calculadoras/calculadora-de-crecimiento-401k), [Ahorros](/es/calculadoras/calculadora-de-ahorros) y [Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto).
 
-En **afiliación** con $N$ clientes, precio $p$, bono fijo por alta ($\text{CPA}$), tasa inicial $t_0$, tasa recurrente $t_{\text{rec}}$ y permanencia media de $L$ meses ($L \ge 1$):
+## Preguntas Frecuentes
 
-$$C_{\text{afiliado}} = N \cdot \left[\text{CPA} + p \cdot t_0 + p \cdot t_{\text{rec}} \cdot (L - 1)\right]$$
+### ¿Cuál es la diferencia entre comisiones escalonadas progresivas y retroactivas?
 
-## Ejemplo Práctico Paso a Paso: Escala Progresiva, Plana e Inversa
+Los tramos progresivos aplican cada porcentaje superior solo a las ventas cerradas dentro de ese rango de cuota, igual que los tramos de impuestos. Los tramos retroactivos aplican la tasa máxima desde el primer dólar. Al `120%` de cuota (`USD 960.000` sobre `USD 800.000` con `6/10/15/20%`), el modelo progresivo paga `USD 88.000` (`9,17%` efectivo) frente a `USD 144.000` en retroactivo.
 
-Consideremos un comercial que cierra **$V = 75.000\text{ €}$** netos en el mes, con bono fijo **$B = 1.000\text{ €}$**, retención fiscal **$r_{\text{imp}} = 24\,\%$** y cuatro tramos: `5 %` hasta `15.000 €`, `8 %` hasta `40.000 €`, `12 %` hasta `70.000 €` y `15 %` por encima de `70.000 €`.
+### ¿Cómo funcionan el salario objetivo OTE y los aceleradores de cuota en 2026?
 
-1. **Desglose progresivo por tramos:**
-   * Tramo 1 (`15.000 €` al `5 %`): **`750,00 €`**
-   * Tramo 2 (`25.000 €` al `8 %`): **`2.000,00 €`**
-   * Tramo 3 (`30.000 €` al `12 %`): **`3.600,00 €`**
-   * Excedente (`5.000 €` al `15 %`): **`750,00 €`**
-2. **Bruto y neto progresivo:** la comisión variable suma **`7.100,00 €`** (tipo efectivo **`9,47 %`**). Con el bono de `1.000 €` totaliza **`8.100,00 €` brutos**; descontando el `24 %` de retención (`1.944,00 €`), el cobro neto es **`6.156,00 €`**.
-3. **Contraste con tasa plana retroactiva:** al superar `70.000 €`, el `15 %` gravaría los `75.000 €` íntegros: $75.000 \times 0{,}15 + 1.000 = \mathbf{12.250{,}00\text{ €}}$ brutos (**`9.310,00 €`** netos), **`4.150,00 €`** más en bruto sobre la misma venta.
-4. **Cálculo inverso de cuota:** para ganar `6.000 €` brutos con tasa fija del `6 %` y bono de `1.200 €`, la facturación necesaria es:
-   $$V_{\text{req}} = \frac{6.000 - 1.200}{0{,}06} = \mathbf{80.000{,}00\text{ €}}$$
+El OTE suma el salario base fijo más la comisión variable al alcanzar el `100%` de cuota. Con `USD 80.000` de base y `USD 64.000` variables sobre `USD 800.000` de cuota, el OTE es `USD 144.000`. Al superar el `100%`, los aceleradores (`15%` y `20%`) elevan la comisión al `150%` de cuota hasta `USD 134.000`.
 
-## Tabla Comparativa: Los Seis Modelos de Comisión
+### ¿En qué se diferencia un anticipo recuperable de uno no recuperable?
 
-| Modelo | Base | Fórmula Sintética | Ejemplo Verificado | Sector Habitual |
-| :--- | :--- | :--- | :--- | :--- |
-| **Básica fija** | Ventas netas | $V \cdot t + B$ | `50.000 €` × `5 %` + `1.000 €` = **3.500 €** | Ventas B2B, comercio |
-| **Escala progresiva** | Tramos marginales | $\sum \Delta V_i t_i + B$ | `75.000 €` (5/8/12/15 %) + `1.000 €` = **8.100 €** | Software corporativo, banca |
-| **Escala plana** | Total al umbral | $V \cdot t_{\text{activo}} + B$ | `75.000 €` × `15 %` + `1.000 €` = **12.250 €** | Equipos de cierre, seguros |
-| **Inmobiliaria** | Precio escritura | $P \cdot t \cdot s_{\text{lado}} (1 - f) s_{\text{ag}}$ | `300.000 €`, `5 %`, 50/50, `4 %` franq., `70 %` = **5.040 €** | Corredurías inmobiliarias |
-| **Afiliados** | Altas y renovaciones | $N[p t_0 + p t_{\text{rec}}(L-1)]$ | `100` × `50 USD`, `30 %` + `20 %` × 5 m = **6.500 USD** | Suscripciones, creadores |
-| **Reparto beneficios** | Margen operativo | $(I_{\text{tot}} - G_{\text{op}}) s_{\text{socio}}$ | (`120.000 €` − `45.000 €`) × `60 %` = **45.000 €** | Socios y agencias |
+Un anticipo recuperable (`recoverable draw`) es un préstamo contra comisiones futuras que se descuenta si no cubres el monto. Si ganas `USD 10.800` de comisión frente a un anticipo recuperable de `USD 15.000`, cobras `USD 15.000` hoy pero arrastras un déficit de `USD 4.200`. Un anticipo no recuperable es un piso garantizado sin deuda.
 
-En el modo para **profesionales independientes**, las comisiones intermedias se descuentan del presupuesto: un proyecto de `4.000 €` con `10 %` de plataforma y `5 %` de referido deja **`3.400 €`** antes de impuestos.
+### ¿Qué retención fiscal aplica a las comisiones bajo reglas IRS 2026?
 
-## Errores Frecuentes al Negociar y Liquidar Comisiones
+En Estados Unidos, la Publicación `15` del IRS fija una retención federal suplementaria plana del `22%` sobre comisiones hasta `USD 1.000.000` anuales y del `37%` sobre el excedente. Sobre `USD 88.000` brutos, el `22%` retiene `USD 19.360`, dejando `USD 68.640` netos federales.
 
-* **Asumir retroactividad en escalas progresivas:** confundir ambos sistemas sobrestima el ingreso real en más de un tercio al superar un tramo.
-* **Comisionar sobre importes con IVA incluido:** en España y Latinoamérica los impuestos indirectos deben quedar siempre fuera de la base comisionable.
-* **Omitir deducciones en cascada:** en corretaje inmobiliario la regalía de franquicia se resta antes del reparto con la agencia, reduciendo el porcentaje neto del agente.
-* **Ignorar cláusulas de devolución o devengo al cobro:** cuando existe retrocesión por cancelación o impago, conviene mantener reserva hasta vencer el plazo de garantía.
-* **Planificar metas inversas sin descontar retenciones:** obtener `4.500 €` netos con un `25 %` de IRPF requiere `6.000 €` brutos (`4.500 / 0,75`).
+### ¿Cómo se reparte una comisión inmobiliaria entre agencia, franquicia y agente?
+
+Sobre una venta de `USD 550.000` con `3,0%` del lado vendedor y `2,5%` del comprador (`USD 30.250` totales), el lado vendedor factura `USD 16.500` brutos; tras descontar `6%` de franquicia (`USD 990`), reparto `80/20` con la agencia (`USD 3.102`) y `USD 495` de gestión, el agente recibe `USD 11.913,00` antes de impuestos.
+
+### ¿Por qué muchas empresas pagan comisiones sobre margen bruto en lugar de ventas?
+
+Pagar sobre ingresos brutos incentiva descuentos agresivos que erosionan la utilidad. En un contrato de `USD 100.000` con `55%` de costo (`USD 55.000`), un descuento del `15%` desploma la ganancia bruta de `USD 45.000` a `USD 30.000`. Una comisión del `8%` sobre ventas paga `USD 6.800` (`22,7%` de la ganancia), mientras que un `20%` sobre margen bruto ajusta a `USD 6.000`.
+
+### ¿Cómo calcular las ventas exactas necesarias para lograr una comisión meta?
+
+Completa cada tramo progresivo secuencialmente hasta alcanzar tu meta de comisión y divide el saldo por la tasa del tramo activo. Con cuota de `USD 800.000` y tasas `6/10/15/20%`, ganar `USD 100.000` brutos exige cerrar exactamente `USD 1.030.000` (`128,75%` de cuota).
+
+### ¿Cómo estructurar un reparto de comisiones entre co-vendedores o socios?
+
+Acuerda previamente si el porcentaje del socio se aplica sobre la comisión bruta o tras gastos directos. En una comisión de `USD 6.800` con `30%` para el co-vendedor, el titular cobra `USD 4.760` y el socio `USD 2.040`.
