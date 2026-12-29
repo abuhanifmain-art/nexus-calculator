@@ -1,74 +1,91 @@
 ---
-title: "Calculateur d'Heures Supplémentaires et Taux Horaire Pondéré"
-description: "Calculez votre salaire brut avec heures supplémentaires majorées à 25 %, 50 % ou 100 %, déterminez votre taux horaire pondéré et vérifiez les plafonds légaux."
+metaTitle: "Heures Supplémentaires 2026 : +25%, +50% & 2x"
+metaDescription: "Calculez vos heures supplémentaires 2026 (+25%, +50%, 2x), base 35h, exonération TEPA 7 500 €, taux pondéré FLSA, Californie et arbitrage paiement vs. repos."
 faqs:
-  - question: "Comment se calcule la majoration des heures supplémentaires en France ?"
-    answer: "Sauf accord collectif fixant un taux différent (minimum 10 %), le Code du travail applique une majoration de 25 % (coefficient 1,25) de la 36e à la 43e heure hebdomadaire, puis de 50 % (coefficient 1,50) à partir de la 44e heure."
-  - question: "Quelle est la différence entre le taux majoré à 1,5 et le taux double à 2,0 ?"
-    answer: "Le coefficient 1,5 (+50 %) est la norme fédérale américaine (FLSA) au-delà de 40 heures par semaine et le second palier légal en France. Le taux double (× 2,0, +100 %) s'applique en Californie après 12 heures par jour, ou en Europe selon les conventions pour les dimanches et jours fériés."
-  - question: "Qu'est-ce que le taux horaire pondéré et quand faut-il le calculer ?"
-    answer: "Le taux horaire pondéré correspond à la rémunération moyenne par heure effectuée en divisant le brut total par le total des heures travaillées. Aux États-Unis, le droit du travail oblige aussi à intégrer les primes non discrétionnaires dans ce taux régulier avant d'appliquer la majoration."
-  - question: "Que prévoit la directive européenne sur la durée maximale hebdomadaire ?"
-    answer: "La directive européenne 2003/88/CE limite le temps de travail moyen à 48 heures par semaine, heures supplémentaires comprises, sur une période de référence allant jusqu'à quatre mois, tout en garantissant 11 heures de repos quotidien consécutif."
-  - question: "Les heures supplémentaires bénéficient-elles d'avantages fiscaux en France ?"
-    answer: "Oui, en France, les heures supplémentaires effectuées au-delà de la durée légale ouvrent droit à une réduction de cotisations salariales vieillesse (environ 11,31 %) et à une exonération d'impôt sur le revenu dans la limite annuelle de 7 500 € nets imposables."
+  - question: "Comment se calculent les majorations d'heures supplémentaires en France en 2026 ?"
+    answer: "Sauf accord d'entreprise fixant un taux minimal de 10 pour cent, le Code du travail applique une majoration de +25 pour cent (1,25x) de la 36e à la 43e heure hebdomadaire, puis +50 pour cent (1,50x) dès la 44e heure. Sur 46 heures à EUR 20/h (35h + 8h à 1,25x + 3h à 1,50x), le brut atteint EUR 990,00 soit EUR 21,52/h pondéré."
+  - question: "Quels sont les avantages fiscaux et sociaux TEPA sur les heures supplémentaires en France ?"
+    answer: "En France, les heures supplémentaires bénéficient d'une réduction de cotisations salariales vieillesse d'environ 11,31 pour cent et d'une exonération d'impôt sur le revenu plafonnée à EUR 7 500 nets imposables par an, ce qui améliore fortement le taux de conservation net face au repos compensateur."
+  - question: "Comment fonctionne la déduction américaine IRS W-2 Code TT en 2026 ?"
+    answer: "Entre 2025 et 2028 (OBBBA), les contribuables américains peuvent déduire uniquement la prime de majoration 0,5x FLSA au-delà de 40 heures hebdomadaires, plafonnée à USD 12 500 (célibataire) ou USD 25 000 (couple), avec dégressivité dès USD 150 000/300 000 de MAGI. Sur 48h à USD 28/h, USD 112/semaine (USD 5 824/an) économisent USD 1 281,28/an à 22 pour cent."
+  - question: "Quand le taux double (2,0x) s'applique-t-il en Californie et en Europe ?"
+    answer: "En Californie (Labor Code 510), le taux double 2,0x est obligatoire au-delà de 12 heures sur une journée et dès la 9e heure du 7e jour consécutif. En France et en Europe, le taux double relève des conventions collectives pour les jours fériés chômés ou le travail dominical exceptionnel."
+  - question: "Qu'est-ce que le taux régulier pondéré FLSA avec primes non discrétionnaires ?"
+    answer: "Selon 29 CFR 778.115 et 778.209, un salarié travaillant à deux taux horaires ou touchant une prime de rendement doit diviser l'ensemble des rémunérations de base et primes par le total d'heures. Avec 30h à USD 24, 18h à USD 30 et USD 96 de prime (48h), le taux régulier est USD 28,25/h et le brut atteint USD 1 469,00."
+  - question: "Quels plafonds horaire hebdomadaire et annuel impose la directive européenne ?"
+    answer: "La directive européenne 2003/88/CE fixe une limite moyenne de 48 heures par semaine (heures supplémentaires incluses) et 11 heures de repos quotidien. La France encadre un contingent annuel de 220 heures par défaut, l'Espagne plafonne les heures payées à 80 heures par an, et l'Allemagne impose le lissage à 8h/jour sous 24 semaines."
+  - question: "Vaut-il mieux se faire payer les heures supplémentaires ou prendre un repos compensateur ?"
+    answer: "Comparez le net perçu au temps libre acquis. Sur 10 heures à USD 28/h (1,5x = USD 420 bruts) sous IRS Code TT (22 pour cent IR + 7,65 pour cent FICA), le net en espèces atteint USD 326,27 (77,68 pour cent conservé). Choisir un repos compensateur équivalent de 15 heures (1,5x) revient à céder USD 21,75 nets par heure de repos."
+  - question: "Peut-on lisser les heures sur un mois pour éviter de déclencher les heures supplémentaires ?"
+    answer: "Non, sauf accord collectif spécifique d'annualisation ou d'aménagement pluri-hebdomadaire du temps de travail. En France comme sous le FLSA américain, chaque semaine civile est décomptée séparément : 50 heures en semaine 1 et 30 heures en semaine 2 génèrent bien des heures supplémentaires en semaine 1."
 ---
 
-La paie d'une semaine comportant des heures supplémentaires s'obtient en additionnant la rémunération des heures contractuelles normales et celle des heures excédentaires multipliées par leur coefficient de majoration. Lorsque plusieurs paliers s'appliquent (`+25 %`, `+50 %` ou taux double à `+100 %`), chaque tranche se calcule séparément avant de déterminer le taux horaire pondéré effectif.
+# Calculateur d'Heures Supplémentaires 2026 : +25 %, +50 %, Taux Double 2x & TEPA
 
-Les seuils de déclenchement diffèrent selon la réglementation : base légale à `35 heures` avec paliers progressifs en France, majoration uniforme de `50 %` (`× 1,5`) après `40 heures` aux États-Unis sous la loi fédérale FLSA, et plafond moyen européen fixé à `48 heures` hebdomadaires.
+Maîtriser le calcul des **heures supplémentaires en 2026** suppose de distinguer avec rigueur les paliers du **Code du travail français (base 35h, `+25%` puis `+50%` et exonération TEPA)**, le **régime fédéral américain FLSA (`1,5x`, taux pondéré `29 CFR 778` et déduction IRS Code TT)**, les **plages quotidiennes californiennes (`2,0x`)** et les plafonds européens (`48h/semaine`).
 
-## Formule mathématique, variables et réglementation comparée
+Reliez votre paie hebdomadaire à nos outils [Salaire Horaire en Annuel](/fr/calculatrices/calculatrice-de-salaire-horaire-en-annuel), [Salaire Annuel en Horaire](/fr/calculatrices/calculatrice-de-salaire-annuel-en-horaire), [Salaire Brut en Net](/fr/calculatrices/calculateur-salaire-brut-net) et [Calculateur d'Heures](/fr/calculatrices/calculateur-d-heures) pour convertir vos majorations en revenu net annuel.
 
-La formule de calcul de la rémunération brute s'écrit :
+## Formule Générale des Paliers Majorés et du Taux Pondéré
 
-`Rémunération totale = (Heures normales × Taux horaire) + (Heures supplémentaires × Taux horaire × Coefficient multiplicateur)`
+Pour une semaine cumulant plusieurs taux horaires (`H_k`, `R_k`), d'éventuelles primes non discrétionnaires (`B`) et deux paliers de majoration (`m_1`, `m_2`), la rémunération brute hebdomadaire et le taux régulier pondéré `R_b` s'expriment ainsi :
 
-Lorsque plusieurs niveaux de majoration coexistent, la seconde partie se décompose par tranche :
+$$W_{\text{brut}} = \left(\sum_k H_k R_k + B\right) + R_b \left[ H_{\text{P1}}(m_1 - 1) + H_{\text{P2}}(m_2 - 1) \right], \quad R_b = \frac{\sum_k H_k R_k + B}{H_{\text{total}}}$$
 
-- **Heures normales** : volume hebdomadaire de base (`35 h` en France, `40 h` au niveau fédéral américain).
-- **Taux horaire** : salaire horaire brut de référence, éventuellement élargi aux primes de rendement non discrétionnaires dans le calcul du taux régulier américain.
-- **Coefficient multiplicateur** : facteur appliqué au taux de base (`1,25` pour `+25 %`, `1,50` pour `+50 %`, `2,00` pour `+100 %`).
-- **Taux horaire pondéré** : ratio `Rémunération totale ÷ Total des heures travaillées`, mesurant le gain horaire moyen réel sur la semaine.
+À taux unique sans prime (`B = 0`), la formule se simplifie en `(Heures Normales x Taux) + (Palier 1 x Taux x m1) + (Palier 2 x Taux x m2)`. En France, la tranche 1 couvre la 36e à la 43e heure (`m1 = 1,25`) et la tranche 2 démarre dès la 44e heure (`m2 = 1,50`), avec défiscalisation TEPA jusqu'à `EUR 7 500/an`.
 
-La directive européenne `2003/88/CE` plafonne la durée moyenne à `48 heures` par semaine avec `11 heures` de repos quotidien minimal. En France, le maximum absolu s'établit à `10 heures` par jour et `48 heures` sur une semaine isolée (contingent annuel de `220 heures` par défaut). Aux États-Unis, la loi fédérale FLSA impose `× 1,5` dès la `41e heure` sans limite horaire, tandis que la Californie ajoute le taux double (`× 2,0`) après `12 heures` quotidiennes.
+## Benchmarks Vérifiés 2026 : France 35h, FLSA, Californie, Allemagne & Espagne
 
-## Exemple chiffré étape par étape
+| Scénario (Moteur 2026 Vérifié) | Volume & Taux Horaire | Brut Hebdo | Taux Pondéré | Règle Fiscale / Plafond Légal |
+| :--- | :--- | :---: | :---: | :--- |
+| **France Code du Travail (`46h`)** | `35h` + `8h à 1,25x` + `3h à 1,50x` (`EUR 20/h`) | **EUR 990,00** | **EUR 21,52/h** | `EUR 290/sem.` TEPA (plafond annuel `EUR 7 500` atteint) |
+| **USA FLSA Standard (`48h`)** | `40h` + `8h à 1,5x` (`USD 28/h`) | **USD 1 456,00** | **USD 30,33/h** | IRS Code TT `USD 112/sem.` (`USD 5 824/an` -> `-USD 1 281,28/an`) |
+| **Multi-Paliers + Taux Double (`54h`)** | `40h` + `10h à 1,5x` + `4h à 2,0x` (`USD 28/h`) | **USD 1 764,00** | **USD 32,67/h** | Code TT `USD 196/sem.` ; surprime `2x` de `USD 56/sem.` exclue |
+| **Californie 7 Jours (`54h`, 14h Mer.)** | `[8, 10, 14, 8, 8, 6, 0]` (`USD 28/h`) | **USD 1 736,00** | **USD 32,15/h** | `40h` norm., `12h à 1,5x`, `2h à 2,0x` ; alerte `2x` quotidien |
+| **FLSA Taux Pondéré + Prime (`48h`)** | `30h à USD 24` + `18h à USD 30` + `USD 96` prime | **USD 1 469,00** | **USD 30,60/h** | Taux régulier `USD 28,25/h` ; écarte un sous-paiement de `USD 884/an` |
+| **Allemagne ArbZG + SFN (`50h`)** | `40h` + `6h à 1,5x` + `4h` Dim `2,0x` (`EUR 26/h`) | **EUR 1 482,00** | **EUR 29,64/h** | Alerte UE `48h` ; `EUR 104/sem.` SFN exonérés (`art. 3b EStG`) |
+| **Espagne Estatuto (`48h`)** | `40h` + `8h à 1,5x` (`EUR 18/h`) | **EUR 936,00** | **EUR 19,50/h** | Plafond légal de `80h/an` atteint en `10,0` semaines |
 
-Prenons un technicien payé `20,00 €/h` brut sur une base française de `35 heures`. Lors d'une semaine chargée de `48 heures`, il réalise `35 heures` normales, `8 heures` au premier palier (`+25 %`), `3 heures` au second palier (`+50 %`) et `2 heures` un jour férié payées au taux double conventionnel (`+100 %`).
+## Arbitrage Paiement Net vs. Repos Compensateur (RCE) et Gestion Budgétaire
 
-1. **Heures normales (`35 h`)** : `35 × 20,00 € = 700,00 €`.
-2. **Tranche 1 de la 36e à la 43e heure (`8 h` à `× 1,25`)** : taux de `25,00 €/h`, soit `8 × 25,00 € = 200,00 €`.
-3. **Tranche 2 de la 44e à la 46e heure (`3 h` à `× 1,50`)** : taux de `30,00 €/h`, soit `3 × 30,00 € = 90,00 €`.
-4. **Heures de jour férié (`2 h` à `× 2,00`)** : taux double de `40,00 €/h`, soit `2 × 40,00 € = 80,00 €`.
-5. **Rémunération brute totale** : `700,00 + 200,00 + 90,00 + 80,00 = 1 070,00 €`.
-6. **Taux horaire pondéré** : `1 070,00 € ÷ 48 heures = 22,29 €/h`, soit `+11,46 %` au-dessus du taux contractuel.
+En France, grâce au cumul de la réduction de cotisations salariales (`-11,31%`) et de l'exonération d'impôt sur le revenu TEPA (`EUR 7 500/an`), se faire payer les heures supplémentaires offre un rendement net exceptionnellement élevé. À titre de comparaison américaine sous IRS Code TT (`22%` + `7,65%` FICA), `10` heures à `USD 28/h` (`1,5x = USD 420` bruts) laissent **`USD 326,27` nets (`77,68%`, soit `USD 32,63/h` supp.)** : opter pour un repos compensateur de `15` heures (`1,5x`) revient à renoncer à `USD 21,75` nets par heure libre obtenue.
 
-Sous le régime fédéral américain FLSA, si un salarié à `20,00 €/h` touche une prime de production de `96,00 €` pour `48 heures`, la base régulière atteint `(48 × 20,00 €) + 96,00 € = 1 056,00 €`, soit un taux pondéré de `22,00 €/h`. La prime de majoration (`+50 %`) sur les `8 heures` au-delà de `40 heures` ajoute `8 × 22,00 € × 0,50 = 88,00 €`, portant le brut total à `1 144,00 €`.
+Prolongez cette simulation sur l'ensemble de votre fiscalité et de votre épargne :
 
-## Tableau comparatif des régimes d'heures supplémentaires
+- **Paie, Commissions & Impôts :** Analysez vos revenus globaux avec la [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire), le [Salaire Bihebdomadaire](/fr/calculatrices/calculatrice-de-salaire-bihebdomadaire), la [Commission](/fr/calculatrices/calculateur-de-commission), l'[Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu), le [Pourboire](/fr/calculatrices/calculateur-de-pourboire) et la [Marge](/fr/calculatrices/calculatrice-de-marge).
+- **Budget, Logement & Endettement :** Affectez vos majorations à vos charges fixes avec le [Budget](/fr/calculatrices/calculateur-budget), le [Remboursement de Dette](/fr/calculatrices/calculateur-remboursement-dette), le [Ratio d'Endettement](/fr/calculatrices/calculateur-ratio-endettement), le [Loyer](/fr/calculatrices/calculateur-de-loyer), l'[Abordabilité Immobilière](/fr/calculatrices/calculateur-abordabilite-maison) et le [Prêt Professionnel](/fr/calculatrices/calculateur-pret-professionnel).
+- **Épargne & Capitalisation :** Faites fructifier vos heures supplémentaires via l'[Épargne](/fr/calculatrices/calculatrice-epargne), le [Compte d'Épargne Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement), la [Croissance 401(k)](/fr/calculatrices/calculatrice-de-croissance-401k), le [Roth IRA](/fr/calculatrices/calculatrice-roth-ira), les [Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes) et l'[Inflation](/fr/calculatrices/calculatrice-inflation).
 
-Ce tableau synthétise les seuils, coefficients et plafonds applicables dans les principaux systèmes européens et américains.
+## Questions Fréquentes
 
-| Régime / Pays | Seuil normal | Coefficients | Plafond légal | Règle fiscale ou repos |
-| :--- | :---: | :--- | :--- | :--- |
-| France (droit commun) | `35 h` | `× 1,25` (36e–43e), `× 1,50` (44e+) | `48 h` / sem. (`220 h` / an) | Exonération IR (`7 500 €`) et allègement social |
-| France (accord / férié) | `35 h` | `× 1,10` min, `× 2,00` (usage/CCN) | `48 h` / sem. | Repos compensateur possible |
-| États-Unis (FLSA fédéral) | `40 h` | `× 1,50` uniforme (`+50 %`) | Aucun plafond horaire | Taux régulier inclut primes fixes |
-| États-Unis (Californie) | `40 h` / `8 h` jour | `× 1,50` (> 8 h/j), `× 2,00` (> 12 h/j) | Aucun plafond horaire | Taux double le 7e jour consécutif |
-| Allemagne (cadre légal) | `40 h` (usuel) | Fixé par convention collective | `8 h` / jour (`10 h` max) | Repos compensateur sur 6 mois |
-| Espagne (*Estatuto*) | `40 h` (moyenne) | Au moins `× 1,00` (selon accord) | `80 heures` supp. / an | Repos compensateur dans les 4 mois |
+### Comment se calculent les majorations d'heures supplémentaires en France en 2026 ?
 
-En Allemagne et en Espagne, la loi encadre surtout le repos compensateur et les plafonds annuels, laissant aux accords sectoriels le soin de fixer les majorations financières.
+Sauf accord d'entreprise fixant un taux minimal de `10%`, le Code du travail applique une majoration de `+25%` (`1,25x`) de la `36e` à la `43e` heure hebdomadaire, puis `+50%` (`1,50x`) dès la `44e` heure. Sur `46` heures à `EUR 20/h` (`35h + 8h` à `1,25x` + `3h` à `1,50x`), le brut atteint `EUR 990,00` soit `EUR 21,52/h` pondéré.
 
-## Bonnes pratiques, erreurs fréquentes et cadre légal
+### Quels sont les avantages fiscaux et sociaux TEPA sur les heures supplémentaires en France ?
 
-L'erreur la plus courante consiste à lisser les heures sur une moyenne mensuelle (`151,67 heures`) au lieu d'effectuer le décompte par semaine civile. En droit français, sauf accord d'annualisation, chaque semaine du lundi au dimanche génère ses propres heures supplémentaires.
+En France, les heures supplémentaires bénéficient d'une réduction de cotisations salariales vieillesse d'environ `11,31%` et d'une exonération d'impôt sur le revenu plafonnée à `EUR 7 500` nets imposables par an, ce qui améliore fortement le taux de conservation net face au repos compensateur.
 
-Contrôlez également trois points essentiels sur votre contrat :
+### Comment fonctionne la déduction américaine IRS W-2 Code TT en 2026 ?
 
-- **Forfait jours et exemptions** : les cadres en forfait annuel en jours en France et certains profils qualifiés d'exemptés sous la loi FLSA ne relèvent pas du décompte horaire.
-- **Traitement des absences** : les congés payés ou jours fériés chômés n'ouvrent pas toujours droit au déclenchement des majorations hebdomadaires selon les conventions collectives.
-- **Repos compensateur équivalent** : un accord collectif peut convertir tout ou partie des heures majorées en repos payé (`1 h 15` pour une heure à `+25 %`), sans consommer le contingent annuel.
+Entre `2025` et `2028` (OBBBA), les contribuables américains peuvent déduire uniquement la prime de majoration `0,5x` FLSA au-delà de `40` heures hebdomadaires, plafonnée à `USD 12 500` (célibataire) ou `USD 25 000` (couple), avec dégressivité dès `USD 150 000/300 000` de MAGI. Sur `48h` à `USD 28/h`, `USD 112/semaine` (`USD 5 824/an`) économisent `USD 1 281,28/an` à `22%`.
 
-Ces calculs reflètent les principes généraux du Code du travail français, de la directive européenne `2003/88/CE` et de la loi fédérale américaine FLSA à titre strictement informatif. Ils ne remplacent pas la lecture attentive de votre contrat de travail, de votre convention collective applicable ni l'avis d'un spécialiste en droit social.
+### Quand le taux double (2,0x) s'applique-t-il en Californie et en Europe ?
+
+En Californie (Labor Code `510`), le taux double `2,0x` est obligatoire au-delà de `12` heures sur une journée et dès la `9e` heure du `7e` jour consécutif. En France et en Europe, le taux double relève des conventions collectives pour les jours fériés chômés ou le travail dominical exceptionnel.
+
+### Qu'est-ce que le taux régulier pondéré FLSA avec primes non discrétionnaires ?
+
+Selon `29 CFR 778.115` et `778.209`, un salarié travaillant à deux taux horaires ou touchant une prime de rendement doit diviser l'ensemble des rémunérations de base et primes par le total d'heures. Avec `30h` à `USD 24`, `18h` à `USD 30` et `USD 96` de prime (`48h`), le taux régulier est `USD 28,25/h` et le brut atteint `USD 1 469,00`.
+
+### Quels plafonds horaire hebdomadaire et annuel impose la directive européenne ?
+
+La directive européenne `2003/88/CE` fixe une limite moyenne de `48` heures par semaine (heures supplémentaires incluses) et `11` heures de repos quotidien. La France encadre un contingent annuel de `220` heures par défaut, l'Espagne plafonne les heures payées à `80` heures par an, et l'Allemagne impose le lissage à `8h/jour` sous `24` semaines.
+
+### Vaut-il mieux se faire payer les heures supplémentaires ou prendre un repos compensateur ?
+
+Comparez le net perçu au temps libre acquis. Sur `10` heures à `USD 28/h` (`1,5x = USD 420` bruts) sous IRS Code TT (`22%` IR + `7,65%` FICA), le net en espèces atteint `USD 326,27` (`77,68%` conservé). Choisir un repos compensateur équivalent de `15` heures (`1,5x`) revient à céder `USD 21,75` nets par heure de repos.
+
+### Peut-on lisser les heures sur un mois pour éviter de déclencher les heures supplémentaires ?
+
+Non, sauf accord collectif spécifique d'annualisation ou d'aménagement pluri-hebdomadaire du temps de travail. En France comme sous le FLSA américain, chaque semaine civile est décomptée séparément : `50` heures en semaine 1 et `30` heures en semaine 2 génèrent bien des heures supplémentaires en semaine 1.

@@ -1,75 +1,91 @@
 ---
-title: "Überstundenrechner – Zuschläge, Stundenlohn & Auszahlung exakt berechnen"
-description: "Berechnen Sie Überstundenvergütung, 1,5-fache und doppelte Zuschläge sowie den Mischstundensatz präzise – inklusive EU-Arbeitszeitrecht und US-FLSA-Regeln."
+metaTitle: "Überstunden-Rechner 2026: Zuschlag, 1,5x & SFN"
+metaDescription: "Berechnen Sie Überstunden 2026 mit 1,25x, 1,5x & 2x Zuschlag, 7-Tage-Schichtplan, steuerfreien SFN-Zuschlägen (§ 3b EStG), US-FLSA Code TT & Freizeitausgleich."
 faqs:
-  - question: "Wie berechnen Sie Ihren effektiven Mischstundensatz bei Überstunden?"
-    answer: "Der Mischstundensatz teilt Ihre gesamte Bruttovergütung einer Abrechnungsperiode – also Grundlohn plus sämtliche Überstunden- und Zuschlagszahlungen – durch die Summe aller tatsächlich geleisteten Arbeitsstunden. Er zeigt, welchen durchschnittlichen Stundenlohn Sie über die gesamte Woche oder den Monat inklusive Zuschlägen erzielt haben."
-  - question: "Wann besteht in Deutschland ein Anspruch auf Überstundenzuschläge?"
-    answer: "Einen gesetzlichen Anspruch auf generelle Überstundenzuschläge gibt es in Deutschland nicht; vergütungspflichtige Mehrarbeit wird grundsätzlich mit dem normalen Stundenlohn bezahlt. Zuschläge von 25 % bis 100 % ergeben sich aus Tarifverträgen, Betriebsvereinbarungen oder dem Arbeitsvertrag. Ausnahme ist Nachtarbeit, für die § 6 Abs. 5 ArbZG einen angemessenen Zuschlag oder Freizeitausgleich vorschreibt."
-  - question: "Wie funktioniert die 1,5-fache und doppelte Überstundenregel nach dem US-FLSA?"
-    answer: "Nach dem US-Bundesgesetz Fair Labor Standards Act (FLSA) erhalten nicht ausgenommene (non-exempt) Beschäftigte für jede Arbeitsstunde über 40 Stunden pro Arbeitswoche verpflichtend den 1,5-fachen regulären Stundenlohn (Time-and-a-Half). Ein doppelter Satz (Double-Time, 2,0x) ist nicht bundesweit vorgeschrieben, greift aber in Bundesstaaten wie Kalifornien ab der 13. Tagesstunde oder am siebten Arbeitstag in Folge."
-  - question: "Wie viele Überstunden erlaubt das EU-Arbeitszeitrecht maximal?"
-    answer: "Die EU-Arbeitszeitrichtlinie 2003/88/EG begrenzt die wöchentliche Gesamtarbeitszeit inklusive Überstunden im Durchschnitt auf höchstens 48 Stunden. In Deutschland regelt das Arbeitszeitgesetz (ArbZG) eine tägliche Höchstgrenze von 8 Stunden werktags, die vorübergehend auf bis zu 10 Stunden verlängert werden darf, sofern innerhalb von sechs Kalendermonaten bzw. 24 Wochen der Schnitt von 8 Stunden erreicht wird."
-  - question: "Sind pauschale Klauseln wie Überstunden mit dem Gehalt abgegolten wirksam?"
-    answer: "Nach ständiger Rechtsprechung des Bundesarbeitsgerichts (BAG) sind pauschale Klauseln, nach denen sämtliche Überstunden ohne Begrenzung mit dem Festgehalt abgegolten sein sollen, wegen Intransparenz unwirksam. Zulässig sind nur konkret bezifferte Kontingente (häufig bis zu 10 % der vertraglichen Arbeitszeit), sofern der Beschäftigte genau erkennen kann, wie viel Mehrarbeit ohne Zusatzlohn geschuldet ist."
+  - question: "Wann sind Überstundenzuschläge in Deutschland nach § 3b EStG steuerfrei?"
+    answer: "Allgemeine Werktags-Überstundenzuschläge sind in Deutschland voll steuer- und sozialversicherungspflichtig. Steuerfrei nach § 3b EStG bleiben ausschließlich echte SFN-Zuschläge für tatsächlich geleistete Sonntagsarbeit (bis 50 Prozent), Feiertagsarbeit (bis 125 Prozent) und Nachtarbeit (bis 25 Prozent bzw. 40 Prozent) bis zu einem Grundlohn von EUR 50/Stunde."
+  - question: "Welche Höchstarbeitszeiten gelten 2026 laut ArbZG und EU-Arbeitszeitrichtlinie?"
+    answer: "Die EU-Richtlinie 2003/88/EG begrenzt die Wochenarbeitszeit im Schnitt auf 48 Stunden inklusive Überstunden und garantiert 11 Stunden tägliche Ruhezeit. Das deutsche Arbeitszeitgesetz (ArbZG) erlaubt werktags 8 Stunden, vorübergehend bis 10 Stunden täglich, wenn innerhalb von 6 Monaten bzw. 24 Wochen der 8-Stunden-Schnitt gewahrt bleibt."
+  - question: "Wie berechne ich Auszahlung vs. Freizeitausgleich bei Überstunden?"
+    answer: "Vergleichen Sie den Netto-Auszahlungsbetrag mit dem gewonnenen Freizeitwert. Werden 10 Überstunden zu USD 28/h mit 1,5x (USD 420 brutto) unter 22 Prozent Grenzsteuer und 7,65 Prozent FICA inkl. Code TT ausgezahlt, bleiben USD 326,27 netto (77,68 Prozent). Bei 1,5x Freizeitausgleich (15 Freistunden) verzichten Sie auf USD 21,75 netto je Freistunde."
+  - question: "Wie funktioniert der US-amerikanische IRS W-2 Code TT Überstundenabzug 2026?"
+    answer: "Für die Steuerjahre 2025 bis 2028 erlaubt das US-Bundesgesetz OBBBA den Steuerabzug der reinen 0,5x FLSA-Überstundenprämie über 40 Wochenstunden bis USD 12.500 (einzeln) bzw. USD 25.000 (verheiratet) mit MAGI-Abbau ab USD 150.000/300.000. Bei 48h zu USD 28/h qualifizieren USD 112/Woche (USD 5.824/Jahr) für USD 1.281,28 Steuerersparnis."
+  - question: "Wann gilt in Kalifornien der doppelte Überstundensatz (2,0x Double-Time)?"
+    answer: "Kalifornien (Labor Code Section 510) schreibt 1,5x nach 8 Tagesstunden sowie für die ersten 8 Stunden am 7. aufeinanderfolgenden Arbeitstag vor und 2,0x ab der 13. Tagesstunde oder ab der 9. Stunde am 7. Arbeitstag. Der zusätzliche 0,5x-Anteil des doppelten Satzes zählt nicht zum US-Steuerabzug Code TT."
+  - question: "Wie funktioniert der FLSA-Mischstundensatz bei zwei Stundensätzen und Prämien?"
+    answer: "Nach 29 CFR 778.115 und 778.209 werden alle Grundlöhne plus nicht-diskretionäre Leistungsprämien addiert und durch sämtliche Wochenstunden geteilt. Bei 30h zu USD 24, 18h zu USD 30 und USD 96 Prämie (48h) liegt der Mischstundensatz bei USD 28,25/h und das Wochenbrutto inklusive 0,5x-Zuschlag bei USD 1.469,00."
+  - question: "Wie regeln Frankreich und Spanien Überstundenzuschläge und Jahresobergrenzen?"
+    answer: "Frankreich nutzt die 35-Stunden-Woche mit +25 Prozent (Stunden 36 bis 43), +50 Prozent (ab Stunde 44) sowie TEPA-Steuerbefreiung bis EUR 7.500 netto pro Jahr. Spanien deckelt bezahlte Überstunden gesetzlich auf 80 Stunden pro Jahr—bei 8 Überstunden wöchentlich ist das Kontingent nach 10 Wochen erschöpft."
+  - question: "Sind pauschale Klauseln zur Abgeltung aller Überstunden im deutschen Arbeitsvertrag gültig?"
+    answer: "Nein. Nach ständiger Rechtsprechung des Bundesarbeitsgerichts (BAG) sind unbegrenzte Abgeltungsklauseln intransparent und unwirksam. Zulässig sind nur konkret bezifferte Kontingente (häufig maximal 10 Prozent der vertraglichen Arbeitszeit), sofern der Umfang vorab klar erkennbar ist."
 ---
 
-Überstunden erhöhen Ihr Arbeitseinkommen spürbar, sobald geleistete Mehrarbeit ausgezahlt und mit vertraglichen, tariflichen oder gesetzlichen Zuschlägen vergütet wird. Für eine transparente Abrechnung entscheidet das Zusammenspiel aus regulären Arbeitsstunden, dem jeweiligen Zuschlagsfaktor (`1,25x`, `1,5x` oder `2,0x`) und dem daraus resultierenden effektiven Mischstundensatz über alle geleisteten Stunden hinweg.
+# Überstunden-Rechner 2026: Zuschläge (1,25x / 1,5x / 2x), SFN (§ 3b EStG) & Code TT
 
-Ob bei Schichtzulagen im produzierenden Gewerbe, Feiertagsarbeit im Gesundheitswesen oder der Berechnung internationaler Entsendungs- und Projektverträge nach US- oder EU-Standard: Nur eine saubere Trennung zwischen Grundvergütung und Zuschlagsstufen stellt sicher, dass jede zusätzliche Arbeitsstunde korrekt bezahlt und arbeitsrechtlich sauber erfasst wird.
+Eine korrekte **Überstundenberechnung im Jahr 2026** erfordert weit mehr als das simple Multiplizieren des Grundstundenlohns: Zwischen deutschem **Arbeitszeitgesetz (ArbZG)** und **steuerfreien Sonntags-, Feiertags- und Nachtzuschlägen (`§ 3b EStG`)**, dem **französischen 35-Stunden-Staffelmodell**, dem **spanischen 80-Stunden-Jahresdeckel** sowie **US-FLSA-Mischstundensätzen** und dem neuen **IRS W-2 Code TT** entscheidet das Detail über tausende Euro Netto-Unterschied.
 
-## Mathematische Formel, Variablen und rechtliche Grundlagen
+Verbinden Sie Ihre Wochenabrechnung mit unserem [Stundenlohn-in-Jahresgehalt-Rechner](/de/rechner/stundenlohn-in-jahresgehalt-rechner), [Jahresgehalt-in-Stundenlohn-Rechner](/de/rechner/jahresgehalt-in-stundenlohn-rechner), [Brutto-Netto-Rechner](/de/rechner/brutto-netto-rechner) und [Stundenrechner](/de/rechner/stundenrechner), um Mehrarbeit direkt auf Ihr Jahresnetto hochzurechnen.
 
-Die Berechnung der gesamten Wochen- oder Monatsvergütung addiert die reguläre Arbeitszeit und sämtliche gestaffelten Überstundenblöcke:
+## Formel für gestaffelte Überstundenzuschläge und Mischstundensatz
 
-`Gesamtvergütung = (Reguläre Stunden × Stundenlohn) + (Überstunden × Stundenlohn × Zuschlagsfaktor)`
+Für eine Arbeitswoche mit mehreren Stundensätzen (`H_k`, `R_k`), anrechenbaren Leistungsprämien (`B`) und gestaffelten Zuschlagsfaktoren (`m_1`, `m_2`) gelten das Wochenbrutto und der gewichtete Grundstundensatz `R_b`:
 
-Treten mehrere Zuschlagsstufen gleichzeitig auf – etwa normale Überstunden sowie Sonn- oder Feiertagsarbeit –, wird jede Stufe einzeln multipliziert und anschließend addiert. Daraus lässt sich direkt der effektive Mischstundensatz ableiten:
+$$W_{\text{brutto}} = \left(\sum_k H_k R_k + B\right) + R_b \left[ H_{\text{S1}}(m_1 - 1) + H_{\text{S2}}(m_2 - 1) \right], \quad R_b = \frac{\sum_k H_k R_k + B}{H_{\text{gesamt}}}$$
 
-`Mischstundensatz = Gesamtvergütung ÷ (Reguläre Stunden + Überstunden)`
+Bei einem einheitlichen Grundstundenlohn ohne Bonus (`B = 0`) vereinfacht sich die Formel zu `(Reguläre Stunden x Lohn) + (Stufe 1 x Lohn x m1) + (Stufe 2 x Lohn x m2)`. In Deutschland bleibt gemäß **§ 3b EStG** ausschließlich der echte **SFN-Zuschlagsteil** über `1,0x` für tatsächlich geleistete Sonntags-, Feiertags- oder Nachtarbeit steuerfrei—normale Werktags-Überstunden unterliegen der vollen Lohnsteuerprogression.
 
-Die einzelnen Rechengrößen unterliegen klaren arbeitsrechtlichen Rahmenbedingungen:
+## Verifizierte Praxis-Benchmarks 2026 (DACH, EU & US-FLSA)
 
-* **Reguläre Stunden und Stundenlohn:** Vertraglich vereinbarte Normalarbeitszeit (in Vollzeit im DACH-Raum meist `37,5` bis `40` Wochenstunden). Bei einem Monatsfestgehalt errechnet sich der maßgebliche Stundenlohn üblicherweise über die Jahres- oder Monatsformel `Monatsbrutto ÷ (Wochenstunden × 4,333)`.
-* **Zuschlagsfaktor `1,5x` (50 % Zuschlag):** Im US-Bundesarbeitsrecht (**FLSA**) gesetzlich zwingend für alle anspruchsberechtigten Arbeitnehmer ab der `41.` Wochenstunde. Im Schweizer Obligationenrecht (Art. 321c OR) gilt mindestens `25 %` Zuschlag (`1,25x`), sofern kein Freizeitausgleich vereinbart ist; deutsche Tarifverträge nutzen `1,5x` häufig für Samstags- oder Spätarbeit.
-* **Zuschlagsfaktor `2,0x` (100 % Zuschlag):** Doppelter Stundenlohn, typisch für gesetzliche Feiertage, Nachtschichten an Sonntagen oder in einzelnen US-Bundesstaaten wie Kalifornien ab mehr als `12` Arbeitsstunden an einem einzigen Tag.
-* **EU-Arbeitszeitrecht und ArbZG:** Die EU-Richtlinie `2003/88/EG` setzt eine durchschnittliche Obergrenze von `48 Stunden` pro Woche inklusive Überstunden sowie mindestens `11 Stunden` ununterbrochene tägliche Ruhezeit. In Deutschland darf die tägliche Arbeitszeit von `8 Stunden` nur auf maximal `10 Stunden` ausgeweitet werden, wenn innerhalb von `24 Wochen` ein Ausgleich erfolgt.
+| Szenario (Motor 2026 Verifiziert) | Stunden & Grundlohn | Wochenbrutto | Mischlohn | Arbeitsrecht & Steuer-Effekt |
+| :--- | :--- | :---: | :---: | :--- |
+| **Deutschland ArbZG + SFN (`50h`)** | `40h` + `6h a 1,5x` + `4h` So `2,0x` (`EUR 26/h`) | **EUR 1.482,00** | **EUR 29,64/h** | EU-`48h`-Warnung; `EUR 104/W.` SFN steuerfrei (`§ 3b EStG`) |
+| **US FLSA Standard (`48h`)** | `40h` + `8h a 1,5x` (`USD 28/h`) | **USD 1.456,00** | **USD 30,33/h** | IRS Code TT `USD 112/W.` (`USD 5.824/J.` -> spart `USD 1.281,28/J.`) |
+| **Stufenmix + Doppelzeit (`54h`)** | `40h` + `10h a 1,5x` + `4h a 2,0x` (`USD 28/h`) | **USD 1.764,00** | **USD 32,67/h** | Code TT `USD 196/W.`; `USD 56/W.` Extra-2x ausgeschlossen |
+| **Kalifornien 7-Tage-Plan (`54h`)** | `[8, 10, 14, 8, 8, 6, 0]` (`USD 28/h`) | **USD 1.736,00** | **USD 32,15/h** | `40h` reg., `12h a 1,5x`, `2h a 2,0x`; `USD 28/W.` CA-2x exkl. |
+| **FLSA Mischlohn + Bonus (`48h`)** | `30h a USD 24` + `18h a USD 30` + `USD 96` Bonus | **USD 1.469,00** | **USD 30,60/h** | Mischbasis `USD 28,25/h`; verhindert `USD 884/J.` Unterzahlung |
+| **Frankreich 35h-System (`46h`)** | `35h` + `8h a 1,25x` + `3h a 1,50x` (`EUR 20/h`) | **EUR 990,00** | **EUR 21,52/h** | `EUR 290/W.` TEPA-fähig (`EUR 7.500/J.` Freibetrag ausgeschöpft) |
+| **Spanien Estatuto (`48h`)** | `40h` + `8h a 1,5x` (`EUR 18/h`) | **EUR 936,00** | **EUR 19,50/h** | Erreicht gesetzliches `80h/Jahr`-Limit nach genau `10,0` Wochen |
 
-## Schritt-für-Schritt-Rechenbeispiel in Euro
+## Auszahlung vs. Freizeitausgleich und Ganzheitliche Finanzplanung
 
-Angenommen, ein Mechatroniker arbeitet vertraglich `40,0 Stunden` pro Woche zu einem Grundstundenlohn von `26,00 €`. In einer produktionsintensiven Woche fallen `6,0` reguläre Überstunden mit einem tariflichen Zuschlag von `50 %` (Faktor `1,5`) sowie `4,0` Feiertagsstunden mit `100 %` Zuschlag (Faktor `2,0`) an.
+Durch die deutsche Lohnsteuerprogression und Sozialabgaben fließen bei regulären Werktags-Überstunden oft `38%` bis `48%` ab—weshalb bezahlter Freizeitausgleich (besonders bei Zuschlagsgutschrift `1:1,25` oder `1:1,5`) rechnerisch häufig attraktiver ist als eine Einmalzahlung. Anders bei begünstigten Regimen wie `§ 3b EStG` SFN-Zuschlägen oder dem US-IRS Code TT: Bei `10` Überstunden zu `USD 28/h` (`1,5x = USD 420` brutto) bleiben mit Code TT (`22%` Steuer + `7,65%` FICA) **`USD 326,27` netto (`77,68%`, `USD 32,63/Überstunde`)**, sodass `15` Freistunden einem Netto-Verzicht von `USD 21,75` pro Freistunde entsprechen.
 
-1. **Reguläre Vergütung berechnen:** `40,0 Stunden × 26,00 € = 1.040,00 €`.
-2. **Vergütung für 1,5x-Überstunden ermitteln:** Der erhöhte Stundensatz beträgt `26,00 € × 1,5 = 39,00 €`. Für `6,0` Stunden ergibt das `6,0 × 39,00 € = 234,00 €`.
-3. **Vergütung für 2,0x-Feiertagsstunden bestimmen:** Der doppelte Stundensatz liegt bei `26,00 € × 2,0 = 52,00 €`. Bei `4,0` Stunden entstehen `4,0 × 52,00 € = 208,00 €`.
-4. **Gesamte Wochenvergütung addieren:** `1.040,00 € + 234,00 € + 208,00 € = 1.482,00 €` brutto.
-5. **Gesamtstundenzahl erfassen:** `40,0 + 6,0 + 4,0 = 50,0 Arbeitsstunden` in dieser Woche.
-6. **Mischstundensatz berechnen:** `1.482,00 € ÷ 50,0 Stunden = 29,64 €` pro Stunde. Durch die Zuschläge steigt die effektive Stundenvergütung über die gesamte Woche um `3,64 €` bzw. genau `+14,0 %` gegenüber dem regulären Grundlohn.
+Verknüpfen Sie Ihre Überstundenvergütung mit passenden Steuer-, Budget- und Anlagerechnern:
 
-*(Hinweis zum Vergleich mit einem Festgehalt: Bei einem Monatsbrutto von `4.506,67 €` entsprächen `40` Wochenstunden exakt demselben Grundstundenlohn von `26,00 €`, da `4.506,67 € ÷ (40 × 4,3333) = 26,00 €` gilt.)*
+- **Gehalt, Steuern & Vergütung:** Prüfen Sie Brutto, Abgaben und variable Anteile im [Gehaltsrechner](/de/rechner/gehaltsrechner), [Zweiwöchentliches Gehalt](/de/rechner/zweiwochentliches-gehalt-rechner), [Provisionsrechner](/de/rechner/provisionsrechner), [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner), [Trinkgeldrechner](/de/rechner/trinkgeldrechner) und [Margenrechner](/de/rechner/margenrechner).
+- **Haushalt, Wohnen & Entschuldung:** Nutzen Sie Mehreinnahmen für Liquidität und Tilgung im [Budgetrechner](/de/rechner/budgetrechner), [Schulden-Tilgungs-Rechner](/de/rechner/schulden-tilgungs-rechner), [Schulden-Einkommens-Verhältnis](/de/rechner/schulden-einkommens-verhaeltnis-rechner), [Mietrechner](/de/rechner/mietrechner), [Haus-Erschwinglichkeit](/de/rechner/haus-erschwinglichkeits-rechner) und [Firmenkredit-Rechner](/de/rechner/firmenkredit-rechner).
+- **Vermögensaufbau & Kaufkraft:** Legen Sie Überstundenprämien gewinnbringend an mit [Spar-Rechner](/de/rechner/spar-rechner), [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner), [401(k)-Wachstumsrechner](/de/rechner/401k-wachstumsrechner), [Roth-IRA-Rechner](/de/rechner/roth-ira-rechner), [Zinseszinsrechner](/de/rechner/zinseszinsrechner) und [Inflationsrechner](/de/rechner/inflationsrechner).
 
-## Szenario- und Zuschlagsvergleich nach Arbeitszeitmodellen
+## Häufig Gestellte Fragen
 
-Die folgende Tabelle vergleicht sechs typische Abrechnungsszenarien für eine Basis von `40,0` Wochenstunden zu `26,00 €` Grundstundenlohn (`1.040,00 €` Basisgehalt):
+### Wann sind Überstundenzuschläge in Deutschland nach § 3b EStG steuerfrei?
 
-| Szenario / Modell | Regulär | Überstunden 1,25x / 1,5x | Doppelzeit 2,0x | Gesamtstunden | Gesamtvergütung | Mischstundensatz |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Normalwoche ohne Mehrarbeit | 40,0 h | 0,0 h | 0,0 h | 40,0 h | 1.040,00 € | 26,00 € / h |
-| DE ohne Zuschlag (1,0x Abgeltung) | 40,0 h | 6,0 h (Faktor 1,0) | 0,0 h | 46,0 h | 1.196,00 € | 26,00 € / h |
-| Schweiz OR-Standard (+25 %) | 40,0 h | 6,0 h (Faktor 1,25) | 0,0 h | 46,0 h | 1.235,00 € | 26,85 € / h |
-| US-FLSA Standard (1,5-facher Satz) | 40,0 h | 8,0 h (Faktor 1,5) | 0,0 h | 48,0 h | 1.352,00 € | 28,17 € / h |
-| Tarifmodell Mix (1,5x + 2,0x Feiertag) | 40,0 h | 6,0 h (Faktor 1,5) | 4,0 h | 50,0 h | 1.482,00 € | 29,64 € / h |
-| Starke Schichtspitze (Sonn-/Feiertag) | 40,0 h | 4,0 h (Faktor 1,5) | 8,0 h | 52,0 h | 1.612,00 € | 31,00 € / h |
+Allgemeine Werktags-Überstundenzuschläge sind in Deutschland voll steuer- und sozialversicherungspflichtig. Steuerfrei nach `§ 3b EStG` bleiben ausschließlich echte SFN-Zuschläge für tatsächlich geleistete Sonntagsarbeit (bis `50%`), Feiertagsarbeit (bis `125%`) und Nachtarbeit (bis `25%` bzw. `40%`) bis zu einem Grundlohn von `EUR 50/Stunde`.
 
-Beachten Sie bei der letzten Zeile (`52,0 Stunden`), dass eine solche Wochenarbeitszeit im Geltungsbereich der EU-Arbeitszeitrichtlinie und des deutschen ArbZG nur vorübergehend zulässig ist und zwingend durch kürzere Wochen innerhalb des gesetzlichen Ausgleichszeitraums auf maximal `48,0 Stunden` im Schnitt zurückgeführt werden muss.
+### Welche Höchstarbeitszeiten gelten 2026 laut ArbZG und EU-Arbeitszeitrichtlinie?
 
-## Strategische Hinweise, Steueraspekte und häufige Fehler
+Die EU-Richtlinie `2003/88/EG` begrenzt die Wochenarbeitszeit im Schnitt auf `48` Stunden inklusive Überstunden und garantiert `11` Stunden tägliche Ruhezeit. Das deutsche Arbeitszeitgesetz (ArbZG) erlaubt werktags `8` Stunden, vorübergehend bis `10` Stunden täglich, wenn innerhalb von `6` Monaten bzw. `24` Wochen der `8`-Stunden-Schnitt gewahrt bleibt.
 
-Bei der Vereinbarung, Erfassung und Auszahlung von Überstunden unterlaufen sowohl Arbeitgebern als auch Beschäftigten regelmäßig teure Fehler:
+### Wie berechne ich Auszahlung vs. Freizeitausgleich bei Überstunden?
 
-* **Steuerfreie Zuschläge gezielt von Überstundenzuschlägen trennen:** In Deutschland sind gemäß § 3b EStG nicht allgemeine Überstundenzuschläge steuerfrei, sondern ausschließlich echte Zuschläge für tatsächlich geleistete **Sonntags-, Feiertags- und Nachtarbeit (SFN-Zuschläge)** bis zu festen Prozentsätzen vom Grundlohn (z. B. `25 %` nachts, `50 %` sonntags, `125 %` feiertags). Normale Mehrarbeitszuschläge am Werktag bleiben voll lohnsteuer- und sozialversicherungspflichtig.
-* **Anordnung oder Duldung dokumentieren:** Ein Vergütungsanspruch besteht rechtlich nur dann, wenn Überstunden vom Arbeitgeber ausdrücklich angeordnet, gebilligt oder betrieblich notwendig geduldet wurden. Führen Sie daher ein lückenloses, gegengezeichnetes Arbeitszeitkonto.
-* **Freizeitausgleich statt Auszahlung prüfen:** Durch die Lohnsteuerprogression fließen bei hohen Einmalauszahlungen oft rund `38 %` bis `48 %` der Überstundenvergütung in Steuern und Sozialabgaben. Ein Abbau über ein Zeitwertkonto oder bezahlten Freizeitausgleich kann rechnerisch attraktiver sein.
-* **Berechnungsfehler bei verschiedenen Stundensätzen (US-FLSA):** Arbeiten Beschäftigte in derselben Woche zu zwei unterschiedlichen Grundlöhnen, verlangt das US-Arbeitsrecht für den `1,5x`-Satz den gewichteten Mischstundensatz der gesamten Woche – nicht einfach den niedrigeren Satz.
+Vergleichen Sie den Netto-Auszahlungsbetrag mit dem gewonnenen Freizeitwert. Werden `10` Überstunden zu `USD 28/h` mit `1,5x` (`USD 420` brutto) unter `22%` Grenzsteuer und `7,65%` FICA inkl. Code TT ausgezahlt, bleiben `USD 326,27` netto (`77,68%`). Bei `1,5x` Freizeitausgleich (`15` Freistunden) verzichten Sie auf `USD 21,75` netto je Freistunde.
 
-*Hinweis: Diese Informationen und Berechnungsbeispiele dienen ausschließlich der allgemeinen Orientierung und ersetzen keine individuelle arbeits- oder steuerrechtliche Beratung durch eine Fachanwältin, einen Fachanwalt oder ein Steuerberatungsbüro.*
+### Wie funktioniert der US-amerikanische IRS W-2 Code TT Überstundenabzug 2026?
+
+Für die Steuerjahre `2025` bis `2028` erlaubt das US-Bundesgesetz OBBBA den Steuerabzug der reinen `0,5x` FLSA-Überstundenprämie über `40` Wochenstunden bis `USD 12.500` (einzeln) bzw. `USD 25.000` (verheiratet) mit MAGI-Abbau ab `USD 150.000/300.000`. Bei `48h` zu `USD 28/h` qualifizieren `USD 112/Woche` (`USD 5.824/Jahr`) für `USD 1.281,28` Steuerersparnis.
+
+### Wann gilt in Kalifornien der doppelte Überstundensatz (2,0x Double-Time)?
+
+Kalifornien (Labor Code Section `510`) schreibt `1,5x` nach `8` Tagesstunden sowie für die ersten `8` Stunden am `7.` aufeinanderfolgenden Arbeitstag vor und `2,0x` ab der `13.` Tagesstunde oder ab der `9.` Stunde am `7.` Arbeitstag. Der zusätzliche `0,5x`-Anteil des doppelten Satzes zählt nicht zum US-Steuerabzug Code TT.
+
+### Wie funktioniert der FLSA-Mischstundensatz bei zwei Stundensätzen und Prämien?
+
+Nach `29 CFR 778.115` und `778.209` werden alle Grundlöhne plus nicht-diskretionäre Leistungsprämien addiert und durch sämtliche Wochenstunden geteilt. Bei `30h` zu `USD 24`, `18h` zu `USD 30` und `USD 96` Prämie (`48h`) liegt der Mischstundensatz bei `USD 28,25/h` und das Wochenbrutto inklusive `0,5x`-Zuschlag bei `USD 1.469,00`.
+
+### Wie regeln Frankreich und Spanien Überstundenzuschläge und Jahresobergrenzen?
+
+Frankreich nutzt die `35`-Stunden-Woche mit `+25%` (Stunden `36` bis `43`), `+50%` (ab Stunde `44`) sowie TEPA-Steuerbefreiung bis `EUR 7.500` netto pro Jahr. Spanien deckelt bezahlte Überstunden gesetzlich auf `80` Stunden pro Jahr—bei `8` Überstunden wöchentlich ist das Kontingent nach `10` Wochen erschöpft.
+
+### Sind pauschale Klauseln zur Abgeltung aller Überstunden im deutschen Arbeitsvertrag gültig?
+
+Nein. Nach ständiger Rechtsprechung des Bundesarbeitsgerichts (BAG) sind unbegrenzte Abgeltungsklauseln intransparent und unwirksam. Zulässig sind nur konkret bezifferte Kontingente (häufig maximal `10%` der vertraglichen Arbeitszeit), sofern der Umfang vorab klar erkennbar ist.
