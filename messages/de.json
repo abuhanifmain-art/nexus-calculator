@@ -1813,7 +1813,19 @@
     "printBtn": "PDF drucken",
     "defaultItem1": "Beratungsleistung (Regelsatz)",
     "defaultItem2": "Fachbücher / Lebensmittel (Ermäßigt)",
-    "defaultItem3": "Steuerfreie Ausfuhr / Leistung (0%)"
+    "defaultItem3": "Steuerfreie Ausfuhr / Leistung (0%)",
+    "tabB2bReturn": "USt-Voranmeldung B2B",
+    "b2bReturnTitle": "Umsatzsteuer-Zahllast, Vorsteuer & Reverse-Charge",
+    "b2bReturnDesc": "Ziehen Sie die abziehbare Vorsteuer aus Einkäufen von Ihrer vereinnahmten Umsatzsteuer ab.",
+    "b2bSalesNetLabel": "Steuerpflichtige Umsätze (Netto)",
+    "b2bPurchasesNetLabel": "Vorsteuer-Einkäufe (Netto)",
+    "b2bReverseChargeLabel": "EU Reverse-Charge Einkäufe (Netto)",
+    "b2bOutputVatCard": "Umsatzsteuer (Ausgang)",
+    "b2bInputVatCard": "Vorsteuer (Abziehbar)",
+    "b2bNetPayableCard": "USt-Zahllast ans Finanzamt",
+    "b2bRefundDueCard": "Vorsteuer-Erstattung",
+    "b2bReverseChargeSavedCard": "Liquiditätsvorteil Reverse-Charge",
+    "globalRatesChartTitle": "Regelsteuersätze MwSt. / VAT weltweit 2026"
   },
   "DepreciationCalculator": {
     "regionLabel": "Region 2026",

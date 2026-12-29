@@ -1,75 +1,100 @@
 ---
-title: "VAT Calculator"
-description: "Free UK, EU & Global VAT Calculator (2026). Add VAT to net prices, extract VAT using the reverse formula, find net from VAT, or build mixed-rate invoices."
-metaTitle: "VAT & Reverse VAT Calculator (2026) — Add or Remove"
-metaDescription: "Free UK, EU & Global VAT Calculator (2026). Add or remove 20% VAT, calculate net from VAT, build mixed-rate invoices & check 35 country VAT rates."
-metaKeywords: "vat calculator, reverse vat calculator, vat removal calculator, add vat, remove 20% vat, uk vat calculator, eu vat rates 2026, italian vat calculator, multi rate vat invoice"
+metaTitle: "VAT Calculator 2026: Add, Reverse & Invoice VAT"
+metaDescription: "Free 2026 UK, EU & Global VAT Calculator: add or reverse-extract VAT, fix the gross subtraction trap, build mixed-rate invoices, and calculate B2B VAT returns."
 faqs:
-  - question: "How do I add 20% VAT to a net price?"
-    answer: "Multiply the net (pre-tax) price by 1.20. For example, £100 net × 1.20 = £120 gross, where £20 is the 20% VAT amount. For any custom rate r%, multiply by (1 + r / 100)."
-  - question: "How do I remove (reverse-calculate) 20% VAT from a gross price?"
-    answer: "Divide the gross (VAT-inclusive) price by 1.20—never subtract 20% directly. For example, £120 ÷ 1.20 = £100 net, so the VAT is £20 (exactly 1/6, or 16.67% of the gross price). Subtracting 20% from £120 gives £96, which understates net revenue by £4."
-  - question: "How do I find the Net and Gross price if I only know the VAT amount?"
-    answer: "Divide the VAT amount by the decimal VAT rate (r / 100) to recover the Net price, then add the VAT to get Gross. For example, if 20% VAT on a receipt equals £40, Net = £40 ÷ 0.20 = £200 and Gross = £240. Use our 'From VAT Amount' mode to compute this instantly."
-  - question: "What are the current 2025/2026 standard VAT rates across the UK and EU?"
-    answer: "Key 2025/2026 standard rates include UK 20%, Germany 19%, France 20%, Spain 21%, Italy 22%, Netherlands 21%, Ireland 23%, Portugal 23%, Poland 23%, Belgium 21%, Austria 20%, Switzerland 8.1%, Hungary 27%, Sweden 25%, Denmark 25%, Finland 25.5% (since Sept 2024), Estonia 24% (since July 2025), Slovakia 23% (since Jan 2025), and Romania 21% (since Aug 2025)."
-  - question: "How do trade discounts affect VAT on an invoice?"
-    answer: "Under HMRC and EU VAT Directive rules, trade discounts are deducted from the net price BEFORE VAT is calculated. For example, £100 net with a 10% trade discount becomes £90 net, and 20% VAT is charged on £90 (£18 VAT, £108 gross)—not on the pre-discount £100."
-  - question: "How does a mixed-rate VAT invoice work?"
-    answer: "When a single invoice includes standard-rated (e.g., 20% UK / 19% DE), reduced-rate (5% UK / 7% DE), and zero-rated (0%) goods, VAT must be calculated separately per line and summarized by tax rate band for VAT returns (such as HMRC MTD or EU CA3/UStVA filings). Use our Multi-Line VAT Invoice tab to generate grouped totals and export CSV."
-  - question: "Can tourists still reclaim VAT at airports in London or the EU?"
-    answer: "Non-EU tourists can still reclaim VAT on physical goods exported from European Union countries (such as France, Italy, Spain, and Germany) via Customs-validated Tax-Free forms. However, Great Britain abolished its airport VAT Retail Export Scheme on 1 January 2021—tourists flying out of London cannot claim airport VAT refunds unless goods are shipped directly overseas by the retailer."
-  - question: "What is the difference between VAT and US Sales Tax?"
-    answer: "US Sales Tax is collected once at final retail checkout and added on top of shelf prices. Value-Added Tax (VAT) is collected at every supply-chain stage, with VAT-registered businesses reclaiming input VAT paid to suppliers so the end consumer bears the tax—usually built directly into advertised retail prices."
+  - question: "How do you add 20 percent VAT to a net price in 2026?"
+    answer: "Multiply the net price by 1.20 (or 1 + r/100 for any VAT rate r). On a GBP 1,000.00 net invoice at 20 percent UK VAT, multiplying by 1.20 adds GBP 200.00 VAT for a GBP 1,200.00 gross total."
+  - question: "How do you remove VAT from a gross price without falling into the subtraction trap?"
+    answer: "Divide the gross price by (1 + r/100) rather than multiplying by (1 - r/100). To extract 20 percent VAT from GBP 1,000.00 gross, divide by 1.20 to get GBP 833.33 net and GBP 166.67 VAT (16.67 percent of gross). Naively subtracting 20 percent gives GBP 800.00—an accounting error of GBP 33.33."
+  - question: "How do you calculate the original net price when you only know the VAT amount?"
+    answer: "Divide the VAT amount by the decimal rate (r / 100) to find the net price, then add the VAT to obtain gross. When 20 percent VAT equals GBP 200.00, dividing 200 by 0.20 recovers GBP 1,000.00 net and GBP 1,200.00 gross."
+  - question: "What are the updated standard VAT rates across major economies in 2026?"
+    answer: "Standard 2026 VAT and GST rates include Hungary 27 percent, Finland 25.5 percent (raised from 24 percent), Sweden/Denmark/Norway 25 percent, Estonia 24 percent, Ireland/Poland/Portugal/Slovakia 23 percent, Italy 22 percent, Spain/Netherlands/Belgium/Romania 21 percent, UK/France/Austria 20 percent, Germany 19 percent, Australia 10 percent, and Switzerland 8.1 percent."
+  - question: "How does a pre-VAT trade discount work under HMRC and EU VAT Directive rules?"
+    answer: "Commercial trade discounts reduce the taxable base before VAT is applied. If you discount a GBP 1,000.00 net quote by 10 percent to GBP 900.00, 20 percent VAT is calculated on GBP 900.00 (GBP 180.00 VAT, GBP 1,080.00 gross), never on the undiscounted list price."
+  - question: "How do mixed-rate VAT invoices compute an effective blended VAT rate?"
+    answer: "Each line item is taxed at its statutory rate (standard, reduced, or zero-rated) and grouped by rate for tax-return filing. On a UK invoice with GBP 500 at 20 percent (GBP 100 VAT), GBP 120 at 5 percent (GBP 6 VAT), and GBP 80 at 0 percent, total net is GBP 700.00, total VAT is GBP 106.00, gross is GBP 806.00, and the blended rate is 15.14 percent."
+  - question: "How do businesses calculate Net VAT Payable vs. VAT Refund Due on a B2B VAT return?"
+    answer: "Subtract deductible Input VAT paid on business expenses from Output VAT collected on taxable sales. On GBP 50,000 net sales (GBP 10,000 Output VAT) minus GBP 22,000 net purchases (GBP 4,400 Input VAT) at 20 percent, Net VAT Payable is GBP 5,600. If Input VAT exceeds Output VAT, the difference is a VAT Refund Due."
+  - question: "What is the B2B EU Reverse Charge mechanism and how does it improve cash flow?"
+    answer: "Under cross-border B2B reverse charge, the supplier issues a 0 percent VAT invoice and the business buyer self-accounts for both Output and Input VAT simultaneously on its return. Buying EUR 10,000 of cross-border B2B services under reverse charge saves EUR 2,000 in upfront VAT cash float at 20 percent."
 ---
 
-## Complete Guide to VAT & Reverse VAT Calculations (2025/2026)
+# VAT Calculator 2026: Add VAT, Reverse Extraction, Mixed Invoices & B2B Returns
 
-Value-Added Tax (**VAT** / **GST** / **IVA** / **TVA** / **MwSt**) is used in more than 170 countries—including the United Kingdom, all 27 European Union member states, Switzerland, Australia, Canada, Japan, and Latin America. Unlike US retail sales tax, VAT is embedded directly into advertised gross prices, making **reverse VAT extraction** and **mixed-rate invoice grouping** essential skills for businesses, accountants, freelancers, and shoppers.
+Value Added Tax (VAT)—known as **IVA** in Spain and Latin America, **TVA** in France and Belgium, **MwSt / USt** in Germany, Austria, and Switzerland, and **GST** in Australia, Canada, and Singapore—is an indirect consumption tax levied at every stage of production across 170+ countries. Unlike US retail taxes modeled in our [Sales Tax Calculator](/calculators/sales-tax-calculator), VAT is built into European shelf prices and reclaimed across B2B supply chains.
 
-Our **VAT & Reverse VAT Calculator** supports **3 calculation modes** (`Add VAT`, `Remove VAT`, and `From VAT Amount`), **35 verified 2025/2026 country rate presets**, **pre-VAT trade discounts**, and a **Multi-Line Mixed-Rate VAT Invoice Builder** with Excel-ready CSV export.
+Pair this 2026 calculator with our [Margin Calculator](/calculators/margin-calculator), [Percent Off Calculator](/calculators/percent-off-calculator), and [Percentage Calculator](/calculators/percentage-calculator) to price goods accurately, eliminate reverse-extraction errors, and forecast quarterly tax remittances.
 
----
+## The Reverse-VAT Extraction & B2B Net Payable Formula
 
-### Core VAT Formulas (Forward, Reverse & From-VAT)
+To add VAT at rate `r` percent, multiply Net by `(1 + r/100)`. To **extract VAT from a gross VAT-inclusive total** without overstating the tax, always divide by the multiplier—and for B2B tax returns, remit only Output VAT collected minus deductible Input VAT paid:
 
-| Calculation Goal | Exact Mathematical Formula | Example at 20% UK VAT |
-| :--- | :--- | :--- |
-| **Add VAT (Net → Gross)** | $\text{Gross} = \text{Net} \times \left(1 + \frac{r}{100}\right)$ | $£100 \times 1.20 = £120$ (`£20` VAT) |
-| **Remove VAT (Gross → Net)** | $\text{Net} = \frac{\text{Gross}}{1 + r/100}$ | $£120 \div 1.20 = £100$ (`£20` VAT = $\frac{1}{6}$ of gross) |
-| **Find Net from VAT Amount** | $\text{Net} = \frac{\text{VAT}}{r/100}, \quad \text{Gross} = \text{Net} + \text{VAT}$ | $£40 \div 0.20 = £200$ Net (`£240` Gross) |
+$$\text{Net} = \frac{\text{Gross}}{1 + r/100}, \qquad \text{VAT}_{\text{included}} = \text{Gross} \times \frac{r}{100 + r}, \qquad \text{VAT}_{\text{payable}} = \text{VAT}_{\text{output}} - \text{VAT}_{\text{input}}$$
 
-> **Avoid the Reverse-VAT Subtraction Trap:** Removing `20%` VAT from a `£600` gross invoice is **NOT** `£600 - 20% = £480`. Because the `20%` tax was originally applied to the smaller net base (`£500`), dividing by `1.20` recovers the exact `£500` net price and `£100` VAT—preventing a `£20` accounting error.
+## 2026 Global VAT & Reverse-Extraction Proof Table (Per `1,000` Gross)
 
----
+Observe how much error occurs when someone mistakenly subtracts `r%` directly from a `1,000.00` tax-inclusive receipt instead of dividing by `(1 + r/100)`:
 
-### Verified 2025/2026 UK, European & Global Standard VAT / GST Rates
+| Jurisdiction (2026 Standard Rate) | Standard Rate | Multiplier | True Net (`1,000` Gross) | True VAT (`r/(100+r)`) | VAT Share of Gross | Naive Subtraction Error |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Switzerland (MwSt)** | 8.1% | 1.081 | 925.07 | 74.93 | 7.49% | **6.07** |
+| **Australia (GST)** | 10.0% | 1.100 | 909.09 | 90.91 | 9.09% | **9.09** |
+| **Germany (MwSt)** | 19.0% | 1.190 | 840.34 | 159.66 | 15.97% | **30.34** |
+| **United Kingdom (VAT)** | 20.0% | 1.200 | 833.33 | 166.67 | 16.67% | **33.33** |
+| **France (TVA)** | 20.0% | 1.200 | 833.33 | 166.67 | 16.67% | **33.33** |
+| **Spain / Netherlands (IVA/VAT)** | 21.0% | 1.210 | 826.45 | 173.55 | 17.36% | **36.45** |
+| **Finland (VAT 2026)** | 25.5% | 1.255 | 796.81 | 203.19 | 20.32% | **51.81** |
 
-| Country | Tax Name | Standard Rate | Reduced / Super-Reduced Rates | Recent 2024–2025 Updates |
-| :--- | :---: | :---: | :--- | :--- |
-| **United Kingdom** | VAT | **20%** | 5%, 0% | Standard 20%; HMRC MTD digital filing |
-| **Germany** | MwSt | **19%** | 7%, 0% | 7% on food, books & print |
-| **France** | TVA | **20%** | 10%, 5.5%, 2.1% | 4-tier EU VAT system |
-| **Spain** | IVA | **21%** | 10%, 4% | 4% super-reduced essentials |
-| **Italy** | IVA | **22%** | 10%, 5%, 4% | Standard 22% (popular B2B/import rate) |
-| **Netherlands** | BTW / VAT | **21%** | 9%, 0% | 9% reduced food/books |
-| **Ireland** | VAT | **23%** | 13.5%, 9%, 4.8% | 13.5% hospitality/construction |
-| **Switzerland** | MwSt | **8.1%** | 3.8%, 2.6% | Raised from 7.7% → 8.1% (Jan 2024) |
-| **Finland** | ALV / VAT | **25.5%** | 14%, 10% | Raised from 24% → 25.5% (Sept 2024) |
-| **Estonia** | KM / VAT | **24%** | 9%, 0% | Raised from 22% → 24% (July 2025) |
-| **Slovakia** | DPH / VAT | **23%** | 19%, 5% | Raised from 20% → 23% (Jan 2025) |
-| **Romania** | TVA / VAT | **21%** | 11%, 0% | Raised from 19% → 21% (Aug 2025) |
-| **Hungary** | ÁFA / VAT | **27%** | 18%, 5% | Highest standard VAT rate in the EU |
-| **Australia / Singapore** | GST | **10% / 9%** | 0% | Singapore raised to 9% (Jan 2024) |
+At Finland's `25.5%` rate, subtracting `25.5%` from `EUR 1,000` overstates reclaimable VAT by `EUR 51.81` per thousand—an error guaranteed to trigger an audit adjustment during VAT inspection.
 
----
+## B2B VAT Return & Mixed-Rate Invoice Examples (2026 Engine Verified)
 
-### Mixed-Rate Invoicing, Pre-VAT Discounts & Tourist VAT Refunds
+| B2B Scenario (Net Sales `50,000` · Purchases `22,000`) | VAT Rate | Output VAT | Input VAT | Net VAT Payable / Refund | Reverse-Charge Float Saved (`10k`) |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **United Kingdom / France Standard Return** | 20% | 10,000.00 | -4,400.00 | **5,600.00 Payable** | 2,000.00 |
+| **Germany Umsatzsteuer-Voranmeldung** | 19% | 9,500.00 | -4,180.00 | **5,320.00 Payable** | 1,900.00 |
+| **Spain Modelo 303 Quarterly Return** | 21% | 10,500.00 | -4,620.00 | **5,880.00 Payable** | 2,100.00 |
+| **Startup CapEx Quarter (Sales `15k`, Purchases `25k`)** | 20% | 3,000.00 | -5,000.00 | **2,000.00 Refund Due** | 0.00 |
 
-1. **Trade Discounts Before Tax:** Under UK HMRC and EU VAT Directive Article 79, unconditional trade discounts reduce the taxable net base *before* VAT is calculated. Use the **Quantity & Pre-VAT Discount** toggle above to compute exact discounted invoices.
-2. **Mixed-Rate Invoicing:** Switch to the **Multi-Line VAT Invoice** tab to mix standard, reduced, and zero-rated line items, verify your effective blended VAT rate, and export a rate-grouped CSV spreadsheet ready for bookkeeping or VAT returns.
-3. **EU vs. UK Tourist Tax-Free Shopping:** Non-EU visitors purchasing physical goods in **EU member states** (France, Italy, Spain, Germany, etc.) can still obtain Customs-stamped VAT refunds at departure airports (minus operator handling fees). Note that **Great Britain ended airport tourist VAT refunds on 1 January 2021**—only items shipped directly overseas by the retailer qualify for zero-rating in GB.
+Notice the mathematical symmetry of Value Added Tax: `50,000` sales minus `22,000` purchases equals `28,000` of economic **value added**, and `28,000 x 20% = 5,600.00`—identical to Output VAT minus Input VAT.
 
-### Related Tax, Pricing & Commerce Calculators
+## Connecting VAT to Commercial Pricing, Cash Flow & Taxes
 
-Need US sales tax, retail profit margins, or currency conversions? Pair this tool with our [Sales Tax Calculator](/en/calculators/sales-tax-calculator), [Profit Margin Calculator](/en/calculators/margin-calculator), [Percent Off Discount Calculator](/en/calculators/percent-off-calculator), [Currency Converter](/en/calculators/currency-calculator), or [Percentage Calculator](/en/calculators/percentage-calculator).
+- **Pricing, Discounts & Profitability:** Verify that VAT-inclusive retail prices preserve target gross margins using our [Break-Even Calculator](/calculators/break-even-calculator), [ROI Calculator](/calculators/roi-calculator), [Commission Calculator](/calculators/commission-calculator), and [Tip Calculator](/calculators/tip-calculator).
+- **Multi-Currency, Assets & Financing:** Convert cross-border invoices with our [Currency Calculator](/calculators/currency-calculator), finance working capital via our [Business Loan Calculator](/calculators/business-loan-calculator) and [Lease Calculator](/calculators/lease-calculator), and schedule capital write-offs in our [Depreciation Calculator](/calculators/depreciation-calculator).
+- **Tax Reserves & Treasury Management:** Ring-fence Output VAT collected in an interest-bearing business reserve modeled in our [Savings Calculator](/calculators/savings-calculator), [CD Calculator](/calculators/cd-calculator), [Compound Interest Calculator](/calculators/compound-interest-calculator), and [Budget Calculator](/calculators/budget-calculator), while tracking corporate/personal taxes and purchasing power through our [Income Tax Calculator](/calculators/income-tax-calculator), [Salary Calculator](/calculators/salary-calculator), [Salary to Hourly Calculator](/calculators/salary-to-hourly-calculator), [Take-Home Pay Calculator](/calculators/take-home-pay-calculator), [Inflation Calculator](/calculators/inflation-calculator), and [Net Worth Calculator](/calculators/net-worth-calculator).
+
+## Frequently Asked Questions
+
+### How do you add 20 percent VAT to a net price in 2026?
+
+Multiply the net price by `1.20` (or `1 + r/100` for any VAT rate `r`). On a `GBP 1,000.00` net invoice at `20%` UK VAT, multiplying by `1.20` adds `GBP 200.00` VAT for a `GBP 1,200.00` gross total.
+
+### How do you remove VAT from a gross price without falling into the subtraction trap?
+
+Divide the gross price by `(1 + r/100)` rather than multiplying by `(1 - r/100)`. To extract `20%` VAT from `GBP 1,000.00` gross, divide by `1.20` to get `GBP 833.33` net and `GBP 166.67` VAT (`16.67%` of gross). Naively subtracting `20%` gives `GBP 800.00`—an accounting error of `GBP 33.33`.
+
+### How do you calculate the original net price when you only know the VAT amount?
+
+Divide the VAT amount by the decimal rate (`r / 100`) to find the net price, then add the VAT to obtain gross. When `20%` VAT equals `GBP 200.00`, dividing `200` by `0.20` recovers `GBP 1,000.00` net and `GBP 1,200.00` gross.
+
+### What are the updated standard VAT rates across major economies in 2026?
+
+Standard 2026 VAT and GST rates include Hungary `27%`, Finland `25.5%` (raised from `24%`), Sweden/Denmark/Norway `25%`, Estonia `24%`, Ireland/Poland/Portugal/Slovakia `23%`, Italy `22%`, Spain/Netherlands/Belgium/Romania `21%`, UK/France/Austria `20%`, Germany `19%`, Australia `10%`, and Switzerland `8.1%`.
+
+### How does a pre-VAT trade discount work under HMRC and EU VAT Directive rules?
+
+Commercial trade discounts reduce the taxable base before VAT is applied. If you discount a `GBP 1,000.00` net quote by `10%` to `GBP 900.00`, `20%` VAT is calculated on `GBP 900.00` (`GBP 180.00` VAT, `GBP 1,080.00` gross), never on the undiscounted list price.
+
+### How do mixed-rate VAT invoices compute an effective blended VAT rate?
+
+Each line item is taxed at its statutory rate (standard, reduced, or zero-rated) and grouped by rate for tax-return filing. On a UK invoice with `GBP 500` at `20%` (`GBP 100` VAT), `GBP 120` at `5%` (`GBP 6` VAT), and `GBP 80` at `0%`, total net is `GBP 700.00`, total VAT is `GBP 106.00`, gross is `GBP 806.00`, and the blended rate is `15.14%`.
+
+### How do businesses calculate Net VAT Payable vs. VAT Refund Due on a B2B VAT return?
+
+Subtract deductible Input VAT paid on business expenses from Output VAT collected on taxable sales. On `GBP 50,000` net sales (`GBP 10,000` Output VAT) minus `GBP 22,000` net purchases (`GBP 4,400` Input VAT) at `20%`, Net VAT Payable is `GBP 5,600`. If Input VAT exceeds Output VAT, the difference is a VAT Refund Due.
+
+### What is the B2B EU Reverse Charge mechanism and how does it improve cash flow?
+
+Under cross-border B2B reverse charge, the supplier issues a `0%` VAT invoice and the business buyer self-accounts for both Output and Input VAT simultaneously on its return. Buying `EUR 10,000` of cross-border B2B services under reverse charge saves `EUR 2,000` in upfront VAT cash float at `20%`.

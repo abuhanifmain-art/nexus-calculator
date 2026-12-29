@@ -1813,7 +1813,19 @@
     "printBtn": "Imprimer PDF",
     "defaultItem1": "Prestation de Conseil (Taux Normal)",
     "defaultItem2": "Restauration / Travaux (Intermédiaire)",
-    "defaultItem3": "Livres / Produits Essentiels (Réduit)"
+    "defaultItem3": "Livres / Produits Essentiels (Réduit)",
+    "tabB2bReturn": "Déclaration TVA B2B",
+    "b2bReturnTitle": "TVA Collectée vs. Déductible & Autoliquidation",
+    "b2bReturnDesc": "Déduisez la TVA payée sur vos achats professionnels de la TVA collectée sur vos ventes.",
+    "b2bSalesNetLabel": "Ventes Taxables (HT)",
+    "b2bPurchasesNetLabel": "Achats Déductibles (HT)",
+    "b2bReverseChargeLabel": "Achats Autoliquidation UE (HT)",
+    "b2bOutputVatCard": "TVA Collectée",
+    "b2bInputVatCard": "TVA Déductible",
+    "b2bNetPayableCard": "TVA Nette à Décaisser",
+    "b2bRefundDueCard": "Crédit de TVA",
+    "b2bReverseChargeSavedCard": "Trésorerie Préservée (Autoliq.)",
+    "globalRatesChartTitle": "Barème des Taux Normaux de TVA / GST en 2026"
   },
   "DepreciationCalculator": {
     "regionLabel": "Région 2026",

@@ -342,3 +342,66 @@ export function buildVatInvoiceCsv(invoice: VatInvoiceResult, currencyCode: stri
 
   return '\uFEFF' + [header, ...itemRows, ...summaryRows].join('\n');
 }
+
+export interface VatReturnInput {
+  taxableSalesNet: number;
+  outputVatRatePct: number;
+  deductiblePurchasesNet: number;
+  inputVatRatePct: number;
+  reverseChargePurchasesNet: number;
+}
+
+export interface VatReturnResult {
+  taxableSalesNet: number;
+  outputVatCollected: number;
+  grossSalesCollected: number;
+  deductiblePurchasesNet: number;
+  inputVatPaid: number;
+  grossPurchasesPaid: number;
+  netVatPayable: number; // positive = owe tax authority, negative = refund due
+  isRefundDue: boolean;
+  valueAddedNet: number;
+  reverseChargeCashFlowSaved: number;
+}
+
+export function calculateVatReturn(raw: VatReturnInput): VatReturnResult {
+  const taxableSalesNet = clampFinite(raw.taxableSalesNet, 0, 1e12);
+  const outputVatRatePct = clampFinite(raw.outputVatRatePct, 0, 100);
+  const deductiblePurchasesNet = clampFinite(raw.deductiblePurchasesNet, 0, 1e12);
+  const inputVatRatePct = clampFinite(raw.inputVatRatePct, 0, 100);
+  const reverseChargePurchasesNet = clampFinite(raw.reverseChargePurchasesNet, 0, 1e12);
+
+  const outputVatCollected = taxableSalesNet * (outputVatRatePct / 100);
+  const grossSalesCollected = taxableSalesNet + outputVatCollected;
+  const inputVatPaid = deductiblePurchasesNet * (inputVatRatePct / 100);
+  const grossPurchasesPaid = deductiblePurchasesNet + inputVatPaid;
+  const netVatPayable = outputVatCollected - inputVatPaid;
+  const valueAddedNet = taxableSalesNet - deductiblePurchasesNet;
+  const reverseChargeCashFlowSaved = reverseChargePurchasesNet * (outputVatRatePct / 100);
+
+  return {
+    taxableSalesNet,
+    outputVatCollected,
+    grossSalesCollected,
+    deductiblePurchasesNet,
+    inputVatPaid,
+    grossPurchasesPaid,
+    netVatPayable,
+    isRefundDue: netVatPayable < 0,
+    valueAddedNet,
+    reverseChargeCashFlowSaved,
+  };
+}
+
+export const GLOBAL_VAT_BENCHMARKS: Array<{ code: string; label: string; rate: number }> = [
+  { code: 'CH', label: 'CH', rate: 8.1 },
+  { code: 'AU', label: 'AU', rate: 10 },
+  { code: 'MX', label: 'MX', rate: 16 },
+  { code: 'DE', label: 'DE', rate: 19 },
+  { code: 'GB', label: 'UK', rate: 20 },
+  { code: 'FR', label: 'FR', rate: 20 },
+  { code: 'ES', label: 'ES', rate: 21 },
+  { code: 'IE', label: 'IE', rate: 23 },
+  { code: 'FI', label: 'FI', rate: 25.5 },
+  { code: 'HU', label: 'HU', rate: 27 },
+];

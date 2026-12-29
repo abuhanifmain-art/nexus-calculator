@@ -1813,7 +1813,19 @@
     "printBtn": "Imprimir PDF",
     "defaultItem1": "Servicios Profesionales (General)",
     "defaultItem2": "Suministros (Tipo Reducido)",
-    "defaultItem3": "Libros / Exportación (Superreducido)"
+    "defaultItem3": "Libros / Exportación (Superreducido)",
+    "tabB2bReturn": "Liquidación B2B",
+    "b2bReturnTitle": "Liquidación de IVA B2B e Inversión del Sujeto Pasivo",
+    "b2bReturnDesc": "Resta el IVA soportado deducible en compras al IVA repercutido en ventas.",
+    "b2bSalesNetLabel": "Ventas Imponibles (Neto)",
+    "b2bPurchasesNetLabel": "Compras Deducibles (Neto)",
+    "b2bReverseChargeLabel": "Compras Intralocal / Inversión (Neto)",
+    "b2bOutputVatCard": "IVA Repercutido",
+    "b2bInputVatCard": "IVA Soportado Deducible",
+    "b2bNetPayableCard": "IVA Neto a Ingresar",
+    "b2bRefundDueCard": "IVA a Devolver / Compensar",
+    "b2bReverseChargeSavedCard": "Liquidez Ahorrada (0% Inversión)",
+    "globalRatesChartTitle": "Tipos Generales de IVA / GST en 2026"
   },
   "DepreciationCalculator": {
     "regionLabel": "Región 2026",

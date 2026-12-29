@@ -1813,7 +1813,19 @@
     "printBtn": "Print PDF",
     "defaultItem1": "Consulting Services (Standard)",
     "defaultItem2": "Reduced-Rate Supplies",
-    "defaultItem3": "Zero-Rated Export / Books"
+    "defaultItem3": "Zero-Rated Export / Books",
+    "tabB2bReturn": "B2B VAT Return",
+    "b2bReturnTitle": "B2B VAT Return & Reverse-Charge Cash Flow",
+    "b2bReturnDesc": "Subtract deductible Input VAT paid on business purchases from Output VAT collected on sales.",
+    "b2bSalesNetLabel": "Taxable Sales (Net)",
+    "b2bPurchasesNetLabel": "Deductible Purchases (Net)",
+    "b2bReverseChargeLabel": "Cross-Border Reverse-Charge (Net)",
+    "b2bOutputVatCard": "Output VAT Collected",
+    "b2bInputVatCard": "Input VAT Deductible",
+    "b2bNetPayableCard": "Net VAT Payable",
+    "b2bRefundDueCard": "VAT Refund Due",
+    "b2bReverseChargeSavedCard": "Reverse-Charge Float Saved",
+    "globalRatesChartTitle": "2026 Standard VAT / GST Rates Benchmark"
   },
   "DepreciationCalculator": {
     "regionLabel": "2026 Region",

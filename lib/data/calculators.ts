@@ -3658,35 +3658,55 @@ An annuity payout converts a retirement lump sum into structured periodic income
     },
     title: "VAT Calculator",
     category: "Financial",
-    description: "Add VAT to net prices, reverse-calculate VAT from gross totals, compute net from VAT amounts, or build mixed-rate invoices across 35 countries.",
+    description: "Add VAT to net prices, reverse-calculate VAT from gross totals, build mixed-rate invoices, and compute B2B Output vs. Input VAT returns across 35 countries.",
     meta: {
-      title: "VAT & Reverse VAT Calculator (2026) — Add or Remove",
-      description: "Free UK, EU & Global VAT Calculator (2026). Add or remove 20% VAT, calculate net from VAT, build mixed-rate invoices & check 35 country VAT rates.",
-      keywords: "vat calculator, reverse vat calculator, vat removal calculator, add vat, remove vat, uk vat, eu vat 2026, gross net calculation",
-      lastUpdated: "2026-12-18"
+      title: "VAT Calculator 2026: Add, Reverse & Invoice VAT",
+      description: "Free 2026 UK, EU & Global VAT Calculator: add or reverse-extract VAT, fix the gross subtraction trap, build mixed-rate invoices, and calculate B2B VAT returns.",
+      keywords: "vat calculator 2026, reverse vat calculator, add remove vat, uk 20 percent vat, b2b vat return calculator, eu vat rates 2026",
+      lastUpdated: "2026-12-25"
+    },
+    translations: {
+      es: {
+        title: "Calculadora de IVA",
+        description: "Suma o extrae el IVA (21%, 10%, 4% y 35 países), evita el error de resta directa, genera facturas mixtas y calcula tu liquidación B2B de IVA repercutido y soportado.",
+        meta: {
+          title: "Calculadora de IVA 2026: Sumar, Quitar y Factura",
+          description: "Calculadora de IVA 2026 para España, México y 35 países: suma o quita el 21% y 16% de IVA, arma facturas con tipos mixtos y calcula la liquidación B2B.",
+          keywords: "calculadora de iva 2026, sacar iva 21 por ciento, quitar iva precio bruto, factura iva mixto, iva repercutido y soportado",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculateur TVA",
+        description: "Convertissez HT en TTC, extrayez la TVA (20 %, 10 %, 5,5 %, 2,1 % et 35 pays), créez des devis multi-taux et calculez la TVA nette à décaisser ou crédit de TVA.",
+        meta: {
+          title: "Calculateur TVA 2026 : HT en TTC, Inverse & Devis",
+          description: "Calculateur TVA 2026 (France 20 %, 10 %, 5,5 % et 35 pays) : passez de HT à TTC ou TTC à HT, créez une facture multi-taux et simulez la TVA collectée/déductible.",
+          keywords: "calculateur tva 2026, ht en ttc, ttc en ht 20 pourcent, facture tva multi taux, tva collectee deductible",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Mehrwertsteuer-Rechner",
+        description: "Berechnen Sie 19 % und 7 % Mehrwertsteuer (Netto zu Brutto & Brutto zu Netto), gemischte Rechnungen und die Umsatzsteuer-Zahllast mit Vorsteuerabzug für 35 Länder.",
+        meta: {
+          title: "Mehrwertsteuer-Rechner 2026: 19%, 7% & Netto",
+          description: "Mehrwertsteuer-Rechner 2026 (19 %, 7 %, 8,1 % CH & 35 Länder): Netto-Brutto-Umrechnung, gemischte Rechnungen, CSV-Export und Umsatzsteuer-Voranmeldung B2B.",
+          keywords: "mehrwertsteuer rechner 2026, mwst 19 prozent berechnen, brutto in netto umrechnen, vorsteuer umsatzsteuer zahllast",
+          lastUpdated: "2026-12-25"
+        }
+      }
     },
     fields: [
       { id: "amount", label: "Amount (Net, Gross, or VAT)", type: "currency", defaultValue: 100, min: 0, max: 1000000000 },
       { id: "vatRate", label: "VAT / GST Rate (%)", type: "percent", defaultValue: 20, min: 0, max: 100 },
       { id: "quantity", label: "Quantity", type: "number", defaultValue: 1, min: 1, max: 1000000 },
-      { id: "discountPct", label: "Pre-VAT Trade Discount (%)", type: "percent", defaultValue: 0, min: 0, max: 100 }
+      { id: "discountPct", label: "Pre-VAT Trade Discount (%)", type: "percent", defaultValue: 0, min: 0, max: 100 },
+      { id: "taxableSalesNet", label: "B2B Taxable Sales (Net)", type: "currency", defaultValue: 50000, min: 0 },
+      { id: "deductiblePurchasesNet", label: "B2B Deductible Purchases (Net)", type: "currency", defaultValue: 22000, min: 0 },
+      { id: "reverseChargePurchasesNet", label: "Reverse-Charge B2B Purchases (Net)", type: "currency", defaultValue: 10000, min: 0 }
     ],
-    logicModule: "financial",
-    seoContent: `
-## What is VAT (Value Added Tax)?
-
-Value Added Tax (VAT) is a multi-stage consumption tax applied at every step of production and distribution across 170+ countries including the UK, EU, Switzerland, Australia, and Latin America.
-
-### Adding VAT (Net to Gross)
-
-To add VAT to a net pre-tax price, multiply by the tax multiplier:
-**Formula:** Gross Amount = Net Amount × (1 + VAT Rate / 100)
-
-### Removing VAT (Gross to Net)
-
-To extract VAT from a tax-inclusive gross total, divide by the multiplier rather than subtracting the percentage directly:
-**Formula:** Net Amount = Gross Amount / (1 + VAT Rate / 100), then VAT = Gross − Net.
-    `
+    logicModule: "financial"
   },
   {
     slug: "rmd-calculator",

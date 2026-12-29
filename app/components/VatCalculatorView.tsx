@@ -9,10 +9,12 @@ import {
 } from "lucide-react";
 import {
   VAT_COUNTRIES,
+  GLOBAL_VAT_BENCHMARKS,
   getDefaultCountryForLocale,
   getVatCountryByCode,
   calculateSingleVat,
   calculateVatInvoice,
+  calculateVatReturn,
   buildVatInvoiceCsv,
   type VatCalcMode,
   type InvoicePriceBasis,
@@ -55,7 +57,10 @@ export const VatCalculatorView: React.FC<Props> = () => {
   const defaultCountry = useMemo(() => getDefaultCountryForLocale(locale), [locale]);
 
   // Workspace tab
-  const [activeTab, setActiveTab] = useState<"quick" | "invoice">("quick");
+  const [activeTab, setActiveTab] = useState<"quick" | "invoice" | "return">("quick");
+  const [salesNetStr, setSalesNetStr] = useState<string>("50000");
+  const [purchasesNetStr, setPurchasesNetStr] = useState<string>("22000");
+  const [reverseChargeStr, setReverseChargeStr] = useState<string>("10000");
 
   // Country & Currency
   const [countryCode, setCountryCode] = useState<string>(defaultCountry.code);
@@ -126,6 +131,8 @@ export const VatCalculatorView: React.FC<Props> = () => {
     }
     if (params.get("tab") === "invoice") {
       setActiveTab("invoice");
+    } else if (params.get("tab") === "return") {
+      setActiveTab("return");
     }
   }, []);
 
@@ -193,6 +200,18 @@ export const VatCalculatorView: React.FC<Props> = () => {
       ),
     [invoiceLines, priceBasis]
   );
+
+  // B2B VAT Return (Output VAT - Input VAT)
+  const returnResult = useMemo(() => {
+    const rate = parsePositive(vatRateStr, selectedCountry.standardRate);
+    return calculateVatReturn({
+      taxableSalesNet: parsePositive(salesNetStr, 0),
+      outputVatRatePct: rate,
+      deductiblePurchasesNet: parsePositive(purchasesNetStr, 0),
+      inputVatRatePct: rate,
+      reverseChargePurchasesNet: parsePositive(reverseChargeStr, 0),
+    });
+  }, [salesNetStr, purchasesNetStr, reverseChargeStr, vatRateStr, selectedCountry.standardRate]);
 
   const showToast = (msg: string) => {
     setToast(msg);
@@ -320,8 +339,8 @@ export const VatCalculatorView: React.FC<Props> = () => {
             </div>
           </div>
 
-          {/* 2 Tabs: Quick Calculator vs Multi-Line Invoice */}
-          <div className="flex gap-1 print:hidden">
+          {/* 3 Tabs: Quick Calculator, Multi-Line Invoice, B2B VAT Return */}
+          <div className="flex flex-wrap gap-1 print:hidden">
             <button
               type="button"
               onClick={() => setActiveTab("quick")}
@@ -345,6 +364,18 @@ export const VatCalculatorView: React.FC<Props> = () => {
             >
               <Receipt size={15} />
               {t("tabInvoice")}
+            </button>
+            <button
+              type="button"
+              onClick={() => setActiveTab("return")}
+              className={`inline-flex items-center gap-2 px-4 py-2.5 text-xs sm:text-sm font-bold border-b-2 transition-colors ${
+                activeTab === "return"
+                  ? "border-[#518231] text-[#518231] dark:text-[#86c959] bg-white dark:bg-slate-900 rounded-t-lg"
+                  : "border-transparent text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200"
+              }`}
+            >
+              <Globe size={15} />
+              {t("tabB2bReturn")}
             </button>
           </div>
         </div>
@@ -555,74 +586,74 @@ export const VatCalculatorView: React.FC<Props> = () => {
 
             {/* Right Results Panel (6 cols) */}
             <div className="lg:col-span-6 space-y-4">
-              {/* Hero Output Card */}
-              <div className="bg-slate-900 dark:bg-slate-950 border border-slate-800 rounded-2xl p-5 sm:p-6 text-white space-y-4 shadow-lg">
+              {/* Hero Output Card (Adaptive Light + Dark Mode) */}
+              <div className="bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-6 text-slate-900 dark:text-white space-y-4 shadow-sm">
                 <div className="flex items-start justify-between gap-2">
                   <div>
-                    <span className="text-[11px] font-bold uppercase tracking-widest text-slate-400">
+                    <span className="text-[11px] font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400">
                       {heroLabel}
                     </span>
-                    <div className="text-3xl sm:text-4xl font-black font-mono tracking-tight text-white mt-1">
+                    <div className="text-3xl sm:text-4xl font-black font-mono tracking-tight text-slate-900 dark:text-white mt-1">
                       {formatMoney(heroValue)}
                     </div>
                   </div>
                   <button
                     type="button"
                     onClick={() => handleCopyValue("hero", heroValue)}
-                    className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-200 border border-slate-700 transition-colors print:hidden"
+                    className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 text-xs font-semibold text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition-colors print:hidden"
                   >
-                    {copiedField === "hero" ? <Check size={13} className="text-emerald-400" /> : <Copy size={13} />}
+                    {copiedField === "hero" ? <Check size={13} className="text-emerald-600 dark:text-emerald-400" /> : <Copy size={13} />}
                     {copiedField === "hero" ? t("copiedBtn") : t("copyBtn")}
                   </button>
                 </div>
 
                 {quickResult.discountAmount > 0 && (
-                  <div className="text-xs font-semibold text-emerald-300">
+                  <div className="text-xs font-semibold text-emerald-700 dark:text-emerald-300">
                     {t("discountAppliedNote", { amount: formatMoney(quickResult.discountAmount) })}
                   </div>
                 )}
 
                 {/* Secondary 2-Column Outputs */}
-                <div className="grid grid-cols-2 gap-3 pt-3 border-t border-slate-800">
-                  <div className="p-3 rounded-xl bg-slate-800/60 border border-slate-700/60">
+                <div className="grid grid-cols-2 gap-3 pt-3 border-t border-slate-200 dark:border-slate-800">
+                  <div className="p-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700/80">
                     <div className="flex items-center justify-between gap-1">
-                      <span className="text-[10px] uppercase font-bold text-slate-400">{secondaryLabel}</span>
+                      <span className="text-[10px] uppercase font-bold text-slate-500 dark:text-slate-400">{secondaryLabel}</span>
                       <button
                         type="button"
                         onClick={() => handleCopyValue("sec", secondaryValue)}
-                        className="text-slate-400 hover:text-white print:hidden"
+                        className="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white print:hidden"
                         aria-label={t("copyBtn")}
                       >
-                        {copiedField === "sec" ? <Check size={12} className="text-emerald-400" /> : <Copy size={12} />}
+                        {copiedField === "sec" ? <Check size={12} className="text-emerald-600 dark:text-emerald-400" /> : <Copy size={12} />}
                       </button>
                     </div>
-                    <div className="text-lg font-extrabold font-mono text-white mt-1">
+                    <div className="text-lg font-extrabold font-mono text-slate-900 dark:text-white mt-1">
                       {formatMoney(secondaryValue)}
                     </div>
                   </div>
 
-                  <div className="p-3 rounded-xl bg-amber-500/10 border border-amber-500/30">
+                  <div className="p-3 rounded-xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800/60">
                     <div className="flex items-center justify-between gap-1">
-                      <span className="text-[10px] uppercase font-bold text-amber-300">
+                      <span className="text-[10px] uppercase font-bold text-amber-800 dark:text-amber-300">
                         {t("vatAmount")} ({quickResult.vatRate}%)
                       </span>
                       <button
                         type="button"
                         onClick={() => handleCopyValue("vat", quickResult.vatAmount)}
-                        className="text-amber-300 hover:text-white print:hidden"
+                        className="text-amber-700 dark:text-amber-300 hover:text-amber-950 dark:hover:text-white print:hidden"
                         aria-label={t("copyBtn")}
                       >
-                        {copiedField === "vat" ? <Check size={12} className="text-emerald-400" /> : <Copy size={12} />}
+                        {copiedField === "vat" ? <Check size={12} className="text-emerald-600 dark:text-emerald-400" /> : <Copy size={12} />}
                       </button>
                     </div>
-                    <div className="text-lg font-extrabold font-mono text-amber-300 mt-1">
+                    <div className="text-lg font-extrabold font-mono text-amber-700 dark:text-amber-300 mt-1">
                       {formatMoney(quickResult.vatAmount)}
                     </div>
                   </div>
                 </div>
 
                 {quickResult.quantity > 1 && (
-                  <p className="text-[11px] font-mono text-slate-300">
+                  <p className="text-[11px] font-mono text-slate-600 dark:text-slate-300">
                     {t("perUnitSummary", {
                       qty: quickResult.quantity,
                       net: formatMoney(quickResult.unitNet),
@@ -636,21 +667,21 @@ export const VatCalculatorView: React.FC<Props> = () => {
                   <button
                     type="button"
                     onClick={handleShareLink}
-                    className="flex-1 inline-flex items-center justify-center gap-1.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-white transition-colors"
+                    className="flex-1 inline-flex items-center justify-center gap-1.5 py-2 rounded-xl bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 border border-slate-300 dark:border-slate-700 text-xs font-semibold text-slate-800 dark:text-white transition-colors"
                   >
                     <Share2 size={14} /> {t("shareLinkBtn")}
                   </button>
                   <button
                     type="button"
                     onClick={() => typeof window !== "undefined" && window.print()}
-                    className="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-white transition-colors"
+                    className="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 border border-slate-300 dark:border-slate-700 text-xs font-semibold text-slate-800 dark:text-white transition-colors"
                   >
                     <Printer size={14} /> {t("printBtn")}
                   </button>
                 </div>
               </div>
 
-              {/* Zero-NaN Visual Breakdown Bar */}
+              {/* SVG #1: Adaptive Net vs. VAT Proportion Breakdown */}
               <div className="bg-slate-50 dark:bg-slate-950/60 p-4 rounded-xl border border-slate-200 dark:border-slate-800 space-y-2.5">
                 <div className="flex items-center justify-between text-xs font-bold text-slate-700 dark:text-slate-200">
                   <span>{t("breakdown")}</span>
@@ -658,30 +689,54 @@ export const VatCalculatorView: React.FC<Props> = () => {
                     {quickResult.netSharePct.toFixed(1)}% / {quickResult.vatSharePct.toFixed(1)}%
                   </span>
                 </div>
-                <div className="w-full bg-slate-200 dark:bg-slate-800 rounded-full h-6 overflow-hidden flex">
-                  <div
-                    className="bg-[#518231] h-full flex items-center justify-center text-[11px] font-bold text-white transition-all duration-300"
-                    style={{ width: `${quickResult.netSharePct.toFixed(2)}%` }}
-                  >
-                    {quickResult.netSharePct > 22 ? t("basePriceLabel") : ""}
-                  </div>
+                <svg
+                  viewBox="0 0 460 54"
+                  className="w-full h-auto"
+                  role="img"
+                  aria-label={t("breakdown")}
+                >
+                  <rect
+                    x={0}
+                    y={6}
+                    width={460}
+                    height={26}
+                    rx={8}
+                    className="fill-slate-200 dark:fill-slate-800"
+                  />
+                  <rect
+                    x={0}
+                    y={6}
+                    width={Math.max(0, (quickResult.netSharePct / 100) * 460)}
+                    height={26}
+                    rx={8}
+                    className="fill-emerald-600 dark:fill-emerald-500"
+                  />
                   {quickResult.vatSharePct > 0 && (
-                    <div
-                      className="bg-amber-500 h-full flex items-center justify-center text-[11px] font-bold text-slate-950 transition-all duration-300"
-                      style={{ width: `${quickResult.vatSharePct.toFixed(2)}%` }}
-                    >
-                      {quickResult.vatSharePct > 14 ? t("taxLabel") : ""}
-                    </div>
+                    <rect
+                      x={(quickResult.netSharePct / 100) * 460}
+                      y={6}
+                      width={Math.max(4, (quickResult.vatSharePct / 100) * 460)}
+                      height={26}
+                      rx={4}
+                      className="fill-amber-500 dark:fill-amber-400"
+                    />
                   )}
-                </div>
-                <div className="flex justify-between text-xs font-mono text-slate-600 dark:text-slate-300">
-                  <span>
-                    {formatMoney(quickResult.netAmount)} ({t("netShort")})
-                  </span>
-                  <span className="text-amber-600 dark:text-amber-400 font-bold">
-                    +{formatMoney(quickResult.vatAmount)} ({t("vatShort")})
-                  </span>
-                </div>
+                  <text
+                    x={4}
+                    y={48}
+                    className="fill-slate-700 dark:fill-slate-300 text-[11px] font-semibold"
+                  >
+                    {t("basePriceLabel")}: {formatMoney(quickResult.netAmount)} ({t("netShort")})
+                  </text>
+                  <text
+                    x={456}
+                    y={48}
+                    textAnchor="end"
+                    className="fill-amber-700 dark:fill-amber-400 text-[11px] font-bold"
+                  >
+                    +{formatMoney(quickResult.vatAmount)} ({t("taxLabel")} · {t("vatShort")})
+                  </text>
+                </svg>
               </div>
 
               {/* Exact Formula & Reverse-VAT Proof Card */}
@@ -929,6 +984,162 @@ export const VatCalculatorView: React.FC<Props> = () => {
                   </tbody>
                 </table>
               </div>
+            </div>
+          </div>
+        )}
+
+        {/* TAB 3: B2B VAT RETURN & 2026 GLOBAL RATE BENCHMARK (SVG #2) */}
+        {activeTab === "return" && (
+          <div className="p-5 sm:p-6 space-y-6">
+            <div>
+              <h3 className="text-base font-bold text-slate-900 dark:text-white">{t("b2bReturnTitle")}</h3>
+              <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">{t("b2bReturnDesc")}</p>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div className="space-y-1">
+                <label className="text-xs font-semibold text-slate-700 dark:text-slate-300">
+                  {t("b2bSalesNetLabel")}
+                </label>
+                <input
+                  type="number"
+                  min={0}
+                  step={500}
+                  value={salesNetStr}
+                  onChange={(e) => setSalesNetStr(e.target.value)}
+                  className="w-full px-3 py-2 text-sm font-mono font-bold rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-white"
+                />
+              </div>
+              <div className="space-y-1">
+                <label className="text-xs font-semibold text-slate-700 dark:text-slate-300">
+                  {t("b2bPurchasesNetLabel")}
+                </label>
+                <input
+                  type="number"
+                  min={0}
+                  step={500}
+                  value={purchasesNetStr}
+                  onChange={(e) => setPurchasesNetStr(e.target.value)}
+                  className="w-full px-3 py-2 text-sm font-mono font-bold rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-white"
+                />
+              </div>
+              <div className="space-y-1">
+                <label className="text-xs font-semibold text-slate-700 dark:text-slate-300">
+                  {t("b2bReverseChargeLabel")}
+                </label>
+                <input
+                  type="number"
+                  min={0}
+                  step={500}
+                  value={reverseChargeStr}
+                  onChange={(e) => setReverseChargeStr(e.target.value)}
+                  className="w-full px-3 py-2 text-sm font-mono font-bold rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-white"
+                />
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-4 gap-3">
+              <div className="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 p-4">
+                <div className="text-[11px] font-bold uppercase text-slate-500 dark:text-slate-400">
+                  {t("b2bOutputVatCard")}
+                </div>
+                <div className="mt-1 text-xl font-extrabold font-mono text-slate-900 dark:text-white">
+                  {formatMoney(returnResult.outputVatCollected)}
+                </div>
+              </div>
+              <div className="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 p-4">
+                <div className="text-[11px] font-bold uppercase text-slate-500 dark:text-slate-400">
+                  {t("b2bInputVatCard")}
+                </div>
+                <div className="mt-1 text-xl font-extrabold font-mono text-emerald-700 dark:text-emerald-400">
+                  -{formatMoney(returnResult.inputVatPaid)}
+                </div>
+              </div>
+              <div
+                className={`rounded-xl border p-4 ${
+                  returnResult.isRefundDue
+                    ? "border-emerald-200 dark:border-emerald-900 bg-emerald-50 dark:bg-emerald-950/40"
+                    : "border-amber-200 dark:border-amber-900 bg-amber-50 dark:bg-amber-950/40"
+                }`}
+              >
+                <div className="text-[11px] font-bold uppercase text-slate-600 dark:text-slate-300">
+                  {returnResult.isRefundDue ? t("b2bRefundDueCard") : t("b2bNetPayableCard")}
+                </div>
+                <div className="mt-1 text-xl font-extrabold font-mono text-slate-900 dark:text-white">
+                  {formatMoney(Math.abs(returnResult.netVatPayable))}
+                </div>
+              </div>
+              <div className="rounded-xl border border-indigo-200 dark:border-indigo-900 bg-indigo-50 dark:bg-indigo-950/40 p-4">
+                <div className="text-[11px] font-bold uppercase text-indigo-700 dark:text-indigo-300">
+                  {t("b2bReverseChargeSavedCard")}
+                </div>
+                <div className="mt-1 text-xl font-extrabold font-mono text-indigo-900 dark:text-indigo-100">
+                  {formatMoney(returnResult.reverseChargeCashFlowSaved)}
+                </div>
+              </div>
+            </div>
+
+            {/* SVG #2: 2026 Global Standard VAT Rate Comparison */}
+            <div className="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950/60 p-4 space-y-2">
+              <div className="text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-400">
+                {t("globalRatesChartTitle")}
+              </div>
+              <svg
+                viewBox="0 0 600 185"
+                className="w-full h-auto"
+                role="img"
+                aria-label={t("globalRatesChartTitle")}
+              >
+                {GLOBAL_VAT_BENCHMARKS.map((item, idx) => {
+                  const x = 22 + idx * 57;
+                  const barH = (item.rate / 30) * 125;
+                  const isActive = item.code === selectedCountry.code;
+                  return (
+                    <g key={item.code}>
+                      <rect
+                        x={x}
+                        y={145 - barH}
+                        width={36}
+                        height={barH}
+                        rx={5}
+                        className={
+                          isActive
+                            ? "fill-emerald-600 dark:fill-emerald-400"
+                            : "fill-slate-300 dark:fill-slate-700"
+                        }
+                      />
+                      <text
+                        x={x + 18}
+                        y={139 - barH}
+                        textAnchor="middle"
+                        className="fill-slate-800 dark:fill-slate-200 text-[10px] font-bold"
+                      >
+                        {item.rate}%
+                      </text>
+                      <text
+                        x={x + 18}
+                        y={165}
+                        textAnchor="middle"
+                        className={
+                          isActive
+                            ? "fill-emerald-700 dark:fill-emerald-300 text-[11px] font-extrabold"
+                            : "fill-slate-500 dark:fill-slate-400 text-[10px] font-semibold"
+                        }
+                      >
+                        {item.label}
+                      </text>
+                    </g>
+                  );
+                })}
+                <line
+                  x1={14}
+                  y1={145}
+                  x2={586}
+                  y2={145}
+                  strokeWidth={1}
+                  className="stroke-slate-300 dark:stroke-slate-700"
+                />
+              </svg>
             </div>
           </div>
         )}
