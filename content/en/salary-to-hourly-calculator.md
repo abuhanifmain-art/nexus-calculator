@@ -1,87 +1,122 @@
 ---
-title: "Salary to Hourly Calculator"
-metaTitle: "Salary to Hourly Calculator: Find Your True Hourly Rate"
-description: "Convert an annual salary offer into an equivalent hourly wage, daily rate, and weekly pay while accounting for overtime hours and unpaid leave."
-metaDescription: "Convert an annual salary into an equivalent hourly wage, daily rate, and weekly pay. Measure how overtime hours and PTO shift your real rate."
-metaKeywords: "salary to hourly calculator, convert annual salary to hourly wage, effective hourly rate, salaried overtime calculator, exempt vs non-exempt pay, salary breakdown"
+metaTitle: "Salary to Hourly Calculator 2026: True Wage & PTO"
+metaDescription: "Convert annual salary to true hourly wage in 2026: factor paid PTO, holidays, unpaid exempt overtime, commute dilution, total comp, and after-tax net pay."
 faqs:
-  - question: "Why do employers divide annual salaries by 2,080 hours instead of 2,000?"
-    answer: "Payroll systems standardize a full-time year as 52 calendar weeks multiplied by 40 hours per week, which equals exactly 2,080 hours. Dividing by 2,000 assumes 50 working weeks and ignores paid holidays and vacation days that remain part of your salaried compensation."
-  - question: "How do paid vacation days and holidays change my effective hourly rate?"
-    answer: "When measuring pay per hour actually worked rather than hours paid, PTO increases your hourly rate. On a $65,000 salary with 3 weeks of PTO and 10 paid holidays (5 weeks off, leaving 47 worked weeks or 1,880 hours), you earn $34.57 per worked hour instead of the nominal $31.25."
-  - question: "Can a salaried employee legally qualify for overtime pay in 2026?"
-    answer: "Yes. Earning a fixed salary alone does not make you exempt from overtime. Under federal FLSA rules in 2026, employees earning less than $684 per week ($35,568 per year)—or higher state floors in states like California, New York, and Washington—or failing the Department of Labor duties tests are non-exempt and owed 1.5x overtime past 40 weekly hours."
-  - question: "Should I include annual bonuses and equity when calculating my hourly rate?"
-    answer: "Keep base salary separate from variable pay when benchmarking against hourly wages. Base salary is guaranteed every paycheck, whereas performance bonuses and RSUs depend on company targets, vesting cliffs, and market prices. Run the calculation once on base salary and a second time on total expected compensation to see both floors and ceilings."
-  - question: "How do I convert a 9-month or 10-month teacher salary into an accurate hourly rate?"
-    answer: "Enter the unpaid off-contract weeks into the Unpaid Time Off field—for example, 12 unpaid weeks for a 40-week academic calendar—along with realistic weekly hours including grading and lesson prep. Dividing a 10-month salary by 52 weeks artificially depresses your true rate during active contract months."
+  - question: "How do you convert an annual salary to an hourly rate in 2026?"
+    answer: "Divide your annual gross salary by your annual paid contract hours. Under the standard US 40-hour workweek (52 weeks x 40 hours = 2,080 hours), a USD 65,000 salary equals USD 31.25 per hour nominally. For a 38.5-hour contract divide by 2,002, and for a 35-hour contract divide by 1,820."
+  - question: "How do paid vacation days and holidays raise my true hourly wage?"
+    answer: "Because paid time off (PTO) and paid public holidays pay your full salary without requiring worked hours, they shrink your denominator of actual worked hours. On USD 65,000 with 15 PTO days and 10 holidays (25 paid days off), you work 1,880 hours across 47 working weeks, lifting your true worked rate by +10.64 percent to USD 34.57 per hour."
+  - question: "How much does unpaid exempt overtime erode a salaried hourly rate?"
+    answer: "Working 50 hours per week on a 40-hour exempt contract cuts your real hourly value by 20 percent. On a USD 95,000 salary with 25 paid days off (47 working weeks), working 50 hours weekly totals 2,350 hours and drops your worked rate from USD 50.53 down to USD 40.43 per hour—donating 470 unpaid hours worth USD 21,466 at straight time or USD 32,200 at 1.5x FLSA overtime."
+  - question: "What is the 2026 federal FLSA exempt salary threshold in the United States?"
+    answer: "In 2026, the US federal Fair Labor Standards Act (FLSA) standard salary threshold remains USD 684 per week (USD 35,568 per year) for white-collar overtime exemptions. Salaried employees earning below this threshold—or below higher state floors in California, New York, Washington, and Colorado—are generally entitled to 1.5x overtime pay."
+  - question: "How does daily commuting dilute my effective after-tax hourly pay?"
+    answer: "Unpaid round-trip commuting consumes hours strictly tied to your job. A 60-minute daily round-trip commute across 235 working days adds 235 unpaid hours per year. On USD 95,000 at 50 worked hours per week and a 28 percent effective tax rate, commute plus tax drops net effective pay to USD 26.46 per committed hour."
+  - question: "Should I include bonuses, 401(k) matching, and health insurance when comparing offers?"
+    answer: "Yes. Employer-paid health premiums, retirement matching, and target cash bonuses often add 15 percent to 25 percent above base salary. Adding a USD 4,000 bonus, 4 percent retirement match (USD 2,600), and USD 6,500 employer health benefit lifts a USD 65,000 package to USD 78,100 total compensation, or USD 41.54 per worked hour."
+  - question: "What is USD 100,000 a year per hour across 40h, 38.5h, and 35h schedules?"
+    answer: "A USD 100,000 gross annual salary equals USD 48.08 per hour on a 40-hour workweek (2,080 hours), USD 49.95 per hour on a 38.5-hour workweek (2,002 hours), and USD 54.95 per hour on a 35-hour workweek (1,820 hours), or USD 8,333 gross monthly and USD 3,846 gross biweekly."
+  - question: "How do I account for unpaid weeks off or unpaid leave?"
+    answer: "When you take unpaid weeks off, both your actual annual cash pay and your paid annual hours fall proportionally. Taking 2 unpaid weeks off on a USD 65,000 annual salary reduces gross cash received to USD 62,500 across 50 paid weeks while preserving the underlying USD 31.25 nominal hourly rate."
 ---
 
-A headline salary looks generous on an offer letter, yet your true earning power depends on how many hours you actually trade for that check. Converting an annual salary into an hourly figure strips away the illusion of big round numbers—revealing whether a `$85,000` role requiring 55-hour weeks actually pays less per hour than a strict 40-hour job at `$70,000`.
+# Salary to Hourly Calculator 2026: True Effective Wage, PTO & Overtime Erosion
 
-## Decoding Your True Hourly Worth From an Annual Salary Offer
+Converting an annual salary by simply dividing by `2,080` gives only the **HR payroll nominal rate**—it hides the two largest forces reshaping salaried pay in 2026: **paid time off (PTO) boosts** and **unpaid exempt overtime plus commute dilution**. A worker earning `USD 95,000` who works `50` hours per week with a `60`-minute daily commute can end up taking home nearly the same **net effective hourly wage** (`USD 26.46/hr`) as a `USD 65,000` employee working a strict `40`-hour hybrid schedule (`USD 24.26/hr`).
 
-Salaried compensation fixes your annual gross pay, which means every extra hour worked beyond 40 dilutes your effective wage—while every paid day off elevates what you earn per active hour on the clock.
+Use this 2026 calculator alongside our [Salary Calculator](/calculators/salary-calculator) and reverse [Hourly to Salary Calculator](/calculators/hourly-to-salary-calculator) to uncover what every hour of your working life actually earns before accepting, renewing, or negotiating a salaried contract.
 
-The calculator breaks down an annual offer into weekly, daily, biweekly, monthly, and hourly equivalents using these relationships:
+## The True Effective Hourly Wage Formula
 
-```text
-Paid Weeks per Year  = 52 - Unpaid Weeks
-Weekly Gross Salary  = Annual Salary / Paid Weeks per Year
-Biweekly Gross Pay   = Weekly Gross Salary × 2
-Monthly Gross Pay    = Annual Salary / 12
-Effective Hourly     = Weekly Gross Salary / Hours per Week
-Daily Rate           = Effective Hourly × (Hours per Week / Days per Week)
-```
+While standard payroll software uses `Annual Salary / (Contract Hours x 52)`, real compensation analysis divides after-tax base cash by **actual worked hours plus unpaid commute hours** across your real working weeks (`52` weeks minus unpaid leave minus paid vacation and public holidays):
 
-For a standard full-time employee with zero unpaid leave (`52 paid weeks`) and a `40-hour, 5-day` workweek, the formula simplifies to **Annual Salary ÷ 2,080** for hourly pay and **Annual Salary ÷ 260** for daily pay. Adjusting **Hours per Week** upward exposes hidden unpaid overtime; entering **Unpaid Time Off** models academic contracts, seasonal layoffs, or unpaid sabbaticals without distorting your active weekly rate.
+$$\text{True Hourly Wage} = \frac{\text{Annual Base Pay} \times (1 - \tau)}{W_{\text{worked}} \times H_{\text{actual}} + H_{\text{commute}}}$$
 
-## Step-by-Step Breakdown: A $65,000 Salary Under Real Workweek Conditions
+Where `Annual Base Pay` is your gross annual salary adjusted for any unpaid weeks off, `tau` is your effective combined income and payroll tax rate (which you can model precisely in our [Income Tax Calculator](/calculators/income-tax-calculator) and [Take-Home Pay Calculator](/calculators/take-home-pay-calculator)), `W_worked` is actual working weeks after subtracting paid vacation and public holidays, `H_actual` is average weekly hours truly worked, and `H_commute` is annual round-trip commute hours.
 
-Take a common U.S. mid-career offer of **$65,000 per year** on a **5-day schedule** and test it under three realistic working patterns.
+## Real-World 2026 Scenarios: Nominal vs. True Effective Hourly Rate
 
-### 1. The Nominal Payroll Baseline (40 Hours/Week, 52 Paid Weeks)
-- **Weekly Pay:** `$65,000 / 52 = $1,250.00`
-- **Biweekly Paycheck:** `$1,250.00 × 2 = $2,500.00`
-- **Monthly Gross:** `$65,000 / 12 = $5,416.67`
-- **Nominal Hourly Rate:** `$1,250.00 / 40 = $31.25/hour`
-- **Daily Rate (8 hours):** `$31.25 × 8 = $250.00/day`
+Comparing four benchmark job profiles from the calculator engine shows why headline annual salary alone frequently misleads job seekers:
 
-### 2. The Exempt Overtime Reality (48 Actual Hours/Week)
-Suppose the role is classified as FLSA-exempt and routinely demands early meetings and evening wrap-ups averaging **48 hours per week** (`2,496 hours/year`):
-- **Effective Hourly Rate:** `$65,000 / 2,496 = $26.04/hour`
-- **Wage Erosion:** Working 8 unpaid hours each week slashes your true hourly pay by **$5.21/hour**—a `16.7%` effective pay cut hidden inside the exact same `$65,000` salary.
+| Profile (2026 Engine Benchmark) | Annual Gross | Nominal / hr | PTO-Adjusted / hr | Actual Worked / hr | Commute-Diluted / hr | Net Effective / hr | Total Comp / hr |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **US Salaried Offer (40h actual, 25d off, 40m commute, 24% tax)** | USD 65,000 | USD 31.25 | USD 34.57 | USD 34.57 | USD 31.91 | **USD 24.26** | USD 41.54 |
+| **US Exempt Overtime (50h actual, 25d off, 60m commute, 28% tax)** | USD 95,000 | USD 45.67 | USD 50.53 | USD 40.43 | USD 36.75 | **USD 26.46** | USD 48.91 |
+| **France Cadre 35h (41h actual, 46d CP+RTT+Hol, 50m commute, 30% tax)** | EUR 52,000 | EUR 28.57 | EUR 34.71 | EUR 29.63 | EUR 26.90 | **EUR 18.83** | EUR 32.71 |
+| **Germany Tarif 38.5h (40h actual, 40d off, 45m commute, 38% tax)** | EUR 62,000 | EUR 30.97 | EUR 36.60 | EUR 35.23 | EUR 32.21 | **EUR 19.97** | EUR 39.09 |
 
-### 3. Pay per Actually Worked Hour (Factoring In Generous PTO)
-Conversely, if that same `$65,000` job strictly respects a 40-hour cap and provides 15 days of PTO plus 10 paid federal holidays (`5 paid weeks off`, leaving `47 active workweeks` or `1,880 worked hours`):
-- **Pay per Worked Hour:** `$65,000 / 1,880 = $34.57/hour`
+Notice the striking compression between the two US profiles: the `USD 95,000` offer looks **+46.2 percent larger** on paper (`+USD 30,000/yr`), yet `10` weekly hours of unpaid overtime (`470` unpaid hours per year) plus an extra `20` minutes of daily commuting (`235` commute hours/yr vs. `157`) and a higher tax bracket shrink its **net effective hourly lead to just USD 2.20 per hour** (`+9.1 percent`). To verify how unpaid overtime compares to statutory time-and-a-half pay, cross-check your hours in our [Overtime Pay Calculator](/calculators/overtime-pay-calculator) and [Hours Calculator](/calculators/hours-calculator).
 
-Measuring both your *actual weekly hours* and *paid days off* exposes a `$8.53/hour` spread between two roles carrying the identical `$65,000` salary tag.
+## Workweek Hours Erosion Curve (`USD 65,000` vs. `USD 95,000`)
 
-## The Salary Dilution Matrix: How Weekly Hours Shrink Your Hourly Wage
+Every extra 5 weekly hours worked on a fixed exempt salary triggers an immediate, compounding drop in your earned hourly wage across `47` working weeks (`15` PTO days + `10` holidays):
 
-The table below shows how quickly unpaid overtime erodes hourly pay across six common U.S. salary tiers (assuming 52 paid weeks):
+| Actual Hours / Week | Worked Hours / Year | USD 65k Gross / hr | USD 65k Net / hr (24%) | USD 95k Gross / hr | USD 95k Net / hr (28%) | Variance vs. Nominal 40h |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **35.0 h** | 1,645 | USD 39.51 | USD 30.03 | USD 57.75 | USD 41.58 | **+26.4%** |
+| **38.5 h** | 1,810 | USD 35.92 | USD 27.30 | USD 52.50 | USD 37.80 | **+14.9%** |
+| **40.0 h** | 1,880 | USD 34.57 | USD 26.28 | USD 50.53 | USD 36.38 | **+10.6%** |
+| **45.0 h** | 2,115 | USD 30.73 | USD 23.36 | USD 44.92 | USD 32.34 | **-1.7%** |
+| **50.0 h** | 2,350 | USD 27.66 | USD 21.02 | USD 40.43 | USD 29.11 | **-11.5%** |
+| **55.0 h** | 2,585 | USD 25.15 | USD 19.11 | USD 36.75 | USD 26.46 | **-19.5%** |
+| **60.0 h** | 2,820 | USD 23.05 | USD 17.52 | USD 33.69 | USD 24.26 | **-26.2%** |
 
-| Annual Salary | 35 Hrs/Wk (1,820h) | 40 Hrs/Wk (2,080h) | 45 Hrs/Wk (2,340h) | 50 Hrs/Wk (2,600h) | 60 Hrs/Wk (3,120h) |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **$50,000** | $27.47/hr | $24.04/hr | $21.37/hr | $19.23/hr | $16.03/hr |
-| **$65,000** | $35.71/hr | $31.25/hr | $27.78/hr | $25.00/hr | $20.83/hr |
-| **$85,000** | $46.70/hr | $40.87/hr | $36.32/hr | $32.69/hr | $27.24/hr |
-| **$100,000** | $54.95/hr | $48.08/hr | $42.74/hr | $38.46/hr | $32.05/hr |
-| **$125,000** | $68.68/hr | $60.10/hr | $53.42/hr | $48.08/hr | $40.06/hr |
-| **$150,000** | $82.42/hr | $72.12/hr | $64.10/hr | $57.69/hr | $48.08/hr |
+## 2026 Quick Salary-to-Hourly Reference Table
 
-Look diagonally across the grid: a **$150,000** job averaging 60 hours per week (`$48.08/hr`) pays the *exact same hourly rate* as a **$100,000** job held strictly to 40 hours per week—and matches a **$125,000** role at 50 hours per week.
+Use this reference matrix to benchmark common annual salaries across US (`40h / 2,080`), German collective (`38.5h / 2,002`), and French (`35h / 1,820`) standard contracts, alongside biweekly (`26` paychecks) and monthly gross totals. You can model exact paycheck deductions in our [Biweekly Paycheck Calculator](/calculators/biweekly-salary-calculator):
 
-### Framing Salary Raises in Hourly Terms
+| Annual Salary | 40h / wk (`2,080`) | 38.5h / wk (`2,002`) | 35h / wk (`1,820`) | Biweekly Gross (`26x`) | Monthly Gross (`12x`) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **30,000** | 14.42 / hr | 14.99 / hr | 16.48 / hr | 1,154 | 2,500 |
+| **40,000** | 19.23 / hr | 19.98 / hr | 21.98 / hr | 1,538 | 3,333 |
+| **50,000** | 24.04 / hr | 24.98 / hr | 27.47 / hr | 1,923 | 4,167 |
+| **60,000** | 28.85 / hr | 29.97 / hr | 32.97 / hr | 2,308 | 5,000 |
+| **65,000** | 31.25 / hr | 32.47 / hr | 35.71 / hr | 2,500 | 5,417 |
+| **75,000** | 36.06 / hr | 37.46 / hr | 41.21 / hr | 2,885 | 6,250 |
+| **85,000** | 40.87 / hr | 42.46 / hr | 46.70 / hr | 3,269 | 7,083 |
+| **100,000** | 48.08 / hr | 49.95 / hr | 54.95 / hr | 3,846 | 8,333 |
+| **120,000** | 57.69 / hr | 59.94 / hr | 65.93 / hr | 4,615 | 10,000 |
+| **150,000** | 72.12 / hr | 74.93 / hr | 82.42 / hr | 5,769 | 12,500 |
+| **200,000** | 96.15 / hr | 99.90 / hr | 109.89 / hr | 7,692 | 16,667 |
 
-Every `$1.00/hour` increase adds `$2,080` per year on a 40-hour schedule. Flipping that equation helps ground performance-review negotiations: requesting a `$5,000` annual raise equals `$2.40/hour` on a 40-hour workweek, but drops to just `$1.92/hour` if you regularly put in 50 hours per week. Translating a proposed raise into dollars per actual hour worked clarifies whether the increase truly compensates for expanded responsibilities.
+## Turning Your True Hourly Rate Into Better Financial Decisions
 
-## Four Blind Spots When Evaluating Salaried Job Offers
+Knowing your **net effective hourly wage** anchors every major budget, housing, and retirement decision:
 
-Before accepting or countering a salaried offer based on its hourly conversion, audit four hidden variables that distort side-by-side comparisons:
+- **Retirement & Employer Match Optimization:** Never leave free compensation on the table. Project how your employer match and pre-tax contributions compound in our [401(k) Growth Calculator](/calculators/401k-growth-calculator), [Retirement Calculator](/calculators/retirement-calculator), [Early Retirement FIRE Calculator](/calculators/early-retirement-fire-calculator), and [Compound Interest Calculator](/calculators/compound-interest-calculator).
+- **Housing & Debt Limits:** Lenders qualify mortgages using gross annual income divided by `12`, not overtime-inflated take-home expectations. Test safe housing caps using our [House Affordability Calculator](/calculators/house-affordability-calculator), [Rent Calculator](/calculators/rent-calculator), [Rent vs. Buy Calculator](/calculators/rent-vs-buy-calculator), [Debt-to-Income Ratio Calculator](/calculators/debt-to-income-ratio-calculator), and [Debt Payoff Calculator](/calculators/debt-payoff-calculator).
+- **Everyday Purchasing Power & Savings:** Convert retail purchases into **hours of net life energy** using our [Budget Calculator](/calculators/budget-calculator), [Savings Calculator](/calculators/savings-calculator), [High-Yield Savings Calculator](/calculators/high-yield-savings-calculator), [Net Worth Calculator](/calculators/net-worth-calculator), [Percent Off Calculator](/calculators/percent-off-calculator), and [Inflation Calculator](/calculators/inflation-calculator) to confirm whether an annual raise actually beats rising living costs.
 
-- **Federal and State FLSA Exemption Thresholds:** After federal courts vacated the 2024 Department of Labor threshold increase, the federal FLSA minimum salary for exempt executive, administrative, and professional roles remains **$684/week ($35,568/year)** in 2026, alongside a strict duties test. However, states including California, New York, Washington, and Colorado enforce much higher exempt salary floors. Never assume a salaried title legally strips your right to overtime pay.
-- **Uncompensated Commute Time:** Driving 45 minutes each way five days a week adds `7.5 hours/week` of job-locked time. Adding commute hours to a 40-hour `$65,000` desk role (`47.5 committed hours/week`, or `2,470 hours/year`) drops compensation per committed hour from `$31.25` to `$26.32`—before fuel, tolls, and depreciation. A slightly lower remote salary often wins on true hourly economics.
-- **Total Compensation Load:** Employer-sponsored health insurance, HSA seed funds, and 401(k) matching contributions (toward the 2026 IRS employee elective deferral cap of `$24,500`) represent real, tax-advantaged wages. A `5%` 401(k) match on `$85,000` adds `$4,250/year`, or `$2.04/hour` in deferred compensation.
-- **On-Call and Off-Clock Creep:** Slack messages, weekend client emails, and travel days rarely show up in job descriptions. Track your actual time for two representative weeks before entering your weekly hours so you negotiate raises or promotions using real data rather than an idealized 40-hour assumption.
+## Frequently Asked Questions
+
+### How do you convert an annual salary to an hourly rate in 2026?
+
+Divide your annual gross salary by your annual paid contract hours. Under the standard US 40-hour workweek (`52 weeks x 40 hours = 2,080 hours`), a `USD 65,000` salary equals `USD 31.25` per hour nominally. For a `38.5`-hour contract divide by `2,002`, and for a `35`-hour contract divide by `1,820`.
+
+### How do paid vacation days and holidays raise my true hourly wage?
+
+Because paid time off (PTO) and paid public holidays pay your full salary without requiring worked hours, they shrink your denominator of actual worked hours. On `USD 65,000` with `15` PTO days and `10` holidays (`25` paid days off), you work `1,880` hours across `47` working weeks, lifting your true worked rate by `+10.64%` to `USD 34.57` per hour.
+
+### How much does unpaid exempt overtime erode a salaried hourly rate?
+
+Working `50` hours per week on a `40`-hour exempt contract cuts your real hourly value by `20%`. On a `USD 95,000` salary with `25` paid days off (`47` working weeks), working `50` hours weekly totals `2,350` hours and drops your worked rate from `USD 50.53` down to `USD 40.43` per hour—donating `470` unpaid hours worth `USD 21,466` at straight time or `USD 32,200` at `1.5x` FLSA overtime.
+
+### What is the 2026 federal FLSA exempt salary threshold in the United States?
+
+In 2026, the US federal Fair Labor Standards Act (FLSA) standard salary threshold remains `USD 684` per week (`USD 35,568` per year) for white-collar overtime exemptions. Salaried employees earning below this threshold—or below higher state floors in California, New York, Washington, and Colorado—are generally entitled to `1.5x` overtime pay.
+
+### How does daily commuting dilute my effective after-tax hourly pay?
+
+Unpaid round-trip commuting consumes hours strictly tied to your job. A `60`-minute daily round-trip commute across `235` working days adds `235` unpaid hours per year. On `USD 95,000` at `50` worked hours per week and a `28%` effective tax rate, commute plus tax drops net effective pay to `USD 26.46` per committed hour.
+
+### Should I include bonuses, 401(k) matching, and health insurance when comparing offers?
+
+Yes. Employer-paid health premiums, retirement matching, and target cash bonuses often add `15%` to `25%` above base salary. Adding a `USD 4,000` bonus, `4%` retirement match (`USD 2,600`), and `USD 6,500` employer health benefit lifts a `USD 65,000` package to `USD 78,100` total compensation, or `USD 41.54` per worked hour.
+
+### What is USD 100,000 a year per hour across 40h, 38.5h, and 35h schedules?
+
+A `USD 100,000` gross annual salary equals `USD 48.08` per hour on a `40`-hour workweek (`2,080` hours), `USD 49.95` per hour on a `38.5`-hour workweek (`2,002` hours), and `USD 54.95` per hour on a `35`-hour workweek (`1,820` hours), or `USD 8,333` gross monthly and `USD 3,846` gross biweekly.
+
+### How do I account for unpaid weeks off or unpaid leave?
+
+When you take unpaid weeks off, both your actual annual cash pay and your paid annual hours fall proportionally. Taking `2` unpaid weeks off on a `USD 65,000` annual salary reduces gross cash received to `USD 62,500` across `50` paid weeks while preserving the underlying `USD 31.25` nominal hourly rate.

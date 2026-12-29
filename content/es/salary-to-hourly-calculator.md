@@ -1,86 +1,118 @@
 ---
-title: "Calculadora de Salario Anual a Tarifa por Hora"
-metaTitle: "Calculadora de Salario Anual a Tarifa por Hora Exacta"
-description: "Descubre cuánto ganas exactamente por hora trabajada, por día y por semana a partir de tu sueldo bruto anual o salario mensual."
-metaDescription: "Calcula tu tarifa por hora real a partir de tu salario anual o mensual. Compara tu pago nominal en 2.080 horas frente a tus horas efectivas trabajadas."
-metaKeywords: "calculadora de salario anual a por hora, cuanto gano por hora, convertir sueldo mensual a tarifa por hora, valor hora trabajada, horas anuales convenio"
+metaTitle: "Salario Anual a Hora 2026: Tarifa Real y Extras"
+metaDescription: "Convierte tu salario anual en tarifa por hora real en 2026: incluye vacaciones pagadas, festivos, horas extra no pagadas, traslados, bonos y sueldo neto."
 faqs:
-  - question: "¿Debo dividir mi salario anual entre 2.080 horas o entre las horas de mi convenio colectivo?"
-    answer: "Depende del objetivo del cálculo. En Estados Unidos y en comparativas internacionales de recursos humanos se divide entre 2.080 horas remuneradas (40 h × 52 semanas). Sin embargo, en España y Latinoamérica, para conocer el valor legal de tu hora efectiva trabajada (base para reclamar horas complementarias o extra), debes dividir tu salario anual bruto entre la jornada máxima anual de tu convenio colectivo (habitualmente entre 1.752 y 1.826 horas)."
-  - question: "¿Cómo convierto mi sueldo mensual a tarifa por hora si cobro en 12 o en 14 pagas?"
-    answer: "Nunca dividas tu sueldo mensual directamente entre 160 horas, ya que los meses no tienen exactamente 4 semanas. Primero anualiza tu salario (multiplicando tu sueldo mensual por 12 o por 14 según tu contrato) y después divide ese total anual entre las horas anuales trabajadas (2.080 horas nominales o las horas efectivas de tu convenio)."
-  - question: "¿Qué ocurre con mi tarifa por hora si tengo un contrato de sueldo fijo y hago horas extra sin cobrar?"
-    answer: "En los puestos de dirección, confianza o empleados exentos (salaried exempt), el sueldo anual es fijo con independencia de si trabajas 40 o 50 horas a la semana. Si pasas de 40 a 50 horas semanales por el mismo sueldo anual, tu tarifa por hora real cae automáticamente un 20 %."
-  - question: "¿Cómo calculo mi tarifa por hora neta real descontando transporte y gastos laborales?"
-    answer: "Toma tu salario neto anual (después de IRPF/ISR y Seguridad Social), réstale los gastos anuales obligatorios para ir a trabajar (combustible, abono de transporte, comidas fuera de casa) y divide el resultado entre la suma de tus horas de trabajo más las horas anuales invertidas en desplazamientos."
-  - question: "¿Por qué es útil saber cuánto gano por hora si soy empleado con sueldo mensual fijo?"
-    answer: "Conocer el precio exacto de tu hora te permite evaluar si un aumento de sueldo compensa un incremento de responsabilidades y horario, fijar tu tarifa mínima si realizas proyectos freelance paralelos, y decidir con criterio financiero cuándo te compensa delegar tareas domésticas o contratar servicios."
+  - question: "¿Cómo convertir un salario anual en tarifa por hora en 2026?"
+    answer: "Divide tu salario bruto anual entre las horas anuales de contrato. En una jornada estándar de 40 horas (52 semanas x 40 horas = 2.080 horas), un sueldo de USD 65.000 equivale nominalmente a USD 31,25 por hora. En jornadas de 38,5 horas divide entre 2.002 y en jornadas de 35 horas entre 1.820."
+  - question: "¿Cómo aumentan mi tarifa horaria real las vacaciones y festivos pagados?"
+    answer: "Las vacaciones pagadas y días festivos remunerados te pagan el salario completo sin exigir horas trabajadas, reduciendo el denominador real. Con USD 65.000, 15 días de vacaciones y 10 festivos (25 días libres), trabajas 1.880 horas reales en 47 semanas, elevando tu valor real en +10,64 por ciento hasta USD 34,57 por hora."
+  - question: "¿Cuánto reduce mi tarifa horaria trabajar horas extra sin remuneración?"
+    answer: "Trabajar 50 horas semanales bajo un contrato fijo de 40 horas recorta tu tarifa real un 20 por ciento. Con USD 95.000 y 47 semanas laborables, trabajar 50 horas suma 2.350 horas anuales y baja tu valor de USD 50,53 a USD 40,43 por hora, donando 470 horas gratis valoradas en USD 21.466 a tarifa base o USD 32.200 al 1,5x."
+  - question: "¿Cuál es el umbral federal FLSA 2026 para exención de horas extra en EE. UU.?"
+    answer: "En 2026 el mínimo salarial federal FLSA para trabajadores asalariados exentos se mantiene en USD 684 por semana (USD 35.568 al año). Quienes ganen por debajo de este umbral, o de mínimos estatales más altos en California, Nueva York y Washington, suelen tener derecho a pago de horas extra al 1,5x."
+  - question: "¿Cómo afecta el tiempo de traslado diario a mi tarifa neta por hora?"
+    answer: "El desplazamiento diario no remunerado consume horas vinculadas exclusivamente al empleo. Un traslado de 60 minutos ida y vuelta durante 235 días laborables suma 235 horas anuales. En un puesto de USD 95.000 con 50 horas trabajadas y 28 por ciento de impuestos, la tarifa neta efectiva baja a USD 26,46 por hora comprometida."
+  - question: "¿Conviene sumar bonos, aportes de retiro y seguro médico al comparar ofertas?"
+    answer: "Sí. Los bonos anuales, el aporte patronal al plan de retiro y el seguro médico suelen añadir entre 15 por ciento y 25 por ciento al salario base. Sumar USD 4.000 de bono, 4 por ciento de aporte (USD 2.600) y USD 6.500 en salud eleva una oferta de USD 65.000 hasta USD 78.100 anuales, o USD 41,54 por hora trabajada."
+  - question: "¿Cuánto es un salario de 100.000 al año por hora en jornadas de 40h, 38,5h y 35h?"
+    answer: "Un salario bruto de 100.000 al año equivale a 48,08 por hora con 40 horas semanales (2.080 horas), 49,95 por hora con 38,5 horas (2.002 horas) y 54,95 por hora con 35 horas (1.820 horas), equivalente a 8.333 brutos al mes o 3.846 catorcenales."
+  - question: "¿Cómo se calculan las semanas sin sueldo o licencias no remuneradas?"
+    answer: "Tomar semanas sin goce de sueldo reduce proporcionalmente tanto el ingreso anual cobrado como las horas pagadas. Con 2 semanas sin sueldo sobre USD 65.000 anuales, el ingreso bruto real baja a USD 62.500 en 50 semanas pagadas, manteniendo la tarifa nominal base de USD 31,25 por hora."
 ---
 
-Cuando firmas un contrato laboral por un sueldo bruto anual de **35.000 €** o **`$65,000 USD`**, la cifra global puede ocultar la verdadera rentabilidad de tu tiempo. Dos profesionales con idéntico salario anual pueden cobrar tarifas por hora radicalmente distintas según su jornada semanal real, sus días de vacaciones efectivos, las horas extraordinarias no compensadas y el tiempo invertido cada día en desplazamientos hacia el centro de trabajo.
+# Calculadora de Salario Anual a Hora 2026: Tarifa Real, Vacaciones y Extras
 
-## Tres Formas de Medir el Valor de tu Hora: Nominal, Efectiva y Neta Real
+Dividir el sueldo anual entre `2.080` muestra únicamente la **tarifa nominal de nómina**, ocultando los factores que realmente determinan cuánto vale tu tiempo en 2026: el impulso de las **vacaciones y festivos pagados**, la **erosión por horas extra no remuneradas** y la dilución del **traslado diario e impuestos**. Un cargo asalariado de `USD 95.000` con `50` horas reales a la semana y `60` minutos diarios de transporte termina rindiendo `USD 26,46/h` netos efectivos—casi lo mismo que un puesto equilibrado de `USD 65.000` y `40` horas (`USD 24,26/h`).
 
-Para analizar tu remuneración con precisión financiera conviene distinguir tres métricas complementarias que revelan cuánto rinde realmente tu esfuerzo laboral:
+Combina esta herramienta con nuestra [Calculadora de Salario](/es/calculadoras/calculadora-de-salario) y el cálculo inverso en la [Calculadora de Salario por Hora a Anual](/es/calculadoras/calculadora-de-salario-por-hora-a-anual) para evaluar ofertas laborales con transparencia matemática.
 
-1. **Tarifa Horaria Nominal Estándar (Base 2.080 horas)**: Es el estándar de nóminas corporativas internacionales. Asume 40 horas semanales remuneradas durante las 52 semanas del año ($40 \times 52 = 2.080\text{ horas}$), incluyendo dentro del divisor tanto las vacaciones anuales como los días festivos pagados.
-2. **Tarifa por Hora Efectiva Trabajada (Base Convenio / Sin Vacaciones)**: Descuenta del divisor las semanas de vacaciones anuales y los festivos oficiales en los que no acudes al puesto de trabajo. Con 22 días laborables de vacaciones y 14 festivos (36 días laborables libres o $7,2$ semanas), trabajas efectivamente **44,8 semanas al año** ($1.792\text{ horas}$ en una jornada de 40 h/semana).
-3. **Tarifa Horaria de Vida Real (Con Horas Ocultas y Transporte)**: Añade al divisor las horas extra no remuneradas (reuniones fuera de horario, atención a llamadas y correos) y las horas de desplazamiento de ida y vuelta a la oficina (*commuting*), restando además del salario los gastos directos de transporte, aparcamiento y comidas laborales.
+## Fórmula de la Tarifa Horaria Neta Real
 
-## Fórmulas Matemáticas para Desglosar tu Salario Anual
+Más allá del cálculo simple `Salario Anual / (Horas Contrato x 52)`, la valoración económica real divide el salario base después de impuestos entre el **total de horas trabajadas más horas de desplazamiento** a lo largo de tus semanas efectivamente laboradas:
 
-Sea $S_{\text{anual}}$ tu remuneración bruta anual total (incluyendo pagas extraordinarias y bonos fijos garantizados), $H_s$ tu jornada semanal en horas y $S_{\text{trab}}$ las semanas evaluadas ($52$ para tarifa nominal o $52 - S_{\text{vacaciones}}$ para tarifa efectiva):
+$$\text{Tarifa Horaria Neta Real} = \frac{\text{Salario Anual Base} \times (1 - \tau)}{S_{\text{trabajadas}} \times H_{\text{reales}} + H_{\text{traslado}}}$$
 
-### 1. Fórmula de la Tarifa por Hora ($T_h$)
+Aquí `tau` representa tu tasa efectiva combinada de impuestos y seguridad social (puedes afinarla en la [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos) y la [Calculadora de Salario Neto](/es/calculadoras/calculadora-de-salario-neto)), `S_trabajadas` son las semanas efectivas tras descontar vacaciones y festivos pagados, `H_reales` es tu jornada semanal real y `H_traslado` son tus horas anuales de transporte.
 
-$$T_h = \frac{S_{\text{anual}}}{H_s \times S_{\text{trab}}}$$
+## Escenarios Reales 2026: Tarifa Nominal vs. Tarifa Efectiva
 
-Si partes de un sueldo mensual ($S_{\text{mes}}$) con $P$ pagas anuales ($P = 12$ con extras prorrateadas o $P = 14$ con dos pagas extra en verano y Navidad):
+| Perfil de Referencia (Motor 2026) | Bruto Anual | Nominal / h | Con Vacaciones / h | Real Trabajada / h | Con Traslado / h | Neto Efectivo / h | Paquete Total / h |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **EE. UU. Base (40h reales, 25d libres, 40m traslado, 24% imp.)** | USD 65.000 | USD 31,25 | USD 34,57 | USD 34,57 | USD 31,91 | **USD 24,26** | USD 41,54 |
+| **EE. UU. Extras (50h reales, 25d libres, 60m traslado, 28% imp.)** | USD 95.000 | USD 45,67 | USD 50,53 | USD 40,43 | USD 36,75 | **USD 26,46** | USD 48,91 |
+| **Francia 35h (41h reales, 46d CP+RTT+Fest., 50m traslado, 30% imp.)** | EUR 52.000 | EUR 28,57 | EUR 34,71 | EUR 29,63 | EUR 26,90 | **EUR 18,83** | EUR 32,71 |
+| **Alemania 38,5h (40h reales, 40d libres, 45m traslado, 38% imp.)** | EUR 62.000 | EUR 30,97 | EUR 36,60 | EUR 35,23 | EUR 32,21 | **EUR 19,97** | EUR 39,09 |
 
-$$T_h = \frac{S_{\text{mes}} \times P}{H_s \times S_{\text{trab}}}$$
+En el perfil de `USD 95.000`, aunque el contrato ofrece **+46,2 por ciento más salario bruto**, las `470` horas extra no pagadas al año (valoradas en `USD 21.466` a `1,0x` o `USD 32.200` al `1,5x`) más `235` horas de traslado reducen la ventaja neta efectiva a solo `USD 2,20/h`. Verifica cuánto valdrían esas horas extra remuneradas con la [Calculadora de Horas Extras](/es/calculadoras/calculadora-de-horas-extras) y la [Calculadora de Horas](/es/calculadoras/calculadora-de-horas).
 
-### 2. Salario Diario, Semanal y Quincenal
+## Curva de Erosión por Horas Semanales (`USD 65.000` vs. `USD 95.000`)
 
-- **Pago Semanal Bruto**: $I_{\text{semanal}} = \frac{S_{\text{anual}}}{52}$
-- **Pago Cada Dos Semanas (*Biweekly* - 26 pagos)**: $I_{\text{biweekly}} = \frac{S_{\text{anual}}}{26}$
-- **Pago Diario (jornada de 5 días/semana)**: $I_{\text{diario}} = \frac{S_{\text{anual}}}{260}$ *(o dividido entre los $\approx 224$ días laborables efectivos del año)*.
+Sobre `47` semanas laborables (`15` días de vacaciones + `10` festivos), cada `5` horas extra semanales no pagadas comprime drásticamente tu tarifa real:
 
-### 3. Ecuación de la Tarifa Real Ajustada por Desplazamiento ($T_{\text{real}}$)
+| Horas Reales / Sem. | Horas Trabajadas / Año | USD 65k Bruto / h | USD 65k Neto / h (24%) | USD 95k Bruto / h | USD 95k Neto / h (28%) | Variación vs. Nominal 40h |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **35,0 h** | 1.645 | USD 39,51 | USD 30,03 | USD 57,75 | USD 41,58 | **+26,4%** |
+| **38,5 h** | 1.810 | USD 35,92 | USD 27,30 | USD 52,50 | USD 37,80 | **+14,9%** |
+| **40,0 h** | 1.880 | USD 34,57 | USD 26,28 | USD 50,53 | USD 36,38 | **+10,6%** |
+| **45,0 h** | 2.115 | USD 30,73 | USD 23,36 | USD 44,92 | USD 32,34 | **-1,7%** |
+| **50,0 h** | 2.350 | USD 27,66 | USD 21,02 | USD 40,43 | USD 29,11 | **-11,5%** |
+| **55,0 h** | 2.585 | USD 25,15 | USD 19,11 | USD 36,75 | USD 26,46 | **-19,5%** |
+| **60,0 h** | 2.820 | USD 23,05 | USD 17,52 | USD 33,69 | USD 24,26 | **-26,2%** |
 
-$$T_{\text{real}} = \frac{S_{\text{anual}} - G_{\text{transporte}}}{\left(H_{\text{oficina\_reales}} + H_{\text{desplazamiento}}\right) \times S_{\text{efectivas}}}$$
+## Tabla Rápida de Conversión Salarial 2026
 
-## Caso Práctico Comparativo: El Engaño del Aumento Salarial con Más Horas
+Compara sueldos anuales frecuentes en jornadas de `40h`, `38,5h` y `35h`, además del cobro catorcenal (`26` pagos) que puedes detallar en la [Calculadora de Salario Quincenal](/es/calculadoras/calculadora-de-salario-quincenal):
 
-Comparemos dos ofertas laborales reales para **Marcos**, ingeniero de proyectos, verificando cada paso aritmético:
+| Salario Anual | 40h / sem (`2.080`) | 38,5h / sem (`2.002`) | 35h / sem (`1.820`) | Catorcenal (`26x`) | Mensual (`12x`) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **30.000** | 14,42 / h | 14,99 / h | 16,48 / h | 1.154 | 2.500 |
+| **40.000** | 19,23 / h | 19,98 / h | 21,98 / h | 1.538 | 3.333 |
+| **50.000** | 24,04 / h | 24,98 / h | 27,47 / h | 1.923 | 4.167 |
+| **60.000** | 28,85 / h | 29,97 / h | 32,97 / h | 2.308 | 5.000 |
+| **65.000** | 31,25 / h | 32,47 / h | 35,71 / h | 2.500 | 5.417 |
+| **75.000** | 36,06 / h | 37,46 / h | 41,21 / h | 2.885 | 6.250 |
+| **85.000** | 40,87 / h | 42,46 / h | 46,70 / h | 3.269 | 7.083 |
+| **100.000** | 48,08 / h | 49,95 / h | 54,95 / h | 3.846 | 8.333 |
+| **120.000** | 57,69 / h | 59,94 / h | 65,93 / h | 4.615 | 10.000 |
+| **150.000** | 72,12 / h | 74,93 / h | 82,42 / h | 5.769 | 12.500 |
+| **200.000** | 96,15 / h | 99,90 / h | 109,89 / h | 7.692 | 16.667 |
 
-- **Oferta A (Trabajo Híbrido Actual)**: Salario bruto anual de **42.000 €** (`$42,000 USD`), jornada estricta de **37,5 horas semanales**, sin horas extra y 46 semanas efectivas trabajadas al año (descontando 4 semanas de vacaciones y 2 de festivos oficiales).
-  1. **Tarifa nominal (52 semanas / 1.950 horas)**:
-     $$T_{h\text{ nominal A}} = \frac{42.000}{37,5 \times 52} = \frac{42.000}{1.950} = \mathbf{21,54\text{ € / hora}}$$
-  2. **Tarifa efectiva trabajada (46 semanas / 1.725 horas)**:
-     $$T_{h\text{ efectiva A}} = \frac{42.000}{37,5 \times 46} = \frac{42.000}{1.725} = \mathbf{24,35\text{ € / hora}}$$
+## Cómo Aplicar Tu Tarifa Horaria Real a Tus Finanzas
 
-- **Oferta B (Puesto 100 % Presencial con Responsabilidad Directa)**: Salario bruto anual de **50.000 €** (un aumento nominal aparente del **$+19\%$**). Sin embargo, el puesto exige **48 horas reales en oficina** por semana más **7 horas semanales de tráfico** ($55\text{ horas}$ semanales comprometidas) y gasta **2.400 € anuales** en combustible y aparcamiento durante 47 semanas efectivas.
-  1. **Tarifa efectiva en oficina (48 h × 47 semanas = 2.256 horas)**:
-     $$T_{h\text{ oficina B}} = \frac{50.000}{2.256} = \mathbf{22,16\text{ € / hora}}$$
-  2. **Tarifa real descontando transporte y tiempo de viaje (55 h × 47 semanas = 2.585 horas)**:
-     $$T_{\text{real B}} = \frac{50.000 - 2.400}{2.585} = \frac{47.600}{2.585} = \mathbf{18,41\text{ € / hora}}$$
+- **Retiro e Inversión Compuesta:** Maximiza los aportes patronales de jubilación y proyecta su crecimiento con la [Calculadora de Crecimiento 401(k)](/es/calculadoras/calculadora-de-crecimiento-401k), la [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion), la [Calculadora FIRE de Retiro Anticipado](/es/calculadoras/calculadora-fire-retiro-anticipado) y la [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto).
+- **Vivienda y Capacidad de Endeudamiento:** Antes de firmar una hipoteca o contrato de alquiler, valida límites saludables mediante la [Calculadora de Asequibilidad de Vivienda](/es/calculadoras/calculadora-asequibilidad-vivienda), la [Calculadora de Alquiler](/es/calculadoras/calculadora-de-alquiler), [Alquilar vs. Comprar](/es/calculadoras/calculadora-alquilar-vs-comprar), el [Ratio Deuda-Ingreso](/es/calculadoras/calculadora-ratio-deuda-ingreso) y la [Calculadora de Pago de Deudas](/es/calculadoras/calculadora-pago-deudas).
+- **Presupuesto y Poder Adquisitivo:** Convierte cada compra en horas de trabajo neto y protege tu ahorro con la [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto), la [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros), [Cuenta de Ahorros de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento), [Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto), [Descuentos](/es/calculadoras/calculadora-descuento) e [Inflación](/es/calculadoras/calculadora-de-inflacion).
 
-**Conclusión financiera**: Aunque la Oferta B paga 8.000 € más sobre el papel, reduce el valor real de cada hora dedicada al trabajo de **24,35 €/h a 18,41 €/h** (un recorte salarial encubierto del **$-24,4\%$** por hora).
+## Preguntas Frecuentes
 
-## Tabla de Conversión: De Salario Anual a Tarifa por Hora según Jornada
+### ¿Cómo convertir un salario anual en tarifa por hora en 2026?
 
-Variación de tu tarifa por hora según trabajes jornada reducida (35 h), estándar (40 h · 2.080 h), convenio español medio (1.780 h efectivas) o jornada extendida con horas extra no pagadas (50 h/semana):
+Divide tu salario bruto anual entre las horas anuales de contrato. En una jornada estándar de `40` horas (`52 semanas x 40 horas = 2.080 horas`), un sueldo de `USD 65.000` equivale nominalmente a `USD 31,25` por hora. En jornadas de `38,5` horas divide entre `2.002` y en jornadas de `35` horas entre `1.820`.
 
-|Salario Anual|Mensual (12 Pagas)|Mensual (14 Pagas)|Hora (35 h · 1.820 h)|Hora Estándar (40 h · 2.080 h)|Hora Convenio (1.780 h)|Hora con 50 h/sem (2.600 h)|
-|:---|:---|:---|:---|:---|:---|:---|
-|**20.000 €/$**|1.666,67 €/$|1.428,57 €|10,99 €/$|**9,62 €/$**|11,24 €/$|7,69 €/$|
-|**30.000 €/$**|2.500,00 €/$|2.142,86 €|16,48 €/$|**14,42 €/$**|16,85 €/$|11,54 €/$|
-|**40.000 €/$**|3.333,33 €/$|2.857,14 €|21,98 €/$|**19,23 €/$**|22,47 €/$|15,38 €/$|
-|**55.000 €/$**|4.583,33 €/$|3.928,57 €|30,22 €/$|**26,44 €/$**|30,90 €/$|21,15 €/$|
-|**75.000 €/$**|6.250,00 €/$|5.357,14 €|41,21 €/$|**36,06 €/$**|42,13 €/$|28,85 €/$|
-|**100.000 €/$**|8.333,33 €/$|7.142,86 €|54,95 €/$|**48,08 €/$**|56,18 €/$|38,46 €/$|
+### ¿Cómo aumentan mi tarifa horaria real las vacaciones y festivos pagados?
 
-## Recomendaciones para Negociar tu Salario Usando tu Valor por Hora
+Las vacaciones pagadas y días festivos remunerados te pagan el salario completo sin exigir horas trabajadas, reduciendo el denominador real. Con `USD 65.000`, `15` días de vacaciones y `10` festivos (`25` días libres), trabajas `1.880` horas reales en `47` semanas, elevando tu valor real en `+10,64%` hasta `USD 34,57` por hora.
 
-- **Reclama la base legal correcta para tus horas extra**: En España, la jurisprudencia del Tribunal Supremo establece que la hora extraordinaria nunca puede pagarse por debajo del valor de la hora ordinaria calculada dividiendo el salario anual total (incluidos complementos fijos) entre las horas efectivas anuales del convenio colectivo, nunca entre 2.080 horas.
-- **Negocia tiempo libre cuando exista un tope presupuestario**: Si tu empresa no puede subirte el sueldo anual un 12 %, negociar una reducción de jornada de 40 a 35 horas semanales (o dos días de teletrabajo que ahorren 5 horas de transporte semanal) eleva tu tarifa por hora real en un **14,3 %** sin coste adicional para la empresa.
+### ¿Cuánto reduce mi tarifa horaria trabajar horas extra sin remuneración?
+
+Trabajar `50` horas semanales bajo un contrato fijo de `40` horas recorta tu tarifa real un `20%`. Con `USD 95.000` y `47` semanas laborables, trabajar `50` horas suma `2.350` horas anuales y baja tu valor de `USD 50,53` a `USD 40,43` por hora, donando `470` horas gratis valoradas en `USD 21.466` a tarifa base o `USD 32.200` al `1,5x`.
+
+### ¿Cuál es el umbral federal FLSA 2026 para exención de horas extra en EE. UU.?
+
+En 2026 el mínimo salarial federal FLSA para trabajadores asalariados exentos se mantiene en `USD 684` por semana (`USD 35.568` al año). Quienes ganen por debajo de este umbral, o de mínimos estatales más altos en California, Nueva York y Washington, suelen tener derecho a pago de horas extra al `1,5x`.
+
+### ¿Cómo afecta el tiempo de traslado diario a mi tarifa neta por hora?
+
+El desplazamiento diario no remunerado consume horas vinculadas exclusivamente al empleo. Un traslado de `60` minutos ida y vuelta durante `235` días laborables suma `235` horas anuales. En un puesto de `USD 95.000` con `50` horas trabajadas y `28%` de impuestos, la tarifa neta efectiva baja a `USD 26,46` por hora comprometida.
+
+### ¿Conviene sumar bonos, aportes de retiro y seguro médico al comparar ofertas?
+
+Sí. Los bonos anuales, el aporte patronal al plan de retiro y el seguro médico suelen añadir entre `15%` y `25%` al salario base. Sumar `USD 4.000` de bono, `4%` de aporte (`USD 2.600`) y `USD 6.500` en salud eleva una oferta de `USD 65.000` hasta `USD 78.100` anuales, o `USD 41,54` por hora trabajada.
+
+### ¿Cuánto es un salario de 100.000 al año por hora en jornadas de 40h, 38,5h y 35h?
+
+Un salario bruto de `100.000` al año equivale a `48,08` por hora con `40` horas semanales (`2.080` horas), `49,95` por hora con `38,5` horas (`2.002` horas) y `54,95` por hora con `35` horas (`1.820` horas), equivalente a `8.333` brutos al mes o `3.846` catorcenales.
+
+### ¿Cómo se calculan las semanas sin sueldo o licencias no remuneradas?
+
+Tomar semanas sin goce de sueldo reduce proporcionalmente tanto el ingreso anual cobrado como las horas pagadas. Con `2` semanas sin sueldo sobre `USD 65.000` anuales, el ingreso bruto real baja a `USD 62.500` en `50` semanas pagadas, manteniendo la tarifa nominal base de `USD 31,25` por hora.

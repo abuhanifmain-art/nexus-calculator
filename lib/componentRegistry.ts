@@ -62,6 +62,7 @@ const registry: Record<string, ComponentType<CalcComponentProps>> = {
   'salary-calculator': dynamic(() => import('@/app/components/SalaryCalculatorView').then(m => ({ default: m.SalaryCalculatorView as ComponentType<CalcComponentProps> }))),
   'biweekly-salary-calculator': dynamic(() => import('@/app/components/BiweeklyPaycheckCalculatorView').then(m => ({ default: m.BiweeklyPaycheckCalculatorView as ComponentType<CalcComponentProps> }))),
   'hourly-to-salary-calculator': dynamic(() => import('@/app/components/HourlyToSalaryCalculatorView').then(m => ({ default: m.HourlyToSalaryCalculatorView as ComponentType<CalcComponentProps> }))),
+  'salary-to-hourly-calculator': dynamic(() => import('@/app/components/SalaryToHourlyCalculatorView').then(m => ({ default: m.SalaryToHourlyCalculatorView as ComponentType<CalcComponentProps> }))),
   'interest-rate-calculator': dynamic(() => import('@/app/components/InterestRateCalculatorView').then(m => ({ default: m.InterestRateCalculatorView as ComponentType<CalcComponentProps> }))),
   'sales-tax-calculator': dynamic(() => import('@/app/components/SalesTaxCalculatorView').then(m => ({ default: m.SalesTaxCalculatorView as ComponentType<CalcComponentProps> }))),
   'student-loan-calculator': dynamic(() => import('@/app/components/StudentLoanCalculatorView').then(m => ({ default: m.StudentLoanCalculatorView as ComponentType<CalcComponentProps> }))),
