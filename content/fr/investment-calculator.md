@@ -1,89 +1,104 @@
 ---
-title: "Calculatrice d'Investissement"
-metaTitle: "Calculatrice Investissement (2026) — Intérêts Composés"
-description: "Projetez la valeur future de votre patrimoine avec intérêts composés, inflation réelle, frais ETF (TER), fiscalité sur plus-values et rente mensuelle (règle des 4 %)."
-metaDescription: "Calculatrice d'investissement gratuite 2026 : intérêts composés, pouvoir d'achat réel, frais ETF (TER), fiscalité, règle des 4 % et export Excel CSV."
-metaKeywords: "calculatrice investissement, simulateur intérêts composés, valeur future placement, frais etf ter, rendement réel inflation, PEA assurance-vie, règle des 4 pour cent"
+metaTitle: "Calculatrice Investissement 2026 : ROI & 4%"
+metaDescription: "Simulez votre portefeuille 2026 : intérêts composés, pouvoir d’achat réel, frais ETF (TER), fiscalité des plus-values, règle des 4 % et export CSV."
 faqs:
-  - question: "Comment la fréquence des versements influence-t-elle la valeur finale d'un placement ?"
-    answer: "À effort d'épargne annuel identique, des versements mensuels produisent un capital final supérieur à un versement annuel unique effectué en fin d'exercice. Chaque mensualité commence à capitaliser immédiatement au lieu d'attendre la fin de l'année. Sur les marchés boursiers volatils, des apports mensuels réguliers permettent aussi de lisser automatiquement le prix moyen d'acquisition des titres."
-  - question: "Quel taux de rendement annuel est réaliste pour simuler un investissement à long terme ?"
-    answer: "Tout dépend de la répartition d'actifs retenue. Historiquement, un portefeuille diversifié en actions mondiales a généré environ 7 % à 9 % par an en nominal sur longue période (soit 5 % à 6,5 % nets d'inflation). Un portefeuille équilibré mêlant actions et obligations se situe plutôt autour de 4,5 % à 5,5 %, tandis que les supports sécurisés à capital garanti offrent généralement 2 % à 3,5 %. Retenir une hypothèse prudente évite les déceptions budgétaires."
-  - question: "Pourquoi faut-il toujours examiner la valeur ajustée de l'inflation ?"
-    answer: "L'inflation réduit silencieusement le pouvoir d'achat de la monnaie au fil des décennies. Avec une inflation moyenne de 2 % par an, 100 000 € dans 20 ans n'achètent plus que l'équivalent de 67 297 € d'aujourd'hui. La valeur ajustée de l'inflation traduit votre solde futur en pouvoir d'achat actuel, ce qui est indispensable pour planifier une retraite ou un achat immobilier."
-  - question: "Quel impact les frais de gestion et la fiscalité ont-ils sur 20 ans ?"
-    answer: "Les frais annuels de gestion amputent directement le taux de capitalisation composé : passer d'un rendement net de 7,00 % à 5,50 % à cause de 1,50 % de frais supplémentaires réduit le capital final de plus de 18 % sur 20 ans. De même, loger ses placements dans une enveloppe capitalisante fiscalement optimisée (PEA, assurance-vie ou PER en France, CELI ou REER au Canada, Pilier 3a en Suisse) évite un frottement fiscal annuel sur les plus-values et dividendes."
-  - question: "À quoi sert la règle des 72 pour vérifier rapidement une projection ?"
-    answer: "La règle des 72 est une formule mentale simple qui estime le nombre d'années nécessaires au doublement d'un capital sans apport supplémentaire : il suffit de diviser 72 par le taux de rendement annuel exprimé en pourcentage. À 6 % par an, un capital double en environ 12 ans ; à 8 %, il double en 9 ans."
-  - question: "Comment fonctionne la règle des 4 % pour calculer une rente mensuelle ?"
-    answer: "La règle des 4 % indique qu'un portefeuille diversifié permet de retirer environ 4 % de sa valeur par an (ajusté à l'inflation) sur 30 ans. Notre simulateur affiche directement la rente mensuelle réelle nette d'impôt correspondante."
-  - question: "Quel avantage procure une indexation annuelle (hausse) des versements ?"
-    answer: "Revaloriser automatiquement votre épargne mensuelle de 2 % à 3 % chaque année au rythme de vos revenus protège votre effort contre l'inflation et augmente nettement le capital final à 20 ou 30 ans."
-  - question: "Quelle différence entre versement en début ou en fin de période ?"
-    answer: "Effectuer votre virement programmé en début de mois plutôt qu'en fin de mois permet à chaque mensualité de capitaliser un mois de plus, améliorant mécaniquement le capital final sur le long terme."
+  - question: "Combien rapportent USD 10 000 plus USD 500 par mois sur 20 ans à 7 % ?"
+    answer: "En démarrant avec USD 10 000 et en versant USD 500 par mois à un rendement annuel de 7 % (capitalisation mensuelle, zéro frais), votre capital nominal atteint USD 300 850,72 après 20 ans. Vous versez USD 130 000 de capital et générez USD 170 850,72 de gains composés (multiplicateur 2,31x et +131,42 % de ROI). Avec une inflation annuelle de 3 %, ce solde équivaut à USD 166 573,75 de pouvoir d'achat actuel."
+  - question: "Comment l'inflation modifie-t-elle le pouvoir d'achat réel sur 15 à 30 ans ?"
+    answer: "L'inflation érode chaque année la valeur réelle de votre épargne en divisant le solde nominal par (1 + inflation)^années. Sur un capital nominal de USD 300 850,72 après 20 ans, 3 % d'inflation ramènent le pouvoir d'achat réel à USD 166 573,75, réduisant une rente règle des 4 % de USD 1 002,84/mois nominaux à USD 555,25/mois réels. Sur 30 ans à 2,5 % d'inflation, USD 305 837,68 nominaux valent USD 145 805,87 d'aujourd'hui."
+  - question: "Combien de patrimoine les frais annuels d'un ETF ou fonds (TER) détruisent-ils ?"
+    answer: "Les frais de gestion (TER) sont prélevés chaque année sur l'encours total et réduisent directement l'effet boule de neige. Sur un plan FIRE de 15 ans (USD 50 000 plus USD 2 000/mois revalorisés de 3 %/an à 8 %), même un TER de 0,05 % retire USD 4 700,56 ; sur un plan ETF européen UCITS sur 20 ans (EUR 5 000 plus EUR 300/mois +2 %/an à 7 %), un TER de 0,20 % coûte EUR 4 968,45, tandis qu'un fonds actif à 1,5 % ampute souvent un quart des gains."
+  - question: "Comment la règle des 4 % convertit-elle votre portefeuille en revenu passif ?"
+    answer: "Issue de la Trinity Study, la règle des 4 % multiplie votre capital final par 4 % puis divise par 12 pour estimer un retrait mensuel durable indexé sur l'inflation sur 30 ans. Le scénario de référence sur 20 ans dégage USD 1 002,84/mois nominaux (USD 555,25/mois réels), tandis que le profil FIRE sur 15 ans atteint USD 914 089,97 nets d'impôts et finance USD 2 103,83/mois en pouvoir d'achat réel."
+  - question: "Quel est l'impact d'une hausse annuelle de 2 % à 3 % des versements ?"
+    answer: "Revaloriser vos versements mensuels au rythme de vos augmentations de salaire neutralise l'inflation et accélère l'accumulation. Dans notre simulation FIRE sur 15 ans, augmenter USD 2 000/mois de 3 % chaque année porte le capital versé à USD 496 373,93 et propulse le solde brut à USD 987 804,57, bien au-delà d'un effort d'épargne figé."
+  - question: "Quelle est la différence entre un versement en début de mois et en fin de mois ?"
+    answer: "Investir dès le premier jour du mois (annuité à terme d'avance) offre à chaque dépôt une période complète supplémentaire de capitalisation par rapport à un versement en fin de mois (terme échu). Sur 15 à 30 ans à 7 %–8 %, programmer un virement automatique dès réception du salaire ajoute généralement 0,5 % à 0,7 % de patrimoine final sans effort financier supplémentaire."
+  - question: "Comment la fiscalité des plus-values réduit-elle le capital net disponible ?"
+    answer: "Dans un compte-titres ordinaire, seul le gain net (capital final moins versements cumulés) est imposé lors du rachat, jamais votre mise initiale. Dans le scénario FIRE sur 15 ans, USD 496 373,93 versés deviennent USD 987 804,57, soit USD 491 430,64 de plus-value ; à 15 %, l'impôt s'élève à USD 73 714,60 et laisse USD 914 089,97 nets (USD 631 147,64 réels). Sur le plan européen à 18,46 %, la taxe est de EUR 19 441,07 pour EUR 178 344,01 nets."
+  - question: "Pourquoi comparer les ETF actions aux obligations, livrets et comptes à terme ?"
+    answer: "L'allocation d'actifs arbitre entre rendement réel et volatilité. Les comptes à haut rendement et dépôts à terme protègent les projets à moins de 5 ans autour de 3,5 % à 5 % nominaux, tandis que les indices actions diversifiés visent 7 % à 10 % sur 15 ans et plus. Comparer ces trajectoires évite de laisser dormir une épargne longue sur des supports érodés par l'inflation."
 ---
 
-Construire un patrimoine financier solide — pour préparer la retraite, financer les études de ses enfants ou bâtir un complément de revenu — repose rarement sur une opération spéculative isolée. L'enrichissement durable obéit à une mécanique mathématique éprouvée qui conjugue trois leviers multiplicatifs : le **capital initial**, la **régularité des versements programmés** et la **durée de capitalisation composée**.
+# Calculatrice d'Investissement 2026 : Intérêts Composés, Pouvoir d'Achat Réel, Frais TER et Règle des 4 %
 
-Notre calculatrice d'investissement modélise la croissance conjointe de votre épargne de départ et de vos contributions mensuelles ou annuelles, puis exprime le solde futur en pouvoir d'achat réel après inflation, en euros (`€`), francs suisses (`CHF`) ou dollars canadiens (`CAD`).
+Bâtir un patrimoine durable impose de regarder bien au-delà d'une courbe de croissance nominale flatteuse. Une projection qui ignore l'inflation, les frais annuels des ETF ou fonds (`TER`), l'imposition des plus-values et la date exacte des versements peut surestimer votre futur niveau de vie de 40 % à 55 %. Notre **Calculatrice d'Investissement 2026** modélise l'intégralité du cycle de vie de votre portefeuille : capitalisation mensuelle ou annuelle, **pouvoir d'achat réel ajusté de l'inflation**, **coût cumulé exact des frais TER**, **fiscalité sur les plus-values**, **indexation annuelle des versements**, **versements en début ou fin de période**, **rente passive selon la règle des 4 %** et **export CSV en un clic**.
 
-## Équation de la valeur future avec versements périodiques
+Que vous compariez les grands indices boursiers avec notre [Calculatrice de Rendement S&P 500](/fr/calculatrices/calculatrice-de-rendement-sp500), simuliez une épargne retraite d'entreprise via la [Calculatrice de Croissance 401(k)](/fr/calculatrices/calculatrice-de-croissance-401k), évaluiez l'enveloppe exonérée dans la [Calculatrice Roth IRA](/fr/calculatrices/calculatrice-roth-ira) ou prépariez l'indépendance financière avec la [Calculatrice FIRE Retraite Anticipée](/fr/calculatrices/calculatrice-fire-retraite-anticipee), mesurer chaque point de base de rendement, de frais et d'impôt sécurise votre stratégie patrimoniale.
 
-Lorsque la capitalisation suit le même rythme que des apports versés en fin de période (mensuelle avec $m = 12$, ou annuelle avec $m = 1$), la valeur future nominale ($V_f$) additionne la capitalisation du capital de départ et celle des contributions régulières :
+## Formule de Capitalisation Nette, Frais TER et Valeur Réelle
 
-$$V_f = C_0 \left(1 + \frac{r}{m}\right)^{m \cdot n} + P \times \frac{\left(1 + \frac{r}{m}\right)^{m \cdot n} - 1}{\frac{r}{m}}$$
+Pour distinguer le solde affiché sur votre relevé de son pouvoir d'achat véritable, notre moteur déduit d'abord le `TER` annuel (`r_net = r_brut - TER`), applique le taux périodique (`i = r_net / m`), intègre les versements progressifs `C_k`, applique la taxe `tau` exclusivement sur la plus-value réalisée et actualise le montant net au taux d'inflation annuel `pi` sur `t` années :
 
-* **$C_0$ (Montant initial)** : capital investi dès l'ouverture (`€`, `CHF` ou `CAD`).
-* **$P$ (Contribution supplémentaire)** : somme versée chaque mois ou chaque année.
-* **$r$ (Taux de rendement annuel)** : performance nette de frais exprimée en décimal (0,07 pour 7,00 %).
-* **$m$ (Fréquence de versement)** : 12 en rythme mensuel, 1 en rythme annuel.
-* **$n$ (Horizon)** : nombre d'années de placement.
+$$VF_{\text{réelle, nette}} = \frac{P(1+i)^{mt} + \sum_{k=1}^{mt} C_k (1+i)^{mt - k + \delta} - \tau \cdot \max\bigl(0,\, VF_{\text{nom}} - \text{Versé}\bigr)}{(1 + \pi)^t}$$
 
-Les intérêts composés gagnés valent $I_{\text{total}} = V_f - (C_0 + P \times m \times n)$.
+Ici, `P` désigne le capital initial, `C_k` chaque versement périodique (constant ou indexé chaque année), `delta = 1` pour un versement en début de période (`0` en fin de période), `tau` le taux d'imposition des plus-values et `pi` l'inflation annuelle. Pour explorer chaque brique mathématique séparément, combinez cet outil avec notre [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes), notre [Calculateur de Valeur Future](/fr/calculatrices/calculateur-valeur-future), notre [Calculateur de Valeur Actuelle](/fr/calculatrices/calculateur-valeur-actuelle) et notre [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation).
 
-### Correction de l'inflation et équation de Fisher
+## Scénarios Vérifiés du Moteur 2026 sur Quatre Profils d'Investisseurs
 
-Un solde nominal élevé dans vingt ans masque l'érosion monétaire. Face à une inflation annuelle moyenne $\pi$, la valeur réelle en pouvoir d'achat d'aujourd'hui ($V_{\text{réel}}$) et le rendement réel ($r_{\text{réel}}$) s'écrivent :
+Chaque chiffre du tableau ci-dessous est calculé directement par notre moteur vérifié 2026 selon quatre stratégies concrètes : un plan indiciel classique sur 20 ans, une trajectoire FIRE intensive sur 15 ans, un plan ETF européen UCITS en euros et un démarrage progressif sur 30 ans :
 
-$$V_{\text{réel}} = \frac{V_f}{(1 + \pi)^n} \qquad \text{et} \qquad r_{\text{réel}} = \frac{1 + r}{1 + \pi} - 1$$
+| Scénario 2026 | Capital Initial + Plan Mensuel | Rend. / TER / Infl. / Impôt | Total Versé | Solde Nominal Final | Net Après Impôt | Pouvoir d'Achat Réel | Rente Réelle 4 % |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Classique S&P 500 (20 ans)** | USD 10 000 + USD 500/mois | 7,0 % / 0,00 % / 3,0 % / 0 % | USD 130 000,00 | **USD 300 850,72** | USD 300 850,72 | **USD 166 573,75** | USD 555,25/mois |
+| **Accélérateur FIRE (15 ans)** | USD 50 000 + USD 2 000/mois (+3 %/an, déb.) | 8,0 % / 0,05 % / 2,5 % / 15 % | USD 496 373,93 | **USD 987 804,57** | **USD 914 089,97** | **USD 631 147,64** | **USD 2 103,83/mois** |
+| **ETF UCITS Europe (20 ans)** | EUR 5 000 + EUR 300/mois (+2 %/an, déb.) | 7,0 % / 0,20 % / 2,0 % / 18,46 % | EUR 92 470,53 | **EUR 197 785,08** | **EUR 178 344,01** | **EUR 120 020,41** | EUR 400,07/mois |
+| **Jeune Épargnant (30 ans)** | USD 1 000 + USD 200/mois | 8,0 % / 0,05 % / 2,5 % / 0 % | USD 73 000,00 | **USD 305 837,68** | USD 305 837,68 | **USD 145 805,87** | USD 486,02/mois |
 
-## Exemple chiffré : plan d'épargne diversifié sur 20 ans
+Quatre enseignements majeurs se dégagent immédiatement de ces données vérifiées :
 
-Un épargnant place **10 000 €** au départ en fonds indiciels actions mondiales (PEA, assurance-vie ou CELI), puis verse **300 € par mois** pendant **20 ans** (240 mensualités), avec un rendement annuel net de **7,00 %** et une inflation de **2,00 %**.
+- **La durée surclasse la mise de départ :** L'épargnant sur 30 ans ne verse que **USD 73 000** (`USD 1 000` au départ puis `USD 200/mois`), mais termine avec **USD 305 837,68** (`4,19x` sa mise et `+318,96 %` de ROI), dépassant le solde nominal du plan sur 20 ans financé à hauteur de **USD 130 000** (`2,31x` et `+131,42 %`). Évaluez votre nombre de cycles de doublement grâce au [Calculateur de la Règle des 72](/fr/calculatrices/calculateur-regle-des-72).
+- **L'impact cumulé discret des frais TER :** Même des frais indiciels réduits prélèvent des milliers d'euros sur le long terme. À `0,05 %` de TER, le plan FIRE sur 15 ans cède **USD 4 700,56** ; à `0,20 %` de TER, le plan ETF européen sur 20 ans perd **EUR 4 968,45**. Un fonds actif facturant `1,25 %` à `1,80 %` absorbe souvent 20 % à 35 % de la performance nette, un écart mesurable dans notre [Calculateur de Fonds Communs](/fr/calculatrices/calculateur-fonds-communs).
+- **Seule la plus-value nette est fiscalisée :** Dans le profil FIRE américain, `USD 491 430,64` de gains génèrent **USD 73 714,60** d'impôt à `15 %`, laissant **USD 914 089,97** nets disponibles. Dans le scénario européen avec un taux effectif de `18,46 %`, la fiscalité atteint **EUR 19 441,07**, laissant **EUR 178 344,01** nets et **EUR 120 020,41** en pouvoir d'achat réel.
+- **Calibrez votre rente en monnaie constante :** Sur 20 ans, `USD 300 850,72` correspondent en apparence à `USD 1 002,84/mois` selon la règle des 4 %, mais `3 %` d'inflation annuelle ramènent ce revenu réel à **`USD 555,25/mois`**. Validez votre budget retraite global avec notre [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite).
 
-1. **Taux mensuel** : $i = \frac{0,07}{12} \approx 0,00583333$ (soit 0,5833 % par mois).
-2. **Facteur sur 240 mois** : $(1 + 0,00583333)^{240} \approx 4,038739$.
-3. **Croissance du capital initial** : $10\,000 \times 4,038739 = 40\,387,39\text{ €}$.
-4. **Croissance des versements mensuels** :
-   $$300 \times \frac{4,038739 - 1}{0,00583333} = 156\,278,00\text{ €}$$
-5. **Solde final nominal** : $40\,387,39 + 156\,278,00 = 196\,665,39\text{ €}$.
-6. **Apports contre intérêts** : l'épargnant a versé **82 000,00 €** de sa poche (10 000 € initiaux plus 72 000 € de mensualités). Les intérêts composés atteignent **114 665,39 €**, soit **58,30 %** du capital final.
-7. **Pouvoir d'achat réel après 2 % d'inflation** : avec $(1,02)^{20} \approx 1,485947$, la valeur ajustée s'élève à :
-   $$V_{\text{réel}} = \frac{196\,665,39}{1,485947} = 132\,350,17\text{ €}$$
+## Choisir les Bons Indicateurs et Classes d'Actifs
 
-Pour un effort annuel identique de **3 600 €**, un versement unique chaque fin d'année ne donnerait que **186 280,62 €**, soit **10 384,77 €** de moins qu'un plan mensuel.
+Un pilotage rigoureux associe toujours l'indicateur mathématique adapté à la nature de vos flux financiers :
 
-## Tableau comparatif : l'effet décisif du temps et du rendement
+- **Mesurer la performance réelle annualisée :** Utilisez le [Calculateur de ROI](/fr/calculatrices/calculateur-de-roi) pour un rendement global simple, le [Calculateur de CAGR](/fr/calculatrices/calculateur-de-cagr) et le [Calculateur de Rendement Moyen](/fr/calculatrices/calculateur-rendement-moyen) pour la croissance géométrique annuelle, la [Calculatrice TRI](/fr/calculatrices/calculatrice-tri) lorsque vos dépôts et retraits sont irréguliers, et la [Calculatrice de Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet) pour résoudre le taux requis vers un capital cible.
+- **Capitaliser grâce au réinvestissement des dividendes :** Historiquement, les dividendes réinvestis représentent 30 % à 40 % de la performance totale des actions sur 20 ans ; modélisez cet effet dans notre [Calculatrice de Réinvestissement des Dividendes](/fr/calculatrices/calculatrice-de-reinvestissement-des-dividendes).
+- **Équilibrer actions, obligations et liquidités sécurisées :** L'épargne mobilisable sous 3 à 5 ans doit rester protégée des baisses boursières. Comparez vos rendements sans risque dans notre [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne), la [Calculatrice de Compte d'Épargne à Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement), le [Calculateur de Compte de Dépôt](/fr/calculatrices/calculateur-de-compte-de-depot) et le [Calculateur d'Obligations](/fr/calculatrices/calculateur-d-obligations).
+- **Piloter la richesse globale du foyer :** Intégrez vos portefeuilles boursiers, votre immobilier et vos dettes dans le [Calculateur de Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net) pour suivre votre progression nette chaque trimestre.
 
-Sur la même base de **10 000 € initiaux** et **300 € par mois**, voici l'évolution du capital selon l'horizon et trois profils types (Prudent à 3,5 %, Équilibré à 5,5 %, Dynamique à 7,5 %) :
+## Cinq Bonnes Pratiques pour Optimiser Votre Rendement Net Réel
 
-| Horizon | Total Versé | Prudent (3,5 %) | Équilibré (5,5 %) | Dynamique (7,5 %) | Valeur Réelle à 7,5 % (Inflation 2 %) |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **10 ans** | 46 000 € | 57 213 € | 65 163 € | 74 500 € | 61 116 € |
-| **15 ans** | 64 000 € | 87 777 € | 106 400 € | 130 028 € | 96 613 € |
-| **20 ans** | 82 000 € | 124 178 € | 160 654 € | 210 727 € | 141 813 € |
-| **30 ans** | 118 000 € | 219 157 € | 325 957 € | 498 449 € | 275 179 € |
+1. **Programmez vos virements en début de mois :** Investir automatiquement dès le versement du salaire supprime l'hésitation psychologique et fait travailler chaque dépôt un mois entier plus tôt.
+2. **Indexez vos versements de 2 % à 3 % chaque année :** Revaloriser votre épargne mensuelle lors de chaque augmentation maintient votre taux d'effort réel face à l'inflation.
+3. **Réduisez les frais courants (TER) au minimum :** Passer d'un fonds actif à `1,40 %` vers un ETF indiciel large à `0,05 %–0,20 %` augmente mécaniquement votre gain net sans accroître le risque de marché.
+4. **Exploitez d'abord les enveloppes fiscalement avantageuses :** Remplissez prioritairement PEA, assurance-vie mature, PER ou comptes retraite défiscalisés afin de retarder ou réduire l'impôt sur les plus-values.
+5. **Testez un scénario prudent et exportez votre tableau CSV :** Simulez une hypothèse prudente (`5 %–6 %`) avec `2,5 %–3,0 %` d'inflation, téléchargez votre feuille de route annuelle en CSV et suivez vos écarts chaque année.
 
-### Point de bascule, coût de l'attente et règle des 72
+## Questions Fréquentes (FAQ)
 
-Durant les dix premières années, vos propres versements forment encore l'essentiel du portefeuille. Entre la vingtième et la trentième année à 7,5 %, le capital bondit de **210 727 €** à **498 449 €** pour seulement **36 000 €** d'apports supplémentaires : les gains composés représentent alors **76,3 %** du patrimoine total. Reporter le démarrage de son épargne de dix ans coûte ainsi bien plus cher que de commencer tôt avec des mensualités modestes, car les dernières années concentrent l'essentiel de la création de valeur. Pour estimer rapidement cette accélération, la **règle des 72** indique qu'un capital sans nouvel apport double environ tous les $72 / (100 \times r)$ ans, soit tous les 9,6 ans à 7,5 % contre plus de 20 ans à 3,5 %.
+### Combien rapportent USD 10 000 plus USD 500 par mois sur 20 ans à 7 % ?
 
-## Pièges d'interprétation et bonnes pratiques patrimoniales
+Avec un apport initial de `USD 10 000` et des versements mensuels de `USD 500` à `7 %` par an (capitalisation mensuelle, sans frais), le capital nominal atteint **`USD 300 850,72`** au bout de 20 ans. Vos versements cumulés représentent `USD 130 000` et les intérêts composés ajoutent `USD 170 850,72` (`2,31x` votre mise et `+131,42 %` de ROI). Après `3 %` d'inflation annuelle, le pouvoir d'achat équivalent est de **`USD 166 573,75`**.
 
-* **Déduire les frais annuels courants** : Saisissez toujours un rendement *net de frais*. Sur notre exemple à 20 ans, un surcoût de **1,50 %** de frais (ramenant le rendement de 7,00 % à 5,50 %) réduit le solde final de **196 665 €** à **160 654 €**, soit **36 011 €** évaporés.
-* **Privilégier des enveloppes fiscales capitalisantes** : Sur un compte-titres ordinaire, l'imposition immédiate des dividendes et arbitrages (prélèvement forfaitaire unique de 30 % en France ou précompte mobilier en Belgique) freine la capitalisation. Recourir au PEA, au PER, à l'assurance-vie, au CELI ou REER au Canada, ou au Pilier 3a en Suisse maximise la croissance brute jusqu'au retrait.
-* **Maintenir la discipline et gérer la séquence des rendements** : Les marchés financiers alternent années haussières et replis temporaires, rendant vaine toute tentative d'anticiper les points bas. Automatiser un virement mensuel supprime le biais émotionnel, tandis que la sécurisation progressive du portefeuille trois à cinq ans avant votre objectif protège le capital acquis contre une baisse boursière tardive.
+### Comment l'inflation modifie-t-elle le pouvoir d'achat réel sur 15 à 30 ans ?
 
-## Calculatrices d'Investissement et de Patrimoine Complémentaires
+L'inflation réduit chaque année la valeur réelle d'un capital futur en le divisant par `(1 + inflation)^années`. Sur 20 ans à `3 %` d'inflation, un portefeuille nominal de `USD 300 850,72` ne vaut plus que `USD 166 573,75` en monnaie actuelle, faisant passer la rente règle des 4 % de `USD 1 002,84/mois` nominaux à `USD 555,25/mois` réels. Sur 30 ans à `2,5 %` d'inflation, `USD 305 837,68` nominaux équivalent à `USD 145 805,87` réels.
 
-Affinez votre stratégie patrimoniale avec notre [Calculatrice TRI (IRR)](/fr/calculatrices/calculatrice-tri), [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes), [Calculatrice de Réinvestissement des Dividendes](/fr/calculatrices/calculatrice-de-reinvestissement-des-dividendes), [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite), [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation), [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne) et [Calculateur de Budget Mensuel](/fr/calculatrices/calculateur-budget).
+### Combien de patrimoine les frais annuels d'un ETF ou fonds (TER) détruisent-ils ?
+
+Parce qu'ils s'appliquent chaque année à l'ensemble du portefeuille, les frais rongent l'effet composé. Dans le plan FIRE sur 15 ans (`USD 50 000` plus `USD 2 000/mois` revalorisés de `3 %/an` à `8 %`), un TER de `0,05 %` prélève `USD 4 700,56`. Dans le plan ETF européen sur 20 ans à `0,20 %` de TER, la ponction atteint `EUR 4 968,45`, alors qu'un fonds actif au-delà de `1 %` coûte fréquemment plusieurs dizaines de milliers d'euros.
+
+### Comment la règle des 4 % convertit-elle votre portefeuille en revenu passif ?
+
+Inspirée de la Trinity Study, la règle des 4 % fixe un retrait initial annuel égal à `4 %` du patrimoine (`solde * 0,04 / 12` par mois), puis ajusté de l'inflation sur 30 ans. Le plan classique de 20 ans fournit `USD 1 002,84/mois` nominaux (`USD 555,25/mois` réels), tandis que le portefeuille FIRE sur 15 ans (`USD 914 089,97` nets nominaux / `USD 631 147,64` réels) permet de retirer **`USD 2 103,83/mois`** en pouvoir d'achat actuel.
+
+### Quel est l'impact d'une hausse annuelle de 2 % à 3 % des versements ?
+
+Augmenter vos dépôts mensuels de `2 %` à `3 %` par an suit l'évolution salariale et empêche l'inflation d'affaiblir votre effort d'épargne. Sur notre scénario FIRE de 15 ans, revaloriser `USD 2 000/mois` de `3 %` par an porte le total versé à `USD 496 373,93` et le capital avant impôt à **`USD 987 804,57`**, accélérant nettement l'atteinte de l'indépendance financière.
+
+### Quelle est la différence entre un versement en début de mois et en fin de mois ?
+
+Un versement en début de période (terme d'avance) est investi un mois entier plus tôt qu'un dépôt en fin de mois (terme échu), gagnant ainsi une période de capitalisation supplémentaire sur chaque échéance. Sur 15 à 30 ans à `7 %–8 %`, ce simple réglage de calendrier augmente généralement le capital final de `0,5 %` à `0,7 %` sans débourser un centime de plus.
+
+### Comment la fiscalité des plus-values réduit-elle le capital net disponible ?
+
+En compte-titres ordinaire, seule la plus-value nette (`Capital Final - Versements Cumulés`) est taxée lors de la vente, jamais votre capital initial. Dans le profil FIRE de 15 ans, `USD 496 373,93` versés atteignent `USD 987 804,57`, générant `USD 491 430,64` de gain imposable ; au taux de `15 %`, l'impôt s'établit à `USD 73 714,60`, laissant **`USD 914 089,97`** nets (`USD 631 147,64` réels).
+
+### Pourquoi comparer les ETF actions aux obligations, livrets et comptes à terme ?
+
+Chaque classe d'actifs répond à un horizon différent. Les livrets rémunérés et comptes à terme sécurisent les dépenses prévues sous 3 à 5 ans autour de `3,5 %–5 %` nominaux, alors que les ETF actions mondiaux visent `7 %–10 %` sur 15 ans et plus. Comparer ces simulations permet de protéger votre épargne de précaution tout en évitant que l'inflation n'érode votre patrimoine de long terme.

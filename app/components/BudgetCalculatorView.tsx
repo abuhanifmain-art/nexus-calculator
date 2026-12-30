@@ -363,12 +363,14 @@ export const BudgetCalculatorView: React.FC<Props> = () => {
   const donutRadius = 68;
   const donutCircumference = 2 * Math.PI * donutRadius;
   const totalDonutVal = result.donutSlices.reduce((acc, s) => acc + s.monthly, 0);
-  let cumulativeFraction = 0;
-  const donutSegments = result.donutSlices.map((slice) => {
+  const donutSegments = result.donutSlices.map((slice, idx) => {
+    const prevSum = result.donutSlices
+      .slice(0, idx)
+      .reduce((acc, s) => acc + s.monthly, 0);
     const frac = totalDonutVal > 0 ? slice.monthly / totalDonutVal : 0;
+    const prevFrac = totalDonutVal > 0 ? prevSum / totalDonutVal : 0;
     const dashLen = frac * donutCircumference;
-    const dashOffset = -cumulativeFraction * donutCircumference;
-    cumulativeFraction += frac;
+    const dashOffset = -prevFrac * donutCircumference;
     return { ...slice, frac, dashLen, dashOffset };
   });
 
@@ -488,7 +490,7 @@ export const BudgetCalculatorView: React.FC<Props> = () => {
                   onClick={() => setViewMode('monthly')}
                   className={`px-2.5 py-1 text-xs font-semibold rounded-md transition-colors ${
                     viewMode === 'monthly'
-                      ? 'bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900'
+                      ? 'bg-indigo-600 dark:bg-indigo-500 text-white'
                       : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
                   }`}
                 >
@@ -499,7 +501,7 @@ export const BudgetCalculatorView: React.FC<Props> = () => {
                   onClick={() => setViewMode('annual')}
                   className={`px-2.5 py-1 text-xs font-semibold rounded-md transition-colors ${
                     viewMode === 'annual'
-                      ? 'bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900'
+                      ? 'bg-indigo-600 dark:bg-indigo-500 text-white'
                       : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
                   }`}
                 >
@@ -941,7 +943,7 @@ export const BudgetCalculatorView: React.FC<Props> = () => {
                           style={{ width: `${Math.min(100, Math.max(0, data.actualPct))}%` }}
                         />
                         <div
-                          className="absolute top-0 bottom-0 w-0.5 bg-slate-900/70 dark:bg-white/80"
+                          className="absolute top-0 bottom-0 w-0.5 bg-indigo-600/80 dark:bg-white/80"
                           style={{ left: `${Math.min(100, data.targetPct)}%` }}
                           title={`${t('targetLabel')}: ${data.targetPct}%`}
                         />
@@ -952,7 +954,7 @@ export const BudgetCalculatorView: React.FC<Props> = () => {
               </div>
             </div>
 
-            {/* Native SVG Donut Chart + Interactive Legend (Zero Chart.js!) */}
+            {/* Native SVG Donut Chart + Interactive Legend */}
             <div className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4">
               <h3 className="text-sm font-bold text-slate-900 dark:text-white flex items-center gap-2 mb-3">
                 <PieChart className="w-4 h-4 text-purple-600 dark:text-purple-400" />

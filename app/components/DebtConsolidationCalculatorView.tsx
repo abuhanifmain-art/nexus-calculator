@@ -889,13 +889,6 @@ export function DebtConsolidationCalculatorView({
                 aria-label={t('chartTitle')}
                 onMouseLeave={() => setHoveredMonthIdx(null)}
               >
-                <defs>
-                  <linearGradient id="dcConsGrad" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stopColor="#2563eb" stopOpacity="0.35" />
-                    <stop offset="100%" stopColor="#2563eb" stopOpacity="0.03" />
-                  </linearGradient>
-                </defs>
-
                 {[0, 0.25, 0.5, 0.75, 1].map((frac) => {
                   const yVal = maxY * frac;
                   const y = yPos(yVal);
@@ -921,18 +914,25 @@ export function DebtConsolidationCalculatorView({
                   );
                 })}
 
-                {consolidatedAreaPath && <path d={consolidatedAreaPath} fill="url(#dcConsGrad)" />}
+                {consolidatedAreaPath && (
+                  <path d={consolidatedAreaPath} className="fill-blue-600/15 dark:fill-blue-400/20" />
+                )}
                 {currentLinePath && (
                   <path
                     d={currentLinePath}
                     fill="none"
-                    stroke="#f43f5e"
+                    className="stroke-rose-500 dark:stroke-rose-400"
                     strokeWidth="2.2"
                     strokeDasharray="6 4"
                   />
                 )}
                 {consolidatedLinePath && (
-                  <path d={consolidatedLinePath} fill="none" stroke="#2563eb" strokeWidth="2.6" />
+                  <path
+                    d={consolidatedLinePath}
+                    fill="none"
+                    className="stroke-blue-600 dark:stroke-blue-400"
+                    strokeWidth="2.6"
+                  />
                 )}
 
                 {[0, 0.25, 0.5, 0.75, 1].map((frac) => {
@@ -993,6 +993,35 @@ export function DebtConsolidationCalculatorView({
                     />
                   );
                 })}
+              </svg>
+            </div>
+
+            {/* Adaptive SVG #2: Total Repayment Cost Comparison Bar */}
+            <div className="pt-2 border-t border-slate-200/70 dark:border-slate-700/60">
+              <svg viewBox="0 0 540 62" className="w-full h-16" role="img" aria-label={t('chartTitle')}>
+                {(() => {
+                  const maxCost = Math.max(1, result.currentTotalCost, result.newTotalRepayment);
+                  const wCur = (Math.max(0, result.currentTotalCost) / maxCost) * 320;
+                  const wNew = (Math.max(0, result.newTotalRepayment) / maxCost) * 320;
+                  return (
+                    <g>
+                      <text x={2} y={18} className="fill-rose-700 dark:fill-rose-400 text-[10px] font-bold">
+                        {t('chartLegendCurrent')}
+                      </text>
+                      <rect x={125} y={6} width={Math.max(4, wCur)} height={16} rx={4} className="fill-rose-500 dark:fill-rose-400" />
+                      <text x={452} y={18} className="fill-slate-800 dark:fill-slate-200 text-[10px] font-bold">
+                        {fmtCompact(result.currentTotalCost)}
+                      </text>
+                      <text x={2} y={46} className="fill-blue-700 dark:fill-blue-400 text-[10px] font-bold">
+                        {t('chartLegendConsolidated')}
+                      </text>
+                      <rect x={125} y={34} width={Math.max(4, wNew)} height={16} rx={4} className="fill-blue-600 dark:fill-blue-500" />
+                      <text x={452} y={46} className="fill-slate-800 dark:fill-slate-200 text-[10px] font-bold">
+                        {fmtCompact(result.newTotalRepayment)}
+                      </text>
+                    </g>
+                  );
+                })()}
               </svg>
             </div>
           </div>

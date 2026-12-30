@@ -932,6 +932,47 @@ export function CurrencyCalculatorView({ calcDef: _calcDef }: CurrencyCalculator
                 {t('barSpread')}: {formatMoney(conversion.hiddenSpreadCostSource, fromCurrency, locale)} ({spreadPctOfTotal.toFixed(2)}%)
               </span>
             </div>
+
+            {/* Adaptive SVG #2: Channel Net Payout Comparison Bars */}
+            {channelRows.length > 0 && (
+              <div className="pt-2 border-t border-slate-200/70 dark:border-slate-700/60">
+                <svg
+                  viewBox="0 0 540 132"
+                  className="w-full h-32"
+                  role="img"
+                  aria-label={t('feeSectionTitle')}
+                >
+                  {(() => {
+                    const maxPayout = Math.max(1, ...channelRows.map((c) => c.netTargetReceived));
+                    return channelRows.slice(0, 5).map((row, idx) => {
+                      const y = 6 + idx * 25;
+                      const w = (Math.max(0, row.netTargetReceived) / maxPayout) * 280;
+                      const fillCls =
+                        idx === 0
+                          ? 'fill-emerald-600 dark:fill-emerald-500'
+                          : idx === 1
+                          ? 'fill-blue-600 dark:fill-blue-500'
+                          : idx === 2
+                          ? 'fill-indigo-600 dark:fill-indigo-500'
+                          : idx === 3
+                          ? 'fill-amber-500 dark:fill-amber-400'
+                          : 'fill-rose-500 dark:fill-rose-400';
+                      return (
+                        <g key={row.id}>
+                          <text x={2} y={y + 13} className="fill-slate-700 dark:fill-slate-300 text-[10px] font-semibold">
+                            {(channelLabelMap[row.id] || row.id).slice(0, 18)}
+                          </text>
+                          <rect x={145} y={y + 2} width={Math.max(4, w)} height={15} rx={3} className={fillCls} />
+                          <text x={432} y={y + 13} className="fill-slate-700 dark:fill-slate-200 text-[10px] font-bold">
+                            {formatMoney(row.netTargetReceived, toCurrency, locale, true)}
+                          </text>
+                        </g>
+                      );
+                    });
+                  })()}
+                </svg>
+              </div>
+            )}
           </div>
         </div>
       </div>

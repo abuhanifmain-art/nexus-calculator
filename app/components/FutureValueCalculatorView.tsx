@@ -817,17 +817,6 @@ export function FutureValueCalculatorView({ calcDef: _calcDef }: FutureValueCalc
                 aria-label={t('chartTitle')}
                 onMouseLeave={() => setHoveredYearIdx(null)}
               >
-                <defs>
-                  <linearGradient id="fvNomGrad" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stopColor="#6366f1" stopOpacity="0.45" />
-                    <stop offset="100%" stopColor="#6366f1" stopOpacity="0.04" />
-                  </linearGradient>
-                  <linearGradient id="fvInvGrad" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stopColor="#94a3b8" stopOpacity="0.4" />
-                    <stop offset="100%" stopColor="#94a3b8" stopOpacity="0.06" />
-                  </linearGradient>
-                </defs>
-
                 {/* Horizontal Gridlines */}
                 {[0, 0.25, 0.5, 0.75, 1].map((frac) => {
                   const yVal = maxY * frac;
@@ -855,21 +844,21 @@ export function FutureValueCalculatorView({ calcDef: _calcDef }: FutureValueCalc
                 })}
 
                 {/* Stacked Areas */}
-                {nominalArea && <path d={nominalArea} fill="url(#fvNomGrad)" />}
-                {investedArea && <path d={investedArea} fill="url(#fvInvGrad)" />}
+                {nominalArea && <path d={nominalArea} className="fill-indigo-500/15 dark:fill-indigo-400/20" />}
+                {investedArea && <path d={investedArea} className="fill-slate-400/20 dark:fill-slate-500/20" />}
 
                 {/* Curves */}
                 {investedPath && (
-                  <path d={investedPath} fill="none" stroke="#94a3b8" strokeWidth="2" />
+                  <path d={investedPath} fill="none" className="stroke-slate-400 dark:stroke-slate-500" strokeWidth="2" />
                 )}
                 {nominalPath && (
-                  <path d={nominalPath} fill="none" stroke="#6366f1" strokeWidth="2.5" />
+                  <path d={nominalPath} fill="none" className="stroke-indigo-600 dark:stroke-indigo-400" strokeWidth="2.5" />
                 )}
                 {realPath && (
                   <path
                     d={realPath}
                     fill="none"
-                    stroke="#10b981"
+                    className="stroke-emerald-500 dark:stroke-emerald-400"
                     strokeWidth="2.2"
                     strokeDasharray="6 4"
                   />
@@ -930,6 +919,32 @@ export function FutureValueCalculatorView({ calcDef: _calcDef }: FutureValueCalc
                 })}
               </svg>
             </div>
+
+            {/* Adaptive SVG #2: Compounding Frequency FV Lift Bar */}
+            {compoundingRows.length > 0 && (
+              <div className="pt-2 border-t border-slate-200/70 dark:border-slate-700/60">
+                <svg viewBox="0 0 540 96" className="w-full h-24" role="img" aria-label={t('chartTitle')}>
+                  {(() => {
+                    const maxFv = Math.max(1, ...compoundingRows.map((r) => r.fvEnd));
+                    return compoundingRows.slice(0, 4).map((r, i) => {
+                      const y = 6 + i * 22;
+                      const w = (Math.max(0, r.fvEnd) / maxFv) * 300;
+                      return (
+                        <g key={r.frequency}>
+                          <text x={2} y={y + 12} className="fill-slate-600 dark:fill-slate-300 text-[10px] font-semibold uppercase">
+                            {r.frequency.slice(0, 10)}
+                          </text>
+                          <rect x={95} y={y + 1} width={Math.max(4, w)} height={14} rx={3} className="fill-indigo-600 dark:fill-indigo-500" />
+                          <text x={402} y={y + 12} className="fill-slate-800 dark:fill-slate-200 text-[10px] font-bold">
+                            {fmtCompact(r.fvEnd)} ({r.effectiveAnnualRatePct.toFixed(2)}%)
+                          </text>
+                        </g>
+                      );
+                    });
+                  })()}
+                </svg>
+              </div>
+            )}
           </div>
         </div>
       </div>
@@ -1201,7 +1216,7 @@ export function FutureValueCalculatorView({ calcDef: _calcDef }: FutureValueCalc
                       setPvStr(goalResult.requiredPvOnly.toFixed(2));
                       setPmtStr('0');
                     }}
-                    className="w-full py-1.5 rounded-lg text-xs font-bold bg-slate-800 dark:bg-slate-700 text-white hover:bg-slate-900 transition-colors"
+                    className="w-full py-1.5 rounded-lg text-xs font-bold bg-indigo-600 hover:bg-indigo-700 dark:bg-indigo-500 dark:hover:bg-indigo-600 text-white transition-colors"
                   >
                     {t('goalApplyPv')}
                   </button>

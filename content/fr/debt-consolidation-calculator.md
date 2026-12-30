@@ -1,99 +1,103 @@
 ---
-title: "Calculateur de Consolidation de Dettes"
-metaTitle: "Calculateur de Consolidation de Dettes (2026)"
-description: "Comparez le coût total, le TAEG et les mensualités de vos emprunts actuels avec un rachat de crédit unique (frais financés ou comptant, matrice des durées et audit par prêt)."
-metaDescription: "Simulez votre regroupement de dettes et rachat de crédit : comparez TAEG réel avec frais de dossier, nouvelle mensualité, piège de durée et économie nette."
-metaKeywords: "calculateur de consolidation de dettes, rachat de crédit, regroupement de prêts, taux moyen pondéré, TAEG frais dossier, économie d'intérêts, amortissement prêt personnel"
+metaTitle: "Consolidation de Dettes 2026 : TAEG & Gains"
+metaDescription: "Simulez un rachat de crédits 2026 : comparez vos cartes et prêts face à une mensualité unique, vérifiez le TAEG avec frais de dossier et les gains nets."
 faqs:
-  - question: "Une baisse de mensualité signifie-t-elle toujours que la consolidation de dettes est rentable ?"
-    answer: "Non. Réduire la mensualité en allongeant fortement la durée de remboursement (72 ou 84 mois) peut augmenter le coût total des intérêts, même lorsque le nouveau taux nominal est nettement inférieur au taux moyen pondéré de vos dettes actuelles. Utilisez notre Matrice Durées / Pièges pour visualiser le point de bascule."
-  - question: "Comment les frais de dossier et les indemnités de remboursement anticipé modifient-ils le calcul ?"
-    answer: "Lorsque les frais de dossier ou de courtage sont financés à même le nouveau prêt, ils majorent le capital emprunté et génèrent eux-mêmes des intérêts pendant toute la durée du contrat. En France, pour un crédit à la consommation dont le capital remboursé par anticipation dépasse 10 000 € sur douze mois, l'indemnité de remboursement anticipé (IRA) est plafonnée à 1 % du montant remboursé (0,5 % s'il reste moins d'un an). Saisissez-les dans le champ Frais Fixes / IRA."
-  - question: "Quelle est la différence entre le taux nominal et le TAEG lors d'un rachat de crédit ?"
-    answer: "Le taux nominal sert uniquement à calculer les intérêts sur le capital restant dû. Le Taux Annuel Effectif Global (TAEG), obligatoire en France et en Belgique, agrège le taux nominal et les frais initiaux. Notre moteur calcule automatiquement votre TAEG réel afin de comparer deux offres objectivement."
-  - question: "Faut-il inclure un prêt existant dont le taux est inférieur à celui du rachat ?"
-    answer: "Non. Inclure un crédit auto ou un prêt personnel à taux inférieur dans un regroupement plus cher dégrade votre bilan net. Notre onglet Audit par Crédit repère automatiquement ces emprunts et permet de les exclure en un clic."
-  - question: "Que se passe-t-il si la mensualité d'une dette actuelle est inférieure aux intérêts mensuels ?"
-    answer: "Si la mensualité versée sur une carte de crédit ou un crédit renouvelable ne couvre pas les intérêts générés chaque mois (M ≤ B × r), le capital ne s'amortit jamais et la dette croît indéfiniment (amortissement négatif). Notre calculateur signale immédiatement cette spirale et montre comment un prêt amortissable fixe y met fin."
-  - question: "Que gagne-t-on en conservant la même mensualité globale après le regroupement ?"
-    answer: "Si votre trésorerie le permet, réaffecter la baisse de mensualité au remboursement accéléré du nouveau prêt (à taux plus faible) réduit fortement la durée et multiplie les économies d'intérêts. Le bandeau d'accélération affiche ce gain automatiquement."
-  - question: "Un prêt de consolidation de dettes affecte-t-il le dossier ou la cote de crédit ?"
-    answer: "Au Canada, la demande initiale entraîne une brève enquête de crédit, mais solder des cartes de crédit saturées abaisse le ratio d'utilisation du crédit renouvelable et améliore généralement la cote à moyen terme. En France (FICP), en Belgique et en Suisse (ZEK), un regroupement consenti hors incident n'entraîne aucun fichage négatif et peut ramener le taux d'endettement sous 35 %."
-  - question: "Quand privilégier la méthode avalanche plutôt qu'un rachat de crédit ?"
-    answer: "Si aucune banque ne propose un TAEG inférieur à votre taux moyen pondéré actuel, ou si les frais de dossier annulent l'économie, conservez vos prêts séparés et affectez chaque euro excédentaire au crédit le plus cher (méthode avalanche)."
+  - question: "Combien économise un rachat de crédits de EUR 24 000 à 12,63 % vers un prêt à 6,90 % ?"
+    answer: "Dans notre simulation française de référence, regrouper EUR 24 000 à 12,63 % moyen (mensualité EUR 750/mois, 45 mois, EUR 5 784,39 d'intérêts) dans un prêt unique sur 48 mois à 6,90 % avec EUR 360 de frais de dossier financés réduit la mensualité à EUR 582,20 (+EUR 167,80/mois de trésorerie), porte le TAEG réel à 7,95 % (7,67 % APR), amortit les frais en 3,20 mois et génère EUR 1 838,74 d'économie nette."
+  - question: "Qu'est-ce que le TAEG réel (et True APR / TAE) lorsque des frais de dossier s'appliquent ?"
+    answer: "Le taux nominal annoncé ne reflète pas l'impact des frais de dossier ou d'ouverture. Sur EUR 24 000 à 6,90 % sur 48 mois avec EUR 360 financés, le taux effectif monte à 7,67 % (TAEG européen de 7,95 %). Sur le cas espagnol de EUR 20 000 à 10,80 % avec 1,5 % (EUR 300) de frais, la TAE grimpe à 12,24 % (11,61 % APR). Comparez toujours le TAEG réel."
+  - question: "Qu'est-ce que le « piège d'allongement de durée » lors d'un rachat de crédits ?"
+    answer: "Le piège d'allongement survient lorsqu'un organisme diminue fortement votre mensualité uniquement en étirant le remboursement de 36–48 mois à 72–96 mois. Même à taux réduit, payer des intérêts pendant trois ou quatre années supplémentaires peut augmenter votre coût total de crédit et transformer l'opération en perte nette."
+  - question: "Vaut-il mieux financer les frais de dossier dans le prêt ou les régler au comptant ?"
+    answer: "Régler les frais de dossier au comptant évite qu'ils ne produisent des intérêts composés pendant toute la durée du crédit. Les intégrer au capital emprunté (EUR 360 en France ou EUR 130 en Allemagne) préserve votre trésorerie immédiate et reste amorti en 1,24 à 3,20 mois lorsque la baisse de taux est substantielle."
+  - question: "Comment calculer le point mort (en mois) des frais de dossier d'un regroupement ?"
+    answer: "Divisez le montant total des frais de dossier par l'économie mensuelle moyenne sur les intérêts (et non sur la mensualité). Dans le scénario français (EUR 360 de frais, 12,63 % vers 6,90 %), le seuil de rentabilité intervient au bout de 3,20 mois ; dans le scénario allemand (EUR 130 de frais), dès 1,24 mois, et en Espagne dès 1,52 mois."
+  - question: "Quel gain offre la consolidation de USD 10 000 de cartes renouvelables à 23,50 % ?"
+    answer: "Consolider USD 10 000 sur trois cartes à 23,50 % (USD 330/mois sur 56 mois et USD 5 524,46 d'intérêts) dans un prêt fixe sur 36 mois à 10,00 % sans frais abaisse la mensualité à USD 322,67 (+USD 7,33/mois), ramène les intérêts à USD 1 616,19, procure USD 3 908,27 de gain net et solde vos dettes 20 mois plus tôt."
+  - question: "Le rachat de crédits améliore-t-il mon taux d'endettement (HCSF / DTI) et mon reste à vivre ?"
+    answer: "Oui. Remplacer plusieurs mensualités élevées par une échéance amortissable unique plus faible (par exemple passer de EUR 750/mois à EUR 582,20/mois) réduit immédiatement votre taux d'endettement et augmente votre reste à vivre mensuel — à condition impérative de clôturer ou geler les réserves renouvelables soldées."
+  - question: "Quelle différence entre regroupement de crédits et méthodes Avalanche ou Boule de Neige ?"
+    answer: "Avalanche et Boule de Neige conservent vos contrats actuels en dirigeant un effort d'épargne supplémentaire vers le taux le plus cher ou le plus petit solde. Le regroupement abaisse immédiatement le taux d'intérêt global ; associer un rachat à taux réduit et des remboursements anticipés partiels offre l'économie maximale."
 ---
 
-Cumuler plusieurs soldes de cartes de crédit, un crédit renouvelable et des prêts personnels complique le suivi budgétaire et alourdit la charge d'intérêts. La **consolidation de dettes** — appelée **rachat de crédit** ou **regroupement de prêts** en France et en Belgique — consiste à solder ces encours grâce à un emprunt unique à mensualité fixe. Avant de signer, il convient de vérifier si l'opération produit une réelle économie ou si elle se contente d'alléger la mensualité au prix d'un surcoût global.
+# Calculateur de Consolidation de Dettes 2026 : TAEG Réel, Frais de Dossier, Piège de Durée et Gains Nets
 
-Ce calculateur confronte l'amortissement résiduel de vos dettes actuelles à celui du prêt consolidé, en intégrant le taux nominal, la durée et les frais de dossier financés.
+Accumuler plusieurs crédits renouvelables, cartes de magasins ou découverts entre `12 %` et `28 %` d'intérêts enferme le budget mensuel dans des mensualités lourdes où le capital recule à peine. Pourtant, chaque proposition de rachat de crédits promettant une « mensualité allégée » n'est pas forcément rentable : des frais de dossier élevés (`1 %–8 %`) ou un allongement excessif de la durée (`72–96` mois) peuvent anéantir l'économie d'intérêts. Notre **Calculateur de Consolidation de Dettes 2026** réalise un audit bancaire complet de votre regroupement : **taux moyen pondéré actuel**, **TAEG réel européen (et True APR américain / Effektivzins)** incluant les frais payés comptant ou financés, **alerte piège d'allongement de durée**, **point mort exact en mois**, **gain net cumulé**, **allègement mensuel de trésorerie** et **graphique comparatif du coût total**.
 
-## Équations d'Amortissement et Rentabilité d'un Regroupement
+Avant de vous engager, comparez vos options de désendettement autonome dans notre [Calculateur de Remboursement de Dette](/fr/calculatrices/calculateur-remboursement-dette), notre outil [Remboursement Cartes de Crédit](/fr/calculatrices/remboursement-cartes-de-credit), notre [Calculatrice de Paiement Minimum Carte de Crédit](/fr/calculatrices/calculatrice-de-paiement-minimum-carte-de-credit) et notre [Calculateur de Ratio d'Endettement](/fr/calculatrices/calculateur-ratio-endettement).
 
-Le modèle actuariel s'applique à toute devise (euros `€`, dollars canadiens `$ CA` ou francs suisses `CHF`).
+## Formule du TAEG Réel, des Frais Financés et de l'Économie Nette
 
-### 1. Situation actuelle : taux pondéré et durée restante
+À partir d'un encours cumulé `B` générant encore `I_act` d'intérêts, regroupé dans un nouveau prêt amortissable de `n` mois au taux mensuel nominal `r = Taux_nom / 1200` avec frais totaux `F` (capital emprunté `P_nouv = B + F` si financés, ou `P_nouv = B` si réglés comptant), la nouvelle mensualité `M_nouv`, le taux périodique réel `i*` et l'économie nette `G_net` vérifient :
 
-Pour $k$ dettes de solde $B_i$, de taux annuel $t_i$ (taux mensuel $r_i = t_i / 12$) et de mensualité $M_i$, le capital total $C_{\text{total}}$ et le taux moyen pondéré $\bar{t}$ valent :
+$$M_{\text{nouv}} = P_{\text{nouv}} \cdot \frac{r(1+r)^n}{(1+r)^n - 1}, \qquad B - F_{\text{comptant}} = \sum_{k=1}^{n} \frac{M_{\text{nouv}}}{(1 + i^*)^k}, \qquad G_{\text{net}} = (B + I_{\text{act}}) - \bigl(n \cdot M_{\text{nouv}} + F_{\text{comptant}}\bigr)$$
 
-$$C_{\text{total}} = \sum_{i=1}^{k} B_i \qquad \text{et} \qquad \bar{t} = \frac{\sum_{i=1}^{k} B_i \cdot t_i}{C_{\text{total}}}$$
+La résolution numérique de `i*` fournit simultanément le **True APR (`12 * i*`)** et le **TAEG officiel européen (`(1 + i*)^12 - 1`)**, vous permettant d'évaluer rigoureusement chaque offre de crédit aux côtés de notre [Calculateur TAEG](/fr/calculatrices/calculateur-taeg), de notre [Calculatrice de Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet), de notre [Calculateur de Prêt Personnel](/fr/calculatrices/calculateur-pret-personnel) et de notre [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement).
 
-Pour chaque encours dont la mensualité dépasse les intérêts mensuels ($M_i > B_i \cdot r_i$), le nombre de mois restants $n_i$ s'obtient par :
+## Scénarios Vérifiés du Moteur 2026 sur Quatre Marchés Internationaux
 
-$$n_i = -\frac{\ln\!\left(1 - \dfrac{B_i \cdot r_i}{M_i}\right)}{\ln(1 + r_i)}$$
+Chaque chiffre de ce tableau est vérifié directement par notre moteur de consolidation 2026 pour la France (*rachat de crédits*), l'Espagne (*reunificación*), l'Allemagne (*Umschuldung*) et les États-Unis :
 
-Le coût résiduel cumulé atteint $K_{\text{actuel}} = \sum_{i=1}^{k} M_i \cdot n_i$, dont $I_{\text{actuel}} = K_{\text{actuel}} - C_{\text{total}}$ d'intérêts.
+| Scénario Marché 2026 | Encours Cumulé Actuel | Durée & Intérêts Actuels | Offre de Regroupement | Nouvelle Mensualité (Gain Trésor.) | True APR / TAEG | Point Mort Frais | Gain Net Total |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **France (*Rachat Crédits*)** | EUR 24 000 à `12,63 %` (EUR 750/mois) | `45 m` / EUR 5 784,39 | `6,90 %` / `48 m` (EUR 360 financ.) | **EUR 582,20/mois** (`+EUR 167,80/m`) | **`7,67 %`** / `7,95 %` | `3,20 mois` | **EUR 1 838,74** |
+| **Espagne (*Reunificación*)** | EUR 20 000 à `22,68 %` (EUR 638,41/m) | `49 m` / EUR 10 643,99 | `10,80 %` / `48 m` (`1,5 %` = EUR 300) | **EUR 514,97/mois** (`+EUR 123,44/m`) | **`11,61 %`** / `12,24 %` | `1,52 mois` | **EUR 5 625,42** |
+| **Allemagne (*Umschuldung*)** | EUR 22 500 à `11,57 %` (EUR 769,78/m) | `37 m` / EUR 4 129,69 | `5,95 %` / `36 m` (EUR 130 financ.) | **EUR 687,94/mois** (`+EUR 81,84/m`) | **`6,34 %`** / `6,52 %` | `1,24 mois` | **EUR 1 864,00** |
+| **États-Unis (Cartes Crédit)** | USD 10 000 à `23,50 %` (USD 330/mois) | `56 m` / USD 5 524,46 | `10,00 %` / `36 m` (`0 %` frais) | **USD 322,67/mois** (`+USD 7,33/m`) | `10,00 %` / `10,47 %` | Immédiat (`0 m`) | **USD 3 908,27** (`20 m` gagnés) |
 
-### 2. Prêt consolidé et seuil de viabilité
+Quatre enseignements opérationnels clés émergent de cette matrice :
 
-Avec des frais de dossier financés au taux décimal $f$, un nouveau taux annuel $t_{\text{nouv}}$ ($r_{\text{nouv}} = t_{\text{nouv}} / 12$) et une durée de $N$ mois, le capital financé vaut $C_{\text{nouv}} = C_{\text{total}} \cdot (1 + f)$ et la mensualité fixe s'établit à :
+- **Le rachat français libère EUR 167,80/mois tout en économisant EUR 1 838,74 :** Sur `EUR 24 000` à `12,63 %`, passer à `6,90 %` sur `48` mois (`+3` mois seulement) avec `EUR 360` de frais financés fait chuter la mensualité de `EUR 750` à `EUR 582,20` tout en rentabilisant les frais dès le `3,20e` mois.
+- **L'impact réel des frais sur le TAEG atteint 40 à 80 points de base :** En France, `EUR 360` de frais relèvent le taux facial de `6,90 %` à **`7,95 %` TAEG** (`7,67 %` APR) ; en Espagne, `EUR 300` poussent `10,80 %` à **`12,24 %` TAE**. Mesurer le TAEG réel empêche toute mauvaise surprise contractuelle.
+- **Les cartes renouvelables à 22 %–23,5 % génèrent les gains les plus élevés :** Le scénario espagnol économise **`EUR 5 625,42`** nets et le scénario américain **`USD 3 908,27`** tout en supprimant **20 mois** de mensualités (`USD 5 524,46 -> USD 1 616,19` d'intérêts).
+- **Attention à l'étirement excessif de durée :** Un allongement limité (`+3` mois en France) reste très gagnant grâce à la division par deux du taux ; en revanche, porter ce rachat à `84` mois effacerait l'intégralité du gain net en intérêts.
 
-$$M_{\text{nouv}} = \frac{C_{\text{nouv}} \cdot r_{\text{nouv}}}{1 - (1 + r_{\text{nouv}})^{-N}}$$
+## Comparer les Solutions de Financement et Sécuriser Votre Budget
 
-Le coût total ressort à $K_{\text{nouv}} = M_{\text{nouv}} \cdot N$ (coût net de financement $I_{\text{nouv}} = K_{\text{nouv}} - C_{\text{total}}$, frais inclus). L'opération est rentable lorsque l'économie nette $\Delta K = K_{\text{actuel}} - K_{\text{nouv}}$ est positive.
+Un prêt personnel consolidé n'est qu'une option parmi d'autres — arbitrez chaque véhicule selon sa durée et ses garanties :
 
-## Exemple Chiffré Pas à Pas : Consolider 24 000 € de Crédits
+- **Analyse détaillée de crédits amortissables :** Vérifiez vos échéances et coûts totaux grâce à notre [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret), notre [Calculatrice de Paiement](/fr/calculatrices/calculatrice-de-paiement), notre [Calculateur d'Intérêt Simple](/fr/calculatrices/calculateur-d-interet-simple) et notre [Calculatrice Financière](/fr/calculatrices/calculatrice-financiere).
+- **Crédits hypothécaires et prêts spécialisés :** Avant d'envisager un regroupement garanti par un bien immobilier, pesez le risque patrimonial dans notre [Calculateur HELOC](/fr/calculatrices/calculateur-heloc) et notre [Calculateur de Rachat de Crédit Immobilier](/fr/calculatrices/calculateur-de-rachat-de-credit-immobilier). Étudiez à part vos financements ciblés via la [Calculatrice de Prêt Étudiant](/fr/calculatrices/calculatrice-pret-etudiant), la [Calculatrice de Prêt Auto](/fr/calculatrices/calculatrice-pret-auto) et le [Calculateur de Prêt Professionnel](/fr/calculatrices/calculateur-pret-professionnel) afin de ne pas sacrifier un taux bonifié.
+- **Réaffecter la trésorerie libérée vers l'épargne :** Transformez vos `+EUR 81,84` à `+EUR 167,80/mois` d'allègement en réserve de sécurité grâce à notre [Calculateur de Budget](/fr/calculatrices/calculateur-budget), notre [Calculateur Salaire Brut Net](/fr/calculatrices/calculateur-salaire-brut-net), notre [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne), notre [Calculateur de Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net) et notre [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation).
 
-Un ménage regroupe **trois encours** totalisant **$24\,000\text{ €}$** et **$750{,}00\text{ €}$** de mensualités :
+## Cinq Règles d'Or pour Réussir Votre Regroupement de Crédits
 
-1. **Crédit renouvelable** : $6\,000\text{ €}$ à $19{,}80\,\%$ ($r_1 = 0{,}0165$), $190\text{ €}$/mois $\Rightarrow$ $44{,}98\text{ mois}$, coût **$8\,546{,}79\text{ €}$** ($2\,546{,}79\text{ €}$ d'intérêts).
-2. **Prêt personnel** : $11\,000\text{ €}$ à $11{,}40\,\%$ ($r_2 = 0{,}0095$), $320\text{ €}$/mois $\Rightarrow$ $41{,}81\text{ mois}$, coût **$13\,380{,}55\text{ €}$** ($2\,380{,}55\text{ €}$ d'intérêts).
-3. **Crédit auto résiduel** : $7\,000\text{ €}$ à $8{,}40\,\%$ ($r_3 = 0{,}0070$), $240\text{ €}$/mois $\Rightarrow$ $32{,}74\text{ mois}$, coût **$7\,857{,}05\text{ €}$** ($857{,}05\text{ €}$ d'intérêts).
+1. **Exigez un gain net positif sur la durée totale :** Assurez-vous que `Coût Total Nouveau + Frais < Coût Total Actuel` et refusez les allongements de durée coûteux sauf urgence de solvabilité.
+2. **Contrôlez les indemnités de remboursement anticipé (IRA) :** En crédit à la consommation, privilégiez la liberté de rembourser par anticipation sans pénalité dès que votre trésorerie progresse.
+3. **Mettez au moins trois établissements en concurrence sur le TAEG :** Les écarts de TAEG entre banques en ligne et organismes spécialisés dépassent fréquemment `200` à `450` points de base.
+4. **Résiliez ou neutralisez vos réserves renouvelables soldées :** Ne laissez jamais des cartes revolving actives dans vos boutiques en ligne au risque de recréer une double dette.
+5. **Basculez la moitié du gain mensuel en épargne de précaution :** Mettre automatiquement `EUR 80–EUR 168/mois` de côté sur un livret liquide empêche le retour au découvert au moindre imprévu.
 
-* **Bilan actuel** : Taux moyen pondéré de **$12{,}63\,\%$** ($12{,}625\,\%$), coût total de **$29\,784{,}39\text{ €}$**, soit **$5\,784{,}39\text{ €}$** d'intérêts.
-* **Offre étudiée** : **$6{,}90\,\%$** ($r_{\text{nouv}} = 0{,}00575$) sur **$48\text{ mois}$**, avec **$1{,}5\,\%$** de frais financés ($360{,}00\text{ €}$).
-  * Capital financé : $24\,000 \times 1{,}015 = \mathbf{24\,360{,}00\text{ €}}$.
-  * Nouvelle mensualité : $\dfrac{24\,360 \times 0{,}00575}{1 - (1{,}00575)^{-48}} = \mathbf{582{,}20\text{ €}}$.
-  * Coût total : $582{,}2011 \times 48 = \mathbf{27\,945{,}65\text{ €}}$ (soit $3\,945{,}65\text{ €}$ d'intérêts et frais).
-* **Résultat** : Gain de trésorerie de **$167{,}80\text{ €}$/mois** et **économie globale nette de $1\,838{,}74\text{ €}$**.
+## Questions Fréquentes (FAQ)
 
-## Comparatif des Scénarios sur 24 000 € de Dettes
+### Combien économise un rachat de crédits de EUR 24 000 à 12,63 % vers un prêt à 6,90 % ?
 
-Pour cet encours (coût actuel $29\,784{,}39\text{ €}$, mensualité $750{,}00\text{ €}$) avec $1{,}5\,\%$ de frais financés, la durée choisie inverse rapidement la rentabilité :
+Regrouper `EUR 24 000` à `12,63 %` (`EUR 750/mois`, `45` mois, `EUR 5 784,39` d'intérêts) dans un prêt fixe à `6,90 %` sur `48` mois avec `EUR 360` de frais financés ramène votre échéance à **`EUR 582,20/mois`** (`+EUR 167,80/mois`), établit le TAEG à `7,95 %` (`7,67 %` APR), rentabilise les frais en `3,20` mois et économise **`EUR 1 838,74`** nets.
 
-| Scénario (Taux / Durée) | Mensualité | Écart mensuel | Coût total | Bilan net |
-| :--- | :--- | :--- | :--- | :--- |
-| **6,90 % sur 36 mois** | 751,05 € | −1,05 € | 27 037,90 € | **+2 746,49 €** |
-| **6,90 % sur 48 mois** | 582,20 € | +167,80 € | 27 945,65 € | **+1 838,74 €** |
-| **6,90 % sur 60 mois** | 481,21 € | +268,79 € | 28 872,52 € | **+911,86 €** |
-| **6,90 % sur 72 mois** | 414,15 € | +335,85 € | 29 818,44 € | **−34,06 €** |
-| **6,90 % sur 84 mois** | 366,47 € | +383,53 € | 30 783,31 € | **−998,93 €** |
-| **8,50 % sur 48 mois** | 600,43 € | +149,57 € | 28 820,77 € | **+963,62 €** |
-| **8,50 % sur 72 mois** | 433,08 € | +316,92 € | 31 181,86 € | **−1 397,48 €** |
+### Qu'est-ce que le TAEG réel (et True APR / TAE) lorsque des frais de dossier s'appliquent ?
 
-Dès $72\text{ mois}$, l'allongement efface l'avantage d'un taux pourtant divisé presque par deux.
+Le TAEG réel incorpore l'ensemble des frais de dossier dans le taux annuel effectif. Sur `EUR 24 000` à `6,90 %` avec `EUR 360` financés, le TAEG atteint **`7,95 %`** (`7,67 %` APR) ; sur `EUR 20 000` en Espagne à `10,80 %` avec `EUR 300`, la TAE monte à **`12,24 %`**. Comparer le TAEG élimine l'illusion des frais cachés.
 
-## Conseils Pratiques et Pièges à Éviter
+### Qu'est-ce que le « piège d'allongement de durée » lors d'un rachat de crédits ?
 
-* **Écarter les prêts déjà peu coûteux** : Conservez séparément tout emprunt dont le taux reste inférieur à celui du regroupement (prêt auto promotionnel ou éco-prêt à taux zéro).
-* **Comparer le TAEG complet et le cadre réglementaire** : En France (taux d'usure trimestriel de la Banque de France), en Belgique et en Suisse (Loi fédérale sur le crédit à la consommation), intégrez l'assurance emprunteur, les frais de courtage et les indemnités de remboursement anticipé éventuelles. Au Canada, distinguez un prêt de consolidation amortissable à taux fixe d'une marge de crédit à taux variable, exposée aux hausses de taux directeur.
-* **Confronter la consolidation à la méthode avalanche** : Si votre capacité d'épargne mensuelle suffit, concentrer chaque euro ou dollar excédentaire sur la dette au taux le plus élevé (ici le crédit renouvelable à $19{,}80\,\%$) permet parfois d'économiser sans payer de frais de dossier.
-* **Clôturer les réserves reconstituées** : Le piège majeur après consolidation consiste à réutiliser les cartes de crédit ou réserves renouvelables soldées, ce qui double l'endettement.
-* **Limiter l'allongement de durée** : Passer de $60$ à $48\text{ mois}$ exige $101\text{ €}$/mois en plus mais économise $927\text{ €}$. Si vous devez allonger pour revenir sous le seuil d'endettement de $35\,\%$ (repère HCSF en France), prévoyez des remboursements anticipés partiels dès que votre budget le permet.
+Il consiste à afficher une mensualité séduisante en allongeant fortement la durée de `3–4` ans à `7–8` ans. Même avec un taux facial inférieur, payer des intérêts sur plusieurs années supplémentaires gonfle souvent la facture finale au-delà de vos prêts initiaux.
 
-## Calculatrices de Crédit et de Dettes Associées
+### Vaut-il mieux financer les frais de dossier dans le prêt ou les régler au comptant ?
 
-* [Calculateur de Remboursement de Dette](/fr/calculatrices/calculateur-remboursement-dette) — Comparez les méthodes boule de neige et avalanche sans contracter de nouvel emprunt.
-* [Calculatrice de Paiement Minimum Carte](/fr/calculatrices/calculatrice-de-paiement-minimum-carte-de-credit) — Mesurez le coût réel des paiements minimums sur vos cartes renouvelables.
-* [Calculateur de Prêt Personnel](/fr/calculatrices/calculateur-pret-personnel) — Évaluez vos mensualités et tableaux d'amortissement pour un crédit amortissable fixe.
-* [Calculateur de TAEG](/fr/calculatrices/calculateur-taeg) — Déterminez le coût annuel effectif global frais de dossier et assurance inclus.
-* [Calculateur de Budget](/fr/calculatrices/calculateur-budget) — Dégagez une capacité de remboursement mensuelle grâce à la règle 50/30/20.
+Payer les frais comptant évite d'y ajouter des intérêts sur toute la durée du crédit. Les intégrer au prêt (`EUR 360` en France ou `EUR 130` en Allemagne) protège votre trésorerie immédiate et s'amortit en `1,24` à `3,20` mois dès que le taux baisse nettement.
+
+### Comment calculer le point mort (en mois) des frais de dossier d'un regroupement ?
+
+Divisez les frais totaux par votre économie mensuelle moyenne en intérêts. Le point mort arrive en **`3,20` mois** dans notre scénario français (`EUR 360`), **`1,52` mois** en Espagne (`EUR 300`) et **`1,24` mois** en Allemagne (`EUR 130`).
+
+### Quel gain offre la consolidation de USD 10 000 de cartes renouvelables à 23,50 % ?
+
+Unifier `USD 10 000` à `23,50 %` (`USD 330/mois`, `56` mois, `USD 5 524,46` d'intérêts) dans un prêt fixe à `10,00 %` sur `36` mois sans frais abaisse la mensualité à **`USD 322,67`**, réduit les intérêts à `USD 1 616,19`, dégage **`USD 3 908,27` d'économie nette** et vous libère **20 mois plus tôt**.
+
+### Le rachat de crédits améliore-t-il mon taux d'endettement (HCSF / DTI) et mon reste à vivre ?
+
+Oui : remplacer plusieurs échéances coûteuses par une mensualité unique réduite (`EUR 750 -> EUR 582,20/mois`) abaisse immédiatement votre taux d'endettement et augmente votre reste à vivre, à condition de ne pas réutiliser les crédits renouvelables soldés.
+
+### Quelle différence entre regroupement de crédits et méthodes Avalanche ou Boule de Neige ?
+
+Avalanche et Boule de Neige gardent vos contrats existants et accélèrent l'amortissement grâce à des versements supplémentaires ciblés. Le regroupement abaisse d'emblée votre taux d'intérêt global ; cumuler un rachat moins cher et des remboursements anticipés maximise le gain financier.

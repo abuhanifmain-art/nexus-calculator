@@ -1,116 +1,103 @@
 ---
-title: "Calculadora de Consolidación de Deuda"
-metaTitle: "Calculadora de Consolidación de Deudas (2026)"
-description: "Compare sus tarjetas y préstamos actuales frente a un único crédito consolidado: calcule TAE real con comisiones, trampa de plazos, cuota mensual y ahorro neto."
-metaDescription: "Simula la consolidación de tus deudas en un solo préstamo fijo. Calcula TAE real con comisiones, nueva cuota, trampa de plazos y ahorro neto en intereses."
-metaKeywords: "calculadora de consolidacion de deuda, reunificacion de deudas, consolidar tarjetas de credito, TAE real prestamo, trampa de plazos, ahorro de intereses, cuota mensual"
+metaTitle: "Consolidación de Deuda 2026: TAE Real y Ahorro"
+metaDescription: "Calcula tu reunificación de deudas 2026: compara tarjetas y préstamos frente a un préstamo fijo, verifica la TAE real con comisión de apertura y ahorro neto."
 faqs:
-  - question: "¿Cuándo conviene realmente consolidar mis deudas en un solo préstamo?"
-    answer: "La consolidación resulta rentable cuando la Tasa Anual Equivalente (TAE) del nuevo préstamo, incluyendo comisiones de apertura o cancelación, es inferior a la tasa media ponderada de sus deudas actuales y el plazo elegido no infla el costo total de los intereses."
-  - question: "¿Cómo afecta la consolidación de deuda a mi historial y puntaje crediticio?"
-    answer: "A corto plazo puede registrarse una variación leve por la consulta crediticia del nuevo prestamista. A mediano plazo suele mejorar el puntaje al saldar tarjetas de crédito, reduciendo drásticamente su tasa de utilización de crédito revolvente y facilitando el pago puntual de una sola cuota."
-  - question: "¿Qué diferencia hay entre reducir la cuota mensual y ahorrar en intereses totales?"
-    answer: "Reducir la cuota mensual libera liquidez inmediata, pero si se logra extendiendo el plazo a 72 u 84 meses, podría pagar más intereses acumulados (trampa de alargamiento). Use nuestra Matriz de Plazos (6) para verificar el punto óptimo."
-  - question: "¿Debo incluir la comisión de apertura financiada o pagada al contado?"
-    answer: "Nuestra calculadora admite ambas modalidades: comisiones financiadas dentro del préstamo (generan intereses adicionales) o pagadas al contado al inicio, calculando en ambos casos la TAE real efectiva y el mes de recuperación de la comisión."
-  - question: "¿Debo consolidar un préstamo cuya tasa ya es más baja que el nuevo crédito?"
-    answer: "No. Incluir un préstamo barato (por ejemplo al 6 %) dentro de una consolidación al 10,8 % encarece el costo total. La pestaña Auditoría por Deuda detecta automáticamente qué pasivos conviene excluir con un solo clic."
-  - question: "¿Qué ocurre si mi cuota actual de tarjeta no cubre ni los intereses mensuales?"
-    answer: "Cuando el pago mensual es igual o inferior al interés devengado cada mes, la deuda entra en amortización negativa y nunca se liquida por sí sola. La calculadora emite una alerta inmediata para detener la espiral mediante un crédito amortizable fijo."
-  - question: "¿Cuánto puedo ahorrar si mantengo mi desembolso mensual actual en el nuevo préstamo?"
-    answer: "Al aplicar el ahorro mensual de cuota como abono extra a capital en el nuevo préstamo con menor tasa, acorta drásticamente el plazo y multiplica el ahorro total. En nuestro ejemplo de 20.000 $, mantener 638,41 $/mes liquida la deuda en 37 meses en lugar de 48."
-  - question: "¿Qué deudas se pueden incluir en un proceso de reunificación?"
-    answer: "Se integran principalmente pasivos no garantizados de alto costo, como tarjetas de crédito bancarias, tarjetas departamentales, líneas de sobregiro, facturas médicas y préstamos personales con tasas elevadas."
+  - question: "¿Cuánto ahorra reunificar EUR 20,000 en tarjetas y créditos al 22.68% frente a un préstamo fijo?"
+    answer: "En nuestra referencia española de reunificación, agrupar EUR 20,000 al 22.68% medio (cuota EUR 638.41/mes, 49 meses, EUR 10,643.99 en intereses) en un préstamo fijo a 48 meses al 10.80% con 1.5% de comisión de apertura (EUR 300) reduce la cuota mensual a EUR 514.97 (+EUR 123.44/mes de alivio), sitúa la TAE real en 12.24% (11.61% APR nominal efectivo), recupera la comisión en 1.52 meses y logra EUR 5,625.42 de ahorro neto total."
+  - question: "¿Qué es la TAE real (o True APR / TAEG) cuando el préstamo cobra comisión de apertura?"
+    answer: "El tipo nominal (TIN) anunciado oculta el coste real de las comisiones iniciales. Al financiar EUR 20,000 al 10.80% TIN durante 48 meses con un 1.5% (EUR 300) de apertura, el coste efectivo sube a 11.61% (TAE europea del 12.24%). En el escenario francés de EUR 24,000 al 6.90% con EUR 360 financiados, la TAEG alcanza el 7.95%. Compara siempre la TAE real entre bancos."
+  - question: "¿Qué es la 'trampa del alargamiento de plazo' al reunificar deudas?"
+    answer: "Ocurre cuando una financiera rebaja drásticamente tu cuota mensual únicamente extendiendo el plazo desde 36–48 meses hasta 72 o 96 meses. Aunque el interés sea algo menor, pagar intereses durante tres o cuatro años adicionales puede disparar el coste total del préstamo y hacerte perder dinero a largo plazo."
+  - question: "¿Conviene financiar la comisión de apertura dentro del nuevo préstamo o pagarla aparte?"
+    answer: "Abonar la comisión al contado evita pagar intereses compuestos sobre esa propia tarifa durante toda la vida del crédito. Financiarla dentro del capital (como EUR 360 en el ejemplo francés o EUR 130 en la Umschuldung alemana) protege tu liquidez inmediata y suele amortizarse en apenas 1.24 a 3.20 meses si la rebaja de tipo de interés es relevante."
+  - question: "¿Cómo se calculan los meses de equilibrio (break-even) para amortizar los gastos de apertura?"
+    answer: "Divide la comisión total de apertura o cancelación entre el ahorro mensual en intereses (no entre la rebaja de cuota). En nuestro ejemplo español de EUR 20,000 (EUR 300 de comisión al pasar del 22.68% al 10.80%), los gastos se amortizan en solo 1.52 meses; en el ejemplo alemán (EUR 130 de tarifa), el equilibrio llega en 1.24 meses."
+  - question: "¿Cuándo conviene consolidar USD 10,000 de tarjetas de crédito al 23.50% con un préstamo personal?"
+    answer: "Reunificar USD 10,000 repartidos en tarjetas al 23.50% (USD 330/mes durante 56 meses y USD 5,524.46 en intereses) en un préstamo fijo a 36 meses al 10.00% sin comisión rebaja la cuota a USD 322.67 (+USD 7.33/mes), reduce los intereses totales a USD 1,616.19, ahorra USD 3,908.27 netos y te libera de deudas 20 meses antes."
+  - question: "¿Cómo afecta la reunificación de deudas a mi historial crediticio y ratio deuda-ingreso (DTI)?"
+    answer: "Aunque la consulta de solicitud provoca un ligero ajuste temporal, sustituir tarjetas revolving saturadas por un préstamo amortizable a cuota fija suele mejorar tu perfil crediticio y tu ratio deuda-ingreso de inmediato (por ejemplo, bajando cuotas de EUR 638.41 a EUR 514.97/mes), siempre que no vuelvas a endeudarte en las tarjetas liquidadas."
+  - question: "¿Es mejor la consolidación de deuda o los métodos Avalancha y Bola de Nieve?"
+    answer: "Avalancha y Bola de Nieve mantienen tus contratos vigentes acelerando pagos con efectivo extra hacia la deuda más cara o la más pequeña. La reunificación reduce de golpe el tipo de interés global; combinar un préstamo de consolidación barato con aportaciones extra mensuales ofrece el máximo ahorro matemático."
 ---
 
-Gestionar simultáneamente varias tarjetas de crédito, préstamos personales y líneas comerciales multiplica el riesgo de recargos por mora y erosiona su patrimonio con intereses compuestos que suelen superar el 20 % o 30 % anual. La **consolidación de deuda** (o reunificación de deudas) unifica múltiples pasivos dispersos en un único crédito con tasa fija, cuota mensual predecible y fecha de liquidación definida.
+# Calculadora de Consolidación de Deuda 2026: TAE Real, Comisiones, Trampa del Plazo y Ahorro Neto
 
-Determinar si una oferta de refinanciamiento genera un ahorro real exige contrastar su cartera actual frente a las condiciones del nuevo contrato. Esta guía explica las ecuaciones financieras del cálculo, desarrolla un caso numérico verificado y detalla cómo evitar costos ocultos.
+Sostener simultáneamente varias tarjetas revolving, créditos rápidos o descubiertos bancarios entre el `18%` y el `28%` TAE atrapa el presupuesto familiar en cuotas interminables donde casi todo se va en intereses. Sin embargo, no toda oferta de reunificación con «cuota más baja» genera ahorro real: comisiones de apertura del `1%–8%` y plazos excesivamente largos (`72–96` meses) pueden neutralizar la bajada de tipo. Nuestra **Calculadora de Consolidación de Deuda 2026** audita tus deudas actuales frente a un único préstamo fijo con rigor bancario: calcula el **interés medio ponderado actual**, la **TAE real (y APR estadounidense / TAEG / Effektivzins)** incluyendo gastos al contado o financiados, **alertas ante la trampa del plazo**, **meses exactos de amortización de comisiones**, **ahorro neto total**, **alivio mensual de liquidez** y **comparativa visual de coste total**.
 
-## Cómo Funciona la Reunificación y Consolidación de Deudas
+Antes de firmar cualquier reunificación, contrasta tus escenarios de pago acelerado con nuestra [Calculadora de Pago de Deudas](/es/calculadoras/calculadora-pago-deudas), [Pago de Tarjetas de Crédito](/es/calculadoras/pago-tarjetas-de-credito), [Calculadora de Pago Mínimo de Tarjeta de Crédito](/es/calculadoras/calculadora-de-pago-minimo-de-tarjeta-de-credito) y [Calculadora de Ratio Deuda-Ingreso](/es/calculadoras/calculadora-ratio-deuda-ingreso).
 
-En las tarjetas de crédito (*crédito revolvente*), los intereses se calculan sobre el saldo promedio diario y gran parte del pago mínimo se consume en cargos financieros, manteniendo el capital casi intacto. Al trasladar esos saldos a un préstamo de amortización fija (*sistema francés*), usted sustituye deuda rotativa costosa por un calendario estructurado donde cada cuota amortiza capital progresivamente.
+## Fórmula de TAE Real, Comisión Financiada y Ahorro Neto por Consolidación
 
-Una consolidación bien diseñada logra tres objetivos cuantificables:
-* **Reducción del costo financiero ponderado:** Disminuir la tasa efectiva pagada por cada unidad monetaria adeudada.
-* **Alivio del flujo de caja mensual:** Obtener una cuota única inferior a la suma de sus pagos actuales, liberando liquidez mensual.
-* **Liquidación acelerada:** Si mantiene el mismo desembolso mensual previo pero aplicado a una tasa menor, acortará en meses o años el plazo para quedar libre de deudas.
+Partiendo de un saldo combinado `B` con intereses pendientes `I_act`, unificado en un nuevo crédito de `n` cuotas al tipo mensual nominal `r = TIN / 1200` y comisión total `F` (con capital financiado `P_nuevo = B + F` si se financia o `P_nuevo = B` si se abona al contado), la nueva cuota `M_nuevo`, la tasa efectiva mensual `i*` y el ahorro neto global `A_neto` se determinan así:
 
-## Fórmulas Matemáticas de la Consolidación de Deudas
+$$M_{\text{nuevo}} = P_{\text{nuevo}} \cdot \frac{r(1+r)^n}{(1+r)^n - 1}, \qquad B - F_{\text{contado}} = \sum_{k=1}^{n} \frac{M_{\text{nuevo}}}{(1 + i^*)^k}, \qquad A_{\text{neto}} = (B + I_{\text{act}}) - \bigl(n \cdot M_{\text{nuevo}} + F_{\text{contado}}\bigr)$$
 
-Para auditar financieramente cualquier propuesta bancaria, la calculadora aplica tres ecuaciones sobre sus pasivos actuales.
+Resolver `i*` mediante Newton-Raphson devuelve tanto el **APR efectivo (`12 * i*`)** como la **TAE / TAEG europea compuesta (`(1 + i*)^12 - 1`)**, permitiéndote comparar ofertas en igualdad de condiciones junto a nuestra [Calculadora TAE](/es/calculadoras/calculadora-tae), [Calculadora de Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes), [Calculadora de Préstamos Personales](/es/calculadoras/calculadora-prestamos-personales) y [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion).
 
-### 1. Tasa de Interés Media Ponderada Actual ($T_{pond}$)
+## Referencias Verificadas del Motor 2026 en Cuatro Mercados Internacionales
 
-$$T_{pond} = \frac{\sum_{k=1}^{m} (S_k \times r_k)}{\sum_{k=1}^{m} S_k}$$
+Cada resultado de la tabla procede directamente de nuestro motor verificado 2026 para tarjetas estadounidenses, reunificación española, *rachat de crédits* francés y *Umschuldung* alemana:
 
-### 2. Cuota Mensual del Nuevo Préstamo Consolidado ($M$)
+| Escenario de Mercado 2026 | Deuda Combinada Actual | Plazo e Interés Actual | Oferta de Consolidación | Nueva Cuota (Alivio Mensual) | APR Real / TAE Europea | Equilibrio Comisión | Ahorro Neto Total |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **España (Reunificación)** | EUR 20,000 al `22.68%` (EUR 638.41/mes) | `49 m` / EUR 10,643.99 | `10.80%` / `48 m` (`1.5%` = EUR 300) | **EUR 514.97/mes** (`+EUR 123.44/mes`) | **`11.61%`** / `12.24%` | `1.52 meses` | **EUR 5,625.42** |
+| **EE. UU. (Tarjetas Crédito)** | USD 10,000 al `23.50%` (USD 330/mes) | `56 m` / USD 5,524.46 | `10.00%` / `36 m` (`0%` comisión) | **USD 322.67/mes** (`+USD 7.33/mes`) | `10.00%` / `10.47%` | Inmediato (`0 m`) | **USD 3,908.27** (`20 m` antes) |
+| **Francia (*Rachat Crédits*)** | EUR 24,000 al `12.63%` (EUR 750/mes) | `45 m` / EUR 5,784.39 | `6.90%` / `48 m` (EUR 360 financ.) | **EUR 582.20/mes** (`+EUR 167.80/mes`) | **`7.67%`** / `7.95%` | `3.20 meses` | **EUR 1,838.74** |
+| **Alemania (*Umschuldung*)** | EUR 22,500 al `11.57%` (EUR 769.78/mes) | `37 m` / EUR 4,129.69 | `5.95%` / `36 m` (EUR 130 financ.) | **EUR 687.94/mes** (`+EUR 81.84/mes`) | **`6.34%`** / `6.52%` | `1.24 meses` | **EUR 1,864.00** |
 
-$$M = P \times \frac{i(1 + i)^n}{(1 + i)^n - 1}$$
+Cuatro conclusiones determinantes emergen de estas cifras reales:
 
-### 3. Ahorro Neto Total de la Operación ($\Delta A_{neto}$)
+- **Reunificar tarjetas revolving produce ahorro masivo inmediato:** En el caso español (`EUR 20,000` al `22.68%` bajando al `10.80%` a `48` meses con `EUR 300` de comisión), la cuota cae en **`EUR 123.44/mes`** y el ahorro neto acumulado llega a **`EUR 5,625.42`**, amortizando la comisión en apenas `1.52` meses.
+- **Reducir plazo y tipo simultáneamente multiplica el beneficio:** En el perfil estadounidense de `USD 10,000`, bajar del `23.50%` al `10.00%` a `36` meses recorta los intereses desde `USD 5,524.46` hasta `USD 1,616.19`, ahorrando **`USD 3,908.27`** y acortando la deuda **20 meses**.
+- **Las comisiones elevan la TAE entre 40 y 80 puntos básicos:** Un `1.5%` de apertura en España sube el `10.80%` TIN al **`12.24%` TAE**, y `EUR 360` en Francia elevan el `6.90%` al **`7.95%` TAEG**. Auditar la TAE real desenmascara ofertas con comisiones ocultas elevadas.
+- **Vigila siempre la extensión del plazo:** Pasar de `45` a `48` meses en Francia mantiene **`EUR 1,838.74`** de ahorro gracias al fuerte recorte de interés (`12.63% -> 6.90%`), mientras alargar ese mismo préstamo a `84` meses devoraría todo el ahorro en intereses adicionales.
 
-$$\Delta A_{neto} = I_{actual} - \left[ (M \times n) - P + C_{apertura} \right]$$
+## Comparativa de Alternativas de Financiación y Salud Presupuestaria
 
-Donde las variables representan:
-* **$S_k$ y $r_k$**: Saldo de capital pendiente y tasa nominal anual de cada deuda individual $k$.
-* **$P$**: Capital total consolidado ($P = \sum S_k$).
-* **$i$**: Tasa de interés mensual del nuevo préstamo ($i = \frac{r_{nuevo}}{12}$ en tanto por uno).
-* **$n$**: Número total de cuotas mensuales del nuevo préstamo.
-* **$I_{actual}$**: Intereses totales que pagaría manteniendo sus deudas actuales hasta su extinción.
-* **$C_{apertura}$**: Comisión de apertura o transferencia cobrada al formalizar el crédito.
+Un préstamo personal de consolidación no es la única herramienta disponible; contrasta todas las opciones según tus garantías y objetivos:
 
-## Ejemplo Práctico Paso a Paso: Reunificación de Tres Deudas
+- **Análisis estructural de préstamos:** Evalúa cuotas, intereses simples y cuadros completos con nuestra [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos), [Calculadora de Pagos](/es/calculadoras/calculadora-de-pagos), [Calculadora de Interés Simple](/es/calculadoras/calculadora-de-interes-simple) y [Calculadora Financiera](/es/calculadoras/calculadora-financiera).
+- **Garantía hipotecaria y créditos especializados:** Si valoras reunificar mediante vivienda, compara el riesgo de aportar garantía inmobiliaria en la [Calculadora HELOC](/es/calculadoras/calculadora-heloc) y la [Calculadora de Refinanciamiento Hipotecario](/es/calculadoras/calculadora-de-refinanciamiento-hipotecario). Revisa por separado préstamos con condiciones especiales en la [Calculadora de Préstamos Estudiantiles](/es/calculadoras/calculadora-prestamos-estudiantiles), [Calculadora de Préstamo de Auto](/es/calculadoras/calculadora-prestamo-auto) y [Calculadora de Préstamos Comerciales](/es/calculadoras/calculadora-prestamos-comerciales) para no perder bonificaciones vigentes.
+- **Reconstrucción definitiva del flujo de caja:** Redirige el ahorro mensual liberado (`EUR 81.84` a `EUR 167.80/mes`) a tu colchón financiero mediante nuestra [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto), [Calculadora de Salario Neto](/es/calculadoras/calculadora-de-salario-neto), [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros), [Calculadora de Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto) y [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion).
 
-Supongamos que un titular desea liquidar tres deudas activas en **48 meses** y recibe una oferta para consolidarlas en un préstamo personal fijo al **10,8 % anual** con comisión de apertura del **1,5 %**.
+## Cinco Reglas Clave para No Recaer en Deudas tras Consolidar
 
-### Paso 1: Radiografía de las deudas actuales (horizonte de 48 meses)
+1. **Exige ahorro neto total positivo:** Confirma que `Total Nuevo + Comisiones < Total Actual` antes de firmar; desconfía de cuotas rebajadas únicamente a base de duplicar el número de años.
+2. **Verifica comisiones de cancelación anticipada:** Elige préstamos con `0%` o mínima comisión de amortización parcial para liquidar antes con pagas extra o devoluciones fiscales.
+3. **Compara TAE real entre al menos tres entidades:** Los tipos efectivos entre bancos, cooperativas y financieras online varían frecuentemente entre `200` y `450` puntos básicos.
+4. **Bloquea el uso de las tarjetas liquidadas:** Guarda las tarjetas amortizadas fuera de tus apps de compra para impedir que vuelvan a acumular saldo junto con la nueva cuota de consolidación.
+5. **Canaliza el ahorro de cuota a un fondo de emergencia:** Destinar los `EUR 80–EUR 168/mes` liberados a una cuenta remunerada rompe el ciclo de recurrir al crédito ante imprevistos.
 
-1. **Tarjeta Bancaria:** Saldo $S_1 = \$7.500$ al $24,0\%$ anual ($2,0\%$ mensual); cuota $M_1 = \$244,51$ e intereses de $\$4.236,66$.
-2. **Tarjeta Departamental:** Saldo $S_2 = \$4.500$ al $28,8\%$ anual ($2,4\%$ mensual); cuota $M_2 = \$158,90$ e intereses de $\$3.127,37$.
-3. **Préstamo Personal:** Saldo $S_3 = \$8.000$ al $18,0\%$ anual ($1,5\%$ mensual); cuota $M_3 = \$235,00$ e intereses de $\$3.280,00$.
+## Preguntas Frecuentes
 
-Totales actuales:
-* **Capital total ($P$):** $\$7.500 + \$4.500 + \$8.000 = \$20.000$.
-* **Pago mensual combinado actual:** $\$244,51 + \$158,90 + \$235,00 = \$638,41\text{/mes}$.
-* **Intereses totales sin consolidar ($I_{actual}$):** $\$4.236,66 + \$3.127,37 + \$3.280,00 = \$10.644,03$.
+### ¿Cuánto ahorra reunificar EUR 20,000 en tarjetas y créditos al 22.68% frente a un préstamo fijo?
 
-### Paso 2: Cálculo de la tasa media ponderada actual
+Unificar `EUR 20,000` al `22.68%` medio (`EUR 638.41/mes`, `49` meses, `EUR 10,643.99` de intereses) en un crédito fijo a `48` meses al `10.80%` con `1.5%` (`EUR 300`) de apertura baja tu cuota a **`EUR 514.97/mes`** (`+EUR 123.44/mes`), genera **`EUR 5,625.42` de ahorro neto**, sitúa la TAE real en `12.24%` (`11.61%` APR) y amortiza la comisión en `1.52` meses.
 
-$$T_{pond} = \frac{(7.500 \times 24,0\%) + (4.500 \times 28,8\%) + (8.000 \times 18,0\%)}{20.000} = \frac{4.536}{20.000} = 22,68\%\text{ anual}$$
+### ¿Qué es la TAE real (o True APR / TAEG) cuando el préstamo cobra comisión de apertura?
 
-### Paso 3: Evaluación del nuevo préstamo y balance de ahorros
+La TAE real integra comisiones de apertura o estudio en el coste porcentual anual efectivo. Sobre `EUR 20,000` al `10.80%` con `EUR 300` de comisión, la TAE sube al **`12.24%`** (`11.61%` APR); en Francia (`EUR 24,000` al `6.90%` con `EUR 360` financiados), la TAEG alcanza el **`7.95%`**. Usar la TAE evita engaños por comisiones ocultas.
 
-Con capital $P = \$20.000$, tasa anual del $10,8\%$ ($i = 0,009$ mensual) y plazo $n = 48\text{ meses}$, donde $(1 + 0,009)^{48} = 1,537361$:
+### ¿Qué es la 'trampa del alargamiento de plazo' al reunificar deudas?
 
-$$M = 20.000 \times \frac{0,009 \times 1,537361}{1,537361 - 1} = \$514,97\text{/mes}$$
+Consiste en reducir la cuota mensual alargando el contrato desde `3–4` años hasta `7–8` años. Aunque la cuota parezca cómoda, pagar intereses durante varios años extra suele elevar el coste total acumulado por encima de mantener tus deudas actuales.
 
-* **Total en cuotas:** $\$514,97 \times 48 = \$24.718,56$ (intereses de $\$4.718,56$).
-* **Costo total con comisión ($1,5\% = \$300,00$):** $\$4.718,56 + \$300,00 = \$5.018,56$.
-* **Ahorro mensual en cuota:** $\$638,41 - \$514,97 = \$123,44\text{/mes}$.
-* **Ahorro neto total:** $\$10.644,03 - \$5.018,56 = \$5.625,47$.
-* **Amortización acelerada:** Destinando los mismos $\$638,41\text{/mes}$ al nuevo crédito, saldará la deuda en **37 meses** pagando solo $\$3.600,22$ en intereses.
+### ¿Conviene financiar la comisión de apertura dentro del nuevo préstamo o pagarla aparte?
 
-## Comparativa de Alternativas para Consolidar Deudas
+Pagar la comisión al contado ahorra intereses adicionales sobre ese importe. Financiar comisiones moderadas (`EUR 360` en el caso francés o `EUR 130` en Alemania) protege tu liquidez inmediata y se amortiza en `1.24` a `3.20` meses cuando la bajada de interés es contundente.
 
-| Instrumento de Consolidación | Tasa Anual Típica (TAE) | Plazo Habitual | Comisión Inicial | Perfil de Deudor Ideal |
-| :--- | :--- | :--- | :--- | :--- |
-| **Préstamo Personal** | 8 % – 18 % | 24 a 60 meses | 0 % – 3 % apertura | Buen puntaje crediticio; busca cuota fija sin garantía inmobiliaria. |
-| **Transferencia de Saldo** | 0 % promocional (luego 18 % – 26 %) | 12 a 21 meses | 3 % – 5 % transferencia | Deudas moderadas liquidables dentro del periodo promocional al 0 %. |
-| **Ampliación Hipotecaria** | 5 % – 10 % | 60 a 180 meses | Tasación y apertura (1 % – 4 %) | Propietarios con pasivos altos que buscan la tasa más baja posible. |
-| **Plan de Gestión de Deudas** | 6 % – 12 % (negociada) | 36 a 60 meses | Cuota administrativa baja | Deudores sobreendeudados sin acceso a préstamos bancarios estándar. |
+### ¿Cómo se calculan los meses de equilibrio (break-even) para amortizar los gastos de apertura?
 
-## Consejos Financieros y Errores Frecuentes
+Se dividen los gastos totales de apertura entre el ahorro mensual en intereses. En nuestro escenario español (`EUR 300` de comisión), el punto de equilibrio llega en **`1.52` meses**, y en el escenario alemán (`EUR 130` de gasto) en tan solo **`1.24` meses**.
 
-* **Evite alargar el plazo en exceso:** Extender deudas a 7 o 10 años reduce la cuota mensual pero acumula más intereses totales. Verifique que el contrato permita **abonos anticipados a capital sin penalización**.
-* **No reutilice las tarjetas liberadas:** El principal error tras consolidar es volver a endeudarse en las tarjetas saldadas. Conserve abierta solo su tarjeta más antigua para cuidar su historial crediticio y cancele el resto.
-* **Proteja su vivienda:** Reunificar tarjetas dentro de una hipoteca transforma deuda no garantizada en un gravamen sobre su hogar. Hágalo solo si cuenta con ingresos estables.
-* **Compare siempre la TAE:** El Tipo de Interés Nominal (TIN) omite comisiones de apertura y seguros vinculados; compare siempre la **Tasa Anual Equivalente (TAE)**.
+### ¿Cuándo conviene consolidar USD 10,000 de tarjetas de crédito al 23.50% con un préstamo personal?
 
-## Calculadoras de Deuda y Préstamos Relacionadas
+Consolidar `USD 10,000` al `23.50%` (`USD 330/mes`, `56` meses, `USD 5,524.46` de intereses) en un préstamo fijo a `36` meses al `10.00%` sin comisión reduce la cuota a **`USD 322.67`**, recorta los intereses a `USD 1,616.19`, genera **`USD 3,908.27` de ahorro neto** y te libera **20 meses antes**.
 
-* [Calculadora de Pago de Deudas](/es/calculadoras/calculadora-pago-deudas) — Compare los métodos Bola de Nieve y Avalancha para liquidar deudas sin un nuevo préstamo.
-* [Calculadora de Pago Mínimo de Tarjeta](/es/calculadoras/calculadora-de-pago-minimo-de-tarjeta-de-credito) — Descubra cuánto tiempo y dinero cuesta pagar solo el mínimo mensual.
-* [Calculadora de Préstamos Personales](/es/calculadoras/calculadora-prestamos-personales) — Simule cuotas fijas y calendarios de amortización para préstamos al consumo.
-* [Calculadora de TAE](/es/calculadoras/calculadora-tae) — Calcule el costo real anual incluyendo comisiones de apertura y gastos iniciales.
-* [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto) — Libere liquidez mensual con la regla 50/30/20 para acelerar su salida de deudas.
+### ¿Cómo afecta la reunificación de deudas a mi historial crediticio y ratio deuda-ingreso (DTI)?
+
+Tras una leve consulta inicial, poner a cero tus tarjetas revolving y sustituirlas por una cuota fija menor (`EUR 638.41 -> EUR 514.97/mes`) mejora tu ratio deuda-ingreso y suele reforzar tu solvencia financiera en pocos meses, siempre que no acumules nuevos saldos en las tarjetas.
+
+### ¿Es mejor la consolidación de deuda o los métodos Avalancha y Bola de Nieve?
+
+Avalancha y Bola de Nieve aceleran tus deudas actuales sin cambiar de banco aplicando pagos extra a la deuda más cara o pequeña. La consolidación reduce el tipo de interés desde el primer día; unir un préstamo consolidado más barato con amortizaciones extra maximiza el ahorro total.

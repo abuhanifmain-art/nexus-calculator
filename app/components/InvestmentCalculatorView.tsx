@@ -721,7 +721,25 @@ export function InvestmentCalculatorView({ calcDef: _calcDef }: InvestmentCalcul
               </div>
             </div>
 
-            {/* Native SVG Growth Curve (Zero Recharts!) */}
+            {/* Native Adaptive SVG Portfolio Composition Bar */}
+            <div className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 min-w-0 space-y-2">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <h3 className="text-xs font-bold uppercase tracking-wide text-slate-700 dark:text-slate-300">
+                  {t('legendPrincipal')} / {t('legendNominal')}
+                </h3>
+                <span className="text-xs font-bold text-purple-600 dark:text-purple-400 tabular-nums">
+                  {result.gainsSharePct.toFixed(1)}%
+                </span>
+              </div>
+              <svg viewBox="0 0 1000 28" className="w-full h-7 rounded-lg overflow-hidden" role="img" aria-label={t('legendNominal')}>
+                <rect x="0" y="0" width="1000" height="28" className="fill-slate-100 dark:fill-slate-800" />
+                <rect x="0" y="0" width={Math.max(0, result.startingSharePct * 10)} height="28" className="fill-slate-500 dark:fill-slate-400" />
+                <rect x={result.startingSharePct * 10} y="0" width={Math.max(0, result.contributionsSharePct * 10)} height="28" className="fill-indigo-600 dark:fill-indigo-500" />
+                <rect x={(result.startingSharePct + result.contributionsSharePct) * 10} y="0" width={Math.max(0, result.gainsSharePct * 10)} height="28" className="fill-emerald-500 dark:fill-emerald-400" />
+              </svg>
+            </div>
+
+            {/* Native SVG Growth Curve */}
             <div className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 min-w-0">
               <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
                 <h3 className="text-xs font-bold uppercase tracking-wide text-slate-700 dark:text-slate-300">
@@ -773,24 +791,24 @@ export function InvestmentCalculatorView({ calcDef: _calcDef }: InvestmentCalcul
                   );
                 })}
 
-                {nominalAreaPath && <path d={nominalAreaPath} fill="#9333ea" opacity="0.12" />}
+                {nominalAreaPath && <path d={nominalAreaPath} className="fill-purple-600/15 dark:fill-purple-400/20" />}
                 <polyline
                   fill="none"
-                  stroke="#94a3b8"
+                  className="stroke-slate-400 dark:stroke-slate-500"
                   strokeWidth="1.8"
                   strokeDasharray="4 4"
                   points={principalPoints}
                 />
                 <polyline
                   fill="none"
-                  stroke="#10b981"
+                  className="stroke-emerald-500 dark:stroke-emerald-400"
                   strokeWidth="2.2"
                   strokeDasharray="6 3"
                   points={realPoints}
                 />
                 <polyline
                   fill="none"
-                  stroke="#9333ea"
+                  className="stroke-purple-600 dark:stroke-purple-400"
                   strokeWidth="2.6"
                   strokeLinecap="round"
                   strokeLinejoin="round"

@@ -1,90 +1,112 @@
 ---
-title: "Future Value Calculator"
-metaTitle: "Future Value Calculator (FV) & Annuity (2026)"
-metaDescription: "Free Future Value (FV) calculator for lump sums & annuities. Compare annual to continuous compounding, inflation-adjusted real FV, and goal solver instantly."
-metaKeywords: "future value calculator, fv calculator, future value of an annuity calculator, future value of a lump sum, compound interest formula, continuous compounding, real future value, time value of money"
+metaTitle: "Future Value Calculator 2026: FV & Real Annuity"
+metaDescription: "Free 2026 future value (FV) calculator for lump sums & annuities: compare annual to continuous compounding, inflation-adjusted real FV, taxes & goal solver."
 faqs:
-  - question: "What is Future Value (FV) in finance?"
-    answer: "Future Value (FV) measures how much a starting lump sum (Present Value) and optional periodic deposits (an annuity) will grow to at a specific future date under a given rate of return and compounding frequency. It is the core forward-looking pillar of the Time Value of Money (TVM)."
-  - question: "How do you calculate the future value of a lump sum vs. an annuity?"
-    answer: "For a single lump sum, FV = PV × (1 + r/m)^(m×t). When you also make periodic deposits (PMT) at the end of each period (an ordinary annuity), add PMT × [((1 + i_p)^N - 1) / i_p], where i_p = (1 + r/m)^(m/p) - 1 is the effective rate per deposit period and N = p × t is the total number of deposits."
-  - question: "What is the difference between an ordinary annuity (end of period) and an annuity due (beginning of period)?"
-    answer: "With an ordinary annuity, deposits occur at the end of each month or year. With an annuity due, each deposit is invested on day one of the period, earning one extra period of compound interest—multiplying the annuity portion by (1 + i_p). On a $500/month plan at 7% monthly over 20 years, depositing at the beginning of each month adds $1,519.37 in extra wealth."
-  - question: "How does continuous compounding compare to monthly or daily compounding?"
-    answer: "Continuous compounding represents the mathematical upper limit of compounding frequency, modeled as FV = PV × e^(r×t) with an Effective Annual Rate of e^r - 1. On $10,000 plus $500/month at 7% nominal over 20 years, monthly compounding yields $300,850.72, daily yields $301,636.37, and continuous reaches $301,663.23—only $26.86 above daily."
-  - question: "Why should I check Inflation-Adjusted Real Future Value?"
-    answer: "Nominal Future Value shows the dollar number on your future account statement, while Real Future Value discounts that amount by (1 + inflation)^t to reveal its true purchasing power in today's dollars. At 2.5% annual inflation over 20 years, a nominal balance of $300,850.72 buys the equivalent of $183,600.45 today."
-  - question: "How do I solve backwards for the starting PV or monthly PMT needed to reach a savings goal?"
-    answer: "Open the Reverse Goal Solver tab inside the calculator and enter any target wealth figure (for example, $500,000). The solver algebraically computes the exact periodic deposit (PMT) needed alongside your current starting balance, the lump sum (PV) needed alongside your current deposits, or the pure lump sum needed today with zero additional deposits."
-  - question: "What is the difference between Future Value (FV) and Present Value (PV)?"
-    answer: "Future Value projects money forward in time by compounding at (1 + i)^N, answering what today's investment will become. Present Value works in reverse by discounting future cash flows back to today via 1 / (1 + i)^N to determine what a future payout is worth right now."
-  - question: "What annual return rate is realistic for long-term Future Value projections?"
-    answer: "For diversified global equity index funds over 15–30+ years, financial planners commonly model 6% to 8% nominal annual returns (roughly 3.5% to 5.5% real after inflation) after subtracting fund expense ratios. For high-yield savings, Treasury bills, or CDs, use 3% to 5% nominal depending on current interest rates."
+  - question: "What is the future value of USD 10,000 invested at 8% for 20 years?"
+    answer: "A USD 10,000 lump sum compounded annually at 8% for 20 years grows to a nominal Future Value of USD 46,609.57 (4.66x your starting capital, with 78.55% coming purely from compound interest). Discounted at 2.5% annual inflation, its real purchasing power equals USD 28,444.47—revealing USD 18,165.10 in silent inflation erosion."
+  - question: "How much extra Future Value does monthly or continuous compounding create vs. annual?"
+    answer: "On USD 10,000 at 8% nominal over 20 years, Annual compounding (8.00% EAR) reaches USD 46,609.57, Semi-Annual (8.16% EAR) reaches USD 48,010.21, Quarterly (8.24% EAR) reaches USD 48,754.39, Monthly (8.30% EAR) reaches USD 49,268.03 (+USD 2,658.46), Daily (8.33% EAR) reaches USD 49,521.64, and Continuous compounding (PV * e^(r*t)) reaches USD 49,530.32 (+USD 2,920.75)."
+  - question: "What is the difference between an Ordinary Annuity and an Annuity Due in Future Value?"
+    answer: "An Ordinary Annuity places each periodic payment at the end of the period, while an Annuity Due deposits at the beginning of each period—giving every contribution one extra compounding cycle. On EUR 10,000 plus EUR 300/month at 7.2% over 20 years (EUR 202,154.44 end-of-month FV), switching to beginning-of-month adds EUR 960.77; on our 30-year USD 25,000 + USD 750/month (+2% step-up) plan, the annuity-due bonus reaches USD 7,688.32."
+  - question: "How do inflation and capital gains taxes change real after-tax Future Value?"
+    answer: "Headline nominal FV ignores both taxes on net profit and rising consumer prices. In our 30-year retirement benchmark (USD 25,000 start plus USD 750/month stepped up 2%/year at 7.5% monthly), USD 390,112.71 of contributions grow to USD 1,473,358.51 nominal; a 15% tax on gains lowers it to USD 1,310,871.64 after tax, and 2.5% annual inflation brings spendable after-tax real FV to USD 624,948.46."
+  - question: "How does the Reverse Goal Solver calculate the required PMT, rate, or starting PV?"
+    answer: "Instead of solving forward for FV, the Reverse Goal Solver locks your target Future Value (for example, USD 500,000 in 15 years) and algebraically solves for either the exact monthly deposit (PMT), required starting lump sum (PV), or required annual rate needed to hit that target—letting you test feasibility before committing capital."
+  - question: "How are Future Value (FV) and Present Value (PV) mathematically connected?"
+    answer: "Future Value and Present Value are exact mathematical inverses along the same time-value-of-money axis: compounding multiplies a present sum forward by (1 + r/m)^(m*t), whereas discounting divides a future cash flow backward by the same factor. Knowing any four of the five TVM variables (PV, FV, PMT, rate, periods) uniquely determines the fifth."
+  - question: "How does annual contribution escalation (growing annuity) accelerate Future Value?"
+    answer: "Increasing your monthly deposit by 2% each year alongside salary raises transforms a flat annuity into a growing annuity. Over 30 years at 7.5%, stepping up USD 750/month by 2% annually lifts cumulative principal to USD 390,112.71 and drives nominal FV to USD 1,473,358.51 (3.78x multiple, 73.52% interest share)."
+  - question: "When should I use Future Value instead of Simple Interest or CAGR?"
+    answer: "Use Future Value whenever you are projecting forward wealth from a lump sum and/or recurring periodic payments under compound growth (annual through continuous). Use Simple Interest only for non-compounding short-term notes or flat-interest contracts, and use CAGR when measuring historical annualized growth backward between two observed dates."
 ---
 
-## Future Value (FV), Lump Sums & Annuities Explained
+# Future Value Calculator 2026: Lump Sum, Ordinary vs. Annuity Due, Continuous Compounding & Real FV
 
-Whether you are forecasting a retirement portfolio, valuing a lump-sum investment, or modeling a recurring monthly savings plan, **Future Value (FV)** answers the most essential question in finance: *What will my money be worth at a future target date?*
+The time value of money is the foundational law of finance: money invested today grows exponentially as returns generate returns across every compounding cycle. Yet textbook **Future Value (FV)** formulas frequently stop at nominal annual figures—missing the dramatic lift of monthly or continuous compounding, the beginning-of-period **Annuity Due** bonus, annual deposit step-ups, capital gains taxes, and real purchasing power after inflation. Our 2026 **Future Value Calculator** brings all of these institutional mechanics into one zero-dependency engine: **lump sum + growing periodic annuities**, **Ordinary vs. Annuity Due comparison**, **6-tier compounding frequency lift (Annual through Continuous `e^(rt)`)**, **inflation-adjusted Real FV**, **after-tax FV**, **Reverse Goal Solver**, and **1-click CSV schedules**.
 
-Our **Future Value Calculator** separates **lump-sum growth (`PV`)** from **periodic annuity growth (`PMT`)**, handles independent deposit and compounding schedules (from **annual** all the way to **continuous `e^{rt}`**), supports **fractional years**, **annual deposit step-ups**, **capital-gains tax**, **inflation-adjusted real purchasing power**, a **6-mode compounding comparison matrix**, and a **Reverse Goal Solver** that works backwards from any target amount.
+Because Future Value and Present Value are exact mirror images on the same timeline, pair this tool seamlessly with our [Present Value Calculator](/en/calculators/present-value-calculator), [Compound Interest Calculator](/en/calculators/compound-interest-calculator), [Investment Calculator](/en/calculators/investment-calculator), and [Finance Calculator](/en/calculators/finance-calculator).
 
-## Core Time-Value-of-Money Formulas
+## Complete Future Value Formula (Lump Sum, Annuity Due, Continuous & Real FV)
 
-When a nominal annual interest rate $r$ compounds $m$ times per year while you deposit $PMT$ at frequency $p$ times per year over $t$ years ($N = p \cdot t$ total deposits), first compute the **Effective Annual Rate (`EAR`)** and **effective rate per deposit period ($i_p$)**:
+For a starting Present Value `PV`, periodic deposit `PMT` made `m` times per year at nominal annual rate `r` (`i = r / m`), horizon `t` years (`N = m * t` periods), timing indicator `delta` (`0` for Ordinary Annuity / end-of-period, `1` for Annuity Due / beginning-of-period), and annual inflation rate `pi`, discrete and continuous Future Value obey:
 
-$$\text{EAR} = \left(1 + \frac{r}{m}\right)^m - 1 \quad (\text{or } e^r - 1 \text{ continuously}), \qquad i_p = \left(1 + \frac{r}{m}\right)^{m/p} - 1$$
+$$FV_{\text{nom}} = PV(1 + i)^{N} + PMT \cdot \frac{(1 + i)^{N} - 1}{i} \cdot (1 + i)^{\delta}, \qquad FV_{\text{cont}} = PV \cdot e^{rt}, \qquad FV_{\text{real}} = \frac{FV_{\text{nom}}}{(1 + \pi)^t}$$
 
-### 1. Future Value of a Single Lump Sum
-$$FV_{\text{lump}} = PV \times \left(1 + \frac{r}{m}\right)^{m \cdot t} \qquad \text{(Continuous: } FV = PV \cdot e^{r \cdot t}\text{)}$$
+Notice two structural insights embedded directly in this equation. First, switching from end-of-period (`delta = 0`) to beginning-of-period (`delta = 1`) multiplies the entire annuity component by `(1 + i)`, earning one extra compounding cycle on every single deposit. Second, continuous compounding (`m -> infinity`) establishes the exact mathematical upper bound `PV * e^(r * t)` for any lump sum. For non-compounding contracts or quick mental doubling checks, compare results against our [Simple Interest Calculator](/en/calculators/simple-interest-calculator), [Interest Calculator](/en/calculators/interest-calculator), [Interest Rate Calculator](/en/calculators/interest-rate-calculator), and [Rule of 72 Calculator](/en/calculators/rule-of-72-calculator).
 
-### 2. Future Value of a Lump Sum + Periodic Annuity
-* **End of Period (Ordinary Annuity):**
-  $$FV_{\text{end}} = PV(1 + i_p)^N + PMT \cdot \frac{(1 + i_p)^N - 1}{i_p}$$
-* **Beginning of Period (Annuity Due):**
-  $$FV_{\text{beg}} = PV(1 + i_p)^N + PMT \cdot \frac{(1 + i_p)^N - 1}{i_p} \cdot (1 + i_p)$$
+## Verified 2026 Engine Benchmarks: Compounding Lift & Multi-Horizon Scenarios
 
-### 3. Inflation-Adjusted Real Future Value
-$$FV_{\text{real}} = \frac{FV}{(1 + \pi)^t}$$
+Every benchmark below is computed directly by our 2026 Future Value engine. First, observe how compounding frequency lifts a pure **`USD 10,000` lump sum at `8.0%` nominal over `20` years** (`2.5%` annual inflation):
 
-where **$PV$** is Present Value (starting principal), **$PMT$** is the periodic contribution, **$r$** is the nominal annual return, **$m$** is compounding periods per year, **$p$** is deposits per year, **$t$** is investment horizon in years, and **$\pi$** is annual inflation.
+| Compounding Frequency (`m`) | Effective Annual Rate (EAR) | Nominal Future Value (20 Yr) | Lift vs. Annual Compounding | Real Purchasing Power (`2.5%` Infl.) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Annual (`m = 1`)** | `8.00%` | **USD 46,609.57** (`4.66x`) | Baseline | **USD 28,444.47** |
+| **Semi-Annual (`m = 2`)** | `8.16%` | **USD 48,010.21** | `+USD 1,400.64` | USD 29,299.24 |
+| **Quarterly (`m = 4`)** | `8.24%` | **USD 48,754.39** | `+USD 2,144.82` | USD 29,753.39 |
+| **Monthly (`m = 12`)** | `8.30%` | **USD 49,268.03** | **`+USD 2,658.46`** | USD 30,066.85 |
+| **Daily (`m = 365`)** | `8.33%` | **USD 49,521.64** | `+USD 2,912.07` | USD 30,221.62 |
+| **Continuous (`e^(rt)`)** | `8.33%` | **USD 49,530.32** | **`+USD 2,920.75`** | USD 30,226.92 |
 
-## Worked Examples: Lump Sum vs. Monthly Annuity
+Next, inspect our three complete 2026 multi-variable Future Value benchmarks across lump-sum, European monthly savings, and 30-year escalated retirement wealth:
 
-### Example A — Pure Lump Sum (`$10,000` at `8%` Annual for `20` Years)
-Investing **$10,000** today with zero further deposits ($PMT = 0$) at **8.0%** compounded annually ($m = 1$) for **20 years**:
-$$FV = \$10,000 \times (1.08)^{20} = \mathbf{\$46,609.57}$$
-Compounding more than quadruples the original capital (`4.66×` multiple), generating **$36,609.57** in pure compound interest (`78.5%` of the final balance).
+| 2026 FV Scenario | Inputs (PV + PMT / Rate / Horizon) | Total Contributed | Nominal FV (Growth Share) | Annuity-Due Bonus | After-Tax Nominal FV | Real Purchasing Power (`2.5%` Infl.) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Classic Lump Sum** | USD 10,000 + USD 0 · `8.0%` Annual · `20 yr` | USD 10,000.00 | **USD 46,609.57** (`78.55%` int.) | N/A | USD 46,609.57 | **USD 28,444.47** (`USD 18,165.10` drag) |
+| **EU Monthly Plan** | EUR 10,000 + EUR 300/mo (end) · `7.2%` Mo. · `20 yr` | EUR 82,000.00 | **EUR 202,154.44** (`2.47x`) | **+EUR 960.77** | EUR 202,154.44 | **EUR 123,368.98** |
+| **30-Yr Retirement** | USD 25,000 + USD 750/mo (beg., `+2%/yr`) · `7.5%` · `30 yr` · `15%` tax | USD 390,112.71 | **USD 1,473,358.51** (`3.78x`, `73.52%`) | **+USD 7,688.32** | **USD 1,310,871.64** | **USD 702,412.89** pre-tax / **USD 624,948.46** after-tax |
 
-### Example B — Lump Sum + Monthly Annuity (`$10,000` + `$500/mo` at `7%` Monthly for `20` Years)
-Starting with **$10,000** and adding **$500 at the end of every month** ($p = 12, N = 240$) at **7.0% nominal** compounded monthly ($m = 12$, `EAR = 7.229%`):
-1. **Starting Lump Sum Growth (`PV`):** $\$10,000 \times (1 + 0.07/12)^{240} = \mathbf{\$40,387.39}$
-2. **Annuity Contributions Growth (`PMT`):** $\$500 \times \frac{(1 + 0.07/12)^{240} - 1}{0.07/12} = \mathbf{\$260,463.33}$
-3. **Total Nominal Future Value (`FV`):** $\$40,387.39 + \$260,463.33 = \mathbf{\$300,850.72}$ (`$130,000` principal + `$170,850.72` compound interest — **`56.8%`** earned via compounding!)
-4. **Annuity Due & Inflation Adjustment:** Moving each `$500` deposit to the **1st of the month** boosts the ending balance to **$302,370.09** (`+$1,519.37` free extra compounding). Adjusting for **2.5% annual inflation** shows today's equivalent purchasing power is **$183,600.45**.
+Three strategic lessons stand out from these verified calculations:
 
-## Compounding Frequency Comparison (`$10,000` + `$500/mo` at `7.0%` for `20` Years)
+- **Monthly Compounding Captures 91% of Continuous Lift:** Moving from annual to monthly compounding adds **`+USD 2,658.46`** on `USD 10,000` over `20` years—capturing `91%` of the maximum possible **`+USD 2,920.75`** continuous compounding advantage.
+- **Inflation Quietly Slices 39% to 52% Off Multi-Decade Nominal FV:** Over `20` years at `2.5%` inflation, `EUR 202,154.44` nominal equals **`EUR 123,368.98`** real; over `30` years, `USD 1,473,358.51` nominal equals **`USD 702,412.89`** real pre-tax (`USD 624,948.46` after `15%` tax). Always verify real purchasing power using our [Inflation Calculator](/en/calculators/inflation-calculator).
+- **Beginning-of-Period Deposits & Step-Ups Unlock Free Compounding:** Automating deposits on day one adds **`EUR 960.77`** on the 20-year European plan and **`USD 7,688.32`** on the 30-year retirement plan—at zero extra out-of-pocket cash.
 
-| Compounding Frequency | Effective Annual Rate (`EAR`) | FV — End of Month | FV — Beginning of Month | Gain vs. Annual |
-| :--- | :---: | :---: | :---: | :---: |
-| **Annually ($m = 1$)** | 7.000% | $292,465.03 | $293,899.88 | $0.00 |
-| **Semi-Annually ($m = 2$)** | 7.122% | $296,917.76 | $298,397.39 | +$4,452.73 |
-| **Quarterly ($m = 4$)** | 7.186% | $299,252.06 | $300,755.25 | +$6,787.02 |
-| **Monthly ($m = 12$)** | 7.229% | **$300,850.72** | **$302,370.09** | +$8,385.69 |
-| **Daily ($m = 365$)** | 7.250% | $301,636.37 | $303,163.70 | +$9,171.34 |
-| **Continuous ($e^{rt}$)** | 7.251% | $301,663.23 | $303,190.83 | +$9,198.19 |
+## Connecting Future Value to Annuities, Retirement & Performance Analytics
 
-Notice the diminishing marginal gain: upgrading from annual to monthly compounding adds **+$8,385.69**, whereas jumping from daily to theoretical continuous compounding adds just **+$26.86** over 20 years.
+Translate your raw Future Value calculation into specialized financial workflows:
 
-## 3 Ways to Maximize Your Future Value in 2026
+- **Annuities, Fixed Income & Guaranteed Cash Growth:** Compare periodic accumulation and lifetime payout phases with our [Annuity Calculator](/en/calculators/annuity-calculator) and [Annuity Payout Calculator](/en/calculators/annuity-payout-calculator), or test lower-risk fixed yields across our [Savings Calculator](/en/calculators/savings-calculator), [High-Yield Savings Calculator](/en/calculators/high-yield-savings-calculator), [CD Calculator](/en/calculators/cd-calculator), and [Bond Calculator](/en/calculators/bond-calculator).
+- **Long-Term Retirement Wrappers:** Map tax-advantaged employer matches, Roth tax-free growth, and early financial independence milestones in our [401(k) Growth Calculator](/en/calculators/401k-growth-calculator), [Roth IRA Calculator](/en/calculators/roth-ira-calculator), [Retirement Calculator](/en/calculators/retirement-calculator), and [Early Retirement FIRE Calculator](/en/calculators/early-retirement-fire-calculator).
+- **Backward Return Measurement:** When evaluating completed investments or uneven cash-flow projects instead of forward projections, check geometric performance in our [CAGR Calculator](/en/calculators/cagr-calculator), [ROI Calculator](/en/calculators/roi-calculator), and [IRR Calculator](/en/calculators/irr-calculator).
 
-1. **Automate Beginning-of-Month Deposits + Annual Step-Ups:** Switching from end-of-month to beginning-of-month investing immediately unlocks annuity-due compounding, while raising contributions by even **2%–3% per year** offsets inflation and dramatically steepens your late-stage wealth curve.
-2. **Model Net Returns After Fees & Taxes:** Subtract fund expense ratios (e.g., `0.03%–0.20%` for index ETFs vs. `1.0%+` for active funds) from your expected return and enter your expected capital gains tax rate in our Advanced Adjustments panel to avoid overstating spendable wealth.
-3. **Use the Reverse Goal Solver to Anchor Monthly Targets:** Rather than guessing whether your savings rate is sufficient, plug your retirement or down-payment target into the **Reverse Goal Solver** tab to see the exact monthly deposit required today.
+## Five Best Practices for Accurate Future Value Modeling in 2026
 
-## Related Financial & Time-Value Calculators
+1. **Always Evaluate Real After-Tax FV Alongside Nominal FV:** Nominal seven-figure targets look thrilling on paper, yet `2.5%` inflation over `30` years cuts spending power by more than half (`USD 1,310,871.64 -> USD 624,948.46`).
+2. **Match Compounding Frequency to Actual Account Mechanics:** High-yield savings accounts and money markets typically compound daily or monthly, bonds pay semi-annually, and equity portfolios reflect effective annualized compounding.
+3. **Use Annuity Due (Beginning of Period) When Automating Payday Deposits:** Setting contributions on day one captures `EUR 960` to `USD 7,688+` of pure timing bonus across multi-decade horizons.
+4. **Run the Reverse Goal Solver Before Picking Asset Allocations:** Work backward from your required future balance to see whether increasing monthly savings by `USD 150` beats chasing risky excess returns.
+5. **Export the Year-by-Year CSV Schedule for Annual Reviews:** Track actual portfolio milestones against your baseline curve every January and adjust step-up percentages whenever income grows.
 
-* [Present Value Calculator](/en/calculators/present-value-calculator) — Discount future cash flows back to today's dollars using your target discount rate.
-* [Compound Interest Calculator](/en/calculators/compound-interest-calculator) — Explore daily, monthly, and custom compound interest savings growth schedules.
-* [Investment Calculator](/en/calculators/investment-calculator) — Stress-test multi-scenario portfolio returns, TER expense drag, taxes, and the 4% rule.
-* [Annuity Calculator](/en/calculators/annuity-calculator) — Analyze structured retirement accumulation and payout annuities in detail.
-* [Inflation Calculator](/en/calculators/inflation-calculator) — Measure cumulative purchasing power erosion across historical and projected CPI rates.
+## Frequently Asked Questions
+
+### What is the future value of USD 10,000 invested at 8% for 20 years?
+
+A `USD 10,000` lump sum compounding annually at `8%` for `20` years grows to a nominal Future Value of **`USD 46,609.57`** (`4.66x` multiple, with `78.55%` derived from compound interest). At `2.5%` annual inflation, real purchasing power equals **`USD 28,444.47`**—reflecting `USD 18,165.10` in inflation erosion.
+
+### How much extra Future Value does monthly or continuous compounding create vs. annual?
+
+On `USD 10,000` at `8%` nominal over `20` years, Annual compounding (`8.00%` EAR) yields `USD 46,609.57`, Semi-Annual (`8.16%`) yields `USD 48,010.21`, Quarterly (`8.24%`) yields `USD 48,754.39`, Monthly (`8.30%`) yields **`USD 49,268.03`** (`+USD 2,658.46`), Daily (`8.33%`) yields `USD 49,521.64`, and Continuous compounding yields **`USD 49,530.32`** (`+USD 2,920.75`).
+
+### What is the difference between an Ordinary Annuity and an Annuity Due in Future Value?
+
+An Ordinary Annuity invests deposits at the end of each period, whereas an Annuity Due invests at the beginning of each period—granting every deposit one additional compounding interval. On `EUR 10,000` plus `EUR 300/mo` at `7.2%` over `20` years (`EUR 202,154.44` nominal), switching to Annuity Due adds **`EUR 960.77`**; on our 30-year retirement plan, the Annuity-Due bonus reaches **`USD 7,688.32`**.
+
+### How do inflation and capital gains taxes change real after-tax Future Value?
+
+Taxes reduce realized profit at liquidation while inflation lowers every future dollar's purchasing power. On our 30-year retirement plan (`USD 25,000` + `USD 750/mo` stepped up `2%/yr` at `7.5%`), `USD 390,112.71` invested grows to **`USD 1,473,358.51`** nominal, drops to **`USD 1,310,871.64`** after `15%` tax on gains, and equals **`USD 624,948.46`** in real after-tax purchasing power at `2.5%` inflation.
+
+### How does the Reverse Goal Solver calculate the required PMT, rate, or starting PV?
+
+The Reverse Goal Solver holds your target Future Value constant and solves the TVM equation backward for whichever single input you choose—telling you the exact monthly deposit (`PMT`), upfront lump sum (`PV`), or annual return rate required to hit your target on schedule.
+
+### How are Future Value (FV) and Present Value (PV) mathematically connected?
+
+Future Value compounds today's money forward by `(1 + r/m)^(m*t)`, whereas Present Value discounts a future cash flow backward by dividing by `(1 + r/m)^(m*t)`. They are exact algebraic inverses across the five core Time Value of Money variables (`PV`, `FV`, `PMT`, `r`, `N`).
+
+### How does annual contribution escalation (growing annuity) accelerate Future Value?
+
+Stepping up monthly deposits by `2%` every year aligns saving with wage growth and turns a flat schedule into a growing annuity. Over `30` years at `7.5%`, escalating `USD 750/mo` by `2%/yr` builds `USD 390,112.71` in principal into **`USD 1,473,358.51`** (`3.78x` multiple, `73.52%` compound interest).
+
+### When should I use Future Value instead of Simple Interest or CAGR?
+
+Use Future Value to forecast forward capital accumulation from a lump sum and/or recurring payments under compound interest. Use Simple Interest only when interest never compounds on prior interest, and use CAGR to measure realized annualized growth backward across historical start and end balances.

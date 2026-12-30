@@ -1,102 +1,112 @@
 ---
-title: "Calculadora de Valor Futuro"
-metaTitle: "Calculadora de Valor Futuro y Anualidades (2026)"
-description: "Calcula el valor futuro (VF) de un capital único y aportes periódicos con capitalización anual hasta continua, TAE, poder adquisitivo real y calculador de meta."
-metaDescription: "Calcula el valor futuro (VF) de un capital único o aportes periódicos con capitalización hasta continua, TAE, poder adquisitivo real y calculador de meta."
-metaKeywords: "calculadora de valor futuro, fórmula valor futuro, valor futuro de una anualidad, interés compuesto, capitalización continua, TAE, poder adquisitivo real, planificación jubilación"
+metaTitle: "Calculadora Valor Futuro 2026: VF y Anualidad"
+metaDescription: "Calcula el valor futuro (VF) 2026 de capitales y anualidades: capitalización anual a continua, valor real tras inflación e impuestos y buscador de metas."
 faqs:
-  - question: "¿Qué diferencia existe entre realizar los aportes al inicio del período o al final?"
-    answer: "Cuando depositas al inicio de cada período (renta anticipada o prepagable), cada aportación comienza a devengar intereses desde el primer día del mes o año, obteniendo exactamente un período adicional de capitalización respecto a la modalidad vencida (al final del período). En plazos largos, esta simple disciplina incrementa el capital final sin invertir dinero extra."
-  - question: "¿Cómo afecta la frecuencia de capitalización al valor futuro y a la TAE?"
-    answer: "Cuanto mayor sea la frecuencia con que los intereses generados se incorporan al capital (diaria, mensual o continua frente a anual), mayor será la Tasa Anual Equivalente (TAE) para un mismo tipo nominal. Por ejemplo, un 7,20 % nominal capitalizado mensualmente equivale a una TAE del 7,44 %, acelerando el crecimiento compuesto del saldo."
-  - question: "¿Por qué conviene calcular tanto el valor futuro nominal como el valor futuro real?"
-    answer: "El valor futuro nominal indica la cantidad exacta de euros o dólares que aparecerá en tu cuenta al vencimiento, pero ignora la pérdida de poder adquisitivo provocada por la inflación. Descontar la inflación anual esperada revela a cuánto equivale realmente ese patrimonio en moneda de hoy."
-  - question: "¿Cómo gestiona la calculadora una frecuencia de aportes distinta a la de capitalización?"
-    answer: "Primero convierte la tasa nominal anual y su frecuencia de capitalización en una tasa efectiva equivalente ajustada al calendario exacto de tus depósitos. De este modo puedes combinar, por ejemplo, aportaciones mensuales con productos bancarios que liquidan intereses trimestral, anual o continuamente sin introducir errores de cálculo."
-  - question: "¿Cómo calculo cuánto ahorrar al mes para alcanzar un valor futuro objetivo?"
-    answer: "Abre la pestaña Calculador de Meta Inversa dentro de la herramienta e introduce el capital objetivo que deseas lograr (por ejemplo, 250.000 € o 500.000 €). El motor calcula al instante la aportación periódica exacta (PMT) o el capital inicial único (VP) necesarios con tu tasa y plazo actuales."
-  - question: "¿Qué diferencia hay entre capitalización diaria y capitalización continua (e^rt)?"
-    answer: "La capitalización continua representa el límite teórico de reinversión instantánea de intereses con una TAE igual a e^r − 1. En la práctica, el salto de capitalización anual a mensual genera miles de euros adicionales a 20 años, mientras que la brecha entre diaria y continua es mínima."
-  - question: "¿Qué es el incremento anual de aportes y por qué protege tu plan de ahorro?"
-    answer: "Incrementar automáticamente tus aportaciones periódicas entre un 2 % y un 3 % cada año compensa la inflación salarial y de precios, evitando que tu esfuerzo real de ahorro se reduzca con el paso de las décadas."
-  - question: "¿Qué tasa de rendimiento es prudente utilizar para proyectar la jubilación a 20 o 30 años?"
-    answer: "Para carteras diversificadas de renta variable global suele emplearse un rango conservador del 6 % al 8 % nominal anual (o entre un 4 % y un 5,5 % en términos reales, una vez descontada la inflación). En perfiles conservadores con alto peso en renta fija o depósitos, conviene proyectar rendimientos nominales del 2,5 % al 4 %."
+  - question: "¿Cuál es el valor futuro de USD 10,000 invertidos al 8% durante 20 años?"
+    answer: "Un capital inicial de USD 10,000 compuesto anualmente al 8% durante 20 años alcanza un Valor Futuro nominal de USD 46,609.57 (múltiplo 4.66x, con un 78.55% procedente de intereses compuestos). Descontando una inflación anual del 2.5%, su poder adquisitivo real equivale a USD 28,444.47, evidenciando USD 18,165.10 de pérdida por inflación."
+  - question: "¿Cuánto Valor Futuro adicional genera la capitalización mensual o continua frente a la anual?"
+    answer: "Sobre USD 10,000 al 8% nominal en 20 años, la capitalización Anual (8.00% TEA) produce USD 46,609.57, la Semestral (8.16%) USD 48,010.21, la Trimestral (8.24%) USD 48,754.39, la Mensual (8.30%) USD 49,268.03 (+USD 2,658.46), la Diaria (8.33%) USD 49,521.64 y la Continua (VP * e^(r*t)) USD 49,530.32 (+USD 2,920.75)."
+  - question: "¿Qué diferencia existe entre una anualidad ordinaria y una anualidad anticipada en el Valor Futuro?"
+    answer: "La anualidad ordinaria realiza cada depósito al final del período, mientras que la anualidad anticipada aporta al principio, ganando un ciclo completo adicional de capitalización en cada cuota. En EUR 10,000 más EUR 300/mes al 7.2% durante 20 años (VF nominal EUR 202,154.44), aportar al inicio añade EUR 960.77; en el plan a 30 años (USD 25,000 + USD 750/mes +2%/año), la bonificación alcanza USD 7,688.32."
+  - question: "¿Cómo reducen la inflación y los impuestos sobre ganancias el Valor Futuro neto real?"
+    answer: "El VF nominal ignora tanto la tributación sobre plusvalías como la subida de precios. En nuestra referencia de jubilación a 30 años (USD 25,000 más USD 750/mes crecientes al 2% anual al 7.5% mensual), USD 390,112.71 invertidos crecen a USD 1,473,358.51 nominales; un 15% fiscal deja USD 1,310,871.64 netos y una inflación del 2.5% sitúa el VF real neto en USD 624,948.46."
+  - question: "¿Cómo calcula el Buscador Inverso de Metas la cuota mensual, tasa o capital inicial necesario?"
+    answer: "En lugar de proyectar hacia adelante, el Buscador Inverso fija tu Valor Futuro objetivo (por ejemplo, USD 500,000 en 15 años) y despeja algebraicamente el aporte mensual (PMT), el capital inicial (VP) o la tasa anual requerida para alcanzar esa meta con exactitud."
+  - question: "¿Cómo se relacionan matemáticamente el Valor Futuro (VF) y el Valor Presente (VP)?"
+    answer: "Son funciones exactamente inversas sobre la misma línea del tiempo financiero: el Valor Futuro capitaliza un importe actual multiplicando por (1 + r/m)^(m*t), mientras el Valor Presente descuenta un flujo futuro dividiendo por el mismo factor. Conociendo cuatro de las cinco variables (VP, VF, PMT, tasa, períodos) se determina la quinta."
+  - question: "¿Cómo acelera el Valor Futuro un escalado anual de aportaciones (anualidad creciente)?"
+    answer: "Subir tu aportación periódica un 2% anual al ritmo de mejoras salariales convierte un ahorro plano en una anualidad creciente. Durante 30 años al 7.5%, escalar USD 750/mes un 2% anual eleva el capital aportado a USD 390,112.71 y lleva el VF nominal hasta USD 1,473,358.51 (3.78x, 73.52% intereses)."
+  - question: "¿Cuándo debo utilizar el Valor Futuro en vez de Interés Simple o CAGR?"
+    answer: "Usa el Valor Futuro para proyectar la acumulación compuesta hacia adelante de un capital único y/o aportaciones periódicas. Emplea Interés Simple únicamente en contratos sin capitalización de intereses y CAGR para medir el rendimiento anualizado histórico hacia atrás entre dos fechas."
 ---
 
-El **valor futuro** ($VF$) determina cuánto valdrá un capital inicial —sumado a tus aportaciones periódicas— en una fecha futura bajo un régimen de interés compuesto. Es la expresión práctica del **valor del dinero en el tiempo**: un capital disponible hoy vale más que la misma cifra dentro de varios años porque puede invertirse y generar rendimientos sobre los intereses previamente acumulados.
+# Calculadora de Valor Futuro 2026: Capital Único, Anualidad Anticipada, Capitalización Continua y VF Real
 
-Ya sea para planificar la jubilación, crear un fondo educativo o proyectar un patrimonio en euros (€) o dólares estadounidenses (USD), calcular el valor futuro permite medir con rigor el efecto del plazo, la constancia de los aportes y el desgaste real que provoca la inflación.
+El valor del dinero en el tiempo es el principio rector de las finanzas modernas: un capital invertido hoy se multiplica de forma exponencial cuando los intereses generan nuevos intereses en cada período. Sin embargo, muchas calculadoras básicas muestran únicamente un **Valor Futuro (VF)** nominal anual, ocultando el impulso de la capitalización mensual o continua, la ventaja de la **anualidad anticipada**, el escalado anual de cuotas, los impuestos a plusvalías y el poder de compra real tras inflación. Nuestra **Calculadora de Valor Futuro 2026** integra toda la matemática financiera en un motor transparente: **capital inicial más anualidades crecientes**, **anualidad ordinaria frente a anticipada**, **6 niveles de frecuencia (anual hasta continua `e^(rt)`)**, **VF real deflactado por inflación**, **VF neto tras impuestos**, **Buscador Inverso de Metas** y **exportación CSV**.
 
-## Fórmula General del Valor Futuro con Aportaciones Periódicas
+Como Valor Futuro y Valor Presente son dos caras inversas de la misma ecuación temporal, combina esta herramienta con nuestra [Calculadora de Valor Presente](/es/calculadoras/calculadora-valor-presente), [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto), [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones) y [Calculadora Financiera](/es/calculadoras/calculadora-financiera).
 
-Las carteras de ahorro combinan la capitalización de una suma inicial ($VP$) y una serie constante de aportes periódicos ($A$). Cuando la frecuencia de capitalización ($m$) difiere de la frecuencia de depósito ($p$), se obtiene primero la **tasa efectiva por período de aportación** ($i_p$):
+## Fórmula Completa de Valor Futuro (Anualidad Anticipada, Continua y VF Real)
 
-$$i_p = \left(1 + \frac{r}{m}\right)^{m/p} - 1$$
+Para un Valor Presente inicial `VP`, una cuota periódica `PMT` ingresada `m` veces al año al tipo nominal `r` (`i = r / m`), un horizonte de `t` años (`N = m * t`), indicador de momento `delta` (`0` anualidad vencida / fin de período, `1` anticipada / inicio de período) e inflación anual `pi`, el Valor Futuro discreto, continuo y real cumple:
 
-Con $N = t \cdot p$ aportes durante $t$ años, el valor futuro depende del momento del depósito:
+$$VF_{\text{nom}} = VP(1 + i)^{N} + PMT \cdot \frac{(1 + i)^{N} - 1}{i} \cdot (1 + i)^{\delta}, \qquad VF_{\text{cont}} = VP \cdot e^{rt}, \qquad VF_{\text{real}} = \frac{VF_{\text{nom}}}{(1 + \pi)^t}$$
 
-### 1. Aportes al final del período (renta vencida)
+Dos propiedades estructurales destacan en esta ecuación. Primero, cambiar de pagos al cierre (`delta = 0`) a pagos al inicio (`delta = 1`) multiplica toda la serie de cuotas por `(1 + i)`, ganando un ciclo extra de interés sobre cada depósito. Segundo, la capitalización continua (`m -> infinito`) marca el límite matemático superior `VP * e^(r * t)` para cualquier capital único. Contrasta operaciones sin capitalización o cálculos rápidos de duplicación en nuestra [Calculadora de Interés Simple](/es/calculadoras/calculadora-de-interes-simple), [Calculadora de Interés](/es/calculadoras/calculadora-de-interes), [Calculadora de Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes) y [Calculadora de la Regla del 72](/es/calculadoras/calculadora-regla-del-72).
 
-$$VF = VP \cdot (1 + i_p)^N + A \cdot \frac{(1 + i_p)^N - 1}{i_p}$$
+## Referencias Verificadas del Motor 2026: Efecto de Frecuencia y Escenarios Multi-Plazo
 
-### 2. Aportes al inicio del período (renta anticipada)
+Todas las cifras siguientes han sido verificadas directamente en nuestro motor de Valor Futuro 2026. Primero observa cómo crece un capital puro de **`USD 10,000` al `8.0%` nominal durante `20` años** (`2.5%` inflación) según la frecuencia de capitalización:
 
-$$VF_{\text{ant}} = VP \cdot (1 + i_p)^N + A \cdot \frac{(1 + i_p)^N - 1}{i_p} \cdot (1 + i_p)$$
+| Frecuencia de Capitalización (`m`) | Tasa Efectiva Anual (TEA) | Valor Futuro Nominal (20 años) | Ganancia frente a Anual | Valor Real (`2.5%` Infl.) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Anual (`m = 1`)** | `8.00%` | **USD 46,609.57** (`4.66x`) | Base | **USD 28,444.47** |
+| **Semestral (`m = 2`)** | `8.16%` | **USD 48,010.21** | `+USD 1,400.64` | USD 29,299.24 |
+| **Trimestral (`m = 4`)** | `8.24%` | **USD 48,754.39** | `+USD 2,144.82` | USD 29,753.39 |
+| **Mensual (`m = 12`)** | `8.30%` | **USD 49,268.03** | **`+USD 2,658.46`** | USD 30,066.85 |
+| **Diaria (`m = 365`)** | `8.33%` | **USD 49,521.64** | `+USD 2,912.07` | USD 30,221.62 |
+| **Continua (`e^(rt)`)** | `8.33%` | **USD 49,530.32** | **`+USD 2,920.75`** | USD 30,226.92 |
 
-### 3. Tasa Anual Equivalente (TAE) y Valor Futuro Real
+A continuación revisa tres escenarios completos que combinan capital inicial, cuotas mensuales, impuestos e inflación:
 
-Para comparar productos con distinta capitalización y descontar una inflación anual media $\pi$:
+| Escenario VF 2026 | Parámetros (VP + PMT / Tasa / Plazo) | Total Aportado | VF Nominal (Peso Intereses) | Bono Anticipada | VF Nominal Neto Imp. | Poder Adquisitivo Real (`2.5%`) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Capital Único Clásico** | USD 10,000 + USD 0 · `8.0%` Anual · `20 a.` | USD 10,000.00 | **USD 46,609.57** (`78.55%` int.) | N/A | USD 46,609.57 | **USD 28,444.47** (`USD 18,165.10` infl.) |
+| **Plan Ahorro Europa** | EUR 10,000 + EUR 300/m (fin) · `7.2%` Men. · `20 a.` | EUR 82,000.00 | **EUR 202,154.44** (`2.47x`) | **+EUR 960.77** | EUR 202,154.44 | **EUR 123,368.98** |
+| **Jubilación 30 Años** | USD 25,000 + USD 750/m (inic., `+2%/a.`) · `7.5%` · `30 a.` · `15%` imp. | USD 390,112.71 | **USD 1,473,358.51** (`3.78x`, `73.52%`) | **+USD 7,688.32** | **USD 1,310,871.64** | **USD 702,412.89** bruto / **USD 624,948.46** neto |
 
-$$\text{TAE} = \left(1 + \frac{r}{m}\right)^m - 1, \qquad VF_{\text{real}} = \frac{VF}{(1 + \pi)^t}$$
+Tres conclusiones prácticas surgen de inmediato:
 
-Definición de parámetros:
+- **La capitalización mensual captura el 91% del techo continuo:** Pasar de capitalización anual a mensual aporta **`+USD 2,658.46`** sobre `USD 10,000` en `20` años, logrando el `91%` del máximo teórico continuo (**`+USD 2,920.75`**).
+- **La inflación recorta entre un 39% y un 52% el VF nominal a largo plazo:** En `20` años al `2.5%`, `EUR 202,154.44` equivalen a **`EUR 123,368.98`** reales; en `30` años, `USD 1,473,358.51` se reducen a **`USD 702,412.89`** reales antes de impuestos (**`USD 624,948.46`** tras un `15%` fiscal). Mide el desgaste de precios en nuestra [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion).
+- **Aportar al inicio del mes añade capital sin esfuerzo extra:** Configurar pagos al día 1 suma **`EUR 960.77`** en el plan europeo de 20 años y **`USD 7,688.32`** en el plan a 30 años sin desembolsar dinero adicional.
 
-* **$VP$ y $A$:** Capital inicial invertido hoy y aportación periódica constante.
-* **$r$:** Tasa nominal anual de rendimiento en forma decimal (por ejemplo, $7,20\text{ \%} = 0,072$).
-* **$m$ y $p$:** Capitalizaciones anuales de intereses y número anual de aportes ($12$ mensual, $4$ trimestral, $1$ anual).
-* **$t$, $N$ y $\pi$:** Años de inversión, total de aportes y tasa anual de inflación estimada.
+## Aplicaciones del Valor Futuro en Rentas, Jubilación y Métricas de Retorno
 
-## Ejemplo Numérico Paso a Paso: Plan de Ahorro a 20 Años
+Conecta tus cálculos de Valor Futuro con herramientas especializadas de acumulación y retiro:
 
-Consideremos una inversión inicial de **10.000,00 €** combinada con aportaciones mensuales vencidas de **300,00 €** ($p = 12$) durante **20 años** ($N = 240$ meses), con una rentabilidad nominal anual del **7,20 %** capitalizada mensualmente ($m = 12$).
+- **Anualidades, ahorro seguro y renta fija:** Modela fases de aportación y cobro de rentas con nuestra [Calculadora de Anualidad](/es/calculadoras/calculadora-anualidad) y [Calculadora de Pagos de Anualidades](/es/calculadoras/calculadora-de-pagos-de-anualidades), o compara opciones conservadoras en la [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros), [Calculadora de Cuenta de Ahorros de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento), [Calculadora de CD](/es/calculadoras/calculadora-de-cd) y [Calculadora de Bonos](/es/calculadoras/calculadora-de-bonos).
+- **Planificación fiscal de retiro e independencia financiera:** Evalúa aportaciones empresariales, cuentas exentas y jubilación anticipada en la [Calculadora de Crecimiento 401(k)](/es/calculadoras/calculadora-de-crecimiento-401k), [Calculadora Roth IRA](/es/calculadoras/calculadora-roth-ira), [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion) y [Calculadora FIRE de Retiro Anticipado](/es/calculadoras/calculadora-fire-retiro-anticipado).
+- **Evaluación retrospectiva de rendimiento:** Para medir resultados históricos ya obtenidos o flujos irregulares, utiliza nuestra [Calculadora de CAGR](/es/calculadoras/calculadora-de-cagr), [Calculadora de ROI](/es/calculadoras/calculadora-de-roi) y [Calculadora TIR](/es/calculadoras/calculadora-tir).
 
-1. **Tasa mensual efectiva y factor compuesto:**
-   $$i_p = \frac{0,072}{12} = 0,006, \qquad (1 + 0,006)^{240} \approx 4,20257403$$
-   La TAE equivalente resulta en **7,44 %** (frente a un 7,46 % con capitalización diaria).
-2. **Crecimiento del capital inicial:**
-   $$VF_{\text{inicial}} = 10.000 \times 4,20257403 = 42.025,74\text{ €}$$
-3. **Crecimiento de las 240 cuotas mensuales vencidas:**
-   $$VF_{\text{aportes}} = 300 \times \frac{4,20257403 - 1}{0,006} = 160.128,70\text{ €}$$
-4. **Saldo final, modalidad anticipada y ajuste por inflación:**
-   $$VF = 42.025,74 + 160.128,70 = 202.154,44\text{ €}$$
-   De ese patrimonio, el inversor aportó **82.000,00 €** de su bolsillo y el interés compuesto generó **120.154,44 €** (**59,44 %** del total). Si depositara cada cuota el primer día del mes (renta anticipada), el total ascendería a **203.115,21 €** (960,77 € extra). Con una inflación media del 2,50 % anual, el poder adquisitivo equivalente hoy sería de **123.368,98 €**.
+## Cinco Buenas Prácticas para Modelar el Valor Futuro en 2026
 
-## Evolución del Valor Futuro según el Horizonte Temporal
+1. **Revisa siempre el VF Real Neto tras Impuestos:** Las metas nominales millonarias resultan engañosas cuando `2.5%` de inflación durante `30` años reduce el poder de compra a menos de la mitad (`USD 1,310,871.64 -> USD 624,948.46`).
+2. **Ajusta la frecuencia al producto real:** Cuentas remuneradas capitalizan mensual o diariamente, los bonos suelen pagar cupones semestrales y las acciones reflejan rentabilidad efectiva compuesta.
+3. **Activa anualidad anticipada al automatizar ingresos:** Invertir el primer día del mes captura entre `EUR 960` y `USD 7,688+` adicionales en plazos de 20 a 30 años.
+4. **Usa el Buscador Inverso antes de asumir riesgos innecesarios:** Comprueba si elevar tu ahorro mensual en `EUR 100–150` resulta más seguro que perseguir rentabilidades irreales.
+5. **Descarga la tabla anual en CSV para auditar avances:** Contrasta tu saldo real cada año frente a la curva planificada y ajusta tu escalado anual ante cada subida salarial.
 
-La tabla proyecta el mismo plan (10.000 € iniciales, 300 €/mes vencidos al 7,20 % nominal con capitalización mensual) entre 5 y 30 años, incluyendo su valor real con inflación del 2,50 %:
+## Preguntas Frecuentes
 
-| Horizonte | Capital Aportado | Intereses Compuestos | Valor Futuro Nominal | % por Intereses | Valor Real (Inflación 2,5 %) |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **5 años** | 28.000 € | 7.907,30 € | 35.907,30 € | 22,0 % | 31.736,83 € |
-| **10 años** | 46.000 € | 27.001,08 € | 73.001,08 € | 37,0 % | 57.028,33 € |
-| **15 años** | 64.000 € | 62.111,53 € | 126.111,53 € | 49,3 % | 87.075,66 € |
-| **20 años** | 82.000 € | 120.154,44 € | 202.154,44 € | 59,4 % | 123.368,98 € |
-| **25 años** | 100.000 € | 211.031,81 € | 311.031,81 € | 67,8 % | 167.767,63 € |
-| **30 años** | 118.000 € | 348.921,16 € | 466.921,16 € | 74,7 % | 222.601,25 € |
+### ¿Cuál es el valor futuro de USD 10,000 invertidos al 8% durante 20 años?
 
-El salto exponencial domina la segunda mitad del recorrido: entre el año 20 y el año 30, el ahorrador solo ingresa 36.000 € adicionales, pero el saldo total crece en **264.766,72 €** porque el rendimiento anual opera sobre una base acumulada mucho mayor.
+Un capital único de `USD 10,000` al `8%` compuesto anualmente durante `20` años alcanza un Valor Futuro nominal de **`USD 46,609.57`** (`4.66x`, con `78.55%` de intereses compuestos). Con una inflación del `2.5%`, su valor real en moneda actual equivale a **`USD 28,444.47`** (`USD 18,165.10` absorbidos por la inflación).
 
-## Errores Habituales al Proyectar el Valor Futuro
+### ¿Cuánto Valor Futuro adicional genera la capitalización mensual o continua frente a la anual?
 
-* **Proyectar rentabilidades brutas sin descontar comisiones:** Las comisiones anuales de gestión actúan como interés compuesto negativo. En 25 o 30 años, pagar un 1,50 % anual frente a un 0,20 % en fondos indexados reduce el patrimonio final en decenas de miles de euros; utiliza siempre tasas netas.
-* **Omitir el peaje fiscal durante la acumulación:** Los productos que tributan cada año por intereses o dividendos compuestos crecen más despacio que los vehículos de acumulación con diferimiento fiscal hasta el reembolso.
-* **Confundir media aritmética con tasa geométrica:** En mercados bursátiles volátiles, una caída del 50 % exige una subida del 100 % para recuperarse. Ese arrastre por volatilidad provoca que la tasa compuesta real sea inferior al promedio aritmético anual.
-* **Guiarse solo por el valor nominal:** Ignorar la inflación en metas a dos o tres décadas distorsiona la capacidad de consumo futura; al 2,50 % anual, los precios se duplican en menos de 29 años.
+En `USD 10,000` al `8%` nominal durante `20` años, la capitalización Anual (`8.00%` TEA) produce `USD 46,609.57`, Semestral (`8.16%`) `USD 48,010.21`, Trimestral (`8.24%`) `USD 48,754.39`, Mensual (`8.30%`) **`USD 49,268.03`** (`+USD 2,658.46`), Diaria (`8.33%`) `USD 49,521.64` y Continua **`USD 49,530.32`** (`+USD 2,920.75`).
 
-## Calculadoras Financieras Relacionadas
+### ¿Qué diferencia existe entre una anualidad ordinaria y una anualidad anticipada en el Valor Futuro?
 
-* [Calculadora de Valor Presente](/es/calculadoras/calculadora-valor-presente) — Descuenta flujos de efectivo futuros a dinero de hoy según tu tasa de descuento.
-* [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto) — Analiza el crecimiento compuesto de ahorros e inversiones con distintas frecuencias.
-* [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones) — Simula escenarios de carteras ETF, comisiones TER, impuestos y la regla del 4 %.
-* [Calculadora de Anualidad](/es/calculadoras/calculadora-anualidad) — Proyecta rentas periódicas vencidas y anticipadas para la jubilación.
-* [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion) — Mide el desgaste acumulado del poder adquisitivo a lo largo del tiempo.
+La anualidad ordinaria deposita al final de cada período y la anticipada al comienzo, otorgando un ciclo completo adicional de intereses a cada pago. Sobre `EUR 10,000` más `EUR 300/mes` al `7.2%` en `20` años (`EUR 202,154.44`), la modalidad anticipada añade **`EUR 960.77`**; en el plan a `30` años suma **`USD 7,688.32`**.
+
+### ¿Cómo reducen la inflación y los impuestos sobre ganancias el Valor Futuro neto real?
+
+Los impuestos gravan la ganancia acumulada al liquidar y la inflación reduce el poder de compra futuro. En nuestro plan de `30` años (`USD 25,000` + `USD 750/mes` escalado `2%/año` al `7.5%`), `USD 390,112.71` alcanzan **`USD 1,473,358.51`** nominales, bajan a **`USD 1,310,871.64`** tras el `15%` de impuesto y equivalen a **`USD 624,948.46`** reales netos con `2.5%` de inflación.
+
+### ¿Cómo calcula el Buscador Inverso de Metas la cuota mensual, tasa o capital inicial necesario?
+
+Fija el Valor Futuro deseado y despeja hacia atrás la incógnita que elijas —cuota periódica (`PMT`), capital inicial (`VP`) o rentabilidad anual— para confirmar si tu meta es viable dentro de tu presupuesto.
+
+### ¿Cómo se relacionan matemáticamente el Valor Futuro (VF) y el Valor Presente (VP)?
+
+El Valor Futuro capitaliza hacia adelante multiplicando por `(1 + r/m)^(m*t)` y el Valor Presente descuenta hacia atrás dividiendo por ese mismo factor. Son operaciones inversas entre las cinco variables clásicas (`VP`, `VF`, `PMT`, `r`, `N`).
+
+### ¿Cómo acelera el Valor Futuro un escalado anual de aportaciones (anualidad creciente)?
+
+Aumentar tu depósito mensual un `2%` cada año acompaña tus mejoras salariales y acelera el interés compuesto. En `30` años al `7.5%`, escalar `USD 750/mes` un `2%/año` convierte `USD 390,112.71` aportados en **`USD 1,473,358.51`** (`3.78x`, `73.52%` intereses).
+
+### ¿Cuándo debo utilizar el Valor Futuro en vez de Interés Simple o CAGR?
+
+Utiliza el Valor Futuro para proyectar capitalización compuesta hacia adelante con o sin cuotas periódicas. Usa Interés Simple cuando los intereses no se reinviertan y CAGR para medir el rendimiento histórico anualizado de inversiones pasadas.

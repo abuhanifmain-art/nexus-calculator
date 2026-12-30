@@ -659,18 +659,52 @@ const baseCalculators: CalculatorDef[] = [
     },
     title: "Investment Calculator",
     category: "Financial",
-    description: "Project future portfolio growth with compound interest, inflation-adjusted purchasing power, ETF fee drag, capital gains tax, and 4% rule passive income.",
+    description: "Project future portfolio growth with compound interest, inflation-adjusted purchasing power, ETF fee drag (TER), capital gains tax, annual contribution step-ups, and 4% rule passive income.",
     meta: {
-      title: "Investment Calculator (2026) — Compound & Real ROI",
-      description: "Free 2026 investment calculator with inflation adjustment, ETF fee drag (TER), capital gains tax, 4% rule passive income, return scenarios & CSV export.",
-      keywords: "investment calculator, compound interest calculator, inflation adjusted return, etf fee drag, 4 percent rule, future wealth projection",
-      lastUpdated: "2026-12-18"
+      title: "Investment Calculator 2026: Real ROI & 4% Rule",
+      description: "Free 2026 investment calculator with inflation adjustment, ETF fee drag (TER), capital gains tax, contribution step-ups, 4% rule passive income & CSV export.",
+      keywords: "investment calculator 2026, compound return calculator, inflation adjusted roi, etf fee drag ter, 4 percent rule passive income, portfolio projection",
+      lastUpdated: "2026-12-25"
+    },
+    translations: {
+      es: {
+        title: "Calculadora de Inversiones",
+        description: "Proyecta el crecimiento de tu cartera con interés compuesto, ajuste por inflación, comisión ETF (TER), impuestos a ganancias de capital y regla del 4%.",
+        meta: {
+          title: "Calculadora Inversiones 2026: ROI Real y 4%",
+          description: "Calcula tu cartera 2026 con interés compuesto, inflación real, comisiones ETF (TER), impuesto a plusvalías, aportaciones crecientes y renta regla del 4%.",
+          keywords: "calculadora inversiones 2026, roi real inflacion, comision etf ter, regla del 4 por ciento, interes compuesto cartera",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculatrice d’Investissement",
+        description: "Projetez la croissance de votre portefeuille avec intérêts composés, inflation réelle, frais ETF (TER), fiscalité des plus-values et rente règle des 4 %.",
+        meta: {
+          title: "Calculatrice Investissement 2026 : ROI & 4%",
+          description: "Simulez votre portefeuille 2026 : intérêts composés, pouvoir d’achat réel, frais ETF (TER), fiscalité des plus-values, règle des 4 % et export CSV.",
+          keywords: "calculatrice investissement 2026, rendement reel inflation, frais etf ter, regle des 4 pourcent, interets composes portefeuille",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Investmentanlage-Rechner",
+        description: "Berechnen Sie Depotwachstum mit Zinseszins, realer Kaufkraft nach Inflation, ETF-Kosten (TER), Abgeltungsteuer, Sparplan-Dynamik und 4-%-Entnahmeregel.",
+        meta: {
+          title: "Investmentanlage-Rechner 2026: Rendite & 4%",
+          description: "Kostenloser Investmentrechner 2026: Zinseszins, Inflation, ETF-TER-Kosten, Abgeltungsteuer, Sparplan-Dynamik, 4-%-Regel-Rente und CSV-Export.",
+          keywords: "investmentanlage rechner 2026, etf sparplan rendite ter, abgeltungsteuer zinseszins, 4 prozent regel rente, kaufkraft depot",
+          lastUpdated: "2026-12-25"
+        }
+      }
     },
     fields: [
       { id: "startingAmount", label: "Starting Principal", type: "currency", defaultValue: 10000, min: 0, max: 100000000 },
       { id: "additionalContribution", label: "Recurring Monthly Contribution", type: "currency", defaultValue: 500, min: 0, max: 1000000 },
       { id: "expectedReturnPct", label: "Expected Annual Return (%)", type: "percent", defaultValue: 7, min: -20, max: 50 },
       { id: "inflationRatePct", label: "Annual Inflation Rate (%)", type: "percent", defaultValue: 3, min: 0, max: 25 },
+      { id: "expenseRatioPct", label: "ETF Expense Ratio TER (%)", type: "percent", defaultValue: 0.05, min: 0, max: 5, step: 0.05 },
+      { id: "capitalGainsTaxPct", label: "Capital Gains Tax (%)", type: "percent", defaultValue: 15, min: 0, max: 50, step: 1 },
       { id: "yearsToGrow", label: "Investment Horizon (Years)", type: "years", defaultValue: 20, min: 1, max: 60 }
     ],
     logicModule: "financial"
@@ -1780,44 +1814,53 @@ const baseCalculators: CalculatorDef[] = [
     },
     title: "Currency Calculator",
     category: "Financial",
-    description: "Convert 160+ global currencies at live mid-market exchange rates, simulate Visa, bank, and DCC FX markups, and compare 8 major currencies side-by-side.",
+    description: "Convert 160+ global currencies at live mid-market exchange rates, simulate Visa, bank, airport, and DCC FX markups, and compare 8 major currencies side-by-side.",
     meta: {
-      title: "Currency Converter & Live Exchange Rates (2026)",
-      description: "Free live currency converter for 160+ currencies. Compare mid-market rates, Visa & bank FX markups, hidden DCC fees, and multi-currency payouts instantly.",
-      keywords: "currency converter, currency calculator, exchange rate calculator, foreign exchange calculator, visa currency converter, multi currency calculator, live exchange rates",
-      lastUpdated: "2026-12-18"
+      title: "Currency Calculator 2026: Live FX & Markup Fee",
+      description: "Free 2026 live currency converter for 160+ currencies: compare mid-market FX rates against Visa, bank wires, airport kiosks & hidden DCC markups with CSV.",
+      keywords: "currency calculator 2026, live exchange rate converter, bank fx markup fee, hidden dcc conversion fee, mid market currency rate, multi currency board",
+      lastUpdated: "2026-12-25"
+    },
+    translations: {
+      es: {
+        title: "Calculadora de Divisas",
+        description: "Convierte más de 160 divisas al tipo de cambio interbancario en vivo, simula comisiones bancarias, Visa, aeropuertos y recargos ocultos DCC al instante.",
+        meta: {
+          title: "Calculadora de Divisas 2026: Cambio y Comisión",
+          description: "Conversor de divisas 2026 para 160+ monedas: compara el tipo interbancario real frente a bancos, tarjetas Visa, casas de cambio y recargos ocultos DCC.",
+          keywords: "calculadora de divisas 2026, tipo de cambio interbancario, comision cambio moneda banco, recargo oculto dcc, conversor dolar euro",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Convertisseur de Devises",
+        description: "Convertissez 160+ devises au taux interbancaire réel, simulez les marges Visa, banques, aéroports et frais cachés DCC avec tableau multi-devises.",
+        meta: {
+          title: "Convertisseur Devises 2026 : Taux & Frais FX",
+          description: "Convertisseur de devises 2026 (160+ monnaies) : comparez le taux interbancaire réel face aux banques, cartes Visa, bureaux d’aéroport et pièges DCC.",
+          keywords: "convertisseur devises 2026, taux change interbancaire, frais change banque visa, conversion dynamique dcc, euro dollar taux reel",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Währungsrechner",
+        description: "Rechnen Sie 160+ Währungen zum echten Devisenmittelkurs um, vergleichen Sie Bank-, Visa-, Flughafen- und DCC-Aufschläge und prüfen Sie versteckte FX-Kosten.",
+        meta: {
+          title: "Währungsrechner 2026: Wechselkurs & FX-Gebühr",
+          description: "Kostenloser Währungsrechner 2026 für 160+ Währungen: echter Mittelkurs vs. Banküberweisung, Kreditkarte, Flughafen-Wechselstube & versteckte DCC-Gebühren.",
+          keywords: "waehrungsrechner 2026, devisenmittelkurs wechselkurs, bank fremdwaehrungsgebuehr, dcc wechselkursfalle, dollar euro umrechner",
+          lastUpdated: "2026-12-25"
+        }
+      }
     },
     fields: [
       { id: "amount", label: "Amount to Convert", type: "currency", defaultValue: 1000, min: 0 },
-      {
-        id: "fromCurrency",
-        label: "From Currency",
-        type: "select",
-        defaultValue: "USD",
-        options: [
-          { label: "USD — US Dollar ($)", value: "USD" },
-          { label: "EUR — Euro (€)", value: "EUR" },
-          { label: "GBP — British Pound (£)", value: "GBP" },
-          { label: "CHF — Swiss Franc", value: "CHF" },
-          { label: "CAD — Canadian Dollar", value: "CAD" },
-          { label: "JPY — Japanese Yen (¥)", value: "JPY" }
-        ]
-      },
-      {
-        id: "toCurrency",
-        label: "To Currency",
-        type: "select",
-        defaultValue: "EUR",
-        options: [
-          { label: "EUR — Euro (€)", value: "EUR" },
-          { label: "USD — US Dollar ($)", value: "USD" },
-          { label: "GBP — British Pound (£)", value: "GBP" },
-          { label: "CHF — Swiss Franc", value: "CHF" },
-          { label: "CAD — Canadian Dollar", value: "CAD" },
-          { label: "JPY — Japanese Yen (¥)", value: "JPY" }
-        ]
-      },
-      { id: "markupPct", label: "Bank / Card FX Markup (%)", type: "percent", defaultValue: 0, min: 0, max: 25, step: 0.1 }
+      { id: "fromCurrency", label: "From Currency", type: "select", defaultValue: "USD" },
+      { id: "toCurrency", label: "To Currency", type: "select", defaultValue: "EUR" },
+      { id: "markupPct", label: "Bank / Card FX Markup (%)", type: "percent", defaultValue: 2.5, min: 0, max: 25, step: 0.1 },
+      { id: "fixedFeeSource", label: "Fixed Wire / Transfer Fee", type: "currency", defaultValue: 15, min: 0, step: 1 },
+      { id: "channelPreset", label: "FX Channel Preset", type: "select", defaultValue: "traditionalBank" },
+      { id: "multiCurrencyCompare", label: "Compare Top 8 Currencies", type: "select", defaultValue: "enabled" }
     ],
     logicModule: "financial"
   },
@@ -2920,19 +2963,53 @@ Use Mode 2 to verify your business meets the 1.25x lender DSCR threshold and Mod
     },
     title: "Budget Calculator",
     category: "Financial",
-    description: "Plan your monthly or zero-based personal budget, apply 50/30/20 or 60/20/20 rules, prorate annual sinking funds, and calculate emergency-fund targets and 5-year savings growth.",
+    description: "Plan your monthly or zero-based personal budget, apply 50/30/20 or 60/20/20 rules, prorate annual sinking funds, and calculate 3–6 month emergency funds and 5-year savings growth.",
     meta: {
-      title: "Free Monthly Budget Calculator (2026) — 50/30/20",
-      description: "Free 2026 monthly & zero-based budget calculator. Plan 50/30/20 or 60/20/20 rules, sinking funds, emergency fund targets & 5-year wealth with CSV export.",
-      keywords: "budget calculator, monthly budget planner, 50/30/20 rule, zero based budget, sinking fund calculator, emergency fund, household budget",
-      lastUpdated: "2026-12-18"
+      title: "Budget Calculator 2026: 50/30/20 & Zero-Based",
+      description: "Free 2026 monthly & zero-based budget calculator: test 50/30/20 & 60/20/20 rules, prorated sinking funds, 3–6 mo emergency targets, 5-yr wealth & CSV export.",
+      keywords: "budget calculator 2026, 50 30 20 budget rule, zero based budget planner, sinking funds calculator, emergency fund target, household budget csv",
+      lastUpdated: "2026-12-25"
+    },
+    translations: {
+      es: {
+        title: "Calculadora de Presupuesto",
+        description: "Organiza tu presupuesto mensual o base cero con las reglas 50/30/20 y 60/20/20, fondos de previsión anual, meta de emergencia y patrimonio a 5 años.",
+        meta: {
+          title: "Calculadora Presupuesto 2026: 50/30/20 Mensual",
+          description: "Planifica tu presupuesto mensual 2026 con las reglas 50/30/20, 60/20/20 o base cero: fondos de previsión, fondo de emergencia 6 meses, ahorro a 5 años y CSV.",
+          keywords: "calculadora presupuesto 2026, regla 50 30 20 mensual, presupuesto base cero, fondo de emergencia 6 meses, gastos fijos y ahorro",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculateur de Budget",
+        description: "Établissez votre budget mensuel ou base zéro (règles 50/30/20 et 60/20/20), provisionnez vos dépenses annuelles, fonds d’urgence 6 mois et épargne à 5 ans.",
+        meta: {
+          title: "Calculateur Budget 2026 : Règle 50/30/20",
+          description: "Planifiez votre budget mensuel 2026 (50/30/20, 60/20/20 ou budget base zéro) : provisions annuelles, épargne de précaution 6 mois, capital à 5 ans et CSV.",
+          keywords: "calculateur budget 2026, regle 50 30 20 budget, budget base zero mensuel, epargne de precaution 6 mois, gestion finances personnelles",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Budgetrechner",
+        description: "Planen Sie Ihr Monatsbudget nach der 50/30/20-, 60/20/20- oder Null-Basis-Regel inklusive Rücklagen für Jahreskosten, Notgroschen und 5-Jahres-Vermögen.",
+        meta: {
+          title: "Budgetrechner 2026: 50/30/20 & Haushaltsplan",
+          description: "Kostenloser Budgetrechner 2026 für 50/30/20-, 60/20/20- & Null-Basis-Haushaltspläne: Rücklagen, 6-Monats-Notgroschen, Sparquote, 5-Jahres-Aufbau & CSV.",
+          keywords: "budgetrechner 2026, 50 30 20 regel haushaltsplan, notgroschen berechnen 6 monate, ruecklagen jahreskosten, monatsbudget rechner",
+          lastUpdated: "2026-12-25"
+        }
+      }
     },
     fields: [
       { id: "primaryIncome", label: "Primary Monthly Net Income", type: "currency", defaultValue: 5000, min: 0, max: 1000000 },
       { id: "housing", label: "Housing (Rent / Mortgage)", type: "currency", defaultValue: 1350, min: 0, max: 500000 },
       { id: "groceries", label: "Essential Groceries", type: "currency", defaultValue: 380, min: 0, max: 100000 },
-      { id: "diningOut", label: "Dining Out & Discretionary Wants", type: "currency", defaultValue: 1150, min: 0, max: 100000 },
-      { id: "retirementInvest", label: "Monthly Savings & Investments", type: "currency", defaultValue: 1000, min: 0, max: 500000 }
+      { id: "diningOut", label: "Discretionary Wants", type: "currency", defaultValue: 1150, min: 0, max: 100000 },
+      { id: "retirementInvest", label: "Monthly Savings & Investments", type: "currency", defaultValue: 1000, min: 0, max: 500000 },
+      { id: "annualSinking", label: "Annual Sinking Funds", type: "currency", defaultValue: 1440, min: 0, max: 200000 },
+      { id: "budgetRule", label: "Budget Rule Framework", type: "select", defaultValue: "50-30-20" }
     ],
     logicModule: "financial"
   },
@@ -3478,19 +3555,53 @@ An annuity payout converts a retirement lump sum into structured periodic income
     },
     title: "Debt Consolidation Calculator",
     category: "Financial",
-    description: "Compare multiple high-APR credit cards and loans against one consolidation loan. Calculate True APR with origination fees, stretch-trap risks, payoff timeline, and net interest savings.",
+    description: "Compare multiple high-APR credit cards and loans against one fixed consolidation loan. Calculate True APR with origination fees, stretch-trap risks, payoff timeline, and net interest savings.",
     meta: {
-      title: "Debt Consolidation Calculator: APR & Savings (2026)",
-      description: "Free Debt Consolidation Calculator: compare multi-card APRs against one fixed loan. Check true APR with fees, term stretch traps, payoff dates & net savings.",
-      keywords: "debt consolidation calculator, credit card consolidation calculator, debt consolidation loan calculator, true APR with origination fee, consolidate credit card debt",
-      lastUpdated: "2026-12-18"
+      title: "Debt Consolidation Calculator 2026: True APR",
+      description: "Free 2026 debt consolidation calculator: compare multi-card APRs vs. one fixed loan, check true APR with origination fees, stretch traps & net savings.",
+      keywords: "debt consolidation calculator 2026, credit card consolidation loan, true apr origination fee, term stretch trap, reunificacion deudas, umschuldung",
+      lastUpdated: "2026-12-25"
+    },
+    translations: {
+      es: {
+        title: "Calculadora de Consolidación de Deuda",
+        description: "Compara tarjetas revolving y préstamos de alto interés frente a un único crédito de reunificación: TAE real con comisiones, trampa del plazo y ahorro neto.",
+        meta: {
+          title: "Consolidación de Deuda 2026: TAE Real y Ahorro",
+          description: "Calcula tu reunificación de deudas 2026: compara tarjetas y préstamos frente a un préstamo fijo, verifica la TAE real con comisión de apertura y ahorro neto.",
+          keywords: "consolidacion de deuda 2026, reunificacion de deudas calculadora, tae real comision apertura, unificar tarjetas revolving, ahorro intereses",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculateur de Consolidation de Dettes",
+        description: "Comparez plusieurs crédits renouvelables face à un rachat de crédits unique : TAEG réel avec frais de dossier, piège d’allongement de durée et gain total.",
+        meta: {
+          title: "Consolidation de Dettes 2026 : TAEG & Gains",
+          description: "Simulez un rachat de crédits 2026 : comparez vos cartes et prêts face à une mensualité unique, vérifiez le TAEG avec frais de dossier et les gains nets.",
+          keywords: "consolidation de dettes 2026, rachat de credits simulateur, taeg reel frais dossier, regroupement credits renouvelables, gain interets",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Schuldenkonsolidierungsrechner",
+        description: "Vergleichen Sie Dispo, Kreditkarten und Ratenkredite mit einem Umschuldungskredit: echter Effektivzins mit Gebühren, Laufzeitfalle und Netto-Zinsersparnis.",
+        meta: {
+          title: "Schuldenkonsolidierung 2026: Effektivzins",
+          description: "Kostenloser Umschuldungsrechner 2026: Bündeln Sie Kreditkarten & Dispo in einen Ratenkredit, prüfen Sie Effektivzins mit Gebühren, Laufzeitfalle & Ersparnis.",
+          keywords: "schuldenkonsolidierung 2026, umschuldungsrechner kreditkarten dispo, effektivzins gebuehren, kredite zusammenfassen ersparnis",
+          lastUpdated: "2026-12-25"
+        }
+      }
     },
     fields: [
       { id: "totalBalance", label: "Combined Debt Balance", type: "currency", defaultValue: 10000, min: 0 },
       { id: "weightedAprPct", label: "Current Weighted Avg APR (%)", type: "percent", defaultValue: 23.5, min: 0, max: 100, step: 0.1 },
+      { id: "currentMonthlyTotal", label: "Current Combined Monthly Payment", type: "currency", defaultValue: 330, min: 0 },
       { id: "newAprPct", label: "New Consolidation Loan APR (%)", type: "percent", defaultValue: 10.0, min: 0, max: 60, step: 0.1 },
       { id: "newTermMonths", label: "New Loan Term (Months)", type: "number", defaultValue: 36, min: 6, max: 180, step: 6 },
-      { id: "originationFeePct", label: "Origination / Transfer Fee (%)", type: "percent", defaultValue: 0, min: 0, max: 20, step: 0.25 }
+      { id: "originationFeePct", label: "Origination / Transfer Fee (%)", type: "percent", defaultValue: 0, min: 0, max: 20, step: 0.25 },
+      { id: "rollFeesIntoLoan", label: "Roll Fees Into New Loan", type: "select", defaultValue: "false" }
     ],
     logicModule: "financial"
   },
@@ -4211,32 +4322,53 @@ Because bond prices and yields move in opposite directions, understanding the re
     },
     title: "Future Value Calculator",
     category: "Financial",
-    description: "Calculate the future value (FV) of a lump sum and periodic annuity with annual to continuous compounding, inflation-adjusted real purchasing power, and a reverse goal solver.",
+    description: "Calculate the future value (FV) of a lump sum and periodic annuity (ordinary vs. annuity due) with annual to continuous compounding, inflation-adjusted real FV, and a reverse goal solver.",
     meta: {
-      title: "Future Value Calculator (FV) & Annuity (2026)",
-      description: "Free Future Value (FV) calculator for lump sums & annuities. Compare annual to continuous compounding, inflation-adjusted real FV, and goal solver instantly.",
-      keywords: "future value calculator, fv calculator, future value of an annuity calculator, future value of a lump sum, compound interest, continuous compounding, real future value",
-      lastUpdated: "2026-12-18"
+      title: "Future Value Calculator 2026: FV & Real Annuity",
+      description: "Free 2026 future value (FV) calculator for lump sums & annuities: compare annual to continuous compounding, inflation-adjusted real FV, taxes & goal solver.",
+      keywords: "future value calculator 2026, fv annuity due calculator, continuous compounding fv, real future value inflation, reverse fv goal solver, time value money",
+      lastUpdated: "2026-12-25"
+    },
+    translations: {
+      es: {
+        title: "Calculadora de Valor Futuro",
+        description: "Calcula el valor futuro (VF) de un capital único y anualidades ordinarias o anticipadas, compara capitalización anual a continua, VF real ajustado y metas.",
+        meta: {
+          title: "Calculadora Valor Futuro 2026: VF y Anualidad",
+          description: "Calcula el valor futuro (VF) 2026 de capitales y anualidades: capitalización anual a continua, valor real tras inflación e impuestos y buscador de metas.",
+          keywords: "calculadora valor futuro 2026, valor futuro anualidad anticipada, capitalizacion continua vf, valor futuro real inflacion, meta ahorro",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculateur de Valeur Future",
+        description: "Calculez la valeur future (VF) d’un capital et de versements périodiques (terme échu ou d’avance), capitalisation annuelle à continue, VF réelle et objectif.",
+        meta: {
+          title: "Calculateur Valeur Future 2026 : VF & Rente",
+          description: "Calculez la valeur future (VF) 2026 d’un capital et d’une annuité : capitalisation annuelle à continue, pouvoir d’achat réel après inflation et objectif.",
+          keywords: "calculateur valeur future 2026, valeur future annuite, capitalisation continue vf, valeur future reelle inflation, simulateur objectif capital",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Zukunftswert-Rechner",
+        description: "Berechnen Sie den Zukunftswert (Endwert / FV) von Einmalanlagen und Sparraten (vorschüssig vs. nachschüssig), jährlicher bis stetiger Verzinsung & Realwert.",
+        meta: {
+          title: "Zukunftswert-Rechner 2026: Endwert & Rente",
+          description: "Kostenloser Zukunftswert-Rechner 2026 (FV): Einmalanlage & Renten-Endwert, jährliche bis stetige Verzinsung, realer Endwert nach Inflation & Ziel-Solver.",
+          keywords: "zukunftswert rechner 2026, endwert berechnen vorschuessig nachschuessig, stetige verzinsung endwert, realer zukunftswert inflation",
+          lastUpdated: "2026-12-25"
+        }
+      }
     },
     fields: [
       { id: "presentValue", label: "Present Value (Starting Amount)", type: "currency", defaultValue: 10000, min: 0 },
       { id: "periodicDeposit", label: "Periodic Deposit (PMT)", type: "currency", defaultValue: 500, min: 0 },
-      { id: "annualRatePct", label: "Nominal Annual Rate (%)", type: "percent", defaultValue: 7, min: -50, max: 100, step: 0.1 },
+      { id: "annualRatePct", label: "Nominal Annual Rate (%)", type: "percent", defaultValue: 7.5, min: -50, max: 100, step: 0.1 },
       { id: "years", label: "Time Horizon (Years)", type: "years", defaultValue: 20, min: 0.1, max: 100, step: 0.5 },
-      {
-        id: "compoundingFrequency",
-        label: "Compounding Frequency",
-        type: "select",
-        defaultValue: "monthly",
-        options: [
-          { label: "Monthly (12x/yr)", value: "monthly" },
-          { label: "Annually (1x/yr)", value: "annually" },
-          { label: "Semi-Annually (2x/yr)", value: "semiannually" },
-          { label: "Quarterly (4x/yr)", value: "quarterly" },
-          { label: "Daily (365x/yr)", value: "daily" },
-          { label: "Continuous (e^rt)", value: "continuous" }
-        ]
-      }
+      { id: "compoundingFrequency", label: "Compounding Frequency", type: "select", defaultValue: "monthly" },
+      { id: "inflationRatePct", label: "Annual Inflation Rate (%)", type: "percent", defaultValue: 2.5, min: 0, max: 25, step: 0.25 },
+      { id: "capitalGainsTaxPct", label: "Capital Gains Tax (%)", type: "percent", defaultValue: 15, min: 0, max: 50, step: 1 }
     ],
     logicModule: "financial"
   },

@@ -1,95 +1,103 @@
 ---
-title: "Calculadora de Presupuesto Personal y Familiar"
-metaTitle: "Calculadora de Presupuesto (2026) — Regla 50/30/20"
-description: "Crea y analiza tu presupuesto mensual o base cero con la regla 50/30/20 o 60/20/20. Controla ingresos netos, fondos anuales (÷ 12), fondo de emergencia y ahorro."
-metaDescription: "Calculadora gratuita de presupuesto mensual y base cero 2026. Aplica la regla 50/30/20 o 60/20/20, fondos anuales (÷ 12), fondo de emergencia y exporta CSV."
-metaKeywords: "calculadora de presupuesto, presupuesto mensual personal, regla 50 30 20, presupuesto base cero, fondo de emergencia, control de gastos, finanzas personales"
+metaTitle: "Calculadora Presupuesto 2026: 50/30/20 Mensual"
+metaDescription: "Planifica tu presupuesto mensual 2026 con las reglas 50/30/20, 60/20/20 o base cero: fondos de previsión, fondo de emergencia 6 meses, ahorro a 5 años y CSV."
 faqs:
-  - question: "¿Debo usar mi salario bruto o mi ingreso neto al crear un presupuesto mensual?"
-    answer: "Utilice siempre el ingreso neto disponible, es decir, el dinero que ingresa realmente en su cuenta bancaria tras descontar impuestos sobre la renta, cotizaciones a la seguridad social y retenciones obligatorias. Presupuestar sobre el salario bruto genera un espejismo de liquidez y conduce sistemáticamente al déficit."
-  - question: "¿Qué gastos pertenecen a necesidades y cuáles a deseos en la regla 50/30/20?"
-    answer: "Las necesidades abarcan compromisos indispensables para mantener el hogar y evitar impagos: alquiler o hipoteca, alimentación básica en supermercado, suministros, transporte esencial, seguros, salud y cuotas mínimas de deuda. Los deseos incluyen ocio, restaurantes, cafés, suscripciones de entretenimiento, viajes y compras discrecionales."
-  - question: "¿Cómo incluyo gastos anuales o irregulares como seguros e impuestos municipales?"
-    answer: "Cree un fondo de provisión mensual (sinking fund): introduzca sus pagos anuales previsibles (seguro del automóvil, IBI, revisiones mecánicas o regalos) en el bloque de Fondos Anuales de la calculadora y esta los dividirá automáticamente entre 12 para reservar esa cuota cada mes."
-  - question: "¿Qué debo hacer si mis necesidades básicas superan el 50 % de mis ingresos?"
-    answer: "En ciudades con vivienda encarecida es frecuente que los gastos esenciales alcancen el 60 %. Active el modo 60/20/20 en la calculadora para absorber el sobrecoste desde el bloque de deseos (20 %) sin sacrificar el 20 % destinado a ahorro e inversión."
-  - question: "¿Cuál es el tamaño adecuado para un fondo de emergencia dentro del presupuesto?"
-    answer: "El objetivo estándar equivale a entre 3 y 6 meses de sus gastos estrictamente esenciales (necesidades), no de sus ingresos totales. Para hogares con ingresos variables o autónomos conviene ampliar ese colchón hasta entre 6 y 9 meses en una cuenta remunerada líquida."
-  - question: "¿Qué es un presupuesto de base cero y cómo aplicarlo aquí?"
-    answer: "Un presupuesto de base cero asigna un destino concreto a cada euro o dólar de ingreso neto antes de empezar el mes, de forma que Ingresos menos Gastos menos Ahorro sea igual a 0. Use el botón 'Asignar Excedente al Ahorro' para transferir automáticamente cualquier saldo libre a sus metas."
-  - question: "¿Dónde clasifico las cuotas mínimas de préstamos frente a amortizaciones extra?"
-    answer: "La cuota contractual mínima obligatoria de un préstamo o tarjeta es una Necesidad (50 %) porque su impago provoca intereses de demora y morosidad. Cualquier pago adicional voluntario por encima del mínimo cuenta dentro del 20 % de Ahorro y Desendeudamiento."
-  - question: "¿Por qué la calculadora separa el gasto real del ahorro?"
-    answer: "El ahorro y las amortizaciones extraordinarias aumentan su patrimonio neto, no son dinero consumido. Separar el Gasto Real (Necesidades + Deseos) del Ahorro Planificado permite ver con exactitud su tasa real de ahorro y proyectar su capital acumulado a 5 años."
+  - question: "¿Cómo funciona la regla de presupuesto 50/30/20 con USD 5,000 netos al mes?"
+    answer: "La regla 50/30/20 destina hasta un 50% (USD 2,500) a Necesidades básicas, 30% (USD 1,500) a Deseos discrecionales y al menos 20% (USD 1,000) a Ahorro o amortización extra de deudas. En nuestro perfil equilibrado de USD 5,000, las Necesidades suman USD 2,450 (49.0%), los Deseos USD 1,150 (23.0%), el Ahorro planificado USD 1,000 (20.0%) y sobran USD 400 (8.0%), elevando el ahorro efectivo a USD 1,400/mes (28.0%) con puntuación 100/100."
+  - question: "¿Cuándo conviene cambiar del 50/30/20 a un presupuesto 60/20/20 o 50/20/30 base cero?"
+    answer: "En ciudades de alto coste donde la vivienda absorbe entre el 32% y el 38% del ingreso neto, el modelo 60/20/20 (60% Necesidades, 20% Deseos, 20% Ahorro) resulta mucho más realista: sobre USD 6,500/mes netos, nuestro perfil base cero asigna USD 3,900 a Necesidades (33.85% vivienda), USD 1,300 a Deseos y USD 1,300 a Ahorro con USD 0 sin asignar. Para liquidar deudas caras rápidamente, el esquema 50/20/30 reserva el 30% (USD 1,260 sobre USD 4,200/mes) a deudas y ahorro."
+  - question: "¿Qué son los fondos de previsión (sinking funds) y por qué evitan descuadres mensuales?"
+    answer: "Los fondos de previsión dividen gastos anuales predecibles —como seguro del coche, impuestos municipales, mantenimiento, viajes o matrículas— entre 12 meses para ahorrar una cuota fija mensual. Reservar USD 120/mes (USD 1,440/año) en el plan equilibrado o USD 350/mes (USD 4,200/año) en el plan familiar impide que facturas estacionales rompan tu mes."
+  - question: "¿De cuánto debe ser mi fondo de emergencia de 3 a 6 meses?"
+    answer: "El fondo de emergencia se calcula exclusivamente sobre tus Necesidades mensuales esenciales, nunca sobre el salario bruto ni el ocio. Con USD 2,450/mes de Necesidades en el perfil de USD 5,000, el colchón de 3 meses es de USD 7,350 y el de 6 meses de USD 14,700; en el perfil familiar de USD 8,500 (USD 4,830/mes en Necesidades), la meta de 6 meses asciende a USD 28,980."
+  - question: "¿Cuánto patrimonio a 5 años puede construir un presupuesto mensual constante?"
+    answer: "Invertir tu ahorro presupuestado a un 5%–6% anual genera cifras contundentes en cinco años. En el perfil equilibrado de USD 5,000 al 5%, ahorrar USD 1,000/mes acumula USD 68,006.08, y sumar el excedente de USD 400/mes eleva el capital a USD 95,208.52. En el perfil familiar de USD 8,500, USD 1,850/mes alcanzan USD 129,074.56 (USD 130,469.96 con excedente)."
+  - question: "¿Debo elaborar mi presupuesto mensual sobre el salario bruto o sobre el neto disponible?"
+    answer: "Siempre sobre el salario neto que entra efectivamente en tu cuenta bancaria tras retenciones de IRPF, seguridad social y descuentos de nómina. Presupuestar sobre ingresos brutos sobrestima el efectivo real entre un 20% y un 35% y provoca déficits recurrentes con tarjeta de crédito."
+  - question: "¿Cuál es el porcentaje máximo recomendado de vivienda sobre ingresos netos en 2026?"
+    answer: "Mantener el alquiler o la hipoteca por debajo del 28% al 30% del ingreso neto mensual protege tu capacidad de ahorro (27.0% en nuestro perfil equilibrado). Si el mercado inmobiliario te lleva al 33%–35% (como el 33.85% en el perfil HCOL), compensa recortando Deseos al 20% sin sacrificar tu 20% de ahorro."
+  - question: "¿Cómo funciona el presupuesto base cero para asignar cada dólar o euro y frenar el gasto hormiga?"
+    answer: "En el presupuesto base cero se cumple Ingresos Netos menos Necesidades, Deseos, Fondos de Previsión y Ahorro igual a cero (Excedente sin asignar = USD 0). Al dar un destino explícito a cada unidad monetaria antes de iniciar el mes, evitas que los sobrantes en cuenta corriente desaparezcan en compras impulsivas."
 ---
 
-Administrar con acierto las finanzas del hogar no depende solo del salario, sino de cómo se distribuye cada euro o dólar entre obligaciones esenciales, consumo discrecional y acumulación patrimonial. Sin un control estructurado, las suscripciones olvidadas y las facturas anuales imprevistas erosionan silenciosamente la capacidad de ahorro.
+# Calculadora de Presupuesto 2026: Reglas 50/30/20, 60/20/20, Base Cero y Patrimonio a 5 Años
 
-Nuestra **Calculadora de Presupuesto Personal y Familiar** desglosa su ingreso mensual neto en nueve partidas (vivienda, alimentación, transporte, servicios básicos, seguros, salud, deudas, gastos personales y ahorro), calcula al instante su flujo de caja neto y contrasta su estructura real frente a la **regla 50/30/20**.
+Un presupuesto personal eficaz no es una lista de prohibiciones, sino una arquitectura de flujo de caja que blinda tus gastos esenciales, prorratea facturas anuales antes de que lleguen, construye tu colchón de emergencia y transforma el margen mensual en riqueza compuesta. Nuestra **Calculadora de Presupuesto 2026** va mucho más allá de una hoja básica de gastos: alterna al instante entre las reglas **50/30/20**, **60/20/20 (Ciudades de Alto Coste)**, **50/20/30 (Eliminación de Deudas)** y **Presupuesto Base Cero**, prorratea automáticamente tus **fondos de previsión anual (sinking funds)**, audita tu **ratio de vivienda** y tu **fondo de emergencia de 3 a 6 meses**, proyecta tu **patrimonio compuesto a 5 años** (con y sin barrido de excedente), calcula tu **índice de salud financiera (0–100)** y ofrece **exportación CSV**.
 
-## Estructura del Presupuesto y Categorías de Gasto
+Antes de introducir tus partidas, confirma exactamente tu ingreso disponible neto mensual con nuestra [Calculadora de Salario Neto](/es/calculadoras/calculadora-de-salario-neto), [Calculadora de Salario](/es/calculadoras/calculadora-de-salario), [Calculadora de Salario Quincenal](/es/calculadoras/calculadora-de-salario-quincenal), [Calculadora de Salario por Hora a Anual](/es/calculadoras/calculadora-de-salario-por-hora-a-anual), [Calculadora de Salario Anual a por Hora](/es/calculadoras/calculadora-de-salario-anual-a-por-hora), [Calculadora de Horas Extras](/es/calculadoras/calculadora-de-horas-extras) y [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos).
 
-Todo presupuesto riguroso parte del **ingreso neto disponible** ($I_n$): la liquidez depositada en cuenta tras impuestos y cotizaciones obligatorias. Si sus ingresos varían por comisiones o actividad por cuenta propia, tome como referencia el promedio de sus tres meses más bajos del último año.
+## Fórmula de Presupuesto Base Cero, Fondo de Emergencia y Riqueza a 5 Años
 
-Las partidas de la herramienta se agrupan en tres bloques operativos:
+Todo presupuesto mensual parte del ingreso neto `Y_neto`, descuenta las Necesidades esenciales `N` (incluyendo la cuota mensual de fondos de previsión anual `S_anual / 12`), los Deseos `W` y el Ahorro o pago extra de deuda planificado `P_ahorro`, obteniendo un excedente no asignado `U` que puede sumarse al ahorro compuesto durante `60` meses a una rentabilidad mensual `r`:
 
-* **Necesidades esenciales ($G_{\text{nec}}$):** Alquiler o hipoteca, alimentación básica, transporte imprescindible, suministros (luz, agua, gas, internet), seguros obligatorios, salud y cuotas mínimas de préstamos o tarjetas.
-* **Deseos y ocio ($G_{\text{des}}$):** Restaurantes, plataformas digitales, viajes, gimnasio y compras no esenciales. Constituyen la principal válvula de ajuste cuando se requiere recuperar liquidez.
-* **Ahorro e inversión ($A_{\text{ah}}$):** Aportaciones al fondo de emergencia, inversión periódica en fondos indexados o planes de pensiones, y amortizaciones extraordinarias por encima de la cuota mínima de deuda.
+$$U = Y_{\text{neto}} - \left(N + \frac{S_{\text{anual}}}{12} + W + P_{\text{ahorro}}\right), \qquad FE_6 = 6 \cdot \left(N + \frac{S_{\text{anual}}}{12}\right), \qquad VF_{5\text{a}} = (P_{\text{ahorro}} + \max(0, U)) \cdot \frac{(1+r)^{60} - 1}{r}$$
 
-## Fórmulas de Control Presupuestario
+Cuando `U = 0`, logras un **presupuesto base cero** donde cada euro o dólar tiene un propósito decidido antes de empezar el mes. Complementa tu meta de reserva `FE_6` con nuestra [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros) y [Calculadora de Cuenta de Ahorros de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento), vigilando siempre el impacto de los precios con la [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion).
 
-El equilibrio matemático del presupuesto doméstico se mide mediante dos grupos de ecuaciones:
+## Referencias Verificadas del Motor 2026 en Cuatro Perfiles de Hogar
 
-### 1. Flujo de Caja Neto y Regla 50/30/20
+Todos los datos siguientes han sido validados directamente en nuestro motor de presupuesto 2026 para cuatro realidades domésticas diferentes:
 
-$$S_{\text{neto}} = I_n - (G_{\text{nec}} + G_{\text{des}} + A_{\text{ah}})$$
+| Perfil Doméstico 2026 | Ingreso Neto y Regla | Necesidades (% / Vivienda) | Deseos (%) | Ahorro Planificado + Excedente | Previsión Anual | Emergencia 6 Meses | Riqueza 5 Años (Plan / Total) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Equilibrado 50/30/20** | USD 5,000 (`50/30/20`) | USD 2,450 (`49.0%` / `27.0%`) | USD 1,150 (`23.0%`) | USD 1,000 + USD 400 (`28.0%` ef.) | USD 120/mes | **USD 14,700** | USD 68,006.08 / **USD 95,208.52** |
+| **Ciudad Cara Base Cero** | USD 6,500 (`60/20/20`) | USD 3,900 (`60.0%` / `33.85%`) | USD 1,300 (`20.0%`) | USD 1,300 + USD 0 (`20.0%`) | Incluido | **USD 23,400** | **USD 90,701.04** (Nota `97/100`) |
+| **Familia en Crecimiento** | USD 8,500 (Personal.) | USD 4,830 (`56.82%`) | USD 1,800 (`21.18%`) | USD 1,850 + excedente (`21.76%+`) | USD 350/mes | **USD 28,980** | USD 129,074.56 / **USD 130,469.96** |
+| **Plan Antideudas** | USD 4,200 (`50/20/30`) | USD 2,240 (`53.33%`) | USD 600 (`14.29%`) | USD 1,260 + excedente (`30.0%+`) | Incluido | **USD 13,440** | USD 85,687.66 / **USD 92,488.27** |
 
-$$\text{Meta}_{50} = 0,50 \cdot I_n, \qquad \text{Meta}_{30} = 0,30 \cdot I_n, \qquad \text{Meta}_{20} = 0,20 \cdot I_n$$
+Cuatro enseñanzas de alto impacto se desprenden de estos escenarios verificados:
 
-### 2. Tasa de Ahorro, Fondo de Provisión y Ratio de Endeudamiento
+- **Invertir el excedente sin asignar añade USD 27,202 en 5 años:** En el perfil equilibrado de `USD 5,000/mes` (nota `100/100`, fondo de 3 meses `USD 7,350`, 6 meses `USD 14,700`), ahorrar `USD 1,000/mes` al `5%` genera `USD 68,006.08`, pero transferir también el excedente de `USD 400/mes` eleva el patrimonio en cinco años a **`USD 95,208.52`**.
+- **El modelo 60/20/20 resuelve alquileres caros sin hundir el ahorro:** Cuando la vivienda consume el `33.85%` del ingreso neto (`USD 6,500/mes`), forzar un `50%` en Necesidades fracasa al primer mes. Ajustar a `60/20/20` base cero (`USD 0` sin asignar) protege el `20%` de ahorro (`USD 1,300/mes`) y construye **`USD 90,701.04`** en 5 años al `6%`.
+- **Los fondos de previsión neutralizan los meses «inesperados»:** Seguros anuales, revisiones del vehículo, impuestos y vacaciones son gastos seguros en fecha conocida. Reservar `USD 120/mes` (`USD 1,440/año`) en el plan equilibrado o `USD 350/mes` (`USD 4,200/año`) en el familiar estabiliza tu tesorería todo el año.
+- **El modo 50/20/30 acelera la salida de deudas:** Reducir Deseos al `14.29%` (`USD 600/mes` sobre `USD 4,200` netos) libera `USD 1,260/mes` (`30.0%`) para liquidar tarjetas y acumular entre **`USD 85,687.66` y `USD 92,488.27`** en mejora patrimonial a cinco años.
 
-$$T_{\text{ah}} = \left(\frac{A_{\text{ah}}}{I_n}\right) \times 100\%, \qquad P_{\text{mensual}} = \frac{\sum G_{\text{anuales}}}{12}, \qquad R_{\text{end}} = \left(\frac{D_{\text{mensual}}}{I_n}\right) \times 100\%$$
+## Conecta Vivienda, Deudas e Independencia Financiera a tu Presupuesto
 
-Donde cada símbolo representa:
+Dado que vivienda y cuotas financieras concentran entre el 55% y el 75% de los desembolsos de un hogar, evalúa tus partidas mayores con calculadoras específicas:
 
-* **$I_n$**: Ingreso mensual neto total del individuo o unidad familiar.
-* **$G_{\text{nec}}$, $G_{\text{des}}$ y $A_{\text{ah}}$**: Gasto mensual en necesidades, deseos y ahorro o inversión.
-* **$S_{\text{neto}}$**: Saldo libre mensual. Si es negativo indica déficit; si vale cero ($S_{\text{neto}} = 0$), configura un **presupuesto de base cero**, donde cada unidad monetaria tiene destino asignado antes de empezar el mes.
-* **$T_{\text{ah}}$**: Porcentaje del ingreso neto efectivamente capitalizado hacia patrimonio o reservas.
-* **$P_{\text{mensual}}$**: Cuota mensual reservada para prorratear pagos anuales irregulares ($\sum G_{\text{anuales}}$).
-* **$R_{\text{end}}$**: Ratio de endeudamiento ($D_{\text{mensual}}$ suma cuotas de vivienda y préstamos), cuyo techo prudencial oscila entre el **$30\text{ \%}$ y el $35\text{ \%}$**.
+- **Límites seguros de vivienda y automóvil:** Antes de firmar contrato o hipoteca, verifica tu techo mensual en la [Calculadora de Alquiler](/es/calculadoras/calculadora-de-alquiler), compara comprar frente a arrendar en la [Calculadora Alquilar vs. Comprar](/es/calculadoras/calculadora-alquilar-vs-comprar), mide tu capacidad en la [Calculadora de Asequibilidad de Vivienda](/es/calculadoras/calculadora-asequibilidad-vivienda) y la [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas), y controla tu cuota de coche en la [Calculadora de Préstamo de Auto](/es/calculadoras/calculadora-prestamo-auto).
+- **Erradicación estratégica de deuda cara:** Dirige tu bloque del `20%–30%` con nuestra [Calculadora de Pago de Deudas](/es/calculadoras/calculadora-pago-deudas), [Calculadora de Consolidación de Deuda](/es/calculadoras/calculadora-de-consolidacion-de-deuda), [Calculadora de Ratio Deuda-Ingreso](/es/calculadoras/calculadora-ratio-deuda-ingreso), [Pago de Tarjetas de Crédito](/es/calculadoras/pago-tarjetas-de-credito) y [Calculadora de Pago Mínimo de Tarjeta de Crédito](/es/calculadoras/calculadora-de-pago-minimo-de-tarjeta-de-credito).
+- **Del excedente mensual a la libertad financiera:** Una vez completo tu colchón de 3 a 6 meses, consolida tu avance en la [Calculadora de Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto) y traduce tu tasa de ahorro en fecha de independencia con la [Calculadora FIRE de Retiro Anticipado](/es/calculadoras/calculadora-fire-retiro-anticipado).
 
-## Ejemplo Práctico Paso a Paso: Hogar con $3.200\text{ €}$ Netos
+## Cinco Pasos Prácticos para Sostener tu Presupuesto en 2026
 
-Supongamos una unidad familiar con **$3.200\text{ €}$ netos mensuales** y los siguientes desembolsos:
+1. **Parte siempre del ingreso neto real:** Si cobras quincenalmente (26 pagas anuales), diseña el presupuesto base sobre 2 pagas al mes y destina las dos pagas «extra» directamente a fondos de previsión o inversión.
+2. **Audita tus últimos 90 días bancarios:** Revisa extractos reales de supermercado, suscripciones y ocio para evitar estimaciones demasiado optimistas que se rompen en la primera semana.
+3. **Automatiza ahorro y fondos de previsión el día de cobro:** Programa transferencias automáticas al inicio del mes para gastar en Deseos únicamente el saldo remanente tras asegurar tus metas.
+4. **Prioriza 3 meses de reserva y luego completa 6 meses:** Hogares con un solo ingreso o hijos dependientes deben proteger 6 meses de Necesidades (`USD 14,700` a `USD 28,980` en nuestras referencias) en una cuenta líquida remunerada.
+5. **Revisa cada trimestre y descarga tu copia CSV:** Ajusta subidas de alquiler o seguros cada 90 días y guarda el historial CSV para comprobar cómo crece tu tasa de ahorro real cada año.
 
-1. **Suma de necesidades ($G_{\text{nec}}$):** Vivienda ($960\text{ €}$), alimentación ($400\text{ €}$), transporte ($180\text{ €}$), suministros ($140\text{ €}$), seguros ($90\text{ €}$), salud ($70\text{ €}$) y cuotas de deuda ($160\text{ €}$):
-   $$G_{\text{nec}} = 960 + 400 + 180 + 140 + 90 + 70 + 160 = 2.000\text{ €} \quad (62,50\text{ \%})$$
-2. **Deseos y ahorro actuales:** Gastos personales ($G_{\text{des}} = 640\text{ €}$, $20,00\text{ \%}$) y ahorro periódico ($A_{\text{ah}} = 480\text{ €}$, $15,00\text{ \%}$).
-3. **Flujo de caja neto ($S_{\text{neto}}$):**
-   $$S_{\text{neto}} = 3.200 - (2.000 + 640 + 480) = 80\text{ €} \quad (2,50\text{ \% sin asignar})$$
-4. **Contraste frente a la regla 50/30/20:** Los objetivos para $3.200\text{ €}$ son $1.600\text{ €}$ en necesidades, $960\text{ €}$ en deseos y $640\text{ €}$ en ahorro. El hogar excede necesidades en $+400\text{ €}$, ahorra $-320\text{ €}$ frente al tope de ocio y acumula un rezago de $-160\text{ €}$ en ahorro.
-5. **Ajuste a base cero y provisión anual:** Al destinar los $80\text{ €}$ libres más $80\text{ €}$ recortados en suscripciones ($G_{\text{des}} = 560\text{ €}$, $17,50\text{ \%}$), el ahorro sube exactamente a **$640\text{ €}$ ($20,00\text{ \%}$)** y el saldo cierra en $0\text{ €}$. Sobre $2.000\text{ €}$ esenciales, el fondo de emergencia objetivo abarca entre **$6.000\text{ €}$ (3 meses)** y **$12.000\text{ €}$ (6 meses)**. Para cubrir $480\text{ €}$ de seguro vehicular, $360\text{ €}$ de impuestos locales y $600\text{ €}$ de mantenimiento anual ($1.440\text{ €}$), apartará $P_{\text{mensual}} = 1.440 / 12 = 120\text{ €/mes}$.
+## Preguntas Frecuentes
 
-## Tabla Comparativa de Modelos de Distribución ($3.200\text{ €}$)
+### ¿Cómo funciona la regla de presupuesto 50/30/20 con USD 5,000 netos al mes?
 
-Cada etapa vital y coste local de vivienda requiere calibrar los porcentajes objetivo:
+La regla 50/30/20 asigna hasta un `50%` (`USD 2,500`) a Necesidades, `30%` (`USD 1,500`) a Deseos y un mínimo del `20%` (`USD 1,000`) a Ahorro y reducción de deuda. En nuestro perfil equilibrado de `USD 5,000`, las Necesidades ocupan `USD 2,450` (`49.0%`), los Deseos `USD 1,150` (`23.0%`), el Ahorro `USD 1,000` (`20.0%`) y quedan `USD 400` (`8.0%`) libres, llevando el ahorro efectivo a **`USD 1,400/mes` (`28.0%`)** con nota `100/100`.
 
-| Modelo Presupuestario | Necesidades | Deseos / Ocio | Ahorro / Deuda Extra | Perfil Recomendado |
-| :--- | :--- | :--- | :--- | :--- |
-| **50 / 30 / 20 (Estándar)** | 1.600 € (50 %) | 960 € (30 %) | 640 € (20 %) | Finanzas estables y vivienda bajo el 30 %. |
-| **60 / 20 / 20 (Coste Alto)** | 1.920 € (60 %) | 640 € (20 %) | 640 € (20 %) | Capitales con alquiler o hipoteca elevados. |
-| **70 / 20 / 10 (Estabilización)** | 2.240 € (70 %) | 640 € (20 %) | 320 € (10 %) | Ingresos ajustados o salida inicial de deudas. |
-| **50 / 20 / 30 (Acelerado)** | 1.600 € (50 %) | 640 € (20 %) | 960 € (30 %) | Entrada de vivienda o independencia financiera. |
+### ¿Cuándo conviene cambiar del 50/30/20 a un presupuesto 60/20/20 o 50/20/30 base cero?
 
-## Consejos Prácticos y Errores Frecuentes
+Adopta el `60/20/20` cuando los alquileres elevados empujan las Necesidades por encima del `55%` —como en nuestro caso base cero de `USD 6,500/mes` (`33.85%` vivienda, `60%` Necesidades, `20%` Deseos, `20%` Ahorro, `USD 0` sin asignar). Elige `50/20/30` cuando tu prioridad sea salir de deudas de alto interés o ahorrar entrada de vivienda, dedicando el `30%` (`USD 1,260/mes` sobre `USD 4,200`) a esa meta.
 
-* **Automatice el ahorro al recibir la nómina:** Programe una transferencia periódica el primer día del mes hacia su cuenta de ahorro o inversión. Ahorrar únicamente «lo que sobre» suele reducir la tasa efectiva por debajo del $5\text{ \%}$.
-* **Separe cuotas mínimas de amortizaciones extraordinarias:** La cuota contractual obligatoria de un crédito es una necesidad porque su impago genera intereses de demora; en cambio, cualquier pago adicional para reducir capital antes de plazo pertenece al bloque de ahorro y saneamiento.
-* **Audite gastos fantasma cada trimestre:** Revise sus extractos para detectar cobros silenciosos en aplicaciones, seguros duplicados o entregas a domicilio. Suprimir apenas $75\text{ €}$ mensuales de fugas improductivas libera **$900\text{ €}$ anuales netos**.
-* **Actualice las proporciones tras cambios vitales:** Un aumento salarial, una revisión hipotecaria o la llegada de hijos exigen recalibrar el presupuesto al menos dos veces al año para evitar la inflación del estilo de vida.
+### ¿Qué son los fondos de previsión (sinking funds) y por qué evitan descuadres mensuales?
 
-## Calculadoras de Finanzas Personales Relacionadas
+Los fondos de previsión transforman gastos anuales o semestrales previsibles —seguro del coche, impuestos, reparaciones y vacaciones— en una cuota mensual constante (`importe anual / 12`). Apartar `USD 120/mes` (`USD 1,440/año`) en el plan equilibrado o `USD 350/mes` (`USD 4,200/año`) en el familiar impide financiar facturas periódicas con tarjeta de crédito.
 
-Complete su planificación financiera con nuestra [Calculadora de Salario](/es/calculadoras/calculadora-de-salario), [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos), [Calculadora de Alquiler](/es/calculadoras/calculadora-de-alquiler), [Calculadora de Asequibilidad de Vivienda](/es/calculadoras/calculadora-asequibilidad-vivienda), [Calculadora de Ratio Deuda-Ingreso](/es/calculadoras/calculadora-ratio-deuda-ingreso), [Calculadora de Pago de Deudas](/es/calculadoras/calculadora-pago-deudas) y [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros).
+### ¿De cuánto debe ser mi fondo de emergencia de 3 a 6 meses?
+
+Dimensiona tu fondo únicamente a partir de tus Necesidades mensuales indispensables (vivienda, suministros, alimentación básica, seguros y pagos mínimos), nunca sobre ingresos brutos. Con `USD 2,450/mes` de Necesidades, 3 meses equivalen a **`USD 7,350`** y 6 meses a **`USD 14,700`**; con `USD 4,830/mes` familiares, 6 meses equivalen a **`USD 28,980`**.
+
+### ¿Cuánto patrimonio a 5 años puede construir un presupuesto mensual constante?
+
+Capitalizar aportaciones mensuales al `5%–6%` construye un capital relevante en solo cinco años. En el perfil equilibrado de `USD 5,000` al `5%`, `USD 1,000/mes` alcanzan **`USD 68,006.08`** y suben hasta **`USD 95,208.52`** incorporando el excedente de `USD 400/mes`. En el perfil de ciudad cara (`USD 1,300/mes` al `6%`), el ahorro llega a **`USD 90,701.04`**, y en el perfil familiar alcanza **`USD 129,074.56`–`USD 130,469.96`**.
+
+### ¿Debo elaborar mi presupuesto mensual sobre el salario bruto o sobre el neto disponible?
+
+Utiliza exclusivamente el salario neto que ingresa en tu cuenta corriente tras impuestos y cotizaciones. Calcular sobre salario bruto ignora entre un `20%` y un `35%` de retenciones obligatorias y provoca descuadres crónicos a final de mes.
+
+### ¿Cuál es el porcentaje máximo recomendado de vivienda sobre ingresos netos en 2026?
+
+Procura mantener alquiler o cuota hipotecaria total en `28%–30%` o menos de tus ingresos netos (`27.0%` en nuestro escenario equilibrado). Si el coste local te sitúa en `33%–35%` (`33.85%` en el escenario HCOL), recorta primero en Deseos (`20%`) en lugar de sacrificar tu `20%` de ahorro mensual.
+
+### ¿Cómo funciona el presupuesto base cero para asignar cada dólar o euro y frenar el gasto hormiga?
+
+Un presupuesto base cero equilibra `Ingreso Neto - Necesidades - Deseos - Fondos de Previsión - Ahorro = USD 0`. Al no dejar efectivo sin función definida en tu cuenta principal, cualquier aumento de ingresos o ahorro en recibos pasa directamente a tu fondo de emergencia, pago de deudas o cartera de inversión.
