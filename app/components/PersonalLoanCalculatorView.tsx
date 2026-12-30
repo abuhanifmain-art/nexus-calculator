@@ -629,7 +629,7 @@ export const PersonalLoanCalculatorView: React.FC<Props> = () => {
                         onClick={() => setOriginationFeeMode("deducted_from_proceeds")}
                         className={`px-2.5 py-1.5 text-xs font-semibold rounded-lg border transition-colors ${
                           originationFeeMode === "deducted_from_proceeds"
-                            ? "bg-slate-900 text-white border-slate-900 dark:bg-emerald-600 dark:border-emerald-600"
+                            ? "bg-emerald-600 text-white border-emerald-600 dark:bg-emerald-500 dark:border-emerald-500"
                             : "bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-400 border-slate-200 dark:border-slate-700"
                         }`}
                       >
@@ -640,7 +640,7 @@ export const PersonalLoanCalculatorView: React.FC<Props> = () => {
                         onClick={() => setOriginationFeeMode("financed_on_top")}
                         className={`px-2.5 py-1.5 text-xs font-semibold rounded-lg border transition-colors ${
                           originationFeeMode === "financed_on_top"
-                            ? "bg-slate-900 text-white border-slate-900 dark:bg-emerald-600 dark:border-emerald-600"
+                            ? "bg-emerald-600 text-white border-emerald-600 dark:bg-emerald-500 dark:border-emerald-500"
                             : "bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-400 border-slate-200 dark:border-slate-700"
                         }`}
                       >
@@ -906,7 +906,8 @@ export const PersonalLoanCalculatorView: React.FC<Props> = () => {
                           cy="70"
                           r="50"
                           fill="none"
-                          stroke="#10b981"
+                          stroke="currentColor"
+                          className="text-emerald-500 dark:text-emerald-400"
                           strokeWidth="18"
                           strokeDasharray={`${donut.pLen.toFixed(2)} 314.16`}
                           strokeDashoffset="0"
@@ -918,7 +919,8 @@ export const PersonalLoanCalculatorView: React.FC<Props> = () => {
                           cy="70"
                           r="50"
                           fill="none"
-                          stroke="#f59e0b"
+                          stroke="currentColor"
+                          className="text-amber-500 dark:text-amber-400"
                           strokeWidth="18"
                           strokeDasharray={`${donut.iLen.toFixed(2)} 314.16`}
                           strokeDashoffset={(-donut.pLen).toFixed(2)}
@@ -931,7 +933,8 @@ export const PersonalLoanCalculatorView: React.FC<Props> = () => {
                             cy="70"
                             r="50"
                             fill="none"
-                            stroke="#6366f1"
+                            stroke="currentColor"
+                            className="text-indigo-500 dark:text-indigo-400"
                             strokeWidth="18"
                             strokeDasharray={`${donut.fLen.toFixed(2)} 314.16`}
                             strokeDashoffset={(-(donut.pLen + donut.iLen)).toFixed(2)}
@@ -1036,7 +1039,8 @@ export const PersonalLoanCalculatorView: React.FC<Props> = () => {
                           {loanResult.hasPrepayment && curve.basePolyline && (
                             <polyline
                               fill="none"
-                              stroke="#94a3b8"
+                              stroke="currentColor"
+                              className="text-slate-400 dark:text-slate-500"
                               strokeWidth="2"
                               strokeDasharray="5 4"
                               points={curve.basePolyline}
@@ -1044,13 +1048,15 @@ export const PersonalLoanCalculatorView: React.FC<Props> = () => {
                           )}
                           <polyline
                             fill="none"
-                            stroke="#10b981"
+                            stroke="currentColor"
+                            className="text-emerald-500 dark:text-emerald-400"
                             strokeWidth="2.5"
                             points={curve.accPolyline}
                           />
                           <polyline
                             fill="none"
-                            stroke="#f59e0b"
+                            stroke="currentColor"
+                            className="text-amber-500 dark:text-amber-400"
                             strokeWidth="2.5"
                             points={curve.intPolyline}
                           />
@@ -1115,7 +1121,7 @@ export const PersonalLoanCalculatorView: React.FC<Props> = () => {
                               className={`cursor-pointer transition-colors ${
                                 row.isCurrent
                                   ? "bg-emerald-50/70 dark:bg-emerald-950/40 font-semibold"
-                                  : "hover:bg-slate-50 dark:hover:bg-slate-900/60"
+                                  : "hover:bg-slate-50 dark:hover:bg-slate-800/60"
                               }`}
                             >
                               <td className="px-4 py-2.5 text-slate-900 dark:text-slate-100 whitespace-nowrap">
@@ -1562,7 +1568,7 @@ export const PersonalLoanCalculatorView: React.FC<Props> = () => {
                     />
                     {/* 35% marker (70% along 0-50% bar) */}
                     <div
-                      className="absolute top-0 bottom-0 w-0.5 bg-slate-900 dark:bg-white"
+                      className="absolute top-0 bottom-0 w-0.5 bg-slate-700 dark:bg-slate-200"
                       style={{ left: "70%" }}
                       title="35% EU / 36% US Ceiling"
                     />
@@ -1618,7 +1624,7 @@ export const PersonalLoanCalculatorView: React.FC<Props> = () => {
                       {tiersDtiResult.tiers.map((row) => (
                         <tr
                           key={row.tierId}
-                          className="hover:bg-slate-50 dark:hover:bg-slate-900/60 transition-colors"
+                          className="hover:bg-slate-50 dark:hover:bg-slate-800/60 transition-colors"
                         >
                           <td className="px-3.5 py-2.5 font-semibold text-slate-900 dark:text-slate-100 whitespace-nowrap">
                             {tierName(row.tierId)}

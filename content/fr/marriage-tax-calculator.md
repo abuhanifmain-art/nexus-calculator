@@ -1,87 +1,101 @@
 ---
-title: "Calculateur d'Impôt Mariage et PACS"
 metaTitle: "Calculateur Impôt Mariage & PACS 2026"
-description: "Simulez votre économie ou pénalité d'impôt sur le revenu 2026 après mariage ou PACS : barème progressif, quotient familial 2 parts, décote couple et taux individualisé PAS."
-metaDescription: "Calculateur gratuit d'Impôt Mariage & PACS 2026 : comparez imposition commune et séparée, mesurez l'effet quotient familial ou décote et calculez votre taux individualisé."
-metaKeywords: "calculateur impot mariage 2026, impot mariage ou pacs, quotient familial 2 parts, decote couple penalite, taux individualise prelevement a la source, bonus fiscal mariage"
+metaDescription: "Simulez gratuitement l'impact fiscal du mariage ou du PACS en 2026 : barème progressif, quotient familial 2 parts, décote couple et taux individualisé."
 faqs:
-  - question: "Pourquoi le mariage ou le PACS fait-il économiser de l'impôt en cas d'écart de revenus ?"
-    answer: "En France, un couple marié ou pacsé dispose de 2 parts fiscales (quotient familial). Les revenus imposables des deux conjoints sont additionnés puis divisés par 2 avant d'appliquer le barème progressif 2026 (0 %, 11 %, 30 %, 41 %, 45 %). Les euros du conjoint le mieux rémunéré taxés à 30 % ou 41 % basculent ainsi dans les tranches basses inutilisées de son partenaire."
-  - question: "Pourquoi deux petits salaires égaux peuvent-ils payer plus d'impôt en se mariant ?"
-    answer: "C'est le piège de la décote (article 197 I-4 du CGI). En 2026, le forfait de décote d'un couple (1 470 €) est inférieur au double de la décote d'un célibataire (2 × 889 € = 1 778 €). Ainsi, deux partenaires déclarant chacun 20 556 € (18 500 € net imposable après 10 %) paient 460 € au total en concubinage contre 768 € mariés, soit une pénalité de +308 € par an."
-  - question: "Est-ce intéressant de se marier si les deux conjoints gagnent le même salaire moyen ou élevé ?"
-    answer: "Au-dessus du seuil de la décote, si les deux revenus imposables sont identiques, le quotient familial (R + R) / 2 redonne exactement le même revenu par part et génère un écart fiscal de 0 €. L'intérêt devient alors patrimonial (succession exonérée, pension de réversion) plutôt que sur l'impôt sur le revenu."
-  - question: "Peut-on encore choisir la déclaration séparée l'année du mariage ou du PACS ?"
-    answer: "Oui. Conformément à l'article 6-5 du CGI, uniquement au titre de l'année de célébration du mariage ou de signature du PACS, le couple peut exercer une option irrévocable pour deux déclarations séparées couvrant l'année civile entière. Cette option est précieuse lorsque la décote ou une perte de demi-part parent isolé pénalise l'imposition commune."
-  - question: "Comment fonctionne le plafonnement du quotient familial pour les enfants en 2026 ?"
-    answer: "Les deux premiers enfants apportent chacun 0,5 part fiscale et le troisième 1 part entière. L'avantage fiscal issu des demi-parts enfants est toutefois plafonné à 1 791 € par demi-part en 2026 (soit 3 582 € pour un troisième enfant)."
-  - question: "Faut-il activer le taux individualisé de prélèvement à la source (PAS) ?"
-    answer: "Oui dès qu'un écart de salaire existe. Le taux individualisé ne change pas d'un seul euro l'impôt total du foyer (vous gardez 100 % du bonus mariage), mais évite d'appliquer le taux commun élevé du foyer au salaire modeste. Par exemple, pour un couple 65 000 € / 18 000 €, le taux commun est de 11,7 %, alors que le taux individualisé tombe à 0,0 % pour le petit salaire et 14,9 % pour le plus élevé."
-  - question: "Le PACS donne-t-il exactement les mêmes avantages fiscaux que le mariage ?"
-    answer: "Pour l'impôt sur le revenu, l'IFI et les droits de succession entre partenaires (avec testament), le PACS et le mariage sont strictement identiques en France : 2 parts fiscales, même barème et même décote couple."
-  - question: "Comment un versement sur un Plan d'Épargne Retraite (PER) réduit-il l'impôt du foyer ?"
-    answer: "Les versements volontaires sur un PER sont déductibles du revenu imposable au taux marginal d'imposition (TMI) du couple. Pour un foyer imposé à la tranche de 30 %, un versement de 5 000 € sur un PER génère jusqu'à 1 350 € à 1 500 € d'économie d'impôt immédiate."
+  - question: "Combien fait économiser le mariage ou le PACS en France pour un couple aux revenus inégaux en 2026 ?"
+    answer: "Grâce au quotient familial de 2 parts, le revenu imposable du foyer est divisé par deux avant d'appliquer le barème progressif 2026, puis l'impôt est multiplié par deux. Pour un couple gagnant 65 000 EUR et 18 000 EUR (sans enfant, abattement 10 pour cent), l'impôt cumulé en union libre s'élève à 10 715,48 EUR contre 8 740,96 EUR en déclaration commune — un gain fiscal de 1 974,52 EUR par an (164,54 EUR par mois)."
+  - question: "Pourquoi un couple aux revenus modestes et égaux peut-il subir une pénalité de 308 EUR avec la décote 2026 ?"
+    answer: "En 2026, la décote pour un célibataire atteint 889 EUR (soit 1 778 EUR cumulés pour deux concubins), tandis qu'un couple marié ou pacsé ne bénéficie que d'une décote unique de 1 470 EUR — un écart exact de 308 EUR. Pour deux partenaires percevant chacun 20 556 EUR, l'impôt passe de 459,94 EUR cumulés en célibataires à 767,94 EUR en couple (+308,00 EUR de pénalité fiscale)."
+  - question: "Comment fonctionne le taux individualisé du Prélèvement à la Source (PAS) après un mariage ou PACS ?"
+    answer: "Sans option contraire, le taux commun du foyer (11,70 pour cent dans notre exemple 65 000 EUR / 18 000 EUR) s'applique aux deux conjoints, faisant prélever de l'impôt sur le plus petit salaire. Le taux individualisé répartit l'impôt total (728,41 EUR/mois) selon les revenus de chacun : 14,94 pour cent (728,41 EUR/mois) pour le partenaire 1 et 0,00 pour cent pour le partenaire 2, à impôt annuel strictement identique."
+  - question: "Peut-on choisir la déclaration séparée en France une fois marié ou pacsé ?"
+    answer: "En France, l'imposition commune est obligatoire dès l'année suivant le mariage ou le PACS (sauf l'année même de l'union où l'option séparée reste possible, ou en cas de séparation de biens sans vie commune). Il est donc crucial de simuler l'effet de la décote avant de se pacser pour les revenus modestes."
+  - question: "Comment fonctionne le système d'Ehegattensplitting allemand (§ 32a EStG) comparé à la France ?"
+    answer: "Comme le quotient familial français à 2 parts, le splitting allemand additionne les deux revenus, divise par deux et double l'impôt issu du barème 2026. Pour un couple gagnant 95 000 EUR et 25 000 EUR (sans impôt d'église), l'impôt chute de 23 401,41 EUR à 20 299,08 EUR — un bonus de 3 102,33 EUR par an, optimisé mensuellement via la classe IV+Faktor (0,8741)."
+  - question: "Pourquoi la déclaration conjointe est-elle pénalisante en Espagne pour un couple à deux salaires ?"
+    answer: "Contrairement à la France, l'IRPF espagnol ne double pas les tranches d'imposition en déclaration commune et n'accorde qu'une réduction forfaitaire de 3 400 EUR. Pour un couple à 45 000 EUR et 35 000 EUR (1 enfant), la déclaration individuelle coûte 14 347,68 EUR contre 19 278,20 EUR en commune — soit 4 930,52 EUR d'économie en choisissant la déclaration individuelle."
+  - question: "Qu'est-ce que la pénalité fiscale du mariage (Marriage Penalty) aux États-Unis en 2026 ?"
+    answer: "Aux États-Unis, deux hauts revenus égaux (420 000 USD chacun, plafond SALT partagé à 10 000 USD, 5 pour cent d'impôt d'État) paient 257 818,50 USD en célibataires contre 263 734,50 USD en déclaration commune (+5 916,00 USD de pénalité par an). En revanche, un couple asymétrique (180 000 USD / 20 000 USD, 1 enfant) économise 5 744,00 USD."
+  - question: "Combien économise un versement PER déductible de 5 000 EUR pour un couple français imposé à 30 pour cent ?"
+    answer: "Dans notre profil français à 65 000 EUR / 18 000 EUR (tranche marginale de 30 pour cent après abattement de 10 pour cent, soit 27 pour cent effectif marginal sur salaire brut), un versement déductible supplémentaire de 5 000 EUR (comme sur un PER) réduit l'impôt sur le revenu du couple de 1 350,00 EUR."
 ---
 
-## Impôt sur le Revenu 2026 : Mariage, PACS et Quotient Familial
+# Calculateur d'Impôt Mariage & PACS (2026) : Quotient Familial, Décote, Taux PAS et Comparateur Multi-Pays
 
-Officialiser une union par le **mariage** ou le **PACS** réunit deux contribuables dans un même **foyer fiscal** doté de **`2` parts** de quotient familial. Grâce à la convexité du **barème progressif français 2026** (`0 %` jusqu'à `11 497 €`, `11 %` jusqu'à `29 315 €`, `30 %` jusqu'à `83 823 €`, `41 %` jusqu'à `180 294 €`, `45 %` au-delà), l'union dégage un **bonus fiscal important** dès que les revenus divergent—mais peut paradoxalement créer une **pénalité fiscale** sur deux revenus modestes à cause du plafond de la **décote couple**.
+Le mariage ou le PACS transforme immédiatement votre fiscalité : en France, l'attribution de **2 parts de quotient familial** lisse la progressivité du barème et procure souvent plusieurs milliers d'euros d'économie aux couples aux revenus déséquilibrés. Pourtant, à revenus égaux, le gain du quotient familial tombe à zéro — et pour les foyers modestes éligibles à la **décote 2026**, la déclaration commune peut même engendrer une hausse d'impôt nette allant jusqu'à **308 EUR par an** !
 
-Notre **Calculateur d'Impôt Mariage & PACS 2026** modélise le barème progressif français, l'abattement de `10 %`, le plafonnement des demi-parts enfants (`1 791 €`), la **décote 2026** (`889 €` célibataire vs `1 470 €` couple) et le **taux individualisé de prélèvement à la source (PAS)**, tout en offrant une comparaison directe avec les États-Unis, l'Espagne et l'Allemagne.
+Ce Calculateur d'Impôt Mariage & PACS 2026 compare rigoureusement l'union libre (deux célibataires), l'imposition commune et la déclaration séparée à travers quatre législations complètes : **France Barème 2026** (quotient familial, abattement 10%, décote 889 EUR célibataire vs 1 470 EUR couple et calcul exact du **taux PAS individualisé**), **États-Unis IRS 2026** (plafond SALT, surtaxes NIIT/Medicare), **Espagne IRPF 2026** (réduction 3 400 EUR) et **Allemagne § 32a EStG 2026** (Ehegattensplitting et classes IV/IV, III/V, IV+Faktor). Vérifiez également votre impôt individuel dans la [Calculatrice d'Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu) et le [Calculateur Salaire Brut-Net](/fr/calculatrices/calculateur-salaire-brut-net).
 
----
+## Formule du Gain ou de la Pénalité Fiscale du Couple
 
-## Formule Mathématique du Quotient Familial
+Quel que soit le pays retenu, l'impact fiscal annuel du mariage ou du PACS s'obtient en comparant l'impôt du foyer commun à la somme des deux impositions individuelles :
 
-L'écart fiscal net (`ΔI`) compare l'impôt du foyer commun (`N` parts) à la somme des deux impositions séparées en concubinage :
+$$\Delta T_{\text{marriage}} = T_{\text{joint}}(Y_1 + Y_2) - \bigl(T_{\text{single}}(Y_1) + T_{\text{single}}(Y_2)\bigr)$$
 
-$$\Delta I = \left[ N \times f\!\left(\frac{R_1 + R_2}{N}\right) - D_{\text{couple}} \right] - \sum_{k=1}^{2} \max\!\left(0, \; f(R_k) - D_{\text{célib},k}\right)$$
+Dans cette identité, **T_joint** désigne l'impôt total en déclaration commune et **T_single(Y_1) + T_single(Y_2)** la somme des deux impôts en tant que célibataires. Une valeur négative signale un **Bonus Mariage / PACS** ; une valeur positive révèle une **Pénalité Fiscale** (effet décote en France, cumul des tranches en Espagne ou plafond SALT aux États-Unis). Préparez d'abord des revenus bruts précis à l'aide de la [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire), de la [Calculatrice de Salaire Bihebdomadaire](/fr/calculatrices/calculatrice-de-salaire-bihebdomadaire), de la [Calculatrice de Salaire Horaire en Annuel](/fr/calculatrices/calculatrice-de-salaire-horaire-en-annuel) et de la [Calculatrice de Salaire Annuel en Horaire](/fr/calculatrices/calculatrice-de-salaire-annuel-en-horaire).
 
-- **`ΔI < 0` (Bonus mariage / PACS) :** Le couple paie moins d'impôt ensemble qu'en concubinage.
-- **`ΔI > 0` (Pénalité fiscale) :** Le couple paie davantage ensemble (typiquement à cause du plafond de la décote couple ou de seuils fiscaux).
+## Repères Auditables 2026 : France, Allemagne, Espagne et États-Unis
 
----
+Le tableau rassemble les résultats exacts vérifiés par notre moteur fiscal 2026 sur les six profils clés :
 
-## Exemples Chiffrés Vérifiés (Barème France 2026)
+| Profil Audité 2026 | Partenaire 1 / Partenaire 2 | Cumul Célibataires | Impôt Commun | Déclaration Séparée | Impact (`Commun - Célib.`) | Choix Optimal & Mécanisme |
+| :--- | :--- | ---: | ---: | ---: | :--- | :--- |
+| **France Couple Asymétrique** (0 enfant, abattement 10%) | 65k / 18k EUR | 10 715,48 EUR | **8 740,96 EUR** | 10 715,48 EUR | **-1 974,52 EUR Bonus** (-165/m) | **Commun** · PAS **14,94% / 0,00%** |
+| **France Décote Modeste** (Revenus égaux, 0 enfant) | 20 556 / 20 556 EUR | **459,94 EUR** | 767,94 EUR | **459,94 EUR** | **+308,00 EUR Pénalité** (+26/m) | **Union libre** · Décote 1 778 vs 1 470 |
+| **Allemagne § 32a Splitting** (0% église, cotisations incl.) | 95k / 25k EUR | 23 401,41 EUR | **20 299,08 EUR** | 23 401,41 EUR | **-3 102,33 EUR Bonus** (-259/m) | **Commun** · **IV+Faktor (0,8741)** = 0 dû |
+| **Espagne IRPF Deux Salaires** (1,5k déd. ch., 1 enfant) | 45k / 35k EUR | **14 347,68 EUR** | 19 278,20 EUR | **14 347,68 EUR** | **+4 930,52 EUR Pénalité** (+411/m) | **Individuelle** sauve **4 930,52 EUR** |
+| **USA Hauts Revenus Égaux** (24,5k 401k ch., SALT 10k, 5% État) | 420k / 420k USD | 257 818,50 USD | 263 734,50 USD | 263 734,50 USD | **+5 916,00 USD Pénalité** (+493/m) | **MFJ** · SALT (**4 290**) + NIIT (**1 350**) |
+| **USA Foyer Asymétrique** (12k 401k, 1 enfant, 4,5% État) | 180k / 20k USD | 34 455,00 USD | **28 711,00 USD** | 34 950,00 USD | **-5 744,00 USD Bonus** (-479/m) | **MFJ** bat MFS de **6 239,00 USD** |
 
-### Cas 1 : Revenus asymétriques (`65 000 €` et `18 000 €` déclarés avant abattement de `10 %`)
-Après abattement forfaitaire de `10 %`, les revenus nets imposables s'établissent à **`58 500 €`** et **`16 200 €`** (`74 700 €` pour le foyer) :
+Observez le contraste saisissant entre les deux profils français : dans le couple **65 000 EUR / 18 000 EUR**, le quotient familial abaisse le taux effectif de **12,91%** à **10,53%** (-2 491,85 EUR d'effet tranches partiellement atténué par +517,33 EUR de décote, soit **-1 974,52 EUR nets**). À l'inverse, dans le couple **20 556 EUR / 20 556 EUR**, le quotient familial rapporte exactement **0 EUR** mais la perte sur la décote coûte **+308,00 EUR**.
 
-- **En concubinage (2 déclarations séparées) :**
-  - Conjoint 1 (`58 500 €`, TMI `30 %`) : **`10 715,48 €`** d'impôt.
-  - Conjoint 2 (`16 200 €`, TMI `11 %`) : impôt brut de `517,33 €` intégralement effacé par la décote célibataire = **`0,00 €`**.
-  - **Total séparé :** **`10 715,48 €`**.
-- **Mariés ou pacsés (`2` parts, quotient `37 350 €`/part) :**
-  - Impôt total du foyer : **`8 740,96 €`** (taux moyen `11,7 %`).
-- **Gain net du mariage / PACS :** **`-1 974,52 €/an`** (`-165 €/mois`), soit `-2 491,85 €` de gain de barème minoré de `+517,33 €` de décote perdue.
-- **Taux PAS individualisé :** `14,9 %` sur le conjoint 1 (`728 €/mois`) et **`0,0 %`** sur le conjoint 2 (`0 €/mois`) au lieu de `11,7 %` pour chacun.
+## Courbe de Répartition des Revenus et Taux PAS Individualisé
 
-### Cas 2 : Le piège de la décote sur deux revenus modestes égaux (`20 556 €` et `20 556 €`)
-Après abattement de `10 %` (`18 500,40 €` imposables chacun), l'impôt brut par personne vaut `770,37 €` :
+À revenu global du foyer constant, l'écart entre les deux partenaires (de 100%/0% à 50%/50%) gouverne tout l'enjeu fiscal :
 
-- **En concubinage :** Chaque partenaire profite de la décote célibataire (`889 - 45,25 % × 770,37 = 540,40 €`), payant **`229,97 €`** chacun = **`459,94 €`** au total.
-- **Mariés ou pacsés :** L'impôt brut commun vaut `1 540,75 €`, mais la décote couple plafonne à `1 470 - 45,25 % × 1 540,75 = 772,81 €`, portant l'impôt net à **`767,94 €`**.
-- **Pénalité fiscale liée à la décote :** **`+308,00 €/an`** (l'option déclaration séparée l'année du mariage reste donc avantageuse).
+- **Pourquoi activer le Taux PAS Individualisé en France :** Pour notre couple 65k / 18k EUR (728,41 EUR/mois d'impôt total), le taux commun du foyer (**11,70%**) ponctionnerait injustement le petit salaire. Le taux individualisé répartit la charge exactement à **14,94% (728,41 EUR/mois)** sur le partenaire 1 et **0,00%** sur le partenaire 2.
+- **Équivalent Allemand (Steuerklassen) :** Pour un couple à 95k / 25k EUR (impôt réel **20 299,08 EUR**), la combinaison **IV/IV** avance **3 102,33 EUR** en trop à l'État, **III/V** crée un solde à payer de **1 689,23 EUR**, tandis que **IV+Faktor (0,8741)** prélève exactement **1 691,59 EUR/mois** sans régularisation.
 
----
+Si vos rémunérations comportent des heures supplémentaires ou des primes variables susceptibles de déplacer votre ratio salarial, estimez-les avec le [Calculateur d'Heures Supplémentaires](/fr/calculatrices/calculateur-heures-supplementaires) et le [Calculateur de Commission](/fr/calculatrices/calculateur-de-commission).
 
-## Comparaison Internationale 2026
+## Transformer l'Économie d'Impôt du Couple en Patrimoine
 
-| Régime & Profil | Revenus (C1 / C2) | Impôt Séparé | Impôt Commun | Écart (`ΔI`) | Recommandation |
-| :--- | :--- | ---: | ---: | ---: | :--- |
-| **France (Revenus inégaux)** | `65 000 €` / `18 000 €` | `10 715 €` | `8 741 €` | **`-1 975 €` Gain** | Commun + PAS indiv. |
-| **France (Salaires modestes)** | `20 556 €` / `20 556 €` | `460 €` | `768 €` | **`+308 €` Décote** | Option séparée année N |
-| **Allemagne (§ 32a Splitting)** | `95 000 €` / `25 000 €` | `23 401 €` | `20 299 €` | **`-3 102 €` Gain** | Classe IV + Faktor |
-| **Espagne (IRPF 2 salaires)** | `45 000 €` / `35 000 €` | `14 348 €` | `19 278 €` | **`+4 931 €` Coût** | Déclaration Individuelle |
-| **États-Unis (Revenus inégaux)** | `$180,000` / `$20,000` | `$34,455` | `$28,711` | **`-$5,744` Gain** | Déclaration Jointe |
-| **États-Unis (Très hauts revenus)** | `$420,000` / `$420,000` | `$257,819` | `$263,735` | **`+$5,916` Pénalité** | Optimiser 401(k) / HSA |
+Qu'il s'agisse de réinvestir un bonus de 1 974,52 EUR ou de gommer une pénalité par des versements déductibles, reliez votre stratégie fiscale à l'ensemble de vos objectifs patrimoniaux :
 
----
+1. **Épargne Retraite Déductible :** Un versement déductible de 5 000 EUR réduit l'impôt de **1 350,00 EUR** dans notre foyer français 65k/18k (et jusqu'à **4 200,00 USD** pour 10 000 USD aux USA). Simulez la capitalisation retraite via la [Calculatrice de Croissance 401(k)](/fr/calculatrices/calculatrice-de-croissance-401k), la [Calculatrice Roth IRA](/fr/calculatrices/calculatrice-roth-ira), la [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite) et la [Calculatrice FIRE Retraite Anticipée](/fr/calculatrices/calculatrice-fire-retraite-anticipee).
+2. **Budget & Placements du Foyer :** Placez vos gains fiscaux dans le [Calculateur de Budget](/fr/calculatrices/calculateur-budget), la [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne), la [Calculatrice de Compte d'Épargne à Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement) et la [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement), en tenant compte de la hausse des prix dans la [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation).
+3. **Achat Immobilier à Deux :** Calculez votre nouvelle capacité d'emprunt commune avec le [Calculateur d'Abordabilité Maison](/fr/calculatrices/calculateur-abordabilite-maison), le [Calculateur de Ratio d'Endettement](/fr/calculatrices/calculateur-ratio-endettement), la [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire), le [Calculateur de Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net) et la [Calculatrice Financière](/fr/calculatrices/calculatrice-financiere).
 
-## Calculatrices Associées : Fiscalité, Salaires & Patrimoine
+## Questions Fréquentes
 
-- **Impôts et Revenus :** [Calculatrice d'Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu), [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire), [Calculateur Salaire Brut en Net](/fr/calculatrices/calculateur-salaire-brut-net), [Salaire Bihebdomadaire](/fr/calculatrices/calculatrice-de-salaire-bihebdomadaire), [Salaire Horaire en Annuel](/fr/calculatrices/calculatrice-de-salaire-horaire-en-annuel), [Heures Supplémentaires](/fr/calculatrices/calculateur-heures-supplementaires)
-- **Succession & Taxes :** [Calculateur de Droits de Succession](/fr/calculatrices/calculateur-droits-de-succession), [Taxe de Vente](/fr/calculatrices/calculatrice-taxe-de-vente), [Calculateur de TVA](/fr/calculatrices/calculateur-tva), [Sécurité Sociale](/fr/calculatrices/calculateur-de-securite-sociale)
-- **Retraite & Déductions :** [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite), [Calculateur 401(k)](/fr/calculatrices/calculateur-401k), [Calculateur Roth IRA](/fr/calculatrices/calculatrice-roth-ira), [Calculateur RMD](/fr/calculatrices/calculateur-rmd)
-- **Budget, Épargne & Placement :** [Calculateur de Budget](/fr/calculatrices/calculateur-budget), [Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net), [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne), [Épargne à Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement), [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement), [Fonds Communs de Placement](/fr/calculatrices/calculateur-fonds-communs)
-- **Immobilier à Deux :** [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire), [Abordabilité Immobilière](/fr/calculatrices/calculateur-abordabilite-maison)
+### Combien fait économiser le mariage ou le PACS en France pour un couple aux revenus inégaux en 2026 ?
+
+Grâce au quotient familial de 2 parts, le revenu imposable du foyer est divisé par deux avant d'appliquer le barème progressif 2026, puis l'impôt est multiplié par deux. Pour un couple gagnant 65 000 EUR et 18 000 EUR (sans enfant, abattement 10 pour cent), l'impôt cumulé en union libre s'élève à 10 715,48 EUR contre 8 740,96 EUR en déclaration commune — un gain fiscal de 1 974,52 EUR par an (164,54 EUR par mois).
+
+### Pourquoi un couple aux revenus modestes et égaux peut-il subir une pénalité de 308 EUR avec la décote 2026 ?
+
+En 2026, la décote pour un célibataire atteint 889 EUR (soit 1 778 EUR cumulés pour deux concubins), tandis qu'un couple marié ou pacsé ne bénéficie que d'une décote unique de 1 470 EUR — un écart exact de 308 EUR. Pour deux partenaires percevant chacun 20 556 EUR, l'impôt passe de 459,94 EUR cumulés en célibataires à 767,94 EUR en couple (+308,00 EUR de pénalité fiscale).
+
+### Comment fonctionne le taux individualisé du Prélèvement à la Source (PAS) après un mariage ou PACS ?
+
+Sans option contraire, le taux commun du foyer (11,70 pour cent dans notre exemple 65 000 EUR / 18 000 EUR) s'applique aux deux conjoints, faisant prélever de l'impôt sur le plus petit salaire. Le taux individualisé répartit l'impôt total (728,41 EUR/mois) selon les revenus de chacun : 14,94 pour cent (728,41 EUR/mois) pour le partenaire 1 et 0,00 pour cent pour le partenaire 2, à impôt annuel strictement identique.
+
+### Peut-on choisir la déclaration séparée en France une fois marié ou pacsé ?
+
+En France, l'imposition commune est obligatoire dès l'année suivant le mariage ou le PACS (sauf l'année même de l'union où l'option séparée reste possible, ou en cas de séparation de biens sans vie commune). Il est donc crucial de simuler l'effet de la décote avant de se pacser pour les revenus modestes.
+
+### Comment fonctionne le système d'Ehegattensplitting allemand (§ 32a EStG) comparé à la France ?
+
+Comme le quotient familial français à 2 parts, le splitting allemand additionne les deux revenus, divise par deux et double l'impôt issu du barème 2026. Pour un couple gagnant 95 000 EUR et 25 000 EUR (sans impôt d'église), l'impôt chute de 23 401,41 EUR à 20 299,08 EUR — un bonus de 3 102,33 EUR par an, optimisé mensuellement via la classe IV+Faktor (0,8741).
+
+### Pourquoi la déclaration conjointe est-elle pénalisante en Espagne pour un couple à deux salaires ?
+
+Contrairement à la France, l'IRPF espagnol ne double pas les tranches d'imposition en déclaration commune et n'accorde qu'une réduction forfaitaire de 3 400 EUR. Pour un couple à 45 000 EUR et 35 000 EUR (1 enfant), la déclaration individuelle coûte 14 347,68 EUR contre 19 278,20 EUR en commune — soit 4 930,52 EUR d'économie en choisissant la déclaration individuelle.
+
+### Qu'est-ce que la pénalité fiscale du mariage (Marriage Penalty) aux États-Unis en 2026 ?
+
+Aux États-Unis, deux hauts revenus égaux (420 000 USD chacun, plafond SALT partagé à 10 000 USD, 5 pour cent d'impôt d'État) paient 257 818,50 USD en célibataires contre 263 734,50 USD en déclaration commune (+5 916,00 USD de pénalité par an). En revanche, un couple asymétrique (180 000 USD / 20 000 USD, 1 enfant) économise 5 744,00 USD.
+
+### Combien économise un versement PER déductible de 5 000 EUR pour un couple français imposé à 30 pour cent ?
+
+Dans notre profil français à 65 000 EUR / 18 000 EUR (tranche marginale de 30 pour cent après abattement de 10 pour cent, soit 27 pour cent effectif marginal sur salaire brut), un versement déductible supplémentaire de 5 000 EUR (comme sur un PER) réduit l'impôt sur le revenu du couple de 1 350,00 EUR.

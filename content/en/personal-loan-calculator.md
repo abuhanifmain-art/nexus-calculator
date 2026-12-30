@@ -1,103 +1,104 @@
 ---
-title: "Personal Loan Calculator"
 metaTitle: "Personal Loan Calculator 2026 — APR & Payment"
-description: "Calculate fixed monthly payments, True TILA APR & EU TAEG with origination fees, early payoff savings, credit card consolidation, and DTI affordability."
 metaDescription: "2026 Personal Loan Calculator: compute exact monthly payments, True TILA APR & TAEG with origination fees, early payoff savings, card consolidation, DTI & CSV."
-metaKeywords: "personal loan calculator 2026, personal loan apr calculator, origination fee apr, debt consolidation personal loan, monthly loan payment, amortization schedule"
 faqs:
-  - question: "How is a fixed-rate personal loan monthly payment calculated?"
-    answer: "Fixed personal loans use standard monthly amortization: M = P × [r(1 + r)^n] / [(1 + r)^n − 1], where P is financed principal, r is the nominal monthly interest rate (annual rate ÷ 12), and n is the term in months. Every payment is fixed while the interest share shrinks and principal reduction accelerates each month."
-  - question: "How does an origination fee change my true APR and cash received?"
-    answer: "Most online lenders deduct a 1% to 8% origination fee from loan proceeds before funding your account. Borrowing $10,000 at 10% for 60 months with a 5% fee ($500) puts $9,500 in your bank account while you repay $212.47/month on $10,000 — lifting your True TILA Nominal APR from 10.00% to 12.24% (12.95% effective APR)."
-  - question: "How do I gross up my loan amount if a lender deducts an origination fee?"
-    answer: "Divide the exact net cash you need by (1 − fee rate). To net exactly $10,000 after a 5% deducted origination fee, you must request $10,000 ÷ 0.95 = $10,526.32. Our calculator includes a one-click Gross Up button that computes this automatically."
-  - question: "What is a good personal loan interest rate in 2026?"
-    answer: "Rates depend heavily on credit tier and term length. Borrowers with excellent credit (740+) typically see 7.5% to 10.5% APR, good credit (690–739) averages 10.5% to 14%, fair credit (640–689) lands near 15% to 20%, and subprime borrowers (< 640) often face 22% to 36% APR."
-  - question: "When does consolidating credit card debt with a personal loan save money?"
-    answer: "Consolidation wins whenever the personal loan's True APR (including any origination fee) is clearly below your credit cards' revolving APR and you stop adding new balances. Replacing a $10,000 card at 24% APR with a 10%, 60-month personal loan (5% fee) at the same $212.47/month budget cuts payoff time from 144 months to 60 months and saves $17,174.69 net."
-  - question: "How much can extra monthly payments save on a personal loan?"
-    answer: "Because interest accrues daily or monthly on the remaining principal, even modest overpayments compound rapidly. Adding just $50/month to a $10,000 loan at 10% (60 months) cuts total interest from $2,748.23 to $2,081.33 — saving $666.90 and retiring the loan 13 months early."
-  - question: "What debt-to-income (DTI) ratio do personal loan lenders expect?"
-    answer: "Most prime lenders prefer total monthly debt obligations (housing, auto, student loans, minimum card payments, and the new personal loan) at or below 36% of gross/net household income, and ideally keep the personal loan installment itself under 20%–25% of monthly take-home pay."
-  - question: "Does pre-qualifying for a personal loan hurt my credit score?"
-    answer: "Rate-shopping via pre-qualification uses a soft inquiry that does not affect your FICO or VantageScore. Only submitting a formal application triggers a hard pull (typically a temporary 3–5 point dip), which is often outweighed by a sharp credit utilization boost if you consolidate revolving cards."
+  - question: "What is the monthly payment and total interest on a 15,000 USD personal loan at 10.5 percent for 36 months?"
+    answer: "With zero origination fee, a 15,000 USD personal loan at 10.5 percent nominal rate over 36 months costs exactly 487.54 USD per month. Total interest equals 2,551.32 USD (17,551.32 USD total repaid), with a 10.50 percent US TILA APR and an 11.02 percent EU actuarial TAEG."
+  - question: "How much does a 5 percent origination fee raise the True TILA APR on a personal loan?"
+    answer: "On a 15,000 USD 36-month loan at 10.5 percent nominal interest, a 5 percent origination fee (750 USD) deducted from proceeds leaves only 14,250 USD in net cash while you still repay 487.54 USD per month on the full 15,000 USD. Solving the exact cash-flow IRR raises True TILA APR by 3.57 percentage points to 14.07 percent (15.02 percent EU TAEG) and lifts total finance cost to 3,301.32 USD."
+  - question: "Is it cheaper to deduct an origination fee from proceeds or finance it on top of the loan?"
+    answer: "Deducting the fee from proceeds is cheaper because you avoid paying interest on the fee itself. On 15,000 USD at 10.5 percent over 36 months with a 5 percent fee (750 USD), financing the fee on top pushes financed principal to 15,750 USD, raises the monthly payment from 487.54 USD to 511.91 USD, and increases total finance cost by 127.57 USD (3,428.89 USD vs. 3,301.32 USD). If you need exactly 15,000 USD cash after a 5 percent deducted fee, you must gross up the loan to 15,789.47 USD."
+  - question: "How much does consolidating a 24.5 percent credit card into a 10.5 percent personal loan save?"
+    answer: "Using our audited 15,000 USD benchmark with a 5 percent origination fee (750 USD) and fixed 487.54 USD monthly payment, leaving the balance on a 24.5 percent APR credit card takes 49 months and burns 8,864.09 USD in interest. Consolidating into the 36-month personal loan costs 3,301.32 USD including the origination fee—delivering 5,562.77 USD in net savings and eliminating debt 13 months faster."
+  - question: "How much does my credit score change personal loan monthly payments and interest in 2026?"
+    answer: "On a 15,000 USD 36-month personal loan, an Excellent score (740+, 7.5 percent APR) pays 466.59 USD/month and 1,797.36 USD in interest. A Good score (690–739, 11.0 percent) pays 491.08 USD/month (+881.55 USD interest); Fair (640–689, 16.5 percent) pays 531.07 USD/month (+2,321.01 USD); Subprime (580–639, 23.5 percent) pays 584.56 USD/month (+4,246.88 USD); and High-Risk (<580, 30.0 percent) pays 636.77 USD/month (+6,126.49 USD extra interest)."
+  - question: "How much do extra payments save on a 3-year personal loan?"
+    answer: "Adding 100 USD per month plus a single 1,500 USD lump prepayment at Month 12 on our 15,000 USD 10.5 percent loan reduces payoff time from 36 months to 27 months (9 months saved) and lowers interest paid from 2,551.32 USD to 1,825.21 USD—saving 726.11 USD in interest even when an upfront origination fee was charged."
+  - question: "What Debt-to-Income (DTI) ratio do personal loan lenders require?"
+    answer: "Most prime lenders prefer total monthly debt obligations—including your new personal loan—at or below 35 to 36 percent of monthly income. For a borrower earning 4,500 USD net per month with 750 USD in existing debt (16.67 percent DTI), adding a 487.54 USD loan raises DTI to 27.50 percent, squarely inside the healthy approval band."
+  - question: "Are origination fees refunded if I pay off my personal loan early?"
+    answer: "No. Origination fees are earned upfront at closing and are never prorated or refunded upon early payoff. Because paying off a fee-heavy loan early spreads that fixed upfront fee over fewer months, a slightly higher nominal rate with zero origination fee often beats a lower headline rate paired with a 5 to 8 percent fee if you plan to prepay aggressively."
 ---
 
-## The Complete 2026 Guide to Personal Loans, Origination Fees & True APR
+# Personal Loan Calculator (2026): Monthly Payments, True TILA APR, Origination Fees & Consolidation
 
-Whether you are consolidating high-APR credit card balances, funding a home renovation, or covering an urgent expense, a fixed-rate **personal loan** converts unpredictable revolving debt into a predictable payoff date. Yet comparing offers on headline interest rate alone is one of the costliest mistakes borrowers make: a lender advertising a lower nominal rate with a **5%–8% origination fee** frequently costs more than a zero-fee loan carrying a higher stated rate.
+Unsecured personal loans are among the fastest-growing financing tools for high-interest credit card consolidation, home improvements, and major medical or relocation expenses. Yet the headline interest rate printed on a pre-qualification mailer rarely equals the **true borrowing cost**: lenders frequently charge **1% to 8% origination fees**, deducting them directly from your cash payout and pushing your **True TILA APR** (and European actuarial **TAEG / Effektivzins**) three to five percentage points higher than the quoted note rate.
 
-Our **Personal Loan Calculator** solves all three critical borrowing decisions in one place: **(1)** exact scheduled monthly payments, origination-fee **True TILA APR & EU TAEG**, and early-payoff savings; **(2)** a side-by-side **Credit Card Consolidation Check** at the same monthly budget; and **(3)** a **2026 Credit Tier Matrix & DTI Affordability** stress test. You can also cross-check general borrowing structures with our [Loan Calculator](/en/calculators/loan-calculator) or inspect effective rates directly in the [APR Calculator](/en/calculators/apr-calculator).
+This 2026 Personal Loan Calculator solves exact fixed monthly installments, computes both US Truth in Lending Act (TILA) APR and EU actuarial TAEG via internal rate of return, quantifies the exact cash-disbursement "gross-up" amount required when fees are deducted, simulates monthly and lump-sum prepayments, compares personal loans head-to-head against revolving credit cards, and checks your post-loan Debt-to-Income (DTI) ratio. Pair this workbench with our [Loan Calculator](/en/calculators/loan-calculator) and [Payment Calculator](/en/calculators/payment-calculator) to stress-test every lender offer before consenting to a hard credit pull.
 
----
+## Exact True APR / TAEG Cash-Flow Formula
 
-### 1. Fixed-Rate Amortization & True APR Formula
+To uncover the genuine annual financing rate when upfront origination fees reduce net cash received (**C_net**), our engine solves the exact monthly internal rate of return (**r_APR**) that discounts every scheduled monthly payment (**M**) back to net cash disbursed:
 
-A standard unsecured personal loan amortizes in equal monthly installments $M$:
+$$C_{\text{net}} = \sum_{k=1}^{n} \frac{M}{(1 + r_{\text{APR}})^{k}}$$
 
-$$M = P \times \frac{r(1 + r)^n}{(1 + r)^n - 1}$$
+From the solved periodic rate **r_APR**, **US True TILA APR** equals **12 × r_APR**, while **EU Actuarial TAEG / German § 16 PAngV Effektivzins** equals **(1 + r_APR)^12 - 1**. You can independently verify annualized rate conversions and amortization tables with our [APR Calculator](/en/calculators/apr-calculator), [Amortization Calculator](/en/calculators/amortization-calculator), and [Interest Rate Calculator](/en/calculators/interest-rate-calculator).
 
-- **$P$**: Financed principal (equals requested amount when an origination fee is deducted from proceeds, or requested amount plus fee when financed on top).
-- **$r$**: Periodic monthly nominal rate ($\text{Nominal Rate} \div 12 \div 100$).
-- **$n$**: Total number of monthly installments ($\text{Years} \times 12$).
+## Audited 2026 Personal Loan, Fee & Consolidation Benchmarks
 
-#### Accounting for Origination Fees (True TILA APR vs. Nominal Rate)
-When a lender deducts an upfront origination fee $F = P \times f$, you only receive $\text{Net Cash} = P - F$, yet every monthly payment $M$ is computed on the full $P$. The **True TILA Nominal APR** solves for the exact monthly internal rate of return $r_{\text{true}}$ where the present value of all $n$ payments equals your net cash disbursed:
+The table below compiles verified outputs directly from our 2026 personal loan engine across fee-free loans, 5% deducted vs. financed origination fees, early prepayment, credit card consolidation, and European § 502 BGB lending:
 
-$$P - F = \sum_{k=1}^{n} \frac{M}{(1 + r_{\text{true}})^k}, \qquad \text{TILA APR} = 12 \times r_{\text{true}}, \qquad \text{Effective APR / TAEG} = (1 + r_{\text{true}})^{12} - 1$$
+| Audited 2026 Scenario | Nominal Rate & Term | Fee & Net Cash | Monthly Payment | True TILA APR / TAEG | Total Finance Cost | Payoff & Savings Impact |
+| :--- | :--- | :--- | ---: | :--- | ---: | :--- |
+| **15k Baseline (0% Fee)** | 10.5% · 36 mos | 0 USD · 15,000 USD cash | 487.54 USD | 10.50% / 11.02% | 2,551.32 USD | 36 mos · Month 1: 131.25 int / 356.29 prin |
+| **15k w/ 5% Fee Deducted** | 10.5% · 36 mos | 750 USD · **14,250 USD cash** | 487.54 USD | **14.07% / 15.02%** | **3,301.32 USD** | Need **15,789.47** gross-up for full 15k |
+| **15k w/ 5% Fee Financed** | 10.5% · 36 mos | 750 USD · 15,000 USD cash | **511.91 USD** | 13.90% / 14.82% | **3,428.89 USD** | **+127.57 USD** costlier than deducted |
+| **15k (5% Fee) + Prepay** | 10.5% · +100/m +1,500 M12 | 750 USD · 14,250 USD cash | 587.54 USD | 14.07% / 15.02% | **2,575.21 USD** | **27 mos (-9 mos)** · **726.11 USD** int. saved |
+| **Consolidate 24.5% Card** | 15k @ 24.5% vs 10.5%+5% fee | Same 487.54/mo budget | 487.54 USD | 24.5% vs 14.07% | 8,864.09 vs 3,301.32 | **5,562.77 USD** & **13 mos** saved |
+| **DE Privatkredit + Sonder.** | 20k EUR @ 6.49% · 60m +2k M12 | 0 EUR · 20,000 EUR cash | 391.23 EUR | 6.49% / **6.69% eff.** | **2,921.46 EUR** | **54 mos (-6 mos)** · **552.30 EUR** saved |
 
-To pocket a specific net cash target after a deducted fee, gross up the requested loan using:
+Look closely at the **5% Origination Fee Trap**: two lenders both advertise **10.5% interest** on 15,000 USD for 36 months. The fee-free lender charges **2,551.32 USD** total (10.50% TILA APR). The lender deducting a 5% origination fee delivers only **14,250 USD** to your checking account while keeping your payment at 487.54 USD—quietly raising your real borrowing cost to **14.07% TILA APR** (15.02% TAEG) and **3,301.32 USD**! Even with that 750 USD fee, however, consolidating a **24.5% APR** credit card still saves **5,562.77 USD** and wipes out the balance **13 months sooner**—which you can verify alongside our [Debt Consolidation Calculator](/en/calculators/debt-consolidation-calculator), [Credit Card Minimum Payment Calculator](/en/calculators/credit-card-minimum-payment-calculator), and [Debt Payoff Calculator](/en/calculators/debt-payoff-calculator).
 
-$$\text{Gross Loan Needed} = \frac{\text{Target Net Cash}}{1 - f}$$
+## 2026 Credit Score Tier Pricing & DTI Underwriting
 
-You can inspect payment-by-payment principal reduction in our [Amortization Calculator](/en/calculators/amortization-calculator) or reverse-solve an unknown lender rate using the [Interest Rate Calculator](/en/calculators/interest-rate-calculator).
+Because personal loans are unsecured (no car title or home lien), credit score tier drives massive pricing dispersion on the exact same 15,000 USD 36-month loan:
 
----
+- **Excellent (740+ FICO · 7.5% APR):** **466.59 USD/mo** · **1,797.36 USD** total interest (baseline).
+- **Good (690–739 · 11.0% APR):** **491.08 USD/mo** · **2,678.91 USD** interest (**+881.55 USD** vs. Excellent).
+- **Fair (640–689 · 16.5% APR):** **531.07 USD/mo** · **4,118.37 USD** interest (**+2,321.01 USD**).
+- **Subprime (580–639 · 23.5% APR):** **584.56 USD/mo** · **6,044.24 USD** interest (**+4,246.88 USD**).
+- **High-Risk (< 580 · 30.0% APR):** **636.77 USD/mo** · **7,923.85 USD** interest (**+6,126.49 USD** extra interest!).
 
-### 2. Worked Example: \$10,000 at 10% for 60 Months with a 5% Origination Fee
+Always benchmark your post-loan monthly obligations inside the [Debt-to-Income Ratio Calculator](/en/calculators/debt-to-income-ratio-calculator) and [Budget Calculator](/en/calculators/budget-calculator): on 4,500 USD net monthly income and 750 USD existing debt (16.67% DTI), adding a 487.54 USD payment lifts DTI to **27.50%**—comfortably under the 35% EU HCSF and 36% US prime underwriting ceiling.
 
-Suppose you borrow **\$10,000** at **10.00% nominal interest** over **60 months (5 years)** with a **5.00% origination fee (\$500.00)** deducted from proceeds:
+## Comparing Unsecured Personal Loans Against Secured & Savings Alternatives
 
-1. **Monthly rate:** $r = 0.10 \div 12 = 0.0083333$
-2. **Fixed monthly payment:** **$212.47 / month**
-3. **Total scheduled interest:** **$2,748.23** (total repayment of **\$12,748.23**)
-4. **Net cash deposited:** **$9,500.00** (to net a full \$10,000, you would need to borrow **\$10,526.32**)
-5. **Total finance cost (interest + fee):** **$3,248.23**
-6. **True TILA Nominal APR:** **$12.24%** (**12.95%** effective annual rate) — **+2.24 percentage points** above the advertised 10.00% rate!
+Before borrowing unsecured, test whether a secured loan or an emergency-cash reserve offers a lower effective rate:
 
-#### What Happens If You Consolidate a 24% APR Credit Card Instead?
-Paying **\$212.47/month** toward a **\$10,000** credit card balance at **24.0% APR** stretches repayment to **144 months (12 full years)** and burns **\$20,422.92** in interest. Switching into the 10% personal loan above (even after paying the \$500 origination fee) caps your financing cost at **\$3,248.23**, saving **$17,174.69 net** and eliminating the debt **84 months (7 years) sooner**. To combine multiple balances at different APRs, use our [Debt Consolidation Calculator](/en/calculators/debt-consolidation-calculator), [Credit Card Minimum Payment Calculator](/en/calculators/credit-card-minimum-payment-calculator), or [Credit Cards Payoff Calculator](/en/calculators/credit-cards-payoff).
+1. **Purpose-Specific Secured Financing:** Vehicle purchases and business expansion often qualify for lower secured rates; compare directly using our [Auto Loan Calculator](/en/calculators/auto-loan-calculator), [Used Car Loan Calculator](/en/calculators/used-car-loan-calculator), [Student Loan Calculator](/en/calculators/student-loan-calculator), and [Business Loan Calculator](/en/calculators/business-loan-calculator).
+2. **Interest Mechanics & TVM Verification:** Cross-check simple vs. compound growth and Time Value of Money equations via the [Interest Calculator](/en/calculators/interest-calculator), [Simple Interest Calculator](/en/calculators/simple-interest-calculator), [Compound Interest Calculator](/en/calculators/compound-interest-calculator), and [Finance Calculator](/en/calculators/finance-calculator).
+3. **Cash-Flow & Future Emergency Buffers:** Once your personal loan is retired, redirect the freed 487.54 USD/mo payment into liquid reserves modeled in the [Savings Calculator](/en/calculators/savings-calculator) and [High-Yield Savings Calculator](/en/calculators/high-yield-savings-calculator), aligned with your net income from the [Salary Calculator](/en/calculators/salary-calculator) and [Take-Home Pay Calculator](/en/calculators/take-home-pay-calculator).
 
----
+## Frequently Asked Questions
 
-### 3. Term Comparison Matrix: \$10,000 at 10.00% Nominal Rate (Zero Fee)
+### What is the monthly payment and total interest on a 15,000 USD personal loan at 10.5 percent for 36 months?
 
-| Loan Term | Monthly Payment | Total Interest | Total Repayment | Interest as % of Loan |
-| :--- | ---: | ---: | ---: | ---: |
-| **24 Months (2 yrs)** | \$461.45 | \$1,074.78 | \$11,074.78 | 10.7% |
-| **36 Months (3 yrs)** | \$322.67 | \$1,616.19 | \$11,616.19 | 16.2% |
-| **48 Months (4 yrs)** | \$253.63 | \$2,174.04 | \$12,174.04 | 21.7% |
-| **60 Months (5 yrs)** | \$212.47 | \$2,748.23 | \$12,748.23 | 27.5% |
-| **72 Months (6 yrs)** | \$185.26 | \$3,338.60 | \$13,338.60 | 33.4% |
+With zero origination fee, a 15,000 USD personal loan at 10.5 percent nominal rate over 36 months costs exactly 487.54 USD per month. Total interest equals 2,551.32 USD (17,551.32 USD total repaid), with a 10.50 percent US TILA APR and an 11.02 percent EU actuarial TAEG.
 
-Extending a \$10,000 loan from 36 to 72 months drops the monthly payment by \$137.41, but **more than doubles total interest** from \$1,616.19 to \$3,338.60. Conversely, keeping the 60-month schedule and adding just **\$50/month extra** reduces total interest from \$2,748.23 to **\$2,081.33** — saving **$666.90** and cutting **13 months** off your payoff date (47 months total).
+### How much does a 5 percent origination fee raise the True TILA APR on a personal loan?
 
----
+On a 15,000 USD 36-month loan at 10.5 percent nominal interest, a 5 percent origination fee (750 USD) deducted from proceeds leaves only 14,250 USD in net cash while you still repay 487.54 USD per month on the full 15,000 USD. Solving the exact cash-flow IRR raises True TILA APR by 3.57 percentage points to 14.07 percent (15.02 percent EU TAEG) and lifts total finance cost to 3,301.32 USD.
 
-### 4. Smart Borrowing & Affordability Checklist
+### Is it cheaper to deduct an origination fee from proceeds or finance it on top of the loan?
 
-- **Always compare True APR (TILA / TAEG), never headline interest rate:** Two lenders quoting 9.5% with a 6% fee vs. 11.0% with 0% fee can have completely reversed real costs depending on loan term.
-- **Keep total Debt-to-Income (DTI) under 36%:** Test your monthly cash flow alongside housing and existing debt in our [Debt-to-Income Ratio Calculator](/en/calculators/debt-to-income-ratio-calculator) and [Budget Calculator](/en/calculators/budget-calculator).
-- **Avoid stretching unsecured debt past 60 months:** Longer 72- to 84-month terms usually carry rate markups on top of compounding extra years of interest.
-- **Verify zero prepayment penalties:** Confirm in your promissory note that extra monthly payments apply directly to **principal**, not merely advancing next month's due date. Compare snowball vs. avalanche strategies in our [Debt Payoff Calculator](/en/calculators/debt-payoff-calculator).
+Deducting the fee from proceeds is cheaper because you avoid paying interest on the fee itself. On 15,000 USD at 10.5 percent over 36 months with a 5 percent fee (750 USD), financing the fee on top pushes financed principal to 15,750 USD, raises the monthly payment from 487.54 USD to 511.91 USD, and increases total finance cost by 127.57 USD (3,428.89 USD vs. 3,301.32 USD). If you need exactly 15,000 USD cash after a 5 percent deducted fee, you must gross up the loan to 15,789.47 USD.
 
----
+### How much does consolidating a 24.5 percent credit card into a 10.5 percent personal loan save?
 
-### Related Financial & Loan Calculators
+Using our audited 15,000 USD benchmark with a 5 percent origination fee (750 USD) and fixed 487.54 USD monthly payment, leaving the balance on a 24.5 percent APR credit card takes 49 months and burns 8,864.09 USD in interest. Consolidating into the 36-month personal loan costs 3,301.32 USD including the origination fee—delivering 5,562.77 USD in net savings and eliminating debt 13 months faster.
 
-Compare financing structures, check household cash flow, and optimize repayment across our full suite:
+### How much does my credit score change personal loan monthly payments and interest in 2026?
 
-- **Core Loan & Rate Tools:** [Loan Calculator](/en/calculators/loan-calculator) · [APR Calculator](/en/calculators/apr-calculator) · [Amortization Calculator](/en/calculators/amortization-calculator) · [Interest Rate Calculator](/en/calculators/interest-rate-calculator) · [Interest Calculator](/en/calculators/interest-calculator) · [Payment Calculator](/en/calculators/payment-calculator)
-- **Debt Consolidation & Credit Cards:** [Debt Consolidation Calculator](/en/calculators/debt-consolidation-calculator) · [Debt Payoff Calculator](/en/calculators/debt-payoff-calculator) · [Credit Card Minimum Payment Calculator](/en/calculators/credit-card-minimum-payment-calculator) · [Credit Cards Payoff Calculator](/en/calculators/credit-cards-payoff) · [Debt-to-Income Ratio Calculator](/en/calculators/debt-to-income-ratio-calculator)
-- **Secured Vehicle & Specialty Loans:** [Auto Loan Calculator](/en/calculators/auto-loan-calculator) · [Car Lease Calculator](/en/calculators/lease-calculator) · [RV Loan Calculator](/en/calculators/rv-loan-calculator) · [Boat Loan Calculator](/en/calculators/boat-loan-calculator) · [Motorcycle Loan Calculator](/en/calculators/motorcycle-loan-calculator) · [Student Loan Calculator](/en/calculators/student-loan-calculator) · [Business Loan Calculator](/en/calculators/business-loan-calculator) · [Mortgage Calculator](/en/calculators/mortgage-calculator)
-- **Income, Budget & Savings:** [Budget Calculator](/en/calculators/budget-calculator) · [Salary Calculator](/en/calculators/salary-calculator) · [High-Yield Savings Calculator](/en/calculators/high-yield-savings-calculator)
+On a 15,000 USD 36-month personal loan, an Excellent score (740+, 7.5 percent APR) pays 466.59 USD/month and 1,797.36 USD in interest. A Good score (690–739, 11.0 percent) pays 491.08 USD/month (+881.55 USD interest); Fair (640–689, 16.5 percent) pays 531.07 USD/month (+2,321.01 USD); Subprime (580–639, 23.5 percent) pays 584.56 USD/month (+4,246.88 USD); and High-Risk (<580, 30.0 percent) pays 636.77 USD/month (+6,126.49 USD extra interest).
+
+### How much do extra payments save on a 3-year personal loan?
+
+Adding 100 USD per month plus a single 1,500 USD lump prepayment at Month 12 on our 15,000 USD 10.5 percent loan reduces payoff time from 36 months to 27 months (9 months saved) and lowers interest paid from 2,551.32 USD to 1,825.21 USD—saving 726.11 USD in interest even when an upfront origination fee was charged.
+
+### What Debt-to-Income (DTI) ratio do personal loan lenders require?
+
+Most prime lenders prefer total monthly debt obligations—including your new personal loan—at or below 35 to 36 percent of monthly income. For a borrower earning 4,500 USD net per month with 750 USD in existing debt (16.67 percent DTI), adding a 487.54 USD loan raises DTI to 27.50 percent, squarely inside the healthy approval band.
+
+### Are origination fees refunded if I pay off my personal loan early?
+
+No. Origination fees are earned upfront at closing and are never prorated or refunded upon early payoff. Because paying off a fee-heavy loan early spreads that fixed upfront fee over fewer months, a slightly higher nominal rate with zero origination fee often beats a lower headline rate paired with a 5 to 8 percent fee if you plan to prepay aggressively.

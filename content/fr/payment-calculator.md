@@ -1,79 +1,101 @@
 ---
-title: "Calculatrice de Paiement"
 metaTitle: "Calculatrice de Paiement 2026 — Mensualité Prêt"
-description: "Estimez votre mensualité fixe, la durée exacte pour un budget mensuel cible, le gain du paiement bi-hebdomadaire, la capitalisation canadienne et l'export CSV."
 metaDescription: "Calculatrice de paiement 2026 : mensualité fixe ou taux 0% (PTZ), durée pour budget fixe, paiement accéléré 2 semaines, capitalisation canadienne et CSV."
-metaKeywords: "calculatrice de paiement 2026, calcul mensualite pret, paiement mensuel fixe, paiement bihebdomadaire, capitalisation semestrielle canada, tableau amortissement"
 faqs:
-  - question: "Pourquoi paie-t-on davantage d'intérêts au début d'un prêt à échéances constantes ?"
-    answer: "Chaque mois, les intérêts sont calculés sur le capital restant dû. Lors des premières échéances, ce solde est maximal ; à mesure que le capital s'amortit, la part d'intérêts baisse mécaniquement et la part de principal remboursé s'accélère."
-  - question: "Faut-il saisir le taux débiteur nominal ou le TAEG dans la calculatrice de paiement ?"
-    answer: "Pour retrouver exactement la mensualité hors assurance de votre banque, saisissez le taux débiteur nominal fixe. Pour comparer deux offres incluant frais de dossier et assurance obligatoire, référez-vous au TAEG (Taux Annuel Effectif Global)."
-  - question: "Comment fonctionne un crédit à taux zéro (0 % / PTZ) ?"
-    answer: "À 0 % d'intérêt, le moteur bascule automatiquement sur un amortissement linéaire exact : Mensualité = Capital ÷ Nombre de mois, avec 0,00 € d'intérêts. Cliquez simplement sur le bouton « Taux 0% (PTZ) » pour le tester."
-  - question: "Pourquoi une mensualité hypothécaire au Canada diffère-t-elle de la formule européenne ?"
-    answer: "Au Canada, la Loi sur l'intérêt impose une capitalisation semestrielle sur les prêts hypothécaires à taux fixe, donnant un taux mensuel effectif égal à (1 + T_a / 2)^(1/6) − 1. Sur 24 000 $ à 5,40 % sur 60 mois, la mensualité passe de 457,32 $ à 456,66 $ (39,65 $ d'intérêts en moins)."
-  - question: "Comment calculer la durée exacte d'un prêt à partir de mon budget mensuel maximal ?"
-    answer: "Sélectionnez l'onglet « Durée (Budget Fixe) » et indiquez la mensualité maximale C souhaitée. Tant que C dépasse les intérêts du premier mois, la formule inverse n = ln(C ÷ (C − C_0 × r)) ÷ ln(1 + r) calcule le nombre exact de mois nécessaires pour solder le prêt."
-  - question: "Quel est l'avantage d'un paiement accéléré aux deux semaines (bi-hebdomadaire) ?"
-    answer: "Verser la moitié de votre mensualité toutes les deux semaines représente 26 demi-paiements par an, soit l'équivalent de 13 mensualités complètes au lieu de 12. Ce treizième paiement annuel s'impute intégralement sur le capital et réduit fortement durée et intérêts."
-  - question: "Quel est l'impact d'un allongement de durée sur le coût total du crédit ?"
-    answer: "Passer de 36 mois (4,80 %) à 84 mois (6,40 %) sur un emprunt de 24 000 € allège la mensualité de 361,92 €, mais fait bondir les intérêts cumulés de 1 817,34 € à 5 838,96 € — soit plus du triple."
-  - question: "Quels sont mes droits de rétractation et de remboursement anticipé en France ?"
-    answer: "Vous disposez d'un délai légal de rétractation de 14 jours calendaires après signature. Pour un crédit à la consommation en France, tout remboursement anticipé inférieur ou égal à 10 000 € sur 12 mois est totalement exonéré d'indemnité (IRA)."
+  - question: "Quelle est la mensualité d'un prêt de 20 000 EUR à 6,5 pour cent sur 60 mois ?"
+    answer: "Sur un emprunt amortissable mensuel de 20 000 EUR à 6,5 pour cent nominal (6,697 pour cent taux effectif) sur 60 mois, la mensualité constante s'élève exactement à 391,32 EUR. Le premier mois, 108,33 EUR couvrent les intérêts et 282,99 EUR amortissent le capital. Sur 5 ans, vous remboursez 23 479,38 EUR dont 3 479,38 EUR d'intérêts (14,82 pour cent)."
+  - question: "Combien économise-t-on en ajoutant 100 EUR par mois et un versement unique de 1 500 EUR au mois 12 ?"
+    answer: "Ajouter 100 EUR de capital supplémentaire chaque mois plus un remboursement anticipé partiel de 1 500 EUR au 12e mois ramène la durée de 60 à 43 mois : vous supprimez 17 mensualités et faites chuter les intérêts totaux de 3 479,38 EUR à 2 365,07 EUR, soit une économie nette de 1 114,31 EUR."
+  - question: "En combien de mois rembourse-t-on 20 000 EUR à 6,5 pour cent avec un budget fixe de 500 EUR par mois ?"
+    answer: "Notre mode inversé indique qu'une mensualité cible de 500,00 EUR solde 20 000 EUR à 6,5 pour cent en exactement 46 mois (3 ans et 10 mois, avec une dernière échéance réduite à 102,47 EUR) et 2 602,47 EUR d'intérêts. Augmenter ce budget de 25 pour cent à 625 EUR réduit la durée à 36 mois et économise 578,84 EUR supplémentaires."
+  - question: "Quel est l'avantage du paiement accéléré toutes les deux semaines sur un prêt ou une hypothèque ?"
+    answer: "Verser la moitié de votre mensualité tous les 14 jours génère 26 demi-paiements par an, soit 13 mensualités pleines au lieu de 12. Sur un prêt de 20 000 EUR sur 5 ans à 6,5 pour cent, payer 195,66 EUR aux deux semaines économise 5,08 mois et 354,55 EUR. Sur un prêt immobilier de 300 000 EUR sur 30 ans à 6,5 pour cent, 948,10 EUR aux deux semaines économisent 70,15 mois (5,85 ans) et 88 121,78 EUR d'intérêts."
+  - question: "Pourquoi la capitalisation semestrielle canadienne donne-t-elle une mensualité plus faible à 5 pour cent ?"
+    answer: "Au Canada, la loi impose une capitalisation semestrielle des hypothèques à taux fixe, soit un taux mensuel effectif de 0,4124 pour cent (5,0625 pour cent annuel effectif) contre 0,4167 pour cent (5,1162 pour cent effectif) en capitalisation mensuelle. Sur 400 000 sur 25 ans à 5,0 pour cent, la mensualité tombe de 2 338,36 à 2 326,42 — économisant 11,94 par mois et 3 582,07 d'intérêts totaux."
+  - question: "Comment la calculatrice traite-t-elle un Prêt à Taux Zéro (PTZ) ou un crédit 0 pour cent ?"
+    answer: "Lorsque le taux nominal vaut exactement 0 pour cent, la formule exponentielle classique génère une indétermination 0/0. Notre moteur bascule automatiquement sur la division linéaire exacte du capital : 30 000 EUR à 0 pour cent sur 60 mois produisent exactement 500,00 EUR par mois et 0,00 EUR d'intérêts."
+  - question: "Que se passe-t-il si ma mensualité cible est inférieure aux intérêts du premier mois ?"
+    answer: "Si votre budget mensuel n'excède pas les intérêts mensuels courus (108,33 EUR par mois sur 20 000 EUR à 6,5 pour cent), l'emprunt bascule en amortissement négatif et ne se solde jamais. Notre calculateur détecte immédiatement ce seuil critique et indique la mensualité minimale requise pour couvrir les intérêts."
+  - question: "Vaut-il mieux choisir une durée courte ou garder une durée longue avec des remboursements anticipés ?"
+    answer: "Une durée contractuelle courte procure généralement un taux nominal inférieur et réduit le coût total, tandis qu'une durée plus longue assortie de versements anticipés préserve votre trésorerie en cas d'imprévu — à condition de vérifier les indemnités de remboursement anticipé (IRA) prévues au contrat."
 ---
 
-Avant de signer un crédit auto, un prêt personnel, un financement travaux ou un emprunt hypothécaire à taux fixe, simuler instantanément votre **mensualité constante** et votre **coût global d'intérêts** protège votre reste à vivre. Notre **Calculatrice de Paiement 2026** réunit trois modes en direct : **(1) Mensualité à Durée Fixe** (avec apport personnel, taux 0 % PTZ, capitalisation mensuelle ou semestrielle canadienne, remboursements anticipés et export CSV), **(2) Calcul de Durée pour Budget Mensuel Fixe** et **(3) Accélérateur Bi-hebdomadaire (26 versements/an)**. Complétez vos analyses avec notre [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret), le [Calculateur de Prêt Personnel](/fr/calculatrices/calculateur-pret-personnel) ou la [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement).
+# Calculatrice de Paiement (2026) : Mensualité Fixe, PTZ 0%, Budget Cible et Accélérateur Bihebdomadaire
 
----
+Qu'il s'agisse d'un crédit à la consommation, d'un financement automobile, d'un Prêt à Taux Zéro (PTZ) ou d'un prêt immobilier canadien ou français, le montant affiché de la mensualité ne révèle jamais à lui seul le véritable coût du crédit. À capital et taux nominal identiques, le coût total des intérêts varie de plusieurs milliers d'euros selon la durée, la capitalisation (mensuelle ou semestrielle canadienne), les remboursements anticipés ou le passage au paiement accéléré aux deux semaines.
 
-## 1. Formule d'Amortissement & Spécificité Canadienne
+Cette Calculatrice de Paiement 2026 réunit trois moteurs TypeScript exacts dans une interface fluide : un **Simulateur de Mensualité Fixe & Remboursement Anticipé** (incluant les taux 0% et l'export CSV mensuel/annuel), un **Calculateur Inversé de Durée par Budget Mensuel** (avec scénarios +10%, +25% et +50%) et un **Comparateur Bihebdomadaire Accéléré** (26 demi-paiements par an). Utilisez-la conjointement avec la [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret) et la [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement) pour auditer chaque échéance.
 
-Pour un capital financé $C$, un taux mensuel $r$ et $n$ échéances constantes :
+## Formule Exacte de la Mensualité Constante d'Emprunt
 
-$$M = C \times \frac{r(1 + r)^n}{(1 + r)^n - 1}, \qquad n = \frac{\ln\left(\frac{M}{M - C \cdot r}\right)}{\ln(1 + r)}$$
+Pour tout emprunt amortissable de capital **P**, de taux périodique mensuel **r** et de durée **n** mois, la mensualité constante **M** obéit à l'équation d'annuité suivante :
 
-- **Capitalisation mensuelle (France, Belgique, Suisse, prêts conso/auto CA) :** `r = T_a ÷ 12`.
-- **Capitalisation semestrielle (hypothèques à taux fixe au Canada) :** `r_CA = (1 + T_a ÷ 2)^(1/6) − 1`.
-- **Prêt à taux zéro (0 % / PTZ) :** amortissement linéaire exact `M = C ÷ n`.
+$$M = P \cdot \frac{r(1+r)^n}{(1+r)^n - 1}$$
 
-Pour évaluer frais de dossier et TAEG global ou retrouver un taux implicite, utilisez notre [Calculateur de TAEG](/fr/calculatrices/calculateur-taeg), la [Calculatrice Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet) et la [Calculatrice d'Intérêts](/fr/calculatrices/calculatrice-interets).
+En capitalisation mensuelle standard (France, Europe, États-Unis), **r = Taux / 12** ; en **capitalisation semestrielle canadienne**, le taux mensuel équivalent vaut **r = (1 + Taux / 2)^(1/6) - 1** ; enfin, pour un prêt à taux zéro (**0%**), la mensualité se simplifie exactement en **M = P / n**. Pour intégrer les frais de dossier dans le taux effectif ou résoudre d'autres variables financières, complétez vos calculs avec le [Calculateur TAEG](/fr/calculatrices/calculateur-taeg), la [Calculatrice de Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet) et la [Calculatrice Financière](/fr/calculatrices/calculatrice-financiere).
 
----
+## Repères Auditables 2026 : Mensualités, Anticipations et Capitalisation Canadienne
 
-## 2. Exemple Chiffré Pas à Pas : Emprunt de 24 000 € sur 5 Ans (60 Mois)
+Le tableau ci-dessous présente des sorties directement vérifiées par notre moteur 2026 sur huit configurations concrètes :
 
-Considérons un crédit auto de **24 000,00 €** au taux nominal fixe de **5,40 %** sur **60 mois** :
+| Scénario Vérifié 2026 | Capital Emprunté | Taux & Capitalisation | Échéance Calculée | Durée Réelle | Intérêts Totaux | Gain Intérêts / Durée |
+| :--- | ---: | :--- | ---: | :--- | ---: | :--- |
+| **Crédit Standard 5 Ans** | 20 000 EUR | 6,5% mensuel (6,697% eff.) | 391,32 EUR/mois | 60 mois | 3 479,38 EUR | Base (14,82% d'intérêts) |
+| **+100/mois & 1 500 au Mois 12** | 20 000 EUR | 6,5% mensuel | 491,32 EUR/mois | **43 mois** | **2 365,07 EUR** | **1 114,31 EUR** & **17 mois** |
+| **Budget Fixe (500/mois)** | 20 000 EUR | 6,5% mensuel | 500,00 EUR/mois | **46 mois** (3a 10m) | **2 602,47 EUR** | +25% (625) → 36m (-578,84) |
+| **Bihebdomadaire 5 Ans (26×)** | 20 000 EUR | 6,5% mensuel | 195,66 EUR / 2 sem. | **54,92 mois** éq. | **3 124,83 EUR** | **354,55 EUR** & **5,08 mois** |
+| **Prêt à Taux Zéro (PTZ 0%)** | 30 000 EUR | 0,0% nominal | 500,00 EUR/mois | 60 mois | **0,00 EUR** | Division linéaire exacte |
+| **Hypothèque Canadienne** | 400 000 | 5,0% semestriel (5,063% eff.) | **2 326,42/mois** | 300 mois (25a) | **297 925,98** | **3 582,07** vs mensuel US |
+| **Prêt Mensuel Standard** | 400 000 | 5,0% mensuel (5,116% eff.) | 2 338,36/mois | 300 mois (25a) | 301 508,05 | +11,94/mois vs Canada |
+| **Immobilier 30 Ans Bihebdo.** | 300 000 EUR | 6,5% mensuel | 948,10 EUR / 2 sem. | **289,85 mois** éq. | **294 511,68 EUR** | **88 121,78 EUR** & **5,85 ans** |
 
-1. **Taux mensuel :** `r = 0,054 ÷ 12 = 0,0045` (`0,45 %/mois`).
-2. **Mensualité constante :** **457,32 €/mois**.
-3. **Jalons d'amortissement :** Mois 1 (`108,00 €` intérêts / `349,32 €` capital), Mois 30 (`59,42 €` / `397,90 €`, solde `12 806,96 €`), Mois 60 (`2,05 €` / `455,27 €`, solde `0,00 €`).
-4. **Coût total :** **27 439,26 €** versés, dont **3 439,26 €** d'intérêts (`14,33 %` du capital). Sous **capitalisation semestrielle canadienne**, le taux mensuel effectif de `0,44502 %` ramène la mensualité à **456,66 CAD/mois** et les intérêts à **3 399,61 CAD**.
+L'impact des versements anticipés est spectaculaire : sur notre prêt de **20 000 EUR**, la première mensualité de 391,32 EUR se partage entre **108,33 EUR** d'intérêts et **282,99 EUR** de capital. Ajouter 100 EUR par mois et un versement ponctuel de 1 500 EUR au 12e mois supprime près d'un tiers des intérêts (**1 114,31 EUR** économisés) et libère votre budget **17 mois plus tôt**. Sur un crédit immobilier de **300 000 EUR** sur 30 ans à 6,5%, le paiement accéléré toutes les deux semaines (**948,10 EUR**, soit l'équivalent d'une 13e mensualité annuelle de 1 896,20 EUR) retranche **88 121,78 EUR** d'intérêts et **70,15 mois** de remboursement.
 
----
+## Choisir le Bon Mode selon Votre Projet
 
-## 3. Comparatif des Durées et Taux pour 24 000 € Empruntés
+Chaque outil intégré répond à une problématique de financement précise :
 
-| Scénario de Prêt | Durée | Taux | Mensualité | Intérêts Totaux | Total Payé | Intérêts / Capital |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **Crédit court 3 ans** | 36 mois | 4,80 % | 717,15 € | 1 817,34 € | 25 817,34 € | 7,57 % |
-| **Crédit auto 4 ans** | 48 mois | 5,10 % | 553,79 € | 2 581,96 € | 26 581,96 € | 10,76 % |
-| **Taux zéro (0 %) 5 ans** | 60 mois | 0,00 % | 400,00 € | 0,00 € | 24 000,00 € | 0,00 % |
-| **Crédit standard 5 ans** | 60 mois | 5,40 % | 457,32 € | 3 439,26 € | 27 439,26 € | 14,33 % |
-| **Financement long 6 ans** | 72 mois | 5,90 % | 396,62 € | 4 556,45 € | 28 556,45 € | 18,99 % |
-| **Crédit étendu 7 ans** | 84 mois | 6,40 % | 355,23 € | 5 838,96 € | 29 838,96 € | 24,33 % |
+- **Mode Durée Fixe :** Comparez rapidement vos devis bancaires sur 36, 48, 60 ou 72 mois aux côtés du [Calculateur de Prêt Personnel](/fr/calculatrices/calculateur-pret-personnel), de la [Calculatrice de Prêt Auto](/fr/calculatrices/calculatrice-pret-auto), de la [Calculatrice de Prêt Étudiant](/fr/calculatrices/calculatrice-pret-etudiant) et du [Calculateur de Prêt Professionnel](/fr/calculatrices/calculateur-pret-professionnel).
+- **Mode Budget Mensuel Fixe :** Démarrez de votre capacité de remboursement validée dans le [Calculateur de Budget](/fr/calculatrices/calculateur-budget). À 500 EUR/mois sur 20 000 EUR (6,5%), vous terminez en 46 mois ; pousser l'effort de +10% (550 EUR) gagne 5 mois et **268,08 EUR**, +25% (625 EUR) gagne 10 mois et **578,84 EUR**, et +50% (750 EUR) solde en 29 mois avec **943,22 EUR** d'économie.
+- **Projets Immobiliers & Canada :** Pour l'habitat, approfondissez la capitalisation semestrielle et les durées courtes via la [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire), le [Calculateur d'Amortissement Hypothécaire](/fr/calculatrices/calculateur-amortissement-hypothecaire), la [Calculatrice Hypothécaire 15 Ans](/fr/calculatrices/calculatrice-hypothecaire-15-ans), la [Calculatrice Hypothécaire Canadienne](/fr/calculatrices/calculatrice-hypothecaire-canadienne) et la [Calculatrice de Prêt VA](/fr/calculatrices/calculatrice-de-pret-va).
 
----
+## Maîtriser son Endettement et Éviter les Coûts Cachés
 
-## 4. Repères Pratiques d'Endettement & Rachat de Crédits
+Avant de signer toute offre de crédit, vérifiez trois garde-fous :
+1. **Respect du Plafond HCSF (35%) :** Contrôlez votre taux d'effort global assurance comprise dans le [Calculateur de Ratio d'Endettement](/fr/calculatrices/calculateur-ratio-endettement).
+2. **Sortir du Crédit Renouvelable :** Mesurez le gain d'un passage à mensualité amortissable fixe grâce à la [Calculatrice de Paiement Minimum Carte de Crédit](/fr/calculatrices/calculatrice-de-paiement-minimum-carte-de-credit), au [Calculateur de Consolidation de Dettes](/fr/calculatrices/calculateur-de-consolidation-de-dettes) et au [Calculateur de Remboursement de Dette](/fr/calculatrices/calculateur-remboursement-dette).
+3. **Arbitrage Coût du Crédit vs Rendement :** Comparez le taux de votre emprunt au rendement de votre épargne dans la [Calculatrice d'Intérêts](/fr/calculatrices/calculatrice-interets), la [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes) et le [Calculateur d'Intérêt Simple](/fr/calculatrices/calculateur-d-interet-simple).
 
-- **Respecter le plafond HCSF de 35 % :** Vérifiez l'impact de votre nouvelle mensualité sur votre foyer grâce au [Calculateur de Ratio d'Endettement](/fr/calculatrices/calculateur-ratio-endettement), au [Calculateur de Budget](/fr/calculatrices/calculateur-budget) et à la [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire).
-- **Regrouper les crédits renouvelables coûteux :** Comparez le désendettement accéléré avec notre [Consolidation de Dettes](/fr/calculatrices/calculateur-de-consolidation-de-dettes), le [Remboursement de Dette](/fr/calculatrices/calculateur-remboursement-dette), le [Paiement Minimum Carte](/fr/calculatrices/calculatrice-de-paiement-minimum-carte-de-credit) et le [Remboursement Cartes de Crédit](/fr/calculatrices/remboursement-cartes-de-credit).
+## Questions Fréquentes
 
----
+### Quelle est la mensualité d'un prêt de 20 000 EUR à 6,5 pour cent sur 60 mois ?
 
-## Calculateurs Financiers et de Crédit Associés
+Sur un emprunt amortissable mensuel de 20 000 EUR à 6,5 pour cent nominal (6,697 pour cent taux effectif) sur 60 mois, la mensualité constante s'élève exactement à 391,32 EUR. Le premier mois, 108,33 EUR couvrent les intérêts et 282,99 EUR amortissent le capital. Sur 5 ans, vous remboursez 23 479,38 EUR dont 3 479,38 EUR d'intérêts (14,82 pour cent).
 
-- **Crédit, Taux et Amortissement :** [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret) · [Prêt Personnel](/fr/calculatrices/calculateur-pret-personnel) · [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement) · [Calculateur de TAEG](/fr/calculatrices/calculateur-taeg) · [Calculatrice Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet) · [Calculatrice d'Intérêts](/fr/calculatrices/calculatrice-interets) · [Calculatrice Financière](/fr/calculatrices/calculatrice-financiere)
-- **Véhicules, Immobilier et Études :** [Prêt Auto](/fr/calculatrices/calculatrice-pret-auto) · [Leasing Auto (LOA/LLD)](/fr/calculatrices/calculatrice-de-location) · [Prêt Camping-Car](/fr/calculatrices/calculatrice-de-pret-camping-car) · [Prêt Bateau](/fr/calculatrices/calculateur-pret-bateau) · [Prêt Moto](/fr/calculatrices/calculatrice-de-pret-moto) · [Prêt Étudiant](/fr/calculatrices/calculatrice-pret-etudiant) · [Prêt Professionnel](/fr/calculatrices/calculateur-pret-professionnel) · [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire)
-- **Dettes, Budget et Revenus :** [Consolidation de Dettes](/fr/calculatrices/calculateur-de-consolidation-de-dettes) · [Remboursement de Dette](/fr/calculatrices/calculateur-remboursement-dette) · [Paiement Minimum Carte](/fr/calculatrices/calculatrice-de-paiement-minimum-carte-de-credit) · [Remboursement Cartes de Crédit](/fr/calculatrices/remboursement-cartes-de-credit) · [Ratio d'Endettement](/fr/calculatrices/calculateur-ratio-endettement) · [Calculateur de Budget](/fr/calculatrices/calculateur-budget) · [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire)
+### Combien économise-t-on en ajoutant 100 EUR par mois et un versement unique de 1 500 EUR au mois 12 ?
+
+Ajouter 100 EUR de capital supplémentaire chaque mois plus un remboursement anticipé partiel de 1 500 EUR au 12e mois ramène la durée de 60 à 43 mois : vous supprimez 17 mensualités et faites chuter les intérêts totaux de 3 479,38 EUR à 2 365,07 EUR, soit une économie nette de 1 114,31 EUR.
+
+### En combien de mois rembourse-t-on 20 000 EUR à 6,5 pour cent avec un budget fixe de 500 EUR par mois ?
+
+Notre mode inversé indique qu'une mensualité cible de 500,00 EUR solde 20 000 EUR à 6,5 pour cent en exactement 46 mois (3 ans et 10 mois, avec une dernière échéance réduite à 102,47 EUR) et 2 602,47 EUR d'intérêts. Augmenter ce budget de 25 pour cent à 625 EUR réduit la durée à 36 mois et économise 578,84 EUR supplémentaires.
+
+### Quel est l'avantage du paiement accéléré toutes les deux semaines sur un prêt ou une hypothèque ?
+
+Verser la moitié de votre mensualité tous les 14 jours génère 26 demi-paiements par an, soit 13 mensualités pleines au lieu de 12. Sur un prêt de 20 000 EUR sur 5 ans à 6,5 pour cent, payer 195,66 EUR aux deux semaines économise 5,08 mois et 354,55 EUR. Sur un prêt immobilier de 300 000 EUR sur 30 ans à 6,5 pour cent, 948,10 EUR aux deux semaines économisent 70,15 mois (5,85 ans) et 88 121,78 EUR d'intérêts.
+
+### Pourquoi la capitalisation semestrielle canadienne donne-t-elle une mensualité plus faible à 5 pour cent ?
+
+Au Canada, la loi impose une capitalisation semestrielle des hypothèques à taux fixe, soit un taux mensuel effectif de 0,4124 pour cent (5,0625 pour cent annuel effectif) contre 0,4167 pour cent (5,1162 pour cent effectif) en capitalisation mensuelle. Sur 400 000 sur 25 ans à 5,0 pour cent, la mensualité tombe de 2 338,36 à 2 326,42 — économisant 11,94 par mois et 3 582,07 d'intérêts totaux.
+
+### Comment la calculatrice traite-t-elle un Prêt à Taux Zéro (PTZ) ou un crédit 0 pour cent ?
+
+Lorsque le taux nominal vaut exactement 0 pour cent, la formule exponentielle classique génère une indétermination 0/0. Notre moteur bascule automatiquement sur la division linéaire exacte du capital : 30 000 EUR à 0 pour cent sur 60 mois produisent exactement 500,00 EUR par mois et 0,00 EUR d'intérêts.
+
+### Que se passe-t-il si ma mensualité cible est inférieure aux intérêts du premier mois ?
+
+Si votre budget mensuel n'excède pas les intérêts mensuels courus (108,33 EUR par mois sur 20 000 EUR à 6,5 pour cent), l'emprunt bascule en amortissement négatif et ne se solde jamais. Notre calculateur détecte immédiatement ce seuil critique et indique la mensualité minimale requise pour couvrir les intérêts.
+
+### Vaut-il mieux choisir une durée courte ou garder une durée longue avec des remboursements anticipés ?
+
+Une durée contractuelle courte procure généralement un taux nominal inférieur et réduit le coût total, tandis qu'une durée plus longue assortie de versements anticipés préserve votre trésorerie en cas d'imprévu — à condition de vérifier les indemnités de remboursement anticipé (IRA) prévues au contrat.

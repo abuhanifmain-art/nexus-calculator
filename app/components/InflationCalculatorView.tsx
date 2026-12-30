@@ -585,12 +585,13 @@ export const InflationCalculatorView: React.FC<Props> = () => {
                       x2={svgW - padR}
                       y1={padT + plotH * f}
                       y2={padT + plotH * f}
-                      stroke="#e2e8f0"
+                      stroke="currentColor"
+                      className="text-slate-200 dark:text-slate-700"
                       strokeDasharray="3 3"
                     />
                   ))}
-                  <path d={costPath} fill="none" stroke="#e11d48" strokeWidth="2.5" strokeLinecap="round" />
-                  <path d={powerPath} fill="none" stroke="#f97316" strokeWidth="2.5" strokeLinecap="round" />
+                  <path d={costPath} fill="none" stroke="currentColor" className="text-rose-600 dark:text-rose-400" strokeWidth="2.5" strokeLinecap="round" />
+                  <path d={powerPath} fill="none" stroke="currentColor" className="text-orange-500 dark:text-orange-400" strokeWidth="2.5" strokeLinecap="round" />
                   <text x={padL} y={svgH - 6} className="fill-slate-400 text-[10px]">
                     {t("yearCol")} 0
                   </text>
@@ -725,11 +726,12 @@ export const InflationCalculatorView: React.FC<Props> = () => {
                       x2={svgW - padR}
                       y1={padT + plotH * f}
                       y2={padT + plotH * f}
-                      stroke="#e2e8f0"
+                      stroke="currentColor"
+                      className="text-slate-200 dark:text-slate-700"
                       strokeDasharray="3 3"
                     />
                   ))}
-                  <path d={cpiPath} fill="none" stroke="#ea580c" strokeWidth="2.5" strokeLinecap="round" />
+                  <path d={cpiPath} fill="none" stroke="currentColor" className="text-orange-600 dark:text-orange-400" strokeWidth="2.5" strokeLinecap="round" />
                   <text x={padL} y={svgH - 6} className="fill-slate-400 text-[10px]">
                     {Math.min(cpiResult.startYear, cpiResult.endYear)}
                   </text>
@@ -877,7 +879,7 @@ export const InflationCalculatorView: React.FC<Props> = () => {
             <button
               type="button"
               onClick={handleDownloadCsv}
-              className="px-3.5 py-1.5 text-xs font-semibold rounded-lg bg-slate-900 hover:bg-slate-800 text-white"
+              className="px-3.5 py-1.5 text-xs font-semibold rounded-lg bg-orange-600 hover:bg-orange-700 dark:bg-orange-500 dark:hover:bg-orange-600 text-white transition-colors"
             >
               {t("downloadCsv")}
             </button>

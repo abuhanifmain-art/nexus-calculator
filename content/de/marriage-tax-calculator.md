@@ -1,91 +1,102 @@
 ---
-title: "Heiratsstrafe- & Ehegattensplitting-Rechner"
 metaTitle: "Heiratsstrafe-Rechner 2026: Splitting-Bonus"
-description: "Berechnen Sie 2026 Splittingvorteil oder Heiratsstrafe nach deutschem § 32a EStG inkl. Soli, Kirchensteuer und Steuerklassen-Simulator (IV/IV, III/V, IV mit Faktor) sowie US-, FR- und ES-Vergleich."
-metaDescription: "Kostenloser Heiratsstrafe- & Ehegattensplitting-Rechner 2026 (§ 32a EStG): Einzel- vs. Zusammenveranlagung, Steuerklassen III/V vs. IV mit Faktor, US-Tarif & CSV."
-metaKeywords: "heiratsstrafe rechner 2026, ehegattensplitting rechner 2026, steuerklasse 3 5 vs 4 mit faktor, heiratsbonus berechnen, zusammenveranlagung einzelveranlagung vergleich"
+metaDescription: "Kostenloser Heiratsstrafe- & Ehegattensplitting-Rechner 2026 (§ 32a EStG): Einzel- vs. Zusammenveranlagung, Steuerklassen III/V vs. IV mit Faktor & CSV."
 faqs:
-  - question: "Gibt es in Deutschland 2026 eine echte steuerliche Heiratsstrafe im Tarif?"
-    answer: "Nein. Durch das Ehegattensplitting nach § 32a Abs. 5 EStG (Grundfreibetrag 12.348 € pro Person in 2026) liegt die reguläre Einkommensteuer bei Zusammenveranlagung mathematisch nie über zwei Einzelveranlagungen. Ein Nachteil entsteht in Deutschland nur in Sonderfällen wie Progressionsvorbehalt (Elterngeld, ALG I, Kurzarbeitergeld) oder besonderem Kirchgeld."
-  - question: "Wie hoch fällt der Splittingvorteil 2026 bei ungleichen Gehältern aus?"
-    answer: "Bei Bruttogehältern von 95.000 € und 25.000 € (nach Sozialabgaben und Werbungskostenpauschale entspricht das einem gemeinsamen zvE von 97.717 €) zahlen zwei Singles 23.401 € Einkommensteuer inkl. Soli, während ein Ehepaar im Splitting nur 20.299 € zahlt — ein exakter Splittingbonus von 3.102 € pro Jahr (259 €/Monat)."
-  - question: "Warum führt Steuerklasse III/V oft zu einer Steuernachzahlung?"
-    answer: "Die Steuerklassen ändern nicht die endgültige Jahressteuer, sondern nur die monatliche Vorauszahlung. Bei 95.000 € / 25.000 € Brutto zieht III/V im Jahr nur rund 18.610 € Lohnsteuer ab statt der geschuldeten 20.299 € — im Steuerbescheid droht daher eine Nachzahlung von ca. 1.689 €. Steuerklasse IV/IV mit Faktor (0,874) trifft die Jahressteuer punktgenau."
-  - question: "Wann lohnt sich die Steuerklasse IV/IV mit Faktor besonders?"
-    answer: "Sobald beide Ehepartner arbeiten und das geringere Einkommen mehr als etwa 20–30 % des Haushaltseinkommens ausmacht, verteilt IV/IV mit Faktor den Splittingvorteil schon monatlich fair auf beide Gehaltszettel, vermeidet Nachzahlungen und schützt das Elterngeld des Zweitverdieners vor Einbußen durch Klasse V."
-  - question: "Wie wirkt sich der Solidaritätszuschlag 2026 auf das Ehegattensplitting aus?"
-    answer: "2026 liegt die Soli-Freigrenze bei 20.350 € Einkommensteuer für Singles und bei exakt verdoppelten 40.700 € für zusammenveranlagte Ehepaare. Verdient ein Partner über der Einzelgrenze (z. B. 95.000 € Brutto mit 179 € Soli) und der andere deutlich weniger, entfällt der Soli durch die Zusammenveranlagung häufig komplett."
-  - question: "Wann trifft eine echte Tarif-Heiratsstrafe US-steuerpflichtige Paare 2026?"
-    answer: "Im US-Bundessteuerrecht 2026 (IRS Rev. Proc. 2025-32) startet der 37-%-Spitzensteuersatz für Ehepaare schon ab 768.700 USD zvE statt ab zweimal 640.600 USD. Zudem greifen die 0,9 % Additional Medicare Tax und die 3,8 % NIIT ab 250.000 USD gemeinsam statt ab zweimal 200.000 USD, und das SALT-Limit gilt nur einmal pro Erklärung."
-  - question: "Warum ist die Zusammenveranlagung in Spanien (Declaración Conjunta) bei Doppelverdienern meist teurer?"
-    answer: "Das spanische IRPF verdoppelt weder die progressiven Tarifstufen noch den persönlichen Grundfreibetrag von 5.550 €, sondern gewährt lediglich einen Pauschalabzug von 3.400 €. Bei zwei Gehältern von 45.000 € und 35.000 € spart die Einzelveranlagung in Spanien 4.931 € pro Jahr."
-  - question: "Wie sieht die Lage bei der Heiratsstrafe in der Schweiz und Österreich aus?"
-    answer: "Österreich nutzt die reine Individualbesteuerung ohne Tarif-Heiratsstrafe. In der Schweiz beschloss das Stimmvolk den schrittweisen Übergang zur Individualbesteuerung bei der Bundessteuer; während der Übergangsjahre sowie dauerhaft bei der AHV-Rentenplafonierung (150 % statt 200 %) bleibt der Ehevergleich jedoch relevant."
+  - question: "Wie hoch ist der Ehegattensplitting-Vorteil nach § 32a EStG 2026 bei 95.000 EUR und 25.000 EUR Gehalt?"
+    answer: "Bei einem Ehepaar mit 95.000 EUR und 25.000 EUR Bruttojahresgehalt (120.000 EUR gesamt, gesetzliche Vorsorgeabzüge, 0 Prozent Kirchensteuer) beträgt die Summe beider Einzelsteuern exakt 23.401,41 EUR (22.036,86 EUR plus 1.364,55 EUR). Durch das 2026-Ehegattensplitting nach § 32a EStG (Grundfreibetrag 12.348 EUR) sinkt die gemeinsame Jahressteuer auf 20.299,08 EUR — ein Splitting-Bonus von 3.102,33 EUR pro Jahr (2.922,94 EUR Einkommensteuer plus 179,39 EUR Solidaritätszuschlag)."
+  - question: "Welche Steuerklassenkombination ist 2026 am besten: IV/IV, III/V oder IV mit Faktor?"
+    answer: "Auf die endgültige Jahressteuer nach Steuererklärung hat die Steuerklasse keinen Einfluss — sie steuert nur den monatlichen Lohnsteuerabzug. Im 95.000-/25.000-EUR-Beispiel (echte Steuer 20.299,08 EUR) behält IV/IV monatlich 1.950,12 EUR ein (3.102,33 EUR Erstattung), III/V zieht nur 1.550,82 EUR ab (1.689,23 EUR Nachzahlung!), während IV mit Faktor (0,8741) exakt 1.691,59 EUR pro Monat einbehält und null Nachzahlung erzeugt."
+  - question: "Gibt es in Deutschland überhaupt eine Heiratsstrafe bei der Einkommensteuer?"
+    answer: "Bei regulären Arbeitseinkommen verursacht das deutsche Ehegattensplitting nach § 32a EStG mathematisch niemals eine klassische Einkommensteuer-Heiratsstrafe: Verdienen beide Partner exakt gleich viel (50/50), ist der Splittingvorteil null; je stärker die Einkommen auseinanderliegen, desto größer wird der Bonus. Ausnahmen entstehen nur bei Sonderfällen wie dem Progressionsvorbehalt (Elterngeld, Kurzarbeitergeld) — weshalb die Wahl zwischen Einzel- und Zusammenveranlagung geprüft werden sollte."
+  - question: "Warum zahlen gut verdienende US-Ehepaare in 2026 eine echte Heiratsstrafe (Marriage Penalty)?"
+    answer: "Im US-Steuerrecht (IRS 2026) verdoppeln sich weder der Spitzensteuersatz-Beginn noch der SALT-Abzugsdeckel (10.000 USD) noch die Zusatzabgaben-Grenzen (250.000 USD statt 2 × 200.000 USD). Bei zwei gleichen 420.000-USD-Gehältern (840.000 USD gesamt, 24.500 USD 401(k) je Partner, 5 Prozent State Tax) steigt die Steuer von 257.818,50 USD als Singles auf 263.734,50 USD gemeinsam — eine Heiratsstrafe von 5.916,00 USD jährlich (493,00 USD/Monat)."
+  - question: "Wann entsteht in den USA ein hoher Heiratsbonus?"
+    answer: "Verdient ein Partner deutlich mehr als der andere, verschiebt Married Filing Jointly (MFJ) Spitzensteuerteile in die freien unteren Tarifzonen. Bei 180.000 USD und 20.000 USD (1 Kind, 12.000 USD 401(k), 4,5 Prozent State Tax) sinkt die Steuerlast von 34.455,00 USD auf 28.711,00 USD — ein Bonus von 5.744,00 USD pro Jahr."
+  - question: "Warum verliert ein Doppelverdiener-Ehepaar in Spanien bei gemeinsamer Veranlagung fast 5.000 EUR?"
+    answer: "Spaniens IRPF verdoppelt bei gemeinsamer Veranlagung (Declaración Conjunta) weder die Tarifstufen noch den persönlichen Freibetrag von 5.550 EUR, sondern gewährt nur eine einmalige Pauschale von 3.400 EUR. Bei 45.000 EUR und 35.000 EUR (1 Kind) zahlen Eheleute einzeln 14.347,68 EUR statt 19.278,20 EUR gemeinsam — die Einzelveranlagung spart exakt 4.930,52 EUR."
+  - question: "Wie wirkt das französische Quotient-Familial- und Décote-System auf Ehepaare in 2026?"
+    answer: "Bei ungleichen Einkommen (65.000 EUR / 18.000 EUR) spart der 2-Teile-Quotient Familial in Frankreich 1.974,52 EUR (8.740,96 EUR statt 10.715,48 EUR). Bei zwei gleichen kleinen Einkommen (je 20.556 EUR) entsteht jedoch eine 308,00-EUR-Heiratsstrafe, weil zwei Single-Décotes (2 × 889 EUR) über der Paar-Décote (1.470 EUR) liegen."
+  - question: "Wie viel Steuer sparen 5.000 EUR zusätzliche steuerfreie Vorsorge im 120.000-EUR-Haushalt?"
+    answer: "Im deutschen 95.000-/25.000-EUR-Splitting-Profil (gemeinsamer Grenzsteuersatz 31,26 Prozent inkl. Soli-Effekt) mindern 5.000 EUR zusätzliche absetzbare Vorsorgeaufwendungen (z. B. Rürup/Basisrente oder Werbungskosten) die jährliche Gesamtsteuer direkt um 1.714,49 EUR."
 ---
 
-## Ehegattensplitting 2026, Steuerklassen & Internationale Heiratsstrafe
+# Heiratsstrafe- & Ehegattensplitting-Rechner (2026): § 32a EStG, Steuerklassen-Simulator & Internationaler Vergleich
 
-Eine Eheschließung verändert die jährliche Einkommensteuer je nach Steuerrecht erheblich. In **Deutschland** sorgt das **Ehegattensplitting (§ 32a Abs. 5 EStG)** bei ungleichen Einkommen für einen deutlichen **Heiratsbonus**, während in **den USA** (bei sehr hohen Doppeleinkommen) oder in **Spanien** (bei gemeinsamer IRPF-Veranlagung) spürbare **Heiratsstrafen** drohen.
+Lohnt sich die Heirat steuerlich — oder droht im Ausland eine spürbare Heiratsstrafe? Im deutschen Einkommensteuerrecht schützt das **Ehegattensplitting nach § 32a EStG** Ehepaare mit ungleichen Einkommen zuverlässig vor Steuermehrbelastung und senkt sowohl die Einkommensteuer als auch den Solidaritätszuschlag häufig um mehrere tausend Euro jährlich. Gleichzeitig führt die falsche monatliche **Steuerklassenwahl (III/V statt IV mit Faktor)** oft zu unerwarteten Steuernachzahlungen, während Paare mit Einkünften in den USA, Spanien oder Frankreich echten tariflichen Heiratsstrafen begegnen.
 
-Unser **Heiratsstrafe- & Ehegattensplitting-Rechner 2026** berechnet exakt die **deutsche Tarifformel 2026** (Grundfreibetrag `12.348 €`, 42-%-Einstieg `69.879 €`, 45-%-Reichensteuer `277.826 €`, **Solidaritätszuschlag** und **Kirchensteuer**), integriert einen **Steuerklassen-Simulator (`IV/IV`, `III/V`, `IV mit Faktor`)** und erlaubt den direkten Vergleich mit **USA (IRS 2026)**, **Frankreich** und **Spanien**.
+Dieser Heiratsstrafe- & Ehegattensplitting-Rechner 2026 bildet vier gesetzliche Steuersysteme exakt in einer reinen TypeScript-Engine ab: **Deutschland 2026 (§ 32a EStG)** mit 5-Zonen-Tarifformel, Grundfreibetrag 12.348 EUR, Soli-Freigrenze (20.350 EUR / 40.700 EUR), Kirchensteuer (0/8/9%) und komplettem **Steuerklassen-Simulator (IV/IV vs. III/V vs. IV+Faktor)**; **USA IRS 2026** (Single, MFJ, MFS, SALT-Cap-Strafe & NIIT); **Spanien IRPF 2026** (Einzel- vs. Gemeinschaftsveranlagung); sowie **Frankreich 2026** (Quotient Familial, Décote & PAS). Überprüfen Sie Ihre individuelle Lohnabrechnung parallel im [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner) und im [Brutto-Netto-Rechner](/de/rechner/brutto-netto-rechner).
 
----
+## Grundformel für Splitting-Bonus oder Heiratsstrafe
 
-## Mathematische Formel des Splittingvorteils
+In allen vier Ländern misst die exakte jährliche Steuerdifferenz die Abweichung der gemeinsamen Veranlagung von der Summe beider Einzelveranlagungen als Unverheiratete:
 
-Der steuerliche Effekt einer Heirat (`ΔT`) vergleicht die Zusammenveranlagung direkt mit der Summe zweier Einzelveranlagungen:
+$$\Delta T_{\text{marriage}} = T_{\text{joint}}(Y_1 + Y_2) - \bigl(T_{\text{single}}(Y_1) + T_{\text{single}}(Y_2)\bigr)$$
 
-$$\Delta T = 2 \cdot T_{\text{Grund}}\!\left(\frac{E_1 + E_2}{2}\right) - \left[ T_{\text{Grund}}(E_1) + T_{\text{Grund}}(E_2) \right]$$
+Dabei steht **T_joint** für die gesamte gemeinsame Einkommensteuer samt Zuschlagsteuern und **T_single(Y_1) + T_single(Y_2)** für die Summe beider Single-Steuern. Ein negativer Wert (**< 0**) bezeichnet einen **Splitting- bzw. Heiratsbonus**, ein positiver Wert (**> 0**) eine **Heiratsstrafe**. Für eine saubere Ermittlung der Jahresbruttogehälter vorab nutzen Sie den [Gehaltsrechner](/de/rechner/gehaltsrechner), den [Zweiwöchentlichen Gehaltsrechner](/de/rechner/zweiwochentliches-gehalt-rechner), den [Stundenlohn-in-Jahresgehalt-Rechner](/de/rechner/stundenlohn-in-jahresgehalt-rechner) und den [Jahresgehalt-in-Stundenlohn-Rechner](/de/rechner/jahresgehalt-in-stundenlohn-rechner).
 
-Hier stehen `E₁` und `E₂` für das **zu versteuernde Einkommen (zvE)** beider Partner. Im streng progressiven deutschen Tarif gilt stets **`ΔT ≤ 0`** (Heiratsbonus oder `0 €` bei identischen Einkommen). Eine positive Differenz (**`ΔT > 0`**, echte Heiratsstrafe) entsteht dagegen, wenn gemeinsame Tarifstufen schmaler als das Doppelte geschnitten sind oder Freibeträge gekappt werden.
+## Verifizierte 2026-Vergleichsbeispiele (DE, USA, Frankreich & Spanien)
 
----
+Die Tabelle dokumentiert direkt durch unsere 2026-Steuerengine geprüfte Haushaltsfälle im Ländervergleich:
 
-## Durchgerechnetes Praxisbeispiel Deutschland 2026 (`95.000 €` / `25.000 €` Brutto)
+| Geprüftes 2026-Profil | Partner 1 / Partner 2 | Summe Einzelsteuer | Gemeinsame Steuer | Getrennte Veranl. | Effekt (`Gem. - Einzel`) | Optimale Wahl & Treiber |
+| :--- | :--- | ---: | ---: | ---: | :--- | :--- |
+| **DE § 32a Splitting** (0% Kirche, SV inkl.) | 95k / 25k EUR | 23.401,41 EUR | **20.299,08 EUR** | 23.401,41 EUR | **-3.102,33 EUR Bonus** (-259/M) | **Zusammen** · **IV+Faktor (0,8741)** = 0 Nachz. |
+| **USA Doppelverdiener Hoch** (24,5k 401k, SALT 10k, 5% Staat) | 420k / 420k USD | 257.818,50 USD | 263.734,50 USD | 263.734,50 USD | **+5.916,00 USD Strafe** (+493/M) | **MFJ** · SALT (**4.290**) + NIIT (**1.350**) |
+| **USA Alleinverdiener-Fokus** (12k 401k, 1 Kind, 4,5% Staat) | 180k / 20k USD | 34.455,00 USD | **28.711,00 USD** | 34.950,00 USD | **-5.744,00 USD Bonus** (-479/M) | **MFJ** schlägt MFS um **6.239,00 USD** |
+| **FR Ungleiches Paar** (0 Kinder, 10% Abzug) | 65k / 18k EUR | 10.715,48 EUR | **8.740,96 EUR** | 10.715,48 EUR | **-1.974,52 EUR Bonus** (-165/M) | **Gemeinsam** · PAS **14,94% / 0,00%** |
+| **FR Décote-Paar Gleich** (Kleine Gehälter, 0 Kinder) | 20.556 / 20.556 EUR | **459,94 EUR** | 767,94 EUR | **459,94 EUR** | **+308,00 EUR Strafe** (+26/M) | **Unverheiratet** · 1.778 vs. 1.470 Décote |
+| **ES IRPF Zwei Gehälter** (1,5k Abz. je, 1 Kind) | 45k / 35k EUR | **14.347,68 EUR** | 19.278,20 EUR | **14.347,68 EUR** | **+4.930,52 EUR Strafe** (+411/M) | **Einzel** spart **4.930,52 EUR** |
 
-Angenommen Partner 1 verdient **`95.000 €`** brutto und Partner 2 **`25.000 €`** brutto (ohne Kirchensteuer, gesetzlich versichert mit automatischem Abzug der absetzbaren Vorsorgeaufwendungen 2026 und `1.230 €` Werbungskostenpauschale je Person):
+Das deutsche **95.000-/25.000-EUR-Profil** zeigt den doppelten Vorteil des Ehegattensplittings: Die effektive Gesamtsteuerquote sinkt von **19,50%** auf **16,92%**, und der gemeinsame Grenzsteuersatz fällt von **42,77%** (Partner 1 allein) auf **31,26%**. Insgesamt entstehen **2.922,94 EUR** reine Einkommensteuerersparnis plus **179,39 EUR** Soli-Entlastung — zusammen **3.102,33 EUR** mehr Netto pro Jahr!
 
-1. **Partner 1 einzeln (`zvE 78.556 €`):** Einkommensteuer `21.857,47 €` + Soli `179,39 €` = **`22.036,86 €`**.
-2. **Partner 2 einzeln (`zvE 19.161 €`):** Einkommensteuer **`1.364,55 €`**, Soli `0 €`.
-3. **Summe Einzelveranlagung:** **`23.401,41 €`**.
-4. **Zusammenveranlagung (`zvE 97.717 €`, halbiert `48.858 €`):** Einkommensteuer `20.299,08 €` + Soli **`0,00 €`** (unter der verdoppelten Soli-Freigrenze von `40.700 €`).
-5. **Exakter Splittingbonus 2026 (`ΔT`):** **`-3.102,33 €/Jahr`** (`-259 €/Monat`), bestehend aus **`-2.922,94 €`** ESt-Ersparnis und **`-179,39 €`** Soli-Entlastung.
+## Steuerklassen-Simulator 2026: IV/IV vs. III/V vs. IV mit Faktor
 
-### Auswirkungen der Steuerklassenwahl im selben Beispiel
+Viele Ehepaare verwechseln monatliche Lohnsteuerklassen mit der tatsächlichen Jahressteuer. Für unser **95.000-/25.000-EUR-Ehepaar** (wahre Jahressteuer **20.299,08 EUR**) unterscheiden sich die drei Optionen ausschließlich bei der unterjährigen Liquidität:
 
-| Steuerklassen-Kombi | Monatlicher Abzug | Jahresabzug | Steuerbescheid (Jahresende) | Praxisbewertung |
-| :--- | ---: | ---: | :--- | :--- |
-| **IV / IV** | `1.950 €` | `23.401 €` | **`+3.102 €` Erstattung** | Sicher, aber zinsloser Kredit ans Finanzamt |
-| **III / V** | `1.551 €` | `18.610 €` | **`-1.689 €` Nachzahlung** | Hohes Nachzahlungs- & Elterngeld-Risiko |
-| **IV / IV mit Faktor (`0,874`)** | `1.692 €` | `20.299 €` | **`0 €` Ausgeglichen** | Monatlich fair & punktgenaue Jahressteuer |
+- **Steuerklasse IV / IV:** Monatlicher Einbehalt **1.950,12 EUR** (**23.401,41 EUR/Jahr**) → **+3.102,33 EUR Steuererstattung** nach Abgabe der Erklärung.
+- **Steuerklasse III / V:** Monatlicher Einbehalt **1.550,82 EUR** (**18.609,85 EUR/Jahr**) → **-1.689,23 EUR Steuernachzahlung** (Pflichtveranlagung!).
+- **Steuerklasse IV mit Faktor (`0,8741`):** Monatlicher Einbehalt **1.691,59 EUR** (**20.299,08 EUR/Jahr**) → **0,00 EUR Nachzahlung** bei gerechter Verteilung der Abzüge zwischen beiden Ehepartnern.
 
----
+Falls variable Zuschläge oder Vertriebsboni Ihre Einkommensaufteilung im Jahresverlauf verschieben, kalkulieren Sie diese vorab im [Überstunden-Rechner](/de/rechner/ueberstunden-rechner) und im [Provisionsrechner](/de/rechner/provisionsrechner).
 
-## Internationaler Vergleich 2026: Bonus vs. Heiratsstrafe
+## Splitting-Bonus & Vorsorgesparen für den Gemeinsamen Vermögensaufbau Nutzen
 
-| Land & Beispielprofil | Partner 1 / Partner 2 | Einzeln (Summe) | Zusammen | Differenz (`ΔT`) | Empfehlung |
-| :--- | :--- | ---: | ---: | ---: | :--- |
-| **Deutschland (§ 32a EStG)** | `95.000 €` / `25.000 €` | `23.401 €` | `20.299 €` | **`-3.102 €` Bonus** | Zusammen + IV mit Faktor |
-| **Deutschland (Alleinverdiener)** | `120.000 €` / `0 €` | `31.662 €` | `20.299 €` | **`-11.363 €` Bonus** | Zusammenveranlagung |
-| **Frankreich (2 Parts)** | `65.000 €` / `18.000 €` | `10.715 €` | `8.741 €` | **`-1.975 €` Bonus** | Gemeinsam + PAS indiv. |
-| **Spanien (IRPF 2 Gehälter)** | `45.000 €` / `35.000 €` | `14.348 €` | `19.278 €` | **`+4.931 €` Strafe** | **Einzelveranlagung** |
-| **USA (Doppel-Spitzenverdiener)** | `$420,000` / `$420,000` | `$257,819` | `$263,735` | **`+$5,916` Strafe** | 401(k)/HSA maximieren |
-| **USA (Ungleiche Gehälter)** | `$180,000` / `$20,000` | `$34,455` | `$28,711` | **`-$5,744` Bonus** | Married Filing Jointly |
+Ob Sie 3.102,33 EUR Splitting-Bonus gezielt anlegen oder Rücklagen für eine III/V-Nachzahlung bilden — verknüpfen Sie Ihre Steuerstrategie mit der langfristigen Haushaltsplanung:
 
----
+1. **Steueroptimierte Altersvorsorge:** Zusätzliche 5.000 EUR absetzbare Vorsorge sparen im 120.000-EUR-Haushalt **1.714,49 EUR** Steuern (und 10.000 USD im US-Profil bis zu **4.200,00 USD**). Simulieren Sie Ihre Ruhestandsziele im [401(k)-Wachstumsrechner](/de/rechner/401k-wachstumsrechner), im [Roth-IRA-Rechner](/de/rechner/roth-ira-rechner), im [Rentenrechner](/de/rechner/rentenrechner) und im [FIRE-Rechner für frühe Rente](/de/rechner/fire-rechner-fruhe-rente).
+2. **Gemeinsames Budget & Liquidität:** Legen Sie Ihre monatliche Steuerersparnis systematisch im [Budgetrechner](/de/rechner/budgetrechner), im [Spar-Rechner](/de/rechner/spar-rechner), im [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner) und im [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner) an, unter Berücksichtigung der Geldentwertung aus dem [Inflationsrechner](/de/rechner/inflationsrechner).
+3. **Gemeinsame Immobilienfinanzierung:** Prüfen Sie Ihre verbesserte gemeinsame Kaufkraft und Vermögensbilanz mit dem [Haus-Erschwinglichkeits-Rechner](/de/rechner/haus-erschwinglichkeits-rechner), dem [Schulden-Einkommens-Verhältnis-Rechner](/de/rechner/schulden-einkommens-verhaeltnis-rechner), dem [Hypothekenrechner](/de/rechner/hypothekenrechner), dem [Nettovermögen-Rechner](/de/rechner/nettovermoegen-rechner) und dem [Finanzrechner](/de/rechner/finanzrechner).
 
-## 3 Praxisfallen nach der Hochzeit vermeiden
+## Häufig Gestellte Fragen
 
-1. **Elterngeld & Steuerklasse V:** Da Elterngeld am laufenden Nettolohn hängt, sollte der künftige Elterngeld-Bezieher mindestens sieben Monate vor Mutterschutz von Klasse V in Klasse III oder IV wechseln.
-2. **Progressionsvorbehalt prüfen (§ 26a EStG):** Fließt in einem Jahr hohes Elterngeld, Krankengeld oder ALG I, testen Sie in der Steuererklärung unbedingt die **Einzelveranlagung von Ehegatten** — diese kann den Splittingtarif punktuell schlagen.
-3. **Gemeinsamer Sparer-Pauschbetrag (`2.000 €`):** Richten Sie gemeinsame Freistellungsaufträge ein, damit ungenutzte Kapitalertrags-Freibeträge eines Partners automatisch beim anderen wirken.
+### Wie hoch ist der Ehegattensplitting-Vorteil nach § 32a EStG 2026 bei 95.000 EUR und 25.000 EUR Gehalt?
 
----
+Bei einem Ehepaar mit 95.000 EUR und 25.000 EUR Bruttojahresgehalt (120.000 EUR gesamt, gesetzliche Vorsorgeabzüge, 0 Prozent Kirchensteuer) beträgt die Summe beider Einzelsteuern exakt 23.401,41 EUR (22.036,86 EUR plus 1.364,55 EUR). Durch das 2026-Ehegattensplitting nach § 32a EStG (Grundfreibetrag 12.348 EUR) sinkt die gemeinsame Jahressteuer auf 20.299,08 EUR — ein Splitting-Bonus von 3.102,33 EUR pro Jahr (2.922,94 EUR Einkommensteuer plus 179,39 EUR Solidaritätszuschlag).
 
-## Verwandte Steuer-, Gehalts- und Finanzrechner
+### Welche Steuerklassenkombination ist 2026 am besten: IV/IV, III/V oder IV mit Faktor?
 
-- **Steuern & Gehalt:** [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner), [Gehaltsrechner](/de/rechner/gehaltsrechner), [Brutto-Netto-Rechner](/de/rechner/brutto-netto-rechner), [Zweiwöchentliches Gehalt](/de/rechner/zweiwochentliches-gehalt-rechner), [Stundenlohn in Jahresgehalt](/de/rechner/stundenlohn-in-jahresgehalt-rechner), [Überstunden-Rechner](/de/rechner/ueberstunden-rechner)
-- **Erbschaft & Indirekte Steuern:** [Erbschaftssteuerrechner](/de/rechner/erbschaftssteuerrechner), [Umsatzsteuerrechner](/de/rechner/umsatzsteuerrechner), [Mehrwertsteuer-Rechner](/de/rechner/mehrwertsteuer-rechner), [Sozialversicherungsrechner](/de/rechner/sozialversicherungsrechner)
-- **Rente & Vorsorge:** [Rentenrechner](/de/rechner/rentenrechner), [401(k)-Rechner](/de/rechner/401k-rechner), [Roth-IRA-Rechner](/de/rechner/roth-ira-rechner), [RMD-Rechner](/de/rechner/rmd-rechner)
-- **Haushalt, Sparen & Geldanlage:** [Budgetrechner](/de/rechner/budgetrechner), [Nettovermögen-Rechner](/de/rechner/nettovermoegen-rechner), [Spar-Rechner](/de/rechner/spar-rechner), [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner), [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner), [Investmentfonds-Rechner](/de/rechner/investmentfonds-rechner)
-- **Immobilienfinanzierung zu zweit:** [Hypothekenrechner](/de/rechner/hypothekenrechner), [Haus-Erschwinglichkeits-Rechner](/de/rechner/haus-erschwinglichkeits-rechner)
+Auf die endgültige Jahressteuer nach Steuererklärung hat die Steuerklasse keinen Einfluss — sie steuert nur den monatlichen Lohnsteuerabzug. Im 95.000-/25.000-EUR-Beispiel (echte Steuer 20.299,08 EUR) behält IV/IV monatlich 1.950,12 EUR ein (3.102,33 EUR Erstattung), III/V zieht nur 1.550,82 EUR ab (1.689,23 EUR Nachzahlung!), während IV mit Faktor (0,8741) exakt 1.691,59 EUR pro Monat einbehält und null Nachzahlung erzeugt.
+
+### Gibt es in Deutschland überhaupt eine Heiratsstrafe bei der Einkommensteuer?
+
+Bei regulären Arbeitseinkommen verursacht das deutsche Ehegattensplitting nach § 32a EStG mathematisch niemals eine klassische Einkommensteuer-Heiratsstrafe: Verdienen beide Partner exakt gleich viel (50/50), ist der Splittingvorteil null; je stärker die Einkommen auseinanderliegen, desto größer wird der Bonus. Ausnahmen entstehen nur bei Sonderfällen wie dem Progressionsvorbehalt (Elterngeld, Kurzarbeitergeld) — weshalb die Wahl zwischen Einzel- und Zusammenveranlagung geprüft werden sollte.
+
+### Warum zahlen gut verdienende US-Ehepaare in 2026 eine echte Heiratsstrafe (Marriage Penalty)?
+
+Im US-Steuerrecht (IRS 2026) verdoppeln sich weder der Spitzensteuersatz-Beginn noch der SALT-Abzugsdeckel (10.000 USD) noch die Zusatzabgaben-Grenzen (250.000 USD statt 2 × 200.000 USD). Bei zwei gleichen 420.000-USD-Gehältern (840.000 USD gesamt, 24.500 USD 401(k) je Partner, 5 Prozent State Tax) steigt die Steuer von 257.818,50 USD als Singles auf 263.734,50 USD gemeinsam — eine Heiratsstrafe von 5.916,00 USD jährlich (493,00 USD/Monat).
+
+### Wann entsteht in den USA ein hoher Heiratsbonus?
+
+Verdient ein Partner deutlich mehr als der andere, verschiebt Married Filing Jointly (MFJ) Spitzensteuerteile in die freien unteren Tarifzonen. Bei 180.000 USD und 20.000 USD (1 Kind, 12.000 USD 401(k), 4,5 Prozent State Tax) sinkt die Steuerlast von 34.455,00 USD auf 28.711,00 USD — ein Bonus von 5.744,00 USD pro Jahr.
+
+### Warum verliert ein Doppelverdiener-Ehepaar in Spanien bei gemeinsamer Veranlagung fast 5.000 EUR?
+
+Spaniens IRPF verdoppelt bei gemeinsamer Veranlagung (Declaración Conjunta) weder die Tarifstufen noch den persönlichen Freibetrag von 5.550 EUR, sondern gewährt nur eine einmalige Pauschale von 3.400 EUR. Bei 45.000 EUR und 35.000 EUR (1 Kind) zahlen Eheleute einzeln 14.347,68 EUR statt 19.278,20 EUR gemeinsam — die Einzelveranlagung spart exakt 4.930,52 EUR.
+
+### Wie wirkt das französische Quotient-Familial- und Décote-System auf Ehepaare in 2026?
+
+Bei ungleichen Einkommen (65.000 EUR / 18.000 EUR) spart der 2-Teile-Quotient Familial in Frankreich 1.974,52 EUR (8.740,96 EUR statt 10.715,48 EUR). Bei zwei gleichen kleinen Einkommen (je 20.556 EUR) entsteht jedoch eine 308,00-EUR-Heiratsstrafe, weil zwei Single-Décotes (2 × 889 EUR) über der Paar-Décote (1.470 EUR) liegen.
+
+### Wie viel Steuer sparen 5.000 EUR zusätzliche steuerfreie Vorsorge im 120.000-EUR-Haushalt?
+
+Im deutschen 95.000-/25.000-EUR-Splitting-Profil (gemeinsamer Grenzsteuersatz 31,26 Prozent inkl. Soli-Effekt) mindern 5.000 EUR zusätzliche absetzbare Vorsorgeaufwendungen (z. B. Rürup/Basisrente oder Werbungskosten) die jährliche Gesamtsteuer direkt um 1.714,49 EUR.

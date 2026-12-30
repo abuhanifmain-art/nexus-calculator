@@ -237,14 +237,19 @@ export const MarriageTaxCalculatorView: React.FC<Props> = () => {
       result.marriedSeparateTax
     );
     const rows = [
-      { key: "single", label: t("barSingle"), value: result.combinedSingleTax, color: "#475569" },
+      { key: "single", label: t("barSingle"), value: result.combinedSingleTax, fillClass: "fill-slate-600 dark:fill-slate-400" },
       {
         key: "joint",
         label: t("barJoint"),
         value: result.marriedJointTax,
-        color: result.status === "bonus" ? "#059669" : result.status === "penalty" ? "#e11d48" : "#2563eb",
+        fillClass:
+          result.status === "bonus"
+            ? "fill-emerald-600 dark:fill-emerald-400"
+            : result.status === "penalty"
+            ? "fill-rose-600 dark:fill-rose-400"
+            : "fill-blue-600 dark:fill-blue-400",
       },
-      { key: "separate", label: t("barSeparate"), value: result.marriedSeparateTax, color: "#6366f1" },
+      { key: "separate", label: t("barSeparate"), value: result.marriedSeparateTax, fillClass: "fill-indigo-500 dark:fill-indigo-400" },
     ];
     return { maxVal, rows };
   }, [result, t]);
@@ -517,7 +522,7 @@ export const MarriageTaxCalculatorView: React.FC<Props> = () => {
                     onClick={() => setDeductionMode("standard")}
                     className={`py-2 px-3 rounded-xl text-xs font-semibold border ${
                       deductionMode === "standard"
-                        ? "bg-slate-900 text-white border-slate-900"
+                        ? "bg-emerald-600 dark:bg-emerald-500 text-white border-emerald-600 dark:border-emerald-500"
                         : "bg-slate-50 text-slate-700 border-slate-200"
                     }`}
                   >
@@ -528,7 +533,7 @@ export const MarriageTaxCalculatorView: React.FC<Props> = () => {
                     onClick={() => setDeductionMode("itemized")}
                     className={`py-2 px-3 rounded-xl text-xs font-semibold border ${
                       deductionMode === "itemized"
-                        ? "bg-slate-900 text-white border-slate-900"
+                        ? "bg-emerald-600 dark:bg-emerald-500 text-white border-emerald-600 dark:border-emerald-500"
                         : "bg-slate-50 text-slate-700 border-slate-200"
                     }`}
                   >
@@ -721,7 +726,7 @@ export const MarriageTaxCalculatorView: React.FC<Props> = () => {
                         <text x="0" y={y + 16} className="fill-slate-700 text-[12px] font-semibold">
                           {row.label}
                         </text>
-                        <rect x="145" y={y} width={barW} height="24" rx="6" fill={row.color} />
+                        <rect x="145" y={y} width={barW} height="24" rx="6" className={row.fillClass} />
                         <text x={153 + barW} y={y + 16} className="fill-slate-900 text-[12px] font-bold">
                           {fmtMoney(row.value)}
                         </text>
@@ -835,7 +840,8 @@ export const MarriageTaxCalculatorView: React.FC<Props> = () => {
                         y1={tk.y}
                         x2={splitSvg.w - splitSvg.padR}
                         y2={tk.y}
-                        stroke={Math.abs(tk.y - splitSvg.zeroY) < 1 ? "#64748b" : "#e2e8f0"}
+                        stroke="currentColor"
+                        className={Math.abs(tk.y - splitSvg.zeroY) < 1 ? "text-slate-500 dark:text-slate-400" : "text-slate-200 dark:text-slate-700"}
                         strokeDasharray={Math.abs(tk.y - splitSvg.zeroY) < 1 ? undefined : "3 3"}
                       />
                       <text x={splitSvg.padL - 8} y={tk.y + 4} textAnchor="end" className="fill-slate-500 text-[10px]">
@@ -843,10 +849,16 @@ export const MarriageTaxCalculatorView: React.FC<Props> = () => {
                       </text>
                     </g>
                   ))}
-                  <polyline fill="none" stroke="#0f172a" strokeWidth="2.5" points={splitSvg.polyline} />
+                  <polyline fill="none" stroke="currentColor" className="text-slate-900 dark:text-slate-100" strokeWidth="2.5" points={splitSvg.polyline} />
                   {splitSvg.pts.map((p) => (
                     <g key={p.label}>
-                      <circle cx={p.x} cy={p.y} r="5" fill={p.diff <= 0 ? "#059669" : "#e11d48"} stroke="#fff" strokeWidth="1.5" />
+                      <circle
+                        cx={p.x}
+                        cy={p.y}
+                        r="5"
+                        className={p.diff <= 0 ? "fill-emerald-600 dark:fill-emerald-400 stroke-white dark:stroke-slate-900" : "fill-rose-600 dark:fill-rose-400 stroke-white dark:stroke-slate-900"}
+                        strokeWidth="1.5"
+                      />
                       <text x={p.x} y={splitSvg.h - 8} textAnchor="middle" className="fill-slate-600 text-[10px] font-medium">
                         {p.label}
                       </text>

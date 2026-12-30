@@ -724,7 +724,7 @@ const baseCalculators: CalculatorDef[] = [
       title: "Inflation Calculator 2026 — CPI & Purchasing Power",
       description: "2026 Inflation Calculator: project future cost & purchasing power, check 1970–2026 Historical CPI (US, Eurozone, UK, CHF), compute after-tax Fisher real yield & CSV.",
       keywords: "inflation calculator 2026, historical cpi calculator, purchasing power calculator, fisher real interest rate, euro inflation calculator, rule of 72 inflation",
-      lastUpdated: "2026-12-24"
+      lastUpdated: "2026-12-25"
     },
     translations: {
       es: {
@@ -733,7 +733,8 @@ const baseCalculators: CalculatorDef[] = [
         meta: {
           title: "Calculadora de Inflación 2026 — IPC y Poder Real",
           description: "Calculadora de Inflación 2026: costo futuro, pérdida de poder adquisitivo, IPC histórico 1970–2026 (EE.UU./Eurozona), ecuación de Fisher tras impuestos y CSV.",
-          keywords: "calculadora de inflacion 2026, poder adquisitivo, ipc historico eurozona, ecuacion de fisher rentabilidad real, costo futuro inflacion"
+          keywords: "calculadora de inflacion 2026, poder adquisitivo, ipc historico eurozona, ecuacion de fisher rentabilidad real, costo futuro inflacion",
+          lastUpdated: "2026-12-25"
         }
       },
       fr: {
@@ -742,7 +743,8 @@ const baseCalculators: CalculatorDef[] = [
         meta: {
           title: "Calculatrice d'Inflation 2026 — IPC & Pouvoir",
           description: "Calculatrice d'Inflation 2026 : coût futur, perte de pouvoir d'achat, IPC historique 1970–2026 (Zone Euro/US/Suisse), taux réel Fisher après PFU et CSV.",
-          keywords: "calculatrice inflation 2026, pouvoir d achat euro, ipc historique insee eurostat, relation de fisher taux reel, regle de 72 inflation"
+          keywords: "calculatrice inflation 2026, pouvoir d achat euro, ipc historique insee eurostat, relation de fisher taux reel, regle de 72 inflation",
+          lastUpdated: "2026-12-25"
         }
       },
       de: {
@@ -751,7 +753,8 @@ const baseCalculators: CalculatorDef[] = [
         meta: {
           title: "Euro-Inflationsrechner 2026 – Kaufkraft & VPI",
           description: "Euro-Inflationsrechner 2026: Kaufkraftverlust berechnen, historischer HVPI/VPI (1996–2026), Realzins nach Abgeltungsteuer (Fisher-Gleichung), 72er-Regel & CSV.",
-          keywords: "euro inflationsrechner 2026, kaufkraft berechnen, inflationsrechner euro, kaufkraftverlust tabelle, vpi hvpi rechner, realzins nach steuer"
+          keywords: "euro inflationsrechner 2026, kaufkraft berechnen, inflationsrechner euro, kaufkraftverlust tabelle, vpi hvpi rechner, realzins nach steuer",
+          lastUpdated: "2026-12-25"
         }
       }
     },
@@ -767,7 +770,9 @@ const baseCalculators: CalculatorDef[] = [
       { id: "annualInflationPct", label: "Annual Inflation Rate (%)", type: "percent", defaultValue: 4.0, min: -10, max: 50, step: 0.1 },
       { id: "years", label: "Time Horizon (Years)", type: "number", defaultValue: 15, min: 1, max: 60 },
       { id: "nominalReturnPct", label: "Nominal Return / Raise (%)", type: "percent", defaultValue: 5.0, min: -50, max: 100, step: 0.1 },
-      { id: "taxRatePct", label: "Tax Rate (%)", type: "percent", defaultValue: 22, min: 0, max: 70, step: 1 }
+      { id: "taxRatePct", label: "Tax Rate (%)", type: "percent", defaultValue: 22, min: 0, max: 70, step: 1 },
+      { id: "cpiRegion", label: "Historical CPI Region", type: "select", defaultValue: "US_CPI", options: [{ label: "US BLS CPI-U (1970–2026)", value: "US_CPI" }, { label: "Eurozone HICP (1996–2026)", value: "EUR_HICP" }, { label: "UK ONS CPI (1988–2026)", value: "UK_CPI" }, { label: "Swiss BFS LIK (1990–2026)", value: "CHF_LIK" }] },
+      { id: "startYear", label: "Historical Base Year", type: "number", defaultValue: 2000, min: 1970, max: 2026 }
     ],
     logicModule: "financial"
   },
@@ -786,7 +791,7 @@ const baseCalculators: CalculatorDef[] = [
       title: "Finance Calculator 2026 — TVM (FV, PV, PMT, I/Y, N)",
       description: "2026 TVM Finance Calculator: solve Future Value (FV), Present Value (PV), Payment (PMT), Interest Rate (I/Y) & Periods (N) with P/Y, C/Y, END/BGN & CSV.",
       keywords: "finance calculator 2026, financial calculator, tvm calculator, time value of money, future value calculator, present value calculator, pmt calculator, interest rate solver",
-      lastUpdated: "2026-12-24"
+      lastUpdated: "2026-12-25"
     },
     translations: {
       es: {
@@ -795,7 +800,8 @@ const baseCalculators: CalculatorDef[] = [
         meta: {
           title: "Calculadora Financiera 2026 — TVM (FV, PV, PMT)",
           description: "Calculadora financiera TVM 2026: calcule Valor Futuro (FV), Valor Presente (PV), Pago (PMT), Tasa (I/Y) y Períodos (N) con TAE, inflación y tabla CSV.",
-          keywords: "calculadora financiera 2026, valor del dinero en el tiempo, tvm calculadora, valor futuro, valor presente, cuota periodica, tasa interes"
+          keywords: "calculadora financiera 2026, valor del dinero en el tiempo, tvm calculadora, valor futuro, valor presente, cuota periodica, tasa interes",
+          lastUpdated: "2026-12-25"
         }
       },
       fr: {
@@ -804,7 +810,8 @@ const baseCalculators: CalculatorDef[] = [
         meta: {
           title: "Calculatrice Financière 2026 — TVM (FV, PV, PMT)",
           description: "Calculatrice financière TVM 2026 : Valeur Future (FV), Valeur Actuelle (PV), Mensualité (PMT), Taux (I/Y), Périodes (N), capitalisation continue, inflation et CSV.",
-          keywords: "calculatrice financiere 2026, valeur temporelle argent, tvm calculateur, valeur future, valeur actuelle, mensualite pmt, taux effectif"
+          keywords: "calculatrice financiere 2026, valeur temporelle argent, tvm calculateur, valeur future, valeur actuelle, mensualite pmt, taux effectif",
+          lastUpdated: "2026-12-25"
         }
       },
       de: {
@@ -813,7 +820,8 @@ const baseCalculators: CalculatorDef[] = [
         meta: {
           title: "Finanzrechner 2026 – TVM (FV, PV, PMT, I/Y, N)",
           description: "Finanzrechner 2026 (TVM): Endwert (FV), Barwert (PV), Rate (PMT), Zinssatz (I/Y) & Laufzeit (N) mit P/Y, C/Y, Effektivzins, Inflation und CSV-Export.",
-          keywords: "finanzrechner 2026, tvm rechner, zeitwert des geldes, endwert berechnen, barwert formel, ratenrechner, zinssatz berechnen"
+          keywords: "finanzrechner 2026, tvm rechner, zeitwert des geldes, endwert berechnen, barwert formel, ratenrechner, zinssatz berechnen",
+          lastUpdated: "2026-12-25"
         }
       }
     },
@@ -829,7 +837,9 @@ const baseCalculators: CalculatorDef[] = [
       { id: "iy", label: "Annual Interest Rate (I/Y)", type: "percent", defaultValue: 7.2, min: -50, max: 100, step: 0.1, unit: "%" },
       { id: "pv", label: "Present Value (PV)", type: "currency", defaultValue: -25000, unit: "$" },
       { id: "pmt", label: "Periodic Payment (PMT)", type: "currency", defaultValue: -1000, unit: "$" },
-      { id: "fv", label: "Future Value (FV)", type: "currency", defaultValue: 0, unit: "$" }
+      { id: "fv", label: "Future Value (FV)", type: "currency", defaultValue: 0, unit: "$" },
+      { id: "py", label: "Payments per Year (P/Y)", type: "number", defaultValue: 12, min: 1, max: 365 },
+      { id: "cy", label: "Compounding per Year (C/Y)", type: "select", defaultValue: "12", options: [{ label: "Monthly (12/yr)", value: "12" }, { label: "Annually (1/yr)", value: "1" }, { label: "Quarterly (4/yr)", value: "4" }, { label: "Continuous", value: "continuous" }] }
     ],
     logicModule: "financial"
   },
@@ -2288,7 +2298,7 @@ To engineer a flawless cross-border data transfer:
       title: "Payment Calculator 2026 — Monthly Loan & Payoff",
       description: "2026 Payment Calculator: compute exact monthly loan payments, fixed-payment payoff time, biweekly acceleration savings, Canadian semi-annual compounding & CSV.",
       keywords: "payment calculator 2026, monthly payment calculator, loan payment calculator, fixed payment payoff, biweekly payment calculator, amortization schedule",
-      lastUpdated: "2026-12-24"
+      lastUpdated: "2026-12-25"
     },
     translations: {
       es: {
@@ -2298,6 +2308,7 @@ To engineer a flawless cross-border data transfer:
           title: "Calculadora de Pagos 2026 — Cuota y Amortización",
           description: "Calculadora de pagos 2026: cuota mensual fija, cálculo inverso de plazo por presupuesto, pagos quincenales acelerados, abonos a capital y cuadro CSV.",
           keywords: "calculadora de pagos 2026, calcular cuota mensual, pago mensual prestamo, plazo por cuota fija, pagos quincenales, cuadro amortizacion",
+          lastUpdated: "2026-12-25",
         },
       },
       fr: {
@@ -2307,6 +2318,7 @@ To engineer a flawless cross-border data transfer:
           title: "Calculatrice de Paiement 2026 — Mensualité Prêt",
           description: "Calculatrice de paiement 2026 : mensualité fixe ou taux 0% (PTZ), durée pour budget fixe, paiement accéléré 2 semaines, capitalisation canadienne et CSV.",
           keywords: "calculatrice de paiement 2026, calcul mensualite pret, paiement mensuel fixe, paiement bihebdomadaire, capitalisation semestrielle canada, tableau amortissement",
+          lastUpdated: "2026-12-25",
         },
       },
       de: {
@@ -2316,6 +2328,7 @@ To engineer a flawless cross-border data transfer:
           title: "Zahlungsrechner 2026 – Kreditrate & Zinskosten",
           description: "Zahlungsrechner 2026: exakte Monatsrate, Laufzeit bei Wunschrate, Sondertilgung (§ 502 BGB), 14-Tage-Beschleuniger, Laufzeitvergleich & CSV-Tilgungsplan.",
           keywords: "zahlungsrechner 2026, kreditrate berechnen, annuitaetenrechner, wunschrate laufzeit, sondertilgung rechner, tilgungsplan csv",
+          lastUpdated: "2026-12-25",
         },
       },
     },
@@ -2332,6 +2345,8 @@ To engineer a flawless cross-border data transfer:
       { id: "annualRatePct", label: "Annual Interest Rate (%)", type: "percent", defaultValue: 6.5, min: 0, max: 60 },
       { id: "termMonths", label: "Loan Term (Months)", type: "number", defaultValue: 60, min: 1, max: 480 },
       { id: "extraMonthlyPayment", label: "Extra Monthly Principal", type: "currency", defaultValue: 0, min: 0 },
+      { id: "oneTimePrepayment", label: "One-Time Lump Prepayment", type: "currency", defaultValue: 0, min: 0 },
+      { id: "compoundingMode", label: "Compounding Convention", type: "select", defaultValue: "monthly", options: [{ label: "Monthly (US / EU Standard)", value: "monthly" }, { label: "Canadian Semi-Annual", value: "canadian_semiannual" }] },
     ],
     logicModule: "financial"
   },
@@ -2908,7 +2923,7 @@ Body Mass Index (BMI) is the standardized clinical screening ratio of body weigh
       title: "Personal Loan Calculator 2026 — APR & Payment",
       description: "2026 Personal Loan Calculator: compute exact monthly payments, True TILA APR & TAEG with origination fees, early payoff savings, card consolidation, DTI & CSV.",
       keywords: "personal loan calculator 2026, personal loan apr calculator, origination fee apr, debt consolidation personal loan, monthly loan payment, amortization schedule",
-      lastUpdated: "2026-12-20"
+      lastUpdated: "2026-12-25"
     },
     translations: {
       es: {
@@ -2918,6 +2933,7 @@ Body Mass Index (BMI) is the standardized clinical screening ratio of body weigh
           title: "Préstamos Personales 2026 — Cuota, TIN y TAE",
           description: "Calculadora de préstamos personales 2026: cuota mensual exacta, TAE real con comisión de apertura, amortización anticipada, reunificación de tarjetas, DTI y CSV.",
           keywords: "calculadora prestamos personales 2026, calcular cuota prestamo, tin y tae prestamo, comision apertura tae, reunificar tarjetas, cuadro amortizacion",
+          lastUpdated: "2026-12-25",
         },
       },
       fr: {
@@ -2927,6 +2943,7 @@ Body Mass Index (BMI) is the standardized clinical screening ratio of body weigh
           title: "Calculateur Prêt Personnel 2026 — Mensualité",
           description: "Calculateur prêt personnel 2026 : mensualité fixe, TAEG réel avec frais de dossier, remboursement anticipé, rachat crédit renouvelable, taux HCSF 35% et CSV.",
           keywords: "calculateur pret personnel 2026, simulation credit consommation, calcul mensualite taeg, frais dossier taeg, rachat credit, tableau amortissement",
+          lastUpdated: "2026-12-25",
         },
       },
       de: {
@@ -2936,6 +2953,7 @@ Body Mass Index (BMI) is the standardized clinical screening ratio of body weigh
           title: "Privatkredit-Rechner 2026 – Rate & Effektivzins",
           description: "Privatkredit-Rechner 2026: exakte Monatsrate, Effektivzins (§ 16 PAngV), Sondertilgung, Dispo-Umschuldung, Bonitätsklassen, Tilgungsplan & CSV-Export.",
           keywords: "privatkredit rechner 2026, ratenkredit rechner, effektivzins pangv, sondertilgung berechnen, umschuldung rechner, tilgungsplan",
+          lastUpdated: "2026-12-25",
         },
       },
     },
@@ -2951,7 +2969,9 @@ Body Mass Index (BMI) is the standardized clinical screening ratio of body weigh
       { id: "nominalRatePct", label: "Nominal Interest Rate (%)", type: "percent", defaultValue: 10.5, min: 0, max: 60 },
       { id: "termMonths", label: "Loan Term (Months)", type: "number", defaultValue: 36, min: 1, max: 180 },
       { id: "originationFeePct", label: "Origination Fee (%)", type: "percent", defaultValue: 0, min: 0, max: 20 },
+      { id: "originationFeeMode", label: "Origination Fee Treatment", type: "select", defaultValue: "deducted_from_proceeds", options: [{ label: "Deducted from Proceeds", value: "deducted_from_proceeds" }, { label: "Financed on Top", value: "financed_on_top" }] },
       { id: "extraMonthlyPayment", label: "Extra Monthly Payment", type: "currency", defaultValue: 0, min: 0 },
+      { id: "oneTimePrepayment", label: "One-Time Prepayment", type: "currency", defaultValue: 0, min: 0 },
     ],
     logicModule: "financial"
   },
@@ -3323,9 +3343,9 @@ Body Mass Index (BMI) is the standardized clinical screening ratio of body weigh
     description: "Calculate your 2026 marriage tax penalty or bonus across US IRS, Spain IRPF, France Quotient Familial & Décote, and Germany § 32a EStG Ehegattensplitting.",
     meta: {
       title: "Marriage Tax Calculator 2026: Penalty or Bonus?",
-      description: "Free 2026 Marriage Tax Calculator: compare Single vs. Married Jointly & Separately across US IRS 2026, Spain IRPF, France Quotient Familial/Décote & Germany Ehegattensplitting.",
+      description: "Free 2026 Marriage Tax Calculator: compare Single vs. Married Jointly & Separately across US IRS 2026, Spain IRPF, France Quotient Familial & Germany Splitting.",
       keywords: "marriage tax calculator 2026, marriage penalty calculator, marriage tax bonus, married filing jointly vs single, salt cap marriage penalty, ehegattensplitting",
-      lastUpdated: "2026-12-24"
+      lastUpdated: "2026-12-25"
     },
     translations: {
       es: {
@@ -3334,7 +3354,8 @@ Body Mass Index (BMI) is the standardized clinical screening ratio of body weigh
         meta: {
           title: "Calculadora Impuesto Matrimonio 2026: IRPF",
           description: "Calcula gratis si conviene la declaración conjunta o individual en el IRPF 2026: reducción de 3.400 €, mínimo personal, hijos y simulador multi-país.",
-          keywords: "calculadora impuesto matrimonio 2026, declaracion conjunta o individual irpf, bono fiscal matrimonio, penalizacion fiscal pareja, reduccion tributacion conjunta"
+          keywords: "calculadora impuesto matrimonio 2026, declaracion conjunta o individual irpf, bono fiscal matrimonio, penalizacion fiscal pareja, reduccion tributacion conjunta",
+          lastUpdated: "2026-12-25"
         }
       },
       fr: {
@@ -3343,7 +3364,8 @@ Body Mass Index (BMI) is the standardized clinical screening ratio of body weigh
         meta: {
           title: "Calculateur Impôt Mariage & PACS 2026",
           description: "Simulez gratuitement l'impact fiscal du mariage ou du PACS en 2026 : barème progressif, quotient familial 2 parts, décote couple et taux individualisé.",
-          keywords: "calculateur impot mariage 2026, impot mariage ou pacs, quotient familial 2 parts, decote couple penalite, taux individualise pas"
+          keywords: "calculateur impot mariage 2026, impot mariage ou pacs, quotient familial 2 parts, decote couple penalite, taux individualise pas",
+          lastUpdated: "2026-12-25"
         }
       },
       de: {
@@ -3352,7 +3374,8 @@ Body Mass Index (BMI) is the standardized clinical screening ratio of body weigh
         meta: {
           title: "Heiratsstrafe-Rechner 2026: Splitting-Bonus",
           description: "Kostenloser Heiratsstrafe- & Ehegattensplitting-Rechner 2026 (§ 32a EStG): Einzel- vs. Zusammenveranlagung, Steuerklassen III/V vs. IV mit Faktor & CSV.",
-          keywords: "heiratsstrafe rechner 2026, ehegattensplitting rechner 2026, steuerklasse 3 5 vs 4 mit faktor, heiratsbonus berechnen, zusammenveranlagung vergleich"
+          keywords: "heiratsstrafe rechner 2026, ehegattensplitting rechner 2026, steuerklasse 3 5 vs 4 mit faktor, heiratsbonus berechnen, zusammenveranlagung vergleich",
+          lastUpdated: "2026-12-25"
         }
       }
     },
@@ -3361,7 +3384,9 @@ Body Mass Index (BMI) is the standardized clinical screening ratio of body weigh
       { id: "partner1Income", label: "Partner 1 Annual Income", type: "number", defaultValue: 420000 },
       { id: "partner2Income", label: "Partner 2 Annual Income", type: "number", defaultValue: 420000 },
       { id: "partner1PreTax", label: "Partner 1 Pre-Tax Deductions", type: "number", defaultValue: 24500 },
-      { id: "dependentChildren", label: "Dependent Children", type: "number", defaultValue: 0 }
+      { id: "partner2PreTax", label: "Partner 2 Pre-Tax Deductions", type: "number", defaultValue: 24500 },
+      { id: "dependentChildren", label: "Dependent Children", type: "number", defaultValue: 0 },
+      { id: "stateLocalRatePct", label: "State / Church Tax Rate (%)", type: "percent", defaultValue: 5.0, min: 0, max: 20, step: 0.1 }
     ],
     logicModule: "financial"
   },

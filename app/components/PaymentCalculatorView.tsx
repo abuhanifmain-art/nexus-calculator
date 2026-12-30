@@ -566,7 +566,7 @@ export function PaymentCalculatorView(_props: PaymentCalculatorViewProps) {
                       onClick={() => setCompoundingMode("monthly")}
                       className={`px-2.5 py-1.5 text-xs font-semibold rounded-lg border transition-colors ${
                         compoundingMode === "monthly"
-                          ? "bg-slate-900 text-white border-slate-900 dark:bg-blue-600 dark:border-blue-600"
+                          ? "bg-blue-600 text-white border-blue-600 dark:bg-blue-500 dark:border-blue-500"
                           : "bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-400 border-slate-200 dark:border-slate-700"
                       }`}
                     >
@@ -577,7 +577,7 @@ export function PaymentCalculatorView(_props: PaymentCalculatorViewProps) {
                       onClick={() => setCompoundingMode("canadian_semiannual")}
                       className={`px-2.5 py-1.5 text-xs font-semibold rounded-lg border transition-colors ${
                         compoundingMode === "canadian_semiannual"
-                          ? "bg-slate-900 text-white border-slate-900 dark:bg-blue-600 dark:border-blue-600"
+                          ? "bg-blue-600 text-white border-blue-600 dark:bg-blue-500 dark:border-blue-500"
                           : "bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-400 border-slate-200 dark:border-slate-700"
                       }`}
                     >
@@ -836,7 +836,8 @@ export function PaymentCalculatorView(_props: PaymentCalculatorViewProps) {
                           cy="70"
                           r="50"
                           fill="none"
-                          stroke="#3b82f6"
+                          stroke="currentColor"
+                          className="text-blue-500 dark:text-blue-400"
                           strokeWidth="18"
                           strokeDasharray={`${donut.pLen.toFixed(2)} 314.16`}
                           strokeDashoffset="0"
@@ -847,7 +848,8 @@ export function PaymentCalculatorView(_props: PaymentCalculatorViewProps) {
                           cy="70"
                           r="50"
                           fill="none"
-                          stroke="#f43f5e"
+                          stroke="currentColor"
+                          className="text-rose-500 dark:text-rose-400"
                           strokeWidth="18"
                           strokeDasharray={`${donut.iLen.toFixed(2)} 314.16`}
                           strokeDashoffset={(-donut.pLen).toFixed(2)}
@@ -939,7 +941,8 @@ export function PaymentCalculatorView(_props: PaymentCalculatorViewProps) {
                           {termResult.hasPrepayment && curve.basePolyline && (
                             <polyline
                               fill="none"
-                              stroke="#94a3b8"
+                              stroke="currentColor"
+                              className="text-slate-400 dark:text-slate-500"
                               strokeWidth="2"
                               strokeDasharray="5 4"
                               points={curve.basePolyline}
@@ -947,13 +950,15 @@ export function PaymentCalculatorView(_props: PaymentCalculatorViewProps) {
                           )}
                           <polyline
                             fill="none"
-                            stroke="#3b82f6"
+                            stroke="currentColor"
+                            className="text-blue-500 dark:text-blue-400"
                             strokeWidth="2.5"
                             points={curve.accPolyline}
                           />
                           <polyline
                             fill="none"
-                            stroke="#f43f5e"
+                            stroke="currentColor"
+                            className="text-rose-500 dark:text-rose-400"
                             strokeWidth="2.5"
                             points={curve.intPolyline}
                           />
@@ -1018,7 +1023,7 @@ export function PaymentCalculatorView(_props: PaymentCalculatorViewProps) {
                               className={`cursor-pointer transition-colors ${
                                 row.isCurrent
                                   ? "bg-blue-50/70 dark:bg-blue-950/40 font-semibold"
-                                  : "hover:bg-slate-50 dark:hover:bg-slate-900/60"
+                                  : "hover:bg-slate-50 dark:hover:bg-slate-800/60"
                               }`}
                             >
                               <td className="px-4 py-2.5 text-slate-900 dark:text-slate-100 whitespace-nowrap">
@@ -1230,7 +1235,7 @@ export function PaymentCalculatorView(_props: PaymentCalculatorViewProps) {
                           {fixedPayResult.scenarios.map((sc) => (
                             <tr
                               key={sc.boostPct}
-                              className="hover:bg-slate-50 dark:hover:bg-slate-900/60"
+                              className="hover:bg-slate-50 dark:hover:bg-slate-800/60"
                             >
                               <td className="px-4 py-2.5 font-semibold text-slate-900 dark:text-slate-100">
                                 +{sc.boostPct}%

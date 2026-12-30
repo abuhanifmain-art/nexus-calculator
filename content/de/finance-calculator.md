@@ -1,62 +1,106 @@
 ---
-title: "Finanzrechner"
 metaTitle: "Finanzrechner 2026 – TVM (FV, PV, PMT, I/Y, N)"
-description: "Berechnen Sie alle 5 TVM-Größen: Endwert (FV), Barwert (PV), Rate (PMT), Zinssatz (I/Y) und Laufzeit (N) mit vorschüssig/nachschüssig, Inflation und CSV-Plan."
 metaDescription: "Finanzrechner 2026 (TVM): Endwert (FV), Barwert (PV), Rate (PMT), Zinssatz (I/Y) & Laufzeit (N) mit P/Y, C/Y, Effektivzins, Inflation und CSV-Export."
-metaKeywords: "finanzrechner 2026, tvm rechner, zeitwert des geldes, endwert berechnen, barwert formel, ratenrechner, zinssatz berechnen"
 faqs:
-  - question: "Welche fünf finanzmathematischen Größen löst dieser TVM-Finanzrechner?"
-    answer: "Sie können jede der fünf Kernvariablen des Zeitwerts des Geldes (TVM) berechnen: Endwert (FV), periodische Rate (PMT), jährlicher Nominalzins (I/Y), Laufzeit in Perioden (N) und Barwert (PV). Geben Sie vier bekannte Werte ein und wählen Sie den Tab der gesuchten fünften Größe."
-  - question: "Warum werden Einlagen und Kreditraten mit negativem Vorzeichen (−) eingegeben?"
-    answer: "Nach der internationalen Cashflow-Konvention (TI BA II Plus, HP 12C, Excel) sind Zahlungsabflüsse aus Ihrer Sicht negativ (−), während Zuflüsse (Kreditauszahlung oder Auszahlung eines Endkapitals) positiv (+) eingegeben werden."
-  - question: "Welchen Unterschied macht nachschüssige (END) gegenüber vorschüssiger (BGN) Zahlung?"
-    answer: "Nachschüssige Zahlungen (END) erfolgen am Periodenende (Standard für Kredite und Baufinanzierungen). Vorschüssige Zahlungen (BGN) erfolgen am Periodenbeginn (Miete, Leasing, Sparpläne zum 1.) und bringen eine volle Zinsperiode extra: Bei 10.000 € Start + 200 €/Monat zu 6 % über 15 Jahre steigt der Endwert von 82.704,68 € auf 82.995,50 € (+290,82 €)."
-  - question: "Wie berücksichtigt der Rechner abweichende Zahlungs- (P/Y) und Zinsperioden (C/Y)?"
-    answer: "Weichen Zahlungsfrequenz (P/Y) und Verzinsungsintervall (C/Y) voneinander ab, rechnet die Engine automatisch den exakten Periodenzins r = (1 + I/Y / C/Y)^(C/Y / P/Y) − 1 sowie den effektiven Jahreszins (EAR) aus."
-  - question: "Wie ermittelt der Finanzrechner den Zinssatz (I/Y) bei laufenden Raten?"
-    answer: "Bei PMT = 0 liefert die Wurzelformel eine geschlossene Lösung. Bei laufenden Raten entsteht ein Polynom N-ten Grades, das unsere Engine per analytischem Newton-Raphson-Verfahren kombiniert mit eingegrenzter Bisektion auf über 12 Nachkommastellen löst."
-  - question: "Zeigt der Finanzrechner auch die reale Kaufkraft nach Inflation an?"
-    answer: "Ja. Tragen Sie eine jährliche Inflationsrate ein, um das nominale Endkapital auf heutige Euro abzuzinsen. Bei 82.704,68 € nach 15 Jahren und 2,0 % Inflation beträgt die reale Kaufkraft 61.450,79 €."
-  - question: "Kann ich damit auch Baufinanzierungen und Autokredite kalkulieren?"
-    answer: "Ja. Geben Sie den Kreditbetrag als positiven Barwert (PV), FV = 0, die Laufzeit in Monaten (N) und den Sollzins (I/Y) ein und wählen Sie den Tab PMT. Für 35.000 € über 60 Monate zu 5,9 % ergibt sich exakt −675,02 €/Monat (5.501,31 € Gesamtzinsen)."
-  - question: "Welche Steuerregeln gelten im DACH-Raum für langfristige Kapitalerträge?"
-    answer: "In Deutschland gilt oberhalb des Sparer-Pauschbetrags (1.000 € / 2.000 € gemeinsam) die Abgeltungssteuer von 26,375 % inkl. SolZ; in Österreich 25 % bzw. 27,5 % KESt; in der Schweiz werden Zinsen als Einkommen besteuert, während private Kursgewinne in der Regel steuerfrei bleiben."
+  - question: "Welche fünf TVM-Variablen löst ein professioneller Finanzrechner?"
+    answer: "Jede Zeitwert-des-Geldes-Aufgabe (TVM) verknüpft fünf Kernvariablen: N (Anzahl der Zahlungsperioden), I/Y (jährlicher Nominalzinssatz), PV (Barwert bzw. Anfangskapital), PMT (konstante periodische Rate) und FV (Endwert bzw. Restschuld). Aus beliebigen vier Vorgaben sowie Zahlungsfrequenz (P/Y), Verzinsungsfrequenz (C/Y) und Zahlungsweise (nachschüssig END oder vorschüssig BGN) berechnet unser Solver die exakte fünfte Größe auf TI-BA-II-Plus- und Excel-Niveau."
+  - question: "Warum müssen Auszahlungen negativ und Einzahlungen positiv eingegeben werden?"
+    answer: "Professionelle Finanzrechner (HP 12C, TI BA II Plus, Excel) folgen der Cashflow-Vorzeichenkonvention, damit die Barwert- bzw. Endwertgleichung exakt Null ergibt. Geldabflüsse aus Ihrem Vermögen — wie ein Anfangsinvestment (-25.000 EUR) oder eine monatliche Sparrate (-1.000 EUR) — erhalten ein Minus, während Zuflüsse — wie der spätere Endwert (+638.826,69 EUR) oder ein ausgezahlter Kredit (+400.000 EUR) — positiv eingegeben werden."
+  - question: "Auf welchen Endwert wachsen 25.000 EUR plus 1.000 EUR monatlich in 20 Jahren bei 7,2 Prozent?"
+    answer: "Mit N = 240 Monaten, I/Y = 7,2 Prozent (7,442 Prozent Effektivzins p. a.), PV = -25.000 EUR und PMT = -1.000 EUR (nachschüssig END) ergibt sich ein exakter Endwert von 638.826,69 EUR. Davon stammen 265.000 EUR aus eigenen Einzahlungen und 373.826,69 EUR aus Zinseszins — real nach 2,5 Prozent Inflation entspricht das 389.857,37 EUR Kaufkraft."
+  - question: "Worin besteht der Unterschied zwischen nachschüssiger (END) und vorschüssiger (BGN) Zahlungsweise?"
+    answer: "Nachschüssige Zahlungen (END) erfolgen am Periodenende und sind Standard bei Annuitätendarlehen, Autokrediten und Anleihen. Vorschüssige Zahlungen (BGN) erfolgen zu Periodenbeginn, typisch bei Mieten, Leasing oder ETF-Sparplänen am Monatsersten. Der Wechsel unseres 20-Jahres-Sparplans von END auf BGN schenkt jeder Rate einen zusätzlichen Zinsmonat und erhöht den Endwert um 3.202,57 EUR auf 642.029,26 EUR."
+  - question: "Wie berechnet der Finanzrechner den erforderlichen Zinssatz (I/Y) bei gleichzeitigem PV und PMT?"
+    answer: "Sobald Anfangskapital (PV) und laufende Raten (PMT) kombiniert werden, existiert keine geschlossene algebraische Formel für I/Y. Unsere Engine löst die exakte Wurzel numerisch über abgesichertes Newton-Raphson-Verfahren samt Bisektion: Um 50.000 EUR plus 500 EUR monatlich in 15 Jahren (N = 180) auf 500.000 EUR zu steigern, ist exakt ein Nominalzins von 11,2353 Prozent (11,832 Prozent effektiv) nötig."
+  - question: "Wie funktioniert die Trennung zwischen Zahlungsfrequenz (P/Y) und Verzinsungsfrequenz (C/Y)?"
+    answer: "Während Standardkredite P/Y = 12 und C/Y = 12 gleichsetzen, verzinsen kanadische Hypotheken halbjährlich (C/Y = 2) bei monatlicher Rate (P/Y = 12), und quantitative Finanzmodelle nutzen stetige Verzinsung. Unsere Engine rechnet jede Kombination exakt in den periodischen Effektivzins um: 10.000 EUR zu 6,0 Prozent stetig verzinst wachsen in 10 Jahren auf 18.221,19 EUR (6,184 Prozent Effektivzins)."
+  - question: "Wie lange dauert es mit 50.000 EUR Startkapital und 1.500 EUR Sparrate bei 8 Prozent bis zur Million?"
+    answer: "Löst man nach N mit PV = -50.000 EUR, PMT = -1.500 EUR, FV = +1.000.000 EUR und I/Y = 8,0 Prozent (monatliche Verzinsung, 8,300 Prozent effektiv), erreicht das Depot exakt nach 224,83 Monaten beziehungsweise 18,74 Jahren eine Million. Eigene Einzahlungen machen 387.252,33 EUR aus, Zinseszinsen liefern 612.747,67 EUR."
+  - question: "Eignet sich ein TVM-Finanzrechner für Immobilienkredite, Autokredite und Barwertanalysen?"
+    answer: "Ja. Mit PV = +400.000 EUR, N = 360 Monaten, I/Y = 6,5 Prozent und FV = 0 liegt die monatliche Kreditrate bei exakt -2.528,27 EUR (510.177,95 EUR Gesamtzinsen). Bei 35.000 EUR Autokredit über 60 Monate zu 5,9 Prozent beträgt die Rate -675,02 EUR (5.501,31 EUR Zinsen). Und für 500 EUR monatliche Rente plus 100.000 EUR Endzahlung nach 10 Jahren bei 8 Prozent liegt der Barwert exakt bei -86.263,09 EUR."
 ---
 
-Ein Euro heute ist mehr wert als ein Euro in zehn Jahren — genau dieses Prinzip des **Zeitwerts des Geldes (TVM)** verbindet jede Kredit-, Sparplan-, Anleihen- und Vorsorgerechnung über fünf Größen: **`FV`**, **`PV`**, **`PMT`**, **`I/Y`** und **`N`**. Unser **Finanzrechner (TVM-Studio)** arbeitet mit **TI BA II Plus / HP 12C / Excel-Präzision** über alle fünf Modi, **nachschüssige (`END`)** und **vorschüssige (`BGN`)** Zahlungen, unabhängige **`P/Y` & `C/Y`**-Frequenzen (inklusive stetiger Verzinsung), **Inflationsbereinigung** sowie Jahres- und Periodenpläne als **CSV** (`€`, `CHF`, `$`).
+# Finanzrechner (2026): Professioneller TVM-Solver für Endwert (FV), Barwert (PV), Rate (PMT), Zinssatz (I/Y) & Laufzeit (N)
 
-## Einheitliche TVM-Gleichung für alle fünf Berechnungsmodi
+Das Prinzip des **Zeitwerts des Geldes (Time Value of Money, TVM)** bildet das mathematische Rückgrat jeder Finanzentscheidung — von Immobilienfinanzierungen und Ratenkrediten über ETF-Sparpläne bis hin zu Anleihebewertungen und Rentenbarwerten. Ein heute verfügbarer Euro ist mehr wert als ein erst in zwanzig Jahren fälliger Euro, weil er sofort Zinseszinsen erwirtschaften und inflationsbedingten Kaufkraftverlust ausgleichen kann.
 
-Alle fünf Tabs lösen dieselbe exakte finanzmathematische Gleichgewichtsformel mit effektivem Periodenzins $r$ und Zahlungsfaktor $t \in \{0\ (\text{END}), 1\ (\text{BGN})\}$:
+Dieser Finanzrechner 2026 bietet vollständige **TI-BA-II-Plus-**, **HP-12C-** und **Excel-Parität (`ZW`, `BW`, `RMZ`, `ZZR`, `ZINS`)** in einer reinen TypeScript-Engine mit doppelter Genauigkeit. Sie können Zahlungsfrequenz (**P/Y**) und Zinsperiode (**C/Y**, bis hin zur stetigen Verzinsung) getrennt einstellen, zwischen nachschüssiger (**END**) und vorschüssiger (**BGN**) Zahlungsweise wechseln, die inflationsbereinigte reale Kaufkraft ablesen und vollständige Jahres- oder Periodenpläne als CSV exportieren. Verbinden Sie den TVM-Solver mit dem [Zinseszinsrechner](/de/rechner/zinseszinsrechner) und dem [Tilgungsrechner](/de/rechner/tilgungsrechner) für eine lückenlose Cashflow-Prüfung.
 
-$$PV(1 + r)^N + \text{PMT}(1 + r \cdot t)\frac{(1 + r)^N - 1}{r} + FV = 0, \qquad r = \left(1 + \frac{I/Y}{C/Y}\right)^{C/Y / P/Y} - 1$$
+## Zentrale TVM-Finanzgleichung
 
-Bei stetiger Verzinsung gilt $r = e^{(I/Y)/(P/Y)} - 1$; bei Nullzins ($r = 0$) vereinfacht sich die Formel exakt zu $PV + \text{PMT} \cdot N + FV = 0$.
+Alle fünf Größen der Finanzmathematik folgen einer einzigen geschlossenen Bilanzgleichung, wobei **r** den effektiven Periodenzinssatz je Zahlungsintervall bezeichnet und **k = 0** für nachschüssige Zahlungen (**END**) beziehungsweise **k = 1** für vorschüssige Zahlungen (**BGN**) gilt:
 
-## Geprüfte Praxisbeispiele über alle 5 TVM-Modi
+$$PV(1+r)^N + PMT \cdot \frac{(1+r)^N - 1}{r}(1 + r \cdot k) + FV = 0$$
 
-| Szenario (Modus) | Eingaben (`P/Y = 12`) | Berechnetes Ergebnis | Gesamtzinsen | Effektivzins |
-| :--- | :--- | ---: | ---: | :---: |
-| **Sparplan 15 J. (`FV`, `END`)** | `N=180`, `6,0%`, `PV=-10.000 €`, `PMT=-200 €`, `2%` Infl. | **+82.704,68 €** *(Real: 61.450,79 €)* | 36.704,68 € | 6,168 % |
-| **Sparplan 15 J. (`FV`, `BGN`)** | `N=180`, `6,0%`, `PV=-10.000 €`, `PMT=-200 €`, Monatsanfang | **+82.995,50 €** *(+290,82 €)* | 36.995,50 € | 6,168 % |
-| **Altersvorsorge (`FV`)** | `N=240`, `7,2%`, `PV=-25.000 €`, `PMT=-1.000 €`, `2,5%` Infl. | **+638.826,69 €** *(Real: 389.857,37 €)* | 373.826,69 € | 7,442 % |
-| **30-J.-Hypothek (`PMT`)** | `N=360`, `6,5%`, `PV=+400.000 €`, `FV=0 €` | **−2.528,27 € / Mon.** | 510.177,95 € | 6,697 % |
-| **Autokredit (`PMT`)** | `N=60`, `5,9%`, `PV=+35.000 €`, `FV=0 €` | **−675,02 € / Mon.** | 5.501,31 € | 6,062 % |
-| **Zielrendite (`I/Y`)** | `N=180`, `PV=-50.000 €`, `PMT=-500 €`, `FV=+500.000 €` | **11,2353 % p. a.** | 360.000,00 € | 11,832 % |
-| **Zeit bis 1 Mio. (`N`)** | `8,0%`, `PV=-50.000 €`, `PMT=-1.500 €`, `FV=+1 Mio. €` | **224,83 Mon. (18,74 J.)** | 612.747,67 € | 8,300 % |
-| **Barwert-Abzinsung (`PV`)** | `N=120`, `8,0%`, `PMT=+500 €`, `FV=+100.000 €` | **−86.263,09 €** | 73.736,91 € | 8,300 % |
+Für **FV**, **PV**, **PMT** und **N** löst die Engine analytisch exakt inklusive Sonderfallschutz bei Nullzins (`r = 0`). Beim Auflösen nach dem Nominalzinssatz **I/Y** mit gleichzeitigem Anfangskapital und laufender Rate kombiniert der Algorithmus abgesicherte Newton-Raphson-Schritte mit Intervallbisektion bis zur vollen Maschinenpräzision. Für spezialisierte Einzelanalysen stehen außerdem der [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner), der [Barwertrechner](/de/rechner/barwertrechner) und der [Zinssatzrechner](/de/rechner/zinssatzrechner) bereit.
 
-## Praxistipps für die Finanzplanung im DACH-Raum
+## Verifizierte 2026-Rechenbeispiele über Alle Fünf TVM-Modi
 
-- **Vorzeichen konsequent setzen:** Für die Suche nach `I/Y` oder `N` müssen Abflüsse (`−`) und Zuflüsse (`+`) entgegengesetzte Vorzeichen tragen; ein Klick auf **+/−** korrigiert Vorzeichen sofort.
-- **Immer nach Effektivzins (`EAR`) vergleichen:** `7,20 %` Nominalzins entsprechen jährlich `7,200 %`, quartalsweise `7,397 %`, monatlich `7,442 %` und stetig `7,466 %` Effektivzins.
-- **Steuern & Kosten direkt berücksichtigen:** Für Sparpläne inkl. `26,375 %` Abgeltungssteuer und `1.000 €` Freibetrag nutzen Sie unseren [Sparrechner](/de/rechner/spar-rechner), für unregelmäßige Cashflows den [IRR-Rechner](/de/rechner/irr-rechner).
+Die folgende Tabelle dokumentiert direkt geprüfte Ergebnisse unserer 2026-TVM-Engine für alle sechs Standardprofile sowie die stetige Verzinsung:
 
-## Verwandte Finanz-, TVM- und Kreditrechner
+| Geprüftes 2026-Szenario | Zielgröße | Eingaben (`N`, `I/Y`, `PV`, `PMT`, `FV`, Modus) | Exaktes Ergebnis | Effektivzins (EAR) | Gesamtzinsen / Ertrag | Realwert / Vergleich |
+| :--- | :--- | :--- | ---: | ---: | ---: | :--- |
+| **Altersvorsorge (END)** | `FV` | `N=240`, `7,2%`, `PV=-25.000`, `PMT=-1.000` | **+638.826,69** | 7,442% | +373.826,69 | Real (2,5% Inf.): **389.857,37** |
+| **Altersvorsorge (BGN)** | `FV` | `N=240`, `7,2%`, `PV=-25.000`, `PMT=-1.000` (`BGN`) | **+642.029,26** | 7,442% | +377.029,26 | +3.202,57 Vorschüssig-Vorteil |
+| **30-Jahres-Baufinanzierung** | `PMT` | `N=360`, `6,5%`, `PV=+400.000`, `FV=0` | **-2.528,27/Mon.** | 6,697% | 510.177,95 | Bei 300.000: -1.896,20/Mon. |
+| **5-Jahres-Autofinanzierung** | `PMT` | `N=60`, `5,9%`, `PV=+35.000`, `FV=0` | **-675,02/Mon.** | 6,062% | 5.501,31 | Rückzahlung: 40.501,31 |
+| **Erforderliche Rendite** | `I/Y` | `N=180`, `PV=-50.000`, `PMT=-500`, `FV=+500.000` | **11,2353% nom.** | 11,832% | +360.000,00 | Verdopplung 10 J.: **6,9515%** |
+| **Weg zur Million** | `N` | `I/Y=8,0%`, `PV=-50.000`, `PMT=-1.500`, `FV=+1.000.000` | **224,83 M. (18,74 J.)** | 8,300% | +612.747,67 | 10k+500/M→100k: **9,50 J.** |
+| **Barwert / Kapitalwert** | `PV` | `N=120`, `I/Y=8,0%`, `PMT=+500`, `FV=+100.000` | **-86.263,09** | 8,300% | +73.736,91 | Exakter Barwert-Bedarf |
+| **Stetige Verzinsung** | `FV` | `N=10`, `I/Y=6,0%`, `PV=-10.000`, `P/Y=1`, `C/Y=stetig` | **+18.221,19** | 6,184% | +8.221,19 | Exaktes `e^(0,6)`-Wachstum |
 
-Vertiefen Sie Ihre Planung mit unseren spezialisierten Finanzwerkzeugen:
+Zwei zentrale Praxiserkenntnisse stechen sofort ins Auge:
+1. **Der Vorschüssigkeits-Bonus (`BGN` vs. `END`):** Wer seine Sparrate von 1.000 EUR über 20 Jahre jeweils am Monatsersten statt am Monatsende anlegt, gewinnt bei 7,2% Nominalzins ohne einen einzigen Euro Mehreinsatz genau **+3.202,57 EUR** (**642.029,26 EUR** statt **638.826,69 EUR**).
+2. **Kaufkraft-Realitätscheck:** Bei 2,5% jährlicher Inflation entspricht der nominale Endwert von **638.826,69 EUR** nach 20 Jahren nur noch **389.857,37 EUR** heutiger Kaufkraft — detailliert prüfbar im [Inflationsrechner](/de/rechner/inflationsrechner) und im [Einfachen Zinsrechner](/de/rechner/einfacher-zinsrechner).
 
-- **TVM & Zinseszins:** [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner) · [Barwertrechner](/de/rechner/barwertrechner) · [Zinseszinsrechner](/de/rechner/zinseszinsrechner) · [Zinsrechner](/de/rechner/zinsrechner) · [Zinssatzrechner](/de/rechner/zinssatzrechner) · [Annuitätenrechner](/de/rechner/annuitaetenrechner)
-- **Kredite & Tilgung:** [Zahlungsrechner](/de/rechner/zahlungsrechner) · [Tilgungsrechner](/de/rechner/tilgungsrechner) · [Kreditrechner](/de/rechner/kreditrechner) · [Hypothekenrechner](/de/rechner/hypothekenrechner) · [Autokreditrechner](/de/rechner/autokreditrechner) · [Privatkredit-Rechner](/de/rechner/privatkredit-rechner)
-- **Geldanlage & Vorsorge:** [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner) · [IRR-Rechner](/de/rechner/irr-rechner) · [Anleihenrechner](/de/rechner/anleihenrechner) · [Rentenrechner](/de/rechner/rentenrechner) · [Sparrechner](/de/rechner/spar-rechner) · [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner)
-- **Inflation, Währung & Budget:** [Inflationsrechner](/de/rechner/inflationsrechner) · [Währungsrechner](/de/rechner/waehrungsrechner) · [Budgetrechner](/de/rechner/budgetrechner) · [Kreditkarten-Abzahlungsrechner](/de/rechner/kreditkarten-abbezahlen)
+## Cashflow-Vorzeichenlogik & Typische TVM-Fehlerquellen
+
+Die häufigste Ursache für Fehlermeldungen (`SIGN_CONFLICT`) auf Finanzrechnern ist die Eingabe aller Zahlen mit positivem Vorzeichen. Bleiben Sie konsequent bei Ihrer eigenen Kontoperspektive:
+
+- **Vermögensaufbau:** Anfangseinlage (`PV`) und laufende Sparraten (`PMT`) fließen ab (**negativ**); das spätere Endvermögen (`FV`) fließt zu (**positiv**).
+- **Kreditaufnahme:** Der ausgezahlte Kreditbetrag (`PV`) ist ein Zufluss (**positiv**); Monatsraten (`PMT`) und eine eventuelle Schlussrate (`FV`) sind Abflüsse (**negativ**).
+- **Nominalzins vs. Effektivzins (EAR):** Ein 6,5%-Darlehen mit monatlicher Verrechnung entspricht effektiv **6,697% p. a.**, und 6,0% stetig verzinst entsprechen **6,184% p. a.**
+
+Zur genauen Kontrolle von Effektivzinsen, geometrischen Wachstumsraten und internem Zinsfuß ergänzen der [Effektivzins-Rechner](/de/rechner/effektivzins-rechner), der [Zinsrechner](/de/rechner/zinsrechner), der [CAGR-Rechner](/de/rechner/cagr-rechner), der [ROI-Rechner](/de/rechner/roi-rechner), der [IRR-Rechner](/de/rechner/irr-rechner) und der [72er-Regel-Rechner](/de/rechner/72er-regel-rechner) Ihre TVM-Berechnungen.
+
+## Von der TVM-Basis zu Krediten, Anleihen & Ruhestandsplanung
+
+Aufbauend auf den gelösten TVM-Parametern vertiefen spezialisierte Werkzeuge Ihre Finanzplanung:
+
+1. **Kredit- und Baufinanzierung:** Überführen Sie berechnete Raten (`PMT`) in detaillierte Sondertilgungs- und Restschuldpläne mit dem [Zahlungsrechner](/de/rechner/zahlungsrechner), dem [Kreditrechner](/de/rechner/kreditrechner) und dem [Hypothekenrechner](/de/rechner/hypothekenrechner).
+2. **Anleihen & Rentenzahlungen:** Bewerten Sie Kuponanleihen inklusive Duration im [Anleihenrechner](/de/rechner/anleihenrechner) oder simulieren Sie Kapitalverrentungen mit dem [Annuitätenrechner](/de/rechner/annuitaetenrechner) und dem [Rentenauszahlungsrechner](/de/rechner/rentenauszahlungsrechner).
+3. **Langfristiger Vermögensaufbau:** Verbinden Sie regelmäßige Einzahlungen und Ruhestandsentnahmen im [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner), im [Spar-Rechner](/de/rechner/spar-rechner) und im [Rentenrechner](/de/rechner/rentenrechner).
+
+## Häufig Gestellte Fragen
+
+### Welche fünf TVM-Variablen löst ein professioneller Finanzrechner?
+
+Jede Zeitwert-des-Geldes-Aufgabe (TVM) verknüpft fünf Kernvariablen: N (Anzahl der Zahlungsperioden), I/Y (jährlicher Nominalzinssatz), PV (Barwert bzw. Anfangskapital), PMT (konstante periodische Rate) und FV (Endwert bzw. Restschuld). Aus beliebigen vier Vorgaben sowie Zahlungsfrequenz (P/Y), Verzinsungsfrequenz (C/Y) und Zahlungsweise (nachschüssig END oder vorschüssig BGN) berechnet unser Solver die exakte fünfte Größe auf TI-BA-II-Plus- und Excel-Niveau.
+
+### Warum müssen Auszahlungen negativ und Einzahlungen positiv eingegeben werden?
+
+Professionelle Finanzrechner (HP 12C, TI BA II Plus, Excel) folgen der Cashflow-Vorzeichenkonvention, damit die Barwert- bzw. Endwertgleichung exakt Null ergibt. Geldabflüsse aus Ihrem Vermögen — wie ein Anfangsinvestment (-25.000 EUR) oder eine monatliche Sparrate (-1.000 EUR) — erhalten ein Minus, während Zuflüsse — wie der spätere Endwert (+638.826,69 EUR) oder ein ausgezahlter Kredit (+400.000 EUR) — positiv eingegeben werden.
+
+### Auf welchen Endwert wachsen 25.000 EUR plus 1.000 EUR monatlich in 20 Jahren bei 7,2 Prozent?
+
+Mit N = 240 Monaten, I/Y = 7,2 Prozent (7,442 Prozent Effektivzins p. a.), PV = -25.000 EUR und PMT = -1.000 EUR (nachschüssig END) ergibt sich ein exakter Endwert von 638.826,69 EUR. Davon stammen 265.000 EUR aus eigenen Einzahlungen und 373.826,69 EUR aus Zinseszins — real nach 2,5 Prozent Inflation entspricht das 389.857,37 EUR Kaufkraft.
+
+### Worin besteht der Unterschied zwischen nachschüssiger (END) und vorschüssiger (BGN) Zahlungsweise?
+
+Nachschüssige Zahlungen (END) erfolgen am Periodenende und sind Standard bei Annuitätendarlehen, Autokrediten und Anleihen. Vorschüssige Zahlungen (BGN) erfolgen zu Periodenbeginn, typisch bei Mieten, Leasing oder ETF-Sparplänen am Monatsersten. Der Wechsel unseres 20-Jahres-Sparplans von END auf BGN schenkt jeder Rate einen zusätzlichen Zinsmonat und erhöht den Endwert um 3.202,57 EUR auf 642.029,26 EUR.
+
+### Wie berechnet der Finanzrechner den erforderlichen Zinssatz (I/Y) bei gleichzeitigem PV und PMT?
+
+Sobald Anfangskapital (PV) und laufende Raten (PMT) kombiniert werden, existiert keine geschlossene algebraische Formel für I/Y. Unsere Engine löst die exakte Wurzel numerisch über abgesichertes Newton-Raphson-Verfahren samt Bisektion: Um 50.000 EUR plus 500 EUR monatlich in 15 Jahren (N = 180) auf 500.000 EUR zu steigern, ist exakt ein Nominalzins von 11,2353 Prozent (11,832 Prozent effektiv) nötig.
+
+### Wie funktioniert die Trennung zwischen Zahlungsfrequenz (P/Y) und Verzinsungsfrequenz (C/Y)?
+
+Während Standardkredite P/Y = 12 und C/Y = 12 gleichsetzen, verzinsen kanadische Hypotheken halbjährlich (C/Y = 2) bei monatlicher Rate (P/Y = 12), und quantitative Finanzmodelle nutzen stetige Verzinsung. Unsere Engine rechnet jede Kombination exakt in den periodischen Effektivzins um: 10.000 EUR zu 6,0 Prozent stetig verzinst wachsen in 10 Jahren auf 18.221,19 EUR (6,184 Prozent Effektivzins).
+
+### Wie lange dauert es mit 50.000 EUR Startkapital und 1.500 EUR Sparrate bei 8 Prozent bis zur Million?
+
+Löst man nach N mit PV = -50.000 EUR, PMT = -1.500 EUR, FV = +1.000.000 EUR und I/Y = 8,0 Prozent (monatliche Verzinsung, 8,300 Prozent effektiv), erreicht das Depot exakt nach 224,83 Monaten beziehungsweise 18,74 Jahren eine Million. Eigene Einzahlungen machen 387.252,33 EUR aus, Zinseszinsen liefern 612.747,67 EUR.
+
+### Eignet sich ein TVM-Finanzrechner für Immobilienkredite, Autokredite und Barwertanalysen?
+
+Ja. Mit PV = +400.000 EUR, N = 360 Monaten, I/Y = 6,5 Prozent und FV = 0 liegt die monatliche Kreditrate bei exakt -2.528,27 EUR (510.177,95 EUR Gesamtzinsen). Bei 35.000 EUR Autokredit über 60 Monate zu 5,9 Prozent beträgt die Rate -675,02 EUR (5.501,31 EUR Zinsen). Und für 500 EUR monatliche Rente plus 100.000 EUR Endzahlung nach 10 Jahren bei 8 Prozent liegt der Barwert exakt bei -86.263,09 EUR.

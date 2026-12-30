@@ -47,7 +47,11 @@ const DEFAULT_INPUTS: TvmInputs = {
   inflationRate: 0,
 };
 
-const PIE_COLORS = ["#0f766e", "#518231", "#4f46e5"];
+const PIE_STYLES = [
+  { stroke: "text-teal-700 dark:text-teal-400", dot: "bg-teal-700 dark:bg-teal-400" },
+  { stroke: "text-emerald-600 dark:text-emerald-400", dot: "bg-emerald-600 dark:bg-emerald-400" },
+  { stroke: "text-indigo-600 dark:text-indigo-400", dot: "bg-indigo-600 dark:bg-indigo-400" },
+];
 
 function parseNum(raw: string): number {
   const cleaned = raw.replace(/,/g, "").trim();
@@ -376,7 +380,7 @@ export function FinanceCalculatorView(_props: FinanceCalculatorViewProps) {
     URL.revokeObjectURL(url);
   };
 
-  // --- SVG Growth Curve Geometry (Zero Recharts) ---
+  // --- SVG Growth Curve Geometry ---
   const growthChartSvg = useMemo(() => {
     if (!result.ok) return null;
     const startBal = Math.abs(result.pv);
@@ -444,19 +448,20 @@ export function FinanceCalculatorView(_props: FinanceCalculatorViewProps) {
     const total = items.reduce((s, d) => s + d.value, 0) || 1;
     const r = 46;
     const C = 2 * Math.PI * r;
-    let offset = 0;
+    const lengths = items.map((item) => (item.value / total) * C);
     return items.map((item, idx) => {
       const frac = item.value / total;
-      const len = frac * C;
-      const seg = {
+      const len = lengths[idx];
+      const offset = lengths.slice(0, idx).reduce((acc, v) => acc + v, 0);
+      const style = PIE_STYLES[idx % PIE_STYLES.length];
+      return {
         ...item,
-        color: PIE_COLORS[idx % PIE_COLORS.length],
+        strokeClass: style.stroke,
+        dotClass: style.dot,
         pct: frac * 100,
         dashArray: `${len.toFixed(2)} ${(C - len).toFixed(2)}`,
         dashOffset: (-offset).toFixed(2),
       };
-      offset += len;
-      return seg;
     });
   }, [result, t]);
 
@@ -538,8 +543,8 @@ export function FinanceCalculatorView(_props: FinanceCalculatorViewProps) {
                   onClick={() => handleTabSwitch(id)}
                   className={`px-2 sm:px-3 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-colors border text-center ${
                     active
-                      ? "bg-[#518231] text-white border-[#518231] shadow-sm"
-                      : "bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700 hover:border-[#518231]/60"
+                      ? "bg-emerald-600 dark:bg-emerald-500 text-white border-emerald-600 dark:border-emerald-500 shadow-sm"
+                      : "bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700 hover:border-emerald-500/60"
                   }`}
                 >
                   <span className="block sm:hidden">{id === "IY" ? "I/Y" : id}</span>
@@ -772,7 +777,7 @@ export function FinanceCalculatorView(_props: FinanceCalculatorViewProps) {
                 onClick={() => setTiming("END")}
                 className={`px-3 py-2 rounded-xl text-xs font-bold border transition-colors ${
                   timing === "END"
-                    ? "bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 border-slate-900 dark:border-slate-100"
+                    ? "bg-emerald-600 dark:bg-emerald-500 text-white border-emerald-600 dark:border-emerald-500"
                     : "bg-slate-50 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700"
                 }`}
               >
@@ -783,7 +788,7 @@ export function FinanceCalculatorView(_props: FinanceCalculatorViewProps) {
                 onClick={() => setTiming("BGN")}
                 className={`px-3 py-2 rounded-xl text-xs font-bold border transition-colors ${
                   timing === "BGN"
-                    ? "bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 border-slate-900 dark:border-slate-100"
+                    ? "bg-emerald-600 dark:bg-emerald-500 text-white border-emerald-600 dark:border-emerald-500"
                     : "bg-slate-50 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700"
                 }`}
               >
@@ -814,7 +819,7 @@ export function FinanceCalculatorView(_props: FinanceCalculatorViewProps) {
           </div>
         </div>
 
-        {/* RIGHT COLUMN: Live Results & Zero-Recharts SVG Visuals */}
+        {/* RIGHT COLUMN: Live Results & Native SVG Visuals */}
         <div className="xl:col-span-7 min-w-0 bg-slate-50/90 dark:bg-slate-950/60 rounded-2xl p-5 border border-slate-200/80 dark:border-slate-800 space-y-5">
           {!result.ok ? (
             (() => {
@@ -831,7 +836,7 @@ export function FinanceCalculatorView(_props: FinanceCalculatorViewProps) {
                     <button
                       type="button"
                       onClick={handleAutoFixSigns}
-                      className="px-4 py-2 rounded-xl bg-[#518231] hover:bg-[#426b27] text-white text-xs sm:text-sm font-bold transition-colors"
+                      className="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 dark:bg-emerald-500 dark:hover:bg-emerald-600 text-white text-xs sm:text-sm font-bold transition-colors"
                     >
                       {t("flipSignBtn")}
                     </button>
@@ -849,14 +854,14 @@ export function FinanceCalculatorView(_props: FinanceCalculatorViewProps) {
                   <button
                     type="button"
                     onClick={() => handleCopySummary(result)}
-                    className="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-[#518231]"
+                    className="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-emerald-600"
                   >
                     {copiedSummary ? t("copied") : t("copySummary")}
                   </button>
                   <button
                     type="button"
                     onClick={() => handleDownloadCsv(result)}
-                    className="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-[#518231] hover:bg-[#436b27] text-white"
+                    className="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-emerald-600 hover:bg-emerald-700 dark:bg-emerald-500 dark:hover:bg-emerald-600 text-white"
                   >
                     {t("exportCsv")}
                   </button>
@@ -864,9 +869,9 @@ export function FinanceCalculatorView(_props: FinanceCalculatorViewProps) {
               </div>
 
               {/* Hero Card */}
-              <div className="bg-white dark:bg-slate-900 p-5 rounded-2xl border border-[#518231]/40 shadow-xs space-y-2">
+              <div className="bg-white dark:bg-slate-900 p-5 rounded-2xl border border-emerald-500/40 shadow-xs space-y-2">
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <span className="text-xs font-extrabold text-[#518231] dark:text-[#78ba4b] uppercase tracking-wider">
+                  <span className="text-xs font-extrabold text-emerald-700 dark:text-emerald-400 uppercase tracking-wider">
                     {heroLabel}
                   </span>
                   {(solveFor === "FV" || solveFor === "PV" || solveFor === "PMT") &&
@@ -977,8 +982,8 @@ export function FinanceCalculatorView(_props: FinanceCalculatorViewProps) {
                 {visualTab === "growth" && growthChartSvg ? (
                   <div className="space-y-2">
                     <div className="flex flex-wrap items-center gap-3 text-[11px] font-semibold">
-                      <span className="inline-flex items-center gap-1.5 text-[#518231] dark:text-[#78ba4b]">
-                        <span className="w-2.5 h-2.5 rounded-full bg-[#518231]" />
+                      <span className="inline-flex items-center gap-1.5 text-emerald-700 dark:text-emerald-400">
+                        <span className="w-2.5 h-2.5 rounded-full bg-emerald-600 dark:bg-emerald-400" />
                         {t("colEnd")}
                       </span>
                       {result.scenarioKind === "accumulation" && (
@@ -1003,8 +1008,8 @@ export function FinanceCalculatorView(_props: FinanceCalculatorViewProps) {
                       >
                         <defs>
                           <linearGradient id="tvmAreaGrad" x1="0" y1="0" x2="0" y2="1">
-                            <stop offset="0%" stopColor="#518231" stopOpacity="0.28" />
-                            <stop offset="100%" stopColor="#518231" stopOpacity="0.02" />
+                            <stop offset="0%" stopColor="currentColor" className="text-emerald-600 dark:text-emerald-400" stopOpacity="0.28" />
+                            <stop offset="100%" stopColor="currentColor" className="text-emerald-600 dark:text-emerald-400" stopOpacity="0.02" />
                           </linearGradient>
                         </defs>
                         {growthChartSvg.yTicks.map((tick, i) => (
@@ -1032,7 +1037,8 @@ export function FinanceCalculatorView(_props: FinanceCalculatorViewProps) {
                         {result.scenarioKind === "accumulation" && (
                           <polyline
                             fill="none"
-                            stroke="#4f46e5"
+                            stroke="currentColor"
+                            className="text-indigo-600 dark:text-indigo-400"
                             strokeWidth="2"
                             points={growthChartSvg.prinPts}
                           />
@@ -1040,7 +1046,8 @@ export function FinanceCalculatorView(_props: FinanceCalculatorViewProps) {
                         {result.inflationRate > 0 && (
                           <polyline
                             fill="none"
-                            stroke="#d97706"
+                            stroke="currentColor"
+                            className="text-amber-600 dark:text-amber-400"
                             strokeWidth="2.2"
                             strokeDasharray="5 3"
                             points={growthChartSvg.realPts}
@@ -1048,7 +1055,8 @@ export function FinanceCalculatorView(_props: FinanceCalculatorViewProps) {
                         )}
                         <polyline
                           fill="none"
-                          stroke="#518231"
+                          stroke="currentColor"
+                          className="text-emerald-600 dark:text-emerald-400"
                           strokeWidth="2.6"
                           points={growthChartSvg.balPts}
                         />
@@ -1082,7 +1090,8 @@ export function FinanceCalculatorView(_props: FinanceCalculatorViewProps) {
                             cy="60"
                             r="46"
                             fill="transparent"
-                            stroke={seg.color}
+                            stroke="currentColor"
+                            className={seg.strokeClass}
                             strokeWidth="16"
                             strokeDasharray={seg.dashArray}
                             strokeDashoffset={seg.dashOffset}
@@ -1098,8 +1107,7 @@ export function FinanceCalculatorView(_props: FinanceCalculatorViewProps) {
                         >
                           <span className="inline-flex items-center gap-2 font-semibold text-slate-700 dark:text-slate-200 truncate">
                             <span
-                              className="w-3 h-3 rounded-full shrink-0"
-                              style={{ backgroundColor: seg.color }}
+                              className={`w-3 h-3 rounded-full shrink-0 ${seg.dotClass}`}
                             />
                             {seg.name}
                           </span>
@@ -1183,7 +1191,7 @@ export function FinanceCalculatorView(_props: FinanceCalculatorViewProps) {
                     ? result.annualSchedule.map((row) => (
                         <tr
                           key={row.year}
-                          className="hover:bg-slate-50/80 dark:hover:bg-slate-900/60"
+                          className="hover:bg-slate-50/80 dark:hover:bg-slate-800/60"
                         >
                           <td className="py-2 px-3.5 text-left font-bold text-slate-900 dark:text-white">
                             {row.year}
@@ -1208,7 +1216,7 @@ export function FinanceCalculatorView(_props: FinanceCalculatorViewProps) {
                     : result.periodicSchedule.map((row) => (
                         <tr
                           key={row.period}
-                          className="hover:bg-slate-50/80 dark:hover:bg-slate-900/60"
+                          className="hover:bg-slate-50/80 dark:hover:bg-slate-800/60"
                         >
                           <td className="py-2 px-3.5 text-left font-bold text-slate-900 dark:text-white">
                             #{row.period}
