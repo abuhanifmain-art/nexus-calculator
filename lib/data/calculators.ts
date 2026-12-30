@@ -2828,68 +2828,60 @@ Body Mass Index (BMI) is the standardized clinical screening ratio of body weigh
     category: "Financial",
     description: "Calculate SBA and commercial business loan payments, True APR after origination fees, annuity vs. linear amortization, DSCR bankability, corporate tax shield, and MCA factor-rate APR.",
     meta: {
-      title: "Business Loan Calculator 2026 — SBA, APR & DSCR",
-      description: "2026 Business Loan Calculator: model SBA & commercial payments, True APR after fees, annuity vs. linear schedules, DSCR (1.25x), tax shield, MCA factor-rate APR & CSV.",
+      title: "Business Loan Calculator 2026: SBA, APR & DSCR",
+      description: "Free 2026 business loan calculator: SBA & commercial payments, True APR after fees, annuity vs. linear schedules, 1.25x DSCR, tax shield, MCA APR & CSV.",
       keywords: "business loan calculator 2026, sba 7a loan calculator, commercial loan calculator, business loan dscr calculator, factor rate to apr converter, small business financing",
-      lastUpdated: "2026-12-24"
+      lastUpdated: "2026-12-25"
     },
     translations: {
       es: {
         title: "Calculadora de Préstamos Comerciales",
         description: "Calcula cuotas de préstamos para empresas y pymes, TAE real con comisiones, amortización francesa o lineal, DSCR (1,25x), ahorro fiscal del IS y factor MCA.",
         meta: {
-          title: "Préstamos Comerciales 2026 — Cuota, TAE y DSCR",
-          description: "Calculadora de Préstamos Comerciales 2026: cuota mensual, TAE real tras comisiones de apertura, sistema francés vs. lineal, DSCR bancario, escudo fiscal IS y CSV.",
-          keywords: "calculadora prestamos comerciales 2026, prestamo empresas pymes, cuota tin tae prestamo negocio, dscr bancario, tabla amortizacion prestamo empresarial"
+          title: "Préstamos Comerciales 2026: Cuota, TAE y DSCR",
+          description: "Calculadora de préstamos comerciales 2026: cuota mensual, TAE real con comisiones, sistema francés vs. lineal, DSCR bancario 1,25x, escudo fiscal y CSV.",
+          keywords: "calculadora prestamos comerciales 2026, prestamo empresas pymes, cuota tin tae prestamo negocio, dscr bancario, tabla amortizacion prestamo empresarial",
+          lastUpdated: "2026-12-25"
         }
       },
       fr: {
         title: "Calculateur de Prêt Professionnel",
         description: "Calculez mensualités de crédit professionnel, TAEG réel frais de dossier inclus, amortissement constant ou progressif, RCSD bancaire, bouclier fiscal IS et taux factor.",
         meta: {
-          title: "Prêt Professionnel 2026 — Mensualité, TAEG & RCSD",
-          description: "Calculateur de Prêt Professionnel 2026 : mensualité fixe ou capital constant, TAEG réel frais inclus, différé, RCSD (1,25x), économie d'IS, comparateur MCA et CSV.",
-          keywords: "calculateur pret professionnel 2026, simulation credit entreprise, taeg pret pro, tableau amortissement emprunt professionnel, rcsd dscr banque"
+          title: "Prêt Professionnel 2026 : TAEG, RCSD & MCA",
+          description: "Calculateur de prêt professionnel 2026 : mensualité fixe ou linéaire, TAEG réel frais inclus, différé, RCSD (1,25x), bouclier fiscal IS, MCA et export CSV.",
+          keywords: "calculateur pret professionnel 2026, simulation credit entreprise, taeg pret pro, tableau amortissement emprunt professionnel, rcsd dscr banque",
+          lastUpdated: "2026-12-25"
         }
       },
       de: {
         title: "Firmenkredit-Rechner (Gewerbe & KfW)",
         description: "Berechnen Sie Raten, Effektivzins inkl. Gebühren, Annuitäten- vs. Tilgungsdarlehen, tilgungsfreie Anlaufzeit, DSCR-Bankfähigkeit, Steuervorteil und Factor-Rate-APR.",
         meta: {
-          title: "Firmenkredit-Rechner 2026 – Rate, Zins & Tilgung",
-          description: "Firmenkredit-Rechner 2026: Monatsrate, Effektivzins inkl. Disagio, Annuität vs. KfW-Tilgungsdarlehen, DSCR (1,25x), Steuerersparnis, Factor-Rate-APR & CSV.",
-          keywords: "firmenkredit rechner 2026, gewerbedarlehen rechner, kfw tilgungsdarlehen berechnen, unternehmenskredit zinsen, dscr berechnen, effektivzins firmenkredit"
+          title: "Firmenkredit-Rechner 2026: Rate, Zins & DSCR",
+          description: "Kostenloser Firmenkredit-Rechner 2026: Monatsrate, Effektivzins inkl. Gebühren, Annuität vs. KfW-Tilgung, DSCR (1,25x), Steuervorteil, MCA-APR & CSV.",
+          keywords: "firmenkredit rechner 2026, gewerbedarlehen rechner, kfw tilgungsdarlehen berechnen, unternehmenskredit zinsen, dscr berechnen, effektivzins firmenkredit",
+          lastUpdated: "2026-12-25"
         }
       }
     },
     defaultValues: {
       loanAmount: 250000,
-      nominalAprPct: 8.5,
+      nominalAprPct: 9.75,
       termValue: 10,
-      originationFeePct: 2.5,
+      originationFeePct: 3.0,
       corporateTaxRatePct: 21
     },
     fields: [
       { id: "loanAmount", label: "Business Loan Amount", type: "currency", defaultValue: 250000, min: 1000 },
-      { id: "nominalAprPct", label: "Nominal Interest Rate (%)", type: "percent", defaultValue: 8.5, min: 0, max: 100, step: 0.1 },
+      { id: "nominalAprPct", label: "Nominal Interest Rate (%)", type: "percent", defaultValue: 9.75, min: 0, max: 100, step: 0.1 },
       { id: "termValue", label: "Loan Term (Years)", type: "number", defaultValue: 10, min: 1, max: 30 },
-      { id: "originationFeePct", label: "Origination / SBA Guarantee Fee (%)", type: "percent", defaultValue: 2.5, min: 0, max: 25, step: 0.25 },
+      { id: "originationFeePct", label: "Origination / SBA Guarantee Fee (%)", type: "percent", defaultValue: 3.0, min: 0, max: 25, step: 0.25 },
+      { id: "interestOnlyMonths", label: "Interest-Only Grace Period (Months)", type: "number", defaultValue: 0, min: 0, max: 60 },
+      { id: "extraMonthlyPayment", label: "Extra Monthly Principal", type: "currency", defaultValue: 0, min: 0 },
       { id: "corporateTaxRatePct", label: "Corporate Tax Rate (%)", type: "percent", defaultValue: 21, min: 0, max: 60, step: 1 }
     ],
-    logicModule: "financial",
-    seoContent: `
-## How to Use the Business Loan Calculator
-
-Whether you're expanding operations, purchasing new equipment, or refinancing commercial debt, understanding your true cost of capital is essential. This business loan calculator helps founders and CFOs estimate monthly payments, True APR after origination fees, DSCR bankability, corporate tax-shield savings, and hidden MCA factor-rate APRs.
-
-### Essential Inputs
-
-1. **Loan Amount (Principal):** The contract borrowing amount before deducting or rolling in origination or SBA guarantee fees.
-2. **Interest Rate & Fees:** Nominal annual interest rate plus upfront origination percentage or flat closing fees to compute True APR and Effective Annual Rate (EAR/TAE/TAEG).
-3. **Loan Term & Structure:** Choose 1–30 years (or 1–360 months), fixed Annuity vs. Linear Principal amortization, optional interest-only grace period, and extra monthly prepayment.
-
-Use Mode 2 to verify your business meets the 1.25x lender DSCR threshold and Mode 3 to expose the true annualized APR of short-term factor-rate offers before signing.
-    `
+    logicModule: "financial"
   },
   {
     slug: "personal-loan-calculator",
@@ -3430,60 +3422,60 @@ Use Mode 2 to verify your business meets the 1.25x lender DSCR threshold and Mod
     category: "Financial",
     description: "Calculate fixed-term annuity income, portfolio longevity and perpetuity floor, inflation-adjusted purchasing power, tax exclusion ratio, residual legacy, and required lump sum.",
     meta: {
-      title: "Annuity Payout Calculator 2026 — Income & Years",
-      description: "2026 Annuity Payout Calculator: model fixed-term monthly income, longevity & perpetuity floor, inflation decay, IRS exclusion ratio, legacy target, reverse lump sum & CSV.",
+      title: "Annuity Payout Calculator 2026: Income & Years",
+      description: "Free 2026 annuity payout calculator: fixed-term income, longevity & perpetuity floor, inflation decay, IRS exclusion ratio, legacy target, reverse PV & CSV.",
       keywords: "annuity payout calculator 2026, retirement income payout calculator, fixed period annuity, annuity exclusion ratio, perpetuity calculator, lump sum drawdown",
-      lastUpdated: "2026-12-24"
+      lastUpdated: "2026-12-25"
     },
     translations: {
       es: {
         title: "Calculadora de Pagos de Anualidades",
         description: "Calcula tu renta de jubilación a plazo fijo, duración del capital y umbral perpetuo, poder adquisitivo tras inflación, impuestos, legado residual y capital necesario.",
         meta: {
-          title: "Pagos de Anualidades 2026 — Renta y Duración",
-          description: "Calculadora de Pagos de Anualidades 2026: renta mensual a plazo fijo, duración del fondo y renta perpetua, inflación, fiscalidad, legado residual y CSV.",
-          keywords: "calculadora pagos anualidades 2026, renta jubilacion mensual, duracion capital jubilacion, renta perpetua, desacumulacion patrimonio"
+          title: "Pagos de Anualidades 2026: Renta y Duración",
+          description: "Calculadora de pagos de anualidades 2026: renta mensual a plazo fijo, duración del fondo y renta perpetua, inflación, fiscalidad, legado residual y CSV.",
+          keywords: "calculadora pagos anualidades 2026, renta jubilacion mensual, duracion capital jubilacion, renta perpetua, desacumulacion patrimonio",
+          lastUpdated: "2026-12-25"
         }
       },
       fr: {
         title: "Calculateur de Versement de Rente",
         description: "Simulez votre versement de rente à durée fixe, la longévité du capital et le seuil perpétuel, l'inflation, la fiscalité, le capital résiduel et le capital requis.",
         meta: {
-          title: "Versement de Rente 2026 — Revenu & Durée",
-          description: "Calculateur de Versement de Rente 2026 : rente mensuelle à durée fixe, longévité du capital, seuil perpétuel, pouvoir d'achat réel, fiscalité, capital requis et CSV.",
-          keywords: "calculateur versement rente 2026, rente certaine retraite, duree capital retraite, rente perpetuelle, decaissement per ferr"
+          title: "Versement de Rente 2026 : Revenu & Durée",
+          description: "Calculateur de versement de rente 2026 : rente à durée fixe, longévité du capital, seuil perpétuel, inflation, fiscalité, capital requis et export CSV.",
+          keywords: "calculateur versement rente 2026, rente certaine retraite, duree capital retraite, rente perpetuelle, decaissement per ferr",
+          lastUpdated: "2026-12-25"
         }
       },
       de: {
         title: "Rentenauszahlungsrechner (Entnahmeplan)",
         description: "Berechnen Sie monatliche Rentenauszahlungen, Kapitalreichweite und Kapitalerhaltsgrenze, Kaufkraft nach Inflation, Steueranteil, Restkapital und benötigtes Startkapital.",
         meta: {
-          title: "Rentenauszahlung 2026 – Entnahmeplan & Laufzeit",
-          description: "Rentenauszahlungsrechner 2026: monatlicher Entnahmeplan, ewige Rente (Kapitalerhalt), Restkapital, Kaufkraft nach Inflation, Steueranteil, Kapitalbedarf & CSV.",
-          keywords: "rentenauszahlungsrechner 2026, entnahmeplan rechner, kapitalverzehr berechnen, ewige rente kapitalerhalt, auszahlplan altersvorsorge"
+          title: "Rentenauszahlung 2026: Entnahmeplan & Laufzeit",
+          description: "Kostenloser Rentenauszahlungsrechner 2026: monatlicher Entnahmeplan, ewige Rente, Restkapital, Kaufkraft nach Inflation, Steueranteil, Kapitalbedarf & CSV.",
+          keywords: "rentenauszahlungsrechner 2026, entnahmeplan rechner, kapitalverzehr berechnen, ewige rente kapitalerhalt, auszahlplan altersvorsorge",
+          lastUpdated: "2026-12-25"
         }
       }
     },
     defaultValues: {
-      principal: 300000,
-      annualReturnPct: 5.0,
+      principal: 500000,
+      annualReturnPct: 5.5,
       payoutYears: 20,
       inflationPct: 2.5,
       taxRatePct: 22
     },
     fields: [
-      { id: "principal", label: "Starting Principal", type: "currency", defaultValue: 300000, min: 1000 },
-      { id: "annualReturnPct", label: "Annual Return (%)", type: "percent", defaultValue: 5.0, min: 0, max: 40, step: 0.1 },
+      { id: "principal", label: "Starting Principal", type: "currency", defaultValue: 500000, min: 1000 },
+      { id: "annualReturnPct", label: "Annual Return (%)", type: "percent", defaultValue: 5.5, min: 0, max: 40, step: 0.1 },
       { id: "payoutYears", label: "Payout Duration (Years)", type: "number", defaultValue: 20, min: 1, max: 60 },
+      { id: "targetLegacyBalance", label: "Target Residual Legacy Balance", type: "currency", defaultValue: 0, min: 0 },
       { id: "inflationPct", label: "Expected Inflation (%)", type: "percent", defaultValue: 2.5, min: 0, max: 20, step: 0.25 },
-      { id: "taxRatePct", label: "Effective Tax Rate (%)", type: "percent", defaultValue: 22, min: 0, max: 60, step: 1 }
+      { id: "taxRatePct", label: "Effective Tax Rate (%)", type: "percent", defaultValue: 22, min: 0, max: 60, step: 1 },
+      { id: "taxRegime", label: "Tax Regime (Non-Qualified vs. Qualified)", type: "select", defaultValue: "non_qualified" }
     ],
-    logicModule: "financial",
-    seoContent: `
-## What is an Annuity Payout?
-
-An annuity payout converts a retirement lump sum into structured periodic income while your remaining balance keeps compounding. Use Mode 1 to solve your exact gross and after-tax payout over a fixed term (with optional residual legacy and inflation-adjusted real purchasing power), Mode 2 to measure exact fund longevity or confirm a perpetual capital-preserving withdrawal floor, and Mode 3 to reverse-solve the starting nest egg required for a target monthly retirement income.
-    `
+    logicModule: "financial"
   },
   {
     slug: "simple-interest-calculator",
@@ -4121,17 +4113,51 @@ Because bond prices and yields move in opposite directions, understanding the re
     category: "Financial",
     description: "Calculate monthly boat loan payments, extra-payment payoff savings, 5–20 year term comparisons, amortization schedules, and true marine ownership costs.",
     meta: {
-      title: "Boat Loan Calculator (2026) — Payment & True Cost",
-      description: "Free 2026 boat loan calculator with amortization schedule, extra-payment savings, 5–20 year term comparison, trade-in tax credit, and true ownership costs.",
-      keywords: "boat loan calculator, marine financing calculator, yacht loan calculator, boat amortization schedule, boat payment calculator",
-      lastUpdated: "2026-12-18"
+      title: "Boat Loan Calculator 2026: Payment & True Cost",
+      description: "Free 2026 boat loan calculator: 5–20 yr payments, trade-in tax credit, extra payoff savings, Year-3 underwater equity check, ownership TCO & CSV schedule.",
+      keywords: "boat loan calculator 2026, marine financing calculator, yacht loan calculator, boat amortization schedule, boat ownership cost tco",
+      lastUpdated: "2026-12-25"
+    },
+    translations: {
+      es: {
+        title: "Calculadora de Préstamo de Barco",
+        description: "Calcula cuotas mensuales de préstamo náutico a 5–20 años, ahorro por amortización anticipada, riesgo de patrimonio negativo al año 3 y costes reales de propiedad.",
+        meta: {
+          title: "Calculadora Préstamo Barco 2026: Cuota y Coste",
+          description: "Calcula tu préstamo náutico 2026: cuotas a 5–20 años, ahorro con pagos extra, riesgo de saldo negativo al año 3, costes reales de amarre y seguro con CSV.",
+          keywords: "calculadora prestamo barco 2026, financiacion nautica yate, cuota barco 15 anos, gastos amarre seguro barco",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      fr: {
+        title: "Calculateur de Prêt Bateau",
+        description: "Simulez votre financement bateau ou yacht sur 5 à 20 ans : mensualité, remboursement anticipé, risque d'équité négative à 3 ans, place de port et tableau CSV.",
+        meta: {
+          title: "Prêt Bateau 2026 : Mensualité, TCO & Amort.",
+          description: "Simulez votre prêt bateau ou yacht 2026 sur 5 à 20 ans : mensualité, tableau d'amortissement, remboursement anticipé, équité à 3 ans, port et export CSV.",
+          keywords: "pret bateau 2026, financement bateau yacht, simulateur credit nautique, cout annuel port entretien bateau",
+          lastUpdated: "2026-12-25"
+        }
+      },
+      de: {
+        title: "Bootskredit-Rechner",
+        description: "Berechnen Sie Monatsraten für Boots- und Yachtfinanzierungen über 5–20 Jahre inklusive Sondertilgung, 3-Jahres-Restwert-Check, Liegeplatz- und Wartungskosten.",
+        meta: {
+          title: "Bootskredit-Rechner 2026: Rate, Zins & TCO",
+          description: "Kostenloser Bootskredit-Rechner 2026 für 5–20 Jahre: Monatsrate, Sondertilgung, Restwert-Check nach 3 Jahren, Liegeplatz- & Wartungskosten mit CSV-Export.",
+          keywords: "bootskredit rechner 2026, yacht finanzierung berechnen, bootsdarlehen 15 jahre, liegeplatz wartung kosten",
+          lastUpdated: "2026-12-25"
+        }
+      }
     },
     fields: [
       { id: "boatPrice", label: "Boat Purchase Price", type: "currency", defaultValue: 50000, min: 0, max: 10000000 },
       { id: "downPayment", label: "Cash Down Payment", type: "currency", defaultValue: 10000, min: 0, max: 5000000 },
+      { id: "tradeInValue", label: "Trade-In Vessel Value", type: "currency", defaultValue: 0, min: 0, max: 5000000 },
       { id: "interestRatePct", label: "Interest Rate (APR %)", type: "percent", defaultValue: 6.99, min: 0, max: 40 },
       { id: "termMonths", label: "Loan Term (Months)", type: "number", defaultValue: 180, min: 6, max: 360 },
-      { id: "salesTaxPct", label: "Sales Tax / VAT (%)", type: "percent", defaultValue: 7, min: 0, max: 35 }
+      { id: "salesTaxPct", label: "Sales Tax / VAT (%)", type: "percent", defaultValue: 7, min: 0, max: 35 },
+      { id: "extraMonthlyPayment", label: "Extra Monthly Principal", type: "currency", defaultValue: 0, min: 0, max: 100000 }
     ],
     logicModule: "financial"
   },

@@ -1,94 +1,105 @@
 ---
-title: "Calculadora de Préstamos para Casas Rodantes y Autocaravanas"
-metaTitle: "Calculadora de Préstamo Autocaravana y RV (2026)"
-description: "Simula la cuota mensual, la deuda pendiente al 5.º año, el patrimonio negativo y el coste real de financiar autocaravanas, campers y casas rodantes de 5 a 20 años."
-metaDescription: "Calcula la cuota mensual y los intereses de tu autocaravana, camper o casa rodante (5 a 20 años). Incluye deuda al 5.º año, patrimonio negativo y gastos VDL."
-metaKeywords: "calculadora préstamo casa rodante, financiar autocaravana, simulador crédito camper, préstamo autocaravana 15 años, calcular cuota casa rodante, financiación caravaning, patrimonio negativo autocaravana"
+metaTitle: "Préstamo Autocaravana y RV 2026: Cuota y Valor"
+metaDescription: "Calcula cuotas de autocaravana, camper o casa rodante 2026 (5–20 años): saldo al año 5, riesgo de patrimonio negativo, pagos extra, costes reales y CSV."
 faqs:
-  - question: "¿Por qué los préstamos para autocaravanas y casas rodantes permiten plazos de hasta 15 o 20 años?"
-    answer: "Debido a que el importe de una autocaravana o motorhome supera con frecuencia los 65.000 € o USD 80,000, las financieras especializadas en caravaning equiparan estos créditos a préstamos semihipotecarios. Además, el habitáculo vivienda mantiene su valor residual durante más años que un automóvil convencional."
-  - question: "¿Qué es el riesgo de patrimonio negativo al financiar una casa rodante a largo plazo?"
-    answer: "Ocurre cuando el saldo pendiente del préstamo supera el valor de mercado del vehículo. Si financias a 15 años con solo un 10 % de entrada, la amortización de capital durante los primeros 5 años es tan lenta que la depreciación inicial del vehículo te dejará debiendo al banco más de lo que obtendrías al venderlo."
-  - question: "¿Son deducibles los intereses del préstamo de una casa rodante o autocaravana?"
-    answer: "En Estados Unidos, el IRS permite deducir los intereses como hipoteca de segunda vivienda si el vehículo cuenta con instalaciones fijas para dormir, cocinar y baño. En España y la mayoría de países de Latinoamérica, se considera un bien mueble financiado mediante crédito al consumo y no goza de deducción por vivienda habitual."
-  - question: "¿Cómo influye la antigüedad de una autocaravana usada en el plazo máximo de financiación?"
-    answer: "Las entidades suelen exigir que la suma de la antigüedad del vehículo más la duración del préstamo no supere los 15 o 18 años en total. Por ejemplo, para una autocaravana de ocasión con 7 años de antigüedad, el plazo máximo autorizado suele limitarse a 8 o 10 años (96 a 120 meses)."
-  - question: "¿Qué gastos mensuales debo sumar además de la cuota bancaria de la autocaravana?"
-    answer: "Incluye en tu presupuesto mensual el parking o pupilaje (60 €–150 €/mes), el seguro a todo riesgo para caravaning (65 €–120 €/mes) y una reserva para mantenimiento, neumáticos cada 5 años y revisiones de estanqueidad. Nuestra calculadora suma automáticamente el Presupuesto Mensual Real."
-  - question: "¿Cuánto capital queda pendiente al 5.º año si financio a 10 o 15 años?"
-    answer: "En la Matriz de Plazos 5–20 Años y la pestaña Reventa puedes ver al instante tu deuda viva tras 60 cuotas y compararla con el valor estimado de segunda mano según si compras una camper Clase B, perfilada Clase C o integral Clase A."
-  - question: "¿Qué entrada inicial recomiendan los bancos para evitar intereses excesivos?"
-    answer: "Una entrada mínima del 20 % (o entrega a cuenta equivalente de tu camper anterior) reduce el ratio LTV al 80 %, suele desbloquear un TIN más bajo y te protege frente a la caída de valor del primer año."
-  - question: "¿Conviene firmar a 14 años para tener una cuota baja y hacer amortizaciones anticipadas?"
-    answer: "Sí, siempre que la comisión por amortización anticipada esté limitada (máximo 1 % en la Unión Europea o sin penalización en créditos abiertos). Contratar un plazo largo protege tu liquidez mensual, y aportar pagos extraordinarios destinados a reducir plazo recortará drásticamente la factura total de intereses."
+  - question: "¿Cuál es la cuota mensual de una autocaravana de EUR 75,000 a 10 años al 6.90%?"
+    answer: "Con EUR 15,000 de entrada (20%), el importe financiado es de EUR 60,000 (80% LTV). Al 6.90% durante 10 años (120 meses), la cuota mensual del préstamo es EUR 693.56 con EUR 23,227.50 en intereses totales y un capital pendiente al año 5 de EUR 35,109.88. Sumando EUR 265/mes de parking, seguro y mantenimiento, el coste real mensual llega a EUR 958.56."
+  - question: "¿Por qué un préstamo a 20 años para una autocaravana Clase A atrapa al propietario en saldo negativo?"
+    answer: "En nuestra referencia estadounidense Clase A de USD 210,000 (USD 168,000 financiados al 8.25% a 240 meses), el primer mes destina USD 1,155.00 (80.69%) solo a intereses y apenas USD 276.47 a capital. Los intereses totales suman USD 175,552.87 —más que el propio capital prestado— y al año 5 todavía se deben USD 147,552.91, permaneciendo en equidad negativa hasta el mes 205 (17.1 años)."
+  - question: "¿Cómo varían las cuotas entre caravanas, furgonetas camper, perfiladas y autocaravanas integrales?"
+    answer: "Con un 20% de entrada: una caravana de USD 38,000 (USD 30,400 al 7.49% / 10 años) cuesta USD 360.69/mes; una Clase C de USD 75,000 (USD 60,000 al 7.99% / 10 años) USD 727.65/mes; una camper Clase B de USD 115,000 (USD 92,000 al 7.75% / 12 años) USD 983.29/mes; y una Clase A diésel de USD 210,000 (USD 168,000 al 8.25% / 20 años) USD 1,431.47/mes."
+  - question: "¿Qué es la comprobación del saldo pendiente al 5.º año y por qué importa al vender?"
+    answer: "La mayoría de viajeros venden o renuevan su autocaravana entre el cuarto y el sexto año. Contrastar tu capital pendiente exacto en el mes 60 (EUR 35,109.88 en España a 10 años frente a USD 147,552.91 en 20 años) contra el valor estimado de reventa revela si recuperarás capital o tendrás que aportar dinero para cancelar el préstamo."
+  - question: "¿Qué gastos mensuales fijos (TCO) debo sumar aparte de la cuota del préstamo?"
+    answer: "Añade siempre parking vigilado o nave, seguro a todo riesgo para autocaravanas, mantenimiento de estanqueidad, neumáticos y revisiones. En nuestras referencias representan EUR 265/mes en España (EUR 958.56 total), EUR 250/mes en Francia (EUR 854.01), EUR 305/mes en Alemania (EUR 967.81) y USD 400–USD 740/mes en Estados Unidos."
+  - question: "¿Cómo se comparan los préstamos de autocaravana en España, Francia y Alemania en 2026?"
+    answer: "A 10 años (120 meses): en España (EUR 60,000 al 6.90%) la cuota es EUR 693.56/mes (EUR 23,227.50 de intereses); en Francia (EUR 55,000 al 5.76% con entrega de vehículo) EUR 604.01/mes (EUR 17,480.61 de intereses); y en Alemania (EUR 60,000 al 5.89%) EUR 662.81/mes (EUR 19,537.62 de intereses)."
+  - question: "¿Cuánta entrada inicial necesito en una autocaravana para evitar patrimonio negativo?"
+    answer: "Aportar al menos un 20% de entrada —y abonar impuestos y gastos de matriculación al contado— mantiene la relación préstamo-valor en el 80% o menos y evita caer en patrimonio negativo durante los 10 años de financiación."
+  - question: "¿Puedo simular amortizaciones anticipadas mensuales y exportar la tabla a CSV?"
+    answer: "Sí. Nuestra calculadora muestra al instante cuántos meses e intereses ahorras al añadir una aportación extra mensual, grafica la evolución del valor frente a la deuda y exporta todo el cuadro anual a CSV."
 ---
 
-La financiación de una casa rodante, autocaravana o furgoneta *camper* ocupa un terreno híbrido entre el crédito automotriz tradicional y un préstamo hipotecario de pequeño importe. Con precios de salida que oscilan entre los 45.000 € de una *camper* gran volumen y más de 150.000 € (o `USD 180,000`) en modelos integrales o *motorhomes* Clase A, los bancos y financieras especializadas en *caravaning* ofrecen plazos extendidos de **120, 144, 180 e incluso 240 meses** (10 a 20 años).
+# Calculadora de Préstamo Autocaravana y RV 2026: Cuotas 5–20 Años, Deuda al Año 5 y Coste Real
 
-Sin embargo, alargar el horizonte temporal transforma por completo la curva de intereses. Esta calculadora te permite proyectar la cuota mensual exacta, comparar distintos plazos de amortización y cuantificar cuánto capital real amortizas cada año frente al coste financiero acumulado.
+Los vehículos recreativos ocupan un terreno intermedio entre el préstamo de automóvil y la hipoteca: las financieras especializadas ofrecen plazos de `10`, `15` e incluso `20` años para caravanas, furgonetas camper, autocaravanas perfiladas y modelos integrales de gran porte. Sin embargo, alargar un préstamo de `USD 168,000` a `20` años para lograr una cuota de `USD 1,431/mes` genera **`USD 175,552.87` en intereses** y puede mantener al propietario **en patrimonio negativo durante 17 años**. Nuestra **Calculadora de Préstamo Autocaravana y RV 2026** analiza cada variable crítica: **amortización de 5 a 20 años**, **saldo pendiente exacto al 5.º año frente al valor de mercado**, **detección de patrimonio negativo**, **ahorro por pagos extra**, **costes mensuales reales (TCO)** y **exportación CSV**.
 
-## Ecuación de amortización para créditos recreativos de largo plazo
+Compara las condiciones del préstamo VDL frente a otras financiaciones de ocio y movilidad con nuestra [Calculadora de Préstamo de Barco](/es/calculadoras/calculadora-prestamo-barco), [Calculadora de Préstamo de Auto](/es/calculadoras/calculadora-prestamo-auto), [Calculadora de Préstamos de Autos Nuevos](/es/calculadoras/calculadora-de-prestamos-de-autos-nuevos) y [Calculadora de Préstamos de Motos](/es/calculadoras/calculadora-de-prestamos-de-motos).
 
-Los préstamos para vehículos recreativos se liquidan mediante cuotas mensuales constantes bajo el sistema francés. La cuota periódica ($M$) y el desembolso total de intereses ($I_{\text{total}}$) a lo largo de la vida del contrato responden a las siguientes expresiones:
+## Fórmula de Cuota Mensual, Saldo Residual al Año 5 y Patrimonio Neto
 
-$$M = P \cdot \frac{i(1 + i)^n}{(1 + i)^n - 1} \qquad \text{y} \qquad I_{\text{total}} = (M \times n) - P$$
+Para una autocaravana de precio `P_rv` con entrada `D`, valor neto de vehículo entregado `T_neto`, impuesto o IVA `tau` y gastos `F`, financiada durante `n` meses al tipo mensual `r = TAE / 1200`, la cuota mensual `M`, el capital pendiente tras `60` cuotas (año 5) `B_60` y tu patrimonio neto de reventa `Eq_60` se calculan con precisión exacta:
 
-Donde las variables representan:
+$$M = L \cdot \frac{r(1+r)^n}{(1+r)^n - 1}, \qquad B_{60} = L \cdot \frac{(1+r)^n - (1+r)^{60}}{(1+r)^n - 1}, \qquad Eq_{60} = V_{\text{RV}}(5) - B_{60}$$
 
-* **$M$**: Mensualidad fija (capital más intereses).
-* **$P$**: Principal financiado (precio de compra incluidos impuestos como IVA e impuesto de matriculación, menos la entrada inicial y sumando posibles comisiones de apertura financiadas).
-* **$i$**: Tasa de interés mensual efectiva, obtenida dividiendo el **TIN (Tipo de Interés Nominal)** anual entre 12 ($i = \text{TIN} / 12$).
-* **$n$**: Número total de meses del préstamo (por ejemplo, 120 meses para 10 años o 180 meses para 15 años).
-* **$I_{\text{total}}$**: Suma acumulada de intereses brutos abonados a la entidad financiera al vencimiento.
+Cuando `V_RV(5) < B_60`, el vehículo presenta **patrimonio negativo**: venderlo al quinto año exigiría poner dinero adicional para cancelar la reserva de dominio. Verifica impuestos, entrada y depreciación con nuestra [Calculadora de Pago Inicial](/es/calculadoras/calculadora-pago-inicial), [Calculadora de Impuesto sobre Ventas](/es/calculadoras/calculadora-impuesto-ventas), [Calculadora de IVA](/es/calculadoras/calculadora-iva) y [Calculadora de Depreciación](/es/calculadoras/calculadora-depreciacion).
 
-En plazos iguales o superiores a 144 meses con tasas del 6,5 % al 8,5 % TIN, el efecto compuesto provoca que durante los primeros cuatro años más del **55 % de cada recibo mensual se destine exclusivamente a pagar intereses**, ralentizando la reducción de la deuda viva.
+## Referencias Verificadas del Motor 2026 en Mercados Europeos y Estadounidenses
 
-## Caso práctico: Autocaravana perfilada de 75.000 € a 10 años frente a 15 años
+Todas las cifras de la matriz han sido validadas directamente en nuestro motor 2026 en siete configuraciones reales:
 
-Imaginemos la compra de una autocaravana perfilada nueva (o un *motorhome* Clase C) con un precio final de **75.000 €** (`USD 75,000`). Aportas una entrada del 20 % (**15.000 €**), por lo que el capital a financiar ($P$) asciende a **60.000 €** con un **TIN fijo del 6,90 %** anual ($i = 0,069 / 12 = 0,00575$ mensual). Analicemos el impacto de elegir entre 10 y 15 años:
+| Referencia RV 2026 | Precio / Capital Financiado | Tasa y Plazo | Cuota Mensual | Interés Mes 1 (%) | Intereses Totales | Saldo al Año 5 | Extras Mensuales (Total TCO) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **España (Autocaravana)** | EUR 75,000 / EUR 60,000 | `6.90%` · `10 años` (`120m`) | **EUR 693.56/mes** | `49.74%` | EUR 23,227.50 | **EUR 35,109.88** | EUR 265 (**EUR 958.56/mes**) |
+| **Francia (*Camping-Car*)** | EUR 72,000 / EUR 55,000 | `5.76%` · `10 años` (`120m`) | **EUR 604.01/mes** | `43.71%` | EUR 17,480.61 | EUR 31,423.57 | EUR 250 (**EUR 854.01/mes**) |
+| **Alemania (*Wohnmobil*)** | EUR 78,000 / EUR 60,000 | `5.89%` · `10 años` (`120m`) | **EUR 662.81/mes** | `44.43%` | EUR 19,537.62 | EUR 34,375.27 | EUR 305 (**EUR 967.81/mes**) |
+| **EE. UU. Caravana** | USD 38,000 / USD 30,400 | `7.49%` · `10 años` (`120m`) | **USD 360.69/mes** | `52.61%` | USD 12,883.37 | USD 18,004.85 | USD 250 (**USD 610.69/mes**) |
+| **EE. UU. Clase C** | USD 75,000 / USD 60,000 | `7.99%` · `10 años` (`120m`) | **USD 727.65/mes** | `54.90%` | USD 27,317.83 | **USD 35,894.96** | USD 400 (**USD 1,127.65/mes**) |
+| **EE. UU. Camper Clase B** | USD 115,000 / USD 92,000 | `7.75%` · `12 años` (`144m`) | **USD 983.29/mes** | `60.43%` | USD 49,593.57 | USD 63,594.08 | USD 405 (**USD 1,388.29/mes**) |
+| **EE. UU. Integral Clase A** | USD 210,000 / USD 168,000 | `8.25%` · `20 años` (`240m`) | **USD 1,431.47/mes** | **`80.69%`** | **USD 175,552.87** | **USD 147,552.91** | USD 740 (**USD 2,171.47/mes**) |
 
-### Escenario A: Financiación a 10 años (120 meses)
-1. **Factor de capitalización**: $(1 + 0,00575)^{120} = (1,00575)^{120} = 1,989789$.
-2. **Cuota mensual ($M_{120}$)**:
-   $$M_{120} = 60.000 \cdot \frac{0,00575 \times 1,989789}{1,989789 - 1} = 60.000 \times 0,0115593 = 693,56\text{ €/mes}$$
-3. **Total pagado e intereses**: Abonarás $693,56 \times 120 = 83.227,20\text{ €}$ a la financiera, lo que supone **23.227,20 € en intereses totales**.
+Tres conclusiones fundamentales sobresalen de estos cálculos:
 
-### Escenario B: Financiación a 15 años (180 meses)
-1. **Factor de capitalización**: $(1 + 0,00575)^{180} = (1,00575)^{180} = 2,806844$.
-2. **Cuota mensual ($M_{180}$)**:
-   $$M_{180} = 60.000 \cdot \frac{0,00575 \times 2,806844}{2,806844 - 1} = 60.000 \times 0,0089323 = 535,94\text{ €/mes}$$
-3. **Total pagado e intereses**: Abonarás $535,94 \times 180 = 96.469,20\text{ €}$, generando **36.469,20 € en intereses totales**.
+- **El coste oculto de financiar a 20 años:** En la integral Clase A (`USD 168,000` al `8.25%` a `20` años), el `80.69%` de la primera cuota (`USD 1,155.00`) se destina a intereses, los intereses totales (`USD 175,552.87`) **superan al propio préstamo** y el comprador permanece en saldo negativo hasta el **mes 205 (17.1 años)**.
+- **Financiar a 10 años con 20% de entrada protege tu patrimonio:** En España (`EUR 35,109.88` al año 5), Francia (`EUR 31,423.57`), Alemania (`EUR 34,375.27`) y la Clase C estadounidense (`USD 35,894.96`), mantener una entrada del `20%–23.6%` y un plazo máximo de `10` años evita por completo el saldo negativo (`everUnderwater: false`).
+- **El TCO mensual real suma EUR 250–USD 740 adicionales:** Parking cubierto, seguro especializado, pruebas de estanqueidad y mantenimiento mecánico elevan la cuota de la autocaravana española de `EUR 693.56` a **`EUR 958.56/mes`** y la Clase C estadounidense de `USD 727.65` a **`USD 1,127.65/mes`**.
 
-**Conclusión financiera**: Extender el contrato de 10 a 15 años reduce la cuota mensual en **157,62 €**, pero encarece el coste financiero en **13.242,00 € adicionales** (+57 % más de intereses).
+## Comparativa de Alternativas Financieras y Presupuesto Doméstico
 
-## Matriz de plazos, depreciación y referencias por tipo de vehículo recreativo
+Audita el coste real de tu financiación frente a otros préstamos antes de firmar en feria o concesionario:
 
-El mercado de vehículos de ocio presenta curvas de depreciación muy distintas según la categoría constructiva. Esta tabla sirve de referencia para calibrar tu préstamo:
+- **Verificación de TAE y cuadros de amortización:** Contrasta financiación de concesionario con préstamos bancarios directos mediante nuestra [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos), [Calculadora de Préstamos Personales](/es/calculadoras/calculadora-prestamos-personales), [Calculadora de Pagos](/es/calculadoras/calculadora-de-pagos), [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion), [Calculadora TAE](/es/calculadoras/calculadora-tae), [Calculadora de Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes), [Calculadora de Interés Simple](/es/calculadoras/calculadora-de-interes-simple) y [Calculadora Financiera](/es/calculadoras/calculadora-financiera).
+- **Comparación con garantías hipotecarias:** Antes de usar liquidez inmobiliaria, mide riesgos y tipos en nuestra [Calculadora HELOC](/es/calculadoras/calculadora-heloc) y [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas).
+- **Integración con el presupuesto del hogar:** Comprueba que el gasto total mensual `TCO` encaje en tu capacidad de ahorro y ratio deuda-ingreso (`<= 40%`) con la [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto), [Calculadora de Ratio Deuda-Ingreso](/es/calculadoras/calculadora-ratio-deuda-ingreso), [Calculadora de Consolidación de Deuda](/es/calculadoras/calculadora-de-consolidacion-de-deuda) y [Calculadora de Pago de Deudas](/es/calculadoras/calculadora-pago-deudas).
 
-| Categoría de Vehículo Recreativo | Rango de Precio Habitual | Entrada Recomendada | Plazo Máximo Saludable | TIN Medio de Mercado | Valor Residual Estimado al 5.º Año |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Furgoneta Camper Gran Volumen (Clase B)** | 48.000 € – 72.000 € | 20 % | 84 – 120 meses | 5,90 % – 7,50 % | 68 % – 75 % del PVP |
-| **Autocaravana Perfilada / Capuchina (Clase C)** | 65.000 € – 95.000 € | 20 % – 25 % | 120 – 144 meses | 6,25 % – 7,90 % | 62 % – 70 % del PVP |
-| **Autocaravana Integral / Motorhome (Clase A)** | 105.000 € – 220.000 € | 25 % – 30 % | 144 – 180 meses | 6,50 % – 8,25 % | 55 % – 65 % del PVP |
-| **Caravana Remolcable (Travel Trailer)** | 22.000 € – 42.000 € | 15 % – 20 % | 60 – 96 meses | 6,90 % – 8,90 % | 58 % – 65 % del PVP |
+## Cinco Consejos Clave para Financiar una Autocaravana en 2026
 
-## El riesgo del patrimonio negativo y los costes ocultos del caravaning
+1. **Limita el plazo a 10–12 años siempre que puedas:** Superar los 12 años reduce mínimamente la cuota pero multiplica los intereses y frena la reducción del principal durante los cinco primeros años.
+2. **Aporta al menos 20% de entrada y paga impuestos al contado:** Mantener un LTV máximo del `80%` absorbe la depreciación inicial del primer año sin quedar atrapado por la deuda.
+3. **Solicita oferta en tu banco antes de aceptar la financiera del concesionario:** Las financieras vinculadas suelen añadir `1.0%–2.0%` de margen TAE o seguros vinculados costosos.
+4. **Exige inspección de humedades y estanqueidad en unidades usadas:** Las filtraciones en techo o juntas provocan reparaciones de varios miles de euros no cubiertas por garantía.
+5. **Programa pequeñas amortizaciones extra mensuales y exporta tu CSV:** Añadir `EUR 100–EUR 150/mes` recorta años de intereses y garantiza patrimonio positivo al quinto año.
 
-El mayor peligro al financiar una casa rodante a 14 o 15 años con poca entrada (por ejemplo, un 10 % o sin entrada) es entrar en **patrimonio negativo** (*negative equity*). Durante los primeros 36 meses, una autocaravana nueva experimenta una depreciación de mercado cercana al 20 % – 25 %, mientras que en un préstamo a 180 meses apenas habrás amortizado un 12 % del capital principal. Si un imprevisto familiar o laboral te obliga a vender el vehículo en el tercer año, el precio de venta en el mercado de segunda mano no alcanzará para cancelar la deuda pendiente con el banco.
+## Preguntas Frecuentes
 
-Además, al dimensionar la cuota mensual máxima que puedes asumir, recuerda sumar tres partidas fijas que no aparecen en el contrato de préstamo:
-* **Impuesto de matriculación (IEDMT)**: En España, las autocaravanas disfrutan de una reducción del 30 % sobre la base imponible del IEDMT, pero sigue suponiendo un desembolso considerable que a menudo no está incluido en el precio base publicitado.
-* **Parking o pupilaje especializado**: Guardar una autocaravana de 7,40 metros en nave cubierta o recinto vigilado cuesta entre 60 € y 150 € mensuales (720 € a 1.800 € al año).
-* **Seguro a todo riesgo y mantenimiento doble**: Debes mantener tanto la mecánica del chasis-motor (distribución, neumáticos *camping-car* que caducan a los 5 años) como la estanqueidad del habitáculo (controles anuales de humedades obligatorios para conservar la garantía del fabricante).
+### ¿Cuál es la cuota mensual de una autocaravana de EUR 75,000 a 10 años al 6.90%?
 
-## Estrategia de amortización anticipada para ahorrar miles de euros
+Con `EUR 15,000` de entrada (`20%`), financias **`EUR 60,000`**. Al `6.90%` en `120` meses, la cuota bancaria es **`EUR 693.56/mes`**, los intereses totales ascienden a **`EUR 23,227.50`** y el saldo al quinto año queda en **`EUR 35,109.88`**. Con `EUR 265/mes` de gastos fijos, el coste real es **`EUR 958.56/mes`**.
 
-Si buscas seguridad mensual, una estrategia óptima consiste en **contratar el préstamo a 144 o 168 meses** para fijar una cuota obligatoria cómoda, pero realizar **una amortización parcial anticipada al año** (por ejemplo, destinando pagas extras o ingresos por alquiler ocasional del vehículo). Al solicitar al banco que esa aportación extra se aplique a **reducir plazo** en lugar de reducir cuota, eliminarás directamente los meses finales del cuadro de amortización y ahorrarás miles de euros en intereses compuestos sin sacrificar flexibilidad.
+### ¿Por qué un préstamo a 20 años para una autocaravana Clase A atrapa al propietario en saldo negativo?
 
-## Calculadoras de Vehículos y Financiación Relacionadas
+En nuestro perfil Clase A (`USD 168,000` al `8.25%` en `240` meses), el `80.69%` del primer recibo (`USD 1,155.00`) paga intereses, los intereses totales llegan a **`USD 175,552.87`** y al quinto año siguen pendientes **`USD 147,552.91`**, manteniendo saldo negativo hasta el **mes 205**.
 
-* [Calculadora de Préstamo de Barco](/es/calculadoras/calculadora-prestamo-barco) — Simula créditos náuticos a 10–20 años con costes de amarre, seguro y depreciación.
-* [Calculadora de Préstamo de Auto](/es/calculadoras/calculadora-prestamo-auto) — Calcula la financiación de un vehículo tractor, entrega a cuenta e impuestos.
-* [Calculadora de Préstamos de Motos](/es/calculadoras/calculadora-de-prestamos-de-motos) — Estima cuotas a 36–72 meses para motocicletas y vehículos recreativos ligeros.
-* [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion) — Revisa el desglose mes a mes entre capital e intereses con pagos extraordinarios.
-* [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto) — Integra la cuota de tu autocaravana, parking y seguro dentro de la regla 50/30/20.
+### ¿Cómo varían las cuotas entre caravanas, furgonetas camper, perfiladas y autocaravanas integrales?
+
+Con `20%` de entrada: Caravana (`USD 30,400` al `7.49%` / `10 a.`) **`USD 360.69/mes`**; Clase C (`USD 60,000` al `7.99%` / `10 a.`) **`USD 727.65/mes`**; Camper Clase B (`USD 92,000` al `7.75%` / `12 a.`) **`USD 983.29/mes`**; e Integral Clase A (`USD 168,000` al `8.25%` / `20 a.`) **`USD 1,431.47/mes`**.
+
+### ¿Qué es la comprobación del saldo pendiente al 5.º año y por qué importa al vender?
+
+Comparar la deuda exacta en el mes `60` (`EUR 35,109.88` a 10 años en España frente a `USD 147,552.91` a 20 años) con el precio de ocasión estimado al año 5 anticipa si tendrás dinero a favor o déficit al cambiar de autocaravana.
+
+### ¿Qué gastos mensuales fijos (TCO) debo sumar aparte de la cuota del préstamo?
+
+Presupuesta parking, seguro específico, estanqueidad y taller (`EUR 265/mes` en España, `EUR 250/mes` en Francia, `EUR 305/mes` en Alemania y `USD 250–USD 740/mes` en EE. UU.), lo que sitúa el presupuesto integral en `EUR 854–USD 2,171/mes`.
+
+### ¿Cómo se comparan los préstamos de autocaravana en España, Francia y Alemania en 2026?
+
+A `10` años: España (`EUR 60,000` al `6.90%`) **`EUR 693.56/mes`** (`EUR 23,227.50` int.); Francia (`EUR 55,000` al `5.76%`) **`EUR 604.01/mes`** (`EUR 17,480.61` int.); y Alemania (`EUR 60,000` al `5.89%`) **`EUR 662.81/mes`** (`EUR 19,537.62` int.).
+
+### ¿Cuánta entrada inicial necesito en una autocaravana para evitar patrimonio negativo?
+
+Un mínimo del **`20%` de entrada** y pagar impuestos de matriculación al contado mantiene el LTV en `<= 80%` y evita la deuda sumergida desde el primer año.
+
+### ¿Puedo simular amortizaciones anticipadas mensuales y exportar la tabla a CSV?
+
+Sí. La herramienta calcula el ahorro de intereses y meses por pagos extra mensuales, visualiza el gráfico de valor frente a deuda y permite descargar el cuadro anual completo en CSV.

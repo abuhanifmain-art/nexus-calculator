@@ -1,96 +1,103 @@
 ---
-title: "Firmenkredit-Rechner (Gewerbedarlehen & KfW)"
-metaTitle: "Firmenkredit-Rechner 2026 – Rate, Zins & Tilgung"
-description: "Firmenkredit-Rechner 2026: Monatsrate, Effektivzins inkl. Disagio, Annuität vs. KfW-Tilgungsdarlehen, DSCR (1,25x), Steuerersparnis, Factor-Rate-APR & CSV."
-metaDescription: "Firmenkredit-Rechner 2026: Monatsrate, Effektivzins inkl. Disagio, Annuität vs. KfW-Tilgungsdarlehen, DSCR (1,25x), Steuerersparnis, Factor-Rate-APR & CSV."
+metaTitle: "Firmenkredit-Rechner 2026: Rate, Zins & DSCR"
+metaDescription: "Kostenloser Firmenkredit-Rechner 2026: Monatsrate, Effektivzins inkl. Gebühren, Annuität vs. KfW-Tilgung, DSCR (1,25x), Steuervorteil, MCA-APR & CSV."
 faqs:
-  - question: "Was unterscheidet ein gewerbliches Annuitätendarlehen von einem Tilgungsdarlehen?"
-    answer: "Beim Annuitätendarlehen bleibt die Monatsrate konstant, während der Zinsanteil sinkt und die Tilgung steigt. Beim linearen Tilgungsdarlehen (typisch bei KfW-Förderkrediten) bleibt die monatliche Tilgung konstant, sodass die Gesamtrate jeden Monat sinkt und die gesamten Zinskosten spürbar niedriger ausfallen."
-  - question: "Warum liegt der Effektivzins eines Firmenkredits über dem Sollzins?"
-    answer: "Neben der unterjährigen Zinsverrechnung erhöhen ein Auszahlungsabschlag (Disagio), Bearbeitungs- oder Strukturierungsgebühren sowie Sicherheitenkosten den realen Effektivzins p. a. Bei 1 % Einmalgebühr und 5 Jahren Laufzeit steigt ein Sollzins von 5,40 % auf einen Effektivzins von rund 5,97 %."
-  - question: "Welchen Schuldendienstdeckungsgrad (DSCR) fordern Banken im DACH-Raum?"
-    answer: "Hausbanken und Förderinstitute prüfen anhand von BWA und Jahresabschluss die Kapitaldienstfähigkeit über den DSCR (freier operativer Cashflow geteilt durch jährlichen Kapitaldienst). In der Regel gilt ein Mindestwert von 1,20x bis 1,35x als Voraussetzung für eine solide Kreditzusage."
-  - question: "Wie wirken sich tilgungsfreie Anlaufjahre bei KfW- oder aws-Förderkrediten aus?"
-    answer: "Während 1 bis 2 tilgungsfreier Jahre zahlt das Unternehmen lediglich Zinsen auf den vollen Kreditbetrag, was die Liquidität im Aufbau schont. Da danach dieselbe Kreditsumme in kürzerer Restlaufzeit getilgt werden muss, steigen die anschließenden Monatsraten sowie die Gesamtzinskosten."
-  - question: "Sind Zinsen und Gebühren eines Firmenkredits steuerlich absetzbar?"
-    answer: "Ja. Betrieblich veranlasste Darlehenszinsen, Disagio und Finanzierungsgebühren mindern als Betriebsausgaben den steuerpflichtigen Gewinn (bei ca. 30 % Gesamtsteuerlast trägt das Finanzamt fast ein Drittel der Zinskosten; Gewerbesteuer-Hinzurechnung ab 200.000 € Freibetrag nach § 8 Nr. 1a GewStG beachten). Die reine Tilgung ist steuerneutral."
-  - question: "Wie hoch ist der echte Jahreszins bei einer FinTech-Factor-Rate von 1,28?"
-    answer: "Wird ein kurzfristiger Umsatzkredit von 100.000 € mit Factor-Rate 1,28 und 2 % Gebühr (98.000 € Auszahlung, 128.000 € Rückzahlung) über 12 Monate an 252 Werktagen abgebucht, entspricht das einem versteckten Nominal-APR von 55,84 % bzw. einem Effektivzins von 74,68 % p. a."
-  - question: "Wann ist Leasing günstiger als ein klassischer Firmenkredit?"
-    answer: "Ein Bank- oder KfW-Kredit bietet meist die geringeren Gesamtkosten und sofortiges Eigentum. Leasing schont Eigenkapital und Kreditlinien bei der Hausbank, macht Raten direkt als Betriebsausgabe geltend und eignet sich besonders für Fuhrparks und schnell alternde Technik."
-  - question: "Kann ein Gewerbedarlehen vorzeitig ohne Vorfälligkeitsentschädigung getilgt werden?"
-    answer: "Bei festverzinslichen Firmenkrediten verlangen Banken im Falle einer vorzeitigen Rückzahlung meist eine Vorfälligkeitsentschädigung (Zinsmargen- und Wiederanlageschaden). Vereinbaren Sie daher vor Vertragsabschluss vertragliche Sondertilgungsrechte (z. B. 5 % bis 10 % p. a.) oder Förderprogramme mit kostenloser Rückzahlungsoption."
+  - question: "Wie hoch sind Rate, Effektivzins und Steuervorteil bei einem EUR 200.000 KfW-Tilgungsdarlehen?"
+    answer: "In unserem deutschen KfW-Referenzbeispiel (EUR 200.000 über 7 Jahre / 84 Monate zu 5,50 % Sollzins, lineares Tilgungsdarlehen mit 12 tilgungsfreien Anlaufmonaten und EUR 2.500 mitfinanzierten Gebühren -> EUR 202.500 Kredit, EUR 200.000 Auszahlung) zahlen Sie im 1. Jahr nur EUR 928,13/Monat, anschließend sinkt die Rate von EUR 3.740,63 auf EUR 2.825,39. Der Effektivzins liegt bei 6,01 % (5,85 % APR), und bei 30 % Unternehmenssteuer spart der Zinsabzug EUR 14.254,22 (Netto-Kosten EUR 33.259,84 bzw. 4,21 % effektiv)."
+  - question: "Was kostet ein USD 250.000 SBA-Firmenkredit zu 9,75 % über 10 Jahre mit und ohne Sondertilgung?"
+    answer: "Bei 3,0 % (USD 7.500) einbehaltenem Disagio/Gebühr (USD 242.500 Netto-Auszahlung) beträgt die feste Monatsrate USD 3.269,26 (USD 39.231,07/Jahr) bei USD 142.310,73 Zinsen (Effektivzins 11,00 %, 10,48 % APR) und USD 118.350,47 Nachsteuerkosten (21 % Steuersatz). Zusätzliche USD 500/Monat sparen USD 31.720,66 Zinsen und 24 Monate Laufzeit."
+  - question: "Was ist der DSCR (Schuldendienstdeckungsgrad) und warum fordern Banken mindestens 1,25x?"
+    answer: "Der DSCR teilt den freien Cashflow für den Schuldendienst (CFADS = EBITDA minus Steuern und Ersatzinvestitionen) durch die gesamten jährlichen Kreditraten. Banken verlangen mindestens 1,25x als 25-%-Risikopuffer. Bei USD 145.000 EBITDA minus USD 25.000 (USD 120.000 CFADS) gegen USD 71.231,07 Gesamtschuldendienst ergibt sich ein starker DSCR von 1,68x – tragfähig bis zu einem Maximalkredit von USD 407.839,98 bei 1,25x."
+  - question: "Wie hoch ist der wahre Effektivzins einer 1,32x Factor-Rate (MCA) gegen ein Bankdarlehen?"
+    answer: "Eine 1,32x Factor-Rate klingt nach 32 %, doch tägliche Rückzahlungen treiben den Jahreszins extrem hoch: USD 100.000 zu 1,32x über 12 Monate (252 Werktage à USD 523,81 bzw. USD 11.000/Monat, 3 % Gebühr -> USD 97.000 Auszahlung) entsprechen 64,94 % APR (91,27 % Effektivzins!). Ein 36-Monats-Bankkredit zu 10,5 % (2 % Gebühr, USD 3.250,24/Monat, 11,90 % APR) spart USD 15.991,20 Gesamtkosten und USD 7.749,76/Monat Liquidität."
+  - question: "Was unterscheidet Annuitätendarlehen von linearen KfW-Tilgungsdarlehen?"
+    answer: "Beim Annuitätendarlehen bleibt die Monatsrate konstant, während beim linearen Tilgungsdarlehen jeden Monat derselbe Tilgungsbetrag plus fallende Zinsen gezahlt wird. Bei USD 250.000 über 10 Jahre senkt lineare Tilgung die Zinsen von USD 142.310,73 auf USD 122.890,62 (USD 19.420,11 Ersparnis); im EUR 200.000 KfW-Fall spart sie EUR 1.829,83 gegenüber der Annuität."
+  - question: "Wie senkt der betriebliche Zins-Steuervorteil (Tax Shield) meine realen Kapitalkosten?"
+    answer: "Da Kreditzinsen und Finanzierungsgebühren voll abzugsfähige Betriebsausgaben sind, spart ein profitables Unternehmen im 30-%-Steuertarif (Körperschaft- plus Gewerbesteuer) genau EUR 14.254,22 im KfW-Beispiel (4,21 % netto statt 6,01 % effektiv) bzw. USD 31.460,25 im US-Beispiel bei 21 % (8,69 % statt 11,00 %)."
+  - question: "Was ändert sich zwischen Disagio-Abzug bei Auszahlung und Mitfinanzierung von Gebühren?"
+    answer: "Ein Auszahlungsabzug (3 % = USD 7.500) verringert die sofortige Liquidität auf USD 242.500 bei voller Verzinsung von USD 250.000 und erhöht den True APR von 9,75 % auf 10,48 %. Mitfinanzierte Gebühren liefern volle EUR 200.000 auf dem Geschäftskonto (EUR 202.500 Kreditbetrag) bei leicht höherer Rate."
+  - question: "Kann ich monatliche und jährliche Gewerbekredit-Tilgungspläne als CSV exportieren?"
+    answer: "Ja. Modus 1 erstellt vollständige Monats- und Jahrespläne inklusive tilgungsfreier Anlaufzeit, Sondertilgungen und Zinsverlauf als RFC-4180-CSV für Bankgespräche und Steuerberater."
 ---
 
-Ob CNC-Maschine, Fuhrpark, Betriebserweiterung oder Warenlager: Ein **Firmenkredit** sichert Wachstum, bindet aber über Jahre feste Liquidität durch Zins und Tilgung. Im Mittelstand (Deutschland, Österreich und Schweiz) entscheidet die saubere Vorabkalkulation von **Effektivzins inkl. Disagio**, **Annuitäten- vs. KfW-Tilgungsdarlehen**, **DSCR-Kapitaldienstfähigkeit** und **Steuervorteil nach Betriebsausgabenabzug** über eine starke Verhandlungsposition bei Hausbank und Förderinstituten.
+# Firmenkredit-Rechner 2026: Monatsrate, Effektivzins, KfW-Tilgung, 1,25x DSCR, Steuervorteil & MCA-Check
 
-Unser **Firmenkredit-Rechner 2026** kombiniert drei Prüfmodule in einer Oberfläche: **Modus 1** vergleicht **Annuitäten- und lineares Tilgungsdarlehen**, berücksichtigt Bearbeitungsgebühren/Disagio (einbehalten oder mitfinanziert), tilgungsfreie Anlaufmonate, Sondertilgungen, den **Steuervorteil** und bietet einen CSV-Export; **Modus 2** ermittelt den banküblichen **DSCR (`1,25x`)** samt maximal bankfähigem Kreditvolumen; **Modus 3** deckt den wahren **Effektivzins alternativer Factor-Rate-Angebote** im direkten Bankvergleich auf.
+Unternehmensfinanzierungen entscheiden direkt über Liquidität, Investitionskraft und Eigenkapitalrendite. Nominale Werbezinssätze verschweigen oft Auszahlungsabschläge (`Disagio / Gebühren` von `2 %–3,75 %`), kurzfristige Umsatz-Vorschüsse mit Factor-Rate (`1,25x–1,45x`) verbergen **`60 %` bis `120 %` effektiven Jahreszins**, und ein nicht geprüfter Schuldendienstdeckungsgrad (`DSCR < 1,25x`) lässt Bankgespräche unnötig scheitern. Unser **Firmenkredit-Rechner 2026** vereint drei professionelle CFO-Module: **Gewerbe-, SBA- & KfW-Tilgung** (Annuität vs. lineares Tilgungsdarlehen, Disagio vs. Mitfinanzierung, tilgungsfreie Anlaufjahre, betrieblicher Steuervorteil und echter Effektivzins), **DSCR-Bankfähigkeits-Test & Maximalkredit-Solver**, sowie **Bankdarlehen vs. MCA-Factor-Rate-Vergleich** inklusive **RFC-4180-CSV-Export**.
 
-## Zentrale Formeln für Gewerbedarlehen, DSCR & Steuerwirkung
+Vergleichen Sie Ihre Gewerbefinanzierung zusätzlich mit unserem [Kreditrechner](/de/rechner/kreditrechner), [Tilgungsrechner](/de/rechner/tilgungsrechner), [Zahlungsrechner](/de/rechner/zahlungsrechner) und [Effektivzins-Rechner](/de/rechner/effektivzins-rechner).
 
-Monatsannuität, bankseitige Schuldendienstdeckung und der reale Finanzierungszins nach Unternehmenssteuern lassen sich über drei Kerngleichungen verbinden:
+## Formel für Effektivzins, betriebliches Tax Shield & DSCR-Deckungsgrad
 
-$$A = K_0 \cdot \frac{i(1 + i)^n}{(1 + i)^n - 1} \qquad\Big|\qquad \text{DSCR} = \frac{\text{CFADS}}{\text{Jährlicher Kapitaldienst}} \qquad\Big|\qquad p_{\text{netto}} = p \cdot (1 - \tau)$$
+Für ein Firmendarlehen mit Nennbetrag `L`, Gesamtkosten `F`, Netto-Auszahlung `C_netto = L - F_abzug`, monatlichen Zahlungen `M_k` über `n` Monate, Ertragsteuersatz `tau` und verfügbarem Cashflow `CFADS` gelten für den internen Monatszins `i*`, die Nachsteuerkosten `Kosten_AT` und den `DSCR`:
 
-- **Annuität (`A`) vs. lineares Tilgungsdarlehen:** Bei Kreditsumme `K_0`, Monatszins `i = p ÷ 12` und `n` Tilgungsmonaten bleibt `A` beim Annuitätendarlehen konstant; beim linearen Tilgungsdarlehen (häufig bei KfW/aws) bleibt die monatliche Tilgung `K_0 ÷ n` fest und die Gesamtrate fällt jeden Monat.
-- **Effektivzins inkl. Gebühren & Disagio:** Werden Gebühren bei Auszahlung einbehalten (`Nettoauszahlung = K_0 − Gebühren`), berechnet der Rechner über den internen Zinsfuß exakt den realen **Effektivzins p. a.** (einzelne Angebote können Sie auch im [Effektivzins-Rechner](/de/rechner/effektivzins-rechner) prüfen).
-- **Steuervorteil & Abschreibung:** Zinsen und Finanzierungsgebühren mindern als Betriebsausgaben die Steuerlast um `Steuersatz × Finanzierungskosten` — ergänzen Sie die Investitionsrechnung um die lineare Gebäude- oder Maschinen-AfA im [Abschreibungsrechner](/de/rechner/abschreibungsrechner).
+$$C_{\text{netto}} = \sum_{k=1}^{n} \frac{M_k}{(1 + i^*)^k}, \qquad \text{Kosten}_{\text{AT}} = (1 - \tau)\cdot\bigl(\text{Gesamtzinsen} + F\bigr), \qquad \text{DSCR} = \frac{\text{EBITDA} - \text{Steuern} - \text{CapEx}}{\text{Bestands-DS} + \text{Neuer DS}}$$
 
-## Durchgerechnetes Praxisbeispiel: Maschinenkredit über `150.000 €`
+Die exakte interne Zinsfuß-Lösung `i*` macht Disagios, Bearbeitungsgebühren und tägliche MCA-Abbuchungen ehrlich vergleichbar. Prüfen Sie interne Kapitalrenditen und Barwerte ergänzend mit unserem [IRR-Rechner](/de/rechner/irr-rechner), [Barwertrechner](/de/rechner/barwertrechner), [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner) und [Zinssatzrechner](/de/rechner/zinssatzrechner).
 
-Ein mittelständischer Metallbaubetrieb finanziert ein CNC-Bearbeitungszentrum über **`150.000,00 €`** zu **`5,40 %` Sollzins p. a.** auf **`5` Jahre (`60` Monate)** mit **`1,00 %`** Bearbeitungsgebühr (`1.500,00 €` bei Auszahlung einbehalten → Nettoauszahlung `148.500,00 €`) und einem effektiven Unternehmenssteuersatz von **`30 %`**.
+## Verifizierte 2026-Benchmarks: KfW-Tilgung, US-SBA, DSCR & Factor-Rate-Realität
 
-### Modus 1: Annuitätendarlehen vs. lineares Tilgungsdarlehen
+Alle Kennzahlen dieser Matrix sind direkt aus unserer geprüften 2026-Firmenkredit-Engine abgeleitet:
 
-1. **Variante A — Annuitätendarlehen:**
-   - **Konstante Monatsrate:** **`2.858,26 €/Monat`** (`34.299,07 €/Jahr`).
-   - **Monat 1:** Zinsanteil `675,00 €` (`150.000 × 0,0045`), Tilgungsanteil `2.183,26 €`, Restschuld `147.816,74 €`.
-   - **Gesamtrückzahlung & Kosten:** `171.495,36 €` über 60 Raten (`21.495,36 €` Zinsen + `1.500,00 €` Gebühr = **`22.995,36 €`** Gesamtkosten, **Effektivzins `5,97 %` p. a.**).
-   - **Steuervorteil (`30 %`):** Die steuerliche Absetzbarkeit spart **`6.898,61 €`** und senkt die Nettokosten auf **`16.096,75 €`** (`3,78 %` Sollzins nach Steuern).
-2. **Variante B — Lineares Tilgungsdarlehen (KfW-Struktur):**
-   - **Feste Tilgung:** `2.500,00 €/Monat`. Erste Rate: **`3.175,00 €`** (`2.500 € + 675 €`); letzte (60.) Rate: **`2.511,25 €`**.
-   - **Gesamtzinsen:** Exakt **`20.587,50 €`** (`150.000 × 0,0045 × 61 ÷ 2`).
-   - **Zinsersparnis gegenüber Annuität:** Exakt **`907,86 €`** weniger Zinsaufwand bei identischem Sollzins!
+| 2026-Gewerbe-Szenario | Struktur & Gebühren | Netto-Auszahlung | Ratenprofil | True APR / Effektivzins | Brutto-Kreditkosten | Steuervorteil (Tax Shield) | Netto-Kosten (Eff.-Zins) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **DE KfW Linear (`EUR 200k`)** | `5,50 %` · `7 J.` Linear · `12M` frei · `EUR 2,5k` fin. | EUR 200.000 | **EUR 928,13** (J.1) -> **EUR 3.740,63** -> **EUR 2.825,39** | **`5,85 %`** / `6,01 %` | EUR 47.514,06 | EUR 14.254,22 (`30 %`) | **EUR 33.259,84** (`4,21 %`) |
+| **US SBA 7(a) (`USD 250k`)** | `9,75 %` · `10 J.` Annuität · `3 %` Disagio (`USD 7,5k`) | USD 242.500 | **USD 3.269,26/Mon.** (fix) | **`10,48 %`** / `11,00 %` | USD 149.810,73 | USD 31.460,25 (`21 %`) | **USD 118.350,47** (`8,69 %`) |
+| **SBA + USD 500 Sondertilgung** | Identisch + `USD 500/Mon.` | USD 242.500 | **USD 3.769,26/Mon.** (`96 M.`) | `10,48 %` / `11,00 %` | **USD 118.090,07** (`-USD 31.720,66`) | USD 24.798,91 (`21 %`) | **USD 93.291,16** (`24M` kürzer) |
+| **Bankdarlehen (`USD 100k` A)** | `10,50 %` · `36 M.` Annuität · `2 %` Abzug | USD 98.000 | **USD 3.250,24/Mon.** | **`11,90 %`** / `12,57 %` | **USD 19.008,80** | Abzugsfähig | **Sieger (`-USD 15.991,20`)** |
+| **MCA `1,32x` (`USD 100k` B)** | Faktor `1,32x` · `12 M.` (`252` Tage) · `3 %` Geb. | USD 97.000 | **USD 523,81/Tag** (`USD 11.000/M.`) | **`64,94 %`** / **`91,27 %`** | **USD 35.000,00** | Abzugsfähig | **`+USD 7.749,76/M.` Abfluss** |
 
-### Modus 2: Bank-Check für Kapitaldienstfähigkeit (DSCR `1,25x`)
+Vier praxisentscheidende CFO-Erkenntnisse stechen sofort hervor:
 
-Erwirtschaftet der Betrieb `78.000 €` EBITDA, `18.000 €` Steuern und Ersatz-CapEx (`CFADS = 60.000 €`) bei `10.000 €/Jahr` bestehendem Kapitaldienst:
+- **Factor-Rates (1,32x) entpuppen sich als 91,27 % Effektivzins:** Bei `USD 97.000` Auszahlung und `252` täglichen Abbuchungen von `USD 523,81` (`USD 11.000/Monat`) klettert der Effektivzins auf **`91,27 %`** (`64,94 %` APR). Ein klassisches `36`-Monats-Bankdarlehen zu `10,5 %` spart **`USD 15.991,20`** Gesamtkosten und **`USD 7.749,76/Monat`** Betriebsmittel.
+- **DSCR-Prüfung bestimmt das maximale Kreditvolumen:** Mit `USD 145.000` EBITDA minus `USD 25.000` Steuern/CapEx (`USD 120.000` CFADS) und `USD 71.231,07` Gesamtschuldendienst entsteht ein starker **DSCR von `1,68x`** (`USD 48.768,93` Liquiditätspuffer, maximales Kreditvolumen **`USD 407.839,98`** bei `1,25x`).
+- **Tilgungsfreie Anlaufjahre und lineare KfW-Tilgung schonen den Start-Cashflow:** Im `EUR 200.000`-KfW-Szenario (`5,50 %`, `7` Jahre) liegen die Zahlungen im 1. Anlaufjahr bei nur **`EUR 928,13/Monat`** (`EUR 11.137,50/Jahr`), während die lineare Tilgung danach Zinsen gegenüber dem Annuitätendarlehen einspart (`EUR 45.014,06` statt `EUR 46.843,89`).
+- **Betriebliche Steuerabzugsfähigkeit senkt die Kapitalkosten deutlich:** Im `30 %`-Unternehmenssteuertarif sinkt der effektive KfW-Kreditzins von `6,01 %` auf **`4,21 %`**, im US-`21 %`-Tarif von `11,00 %` auf **`8,69 %`**.
 
-- **Gesamter Kapitaldienst (bei Annuität):** `10.000,00 €` Bestand + `34.299,07 €` neu = **`44.299,07 €/Jahr`**.
-- **DSCR:** `60.000 ÷ 44.299,07 =` **`1,35x`** — klar **bankfähig** oberhalb der `1,25x`-Schwelle (`15.701 €` freier jährlicher Puffer).
+## Finanzierung mit Break-even, Marge, Abschreibung & Steuern verbinden
 
-### Modus 3: Hausbank vs. FinTech-Factor-Rate (`1,28x`) im Realitätscheck
+Betrachten Sie jeden Gewerbekredit im Kontext Ihrer Unternehmenskennzahlen:
 
-Vergleich eines 12-Monats-Bankkredits (`100.000 €`, `9,50 %` Sollzins, `2 %` Gebühr) mit einem kurzfristigen Umsatzkredit zur Factor-Rate `1,28x` (`2 %` Gebühr, `252` tägliche Abbuchungen):
+- **Wirtschaftlichkeit & Kapitalrendite prüfen:** Stellen Sie sicher, dass Investitionsrenditen klar oberhalb der Nachsteuer-Kreditkosten liegen – im [Break-even-Rechner](/de/rechner/break-even-rechner), [Margenrechner](/de/rechner/margenrechner), [ROI-Rechner](/de/rechner/roi-rechner), [CAGR-Rechner](/de/rechner/cagr-rechner), [Abschreibungsrechner](/de/rechner/abschreibungsrechner) und [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner).
+- **Steuern & alternative Finanzierungsformen abgleichen:** Prüfen Sie Umsatzsteuer, Einkommensteuer und Umschuldungsoptionen mit dem [Mehrwertsteuer-Rechner](/de/rechner/mehrwertsteuer-rechner), [Umsatzsteuerrechner](/de/rechner/umsatzsteuerrechner), [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner), [Einfacher-Zinsrechner](/de/rechner/einfacher-zinsrechner), [Privatkredit-Rechner](/de/rechner/privatkredit-rechner), [Schuldenkonsolidierungsrechner](/de/rechner/schuldenkonsolidierungsrechner), [Schulden-Einkommens-Verhältnis-Rechner](/de/rechner/schulden-einkommens-verhaeltnis-rechner) und [Finanzrechner](/de/rechner/finanzrechner).
 
-| Finanzierungs-Kennzahl | Angebot A: Hausbank (`9,50 %`) | Angebot B: Factor-Rate (`1,28x`) | Differenz (`B − A`) |
-| :--- | :---: | :---: | :---: |
-| Nettoauszahlung (`2 %` Gebühr) | `98.000,00 €` | `98.000,00 €` | `0,00 €` |
-| Vertragliche Rate | `8.768,35 € / Monat` | `507,94 € / Werktag` | Täglicher Abfluss |
-| Gesamtrückzahlung | `105.220,21 €` | `128.000,00 €` | `+22.779,79 €` |
-| Finanzierungskosten gesamt | `7.220,21 €` | `30.000,00 €` | **`+22.779,79 €`** |
-| **Wahrer Nominal-APR** | **`13,33 %`** | **`55,84 %`** | **`+42,51 Pkt.`** |
-| **Effektivzins p. a.** | `14,18 %` | **`74,68 %`** | `+60,50 Pkt.` |
+## Fünf CFO-Regeln für erfolgreiche Firmenkredite 2026
 
-## Überblick gewerblicher Kreditformen im DACH-Raum 2026
+1. **Jede Factor-Rate vor Vertragsabschluss in echten Effektivzins umrechnen:** Modus 3 bewahrt Unternehmen vor kurzfristigen Liquiditätsfallen jenseits von `60 %–90 %` Jahreszins.
+2. **Bankunterlagen mit einem DSCR oberhalb von `1,35x` einreichen:** Ein komfortabler Puffer über dem `1,25x`-Minimum beschleunigt die Kreditzusage und verbessert den Zinsaufschlag um `50–125` Basispunkte.
+3. **Sondertilgungsrechte und KfW-Förderbausteine gezielt nutzen:** Freiwillige Mehrtilgungen (`USD 500/Monat`) sparen `USD 31.720,66` Zinsen und zwei volle Jahre Laufzeit.
+4. **Laufzeit strikt an die Abschreibungsdauer des Wirtschaftsguts koppeln:** Maschinen und Gebäude gehören in `7–10`-jährige Darlehen; kurzfristiges Umlaufvermögen gehört auf die Kontokorrentlinie.
+5. **CSV-Tilgungsplan direkt an Buchhaltung und Steuerberatung übergeben:** Saubere Trennung von Tilgung, abzugsfähigen Zinsen und tilgungsfreien Monaten hält Liquiditätsplanung und BWA jederzeit konsistent.
 
-| Darlehensart | Typische Laufzeit | Üblicher Effektivzins | Optimaler Einsatzzweck |
-| :--- | :---: | :---: | :--- |
-| **Annuitätendarlehen (Hausbank)** | `3 – 15 Jahre` | `4,8 % – 7,5 %` | Maschinen, Praxisausbau, Gewerbeimmobilien |
-| **KfW / aws Tilgungsdarlehen** | `5 – 20 Jahre` | `3,8 % – 6,2 %` | Gründung, Digitalisierung, Energieeffizienz |
-| **Betriebsmittelkredit / Kontokorrent** | `6 – 36 Monate` | `7,0 % – 11,5 %` | Warenlager, Saisonspitzen, Forderungslücken |
-| **Mobilien-Leasing** | `3 – 7 Jahre` | `5,2 % – 8,5 %` | Fuhrpark & Technik (siehe [Leasingrechner](/de/rechner/leasingrechner)) |
+## Häufig gestellte Fragen (FAQ)
 
-## Drei klassische Fehler in der Firmenfinanzierung
+### Wie hoch sind Rate, Effektivzins und Steuervorteil bei einem EUR 200.000 KfW-Tilgungsdarlehen?
 
-1. **Verstoß gegen die Goldene Bilanzregel (Fristenkongruenz):** Ein Lieferwagen mit 5 Jahren Nutzungsdauer darf nicht über 8 Jahre finanziert werden — sonst zahlen Sie Raten für bereits abgeschriebene Technik.
-2. **Bereitstellungszinsen bei Teilabruf übersehen:** Bei Hallenbauten oder Anlagen mit verzögertem Abruf fallen nach 3 bis 6 Monaten oft `0,25 %/Monat` (`3,00 % p. a.`) auf nicht abgerufene Tranchen an.
-3. **Investition ohne Renditeprüfung finanzieren:** Fremdkapital lohnt sich nur, wenn die Projektrendite den Nachsteuer-Kreditzins deutlich übertrifft — prüfen Sie dies vorab im [IRR-Rechner](/de/rechner/irr-rechner) und [ROI-Rechner](/de/rechner/roi-rechner).
+Mit `12` tilgungsfreien Monaten, `5,50 %` Sollzins über `7` Jahre und `EUR 2.500` mitfinanzierten Gebühren (`EUR 202.500` Kredit, `EUR 200.000` Auszahlung) kostet Jahr 1 **`EUR 928,13/Monat`**, danach fällt die Rate linear von `EUR 3.740,63` auf `EUR 2.825,39`. Effektivzins: **`6,01 %`** (`5,85 %` APR); nach `30 %` Steuervorteil (`EUR 14.254,22`) bleiben **`EUR 33.259,84`** Nettokosten (`4,21 %` effektiv).
 
-## Verwandte Firmen-, Kredit- und Finanzrechner
+### Was kostet ein USD 250.000 SBA-Firmenkredit zu 9,75 % über 10 Jahre mit und ohne Sondertilgung?
 
-Nutzen Sie unsere weiteren geprüften Rechner für Ihre Unternehmens- und Investitionsplanung:
+Bei `3,0 %` (`USD 7.500`) Auszahlungsabzug (`USD 242.500` netto) liegt die Rate bei **`USD 3.269,26/Monat`** (`USD 142.310,73` Zinsen, `11,00 %` Effektivzins, `USD 118.350,47` nach `21 %` Steuer). Mit `USD 500/Monat` extra sparen Sie **`USD 31.720,66`** und **24 Monate**.
 
-- **Kredite, Zinsen & Tilgung:** [Kreditrechner](/de/rechner/kreditrechner), [Tilgungsrechner](/de/rechner/tilgungsrechner), [Effektivzins-Rechner](/de/rechner/effektivzins-rechner), [Privatkredit-Rechner](/de/rechner/privatkredit-rechner), [Zahlungsrechner](/de/rechner/zahlungsrechner), [Zinssatzrechner](/de/rechner/zinssatzrechner), [Zinsrechner](/de/rechner/zinsrechner) und [Schuldenkonsolidierungsrechner](/de/rechner/schuldenkonsolidierungsrechner).
-- **Unternehmensfinanzen, Margen & Steuern:** [Finanzrechner](/de/rechner/finanzrechner), [IRR-Rechner](/de/rechner/irr-rechner), [ROI-Rechner](/de/rechner/roi-rechner), [Margenrechner](/de/rechner/margenrechner), [Mehrwertsteuer-Rechner](/de/rechner/mehrwertsteuer-rechner), [Abschreibungsrechner](/de/rechner/abschreibungsrechner), [Budgetrechner](/de/rechner/budgetrechner) und [Gehaltsrechner](/de/rechner/gehaltsrechner).
-- **Gewerbeimmobilien, Fuhrpark & Kapital:** [Mietrendite-Rechner (Cap Rate)](/de/rechner/mietrendite-rechner), [Leasingrechner](/de/rechner/leasingrechner), [Hypothekenrechner](/de/rechner/hypothekenrechner), [Autokreditrechner](/de/rechner/autokreditrechner), [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner) und [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner).
+### Was ist der DSCR (Schuldendienstdeckungsgrad) und warum fordern Banken mindestens 1,25x?
+
+`DSCR = CFADS / Jährlicher Gesamtschuldendienst`. Mindestens `1,25x` sichern einen `25 %`-Cashflow-Puffer. Bei `USD 120.000` CFADS und `USD 71.231,07` Schuldendienst beträgt der **DSCR `1,68x`** und trägt bis zu **`USD 407.839,98`** Gesamtkredit bei `1,25x`.
+
+### Wie hoch ist der wahre Effektivzins einer 1,32x Factor-Rate (MCA) gegen ein Bankdarlehen?
+
+Bei `USD 100.000` zu `1,32x` über `12` Monate (`252` Werktage à `USD 523,81`, `3 %` Gebühr) steigt der Preis auf **`64,94 %` APR (`91,27 %` Effektivzins)** bei `USD 35.000` Kosten. Ein `36`-Monats-Bankdarlehen zu `10,5 %` (`11,90 %` APR, `USD 3.250,24/Monat`) spart **`USD 15.991,20`** und **`USD 7.749,76/Monat`**.
+
+### Was unterscheidet Annuitätendarlehen von linearen KfW-Tilgungsdarlehen?
+
+Annuitätendarlehen halten die Monatsrate konstant; lineare Darlehen tilgen konstante Kapitalraten und senken die Zinsen auf `USD 250.000` / `10` Jahre von `USD 142.310,73` auf **`USD 122.890,62`** (`USD 19.420,11` weniger).
+
+### Wie senkt der betriebliche Zins-Steuervorteil (Tax Shield) meine realen Kapitalkosten?
+
+Betriebliche Zinsen und Gebühren mindern den steuerpflichtigen Gewinn um `(Zinsen + Gebühren) * Steuersatz` – **`EUR 14.254,22`** im deutschen KfW-Fall (`4,21 %` netto) und **`USD 31.460,25`** im SBA-Fall (`8,69 %` netto).
+
+### Was ändert sich zwischen Disagio-Abzug bei Auszahlung und Mitfinanzierung von Gebühren?
+
+Ein Auszahlungsabzug (`3 %` = `USD 7.500`) senkt den sofortigen Geldeingang auf `USD 242.500` und hebt den True APR auf `10,48 %`; Mitfinanzierung liefert volle `EUR 200.000` Liquidität bei leicht höherer Rate.
+
+### Kann ich monatliche und jährliche Gewerbekredit-Tilgungspläne als CSV exportieren?
+
+Ja. Modus 1 exportiert vollständige Jahres- und Monatstabellen inklusive tilgungsfreier Anlaufmonate im RFC-4180-CSV-Format.

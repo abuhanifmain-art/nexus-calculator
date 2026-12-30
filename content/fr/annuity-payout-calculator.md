@@ -1,72 +1,113 @@
 ---
-title: "Calculateur de Versement de Rente"
-metaTitle: "Versement de Rente 2026 — Revenu & Durée"
-description: "Calculateur de Versement de Rente 2026 : rente mensuelle à durée fixe, longévité du capital, seuil perpétuel, pouvoir d'achat réel, fiscalité, capital requis et CSV."
-metaDescription: "Calculateur de Versement de Rente 2026 : rente mensuelle à durée fixe, longévité du capital, seuil perpétuel, pouvoir d'achat réel, fiscalité, capital requis et CSV."
+metaTitle: "Versement de Rente 2026 : Revenu & Durée"
+metaDescription: "Calculateur de versement de rente 2026 : rente à durée fixe, longévité du capital, seuil perpétuel, inflation, fiscalité, capital requis et export CSV."
 faqs:
-  - question: "Quelle différence distingue une rente certaine d'une rente viagère ?"
-    answer: "Une rente certaine (durée fixe) verse un revenu sur un horizon déterminé jusqu'à épuisement du capital ou conservation d'un capital résiduel transmissible aux héritiers. Une rente viagère garantit le paiement jusqu'au décès, couvrant le risque de longévité contre l'aliénation du capital auprès de l'assureur."
-  - question: "À partir de quel montant la rente devient-elle perpétuelle ?"
-    answer: "Dès que votre retrait périodique reste inférieur ou égal aux intérêts générés sur la période (V <= Capital × taux périodique). Sur 250 000 € placés à 4,50 % (0,375 % par mois), le seuil perpétuel est de 937,50 € par mois : le capital nominal ne s'épuise jamais."
-  - question: "Comment l'inflation affecte-t-elle une rente nominale fixe ?"
-    answer: "Avec 2,5 % d'inflation annuelle, une mensualité fixe perd environ 39 % de son pouvoir d'achat en 20 ans. Notre simulateur calcule à la fois le pouvoir d'achat réel en dernière année et le montant de départ d'une rente indexée sur l'inflation."
-  - question: "Quelle est la différence entre terme échu et terme à échoir ?"
-    answer: "À terme échu (fin de période), le capital entier fructifie pendant le premier mois avant le premier retrait. À terme à échoir (début de période), le premier versement a lieu le jour 1, réduisant légèrement chaque mensualité par le facteur 1 / (1 + r)."
-  - question: "Comment sont imposées les rentes en France, en Suisse et au Canada ?"
-    answer: "En France, une rente viagère à titre onéreux (assurance-vie, PEA) n'est imposée que sur une fraction selon l'âge (40 % entre 60 et 69 ans, 30 % dès 70 ans), alors qu'une rente issue d'un PER déduit est imposée comme une pension. En Suisse (LPP) et au Canada (FERR), les versements s'ajoutent généralement au revenu imposable."
-  - question: "Puis-je simuler un décaissement tout en conservant un capital à transmettre ?"
-    answer: "Oui. Indiquez le montant souhaité dans le champ Capital Résiduel / Transmission du Mode 1 : la mensualité s'ajuste exactement pour préserver cette réserve à l'échéance."
-  - question: "Quel capital faut-il pour toucher 2 000 € par mois pendant 20 ans ?"
-    answer: "Dans le Mode 3 (Capital Requis), à 4,50 % par an sur 20 ans, il faut 316 131 € pour consommer le capital jusqu'à zéro, ou 533 333 € pour percevoir 2 000 €/mois à perpétuité sur les seuls intérêts."
-  - question: "Comment limiter le risque de séquence des rendements à la retraite ?"
-    answer: "Une baisse boursière durant les cinq premières années de retraits accélère irréversiblement l'érosion du capital. Sécurisez deux à trois ans de dépenses sur un livret ou un compte à terme avant d'entamer le décaissement."
+  - question: "Quel revenu mensuel verse une rente de USD 500 000 sur 20 ans à 5,5 % ?"
+    answer: "Placer USD 500 000 à 5,5 % par an sur 20 ans (240 mensualités à terme échu, capital résiduel USD 0) génère une rente brute de USD 3 439,44/mois (USD 41 273,24/an) et USD 825 464,77 de retraits cumulés (USD 325 464,77 d'intérêts). Sous le régime d'imposition des seuls gains (part exonérée de capital de 60,57 %) à 22 %, la rente nette s'établit à USD 3 141,09/mois."
+  - question: "Qu'est-ce que le seuil perpétuel et quand un capital de USD 500 000 ne s'épuise-t-il jamais ?"
+    answer: "Le seuil perpétuel vaut Capital * (Rendement Annuel / 12), soit le montant mensuel couvert intégralement par les intérêts sans consommer le capital. Sur USD 500 000 à 5,5 %, ce plancher est de USD 2 291,67/mois : retirer USD 2 200/mois rend la rente perpétuelle, alors que retirer USD 3 500/mois épuise le capital en exactement 19 ans et 5 mois (232,57 mois)."
+  - question: "Quel écart net entre une rente non qualifiée (ratio d'exclusion) et un plan retraite imposé à 100 % ?"
+    answer: "Dans une rente constituée après impôt, 60,57 % de chaque échéance représente le remboursement exonéré du capital (USD 71 602,25 d'impôts cumulés à 22 %, USD 3 141,09/mois nets). Dans un plan retraite défiscalisé à l'entrée (PER / IRA / 401k) imposé à 100 % à la sortie, l'impôt grimpe à USD 168 708,55 et la rente nette descend à USD 2 492,29/mois sur le profil avec legs de USD 100 000."
+  - question: "Comment la conservation d'un legs résiduel de USD 100 000 modifie-t-elle la rente mensuelle ?"
+    answer: "Préserver USD 100 000 en fin de 20e année réduit légèrement le capital consommé tout en continuant de capitaliser. Sur USD 500 000 à 5,5 % sur 20 ans (terme d'avance), la rente brute demeure à USD 3 195,24/mois (USD 38 342,85/an) tout en transmettant USD 100 000 intacts aux héritiers."
+  - question: "À quel point 2,5 % d'inflation annuelle érodent-ils une rente fixe sur 20 ans ?"
+    answer: "Même 2,5 % d'inflation amputent près de 39 % du pouvoir d'achat en vingt ans : une rente fixe de USD 3 439,44/mois ne conserve que 61,03 % de sa valeur en année 20, soit USD 2 098,99/mois d'aujourd'hui. Démarrer avec une rente indexée de USD 2 784,21/mois progressant de 2,5 %/an préserve un pouvoir d'achat constant."
+  - question: "Quel capital de départ faut-il pour percevoir USD 4 000 par mois pendant 25 ans ?"
+    answer: "Avec le Mode 3 (Solveur de Capital Requis), financer USD 4 000/mois (USD 48 000/an, USD 1 200 000 versés au total) sur 25 ans à 5,5 % nécessite un capital de départ de USD 651 372,98 (USD 548 627,02 d'intérêts implicites), contre USD 872 727,27 pour une rente perpétuelle infinie."
+  - question: "Quelle est la sensibilité du capital retraite requis selon le rendement (3 % vs 7 %) ?"
+    answer: "Le taux de rendement change radicalement l'effort d'épargne pour USD 4 000/mois sur 25 ans : à 3 % il faut USD 843 505,81 ; à 4 % USD 757 809,93 ; à 5 % USD 684 240,19 ; à 6 % USD 620 827,46 ; et à 7 % seulement USD 565 947,61 — un écart de USD 277 558."
+  - question: "Puis-je exporter le tableau annuel de décaissement et de pouvoir d'achat réel en CSV ?"
+    answer: "Oui. Chaque mode génère un tableau annuel complet (capital initial, retrait brut, intérêts, fiscalité, rente nette, pouvoir d'achat réel et solde final) exportable en CSV RFC-4180 en un clic."
 ---
 
-Transformer un capital retraite — qu'il provienne d'un **PER**, d'une assurance-vie, d'un **2e pilier LPP** suisse ou d'un **FERR** canadien — en revenu mensuel fiable exige d'équilibrer rendement, durée de vie, fiscalité et érosion monétaire.
+# Calculateur de Versement de Rente 2026 : Rente Certaine, Seuil Perpétuel, Fiscalité et Capital Requis
 
-Ce **Calculateur de Versement de Rente 2026** combine trois modules complémentaires : le **Mode 1** détermine la **rente à durée fixe** (terme échu ou à échoir) avec **capital résiduel transmissible**, suivi du **pouvoir d'achat réel après inflation**, **fiscalité** sur intérêts ou 100 % imposable et export CSV ; le **Mode 2** calcule la **longévité exacte du capital** avec détection de **rente perpétuelle** ; et le **Mode 3** résout le **capital initial requis** selon un barème de rendement de `3 % à 7 %`.
+Convertir un patrimoine accumulé en revenus réguliers durables représente le défi majeur de la retraite. Retirer trop vite expose au risque d'épuisement du capital ; négliger l'inflation ramène une rente fixe de `USD 3 439/mois` à seulement `USD 2 099/mois` de pouvoir d'achat réel au bout de vingt ans ; ignorer la fiscalité d'enveloppe crée un écart d'impôts proche de `USD 100 000`. Notre **Calculateur de Versement de Rente 2026** réunit trois moteurs complets de décaissement : **Rente à Durée Fixe** (ratio d'exclusion fiscale vs. fiscalité intégrale, capital résiduel transmis et départ indexé inflation), **Longévité du Fonds & Détecteur de Rente Perpétuelle**, et **Solveur Inversé de Capital Requis** avec matrice de sensibilité `3 %–7 %` et **export CSV**.
 
-## Équations du décaissement : versement, longévité et capital requis
+Articulez votre stratégie de décaissement avec la phase d'épargne dans notre [Calculateur de Rente](/fr/calculatrices/calculateur-rente), notre [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite), notre [Calculatrice FIRE Retraite Anticipée](/fr/calculatrices/calculatrice-fire-retraite-anticipee) et notre [Calculateur de Valeur Actuelle](/fr/calculatrices/calculateur-valeur-actuelle).
 
-La mensualité (`V`) avec capital résiduel optionnel (`L`), le nombre d'échéances avant épuisement (`n`) et le capital requis (`PV`) obéissent à trois formules actuarielles directes :
+## Formule de Rente Certaine, Legs Résiduel et Seuil de Rente Perpétuelle
 
-$$V = \frac{\left(C_0 - L(1 + r)^{-n}\right) \cdot r}{1 - (1 + r)^{-n}} \qquad\Big|\qquad n = -\frac{\ln\!\left(1 - \frac{C_0 \cdot r}{V}\right)}{\ln(1 + r)} \qquad\Big|\qquad PV = V \cdot \frac{1 - (1 + r)^{-n}}{r} + L(1 + r)^{-n}$$
+Pour un capital initial `P`, un legs résiduel ciblé `L_fin` au terme de `N = m * t` périodes (`m` versements par an), un taux périodique `i = r / m` et un indicateur d'échéance `delta` (`0` terme échu, `1` terme d'avance), la rente périodique `W`, le plancher perpétuel `W_perp` et le taux d'exonération de capital `ER` obéissent à :
 
-- **Terme à échoir (début de période) :** Divisez `V` par `(1 + r)` lorsque la rente est versée au premier jour de chaque cycle.
-- **Régime perpétuel :** Tant que `V <= C_0 × r`, les seuls intérêts couvrent vos prélèvements et le capital ne diminue jamais.
-- **Pouvoir d'achat & impôts :** Affinez l'érosion monétaire dans notre [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation) et la fiscalité dans la [Calculatrice d'Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu).
+$$W = \frac{P - L_{\text{fin}}(1+i)^{-N}}{\dfrac{1 - (1+i)^{-N}}{i}\cdot(1+i)^{\delta}}, \qquad W_{\text{perp}} = \frac{P \cdot i}{(1+i)^{\delta}}, \qquad ER = \min\left(1,\; \frac{P - L_{\text{fin}}}{N \cdot W}\right)$$
 
-## Études de cas vérifiées : Europe (`€`) et Canada (`CAD`)
+Dès que votre retrait souhaité reste inférieur ou égal à `W_perp`, les seuls intérêts financent la rente et le capital dure **à l'infini (rente perpétuelle)**. Au-dessus, la durée exacte d'épuisement s'obtient via `N = -ln(1 - P*i / W_cible) / ln(1 + i)`. Approfondissez les calculs d'actualisation et de capitalisation avec notre [Calculateur de Valeur Future](/fr/calculatrices/calculateur-valeur-future), [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes), [Calculateur de la Règle des 72](/fr/calculatrices/calculateur-regle-des-72) et [Calculatrice Financière](/fr/calculatrices/calculatrice-financiere).
 
-### Cas 1 (Mode 1) : Rente mensuelle sur `250 000 €` à `4,50 %` pendant `20` ans
-1. **Mensualité brute constante (`240` mois) :** **`1 581,62 €/mois`** (`18 979,48 €/an`).
-2. **Total perçu et intérêts :** **`379 589,63 €`** encaissés sur 20 ans, dont **`129 589,63 €`** d'intérêts produits pendant le décaissement.
-3. **Seuil perpétuel :** Tout prélèvement inférieur ou égal à **`937,50 €/mois`** préserve indéfiniment le capital nominal de `250 000 €`.
+## Scénarios Vérifiés du Moteur 2026 sur les Trois Modes de Décaissement
 
-### Cas 2 (Mode 2) : Longévité d'un FERR de `200 000 CAD` à `5,00 %` (`1 200 CAD/mois`)
-Le retrait mensuel de `1 200 CAD` dépassant le seuil perpétuel de `833,33 CAD/mois`, le FERR finance exactement **`23 ans et 9 mois`** (`285,14` mensualités), pour **`342 170,50 CAD`** perçus au total (**`142 170,50 CAD`** d'intérêts).
+Toutes les données ci-dessous sont calculées directement par notre moteur vérifié 2026 pour un **capital de `USD 500 000` placé à `5,5 %`** (`2,5 %` d'inflation, tranche fiscale `22 %`) :
 
-## Barème de référence : mensualité brute pour `200 000 €`
+| Mode & Scénario 2026 | Paramètres Clés | Rente Brute Mensuelle | Rente Nette d'Impôt | Retraits Bruts / Intérêts | Impôt Total | Valeur Réelle An 20 / Durée |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Mode 1 : Non Qualifiée (`20 ans`)** | USD 500k · `5,5 %` · `0` legs · Échu | **USD 3 439,44/mois** (`USD 41 273/an`) | **USD 3 141,09/mois** (`60,57 %` ex.) | USD 825 464,77 / USD 325 464,77 | **USD 71 602,25** | **USD 2 098,99/mois** (`61,03 %`) |
+| **Mode 1 : Qualifiée + `USD 100k` Legs** | USD 500k · `5,5 %` · `USD 100k` · Av. | **USD 3 195,24/mois** (`USD 38 343/an`) | **USD 2 492,29/mois** (`100 %` taxé) | USD 766 857,05 / USD 366 857,05 | **USD 168 708,55** | **USD 1 949,96/mois** + `USD 100k` |
+| **Mode 2 : Retrait Fixe (`USD 3 500`)** | USD 500k · `5,5 %` · `USD 3 500/mois` | **USD 3 500,00/mois** | **USD 3 202,97/mois** | USD 814 003,03 / USD 314 003,03 | Capital exonéré | **`19 ans, 5 mois`** (`232,57 m`) |
+| **Mode 2 : Perpétuelle (`USD 2 200`)** | USD 500k · `5,5 %` · `<= USD 2 291,67` | **USD 2 200,00/mois** | **USD 1 716,00/mois** | Infini (**Perpétuelle**) | Intérêts seuls | **Capital Préservé à Vie** |
 
-| Horizon de Décaissement | Rendement `2,0 %` | Rendement `4,0 %` | Rendement `6,0 %` | Intérêts Totaux à `4,0 %` |
-| :--- | :---: | :---: | :---: | :---: |
-| **10 ans (`120` mois)** | `1 840,27 €` | `2 024,90 €` | `2 220,41 €` | `42 988 €` |
-| **15 ans (`180` mois)** | `1 287,02 €` | `1 479,38 €` | `1 687,71 €` | `66 288 €` |
-| **20 ans (`240` mois)** | `1 011,77 €` | `1 211,96 €` | `1 432,86 €` | `90 871 €` |
-| **25 ans (`300` mois)** | `847,71 €` | `1 055,67 €` | `1 288,60 €` | `116 702 €` |
-| **30 ans (`360` mois)** | `739,24 €` | `954,83 €` | `1 199,10 €` | `143 739 €` |
-| **Rente Perpétuelle (`∞`)** | `333,33 €` | `666,67 €` | `1 000,00 €` | Capital préservé |
+Examinez ensuite le Mode 3 (**Solveur de Capital Requis** pour **`USD 4 000/mois` = `USD 48 000/an` pendant `25` ans** = `USD 1 200 000` versés) :
 
-## Trois réflexes clés pour sécuriser votre revenu de retraite
+| Rendement Annuel Supposé | Capital de Départ Requis (`25 ans`) | Écart vs. Taux Prudent `3 %` | Capital Perpétuel (`5,5 %`) |
+| :--- | :--- | :--- | :--- |
+| **`3,0 %` Prudent / Monétaire** | **USD 843 505,81** | Référence | — |
+| **`4,0 %` Obligataire** | **USD 757 809,93** | `-USD 85 695,88` | — |
+| **`5,0 %` Équilibré** | **USD 684 240,19** | `-USD 159 265,62` | — |
+| **`5,5 %` Scénario Central** | **USD 651 372,98** (`USD 548 627` int.) | `-USD 192 132,83` | **USD 872 727,27** |
+| **`6,0 %` Croissance Modérée** | **USD 620 827,46** | `-USD 222 678,35` | — |
+| **`7,0 %` Dynamique Actions** | **USD 565 947,61** | **`-USD 277 558,20`** | — |
 
-1. **Constituer un coussin de trésorerie sécurisé :** Isolez 2 à 3 ans de retraits sur un support sans risque via notre [Calculatrice d'Épargne à Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement) ou [Compte de Dépôt](/fr/calculatrices/calculateur-de-compte-de-depot).
-2. **Anticiper la transmission patrimoniale :** Si vous fixez un capital résiduel en Mode 1, estimez l'impact successoral avec notre [Calculateur de Droits de Succession](/fr/calculatrices/calculateur-droits-de-succession).
-3. **Articuler rente privée et retraite publique :** Croisez vos simulations avec la [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite) et le [Calculateur de Sécurité Sociale](/fr/calculatrices/calculateur-de-securite-sociale).
+Trois enseignements patrimoniaux majeurs s'imposent :
 
-## Calculatrices de retraite, rente et épargne associées
+- **Le régime fiscal modifie le revenu disponible de USD 649/mois :** L'exonération de la fraction capital (`60,57 %`) maintient `USD 3 141,09/mois` nets (`USD 71 602,25` d'impôts), contre `USD 2 492,29/mois` nets (`USD 168 708,55` d'impôts) sur un compartiment fiscalisé à `100 %` avec `USD 100 000` de legs.
+- **L'inflation ampute de 39 % une rente fixe sur 20 ans :** À `2,5 %` par an (`2,93 %` de rendement réel), `USD 3 439,44` fixes valent **`USD 2 098,99`** réels en année 20 ; un départ indexé à **`USD 2 784,21/mois`** protège intégralement votre niveau de vie.
+- **400 points de base de rendement déplacent le capital requis de USD 277 558 :** Passer de `3 %` (`USD 843 505,81`) à `7 %` (`USD 565 947,61`) illustre l'importance d'une allocation diversifiée durant la retraite.
 
-Complétez votre stratégie patrimoniale grâce à nos calculateurs vérifiés :
+## Coordonner Épargne Retraite, Supports Sécurisés et Fiscalité
 
-- **Retraite & Décaissement :** [Calculateur de Rente](/fr/calculatrices/calculateur-rente), [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite), [Calculateur 401(k)](/fr/calculatrices/calculateur-401k), [Calculatrice Roth IRA](/fr/calculatrices/calculatrice-roth-ira), [Sécurité Sociale](/fr/calculatrices/calculateur-de-securite-sociale), [Calculateur RMD](/fr/calculatrices/calculateur-rmd) et [Retraite Anticipée FIRE](/fr/calculatrices/calculatrice-fire-retraite-anticipee).
-- **Placements, Obligations & Épargne :** [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement), [Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes), [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne), [Épargne à Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement), [Réinvestissement de Dividendes](/fr/calculatrices/calculatrice-de-reinvestissement-des-dividendes), [Calculateur d'Obligations](/fr/calculatrices/calculateur-d-obligations) et [Compte de Dépôt](/fr/calculatrices/calculateur-de-compte-de-depot).
-- **Valeur Temps, Inflation & Impôts :** [Valeur Actuelle](/fr/calculatrices/calculateur-valeur-actuelle), [Valeur Future](/fr/calculatrices/calculateur-valeur-future), [Calculatrice Financière](/fr/calculatrices/calculatrice-financiere), [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation), [Calculatrice d'Intérêts](/fr/calculatrices/calculatrice-interets), [Calculatrice TRI](/fr/calculatrices/calculatrice-tri), [Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu) et [Droits de Succession](/fr/calculatrices/calculateur-droits-de-succession).
+Construisez une architecture de revenus retraite complète avec nos outils spécialisés :
+
+- **Accumulation retraite et dividendes :** Projetez vos plans d'épargne et flux de dividendes avec la [Calculatrice de Croissance 401(k)](/fr/calculatrices/calculatrice-de-croissance-401k), la [Calculatrice Roth IRA](/fr/calculatrices/calculatrice-roth-ira), la [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement) et la [Calculatrice de Réinvestissement des Dividendes](/fr/calculatrices/calculatrice-de-reinvestissement-des-dividendes).
+- **Obligations et liquidités de précaution :** Comparez la rente face à un portefeuille obligataire ou des livrets avec notre [Calculateur d'Obligations](/fr/calculatrices/calculateur-d-obligations), [Calculateur de Compte de Dépôt](/fr/calculatrices/calculateur-de-compte-de-depot), [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne) et [Calculatrice de Compte d'Épargne à Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement).
+- **Performance, inflation et bilan patrimonial :** Auditez rendements, inflation et fiscalité grâce au [Calculateur de CAGR](/fr/calculatrices/calculateur-de-cagr), [Calculatrice TRI](/fr/calculatrices/calculatrice-tri), [Calculateur de ROI](/fr/calculatrices/calculateur-de-roi), [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation), [Calculatrice Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu) et [Calculateur de Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net).
+
+## Cinq Bonnes Pratiques pour Calibrer Vos Rentes en 2026
+
+1. **Vérifiez toujours le pouvoir d'achat réel en année 20 :** Ne planifiez jamais vingt ans de retraite sans mesurer l'érosion de `2,5 %` d'inflation (`USD 3 439,44 -> USD 2 098,99`).
+2. **Repérez votre plancher perpétuel avant de fixer vos retraits :** Savoir que `USD 2 291,67/mois` conservent `USD 500 000` intacts à `5,5 %` clarifie instantanément votre rythme de consommation du capital.
+3. **Mixez enveloppes fiscalement complémentaires :** Combiner rachats faiblement fiscalisés et plans retraite défiscalisés lisse votre tranche marginale d'imposition.
+4. **Testez le Mode 3 sur une hypothèse prudente à 4 % :** Vérifiez que vos dépenses vitales restent couvertes même si les marchés délivrent un rendement inférieur à la moyenne historique.
+5. **Exportez votre tableau annuel en CSV :** Transmettez le détail brut/impôt/net/réel à votre conseiller patrimonial avant toute décision de conversion en rente viagère ou certaine.
+
+## Questions Fréquentes (FAQ)
+
+### Quel revenu mensuel verse une rente de USD 500 000 sur 20 ans à 5,5 % ?
+
+Un capital de `USD 500 000` à `5,5 %` sur `20` ans (`240` échéances échues, `0` legs) verse **`USD 3 439,44/mois`** bruts (`USD 41 273,24/an`, `USD 825 464,77` cumulés). Avec `60,57 %` de capital exonéré à `22 %` d'impôt, la rente nette est de **`USD 3 141,09/mois`**.
+
+### Qu'est-ce que le seuil perpétuel et quand un capital de USD 500 000 ne s'épuise-t-il jamais ?
+
+Le seuil perpétuel s'établit à `USD 2 291,67/mois` (`USD 500 000 * 5,5 % / 12`). Retirer `USD 2 200/mois` préserve le capital à l'infini (`perpétuel`), alors que retirer `USD 3 500/mois` l'épuise en **`19` ans et `5` mois (`232,57` mois)**.
+
+### Quel écart net entre une rente non qualifiée (ratio d'exclusion) et un plan retraite imposé à 100 % ?
+
+Avec exonération du capital (`60,57 %`), l'impôt total s'élève à `USD 71 602,25` (`USD 3 141,09/mois` nets) ; sur une rente imposée à `100 %` avec legs de `USD 100 000`, l'impôt atteint `USD 168 708,55` pour `USD 2 492,29/mois` nets.
+
+### Comment la conservation d'un legs résiduel de USD 100 000 modifie-t-elle la rente mensuelle ?
+
+Réserver `USD 100 000` au terme des `20` ans sur `USD 500 000` à `5,5 %` (terme d'avance) ramène la rente brute à **`USD 3 195,24/mois`** (`USD 38 342,85/an`) tout en garantissant `USD 100 000` aux héritiers.
+
+### À quel point 2,5 % d'inflation annuelle érodent-ils une rente fixe sur 20 ans ?
+
+À `2,5 %` par an, la rente conserve `61,03 %` de son pouvoir d'achat en année 20 — soit **`USD 2 098,99/mois`** réels pour `USD 3 439,44` nominaux. Une rente indexée démarrant à **`USD 2 784,21/mois`** maintient un niveau de vie constant.
+
+### Quel capital de départ faut-il pour percevoir USD 4 000 par mois pendant 25 ans ?
+
+À `5,5 %`, verser `USD 4 000/mois` (`USD 1 200 000` bruts) sur `25` ans exige **`USD 651 372,98`** (`USD 548 627,02` d'intérêts implicites), contre **`USD 872 727,27`** pour une rente perpétuelle.
+
+### Quelle est la sensibilité du capital retraite requis selon le rendement (3 % vs 7 %) ?
+
+Pour `USD 4 000/mois` sur `25` ans, le capital requis passe de **`USD 843 505,81`** à `3 %` à `USD 757 809,93` (`4 %`), `USD 684 240,19` (`5 %`), `USD 620 827,46` (`6 %`) et **`USD 565 947,61`** à `7 %` (`USD 277 558` d'écart).
+
+### Puis-je exporter le tableau annuel de décaissement et de pouvoir d'achat réel en CSV ?
+
+Oui. Tous les modes fournissent l'échéancier annuel détaillé (brut, intérêts, impôts, net, valeur réelle et solde) en CSV RFC-4180.

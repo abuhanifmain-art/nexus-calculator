@@ -5915,8 +5915,7 @@
     "showAllMonths": "Ver Todos los Meses",
     "showFirst24": "Ver Primeros 24 Meses",
     "noLoanNote": "Introduce un precio superior al enganche y entrega para simular el préstamo.",
-    "perMonth": "/mes",
-    "perYear": "/año"
+    "perMonth": "/mes"
   },
   "CreditCardMinPayment": {
     "title": "Calculadora de Pago Mínimo de Tarjeta de Crédito",
@@ -5989,7 +5988,6 @@
     "to30Util": "Baja del 30 % en",
     "to10Util": "Baja del 10 % en",
     "alreadyBelow": "¡Ya por debajo!",
-    "refiCardsTitle": "Alternativas: Transferencia 0 % y Préstamo Fijo",
     "btCardTitle": "Transferencia de Saldo al 0 %",
     "btReqMonthly": "Cuota Mensual para Liquidar en Promo",
     "btUpfrontFee": "Comisión Inicial",

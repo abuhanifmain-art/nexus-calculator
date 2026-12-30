@@ -796,21 +796,21 @@ export const AnnuityPayoutCalculatorView: React.FC<Props> = () => {
               </div>
             )}
 
-            {/* Inline SVG Charts (Zero Recharts / Zero Motion) */}
+            {/* Adaptive Inline SVG Charts */}
             {activeTab !== "reversePv" && (
               <div className="grid grid-cols-1 md:grid-cols-12 gap-4">
-                <div className="md:col-span-5 bg-white border border-slate-200 rounded-xl p-4 flex flex-col items-center">
-                  <h3 className="text-xs font-bold uppercase tracking-wider text-slate-600 mb-2 self-start">
+                <div className="md:col-span-5 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-4 flex flex-col items-center">
+                  <h3 className="text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300 mb-2 self-start">
                     {t("summaryTitle")}
                   </h3>
                   <svg viewBox="0 0 120 120" className="w-36 h-36" role="img" aria-label={t("summaryTitle")}>
-                    <circle cx="60" cy="60" r={rDonut} fill="none" stroke="#e2e8f0" strokeWidth="14" />
+                    <circle cx="60" cy="60" r={rDonut} fill="none" className="stroke-slate-200 dark:stroke-slate-700" strokeWidth="14" />
                     <circle
                       cx="60"
                       cy="60"
                       r={rDonut}
                       fill="none"
-                      stroke="#2563eb"
+                      className="stroke-blue-600 dark:stroke-blue-400"
                       strokeWidth="14"
                       strokeDasharray={`${pLen} ${circ - pLen}`}
                       transform="rotate(-90 60 60)"
@@ -820,16 +820,16 @@ export const AnnuityPayoutCalculatorView: React.FC<Props> = () => {
                       cy="60"
                       r={rDonut}
                       fill="none"
-                      stroke="#10b981"
+                      className="stroke-emerald-500 dark:stroke-emerald-400"
                       strokeWidth="14"
                       strokeDasharray={`${iLen} ${circ - iLen}`}
                       strokeDashoffset={-pLen}
                       transform="rotate(-90 60 60)"
                     />
-                    <text x="60" y="57" textAnchor="middle" className="fill-slate-900 text-[11px] font-bold">
+                    <text x="60" y="57" textAnchor="middle" className="fill-slate-900 dark:fill-slate-100 text-[11px] font-bold">
                       {fmtPct((activeInterest / donutTotal) * 100, 1)}
                     </text>
-                    <text x="60" y="70" textAnchor="middle" className="fill-slate-500 text-[8px]">
+                    <text x="60" y="70" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[8px]">
                       {t("interestCol")}
                     </text>
                   </svg>
@@ -866,12 +866,12 @@ export const AnnuityPayoutCalculatorView: React.FC<Props> = () => {
                         x2={svgW - padR}
                         y1={padT + plotH * f}
                         y2={padT + plotH * f}
-                        stroke="#e2e8f0"
+                        className="stroke-slate-200 dark:stroke-slate-700"
                         strokeDasharray="3 3"
                       />
                     ))}
-                    <path d={balAreaPath} fill="#3b82f6" fillOpacity="0.14" />
-                    <path d={balPath} fill="none" stroke="#2563eb" strokeWidth="2.5" strokeLinecap="round" />
+                    <path d={balAreaPath} className="fill-blue-500/15 dark:fill-blue-400/20" />
+                    <path d={balPath} fill="none" className="stroke-blue-600 dark:stroke-blue-400" strokeWidth="2.5" strokeLinecap="round" />
                     <text x={padL} y={svgH - 6} className="fill-slate-400 text-[10px]">
                       {t("yearCol")} 0
                     </text>
@@ -910,7 +910,7 @@ export const AnnuityPayoutCalculatorView: React.FC<Props> = () => {
             <button
               type="button"
               onClick={handleDownloadCsv}
-              className="px-3.5 py-1.5 text-xs font-semibold rounded-lg bg-slate-900 hover:bg-slate-800 text-white"
+              className="px-3.5 py-1.5 text-xs font-semibold rounded-lg bg-indigo-600 hover:bg-indigo-700 dark:bg-indigo-500 dark:hover:bg-indigo-600 text-white transition-colors"
             >
               {t("downloadCsv")}
             </button>

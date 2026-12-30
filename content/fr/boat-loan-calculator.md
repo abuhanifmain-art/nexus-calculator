@@ -1,97 +1,111 @@
 ---
-title: "Calculateur de Prêt Bateau"
-metaTitle: "Calculateur Prêt Bateau (2026) — Mensualité & TAEG"
-description: "Calculez vos mensualités, remboursements anticipés, tableau d'amortissement, comparatif 5 à 20 ans et coût annuel réel de votre financement nautique."
-metaDescription: "Simulez votre prêt bateau 2026 en euros : mensualité, tableau d'amortissement, remboursement anticipé, comparatif 5 à 20 ans et coût réel de propriété."
-metaKeywords: "calculateur de prêt bateau, financement maritime, crédit bateau, simulation crédit nautique, prêt voilier, mensualité bateau, tableau amortissement bateau"
+metaTitle: "Prêt Bateau 2026 : Mensualité, TCO & Amort."
+metaDescription: "Simulez votre prêt bateau ou yacht 2026 sur 5 à 20 ans : mensualité, tableau d'amortissement, remboursement anticipé, équité à 3 ans, port et export CSV."
 faqs:
-  - question: "Quel apport personnel les banques demandent-elles pour financer un bateau ?"
-    answer: "La plupart des organismes de financement nautique exigent un apport initial compris entre 10 % et 20 % du prix TTC du navire, et jusqu'à 25 % ou 30 % pour un bateau d'occasion âgé de plus de dix ans ou une unité hauturière. Un apport d'au moins 20 % réduit fortement le risque de valeur nette négative lié à la décote initiale et permet souvent de négocier un taux d'intérêt plus avantageux."
-  - question: "Dois-je saisir la TVA dans le champ taxe de vente si le prix du bateau est déjà affiché TTC ?"
-    answer: "Non. En France, en Belgique ou en Suisse, les annonces pour particuliers affichent des prix TTC ; notre calculateur initialise donc la taxe à 0 % en euros afin d'éviter tout double comptage. Saisissez 20 % (France), 21 % (Belgique), 8,1 % (Suisse) ou 14,975 % (Québec) uniquement sur un tarif chantier hors taxe."
-  - question: "Quelle est la différence entre un crédit bateau classique et une LOA nautique ?"
-    answer: "Avec un crédit bateau amortissable, vous devenez immédiatement propriétaire du navire dès la livraison et remboursez le capital plus les intérêts sur une durée fixe. Avec une Location avec Option d'Achat (LOA), l'organisme financier demeure propriétaire du bateau pendant le contrat et vous versez un premier loyer majoré suivi de loyers mensuels, avec une option de rachat finale. En France, la réfaction forfaitaire de 50 % de TVA sur les loyers de LOA a pris fin en novembre 2020 ; toute exonération exige désormais de justifier le temps réel passé hors des eaux territoriales de l'Union européenne."
-  - question: "Pourquoi la durée d'un prêt bateau peut-elle atteindre 15 ou 20 ans contrairement à un crédit auto ?"
-    answer: "Contrairement à une automobile dont la valeur résiduelle chute rapidement après cinq à huit ans, un voilier ou une vedette bien entretenue conserve une durée de vie structurelle de vingt à trente ans. Pour les montants élevés (souvent à partir de 50 000 € ou 75 000 €), les prêteurs maritimes accordent des amortissements longs de 12 à 15 ans, voire 20 ans sur les yachts, en prenant parfois une hypothèque maritime en garantie."
-  - question: "Quels frais annexes annuels faut-il ajouter à la mensualité du crédit bateau ?"
-    answer: "La mensualité bancaire ne couvre que l'acquisition. Selon la règle empirique des 10 %, l'entretien et l'exploitation annuels d'un bateau de plaisance représentent en moyenne 8 % à 12 % de sa valeur : anneau de port ou port à sec, assurance plaisance tous risques (obligatoire pour tout financement), carénage et antifouling, révision moteur, hivernage, carburant et taxe annuelle sur les engins maritimes à usage personnel en France (ex-DAFN dès 7 mètres ou 22 CV administratifs)."
-  - question: "Quel est l'impact d'un remboursement anticipé mensuel sur un prêt bateau ?"
-    answer: "Ajouter même 100 € à 150 € par mois directement en amortissement du capital réduit drastiquement les intérêts cumulés et raccourcit la durée de plusieurs années, particulièrement sur les crédits de 15 à 20 ans où la part d'intérêts domine les premières années."
-  - question: "Comment éviter le risque de valeur nette négative (solde supérieur à la cote du bateau) ?"
-    answer: "Un bateau neuf perd 15 % à 25 % de sa valeur dès la première année et environ 30 % en trois ans. Notre indicateur d'équité à 3 ans compare votre capital restant dû à la valeur résiduelle estimée : visez au moins 20 % d'apport et une durée de 10 à 12 ans maximum."
-  - question: "Une expertise maritime est-elle obligatoire pour obtenir un crédit bateau d'occasion ?"
-    answer: "Oui, la majorité des banques et assureurs exigent une expertise à sec indépendante (600 € à 1 500 €) pour les navires d'occasion. Le montant finançable est plafonné à la valeur vénale estimée par l'expert, et non au prix demandé par le vendeur."
+  - question: "Quelle est la mensualité d'un prêt bateau de USD 50 000 sur 15 ans à 6,99 % ?"
+    answer: "Avec USD 10 000 d'apport (20 %), 7 % de taxes (USD 3 500) et USD 1 000 de frais financés, le capital emprunté atteint USD 44 500 (89,0 % LTV). À 6,99 % sur 15 ans (180 mois), la mensualité de crédit est de USD 399,73 pour USD 27 451,37 d'intérêts totaux ; en ajoutant USD 600/mois de port, assurance, entretien et carburant, le coût mensuel réel grimpe à USD 999,73."
+  - question: "Combien d'intérêts supplémentaires coûte un crédit bateau sur 20 ans contre 5 ou 10 ans ?"
+    answer: "Allonger la durée réduit la mensualité mais fait exploser le coût du crédit. Sur USD 44 500 à 6,99 %, 5 ans coûtent USD 880,94/mois et USD 8 356,60 d'intérêts ; 10 ans coûtent USD 516,45/mois et USD 17 474,41 ; 15 ans USD 399,73/mois et USD 27 451,37 ; et 20 ans ramènent l'échéance à USD 344,74/mois tout en portant les intérêts à USD 38 237,83 (85,93 % du capital)."
+  - question: "Pourquoi les prêts bateau longs exposent-ils à une équité négative à 3 ans ?"
+    answer: "Un bateau perd généralement environ 30 % de sa valeur en trois ans tandis qu'un crédit sur 15 à 20 ans amortit très peu de capital au début. Sur le ponton de USD 50 000 financé sur 15 ans (USD 44 500 empruntés), la valeur estimée à 3 ans (USD 35 000) reste inférieure au capital restant dû de USD 38 889,97 (-USD 3 889,97). Sur un yacht de USD 250 000 sur 20 ans, le déficit atteint -USD 25 380,28."
+  - question: "Combien économisent des versements mensuels anticipés sur un financement nautique ?"
+    answer: "Ajouter un remboursement mensuel supplémentaire brise la courbe d'intérêts et sécurise la revente. Sur notre console centrale de USD 125 000 (USD 94 200 financés à 7,25 % sur 15 ans), ajouter USD 150/mois fait passer les intérêts de USD 60 585,03 à USD 44 801,89 — économisant USD 15 783,14 et supprimant 42 mois (3,5 ans) de crédit."
+  - question: "Comment la reprise d'un ancien bateau réduit-elle le montant emprunté et les taxes ?"
+    answer: "La reprise vient s'ajouter à votre apport personnel et, dans les juridictions offrant un crédit fiscal de reprise, réduit l'assiette taxable à la différence nette (Prix du Bateau moins Reprise). Sur USD 125 000 avec USD 15 000 de reprise à 7 % de taxe, la base imposable descend à USD 110 000 et économise USD 1 050 de taxes dès la signature."
+  - question: "Qu'est-ce que la « règle des 10 % » pour le coût annuel réel d'un bateau (TCO) ?"
+    answer: "Les professionnels du nautisme conseillent de budgéter 10 % à 15 % de la valeur du navire chaque année hors crédit : place de port ou port à sec, assurance plaisance, carénage, hivernage, révision moteur et carburant. Comptez environ USD 7 200/an (USD 600/mois) sur un ponton de USD 50 000 et USD 30 000/an (USD 2 500/mois) sur un croiseur de USD 250 000."
+  - question: "Quel apport et quel profil exigent les banques nautiques en 2026 ?"
+    answer: "Prévoyez généralement 10 % à 20 % d'apport personnel (20 %+ au-delà de USD 100 000 ou sur 15–20 ans), un taux d'endettement global inférieur à 35 %–43 %, une situation financière stable et une expertise maritime (survey) pour les bateaux d'occasion."
+  - question: "Puis-je exporter le tableau d'amortissement annuel et mensuel de mon prêt bateau en CSV ?"
+    answer: "Oui. Notre Calculateur de Prêt Bateau 2026 affiche l'échéancier annuel et mensuel complet, la matrice comparative 5–20 ans, la courbe de capital restant dû et un export CSV RFC-4180 prêt pour Excel ou Google Sheets."
 ---
 
-Financer un voilier, une vedette habitable ou un semi-rigide diffère nettement d'un crédit automobile classique. Entre des montants d'acquisition élevés, des durées d'amortissement qui s'étendent couramment de **5 à 20 ans**, des régimes fiscaux distincts entre tarifs hors taxe et prix TTC (en Europe comme au Canada), et des frais portuaires récurrents, la structure de l'emprunt conditionne directement le coût réel de la plaisance. Maîtriser le lien entre apport personnel, taux nominal et durée d'amortissement permet d'arbitrer lucidement entre confort de trésorerie mensuel et total des intérêts versés.
+# Calculateur de Prêt Bateau 2026 : Mensualités 5–20 Ans, Équité à 3 Ans et Budget Réel (TCO)
 
-## Formule d'amortissement d'un prêt bateau à taux fixe
+Financer un bateau paraît étonnamment léger lorsqu'un concessionnaire propose un crédit nautique sur 15 ou 20 ans, mais la mensualité bancaire ne raconte pas la moitié du budget réel. Un crédit long amortit très lentement le capital pendant que la décote maritime s'accélère durant les trois premières années, et les charges annuelles de place de port, d'assurance, de carénage, d'entretien et de carburant dépassent fréquemment le montant de la traite mensuelle. Notre **Calculateur de Prêt Bateau 2026** réunit toute l'analyse maritime dans un seul outil : **mensualité fixe**, **crédit fiscal de reprise**, **taxes et frais financés ou payés comptant**, **matrice comparative de 5 à 20 ans**, **économies par remboursement anticipé mensuel**, **diagnostic d'équité négative à 3 ans**, **budget annuel réel (TCO)** et **export CSV**.
 
-Le calcul d'un crédit nautique amortissable suit la formule financière des annuités constantes. Soit :
+Avant de valider votre offre de financement, comparez les conditions du crédit nautique avec notre [Calculatrice de Prêt Auto](/fr/calculatrices/calculatrice-pret-auto), notre [Calculatrice de Prêt Auto Neuve](/fr/calculatrices/calculatrice-de-pret-auto-neuve), notre [Calculatrice de Prêt Camping-Car](/fr/calculatrices/calculatrice-de-pret-camping-car) et notre [Calculatrice de Prêt Moto](/fr/calculatrices/calculatrice-de-pret-moto).
 
-- $P$ : prix de vente du bateau (en euros `€` ou en dollars canadiens `CAD`),
-- $t_{\text{tax}}$ : taux de taxe de vente ou de TVA sur un prix hors taxe (saisir $0$ si $P$ est déjà TTC),
-- $A$ : apport initial versé comptant lors de l'achat,
-- $r$ : taux d'intérêt nominal annuel (en décimal, soit $0,06$ pour $6\text{ \%}$),
-- $n$ : durée totale du prêt exprimée en mois.
+## Formule du Financement Nautique, de l'Amortissement et du Coût Global (TCO)
 
-### 1. Capital effectivement emprunté ($C$)
+Pour un bateau acquis au prix `P_bateau` avec un apport comptant `D`, une reprise `T`, un taux de taxe ou TVA `tau` (sur `P_bateau - T` lorsqu'un crédit de reprise s'applique) et des frais d'expertise ou de dossier `F`, intégrer taxes et frais donne le capital emprunté `L`, la mensualité `M` et le coût mensuel global `M_TCO` :
 
-$$C = P \times \left(1 + t_{\text{tax}}\right) - A$$
+$$L = P_{\text{bateau}} - D - T + \tau(P_{\text{bateau}} - T) + F, \qquad M = L \cdot \frac{r(1+r)^n}{(1+r)^n - 1}, \qquad M_{\text{TCO}} = M + E_{\text{extra}} + \frac{C_{\text{port}} + C_{\text{assur}} + C_{\text{entret}} + C_{\text{carb}}}{12}$$
 
-### 2. Mensualité constante ($M$) et coût total
+Où `r = Taux / 1200` représente le taux mensuel, `n` le nombre de mensualités (`60` à `240`) et `E_extra` tout versement anticipé mensuel. Financer `7 %` de taxe et les frais malgré un apport de `20 %` remonte immédiatement le ratio prêt/valeur (`LTV`) à **`89 %`**, exposant l'acquéreur à une dette supérieure à la cote occasion à 3 ans. Affinez fiscalité, apport et décote grâce à notre [Calculatrice de Taxe de Vente](/fr/calculatrices/calculatrice-taxe-de-vente), notre [Calculateur de TVA](/fr/calculatrices/calculateur-tva), notre [Calculateur d'Apport Initial](/fr/calculatrices/calculateur-apport-initial) et notre [Calculateur d'Amortissement](/fr/calculatrices/calculateur-amortissement).
 
-Avec un taux périodique mensuel $i = \dfrac{r}{12}$ (pour $i > 0$) :
+## Scénarios Vérifiés du Moteur 2026 sur Quatre Types d'Embarcations
 
-$$M = C \times \frac{i \cdot (1 + i)^n}{(1 + i)^n - 1}$$
+Chaque chiffre ci-dessous est calculé directement par notre moteur nautique vérifié 2026 :
 
-Si le taux est nul ($i = 0$), on obtient simplement $M = \dfrac{C}{n}$. Les intérêts totaux et le coût global de l'acquisition (apport inclus) valent :
+| Profil Bateau 2026 | Prix / Apport + Reprise / Taxe | Capital Emprunté (LTV) | Taux & Durée (+ Extra) | Mensualité Crédit | Intérêts Totaux (Gain) | Charges Mensuelles (Total TCO) | Équité à 3 Ans & Risque |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Ponton Familial** | USD 50 000 / USD 10 000 / `7 %` + USD 1k | USD 44 500 (`89,0 %`) | `6,99 %` · `15 ans` (`180m`) | **USD 399,73/mois** | USD 27 451,37 (`0`) | USD 600/m (**USD 999,73/m**) | **`-USD 3 889,97`** (`Élevé`) |
+| **Console Centrale** | USD 125 000 / USD 25k + USD 15k repr. | USD 94 200 (`75,4 %`) | `7,25 %` · `15 ans` (+USD 150) | **USD 859,92/mois** (USD 1 009,92) | **USD 44 801,89** (`-USD 15 783,14`) | USD 1 350/m (**USD 2 359,92/m**) | **`+USD 10 967,10`** (`Faible`) |
+| **Vedette Croisière** | USD 250 000 / USD 50 000 / `6 %` + USD 2,5k | USD 217 500 (`87,0 %`) | `6,75 %` · `20 ans` (`240m`) | **USD 1 653,79/mois** | **USD 179 410,01** (`82,5 %` cap.) | USD 2 500/m (**USD 4 153,79/m**) | **`-USD 25 380,28`** (`Élevé`) |
+| **Coque Occasion** | USD 22 000 / USD 4 400 / `6 %` + USD 500 | USD 19 420 (`88,3 %`) | `7,99 %` · `7 ans` (+USD 50) | **USD 302,59/mois** (USD 352,59) | **USD 4 853,33** (`-USD 1 144,02`) | USD 300/m (**USD 652,59/m**) | **`+USD 5 029,52`** (`Faible`) |
 
-$$I_{\text{total}} = (M \times n) - C \qquad \text{et} \qquad K_{\text{total}} = A + (M \times n)$$
+Voyez ensuite l'effet de la durée de `5` à `20` ans sur notre **prêt ponton de `USD 44 500` à `6,99 %`** :
 
-Chaque échéance reste constante, mais la part d'intérêts diminue au fil des mois à mesure que le capital restant dû s'amortit.
+| Durée du Prêt Bateau | Mensualité Fixe | Intérêts Totaux | Intérêts / Capital | Coût Total Remboursé |
+| :--- | :--- | :--- | :--- | :--- |
+| **5 Ans (`60 mois`)** | **USD 880,94/mois** | **USD 8 356,60** | `18,78 %` | USD 52 856,60 |
+| **10 Ans (`120 mois`)** | **USD 516,45/mois** | **USD 17 474,41** | `39,27 %` | USD 61 974,41 |
+| **12 Ans (`144 mois`)** | **USD 457,39/mois** | **USD 21 364,51** | `48,01 %` | USD 65 864,51 |
+| **15 Ans (`180 mois`)** | **USD 399,73/mois** | **USD 27 451,37** | `61,69 %` | USD 71 951,37 |
+| **20 Ans (`240 mois`)** | **USD 344,74/mois** | **USD 38 237,83** | **`85,93 %`** | USD 82 737,83 |
 
-## Exemple chiffré : financement d'une vedette neuve de 50 000 € HT
+Trois réalités financières s'imposent immédiatement :
 
-Supposons l'achat d'un bateau neuf au tarif chantier hors taxe de **$50\,000\text{ €}$**, soumis à la TVA française de **$20\text{ \%}$**, avec un apport initial de **$12\,000\text{ €}$** ($20\text{ \%}$ du prix TTC), un taux nominal fixe de **$6,0\text{ \%}$** et une durée de **$120$ mois ($10$ ans)**.
+- **Les frais de port et d'entretien dépassent souvent le crédit :** Sur le ponton de `USD 50 000`, `USD 7 200/an` (`USD 600/mois`) d'anneau, assurance, mécanique et essence transforment une traite de `USD 399,73` en **`USD 999,73/mois` (`USD 11 996,76/an`)**. Sur la vedette de `USD 250 000`, `USD 30 000/an` de charges portent le budget total à **`USD 4 153,79/mois`**.
+- **Emprunter sur 20 ans double presque le coût des intérêts :** Passer de `10` à `20` ans sur `USD 44 500` économise `USD 171,71/mois` au prix de **`USD 20 763,42` d'intérêts en plus** (`USD 38 237,83` contre `USD 17 474,41`). Sur la vedette à `USD 250 000`, les intérêts atteignent **`USD 179 410,01`**.
+- **Reprise et remboursement anticipé sécurisent votre revente :** Associer `USD 15 000` de reprise (`75,36 %` LTV) et `USD 150/mois` supplémentaires sur la console centrale supprime **42 mois**, économise **`USD 15 783,14`** et dégage **`+USD 10 967,10`** d'équité positive dès la 3e année.
 
-### Étape 1 : Capital à financer
-- **TVA ($20\text{ \%}$)** : $50\,000 \times 0,20 = 10\,000\text{ €}$, portant le prix TTC à **$60\,000\text{ €}$**.
-- **Capital emprunté** : $C = 60\,000 - 12\,000 = \mathbf{48\,000\text{ €}}$.
+## Arbitrer les Modes de Financement et Maîtriser Votre Budget Plaisance
 
-### Étape 2 : Mensualité fixe
-- **Taux mensuel** : $i = \dfrac{0,06}{12} = 0,005$ ($0,5\text{ \%}$ par mois).
-- **Facteur de capitalisation** : $(1 + 0,005)^{120} \approx 1,819397$.
-- **Échéance mensuelle** :
+Vérifiez toujours le taux effectif et la place de la plaisance dans vos finances personnelles :
 
-$$M = 48\,000 \times \frac{0,005 \times 1,819397}{1,819397 - 1} \approx \mathbf{532,90\text{ € / mois}}$$
+- **Audit du taux, des mensualités et des alternatives :** Comparez crédit nautique affecté, prêt personnel et offres promotionnelles avec notre [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret), [Calculateur de Prêt Personnel](/fr/calculatrices/calculateur-pret-personnel), [Calculatrice de Paiement](/fr/calculatrices/calculatrice-de-paiement), [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement), [Calculateur TAEG](/fr/calculatrices/calculateur-taeg), [Calculatrice de Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet), [Calculateur d'Intérêt Simple](/fr/calculatrices/calculateur-d-interet-simple), [Calculatrice Remise en Argent ou Taux Bas](/fr/calculatrices/calculatrice-remise-en-argent-ou-taux-bas) et [Calculatrice Financière](/fr/calculatrices/calculatrice-financiere).
+- **Équilibre budgétaire et taux d'endettement :** Assurez-vous que votre coût mensuel réel `M_TCO` respecte vos objectifs d'épargne avec notre [Calculateur de Budget](/fr/calculatrices/calculateur-budget), [Calculateur de Ratio d'Endettement](/fr/calculatrices/calculateur-ratio-endettement), [Calculateur de Consolidation de Dettes](/fr/calculatrices/calculateur-de-consolidation-de-dettes), [Calculateur de Remboursement de Dette](/fr/calculatrices/calculateur-remboursement-dette) et [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne).
 
-### Étape 3 : Bilan financier complet
-- **Total remboursé à la banque** : $532,8984 \times 120 = \mathbf{63\,947,81\text{ €}}$.
-- **Intérêts totaux** : $I_{\text{total}} = 63\,947,81 - 48\,000 = \mathbf{15\,947,81\text{ €}}$ (soit $33,2\text{ \%}$ du capital emprunté).
-- **Coût global (apport inclus)** : $K_{\text{total}} = 12\,000 + 63\,947,81 = \mathbf{75\,947,81\text{ €}}$.
+## Cinq Réflexes Essentiels Avant de Signer un Prêt Bateau en 2026
 
-*Sensibilité au taux* : sur ce prêt de $48\,000\text{ €}$ sur $10$ ans, passer de $5,5\text{ \%}$ à $7,5\text{ \%}$ relève la mensualité de $520,93\text{ €}$ à $569,77\text{ €}$ et alourdit les intérêts de **$5\,861,08\text{ €}$** ($14\,511,14\text{ €}$ contre $20\,372,22\text{ €}$).
+1. **Réglez taxes et frais de mise en main au comptant :** Éviter de financer `USD 4 500` de taxes et frais sur 15 ans maintient le LTV à `80 %` et réduit fortement le risque de solde négatif.
+2. **Empruntez sur 15 ans sans pénalité, remboursez au rythme de 10 ans :** Vérifiez l'absence d'indemnités de remboursement anticipé puis versez `USD 100–USD 150/mois` supplémentaires pour économiser plus de `USD 15 000`.
+3. **Adaptez la durée à votre temps de détention réel :** Si vous changez d'unité tous les `5–7` ans, un prêt sur `20` ans impose presque toujours de rajouter du cash lors de la revente.
+4. **Exigez une expertise maritime indépendante en occasion :** Le contrôle d'osmose, d'humidité et des compressions moteurs évite des factures cachées de plusieurs dizaines de milliers d'euros.
+5. **Provisionnez la règle des 10 % annuels dès le premier jour :** Intégrez anneau, assurance, carénage et carburant dans votre budget mensuel et archivez l'export CSV chaque année.
 
-## Impact de la durée sur un emprunt de 48 000 € à 6,0 %
+## Questions Fréquentes (FAQ)
 
-| Durée du Prêt | Mensualité | Intérêts Totaux | Intérêts / Capital | Coût Total (avec apport) | Unité Habituelle |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **5 ans** ($60$ mois) | **$927,97\text{ €}$** | $7\,678,47\text{ €}$ | $16,0\text{ \%}$ | $67\,678,47\text{ €}$ | Semi-rigide ou petit hors-bord |
-| **10 ans** ($120$ mois) | **$532,90\text{ €}$** | $15\,947,81\text{ €}$ | $33,2\text{ \%}$ | $75\,947,81\text{ €}$ | Vedette côtière ou voilier de 8–10 m |
-| **15 ans** ($180$ mois) | **$405,05\text{ €}$** | $24\,909,23\text{ €}$ | $51,9\text{ \%}$ | $84\,909,23\text{ €}$ | Voilier habitable ou croiseur récent |
-| **20 ans** ($240$ mois) | **$343,89\text{ €}$** | $34\,532,86\text{ €}$ | $71,9\text{ \%}$ | $94\,532,86\text{ €}$ | Yacht ou unité hauturière |
+### Quelle est la mensualité d'un prêt bateau de USD 50 000 sur 15 ans à 6,99 % ?
 
-Allonger le crédit de $10$ à $20$ ans réduit la mensualité de $189,01\text{ €}$ ($-35,5\text{ \%}$), mais fait plus que doubler le poids des intérêts ($+18\,585,05\text{ €}$).
+Avec `USD 10 000` d'apport (`20 %`) et en finançant `7 %` de taxe (`USD 3 500`) plus `USD 1 000` de frais, le prêt atteint **`USD 44 500`** (`89,0 %` LTV). À `6,99 %` sur `180` mois, l'échéance est de **`USD 399,73/mois`** (`USD 27 451,37` d'intérêts) et le coût réel incluant `USD 600/mois` de charges nautiques atteint **`USD 999,73/mois`**.
 
-## Conseils pratiques et pièges du financement maritime
+### Combien d'intérêts supplémentaires coûte un crédit bateau sur 20 ans contre 5 ou 10 ans ?
 
-1. **Éviter le double comptage de la TVA** : en France, en Belgique ou en Suisse, les prix affichés pour les particuliers incluent déjà la TVA ($20\text{ \%}$, $21\text{ \%}$ ou $8,1\text{ \%}$) : saisissez alors $0\text{ \%}$ dans le champ taxe. Au Québec ou sur un tarif chantier hors taxe, indiquez le taux exact ($14,975\text{ \%}$ pour TPS + TVQ au Québec) afin d'intégrer la fiscalité au montant financé.
-2. **Comparer les offres via le TAEG** : le taux nominal ne comprend ni les frais de dossier bancaire, ni l'inscription d'hypothèque maritime ou de francisation, ni l'assurance emprunteur facultative. Arbitrez toujours sur le **Taux Annuel Effectif Global (TAEG)** et le coût total assurance incluse.
-3. **Anticiper la décote initiale** : un bateau neuf perd $15\text{ \%}$ à $25\text{ \%}$ de sa valeur dès la première année. Un emprunt sur $15$ à $20$ ans avec moins de $15\text{ \%}$ d'apport crée un risque de solde bancaire supérieur à la valeur de revente du navire.
-4. **Prévoir l'expertise maritime sur l'occasion** : les prêteurs et assureurs exigent quasi systématiquement une expertise à sec ($600\text{ €}$ à $1\,500\text{ €}$) contrôlant l'absence d'osmose, l'état du moteur et la valeur vénale réelle.
-5. **Provisionner la règle des 10 % annuels** : ajoutez environ $10\text{ \%}$ par an de la valeur du bateau pour couvrir place de port, assurance plaisance, carénage, entretien mécanique et taxe annuelle de navigation.
+Pour `USD 44 500` à `6,99 %`, `5` ans coûtent `USD 880,94/mois` (`USD 8 356,60` d'intérêts), `10` ans `USD 516,45/mois` (`USD 17 474,41`), `15` ans `USD 399,73/mois` (`USD 27 451,37`) et `20` ans `USD 344,74/mois` avec **`USD 38 237,83`** d'intérêts (`85,93 %` du principal).
 
-## Calculatrices de Crédit et Budget Complémentaires
+### Pourquoi les prêts bateau longs exposent-ils à une équité négative à 3 ans ?
 
-Comparez votre projet nautique avec notre [Calculatrice de Prêt Auto](/fr/calculatrices/calculatrice-pret-auto), [Calculatrice de Prêt Camping-Car](/fr/calculatrices/calculatrice-de-pret-camping-car), [Calculatrice de Prêt Moto](/fr/calculatrices/calculatrice-de-pret-moto), [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret), [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement), [Calculateur de TAEG](/fr/calculatrices/calculateur-taeg) et [Calculateur de Budget Mensuel](/fr/calculatrices/calculateur-budget).
+Parce que la décote atteint environ `30 %` sur les trois premières années pendant que l'amortissement sur 15–20 ans progresse très lentement. Sur notre ponton (`USD 44 500` sur `15` ans), la valeur à 3 ans (`USD 35 000`) est inférieure de **`-USD 3 889,97`** au solde dû (`USD 38 889,97`) ; sur la vedette sur `20` ans, l'écart atteint **`-USD 25 380,28`**.
+
+### Combien économisent des versements mensuels anticipés sur un financement nautique ?
+
+Verser `USD 150/mois` de plus sur la console centrale (`USD 94 200` à `7,25 %` sur `15` ans) ramène les intérêts de `USD 60 585,03` à `USD 44 801,89` — soit **`USD 15 783,14` d'économie** et **42 mois** gagnés. Sur la coque d'occasion (`USD 19 420`), `USD 50/mois` économisent `USD 1 144,02` et `15` mois.
+
+### Comment la reprise d'un ancien bateau réduit-elle le montant emprunté et les taxes ?
+
+Lorsqu'un crédit fiscal de reprise s'applique, la taxe porte sur `Prix - Valeur de Reprise`. Une reprise de `USD 15 000` sur `USD 125 000` à `7 %` réduit la base taxable à `USD 110 000` et fait gagner **`USD 1 050`** de taxes immédiates.
+
+### Qu'est-ce que la « règle des 10 % » pour le coût annuel réel d'un bateau (TCO) ?
+
+Elle consiste à prévoir `10 %` à `15 %` de la valeur du bateau chaque année pour port, assurance, carénage, entretien et carburant : `USD 7 200/an` sur un ponton de `USD 50 000`, `USD 16 200/an` sur une console centrale de `USD 125 000` et `USD 30 000/an` sur une vedette de `USD 250 000`.
+
+### Quel apport et quel profil exigent les banques nautiques en 2026 ?
+
+En règle générale, `10 %` à `20 %` d'apport (`20 %+` au-delà de `USD 100 000` ou sur longue durée), un taux d'endettement maîtrisé (`35 %–43 %` max) et une expertise maritime sur l'occasion.
+
+### Puis-je exporter le tableau d'amortissement annuel et mensuel de mon prêt bateau en CSV ?
+
+Oui. Le calculateur fournit le détail annuel et mensuel complet, la matrice 5–20 ans et un téléchargement CSV RFC-4180 compatible Excel et Google Sheets.

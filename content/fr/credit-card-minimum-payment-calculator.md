@@ -1,94 +1,102 @@
 ---
-title: "Calculatrice de Paiement Minimum par Carte de Crédit"
-metaTitle: "Paiement Minimum Carte de Crédit (2026) — Simulateur"
-description: "Simulez la durée réelle et les intérêts cumulés du paiement minimum de votre carte de crédit, comparez l'objectif 3 ans, une mensualité fixe ou un transfert 0 %."
-metaDescription: "Simulez le paiement minimum d'une carte de crédit (2026) : durée réelle, intérêts cumulés, objectif 3 ans, transfert de solde 0 % et export Excel CSV."
-metaKeywords: "calculatrice paiement minimum carte de crédit, coût crédit renouvelable, intérêts carte de crédit, rembourser solde carte bancaire, transfert de solde 0"
+metaTitle: "Paiement Minimum Carte Crédit 2026 : Coût Réel"
+metaDescription: "Simulez le paiement minimum de carte de crédit 2026 : durée réelle, intérêts cumulés, objectif 3 ans, mensualité fixe, transfert à 0 % et export CSV."
 faqs:
-  - question: "Pourquoi le paiement minimum d'une carte de crédit met-il parfois plus de 15 ou 20 ans à rembourser une dette modeste ?"
-    answer: "Le paiement minimum n'est pas une mensualité fixe, mais un faible pourcentage (souvent 2 % à 3 %) recalculé chaque mois sur le solde décroissant. Avec un taux d'intérêt annuel de 19,99 % (soit 1,67 % d'intérêt par mois), un paiement minimum de 2,5 % n'affecte que 0,83 % au remboursement du capital. À mesure que le solde baisse, la mensualité exigée diminue elle aussi, étirant la queue d'amortissement sur deux décennies."
-  - question: "Qu'advient-il du délai de grâce sans intérêt de 21 jours lorsque je ne paie que le minimum ?"
-    answer: "Dès que vous ne réglez pas l'intégralité (100 %) du solde de votre relevé mensuel avant la date d'échéance, vous perdez immédiatement le bénéfice du délai de grâce sans intérêt, non seulement sur le solde reporté, mais aussi sur tous vos nouveaux achats. Chaque nouvel achat effectué avec cette carte commence alors à produire des intérêts quotidiens dès le jour même de la transaction."
-  - question: "Pourquoi le paiement minimum des cartes de crédit est-il passé à 5 % au Québec ?"
-    answer: "Afin de lutter contre le surendettement chronique lié aux paiements minimums de 2 % ou 3 %, la Loi sur la protection du consommateur du Québec a imposé une hausse graduelle du versement minimum jusqu'au seuil de 5 % du solde pour tous les comptes de cartes de crédit. Cette règle réduit de plus de moitié la durée totale de remboursement et les frais d'intérêts cumulés."
-  - question: "Comment la loi encadre-t-elle le remboursement minimum des crédits renouvelables en France et en Belgique ?"
-    answer: "En France, la loi Lagarde interdit les crédits renouvelables perpétuels : chaque échéance doit obligatoirement comprendre un amortissement minimal du capital permettant de solder la dette en un maximum de 36 mois (pour un crédit inférieur ou égal à 3 000 €) ou de 60 mois (au-delà de 3 000 €). En Belgique, la loi impose en outre une remise à zéro (zéroisation) périodique complète du solde."
-  - question: "Comment sont calculés les intérêts sur les avances de fonds ou retraits d'espèces par carte de crédit ?"
-    answer: "Contrairement aux achats courants, les avances d'espèces aux distributeurs et les virements depuis une carte de crédit ne bénéficient d'aucun délai de grâce, même si vous payez votre relevé en totalité à la fin du mois. Les intérêts courent dès la seconde du retrait, souvent à un taux annuel majoré (22 % à 24,99 %) assorti de frais fixes par opération."
-  - question: "Comment fonctionne la cible de remboursement sur 3 ans (36 mois) ?"
-    answer: "Notre tableau d'avertissement calcule instantanément la mensualité fixe requise pour ramener votre solde à 0 €/$ en exactement 36 mois, ainsi que l'économie totale d'intérêts par rapport au paiement minimum décroissant."
-  - question: "Un transfert de solde à 0 % est-il réellement rentable malgré les frais de 2 % à 3 % ?"
-    answer: "Oui, à condition de solder la totalité avant la fin de la période promotionnelle (12 à 18 mois). Des frais uniques de 2 % à 3 % représentent une fraction minime des intérêts annuels de 20 % à 25 % facturés sur un solde renouvelable."
-  - question: "Quel impact a le taux d'utilisation de ma carte sur ma cote de crédit ?"
-    answer: "Dépasser 30 % de votre limite de crédit pèse fortement sur votre dossier de crédit. En renseignant votre plafond dans la calculatrice, vous visualisez le nombre exact de mois nécessaires pour redescendre sous 30 % puis sous 10 %."
+  - question: "Combien de temps et d'intérêts coûte le paiement minimum sur EUR 5 000 à 19,80 % ?"
+    answer: "Dans notre scénario européen renouvelable (EUR 5 000 à 19,80 % nominal / 21,70 % TAEG avec minimum décroissant de 3 %, soit EUR 150 le 1er mois), ne régler que le minimum étire le remboursement sur 168 mois (14 ans) et coûte EUR 5 352,65 d'intérêts — plus que le capital emprunté (EUR 10 352,65 remboursés au total)."
+  - question: "Que gagne-t-on en figeant simplement la première mensualité minimum sans la laisser baisser ?"
+    answer: "Maintenir fixe la mensualité initiale est le levier le plus efficace contre le crédit renouvelable. Sur EUR 5 000 à 19,80 %, payer EUR 150 fixes chaque mois réduit la durée de 168 à 49 mois (119 mois gagnés) et économise EUR 3 033,56 d'intérêts. Sur USD 7 500 à 24,99 %, figer USD 231,19 ramène le délai de 243 à 55 mois et économise USD 8 902,84."
+  - question: "À quoi sert l'encadré d'alerte sur 3 ans (CARD Act) et quel gain procure-t-il ?"
+    answer: "L'encadré réglementaire sur 36 mois oppose le paiement minimum à la mensualité fixe exacte pour solder la carte en 3 ans. Sur EUR 5 000 à 19,80 %, passer à EUR 185,31/mois solde la dette en 36 mois en économisant EUR 3 681,53 et 132 mois ; sur USD 7 500 à 24,99 %, USD 298,16/mois économisent USD 10 796,70 et 207 mois."
+  - question: "Pourquoi une règle de minimum fixe à 2,5 % est-elle encore plus piège que 1 % + intérêts ?"
+    answer: "Au-delà de 20 % d'intérêt, un pourcentage forfaitaire de 2,5 % amortit à peine le capital. Sur USD 5 000 à 21,99 % (USD 125 le 1er mois : USD 91,62 d'intérêts pour seulement USD 33,38 de capital), la dette traîne 314 mois (26,17 ans) et coûte USD 11 799,20 d'intérêts."
+  - question: "Quel est le gain d'un transfert de solde à 0 % face à un prêt personnel de regroupement ?"
+    answer: "Sur EUR 5 000 à 19,80 %, un transfert à 0 % sur 12 mois avec 2 % de frais (EUR 100) demande EUR 425/mois et économise EUR 5 252,65 vs. minimums ; pour une mensualité douce, un prêt fixe sur 36 mois à 6,50 % ne coûte que EUR 153,25/mois (EUR 516,82 d'intérêts) et économise EUR 4 835,83."
+  - question: "Combien coûte le paiement minimum sur USD 7 500 à 24,99 % ou USD 15 000 à 27,99 % ?"
+    answer: "Sur USD 7 500 à 24,99 % (1 % + intérêts), le minimum dure 243 mois (20,25 ans) pour USD 14 030,43 d'intérêts ; sur USD 15 000 à 27,99 %, il dure 317 mois (26,42 ans) et accumule USD 33 314,69 d'intérêts (USD 48 314,69 remboursés)."
+  - question: "En combien de temps descend-on sous 30 % et 10 % d'utilisation du plafond de carte ?"
+    answer: "À 75 % d'utilisation (USD 7 500 / USD 10 000), le minimum décroissant met 92 mois pour passer sous 30 %, tandis que l'objectif 3 ans (USD 298,16/mois) franchit 30 % au 25e mois et 10 % au 33e mois."
+  - question: "Un paiement minimum trop faible peut-il déclencher un amortissement négatif ?"
+    answer: "Oui. Lorsque le minimum forfaitaire est inférieur aux intérêts mensuels (Solde * Taux / 12), l'écart s'ajoute au capital chaque mois et votre dette augmente indéfiniment."
 ---
 
-Se contenter d'acquitter le **paiement minimum** inscrit sur le relevé mensuel d'une carte de crédit ou d'un crédit renouvelable est l'un des pièges financiers les plus coûteux pour un ménage. Conçu par les établissements émetteurs pour maintenir le compte en règle sans défaut de paiement, ce versement minimal est calibré de telle sorte qu'il couvre à peine les intérêts mensuels facturés (dont le TAEG oscille entre **19 % et 22,99 %**) et n'amortit qu'une fraction infime du capital emprunté.
+# Calculatrice de Paiement Minimum Carte de Crédit 2026 : Piège Renouvelable, Objectif 3 Ans et Gains
 
-## La mécanique mathématique du piège du paiement minimum
+Les paiements minimums de cartes de crédit et crédits renouvelables sont calibrés pour maximiser les intérêts perçus par l'émetteur tout en affichant une petite mensualité séduisante. Sur `EUR 5 000` à `19,80 %` avec un minimum décroissant de `3 %` (`EUR 150` au départ), laisser la mensualité diminuer chaque mois étire le remboursement sur **14 ans (`168` mois)** et engloutit **`EUR 5 352,65` d'intérêts** — davantage que le capital emprunté. Notre **Calculatrice de Paiement Minimum Carte de Crédit 2026** révèle le coût exact de chaque stratégie : **minimum décroissant (`1 % + intérêts` ou `2 %–5 %` forfaitaire)**, **blocage de la 1re mensualité**, **mensualité fixe choisie**, **encadré réglementaire sur 3 ans (CARD Act)**, **transfert à 0 %**, **rachat par prêt personnel**, **jalons d'utilisation (30 % / 10 %)** et **export CSV**.
 
-Pour comprendre pourquoi une dette de quelques milliers d'euros ou de dollars s'éternise sur quinze à vingt-cinq ans, il faut examiner les trois équations appliquées chaque mois par l'algorithme bancaire.
+Si vous remboursez plusieurs cartes en parallèle, organisez votre plan complet dans nos outils [Remboursement Cartes de Crédit](/fr/calculatrices/remboursement-cartes-de-credit), [Calculateur de Remboursement de Dette](/fr/calculatrices/calculateur-remboursement-dette), [Calculateur de Consolidation de Dettes](/fr/calculatrices/calculateur-de-consolidation-de-dettes) et [Calculateur de Ratio d'Endettement](/fr/calculatrices/calculateur-ratio-endettement).
 
-### 1. Calcul des intérêts mensuels sur le solde
+## Formule du Paiement Minimum Décroissant et de la Mensualité Objectif 36 Mois
 
-À partir du taux annuel ($i_{\text{annuel}}$), la banque applique un taux périodique mensuel $r_m = \frac{i_{\text{annuel}}}{12}$ (ou un taux journalier $\frac{i_{\text{annuel}}}{365}$ multiplié par le nombre de jours du cycle) au solde restant dû du mois précédent ($S_{t-1}$) :
+Avec un solde initial `B_0`, un taux mensuel `r = Taux / 1200`, un pourcentage minimum `p`, un plancher fixe `F_min` (`EUR 25–USD 35`) et l'échéance `k`, les deux formules bancaires et la mensualité fixe soldant la carte en `36` mois `M_36` s'écrivent :
 
-$$I_t = S_{t-1} \times \frac{i_{\text{annuel}}}{12}$$
+$$M_{\min,k} = \max\Bigl(F_{\min},\; p B_{k-1} + \mathbf{1}_{\text{plusInt}} \cdot r B_{k-1}\Bigr), \qquad B_k = B_{k-1}(1+r) - M_{\min,k}, \qquad M_{36} = B_0 \cdot \frac{r(1+r)^{36}}{(1+r)^{36} - 1}$$
 
-### 2. Formule du paiement minimum exigé ($M_{\text{min}, t}$)
+La capitalisation mensuelle alourdit fortement le taux effectif : `19,80 %` nominal équivaut à **`21,70 %` TAEG**, `24,99 %` à **`28,06 %` EAR** (`USD 5,13/jour` d'intérêts au mois 1 sur `USD 7 500`) et `27,99 %` à **`31,88 %` EAR**. Vérifiez les taux effectifs avec notre [Calculateur TAEG](/fr/calculatrices/calculateur-taeg), [Calculatrice de Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet), [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes) et [Calculateur d'Intérêt Simple](/fr/calculatrices/calculateur-d-interet-simple).
 
-Selon la juridiction et l'émetteur de la carte, l'échéance minimale correspond au plus élevé entre un pourcentage du solde ($p$, compris entre 2 % et 5 %) et un plancher forfaitaire ($M_{\text{plancher}}$, généralement 10 $ à 25 $/€) :
+## Scénarios Vérifiés du Moteur 2026 sur Quatre Profils de Cartes
 
-$$M_{\text{min}, t} = \max\left(S_{t-1} \times p,\; M_{\text{plancher}}\right)$$
+Toutes les simulations suivantes sont vérifiées directement par notre moteur 2026 :
 
-Certaines banques appliquent la variante du « 1 % de capital plus intérêts du mois » : $M_{\text{min}, t} = \max(0{,}01 \times S_{t-1} + I_t,\; M_{\text{plancher}})$. Le capital réellement remboursé durant le mois $t$ se limite à $C_t = M_{\text{min}, t} - I_t$, et le nouveau solde devient $S_t = S_{t-1} - C_t$.
+| Profil Carte 2026 | Solde / Taux / Règle Minimum | Minimum Seul (Durée & Intérêts) | Figer Mois 1 (Gain) | Objectif 3 Ans (Mens. & Intérêts) | Transfert 0 % (Gain Net) | Prêt 36 Mois (Gain Net) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Renouvelable Europe** | EUR 5 000 à `19,80 %` (`3 %` plat) | **`168 m`** (`14,0 a.`) / **EUR 5 352,65** | EUR 150,00 -> `49 m` (**-EUR 3 033,56**) | **EUR 185,31/m** / EUR 1 671,12 (**-EUR 3 681,53**) | `12m / 2 %` @ EUR 425,00 (**-EUR 5 252,65**) | `6,50 %` @ EUR 153,25 (**-EUR 4 835,83**) |
+| **Carte US Standard** | USD 7 500 à `24,99 %` (`1 % + int`) | **`243 m`** (`20,3 a.`) / **USD 14 030,43** | USD 231,19 -> `55 m` (**-USD 8 902,84**) | **USD 298,16/m** / USD 3 233,73 (**-USD 10 796,70**) | `18m / 3 %` @ USD 429,17 (**-USD 13 805,43**) | `9,99 %` @ USD 241,97 (**-USD 12 819,55**) |
+| **Carte Moyenne 2,5 %** | USD 5 000 à `21,99 %` (`2,5 %` plat) | **`314 m`** (`26,2 a.`) / **USD 11 799,20** | USD 125,00 -> `73 m` (**-USD 7 709,14**) | **USD 190,93/m** / USD 1 873,35 (**-USD 9 925,85**) | `18m / 3 %` @ USD 286,11 (**-USD 11 649,20**) | `8,99 %` @ USD 158,98 (**-USD 11 076,08**) |
+| **Forte Dette 28 %** | USD 15 000 à `27,99 %` (`1 % + int`) | **`317 m`** (`26,4 a.`) / **USD 33 314,69** | USD 499,88 -> `53 m` (**-USD 22 217,22**) | **USD 620,37/m** / USD 7 333,42 (**-USD 25 981,27**) | `18m / 3 %` @ USD 858,33 (**-USD 32 864,69**) | `10,99 %` @ USD 491,01 (**-USD 30 638,34**) |
 
-### 3. Équation du désendettement par mensualité fixe constante
+Quatre enseignements majeurs se dégagent immédiatement :
 
-À l'inverse, si vous remplacez le paiement minimum décroissant par un **virement mensuel fixe** ($M$, supérieur aux intérêts du premier mois $I_1$), le nombre exact de mois ($N$) nécessaires pour ramener votre dette à zéro se calcule par la formule logarithmique d'amortissement :
+- **Bloquer la 1re mensualité élimine 63 % à 67 % des intérêts sans aucun effort budgétaire supplémentaire :** Sur `EUR 5 000` à `19,80 %`, payer `EUR 150` fixes chaque mois ramène le délai de **`168` à `49` mois** (`EUR 3 033,56` gagnés) ; sur `USD 15 000` à `27,99 %`, figer `USD 499,88` coupe de **`317` à `53` mois** (`USD 22 217,22` gagnés).
+- **L'objectif 36 mois multiplie l'économie avec un léger effort mensuel :** Ajouter `EUR 35,31/mois` sur le scénario européen (`EUR 185,31/mois`) économise **`EUR 3 681,53`** et **11 années** ; sur `USD 7 500`, `USD 298,16/mois` économisent **`USD 10 796,70`** et **207 mois**.
+- **Un prêt amortissable à 6,5 %–10 % coûte la même mensualité et divise les intérêts par dix :** Refinancer `EUR 5 000` à `6,50 %` sur `36` mois revient à **`EUR 153,25/mois`** — presque identique au minimum initial de `EUR 150` — mais abaisse les intérêts de `EUR 5 352,65` à **`EUR 516,82`** (**`EUR 4 835,83` d'économie**).
+- **L'utilisation élevée pèse longtemps sur votre profil :** Partant à `83,33 %` (`EUR 5 000 / EUR 6 000`), le minimum demande `76` mois pour redescendre sous `30 %`, contre **26 mois** avec le plan 3 ans.
 
-$$N = \frac{-\ln\left(1 - \frac{S_0 \cdot r_m}{M}\right)}{\ln(1 + r_m)}$$
+## Alternatives de Rachat et Rééquilibrage Budgétaire
 
-## Étude de cas chiffrée : un solde de 5 000 $ / € à un taux de 19,99 %
+Transformez vos intérêts perdus en épargne durable en combinant ces simulateurs :
 
-Prenons un titulaire de carte de crédit affichant un solde débiteur de **5 000 $** (ou €) au taux annuel standard de **19,99 %**, qui cesse tout nouvel achat sur sa carte. Le taux d'intérêt mensuel est de $r_m = \frac{0{,}1999}{12} \approx 0{,}0166583$ (**1,6658 % par mois**).
+- **Financements amortissables de substitution :** Comparez un rachat à taux fixe via notre [Calculateur de Prêt Personnel](/fr/calculatrices/calculateur-pret-personnel), [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret), [Calculatrice de Paiement](/fr/calculatrices/calculatrice-de-paiement), [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement), [Calculateur HELOC](/fr/calculatrices/calculateur-heloc), [Calculatrice de Prêt Étudiant](/fr/calculatrices/calculatrice-pret-etudiant) et [Calculatrice Financière](/fr/calculatrices/calculatrice-financiere).
+- **Optimisation du budget et reconstitution de l'épargne :** Dégagez les `EUR 35–USD 100/mois` requis avec le [Calculateur de Budget](/fr/calculatrices/calculateur-budget), [Calculateur Salaire Brut Net](/fr/calculatrices/calculateur-salaire-brut-net) et [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire), puis bâtissez votre réserve dans la [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne), [Calculatrice de Compte d'Épargne à Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement), [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation) et [Calculateur de Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net).
 
-### Scénario A : Le piège du paiement minimum à 2,5 % du solde (plancher de 15 $)
+## Cinq Actions Immédiates pour Sortir du Piège Minimum en 2026
 
-1. **Premier mois** :
-   - Paiement minimum réclamé : $5\,000 \times 0{,}025 = \mathbf{125{,}00\text{ \$}}$
-   - Intérêts facturés par la banque : $5\,000 \times 0{,}0166583 = \mathbf{83{,}29\text{ \$}}$
-   - Capital réellement remboursé : $125{,}00 - 83{,}29 = \mathbf{41{,}71\text{ \$}}$ (66,6 % de votre paiement s'évapore en intérêts).
-   - Nouveau solde au début du mois 2 : $5\,000 - 41{,}71 = \mathbf{4\,958{,}29\text{ \$}}$.
-2. **Effet de ralentissement sur la durée totale** :
-   Au mois 2, le paiement minimum baisse à $123{,}96\text{ \$}$ et continue de diminuer chaque mois jusqu'au plancher de 15 $. À ce rythme, il faut **243 mois (20 ans et 3 mois)** pour solder les 5 000 $, pour un total de **7 826 $ d'intérêts** (**12 826 $** déboursés au total).
+1. **Remplacez le prélèvement « minimum » par un virement mensuel fixe dès aujourd'hui :** Figer même votre montant actuel économise plus de `60 %` des intérêts.
+2. **Suspendez tout nouvel achat sur une carte non soldée :** Un solde reporté supprime la période de grâce et génère des intérêts dès le jour de l'achat.
+3. **Vérifiez la faisabilité d'un transfert à 0 % avant la fin de promotion :** Assurez-vous de pouvoir payer `Solde * (1 + frais) / mois` afin d'éviter le retour à `20 %–28 %`.
+4. **Comparez un prêt personnel fixe sur 36 mois au-delà de EUR 4 000 :** Passer de `20 %–25 %` à `6,5 %–10 %` coupe `85 %–90 %` des frais financiers.
+5. **Téléchargez le tableau CSV annuel et suivez la baisse de votre solde :** Voir le capital reculer chaque mois entretient la discipline jusqu'au solde zéro.
 
-### Scénario B : La puissance d'une mensualité fixe de 200 $ / mois
+## Questions Fréquentes (FAQ)
 
-Si cet emprunteur verse un montant fixe de **200 $ chaque mois** sans jamais réduire son effort à mesure que le solde diminue :
+### Combien de temps et d'intérêts coûte le paiement minimum sur EUR 5 000 à 19,80 % ?
 
-$$\frac{S_0 \cdot r_m}{M} = \frac{83{,}2917}{200} = 0{,}416458 \implies 1 - 0{,}416458 = 0{,}583542$$
+Avec un minimum décroissant de `3 %` (`EUR 150` au départ, plancher `EUR 30`), le remboursement s'étale sur **`168` mois (`14` ans)** et accumule **`EUR 5 352,65`** d'intérêts (**`EUR 10 352,65`** payés).
 
-$$N = \frac{-\ln(0{,}583542)}{\ln(1 + 0{,}0166583)} = \frac{0{,}538639}{0{,}016521} \approx \mathbf{32{,}6\text{ mois (2 ans et 9 mois)}}$$
+### Que gagne-t-on en figeant simplement la première mensualité minimum sans la laisser baisser ?
 
-Le coût total en intérêts chute à **1 521 $** (contre 7 826 $). Maintenir un versement fixe de 200 $ par mois fait économiser **6 305 $ d'intérêts** et supprime **17 ans et 6 mois** d'endettement.
+Maintenir `EUR 150/mois` fixes sur `EUR 5 000` (`19,80 %`) réduit la durée de `168` à **`49` mois** (`EUR 3 033,56` économisés) ; maintenir `USD 231,19/mois` sur `USD 7 500` (`24,99 %`) ramène de `243` à **`55` mois** (`USD 8 902,84` économisés).
 
-## Tableau comparatif d'amortissement (Solde de 5 000 $ / € à 19,99 %)
+### À quoi sert l'encadré d'alerte sur 3 ans (CARD Act) et quel gain procure-t-il ?
 
-| Stratégie mensuelle | 1er versement | Durée totale | Intérêts payés | Total remboursé | Gain face au minimum 2 % |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Minimum 2 %** (plancher 15 $) | 100 $ | 369 mois (30,8 ans) | 14 294 $ | 19 294 $ | *Référence (pire cas)* |
-| **Minimum 2,5 %** (plancher 15 $) | 125 $ | 243 mois (20,3 ans) | 7 826 $ | 12 826 $ | + 6 468 $ et 10,5 ans gagnés |
-| **Minimum 5 %** (norme Québec) | 250 $ | 94 mois (7,8 ans) | 2 184 $ | 7 184 $ | + 12 110 $ et 22,9 ans gagnés |
-| **Mensualité fixe 150 $ / €** | 150 $ | 49 mois (4,1 ans) | 2 315 $ | 7 315 $ | + 11 979 $ et 26,7 ans gagnés |
-| **Mensualité fixe 250 $ / €** | 250 $ | 25 mois (2,1 ans) | 1 131 $ | 6 131 $ | + 13 163 $ et 28,7 ans gagnés |
+Il compare le paiement minimum à la mensualité fixe permettant d'effacer la dette en `36` mois. Sur `EUR 5 000` à `19,80 %`, **`EUR 185,31/mois`** économisent **`EUR 3 681,53`** et `132` mois ; sur `USD 7 500` à `24,99 %`, **`USD 298,16/mois`** économisent **`USD 10 796,70`** et `207` mois.
 
-## Plan d'action concret pour sortir d'une dette de carte de crédit
+### Pourquoi une règle de minimum fixe à 2,5 % est-elle encore plus piège que 1 % + intérêts ?
 
-- **Verrouiller un virement automatique fixe** : Ne laissez jamais la banque prélever uniquement le montant minimum variable. Programmez un virement permanent fixe au moins égal à votre premier paiement minimum majoré de 50 $ ou 100 $ : chaque mois, la part d'intérêt baisse et l'amortissement du capital accélère.
-- **Isoler la carte endettée de vos achats quotidiens** : Tant qu'un solde débiteur subsiste sur une carte, la période de grâce de 21 jours est suspendue. Utilisez une carte de débit immédiat pour vos dépenses courantes afin d'éviter que votre épicerie ne subisse 20 % d'intérêt dès le jour de l'achat.
-- **Arbitrer vers un prêt personnel ou un transfert de solde** : Remplacer un solde de carte à 19,99 % par un prêt personnel amortissable à 7 % ou 8 % (ou un transfert de solde promotionnel de 0 % à 2 % sur 12 mois) divise par trois la charge d'intérêts et fixe une échéance finale ferme.
+À taux élevé (`21,99 %`), `2,5 %` plat (`USD 125` sur `USD 5 000`) couvre à peine `USD 91,62` d'intérêts mensuels et laisse seulement `USD 33,38` au capital le 1er mois, prolongeant la dette sur **`314` mois (`26,17` ans)** et **`USD 11 799,20`** d'intérêts.
 
-## Calculatrices de Désendettement et Crédit Complémentaires
+### Quel est le gain d'un transfert de solde à 0 % face à un prêt personnel de regroupement ?
 
-Optimisez votre sortie de dette avec notre [Calculatrice de Remboursement de Cartes de Crédit](/fr/calculatrices/remboursement-cartes-de-credit), [Calculateur de Remboursement de Dette](/fr/calculatrices/calculateur-remboursement-dette), [Calculateur de Consolidation de Dettes](/fr/calculatrices/calculateur-de-consolidation-de-dettes), [Calculateur de Prêt Personnel](/fr/calculatrices/calculateur-pret-personnel), [Calculateur de TAEG](/fr/calculatrices/calculateur-taeg), [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement) et [Calculateur de Budget Mensuel](/fr/calculatrices/calculateur-budget).
+Sur `EUR 5 000` à `19,80 %`, un transfert `0 %` sur `12` mois (`2 %` = `EUR 100`, `EUR 425/mois`) économise **`EUR 5 252,65`**, tandis qu'un prêt à `6,50 %` sur `36` mois (`EUR 153,25/mois`, `EUR 516,82` d'intérêts) économise **`EUR 4 835,83`** avec une échéance bien plus légère.
+
+### Combien coûte le paiement minimum sur USD 7 500 à 24,99 % ou USD 15 000 à 27,99 % ?
+
+Sur `USD 7 500` à `24,99 %`, il faut **`243` mois** (`USD 14 030,43` d'intérêts) ; sur `USD 15 000` à `27,99 %`, **`317` mois (`26,42` ans)** et **`USD 33 314,69`** d'intérêts (`USD 48 314,69` au total).
+
+### En combien de temps descend-on sous 30 % et 10 % d'utilisation du plafond de carte ?
+
+À `75 %` (`USD 7 500 / USD 10 000`), le minimum prend `92` mois pour repasser sous `30 %`, tandis que le plan 3 ans atteint `30 %` au **25e mois** et `10 %` au **33e mois**.
+
+### Un paiement minimum trop faible peut-il déclencher un amortissement négatif ?
+
+Oui : si le minimum mensuel est inférieur aux intérêts courus du mois, les intérêts non payés s'ajoutent au capital et le solde grossit sans jamais s'éteindre.

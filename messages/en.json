@@ -5915,8 +5915,7 @@
     "showAllMonths": "Show All Months",
     "showFirst24": "Show First 24 Months",
     "noLoanNote": "Enter a boat price higher than your down payment and trade-in to model financing.",
-    "perMonth": "/mo",
-    "perYear": "/yr"
+    "perMonth": "/mo"
   },
   "CreditCardMinPayment": {
     "title": "Credit Card Minimum Payment Calculator",
@@ -5989,7 +5988,6 @@
     "to30Util": "Reaches < 30% Util",
     "to10Util": "Reaches < 10% Util",
     "alreadyBelow": "Already below!",
-    "refiCardsTitle": "Refinance & 0% Balance Transfer Alternatives",
     "btCardTitle": "0% Intro APR Balance Transfer",
     "btReqMonthly": "Required Monthly to Clear in Promo",
     "btUpfrontFee": "Upfront Transfer Fee",

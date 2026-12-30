@@ -238,12 +238,12 @@ export function BoatLoanCalculatorView({ calcDef: _calcDef }: BoatLoanCalculator
   const donutTotal = donutSlices.reduce((s, x) => s + x.value, 0);
   const donutRadius = 60;
   const donutCirc = 2 * Math.PI * donutRadius;
-  let donutAcc = 0;
-  const donutSegments = donutSlices.map((s) => {
+  const donutSegments = donutSlices.map((s, idx) => {
+    const prevSum = donutSlices.slice(0, idx).reduce((acc, item) => acc + item.value, 0);
     const frac = donutTotal > 0 ? s.value / donutTotal : 0;
+    const prevFrac = donutTotal > 0 ? prevSum / donutTotal : 0;
     const dashLen = frac * donutCirc;
-    const dashOffset = -donutAcc * donutCirc;
-    donutAcc += frac;
+    const dashOffset = -prevFrac * donutCirc;
     return { ...s, frac, dashLen, dashOffset };
   });
 
@@ -745,7 +745,7 @@ export function BoatLoanCalculatorView({ calcDef: _calcDef }: BoatLoanCalculator
               </div>
             )}
 
-            {/* 2 Native SVG Charts (Zero Recharts!) */}
+            {/* 2 Adaptive Native SVG Charts */}
             {result.loanAmount > 0 ? (
               <div className="grid grid-cols-1 gap-4">
                 {/* Donut Breakdown */}
@@ -849,13 +849,13 @@ export function BoatLoanCalculatorView({ calcDef: _calcDef }: BoatLoanCalculator
                     })}
 
                     {activeAreaPath && (
-                      <path d={activeAreaPath} fill="#2563eb" opacity="0.12" />
+                      <path d={activeAreaPath} className="fill-blue-600/15 dark:fill-blue-400/20" />
                     )}
 
                     {loanInput.extraMonthlyPayment > 0 && (
                       <polyline
                         fill="none"
-                        stroke="#94a3b8"
+                        className="stroke-slate-400 dark:stroke-slate-500"
                         strokeWidth="2"
                         strokeDasharray="4 4"
                         points={baselineCurvePoints}
@@ -864,7 +864,7 @@ export function BoatLoanCalculatorView({ calcDef: _calcDef }: BoatLoanCalculator
 
                     <polyline
                       fill="none"
-                      stroke="#2563eb"
+                      className="stroke-blue-600 dark:stroke-blue-400"
                       strokeWidth="2.5"
                       strokeLinecap="round"
                       strokeLinejoin="round"
@@ -966,7 +966,7 @@ export function BoatLoanCalculatorView({ calcDef: _calcDef }: BoatLoanCalculator
                 onClick={() => setScheduleTab('yearly')}
                 className={`px-3 py-1 text-xs font-semibold rounded-md transition-colors ${
                   scheduleTab === 'yearly'
-                    ? 'bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900'
+                    ? 'bg-blue-600 text-white shadow-xs'
                     : 'text-slate-600 dark:text-slate-400'
                 }`}
               >
@@ -977,7 +977,7 @@ export function BoatLoanCalculatorView({ calcDef: _calcDef }: BoatLoanCalculator
                 onClick={() => setScheduleTab('monthly')}
                 className={`px-3 py-1 text-xs font-semibold rounded-md transition-colors ${
                   scheduleTab === 'monthly'
-                    ? 'bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900'
+                    ? 'bg-blue-600 text-white shadow-xs'
                     : 'text-slate-600 dark:text-slate-400'
                 }`}
               >

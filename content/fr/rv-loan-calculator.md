@@ -1,91 +1,105 @@
 ---
-title: "Calculatrice de Prêt Camping-Car"
-metaTitle: "Calculatrice de Prêt Camping-Car 5–15 Ans (2026)"
-description: "Calculez vos mensualités, le capital restant dû (CRD) à 5 ans, la valeur de revente et le budget mensuel global pour un crédit camping-car, van ou fourgon aménagé."
-metaDescription: "Simulez votre crédit camping-car, van ou fourgon aménagé sur 5 à 20 ans : mensualité, capital restant dû (CRD) à 5 ans, décote, reprise et budget mensuel."
-metaKeywords: "calculatrice prêt camping-car, simulation crédit camping-car, financement fourgon aménagé, crédit véhicule de loisirs 180 mois, capital restant dû camping-car, calcul mensualité van"
+metaTitle: "Prêt Camping-Car 2026 : Mensualité & Valeur 5A"
+metaDescription: "Simulez votre crédit camping-car ou fourgon 2026 sur 5 à 20 ans : mensualité, capital restant dû à 5 ans, décote, remboursement anticipé, TCO et export CSV."
 faqs:
-  - question: "Pourquoi un crédit camping-car peut-il durer jusqu'à 144 ou 180 mois ?"
-    answer: "Contrairement à une voiture particulière dont la valeur résiduelle chute rapidement après 5 ans, un camping-car ou un fourgon aménagé affiche une longévité mécanique et une tenue à la cote exceptionnelles sur 12 à 15 ans. Les organismes financiers spécialisés dans les véhicules de loisirs (VDL) acceptent donc d'étaler l'amortissement jusqu'à 12 ou 15 ans (144 à 180 mois) afin d'adapter la mensualité au budget des ménages et des retraités."
-  - question: "Quel est l'impact du seuil légal de 75 000 € sur un prêt camping-car ?"
-    answer: "En France, le régime protecteur du crédit à la consommation (délai de rétractation de 14 jours, plafonnement des indemnités de remboursement anticipé, protection du prêt affecté) s'applique de plein droit aux emprunts jusqu'à 75 000 €. Si vous achetez un intégral neuf à 95 000 €, verser un apport personnel d'au moins 20 000 € permet de maintenir le capital emprunté sous 75 000 € et de conserver l'intégralité de ces protections légales."
-  - question: "Comment calculer mon capital restant dû (CRD) en cas de revente après 5 ans ?"
-    answer: "Ouvrez l'onglet Revente & CRD Intermédiaire de la calculatrice et déplacez le curseur sur l'année souhaitée (par défaut An 5 / 60 mois). L'outil confronte instantanément votre CRD exact à la cote occasion estimée de votre profilé, fourgon ou intégral pour afficher votre capital net récupéré."
-  - question: "Quel budget mensuel réel prévoir au-delà de la mensualité du crédit camping-car ?"
-    answer: "Ajoutez les charges fixes VDL dans le panneau avancé : hivernage ou gardiennage couvert (70 €–150 €/mois), assurance tous risques (65 €–110 €/mois) et provision entretien / contrôle d'étanchéité annuel / pneus (60 €–100 €/mois) afin de visualiser votre Budget Mensuel Global VDL."
-  - question: "L'extension de garantie cellule et porteur liée au crédit est-elle rentable ?"
-    answer: "Les financements souscrits en concession incluent souvent une extension de garantie couvrant à la fois le porteur mécanique et les équipements de la cellule (étanchéité, réfrigérateur, chauffage combiné, centrale électrique) pendant toute la durée du prêt. Comparez toujours le coût du crédit nu de votre banque avec le package concessionnaire."
-  - question: "Que se passe-t-il si je revends mon camping-car au bout de 5 ans sur un prêt de 12 ans ?"
-    answer: "C'est le scénario le plus fréquent sur le marché du VDL. Lors de la vente ou de la reprise en concession, vous soldez par anticipation le capital restant dû à cette date. Aucun intérêt futur sur les 7 années restantes n'est dû : seule une indemnité légale plafonnée à 1 % du capital remboursé peut s'appliquer si le solde excède 10 000 €."
-  - question: "Combien économise un remboursement mensuel supplémentaire sur un crédit de 10 ou 12 ans ?"
-    answer: "Saisissez un montant dans le champ Remboursement Mensuel Extra : chaque euro versé directement en amortissement réduit la durée réelle de plusieurs mois à plusieurs années et évite des milliers d'euros d'intérêts cumulés."
-  - question: "Peut-on financer un camping-car d'occasion sur une longue durée ?"
-    answer: "Oui, mais les établissements prêteurs appliquent une règle d'âge cumulé : l'âge du véhicule au jour de la souscription additionné à la durée du crédit ne doit généralement pas dépasser 15 à 18 ans. Ainsi, un fourgon d'occasion âgé de 6 ans pourra être financé sur 96 à 120 mois maximum."
+  - question: "Quelle est la mensualité d'un crédit camping-car de EUR 72 000 sur 10 ans à 5,76 % ?"
+    answer: "Avec EUR 5 000 d'apport comptant et EUR 12 000 de reprise (23,61 % d'apport total), vous empruntez EUR 55 000 (76,39 % LTV). À 5,76 % sur 10 ans (120 mois), la mensualité est de EUR 604,01 pour EUR 17 480,61 d'intérêts totaux et un capital restant dû (CRD) à 5 ans de EUR 31 423,57. Avec EUR 250/mois de gardiennage, assurance et entretien, le budget réel atteint EUR 854,01/mois."
+  - question: "Pourquoi un crédit camping-car sur 20 ans risque-t-il une équité négative pendant 17 ans ?"
+    answer: "Sur notre référence américaine intégrale Classe A de USD 210 000 (USD 168 000 empruntés à 8,25 % sur 240 mois), le 1er mois consacre USD 1 155,00 (80,69 %) aux seuls intérêts contre USD 276,47 de capital. Les intérêts cumulés atteignent USD 175 552,87 — plus que le capital emprunté — et le CRD à 5 ans reste à USD 147 552,91, maintenant une équité négative jusqu'au mois 205 (17,1 ans)."
+  - question: "Comment se comparent les mensualités entre caravane, fourgon aménagé, profilé et intégral ?"
+    answer: "Avec 20 % d'apport : une caravane de USD 38 000 (USD 30 400 à 7,49 % / 10 ans) coûte USD 360,69/mois ; un profilé Classe C de USD 75 000 (USD 60 000 à 7,99 % / 10 ans) USD 727,65/mois ; un fourgon Classe B de USD 115 000 (USD 92 000 à 7,75 % / 12 ans) USD 983,29/mois ; et un intégral Classe A de USD 210 000 (USD 168 000 à 8,25 % / 20 ans) USD 1 431,47/mois."
+  - question: "Pourquoi vérifier le capital restant dû (CRD) à 5 ans avant de signer son prêt ?"
+    answer: "La majorité des camping-caristes revendent ou renouvellent leur véhicule entre 4 et 6 ans. Comparer votre CRD exact au 60e mois (EUR 31 423,57 sur 10 ans en France contre USD 147 552,91 sur 20 ans) à la cote occasion estimée révèle si la revente soldera le prêt avec un excédent ou exigera un chèque de complément."
+  - question: "Quels frais mensuels réels (TCO) ajouter en plus de la mensualité de crédit ?"
+    answer: "Prévoyez gardiennage couvert, assurance camping-car tous risques, contrôle d'étanchéité annuel, pneus et révision porteur : EUR 250/mois en France (EUR 854,01 au total), EUR 265/mois en Espagne (EUR 958,56), EUR 305/mois en Allemagne (EUR 967,81) et USD 250 à USD 740/mois aux États-Unis."
+  - question: "Comment se comparent les taux camping-car en France, en Allemagne et en Espagne en 2026 ?"
+    answer: "Sur 10 ans (120 mois) : la France (EUR 55 000 à 5,76 %) affiche EUR 604,01/mois (EUR 17 480,61 d'intérêts) ; l'Allemagne (EUR 60 000 à 5,89 %) EUR 662,81/mois (EUR 19 537,62 d'intérêts) ; et l'Espagne (EUR 60 000 à 6,90 %) EUR 693,56/mois (EUR 23 227,50 d'intérêts)."
+  - question: "Quel apport personnel faut-il pour éviter de devoir plus que la valeur du camping-car ?"
+    answer: "Un apport (comptant + reprise) d'au moins 20 % à 24 % couplé à une durée de 10 ans maximum maintient le ratio prêt/valeur sous 80 % et évite toute situation d'équité négative lors d'une revente anticipée."
+  - question: "Puis-je simuler un remboursement anticipé mensuel et exporter le tableau en CSV ?"
+    answer: "Oui. Le simulateur calcule les intérêts et mois gagnés grâce aux versements supplémentaires, trace la courbe valeur vs. CRD à 5 ans et exporte l'échéancier complet en CSV."
 ---
 
-L'achat d'un véhicule de loisirs (VDL) — van compact à toit relevable, fourgon aménagé, camping-car profilé ou intégral — obéit à une logique patrimoniale distincte de l'automobile classique. Avec des prix souvent compris entre 55 000 € et plus de 110 000 € pour du neuf, mais une valeur de revente très résiliente sur le marché de l'occasion, le calibrage du financement joue un rôle déterminant dans l'équilibre de votre budget voyage.
+# Calculatrice de Prêt Camping-Car 2026 : Mensualités 5–20 Ans, CRD à 5 Ans, Décote et Budget TCO
 
-Cette calculatrice de prêt camping-car vous permet de simuler vos échéances sur des durées courtes (12 à 84 mois auprès d'une banque traditionnelle) comme sur des durées longues (96 à 180 mois auprès des organismes spécialisés en concession), tout en visualisant l'évolution de votre capital restant dû année après année.
+Le financement d'un camping-car, van ou fourgon aménagé se situe à mi-chemin entre crédit auto et emprunt immobilier : les organismes spécialisés VDL proposent facilement `10`, `12` ou `15` ans (et jusqu'à `20` ans aux États-Unis). Si l'allongement de durée allège la mensualité faciale, emprunter `USD 168 000` sur `20` ans engendre **`USD 175 552,87` d'intérêts** et laisse le propriétaire **en équité négative pendant 17 ans**. Notre **Calculatrice de Prêt Camping-Car 2026** modélise l'ensemble de votre projet VDL : **mensualités sur 5 à 20 ans**, **capital restant dû (CRD) exact à 5 ans comparé à la cote occasion**, **détection d'équité négative**, **remboursement anticipé mensuel**, **budget d'usage mensuel (TCO)** et **export CSV**.
 
-## Spécificités du financement des véhicules de loisirs (VDL)
+Comparez votre financement camping-car avec nos autres simulateurs de mobilité et loisirs : [Calculateur de Prêt Bateau](/fr/calculatrices/calculateur-pret-bateau), [Calculatrice de Prêt Auto](/fr/calculatrices/calculatrice-pret-auto), [Calculatrice de Prêt Auto Neuve](/fr/calculatrices/calculatrice-de-pret-auto-neuve) et [Calculatrice de Prêt Moto](/fr/calculatrices/calculatrice-de-pret-moto).
 
-Sur le marché francophone, deux circuits de financement coexistent avec des caractéristiques complémentaires :
+## Formule de Mensualité, Capital Restant Dû (CRD) à 5 Ans et Équité Nette
 
-1. **Le prêt auto/loisirs bancaire classique (12 à 84 mois)** : proposé par votre banque de dépôt ou une banque en ligne, il offre généralement les TAEG les plus bas du marché. Toutefois, sa durée est plafonnée à 7 ans (84 mois), ce qui entraîne des mensualités élevées sur un emprunt de 50 000 € ou 60 000 €.
-2. **Le crédit VDL longue durée en concession (96 à 180 mois)** : distribué par les concessionnaires via des filiales spécialisées (Sofinco Auto Moto Loisirs, Financo, CGI Finance, Cetelem), il étale le remboursement jusqu'à 12 ou 15 ans. Si le coût total des intérêts au terme final est plus élevé, ce montage réduit l'effort mensuel, sachant que la majorité des propriétaires revendent ou remplacent leur véhicule entre la 4e et la 6e année.
+Pour un véhicule acheté au prix `P_rv` avec apport comptant `D`, reprise nette `T_net`, taxe éventuelle `tau` et frais `F`, emprunté sur `n` mois au taux mensuel `r = Taux / 1200`, la mensualité `M`, le CRD au bout de `60` mois `B_60` et votre solde net de revente `Eq_60` obéissent à :
 
-## Formule actuarielle de la mensualité et du capital restant dû
+$$M = L \cdot \frac{r(1+r)^n}{(1+r)^n - 1}, \qquad B_{60} = L \cdot \frac{(1+r)^n - (1+r)^{60}}{(1+r)^n - 1}, \qquad Eq_{60} = V_{\text{RV}}(5) - B_{60}$$
 
-Pour évaluer la pertinence d'un crédit long avec revente intermédiaire, il faut calculer à la fois la mensualité constante $M$ et le **capital restant dû** ($CRD_k$) après $k$ mois de remboursement :
+Si `V_RV(5) < B_60`, vous êtes en **équité négative** : la revente à 5 ans ne suffit pas à solder le capital restant dû. Validez vos hypothèses d'apport, de TVA et de décote avec notre [Calculateur d'Apport Initial](/fr/calculatrices/calculateur-apport-initial), notre [Calculatrice de Taxe de Vente](/fr/calculatrices/calculatrice-taxe-de-vente), notre [Calculateur de TVA](/fr/calculatrices/calculateur-tva) et notre [Calculateur d'Amortissement](/fr/calculatrices/calculateur-amortissement).
 
-$$M = C \times \frac{r}{1 - (1 + r)^{-N}}$$
+## Scénarios Vérifiés du Moteur 2026 sur Sept Marchés Europe & États-Unis
 
-$$CRD_k = C \times \frac{(1 + r)^N - (1 + r)^k}{(1 + r)^N - 1}$$
+Tous les chiffres ci-dessous proviennent directement de notre moteur VDL vérifié 2026 :
 
-Dans ces deux équations :
-* $C$ représente le **montant net financé** (Prix du véhicule équipé $-$ Apport personnel $-$ Reprise).
-* $r$ désigne le **taux d'intérêt mensuel** ($r = \frac{\text{TAEG annuel}}{12}$).
-* $N$ correspond au **nombre total de mensualités** prévu au contrat initial (ex. $N = 120$ pour 10 ans ou $N = 144$ pour 12 ans).
-* $k$ indique le **mois de revente ou de remboursement anticipé** envisagé (ex. $k = 60$ pour une revente au bout de 5 ans).
+| Profil Camping-Car 2026 | Prix / Capital Emprunté | Taux & Durée | Mensualité Crédit | Part Intérêts Mois 1 | Intérêts Totaux | CRD à 5 Ans | Charges Mens. (Total TCO) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **France (Camping-Car)** | EUR 72 000 / EUR 55 000 | `5,76 %` · `10 ans` (`120m`) | **EUR 604,01/mois** | `43,71 %` | EUR 17 480,61 | **EUR 31 423,57** | EUR 250 (**EUR 854,01/m**) |
+| **Allemagne (*Wohnmobil*)** | EUR 78 000 / EUR 60 000 | `5,89 %` · `10 ans` (`120m`) | **EUR 662,81/mois** | `44,43 %` | EUR 19 537,62 | EUR 34 375,27 | EUR 305 (**EUR 967,81/m**) |
+| **Espagne (*Autocaravana*)** | EUR 75 000 / EUR 60 000 | `6,90 %` · `10 ans` (`120m`) | **EUR 693,56/mois** | `49,74 %` | EUR 23 227,50 | EUR 35 109,88 | EUR 265 (**EUR 958,56/m**) |
+| **US Caravane** | USD 38 000 / USD 30 400 | `7,49 %` · `10 ans` (`120m`) | **USD 360,69/mois** | `52,61 %` | USD 12 883,37 | USD 18 004,85 | USD 250 (**USD 610,69/m**) |
+| **US Profilé Classe C** | USD 75 000 / USD 60 000 | `7,99 %` · `10 ans` (`120m`) | **USD 727,65/mois** | `54,90 %` | USD 27 317,83 | **USD 35 894,96** | USD 400 (**USD 1 127,65/m**) |
+| **US Fourgon Classe B** | USD 115 000 / USD 92 000 | `7,75 %` · `12 ans` (`144m`) | **USD 983,29/mois** | `60,43 %` | USD 49 593,57 | USD 63 594,08 | USD 405 (**USD 1 388,29/m**) |
+| **US Intégral Classe A** | USD 210 000 / USD 168 000 | `8,25 %` · `20 ans` (`240m`) | **USD 1 431,47/mois** | **`80,69 %`** | **USD 175 552,87** | **USD 147 552,91** | USD 740 (**USD 2 171,47/m**) |
 
-## Simulation détaillée : achat d'un profilé neuf de 72 000 € avec reprise
+Trois enseignements majeurs se dégagent immédiatement :
 
-Analysons le cas d'un couple acquérant un camping-car profilé neuf facturé **72 000 €** clés en main (incluant store banne, panneau solaire, batterie lithium et pack multimédia).
-* Ils font reprendre leur ancien fourgon pour **12 000 €** et ajoutent **5 000 €** d'épargne, soit un apport total de **17 000 €**.
-* Le capital à emprunter s'établit à : $C = 72\,000 - 17\,000 = 55\,000\text{ €}$.
-* Ils optent pour un financement sur **120 mois (10 ans)** au TAEG fixe de **5,76 %** (taux mensuel $r = \frac{0,0576}{12} = 0,0048$).
+- **Le piège des très longues durées (15 à 20 ans) :** Sur l'intégral Classe A (`USD 168 000` à `8,25 %` sur `20` ans), `80,69 %` de la première mensualité (`USD 1 155,00`) part en intérêts, le coût total des intérêts (`USD 175 552,87`) **dépasse le montant emprunté** et la dette reste supérieure à la valeur jusqu'au **mois 205 (17,1 ans)**.
+- **La formule gagnante : 20 %–24 % d'apport sur 10 ans :** Dans notre profil français (`EUR 5 000` comptant + `EUR 12 000` de reprise, `76,39 %` LTV, CRD à 5 ans `EUR 31 423,57`), ainsi qu'en Allemagne (`EUR 34 375,27`), en Espagne (`EUR 35 109,88`) et sur la Classe C US (`USD 35 894,96`), la revente à 5 ans reste systématiquement en équité positive (`everUnderwater: false`).
+- **Le budget réel d'usage ajoute EUR 250 à USD 740 par mois :** Hivernage, assurance tous risques, contrôle d'étanchéité et mécanique portent le budget français de `EUR 604,01` à **`EUR 854,01/mois`** et l'allemand de `EUR 662,81` à **`EUR 967,81/mois`**.
 
-1. **Calcul de la mensualité hors assurance** :
-   $$(1 + 0,0048)^{-120} \approx 0,562914 \implies M = 55\,000 \times \frac{0,0048}{1 - 0,562914} = \frac{264}{0,437086} = 604,00\text{ € / mois}$$
-2. **Coût du crédit si conservé jusqu'au terme des 10 ans** :
-   * Total des versements : $604,00 \times 120 = 72\,480,00\text{ €}$, soit **17 480,00 €** d'intérêts.
-3. **Bilan patrimonial en cas de revente après 5 ans ($k = 60$ mois)** :
-   * Avec $(1,0048)^{120} \approx 1,776472$ et $(1,0048)^{60} \approx 1,332838$ :
-     $$CRD_{60} = 55\,000 \times \frac{1,776472 - 1,332838}{1,776472 - 1} = 31\,422,58\text{ €}$$
-   * Durant ces 5 ans, le couple a payé **12 662,58 €** d'intérêts et amorti **23 577,42 €** de capital. Si le camping-car est revendu **49 000 €** sur le marché de l'occasion (décote de 32 % sur 5 ans), ils soldent les **31 422,58 €** dus au prêteur et récupèrent un capital net de **17 577,42 €**.
+## Comparer les Crédits VDL et Sécuriser Votre Budget Global
 
-## Matrice comparative : impact de la durée (60 à 180 mois) pour 55 000 € empruntés
+Comparez toujours le financement concessionnaire aux offres bancaires directes avant de signer :
 
-Ce tableau illustre l'arbitrage entre mensualité, intérêts totaux au terme et dette résiduelle à 5 ans pour un prêt de **55 000 €** :
+- **Contrôle du TAEG et des tableaux d'amortissement :** Vérifiez chaque offre avec notre [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret), [Calculateur de Prêt Personnel](/fr/calculatrices/calculateur-pret-personnel), [Calculatrice de Paiement](/fr/calculatrices/calculatrice-de-paiement), [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement), [Calculateur TAEG](/fr/calculatrices/calculateur-taeg), [Calculatrice de Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet), [Calculateur d'Intérêt Simple](/fr/calculatrices/calculateur-d-interet-simple) et [Calculatrice Financière](/fr/calculatrices/calculatrice-financiere).
+- **Arbitrage avec le crédit immobilier :** Comparez prudemment le coût et la garantie face à notre [Calculateur HELOC](/fr/calculatrices/calculateur-heloc) et notre [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire).
+- **Maîtrise du reste à vivre et de l'endettement :** Assurez-vous que votre budget global VDL respecte vos plafonds mensuels avec le [Calculateur de Budget](/fr/calculatrices/calculateur-budget), [Calculateur de Ratio d'Endettement](/fr/calculatrices/calculateur-ratio-endettement), [Calculateur de Consolidation de Dettes](/fr/calculatrices/calculateur-de-consolidation-de-dettes) et [Calculateur de Remboursement de Dette](/fr/calculatrices/calculateur-remboursement-dette).
 
-| Durée du crédit | TAEG indicatif | Mensualité (hors assurance) | Intérêts totaux (au terme) | Capital restant dû à 5 ans (60 mois) |
-| :--- | :--- | :--- | :--- | :--- |
-| **60 mois (5 ans)** | 5,20 % | 1 042,96 € | 7 577,81 € | 0,00 € (Crédit soldé) |
-| **84 mois (7 ans)** | 5,45 % | 788,97 € | 11 273,83 € | 17 704,15 € |
-| **120 mois (10 ans)** | 5,76 % | 604,00 € | 17 480,00 € | 31 422,58 € |
-| **144 mois (12 ans)** | 5,95 % | 534,88 € | 22 023,04 € | 36 811,90 € |
-| **180 mois (15 ans)** | 6,25 % | 471,58 € | 29 884,75 € | 42 365,40 € |
+## Cinq Règles d'Or pour Réussir Votre Crédit Camping-Car en 2026
 
-## Pièges à éviter et arbitrages clés avant de signer en concession
+1. **Plafonnez la durée à 10–12 ans :** Au-delà, l'amortissement initial est trop lent face à la décote réelle des 5 premières années.
+2. **Apportez 20 % ou plus (comptant + reprise) :** Maintenir un LTV `<= 80 %` absorbe instantanément la décote de première mise en circulation.
+3. **Comparez le TAEG hors assurances facultatives surtaxées :** Les financements sur salons VDL affichent souvent `1 %` à `2 %` de plus que les prêts bancaires directs ou ajoutent des extensions de garantie coûteuses.
+4. **Faites contrôler l'étanchéité de la cellule en occasion :** Un test d'humidité certifié évite des infiltrations invisibles dont la réparation dépasse `EUR 5 000–EUR 15 000`.
+5. **Provisionnez gardiennage et entretien dès le 1er mois et exportez votre CSV :** Gardez une vision complète du coût mensuel total et anticipez la valeur de revente à 5 ans.
 
-* **Dissociez le besoin de trésorerie de l'extension de garantie** : certains vendeurs conditionnent l'extension de garantie cellule/porteur à la souscription d'un crédit maison. Vous pouvez souvent emprunter uniquement le montant minimal requis pour activer l'extension (par exemple 10 000 € ou 15 000 €) et financer le solde au comptant ou via votre banque à un taux inférieur.
-* **Anticipez votre budget à la retraite** : si vous achetez un camping-car à 58 ans avec un prêt sur 12 ans, la seconde moitié du crédit sera prélevée sur votre pension de retraite. Calibrez votre mensualité selon vos revenus futurs après cessation d'activité, ou prévoyez un remboursement anticipé partiel lors du versement de votre prime de départ.
-* **Intégrez les charges fixes annuelles de détention** : au-delà du crédit, un camping-car génère entre 2 000 € et 3 500 € de frais fixes par an hors carburant (assurance tous risques VDL, contrôle annuel d'étanchéité de la cellule obligatoire pour maintenir la garantie constructeur, hivernage couvert et révision du porteur).
+## Questions Fréquentes (FAQ)
 
-## Calculatrices de Financement et Véhicules Associées
+### Quelle est la mensualité d'un crédit camping-car de EUR 72 000 sur 10 ans à 5,76 % ?
 
-* [Calculateur de Prêt Bateau](/fr/calculatrices/calculateur-pret-bateau) — Simulez le financement nautique longue durée (10 à 20 ans) et les coûts de port et d'entretien.
-* [Calculatrice de Prêt Auto](/fr/calculatrices/calculatrice-pret-auto) — Estimez votre crédit automobile classique avec reprise et comparaison de durées.
-* [Calculatrice de Prêt Moto](/fr/calculatrices/calculatrice-de-pret-moto) — Calculez les mensualités pour motos et véhicules de loisirs sur 36 à 72 mois.
-* [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement) — Consultez le tableau mensuel détaillé capital/intérêts et vos remboursements anticipés.
-* [Calculateur de Budget](/fr/calculatrices/calculateur-budget) — Intégrez votre mensualité camping-car et vos frais d'hivernage dans votre budget mensuel.
+Avec `EUR 5 000` comptant et `EUR 12 000` de reprise (`23,61 %` d'apport), le capital emprunté est **`EUR 55 000`**. À `5,76 %` sur `120` mois, la mensualité s'élève à **`EUR 604,01/mois`**, les intérêts à **`EUR 17 480,61`** et le CRD à 5 ans à **`EUR 31 423,57`** (`EUR 854,01/mois` avec `EUR 250/mois` de charges).
+
+### Pourquoi un crédit camping-car sur 20 ans risque-t-il une équité négative pendant 17 ans ?
+
+Sur l'intégral Classe A (`USD 168 000` à `8,25 %` sur `240` mois), `80,69 %` de la première échéance (`USD 1 155,00`) paie des intérêts, les intérêts cumulés atteignent **`USD 175 552,87`** et le CRD à 5 ans reste à **`USD 147 552,91`**, maintenant une dette supérieure à la valeur jusqu'au **mois 205**.
+
+### Comment se comparent les mensualités entre caravane, fourgon aménagé, profilé et intégral ?
+
+Avec `20 %` d'apport : Caravane (`USD 30 400` à `7,49 %` / `10 ans`) **`USD 360,69/mois`** ; Profilé Classe C (`USD 60 000` à `7,99 %` / `10 ans`) **`USD 727,65/mois`** ; Fourgon Classe B (`USD 92 000` à `7,75 %` / `12 ans`) **`USD 983,29/mois`** ; et Intégral Classe A (`USD 168 000` à `8,25 %` / `20 ans`) **`USD 1 431,47/mois`**.
+
+### Pourquoi vérifier le capital restant dû (CRD) à 5 ans avant de signer son prêt ?
+
+Parce qu'une grande part des propriétaires changent de camping-car au bout de `4` à `6` ans : comparer le CRD exact au mois `60` (`EUR 31 423,57` en France sur 10 ans) à la cote occasion estimée sécurise votre revente.
+
+### Quels frais mensuels réels (TCO) ajouter en plus de la mensualité de crédit ?
+
+Comptez gardiennage, assurance tous risques, étanchéité et révisions : `EUR 250/mois` en France (`EUR 854,01` total), `EUR 265/mois` en Espagne (`EUR 958,56`), `EUR 305/mois` en Allemagne (`EUR 967,81`) et `USD 250–USD 740/mois` aux États-Unis.
+
+### Comment se comparent les taux camping-car en France, en Allemagne et en Espagne en 2026 ?
+
+Sur `10` ans : France (`EUR 55 000` à `5,76 %`) **`EUR 604,01/mois`** (`EUR 17 480,61` int.) ; Allemagne (`EUR 60 000` à `5,89 %`) **`EUR 662,81/mois`** (`EUR 19 537,62` int.) ; Espagne (`EUR 60 000` à `6,90 %`) **`EUR 693,56/mois`** (`EUR 23 227,50` int.).
+
+### Quel apport personnel faut-il pour éviter de devoir plus que la valeur du camping-car ?
+
+Un apport de **`20 %` à `24 %`** (comptant + reprise) combiné à une durée maximale de `10` ans maintient le LTV `<= 80 %` et garantit une équité positive tout au long du crédit.
+
+### Puis-je simuler un remboursement anticipé mensuel et exporter le tableau en CSV ?
+
+Oui. Le calculateur mesure le gain d'intérêts et de durée pour tout versement supplémentaire, affiche le graphique valeur vs. CRD à 5 ans et exporte le tableau complet au format CSV.

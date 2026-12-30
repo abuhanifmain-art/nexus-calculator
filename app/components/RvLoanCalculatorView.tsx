@@ -1021,13 +1021,13 @@ export function RvLoanCalculatorView({ calcDef: _calcDef }: RvLoanCalculatorView
                   );
                 })}
 
-                <path d={rvValPath} fill="none" stroke="#10b981" strokeWidth="2.5" />
-                <path d={loanPath} fill="none" stroke="#f43f5e" strokeWidth="2.5" />
+                <path d={rvValPath} fill="none" className="stroke-emerald-500 dark:stroke-emerald-400" strokeWidth="2.5" />
+                <path d={loanPath} fill="none" className="stroke-rose-500 dark:stroke-rose-400" strokeWidth="2.5" />
                 {extraPath && (
                   <path
                     d={extraPath}
                     fill="none"
-                    stroke="#6366f1"
+                    className="stroke-indigo-500 dark:stroke-indigo-400"
                     strokeWidth="2.2"
                     strokeDasharray="6 4"
                   />
@@ -1091,6 +1091,35 @@ export function RvLoanCalculatorView({ calcDef: _calcDef }: RvLoanCalculatorView
                     />
                   );
                 })}
+              </svg>
+            </div>
+
+            {/* Adaptive SVG #2: Year-5 RV Resale Value vs. Remaining Balance Bar */}
+            <div className="pt-2 border-t border-slate-200/70 dark:border-slate-700/60">
+              <svg viewBox="0 0 540 60" className="w-full h-16" role="img" aria-label={t('chartTitle')}>
+                {(() => {
+                  const maxYr5 = Math.max(1, result.resaleSnapshot.estimatedValueAtExit, result.balanceAtYear5);
+                  const wVal = (Math.max(0, result.resaleSnapshot.estimatedValueAtExit) / maxYr5) * 300;
+                  const wBal = (Math.max(0, result.balanceAtYear5) / maxYr5) * 300;
+                  return (
+                    <g>
+                      <text x={2} y={18} className="fill-emerald-700 dark:fill-emerald-400 text-[10px] font-bold">
+                        {t('chartLegendValue')} ({t('yearLabel', { yr: 5 })})
+                      </text>
+                      <rect x={155} y={6} width={Math.max(4, wVal)} height={15} rx={4} className="fill-emerald-500 dark:fill-emerald-400" />
+                      <text x={462} y={18} className="fill-slate-800 dark:fill-slate-200 text-[10px] font-bold">
+                        {fmtCompact(result.resaleSnapshot.estimatedValueAtExit)}
+                      </text>
+                      <text x={2} y={45} className="fill-rose-700 dark:fill-rose-400 text-[10px] font-bold">
+                        {t('chartLegendLoan')} ({t('yearLabel', { yr: 5 })})
+                      </text>
+                      <rect x={155} y={33} width={Math.max(4, wBal)} height={15} rx={4} className="fill-rose-500 dark:fill-rose-400" />
+                      <text x={462} y={45} className="fill-slate-800 dark:fill-slate-200 text-[10px] font-bold">
+                        {fmtCompact(result.balanceAtYear5)}
+                      </text>
+                    </g>
+                  );
+                })()}
               </svg>
             </div>
           </div>

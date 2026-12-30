@@ -694,9 +694,9 @@ export function CreditCardMinimumPaymentView({ calcDef: _calcDef }: Props) {
             )}
 
             {/* Authentic Federal Credit CARD Act 36-Month Warning Box */}
-            <div className="rounded-xl border-2 border-slate-800 dark:border-slate-600 bg-white dark:bg-slate-900 overflow-hidden shadow-xs">
-              <div className="bg-slate-900 dark:bg-slate-800 text-white px-4 py-2.5 text-xs font-bold uppercase tracking-wider flex items-center gap-2">
-                <ShieldCheck className="w-4 h-4 text-amber-400 shrink-0" />
+            <div className="rounded-xl border-2 border-indigo-700 dark:border-indigo-500 bg-white dark:bg-slate-900 overflow-hidden shadow-xs">
+              <div className="bg-indigo-700 dark:bg-indigo-800 text-white px-4 py-2.5 text-xs font-bold uppercase tracking-wider flex items-center gap-2">
+                <ShieldCheck className="w-4 h-4 text-amber-300 shrink-0" />
                 {t('cardActBoxTitle')}
               </div>
               <div className="overflow-x-auto">
@@ -816,7 +816,7 @@ export function CreditCardMinimumPaymentView({ calcDef: _calcDef }: Props) {
                     {minPoints && (
                       <polyline
                         fill="none"
-                        stroke="#f43f5e"
+                        className="stroke-rose-500 dark:stroke-rose-400"
                         strokeWidth="2.2"
                         strokeDasharray="5 3"
                         points={minPoints}
@@ -825,7 +825,7 @@ export function CreditCardMinimumPaymentView({ calcDef: _calcDef }: Props) {
                     {fixedPoints && (
                       <polyline
                         fill="none"
-                        stroke="#2563eb"
+                        className="stroke-blue-600 dark:stroke-blue-400"
                         strokeWidth="2.5"
                         points={fixedPoints}
                       />
@@ -833,7 +833,7 @@ export function CreditCardMinimumPaymentView({ calcDef: _calcDef }: Props) {
                     {cardActPoints && (
                       <polyline
                         fill="none"
-                        stroke="#10b981"
+                        className="stroke-emerald-500 dark:stroke-emerald-400"
                         strokeWidth="2.2"
                         points={cardActPoints}
                       />
@@ -853,35 +853,46 @@ export function CreditCardMinimumPaymentView({ calcDef: _calcDef }: Props) {
                   </svg>
                 </div>
 
-                {/* Stacked Total Cost Comparison Bars */}
+                {/* Adaptive SVG #2: Stacked Total Cost Comparison Bars */}
                 <div className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 flex flex-col justify-between min-w-0">
                   <h3 className="text-xs font-bold uppercase tracking-wide text-slate-700 dark:text-slate-300 flex items-center gap-1.5 mb-2">
                     <BarChart3 className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />
                     {t('chartBarsTitle')}
                   </h3>
-                  <div className="space-y-3 my-1">
-                    {barScenarios.map((s) => {
-                      const prinPct = maxBarTotal > 0 ? (result.balance / maxBarTotal) * 100 : 0;
-                      const intPct =
-                        s.interest !== null && maxBarTotal > 0
-                          ? (s.interest / maxBarTotal) * 100
-                          : 0;
+                  <svg
+                    viewBox={`0 0 460 ${Math.max(90, barScenarios.length * 36 + 8)}`}
+                    className="w-full h-32"
+                    role="img"
+                    aria-label={t('chartBarsTitle')}
+                  >
+                    {barScenarios.map((s, idx) => {
+                      const y = idx * 36 + 6;
+                      const barW = 240;
+                      const prinW = maxBarTotal > 0 ? (result.balance / maxBarTotal) * barW : 0;
+                      const intW = s.interest !== null && maxBarTotal > 0 ? (s.interest / maxBarTotal) * barW : 0;
+                      const fillClass =
+                        idx === 0
+                          ? 'fill-rose-500 dark:fill-rose-400'
+                          : idx === 1
+                            ? 'fill-blue-600 dark:fill-blue-400'
+                            : 'fill-emerald-500 dark:fill-emerald-400';
                       return (
-                        <div key={s.label} className="space-y-1">
-                          <div className="flex justify-between text-[11px] font-semibold">
-                            <span className="text-slate-700 dark:text-slate-300 truncate">{s.label}</span>
-                            <span className="text-slate-900 dark:text-white font-bold">
-                              {s.total !== null ? fmtMoney(s.total, 0) : '∞'}
-                            </span>
-                          </div>
-                          <div className="w-full h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden flex">
-                            <div className="h-full bg-slate-400 dark:bg-slate-600" style={{ width: `${prinPct}%` }} />
-                            <div className={`h-full ${s.color}`} style={{ width: `${intPct}%` }} />
-                          </div>
-                        </div>
+                        <g key={s.label}>
+                          <text x={2} y={y + 12} className="fill-slate-700 dark:fill-slate-300 text-[10px] font-bold">
+                            {s.label.slice(0, 22)}
+                          </text>
+                          <rect x={142} y={y + 2} width={barW} height={14} rx={4} className="fill-slate-100 dark:fill-slate-800" />
+                          <rect x={142} y={y + 2} width={Math.max(2, prinW)} height={14} rx={3} className="fill-slate-400 dark:fill-slate-500" />
+                          {intW > 0.5 && (
+                            <rect x={142 + prinW} y={y + 2} width={Math.min(barW - prinW, intW)} height={14} rx={3} className={fillClass} />
+                          )}
+                          <text x={390} y={y + 13} className="fill-slate-900 dark:fill-slate-100 text-[10px] font-extrabold">
+                            {s.total !== null ? fmtMoney(s.total, 0) : '∞'}
+                          </text>
+                        </g>
                       );
                     })}
-                  </div>
+                  </svg>
                   <div className="flex items-center gap-3 text-[10px] text-slate-500 dark:text-slate-400 pt-2 border-t border-slate-100 dark:border-slate-800">
                     <span className="flex items-center gap-1">
                       <span className="w-2.5 h-2.5 rounded-xs bg-slate-400 dark:bg-slate-600 inline-block" />

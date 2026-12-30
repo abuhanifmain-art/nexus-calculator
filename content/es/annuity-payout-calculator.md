@@ -1,74 +1,113 @@
 ---
-title: "Calculadora de Pagos de Anualidades"
-metaTitle: "Pagos de Anualidades 2026 — Renta y Duración"
-description: "Calculadora de Pagos de Anualidades 2026: renta mensual a plazo fijo, duración del fondo y renta perpetua, inflación, fiscalidad, legado residual y CSV."
-metaDescription: "Calculadora de Pagos de Anualidades 2026: renta mensual a plazo fijo, duración del fondo y renta perpetua, inflación, fiscalidad, legado residual y CSV."
+metaTitle: "Pagos de Anualidades 2026: Renta y Duración"
+metaDescription: "Calculadora de pagos de anualidades 2026: renta mensual a plazo fijo, duración del fondo y renta perpetua, inflación, fiscalidad, legado residual y CSV."
 faqs:
-  - question: "¿Qué diferencia hay entre anualidad de plazo fijo y de monto fijo?"
-    answer: "En plazo fijo usted define los años de retiro (p. ej., 20 años) y la calculadora obtiene la renta periódica máxima hasta agotar el saldo o conservar un legado objetivo. En monto fijo usted elige cuánto retirar cada mes y el motor calcula años y meses exactos de duración o detecta una renta perpetua."
-  - question: "¿Cuándo se convierte el retiro en una renta perpetua sin agotar el capital?"
-    answer: "Siempre que la retirada periódica sea menor o igual que los intereses generados en cada periodo (R <= Capital × tasa periódica). Con 250.000 € al 5,40 % anual (0,45 % mensual), el umbral perpetuo es exactamente 1.125,00 € al mes: retirar esa cifra o menos mantiene intacto el capital inicial."
-  - question: "¿Cómo afecta la inflación al poder adquisitivo de una renta fija?"
-    answer: "Con un 2,5 % de inflación anual, una cuota nominal fija pierde cerca del 39 % de su poder adquisitivo al cabo de 20 años. Nuestra herramienta muestra tanto el poder de compra real en el último año como la cuota inicial necesaria si decide indexar sus retiros a la inflación."
-  - question: "¿En qué se diferencia una anualidad vencida (pospagable) de una anticipada (prepagable)?"
-    answer: "En una anualidad vencida el cobro se realiza al final de cada mes, dejando que todo el capital genere intereses durante el primer periodo. En una anticipada el primer cobro se produce el día uno, reduciendo ligeramente cada cuota al dividirse entre (1 + r)."
-  - question: "¿Cómo tributan las rentas de anualidades frente a planes de pensiones?"
-    answer: "En rentas aseguradas constituidas con ahorro ya tributado (capital no cualificado), suele tributar únicamente la parte de intereses o un porcentaje reducido según la edad, mientras que en planes de pensiones con aportaciones deducibles tributa el 100 % del rescate como rendimiento."
-  - question: "¿Puedo diseñar un plan de retiros que conserve un legado para herederos?"
-    answer: "Sí. Introduzca el importe que desea preservar en el campo Capital Residual / Legado del Modo 1: la fórmula ajustará automáticamente la cuota mensual para que, al final del plazo, quede exactamente ese patrimonio intacto."
-  - question: "¿Qué capital necesito acumular para recibir 2.000 € mensuales durante 20 años?"
-    answer: "Use el Modo 3 (Capital Necesario): al 5,40 % anual durante 20 años necesita aproximadamente 293.147 € para agotar el capital al final del plazo, o 444.444 € para generar 2.000 €/mes de forma perpetua sin tocar el principal."
-  - question: "¿Por qué conviene diversificar el riesgo de secuencia en los primeros años de retiro?"
-    answer: "Sufrir fuertes caídas bursátiles durante los primeros 3 a 5 años de desacumulación obliga a vender participaciones a precios bajos y acorta la vida del fondo. Mantener 2 o 3 años de gastos en liquidez o depósitos protege su plan."
+  - question: "¿Qué renta mensual paga una anualidad de USD 500,000 durante 20 años al 5.5%?"
+    answer: "Con un capital inicial de USD 500,000 al 5.5% anual durante 20 años (240 cobros mensuales vencidos y legado final de USD 0), la renta bruta es de USD 3,439.44/mes (USD 41,273.24/año) y USD 825,464.77 retirados en total (USD 325,464.77 de intereses). Tributando solo la ganancia (ratio de exclusión del 60.57%) al 22%, la renta neta mensual es USD 3,141.09."
+  - question: "¿Qué es el umbral de renta perpetua y cuándo no se agota nunca un fondo de USD 500,000?"
+    answer: "El umbral perpetuo equivale a Capital * (Rentabilidad Anual / 12), es decir, retirar únicamente los intereses sin tocar el principal. Sobre USD 500,000 al 5.5%, el límite perpetuo es USD 2,291.67/mes: retirar USD 2,200/mes mantiene el capital intacto para siempre, mientras retirar USD 3,500/mes agota el fondo exactamente en 19 años y 5 meses (232.57 meses)."
+  - question: "¿Cuánto cambia la renta neta entre tributar solo plusvalías frente a tributar el 100% del rescate?"
+    answer: "En rentas financiadas con capital ya tributado (no cualificadas), el 60.57% de cada cobro corresponde a devolución exenta de capital, dejando impuestos totales en USD 71,602.25 al 22% y USD 3,141.09/mes netos. En planes de pensiones diferidos donde tributa el 100% del cobro, la carga sube a USD 168,708.55 y la renta neta baja a USD 2,492.29/mes en el escenario con legado de USD 100,000."
+  - question: "¿Cómo afecta dejar un legado residual de USD 100,000 a la renta mensual?"
+    answer: "Reservar USD 100,000 de capital final al año 20 reduce ligeramente el principal consumido pero permite generar intereses sobre ese capital extra. Sobre USD 500,000 al 5.5% en 20 años (cobro anticipado), todavía obtienes USD 3,195.24/mes brutos (USD 38,342.85/año) dejando USD 100,000 intactos para herederos."
+  - question: "¿Cuánto erosiona una inflación anual del 2.5% una renta mensual fija en 20 años?"
+    answer: "Incluso un 2.5% de inflación recorta casi un 39% el poder adquisitivo en dos décadas: una renta fija de USD 3,439.44/mes conserva solo el 61.03% de su capacidad real en el año 20, equivaliendo a USD 2,098.99/mes de hoy. Empezar con una renta indexada de USD 2,784.21/mes creciente al 2.5% preserva tu nivel de vida."
+  - question: "¿Qué capital inicial necesito para cobrar USD 4,000 al mes durante 25 años?"
+    answer: "Según el Modo 3 (Buscador Inverso de Capital), generar USD 4,000/mes (USD 48,000/año y USD 1,200,000 en cobros totales) durante 25 años al 5.5% exige USD 651,372.98 iniciales (con USD 548,627.02 de intereses implícitos), mientras una renta perpetua infinita de USD 4,000/mes exige USD 872,727.27."
+  - question: "¿Cómo cambia el capital necesario según la rentabilidad del fondo (3% frente a 7%)?"
+    answer: "La rentabilidad anual transforma drásticamente el capital requerido para USD 4,000/mes durante 25 años: al 3% necesitas USD 843,505.81; al 4% USD 757,809.93; al 5% USD 684,240.19; al 6% USD 620,827.46; y al 7% solo USD 565,947.61 —una diferencia de USD 277,558."
+  - question: "¿Puedo exportar la tabla anual de desacumulación y poder adquisitivo real a CSV?"
+    answer: "Sí. Todos los modos generan una tabla anual completa con saldo inicial, retiro bruto, intereses, impuestos, renta neta, valor real ajustado por inflación y saldo final con exportación CSV en un clic."
 ---
 
-Pasar del ahorro activo a la **desacumulación patrimonial en la jubilación** exige responder con exactitud matemática a tres preguntas: qué renta mensual sostenible produce su capital, cuántos años durará antes de agotarse y cuánto poder adquisitivo erosionará la inflación.
+# Calculadora de Pagos de Anualidades 2026: Renta a Plazo Fijo, Umbral Perpetuo, Inflación y Capital Necesario
 
-Esta **Calculadora de Pagos de Anualidades 2026** reúne tres módulos profesionales: el **Modo 1** calcula rentas periódicas a **plazo fijo** (vencidas o anticipadas) con **capital residual objetivo (legado)**, deterioro real por **inflación**, **fiscalidad** sobre intereses o sobre el 100 % y exportación CSV; el **Modo 2** mide la **duración exacta del fondo** con detección real de **renta perpetua**; y el **Modo 3** resuelve el **capital inicial necesario** para un ingreso objetivo con tabla de sensibilidad del `3 % al 7 %`.
+Transformar un patrimonio acumulado en una nómina de jubilación fiable es el desafío técnico más delicado del retiro. Si retiras demasiado rápido, corres el riesgo de agotar el fondo antes de tiempo; si ignoras la inflación, una renta fija de `USD 3,439/mes` pierde casi el `39%` de su poder de compra en veinte años (`USD 2,099/mes` reales); y si descuidas el régimen fiscal, la factura tributaria puede variar en casi `USD 100,000`. Nuestra **Calculadora de Pagos de Anualidades 2026** resuelve las tres preguntas esenciales de desacumulación: **Renta a Plazo Fijo** (con ratio de exclusión fiscal, legado residual e indexación por inflación), **Duración del Fondo y Detector de Renta Perpetua**, y **Buscador Inverso de Capital Inicial** con matriz de sensibilidad del `3%` al `7%` y **exportación CSV**.
 
-## Fórmulas de renta periódica, duración y capital inicial necesario
+Integra tu fase de cobro con la fase de acumulación utilizando nuestra [Calculadora de Anualidad](/es/calculadoras/calculadora-anualidad), [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion), [Calculadora FIRE de Retiro Anticipado](/es/calculadoras/calculadora-fire-retiro-anticipado) y [Calculadora de Valor Presente](/es/calculadoras/calculadora-valor-presente).
 
-La cuota periódica (`R`) con capital residual opcional (`L`), los periodos hasta el agotamiento (`n`) y el valor actual necesario (`PV`) se vinculan mediante tres ecuaciones financieras exactas:
+## Fórmula de Renta a Plazo Fijo, Legado Residual y Umbral Perpetuo
 
-$$R = \frac{\left(P - L(1 + r)^{-n}\right) \cdot r}{1 - (1 + r)^{-n}} \qquad\Big|\qquad n = -\frac{\ln\!\left(1 - \frac{P \cdot r}{R}\right)}{\ln(1 + r)} \qquad\Big|\qquad PV = R \cdot \frac{1 - (1 + r)^{-n}}{r} + L(1 + r)^{-n}$$
+Para un capital inicial `P`, legado objetivo `L_fin` al cabo de `N = m * t` períodos (`m` pagos al año), tasa periódica `i = r / m` e indicador de cobro `delta` (`0` vencido / fin de mes, `1` anticipado / inicio de mes), el pago periódico `W`, el umbral perpetuo `W_perp` y el porcentaje exento de devolución de capital `ER` se calculan exactamente así:
 
-- **Anualidad anticipada (prepagable):** Divida `R` entre `(1 + r)` si cobra al inicio de cada periodo.
-- **Umbral de perpetuidad:** Si `R <= P × r`, los intereses cubren íntegramente el retiro y el capital jamás se agota.
-- **Control fiscal e inflacionario:** Compare su carga tributaria en nuestra [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos) y verifique la pérdida de poder adquisitivo en la [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion).
+$$W = \frac{P - L_{\text{fin}}(1+i)^{-N}}{\dfrac{1 - (1+i)^{-N}}{i}\cdot(1+i)^{\delta}}, \qquad W_{\text{perp}} = \frac{P \cdot i}{(1+i)^{\delta}}, \qquad ER = \min\left(1,\; \frac{P - L_{\text{fin}}}{N \cdot W}\right)$$
 
-## Ejemplo práctico resuelto: capital de `250.000 €` al `5,40 %` anual
+Siempre que tu retiro deseado sea menor o igual que `W_perp`, los intereses cubren todos los pagos y el patrimonio dura **indefinidamente (renta perpetua)**. Si `W_obj > W_perp`, la duración exacta sigue `N = -ln(1 - P*i / W_obj) / ln(1 + i)`. Profundiza en el valor temporal del dinero en nuestra [Calculadora de Valor Futuro](/es/calculadoras/calculadora-valor-futuro), [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto), [Calculadora de la Regla del 72](/es/calculadoras/calculadora-regla-del-72) y [Calculadora Financiera](/es/calculadoras/calculadora-financiera).
 
-Suponga que inicia su jubilación con **`250.000,00 €`** invertidos al **`5,40 %` anual** (`r = 0,0045` mensual) con pagos mensuales vencidos:
+## Referencias Verificadas del Motor 2026 en los Tres Modos de Desacumulación
 
-### Escenario A (Modo 1): Renta garantizada durante `20` años (`240` meses)
-1. **Renta mensual bruta exacta:** **`1.705,63 €/mes`** (`20.467,55 €/año`).
-2. **Total cobrado e intereses compuestos:** Percibe **`409.350,95 €`** en 20 años, de los cuales **`159.350,95 €`** son intereses generados durante la fase de retiro (`61,1 %` devolución de capital exento).
-3. **Umbral de renta perpetua:** Retirar **`1.125,00 €/mes`** o menos preserva intactos los `250.000 €`.
+Todas las cifras de las tablas proceden directamente de nuestro motor verificado 2026 para un **fondo de `USD 500,000` al `5.5%` anual** (`2.5%` inflación, `22%` impuesto):
 
-### Escenario B (Modo 2): Duración del fondo retirando `2.000 €/mes`
-Al superar los `1.125,00 €` de intereses mensuales, el capital se amortiza progresivamente y sostiene exactamente **`15 años y 4 meses`** (`184,12` mensualidades).
+| Modo y Escenario 2026 | Parámetros Clave | Renta Bruta Mensual | Renta Neta Impuestos | Retiro Bruto / Interés Total | Impuesto Total | Valor Real Año 20 / Duración |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Modo 1: Capital Propio (`20 a.`)** | USD 500k · `5.5%` · `0` legado · Venc. | **USD 3,439.44/mes** (`USD 41,273/a.`) | **USD 3,141.09/mes** (`60.57%` ex.) | USD 825,464.77 / USD 325,464.77 | **USD 71,602.25** | **USD 2,098.99/mes** (`61.03%` real) |
+| **Modo 1: Plan Pre-Imp. + `USD 100k`** | USD 500k · `5.5%` · `USD 100k` leg. · Ant. | **USD 3,195.24/mes** (`USD 38,343/a.`) | **USD 2,492.29/mes** (`100%` grav.) | USD 766,857.05 / USD 366,857.05 | **USD 168,708.55** | **USD 1,949.96/mes** + `USD 100k` |
+| **Modo 2: Retiro Fijo (`USD 3,500`)** | USD 500k · `5.5%` · `USD 3,500/mes` | **USD 3,500.00/mes** | **USD 3,202.97/mes** | USD 814,003.03 / USD 314,003.03 | Base exenta | **`19 años, 5 meses`** (`232.57 m`) |
+| **Modo 2: Perpetua (`USD 2,200`)** | USD 500k · `5.5%` · `<= USD 2,291.67` | **USD 2,200.00/mes** | **USD 1,716.00/mes** | Infinito (**Perpetua**) | Solo intereses | **Capital Conservado Siempre** |
 
-## Comparativa de renta mensual sobre `250.000 €` por plazo y rentabilidad
+Revisa ahora el Modo 3 (**Capital Inicial Necesario** para cobrar **`USD 4,000/mes` = `USD 48,000/año` durante `25` años** = `USD 1,200,000` totales):
 
-| Plazo de Desacumulación | Pagos (`n`) | Cuota al `3,0 %` | Cuota al `4,5 %` | Cuota al `6,0 %` | Intereses al `4,5 %` |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **10 años** | `120` | `2.414,02 €` | `2.590,96 €` | `2.775,51 €` | `60.915 €` |
-| **15 años** | `180` | `1.726,45 €` | `1.912,48 €` | `2.109,64 €` | `94.246 €` |
-| **20 años** | `240` | `1.386,49 €` | `1.581,62 €` | `1.791,08 €` | `129.590 €` |
-| **25 años** | `300` | `1.185,53 €` | `1.389,58 €` | `1.610,75 €` | `166.874 €` |
-| **30 años** | `360` | `1.054,01 €` | `1.266,71 €` | `1.498,88 €` | `206.016 €` |
-| **Renta Perpetua (`∞`)** | `∞` | `625,00 €` | `937,50 €` | `1.250,00 €` | Capital intacto |
+| Rentabilidad Anual Estimada | Capital Inicial Requerido (`25 años`) | Ahorro frente a Tasa `3%` | Capital Perpetuo (`5.5%`) |
+| :--- | :--- | :--- | :--- |
+| **`3.0%` Conservador / Depósito** | **USD 843,505.81** | Base | — |
+| **`4.0%` Bonos / Renta Fija** | **USD 757,809.93** | `-USD 85,695.88` | — |
+| **`5.0%` Cartera Equilibrada** | **USD 684,240.19** | `-USD 159,265.62` | — |
+| **`5.5%` Referencia Base** | **USD 651,372.98** (`USD 548,627` int.) | `-USD 192,132.83` | **USD 872,727.27** |
+| **`6.0%` Crecimiento Moderado** | **USD 620,827.46** | `-USD 222,678.35` | — |
+| **`7.0%` Cartera Dinámica** | **USD 565,947.61** | **`-USD 277,558.20`** | — |
 
-## Tres consejos clave para proteger su pensión privada
+Tres lecciones estratégicas se desprenden inmediatamente:
 
-1. **Compare renta fija frente a cartera indexada + liquidez:** Combine una reserva en [Cuentas de Ahorro de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento) o [CDs](/es/calculadoras/calculadora-de-cd) con activos productivos para mitigar el riesgo de secuencia.
-2. **Planifique el impuesto sucesorio si deja legado:** Modele el impacto fiscal de transmitir un capital residual en nuestra [Calculadora de Impuestos Sucesorios](/es/calculadoras/calculadora-de-impuestos-sucesorios).
-3. **Integre pensiones públicas y ahorro privado:** Coordine el retiro de sus anualidades con la [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion) y la [Calculadora de Seguro Social](/es/calculadoras/calculadora-de-seguro-social).
+- **La fiscalidad cambia el ingreso neto en USD 649 al mes:** Tributar únicamente sobre la ganancia (`60.57%` exento) deja `USD 3,141.09/mes` netos (`USD 71,602.25` de impuestos), mientras tributar el `100%` en planes diferidos con legado de `USD 100,000` reduce el neto a `USD 2,492.29/mes` (`USD 168,708.55` en impuestos).
+- **La inflación recorta un 39% las rentas fijas en 20 años:** Al `2.5%` anual (`2.93%` rentabilidad real), `USD 3,439.44` nominales compran solo **`USD 2,098.99`** en el año 20; comenzar en **`USD 2,784.21/mes`** indexados mantiene tu poder adquisitivo estable.
+- **Cuatro puntos de rentabilidad mueven el capital necesario en USD 277,558:** Reunir `USD 4,000/mes` durante `25` años cuesta `USD 843,505.81` al `3%` frente a `USD 565,947.61` al `7%`.
 
-## Calculadoras de jubilación, anualidades e inversión relacionadas
+## Coordinación con Ahorro Pre-Jubilación, Renta Fija y Fiscalidad
 
-Explore todo nuestro ecosistema verificado de planificación patrimonial:
+Integra tus pagos periódicos con el resto de tu arquitectura patrimonial:
 
-- **Jubilación y Desacumulación:** [Calculadora de Anualidades](/es/calculadoras/calculadora-anualidad), [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion), [Calculadora 401(k)](/es/calculadoras/calculadora-401k), [Calculadora Roth IRA](/es/calculadoras/calculadora-roth-ira), [Seguro Social](/es/calculadoras/calculadora-de-seguro-social), [Calculadora RMD](/es/calculadoras/calculadora-rmd) y [Retiro Anticipado FIRE](/es/calculadoras/calculadora-fire-retiro-anticipado).
-- **Inversión, Bonos y Ahorro:** [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones), [Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto), [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros), [Cuenta de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento), [Reinversión de Dividendos](/es/calculadoras/calculadora-de-reinversion-de-dividendos), [Calculadora de Bonos](/es/calculadoras/calculadora-de-bonos) y [Calculadora de CD](/es/calculadoras/calculadora-de-cd).
-- **Valor Temporal, Inflación e Impuestos:** [Valor Presente](/es/calculadoras/calculadora-valor-presente), [Valor Futuro](/es/calculadoras/calculadora-valor-futuro), [Calculadora Financiera](/es/calculadoras/calculadora-financiera), [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion), [Calculadora de Interés](/es/calculadoras/calculadora-de-interes), [Calculadora de TIR](/es/calculadoras/calculadora-tir), [Impuesto sobre la Renta](/es/calculadoras/calculadora-de-impuestos) e [Impuestos Sucesorios](/es/calculadoras/calculadora-de-impuestos-sucesorios).
+- **Cuentas de acumulación y dividendos:** Modela aportaciones y crecimiento previo con nuestra [Calculadora de Crecimiento 401(k)](/es/calculadoras/calculadora-de-crecimiento-401k), [Calculadora Roth IRA](/es/calculadoras/calculadora-roth-ira), [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones) y [Calculadora de Reinversión de Dividendos](/es/calculadoras/calculadora-de-reinversion-de-dividendos).
+- **Alternativas de renta fija y liquidez:** Compara rentas garantizadas frente a escaleras de bonos o depósitos en nuestra [Calculadora de Bonos](/es/calculadoras/calculadora-de-bonos), [Calculadora de CD](/es/calculadoras/calculadora-de-cd), [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros) y [Calculadora de Cuenta de Ahorros de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento).
+- **Métricas de rendimiento, inflación y patrimonio:** Audita resultados y carga tributaria con la [Calculadora de CAGR](/es/calculadoras/calculadora-de-cagr), [Calculadora TIR](/es/calculadoras/calculadora-tir), [Calculadora de ROI](/es/calculadoras/calculadora-de-roi), [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion), [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos) y [Calculadora de Patrimonio Neto](/es/calculadoras/calculadora-de-patrimonio-neto).
+
+## Cinco Recomendaciones Prácticas para Diseñar tus Rentas en 2026
+
+1. **Contrasta siempre la renta nominal frente al poder adquisitivo en el año 20:** Evita subestimar el impacto acumulado del `2.5%` de inflación (`USD 3,439.44 -> USD 2,098.99` reales).
+2. **Conoce tu umbral perpetuo antes de fijar retiros:** Saber que `USD 2,291.67/mes` conservan `USD 500,000` al `5.5%` te permite decidir conscientemente cuánto capital consumir.
+3. **Combina rescates exentos y tributables para suavizar tramos fiscales:** Alternar reembolsos de capital propio con planes diferidos evita saltos bruscos de tipo marginal.
+4. **Prueba el Modo 3 con un escenario prudente del 4%:** Asegúrate de que tu colchón cubre gastos básicos incluso si las rentabilidades futuras bajan respecto a promedios históricos.
+5. **Exporta el calendario anual a CSV para revisión fiscal:** Comparte con tu asesor el detalle anual de capital, intereses e impuestos antes de contratar una renta vitalicia o temporal.
+
+## Preguntas Frecuentes
+
+### ¿Qué renta mensual paga una anualidad de USD 500,000 durante 20 años al 5.5%?
+
+Un capital de `USD 500,000` al `5.5%` durante `20` años (`240` cuotas vencidas, legado `USD 0`) genera **`USD 3,439.44/mes`** brutos (`USD 41,273.24/año`, `USD 825,464.77` totales). Con un `60.57%` exento por devolución de principal al `22%`, la renta neta mensual es **`USD 3,141.09/mes`**.
+
+### ¿Qué es el umbral de renta perpetua y cuándo no se agota nunca un fondo de USD 500,000?
+
+El umbral perpetuo es `USD 2,291.67/mes` (`USD 500,000 * 5.5% / 12`). Retirar `USD 2,200/mes` preserva el capital para siempre (`perpetuo`), mientras retirar `USD 3,500/mes` agota el fondo en **`19` años y `5` meses (`232.57` meses)**.
+
+### ¿Cuánto cambia la renta neta entre tributar solo plusvalías frente a tributar el 100% del rescate?
+
+Con devolución exenta del principal (`60.57%`), los impuestos suman `USD 71,602.25` (`USD 3,141.09/mes` netos); cuando tributa el `100%` del rescate en planes diferidos con legado de `USD 100,000`, los impuestos alcanzan `USD 168,708.55` y el neto baja a `USD 2,492.29/mes`.
+
+### ¿Cómo afecta dejar un legado residual de USD 100,000 a la renta mensual?
+
+Mantener `USD 100,000` al año 20 sobre `USD 500,000` al `5.5%` (cobro anticipado) ajusta la renta bruta a **`USD 3,195.24/mes`** (`USD 38,342.85/año`) garantizando el legado íntegro para tus herederos.
+
+### ¿Cuánto erosiona una inflación anual del 2.5% una renta mensual fija en 20 años?
+
+Al `2.5%` anual, en el año 20 conservas el `61.03%` del valor inicial —reduciendo `USD 3,439.44/mes` a **`USD 2,098.99/mes`** reales. Iniciar en **`USD 2,784.21/mes`** indexados al `2.5%` estabiliza el poder de compra.
+
+### ¿Qué capital inicial necesito para cobrar USD 4,000 al mes durante 25 años?
+
+Al `5.5%`, financiar `USD 4,000/mes` (`USD 1,200,000` brutos) durante `25` años exige **`USD 651,372.98`** (`USD 548,627.02` de intereses), mientras una renta perpetua de `USD 4,000/mes` exige **`USD 872,727.27`**.
+
+### ¿Cómo cambia el capital necesario según la rentabilidad del fondo (3% frente a 7%)?
+
+Para `USD 4,000/mes` en `25` años, necesitas **`USD 843,505.81`** al `3%`, `USD 757,809.93` al `4%`, `USD 684,240.19` al `5%`, `USD 620,827.46` al `6%` y **`USD 565,947.61`** al `7%` (`USD 277,558` de variación).
+
+### ¿Puedo exportar la tabla anual de desacumulación y poder adquisitivo real a CSV?
+
+Sí. Todos los modos exportan el calendario anual completo (bruto, interés, impuestos, neto, valor real y saldo final) en formato RFC-4180 CSV.

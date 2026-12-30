@@ -5915,8 +5915,7 @@
     "showAllMonths": "Afficher Tous les Mois",
     "showFirst24": "Afficher les 24 Premiers Mois",
     "noLoanNote": "Saisissez un prix supérieur à votre apport et reprise pour simuler le financement.",
-    "perMonth": "/mois",
-    "perYear": "/an"
+    "perMonth": "/mois"
   },
   "CreditCardMinPayment": {
     "title": "Calculatrice de Paiement Minimum par Carte de Crédit",
@@ -5989,7 +5988,6 @@
     "to30Util": "Sous 30 % dans",
     "to10Util": "Sous 10 % dans",
     "alreadyBelow": "Déjà atteint !",
-    "refiCardsTitle": "Alternatives : Transfert 0 % et Prêt Personnel",
     "btCardTitle": "Transfert de Solde à 0 %",
     "btReqMonthly": "Mensualité pour Solder en Promo",
     "btUpfrontFee": "Frais Initiaux de Transfert",

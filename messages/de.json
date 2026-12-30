@@ -5915,8 +5915,7 @@
     "showAllMonths": "Alle Monate anzeigen",
     "showFirst24": "Erste 24 Monate anzeigen",
     "noLoanNote": "Geben Sie einen Kaufpreis über Anzahlung und Inzahlungnahme ein, um den Kredit zu berechnen.",
-    "perMonth": "/Monat",
-    "perYear": "/Jahr"
+    "perMonth": "/Monat"
   },
   "CreditCardMinPayment": {
     "title": "Kreditkarten-Mindestzahlungsrechner",
@@ -5989,7 +5988,6 @@
     "to30Util": "Unter 30 % nach",
     "to10Util": "Unter 10 % nach",
     "alreadyBelow": "Bereits darunter!",
-    "refiCardsTitle": "Alternativen: Umschuldung & 0-%-Saldoübertrag",
     "btCardTitle": "0-%-Aktions-Saldoübertrag",
     "btReqMonthly": "Monatsrate für Tilgung in Aktionszeit",
     "btUpfrontFee": "Einmalige Gebühr",

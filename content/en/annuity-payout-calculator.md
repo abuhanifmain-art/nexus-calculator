@@ -1,77 +1,113 @@
 ---
-title: "Annuity Payout Calculator"
-metaTitle: "Annuity Payout Calculator 2026 — Income & Years"
-description: "2026 Annuity Payout Calculator: model fixed-term monthly income, longevity & perpetuity floor, inflation decay, IRS exclusion ratio, legacy target, reverse lump sum & CSV."
-metaDescription: "2026 Annuity Payout Calculator: model fixed-term monthly income, longevity & perpetuity floor, inflation decay, IRS exclusion ratio, legacy target, reverse lump sum & CSV."
+metaTitle: "Annuity Payout Calculator 2026: Income & Years"
+metaDescription: "Free 2026 annuity payout calculator: fixed-term income, longevity & perpetuity floor, inflation decay, IRS exclusion ratio, legacy target, reverse PV & CSV."
 faqs:
-  - question: "What is the difference between Fixed-Term and Fixed-Amount annuity payouts?"
-    answer: "In Fixed-Term mode, you choose how many years you want income to last (such as 20 years) and the calculator solves the maximum periodic check until your balance reaches zero—or your target legacy balance. In Fixed-Amount mode, you specify the monthly withdrawal you need and the engine computes exact fund longevity or flags a perpetual capital-preserving withdrawal."
-  - question: "When does an annuity principal last forever (perpetuity threshold)?"
-    answer: "Whenever your periodic withdrawal is less than or equal to the interest generated each period (R <= Principal × periodic rate), principal never shrinks. On $300,000 earning 5.0% annually ($1,250/month interest), withdrawing $1,250 or less per month preserves the $300,000 principal indefinitely."
-  - question: "How does the IRS Exclusion Ratio tax non-qualified vs. qualified annuities?"
-    answer: "If you funded a qualified annuity with pre-tax 401(k) or Traditional IRA dollars, 100% of every payout is taxed as ordinary income. For a non-qualified annuity funded with after-tax money, the IRS Exclusion Ratio exempts the return-of-principal slice—on $300,000 paying $475,168 over 20 years, 63.1% of each check is tax-free and only the 36.9% interest portion is taxed."
-  - question: "How much does 2.5% inflation erode a fixed nominal annuity payout?"
-    answer: "A fixed nominal payment loses purchasing power every year. At 2.5% annual inflation, a $1,979.87 fixed monthly check buys only $1,208.26 worth of today's goods by Year 20 (61.0% retained purchasing power). To start with inflation-indexed payments that grow 2.5% annually, your Year-1 check starts lower at $1,596.35/month."
-  - question: "How does End-of-Period (Ordinary) differ from Beginning-of-Period (Annuity Due) timing?"
-    answer: "Ordinary annuities pay at the end of each period, letting the full balance compound during Month 1. Annuity Due contracts pay immediately on Day 1, leaving slightly less balance earning interest in Month 1—so each periodic payment is smaller by a factor of 1 / (1 + r) ($1,971.65 vs. $1,979.87 on $300k at 5% over 20 years)."
-  - question: "What happens to a Period Certain annuity if I pass away early?"
-    answer: "Unlike a Life-Only annuity—where payments stop at death and the insurer retains remaining funds—a Period Certain contract guarantees every scheduled payment for the full term, passing all remaining payouts to your named beneficiaries. You can also set a Target Residual Legacy balance in Mode 1 to preserve principal for heirs."
-  - question: "How large a lump sum do I need for $2,500 per month in retirement?"
-    answer: "At a 5.0% annual return over 20 years, generating $2,500/month requires a $378,813.28 starting lump sum if depleting principal to zero—or $600,000.00 to generate $2,500/month forever purely from interest without touching principal."
-  - question: "How do Required Minimum Distributions (RMDs) interact with annuities?"
-    answer: "Qualified annuities held inside Traditional IRAs or 401(k)s remain subject to IRS RMD rules starting at age 73, though properly structured annuitized payouts generally satisfy RMD obligations for the annuitized contract balance."
+  - question: "How much monthly income does a USD 500,000 annuity pay over 20 years at 5.5%?"
+    answer: "Investing USD 500,000 at a 5.5% annual return over 20 years (240 monthly end-of-period payouts, USD 0 residual legacy) generates a gross monthly payout of USD 3,439.44 (USD 41,273.24/year) and USD 825,464.77 in total withdrawals (USD 325,464.77 earned interest). Under non-qualified IRS exclusion-ratio taxation (60.57% tax-free return of basis) at a 22% bracket, net after-tax monthly income is USD 3,141.09."
+  - question: "What is the perpetuity floor and when will a USD 500,000 annuity never run out?"
+    answer: "The perpetuity floor equals Principal * (Annual Return / 12)—the exact monthly interest generated without touching principal. On USD 500,000 at 5.5%, the perpetuity floor is USD 2,291.67/month. Withdrawing USD 2,200/month stays below that threshold so your principal grows forever (perpetual), whereas drawing USD 3,500/month depletes the fund in exactly 19 years and 5 months (232.57 months)."
+  - question: "How much difference does the IRS Exclusion Ratio make vs. a Qualified IRA/401(k) annuity?"
+    answer: "Non-qualified annuities funded with after-tax cash tax only the earnings portion of each payment (exclusion ratio 60.57% on our USD 500,000 benchmark -> USD 71,602.25 lifetime taxes at 22%, USD 3,141.09/month net). Qualified pre-tax IRA/401(k) annuities tax 100% of every payout as ordinary income—raising lifetime taxes to USD 168,708.55 on our USD 100,000-legacy benchmark and lowering net income to USD 2,492.29/month."
+  - question: "How does leaving a USD 100,000 residual legacy change monthly annuity payouts?"
+    answer: "Preserving a USD 100,000 inheritance target at Year 20 reduces spendable drawdown principal slightly while earning extra compound interest along the way. On USD 500,000 at 5.5% over 20 years (beginning-of-month), reserving USD 100,000 still delivers USD 3,195.24/month gross (USD 38,342.85/year) while leaving your heirs USD 100,000 intact."
+  - question: "How severely does 2.5% annual inflation erode a fixed nominal annuity over 20 years?"
+    answer: "Even mild 2.5% inflation cuts purchasing power by nearly 39% over two decades: a fixed USD 3,439.44/month payout retains only 61.03% of its starting value by Year 20—buying just USD 2,098.99/month in today's dollars. Starting with an inflation-indexed (COLA) payout of USD 2,784.21/month growing 2.5% annually protects constant real purchasing power."
+  - question: "How large a lump sum is needed to pay USD 4,000 per month for 25 years?"
+    answer: "Using Mode 3 (Reverse Nest Egg Solver), funding USD 4,000/month (USD 48,000/year, USD 1,200,000 gross payouts) for 25 years at 5.5% requires a starting lump sum of USD 651,372.98 (earning USD 548,627.02 in implied interest)—while an infinite perpetual USD 4,000/month income at 5.5% requires USD 872,727.27."
+  - question: "How sensitive is the required retirement nest egg to annual portfolio return (3% vs. 7%)?"
+    answer: "Return assumptions move required capital dramatically. To generate USD 4,000/month for 25 years: at 3.0% return you need USD 843,505.81; at 4.0% you need USD 757,809.93; at 5.0% you need USD 684,240.19; at 6.0% you need USD 620,827.46; and at 7.0% you need just USD 565,947.61—a USD 277,558 spread across 400 basis points."
+  - question: "Can I export the complete year-by-year drawdown and real purchasing-power schedule to CSV?"
+    answer: "Yes. Every mode generates a full annual drawdown schedule showing starting balance, gross withdrawal, interest earned, estimated taxes, net after-tax payout, real inflation-adjusted income, and ending balance with 1-click RFC-4180 CSV download."
 ---
 
-Transitioning from retirement accumulation to **decumulation** requires balancing three competing risks: withdrawing too little and sacrificing lifestyle, withdrawing too much and outliving your portfolio, or letting inflation quietly erode fixed checks over 20 to 30 years.
+# Annuity Payout Calculator 2026: Fixed-Term Income, Perpetuity Floor, Tax Exclusion Ratio & Reverse Nest Egg
 
-This 2026 **Annuity Payout Calculator** puts three institutional retirement-income engines in one workspace: **Mode 1** solves **Fixed-Term Payouts** across monthly, quarterly, semi-annual, or annual cycles with **Ordinary vs. Annuity Due timing**, **Target Residual Legacy**, **Inflation Purchasing-Power Decay**, **IRS Non-Qualified Exclusion Ratio vs. Qualified Taxes**, and RFC-4180 CSV export; **Mode 2** solves **Exact Fund Longevity** with a true **Perpetuity / Capital-Preservation Detector**; and **Mode 3** reverse-solves the **Required Starting Lump Sum** across a `3%–7%` return ladder.
+Converting a retirement nest egg into reliable lifelong paychecks is the defining engineering challenge of retirement planning. Withdraw too aggressively and longevity risk drains your savings in your 80s; ignore inflation and a comfortable `USD 3,439/month` fixed pension shrinks to `USD 2,099/month` of real purchasing power over twenty years; overlook tax structure and pre-tax versus after-tax annuity rules create nearly a `USD 100,000` tax swing. Our 2026 **Annuity Payout Calculator** solves all three decumulation questions in one engine: **Fixed-Term Payouts** (with IRS non-qualified exclusion ratio vs. qualified taxation, residual legacy target, and inflation-indexed COLA start), **Fund Longevity & True Perpetuity Detector**, and **Reverse Lump Sum Solver** with a `3%–7%` sensitivity matrix and **RFC-4180 CSV export**.
 
-## Core Annuity Drawdown, Longevity & Reverse Lump-Sum Formulas
+Connect your decumulation plan seamlessly with accumulation modeling in our [Annuity Calculator](/en/calculators/annuity-calculator), [Retirement Calculator](/en/calculators/retirement-calculator), [Early Retirement FIRE Calculator](/en/calculators/early-retirement-fire-calculator), and [Present Value Calculator](/en/calculators/present-value-calculator).
 
-Fixed-period payout (`R`) with optional residual legacy (`L`), exact drawdown duration (`n`), and required starting lump sum (`PV`) follow three closed-form TVM identities:
+## Fixed-Term Drawdown, Residual Legacy & Perpetuity Floor Formula
 
-$$R = \frac{\left(P - L(1 + r)^{-n}\right) \cdot r}{1 - (1 + r)^{-n}} \qquad\Big|\qquad n = -\frac{\ln\!\left(1 - \frac{P \cdot r}{R}\right)}{\ln(1 + r)} \qquad\Big|\qquad PV = R \cdot \frac{1 - (1 + r)^{-n}}{r} + L(1 + r)^{-n}$$
+For a starting principal `P`, target residual legacy balance `L_end` remaining after `N = m * t` periods (`m` payouts per year), periodic return `i = r / m`, and timing indicator `delta` (`0` end-of-period, `1` beginning-of-period), the exact periodic payout `W`, perpetuity floor `W_perp`, and non-qualified IRS tax exclusion ratio `ER` follow directly:
 
-- **Annuity Due (`Beginning of Period`):** Divide `R` by `(1 + r)` (or multiply `PV` by `(1 + r)`) when checks arrive on Day 1 of each cycle instead of period-end.
-- **Perpetuity Condition:** Whenever `R <= P × r` (end-of-period), principal never depletes—the fund produces perpetual income while maintaining or growing the original nest egg.
-- **IRS Non-Qualified Exclusion Ratio:** `(Principal − Legacy) ÷ Total Gross Withdrawn`. Only the remaining interest fraction is exposed to ordinary income tax (model overall brackets in our [Income Tax Calculator](/en/calculators/income-tax-calculator) and estate rules in our [Estate Tax Calculator](/en/calculators/estate-tax-calculator)).
+$$W = \frac{P - L_{\text{end}}(1+i)^{-N}}{\dfrac{1 - (1+i)^{-N}}{i}\cdot(1+i)^{\delta}}, \qquad W_{\text{perp}} = \frac{P \cdot i}{(1+i)^{\delta}}, \qquad ER = \min\left(1,\; \frac{P - L_{\text{end}}}{N \cdot W}\right)$$
 
-## Step-by-Step Worked Examples (Engine-Verified 2026 Scenarios)
+Whenever desired withdrawal `W_target <= W_perp`, interest alone covers every payment and the balance lasts **forever (true perpetuity)**. When `W_target > W_perp`, exact depletion horizon solves `N = -ln(1 - P*i / W_target) / ln(1 + i)`. Explore compounding and time-value foundations further in our [Future Value Calculator](/en/calculators/future-value-calculator), [Compound Interest Calculator](/en/calculators/compound-interest-calculator), [Rule of 72 Calculator](/en/calculators/rule-of-72-calculator), and [Finance Calculator](/en/calculators/finance-calculator).
 
-### Mode 1: `$300,000` Lump Sum at `5.0%` Over `20` Years (`2.5%` Inflation, `22%` Tax)
+## Verified 2026 Engine Benchmarks Across All Three Decumulation Modes
 
-Suppose a retiree allocates `$300,000` into a fixed payout strategy earning `5.0%` annually (`r = 0.05 ÷ 12 = 0.00416667/month`) over `20` years (`240` monthly checks):
+Every figure in the tables below is computed directly by our verified 2026 annuity payout engine on a **`USD 500,000` retirement balance earning `5.5%` annually** (`2.5%` inflation, `22%` tax bracket):
 
-1. **Ordinary (End-of-Month) Gross Payout:** **`$1,979.87/month`** (`$23,758.41/year`). Beginning-of-month (Annuity Due) pays **`$1,971.65/month`**.
-2. **Total Payout & Interest Earned:** Across 240 months, you collect **`$475,168.13`** total—generating **`$175,168.13`** in investment earnings while spending down principal!
-3. **IRS Exclusion Ratio (`Non-Qualified`, `22%` Tax):** `63.1%` of each payment is tax-free return of principal and `36.9%` is taxable interest → **After-Tax Monthly Payout = `$1,819.30/month`** (vs. `$1,544.30/month` on a `100%` taxable Qualified pre-tax IRA payout).
-4. **Inflation Reality (`2.5%/yr`):** By Year 20, a fixed `$1,979.87` check retains `61.0%` purchasing power (**`$1,208.26`** in today's dollars). Choosing an **inflation-indexed payout** growing `2.5%` every year starts at **`$1,596.35/month`** in Year 1.
-5. **Perpetuity Floor:** Taking **`$1,250.00/month`** or less preserves `$300,000` indefinitely.
+| 2026 Annuity Mode & Scenario | Key Parameters | Gross Monthly Payout | After-Tax Monthly | Lifetime Gross / Interest | Lifetime Tax | Year-20 Real Value / Horizon |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Mode 1: Non-Qualified (`20 yr`)** | USD 500k · `5.5%` · `0` legacy · End | **USD 3,439.44/mo** (`USD 41,273/yr`) | **USD 3,141.09/mo** (`60.57%` excl.) | USD 825,464.77 / USD 325,464.77 | **USD 71,602.25** | **USD 2,098.99/mo** (`61.03%` kept) |
+| **Mode 1: Qualified + `USD 100k` Legacy** | USD 500k · `5.5%` · `USD 100k` legacy · Beg. | **USD 3,195.24/mo** (`USD 38,343/yr`) | **USD 2,492.29/mo** (`100%` taxed) | USD 766,857.05 / USD 366,857.05 | **USD 168,708.55** | **USD 1,949.96/mo** + `USD 100k` |
+| **Mode 2: Fixed Drawdown (`USD 3,500`)** | USD 500k · `5.5%` · `USD 3,500/mo` | **USD 3,500.00/mo** | **USD 3,202.97/mo** | USD 814,003.03 / USD 314,003.03 | Basis-excluded | **`19 yrs, 5 mos`** (`232.57 mo`) |
+| **Mode 2: Perpetuity (`USD 2,200`)** | USD 500k · `5.5%` · `<= USD 2,291.67` floor | **USD 2,200.00/mo** | **USD 1,716.00/mo** | Infinite (**Perpetual**) | Interest-only | **Capital Preserved Forever** |
 
-### Mode 2: Fixed-Amount Longevity (`$2,200/month` on `$300,000` at `5.0%`)
+Next, inspect Mode 3 (**Reverse Nest Egg Solver** for **`USD 4,000/month` = `USD 48,000/year` over `25` years** = `USD 1,200,000` gross payouts):
 
-Withdrawing `$2,200.00/month` exceeds the `$1,250.00/month` perpetuity floor, depleting the nest egg in exactly **`16 years and 10 months`** (`201.96` monthly payments), delivering **`$444,311.43`** in total gross payouts (**`$144,311.43`** interest).
+| Assumed Annual Return | Required Starting Lump Sum (`25 yr`) | Savings vs. `3%` Conservative Rate | Baseline Perpetual Principal (`5.5%`) |
+| :--- | :--- | :--- | :--- |
+| **`3.0%` Conservative Cash/CD** | **USD 843,505.81** | Baseline | — |
+| **`4.0%` Treasury / Bond Ladder** | **USD 757,809.93** | `-USD 85,695.88` | — |
+| **`5.0%` Balanced Income** | **USD 684,240.19** | `-USD 159,265.62` | — |
+| **`5.5%` Base Benchmark** | **USD 651,372.98** (`USD 548,627` int.) | `-USD 192,132.83` | **USD 872,727.27** |
+| **`6.0%` Moderate Growth** | **USD 620,827.46** | `-USD 222,678.35` | — |
+| **`7.0%` Equity-Tilted** | **USD 565,947.61** | **`-USD 277,558.20`** | — |
 
-### Mode 3: Required Lump Sum for `$2,500/month` Over `20` Years (`3%–7%` Ladder)
+Three essential retirement lessons stand out immediately:
 
-| Expected Annual Return | Required Lump Sum (`20` Yrs, `$0` Legacy) | Perpetual Nest Egg (`∞` Capital Preserved) |
-| :--- | :---: | :---: |
-| `3.0%` Conservative Treasury / CD | `$450,777` | `$1,000,000` |
-| `4.0%` Fixed Annuity / Bond Ladder | `$412,554` | `$750,000` |
-| **`5.0%` Balanced Baseline** | **`$378,813`** | **`$600,000`** |
-| `6.0%` Moderate 60/40 Portfolio | `$348,952` | `$500,000` |
-| `7.0%` Growth-Tilted Drawdown | `$322,456` | `$428,571` |
+- **Tax Regime Changes Spendable Paychecks by USD 649/Month:** Non-qualified after-tax annuities shelter `60.57%` of each `USD 3,439.44` check as tax-free return of basis (`USD 3,141.09/mo` net), whereas fully taxable pre-tax IRA/401(k) payouts plus a `USD 100,000` legacy yield `USD 2,492.29/mo` net and `USD 168,708.55` in lifetime taxes.
+- **Inflation Silently Cuts Fixed Checks by 39% Over 20 Years:** At `2.5%` inflation (`2.93%` real return), a flat `USD 3,439.44` check buys just **`USD 2,098.99`** in Year 20. Electing a `2.5%` COLA-indexed start of **`USD 2,784.21/mo`** keeps living standards intact every single year.
+- **Small Return Gaps Move Required Nest Eggs by USD 277,558:** Funding `USD 4,000/month` for 25 years needs `USD 843,505.81` at `3%` versus `USD 565,947.61` at `7%`—proving why coordinating safe fixed income with growth sleeves matters deeply.
 
-## Three Retirement Drawdown Traps to Avoid
+## Building & Coordinating Your Complete Retirement Income Stack
 
-1. **Ignoring Sequence-of-Returns Risk:** Market drawdowns during Years 1–5 of retirement permanently accelerate portfolio depletion. Pair variable drawdown plans with a 2-to-3 year cash bucket modeled in our [High-Yield Savings Calculator](/en/calculators/high-yield-savings-calculator) or [CD Calculator](/en/calculators/cd-calculator).
-2. **Forgetting Inflation on Fixed Immediate Annuities:** A level nominal SPIA looks generous at age 65 but loses nearly `40%` of purchasing power by age 85 at `2.5%` inflation—stress-test purchasing power with our [Inflation Calculator](/en/calculators/inflation-calculator).
-3. **Coordinating With Social Security & RMDs:** Delaying Social Security to age 70 often delivers higher inflation-indexed lifetime yield than commercial annuities—coordinate income streams using our [Social Security Calculator](/en/calculators/social-security-calculator) and [RMD Calculator](/en/calculators/rmd-calculator).
+Connect annuity payouts with your pre-retirement accumulation accounts, fixed-income ladders, and tax strategy:
 
-## Related Retirement, Annuity & Income Calculators
+- **Pre-Retirement Accounts & Equity Growth:** Project employer plans, tax-free withdrawals, and dividend streams in our [401(k) Growth Calculator](/en/calculators/401k-growth-calculator), [Roth IRA Calculator](/en/calculators/roth-ira-calculator), [Investment Calculator](/en/calculators/investment-calculator), and [Dividend Reinvestment Calculator](/en/calculators/dividend-reinvestment-calculator).
+- **Fixed-Income & Cash-Reserve Alternatives:** Compare guaranteed annuity payouts against self-managed ladders in our [Bond Calculator](/en/calculators/bond-calculator), [CD Calculator](/en/calculators/cd-calculator), [Savings Calculator](/en/calculators/savings-calculator), and [High-Yield Savings Calculator](/en/calculators/high-yield-savings-calculator).
+- **Performance, Inflation & Tax Auditing:** Track realized yields, inflation erosion, tax brackets, and overall household wealth inside our [CAGR Calculator](/en/calculators/cagr-calculator), [IRR Calculator](/en/calculators/irr-calculator), [ROI Calculator](/en/calculators/roi-calculator), [Inflation Calculator](/en/calculators/inflation-calculator), [Income Tax Calculator](/en/calculators/income-tax-calculator), and [Net Worth Calculator](/en/calculators/net-worth-calculator).
 
-Plan every phase of retirement accumulation and withdrawal with our verified financial tools:
+## Five Smart Practices for Structuring Annuity Payouts in 2026
 
-- **Retirement & Decumulation:** [Annuity Calculator](/en/calculators/annuity-calculator), [Retirement Calculator](/en/calculators/retirement-calculator), [401(k) Calculator](/en/calculators/401k-calculator), [Roth IRA Calculator](/en/calculators/roth-ira-calculator), [Social Security Calculator](/en/calculators/social-security-calculator), [RMD Calculator](/en/calculators/rmd-calculator), and [Early Retirement (FIRE) Calculator](/en/calculators/early-retirement-fire-calculator).
-- **Investments, Bonds & Yield:** [Investment Calculator](/en/calculators/investment-calculator), [Compound Interest Calculator](/en/calculators/compound-interest-calculator), [Savings Calculator](/en/calculators/savings-calculator), [High-Yield Savings Calculator](/en/calculators/high-yield-savings-calculator), [Dividend Reinvestment Calculator](/en/calculators/dividend-reinvestment-calculator), [Bond Calculator](/en/calculators/bond-calculator), and [CD Calculator](/en/calculators/cd-calculator).
-- **TVM, Inflation & Taxes:** [Present Value Calculator](/en/calculators/present-value-calculator), [Future Value Calculator](/en/calculators/future-value-calculator), [Finance Calculator](/en/calculators/finance-calculator), [Inflation Calculator](/en/calculators/inflation-calculator), [Interest Calculator](/en/calculators/interest-calculator), [IRR Calculator](/en/calculators/irr-calculator), [Income Tax Calculator](/en/calculators/income-tax-calculator), and [Estate Tax Calculator](/en/calculators/estate-tax-calculator).
+1. **Test Both Nominal Flat Checks & Inflation-Indexed Starting Payouts:** Never budget a 25-year retirement off a fixed nominal paycheck without verifying Year-20 real buying power (`USD 2,098.99` vs. `USD 3,439.44`).
+2. **Confirm Your Perpetuity Floor Before Picking Monthly Drawdowns:** Knowing the exact interest-only cap (`USD 2,291.67/mo` on `USD 500,000` at `5.5%`) tells you immediately whether your plan preserves or consumes principal.
+3. **Coordinate Non-Qualified vs. Qualified Withdrawals to Manage Tax Brackets:** Blending tax-free Roth distributions, exclusion-ratio non-qualified checks, and pre-tax IRA payouts prevents jumping into higher marginal brackets.
+4. **Stress-Test Mode 3 at 4% Conservative Yield:** Ensure your target nest egg still covers essential living expenses even if multi-decade returns settle 150 basis points below historical equity averages.
+5. **Export Your Annual Drawdown Schedule to CSV:** Share the full year-by-year tax, interest, and real-payout table with your financial planner or CPA prior to annuitization.
+
+## Frequently Asked Questions
+
+### How much monthly income does a USD 500,000 annuity pay over 20 years at 5.5%?
+
+A `USD 500,000` balance earning `5.5%` over `20` years (`240` end-of-month payouts, `USD 0` legacy) pays **`USD 3,439.44/month`** gross (`USD 41,273.24/year`, `USD 825,464.77` total gross withdrawn). With a `60.57%` non-qualified IRS exclusion ratio at a `22%` tax bracket, after-tax monthly income equals **`USD 3,141.09/month`**.
+
+### What is the perpetuity floor and when will a USD 500,000 annuity never run out?
+
+The perpetuity floor is `USD 2,291.67/month` (`USD 500,000 * 5.5% / 12`). Drawing `USD 2,200/month` preserves principal forever (`perpetual`), whereas drawing `USD 3,500/month` exhausts the balance in **`19` years and `5` months (`232.57` months)**.
+
+### How much difference does the IRS Exclusion Ratio make vs. a Qualified IRA/401(k) annuity?
+
+Non-qualified annuities exclude `60.57%` of each payment as tax-free principal return (`USD 71,602.25` lifetime taxes at `22%`, `USD 3,141.09/mo` net), whereas qualified pre-tax annuities tax `100%` of every withdrawal (`USD 168,708.55` taxes and `USD 2,492.29/mo` net on our `USD 100k`-legacy benchmark).
+
+### How does leaving a USD 100,000 residual legacy change monthly annuity payouts?
+
+Reserving `USD 100,000` at Year 20 on `USD 500,000` at `5.5%` (beginning-of-month) trims gross monthly income modestly to **`USD 3,195.24/month`** (`USD 38,342.85/year`) while guaranteeing `USD 100,000` remains intact for heirs.
+
+### How severely does 2.5% annual inflation erode a fixed nominal annuity over 20 years?
+
+At `2.5%` inflation, Year-20 purchasing power drops to `61.03%` of Year 1—turning a fixed `USD 3,439.44/mo` payout into **`USD 2,098.99/mo`** in today's dollars. Choosing an inflation-indexed start of **`USD 2,784.21/mo`** keeps real buying power flat.
+
+### How large a lump sum is needed to pay USD 4,000 per month for 25 years?
+
+At `5.5%` return, funding `USD 4,000/month` (`USD 1,200,000` total payouts) for `25` years requires **`USD 651,372.98`** upfront (`USD 548,627.02` implied interest), while an infinite perpetual `USD 4,000/month` stream requires **`USD 872,727.27`**.
+
+### How sensitive is the required retirement nest egg to annual portfolio return (3% vs. 7%)?
+
+For `USD 4,000/month` over `25` years, required starting capital ranges from **`USD 843,505.81`** at `3%` down to `USD 757,809.93` (`4%`), `USD 684,240.19` (`5%`), `USD 620,827.46` (`6%`), and **`USD 565,947.61`** at `7%`—a `USD 277,558` difference.
+
+### Can I export the complete year-by-year drawdown and real purchasing-power schedule to CSV?
+
+Yes. All payout and longevity modes provide a complete annual drawdown table (gross, interest, tax, net, real purchasing power, ending balance) with 1-click RFC-4180 CSV export.
