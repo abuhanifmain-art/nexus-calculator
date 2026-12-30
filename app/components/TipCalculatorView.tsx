@@ -51,7 +51,12 @@ interface DinerDraft {
   amountStr: string;
 }
 
-const CHART_COLORS = ["#518231", "#0ea5e9", "#6366f1", "#f59e0b"];
+const CHART_STYLES = [
+  { strokeClass: "text-emerald-600 dark:text-emerald-400", fillClass: "fill-emerald-600 dark:fill-emerald-400", dotClass: "bg-emerald-600 dark:bg-emerald-400" },
+  { strokeClass: "text-sky-500 dark:text-sky-400", fillClass: "fill-sky-500 dark:fill-sky-400", dotClass: "bg-sky-500 dark:bg-sky-400" },
+  { strokeClass: "text-indigo-500 dark:text-indigo-400", fillClass: "fill-indigo-500 dark:fill-indigo-400", dotClass: "bg-indigo-500 dark:bg-indigo-400" },
+  { strokeClass: "text-amber-500 dark:text-amber-400", fillClass: "fill-amber-500 dark:fill-amber-400", dotClass: "bg-amber-500 dark:bg-amber-400" },
+];
 
 function parseSafeNumber(raw: string): number {
   const cleaned = raw.replace(/,/g, "").trim();
@@ -207,7 +212,7 @@ export function TipCalculatorView({ locale: propLocale }: TipCalculatorViewProps
     if (tipPercentageNum <= 10) return { text: t("serviceAverage"), cls: "bg-amber-100 dark:bg-amber-950/70 text-amber-800 dark:text-amber-300" };
     if (tipPercentageNum <= 15) return { text: t("serviceGood"), cls: "bg-sky-100 dark:bg-sky-950/70 text-sky-800 dark:text-sky-300" };
     if (tipPercentageNum <= 19) return { text: t("serviceGreat"), cls: "bg-emerald-100 dark:bg-emerald-950/70 text-emerald-800 dark:text-emerald-300" };
-    if (tipPercentageNum <= 25) return { text: t("serviceExcellent"), cls: "bg-[#518231] text-white" };
+    if (tipPercentageNum <= 25) return { text: t("serviceExcellent"), cls: "bg-emerald-700 dark:bg-emerald-600 text-white" };
     return { text: t("serviceExceptional"), cls: "bg-indigo-600 text-white" };
   }, [tipPercentageNum, t]);
 
@@ -304,21 +309,20 @@ export function TipCalculatorView({ locale: propLocale }: TipCalculatorViewProps
 
   const chartData = useMemo(() => {
     const raw = [
-      { name: t("chartBase"), value: Number(calc.netPreTaxSubtotal.toFixed(2)), color: CHART_COLORS[0] },
-      { name: t("chartTax"), value: Number(calc.taxAmt.toFixed(2)), color: CHART_COLORS[1] },
-      { name: t("chartService"), value: Number(calc.serviceChargeAmt.toFixed(2)), color: CHART_COLORS[2] },
-      { name: t("chartTip"), value: Number(calc.tipAmt.toFixed(2)), color: CHART_COLORS[3] },
+      { name: t("chartBase"), value: Number(calc.netPreTaxSubtotal.toFixed(2)), ...CHART_STYLES[0] },
+      { name: t("chartTax"), value: Number(calc.taxAmt.toFixed(2)), ...CHART_STYLES[1] },
+      { name: t("chartService"), value: Number(calc.serviceChargeAmt.toFixed(2)), ...CHART_STYLES[2] },
+      { name: t("chartTip"), value: Number(calc.tipAmt.toFixed(2)), ...CHART_STYLES[3] },
     ].filter((d) => d.value > 0);
     const total = raw.reduce((sum, d) => sum + d.value, 0) || 1;
     const radius = 54;
     const circ = 2 * Math.PI * radius;
-    let offset = 0;
-    return raw.map((d) => {
+    return raw.map((d, idx) => {
       const pct = (d.value / total) * 100;
       const dash = (d.value / total) * circ;
-      const item = { ...d, pct, dash, offset, circ, radius };
-      offset += dash;
-      return item;
+      const offset = raw.slice(0, idx).reduce((acc, prev) => acc + (prev.value / total) * circ, 0);
+      const startPct = raw.slice(0, idx).reduce((acc, prev) => acc + (prev.value / total) * 100, 0);
+      return { ...d, pct, dash, offset, startPct, circ, radius };
     });
   }, [calc, t]);
 
@@ -339,7 +343,7 @@ export function TipCalculatorView({ locale: propLocale }: TipCalculatorViewProps
       <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-5 sm:p-6 shadow-sm">
         <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
           <div className="flex items-center gap-2.5">
-            <div className="w-9 h-9 rounded-xl bg-[#518231]/15 text-[#518231] dark:text-[#78ba4b] flex items-center justify-center shrink-0">
+            <div className="w-9 h-9 rounded-xl bg-emerald-600/15 text-emerald-700 dark:text-emerald-400 flex items-center justify-center shrink-0">
               <Coins className="w-5 h-5" />
             </div>
             <div>
@@ -384,8 +388,8 @@ export function TipCalculatorView({ locale: propLocale }: TipCalculatorViewProps
             onClick={() => setMode("even")}
             className={`inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold border transition-all ${
               mode === "even"
-                ? "bg-[#518231] text-white border-[#518231] shadow-sm"
-                : "bg-slate-50 dark:bg-slate-800/70 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700 hover:border-[#518231]/60"
+                ? "bg-emerald-700 dark:bg-emerald-600 text-white border-emerald-700 dark:border-emerald-600 shadow-sm"
+                : "bg-slate-50 dark:bg-slate-800/70 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700 hover:border-emerald-600/60"
             }`}
           >
             <Users className="w-4 h-4" />
@@ -398,8 +402,8 @@ export function TipCalculatorView({ locale: propLocale }: TipCalculatorViewProps
             onClick={() => setMode("itemized")}
             className={`inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold border transition-all ${
               mode === "itemized"
-                ? "bg-[#518231] text-white border-[#518231] shadow-sm"
-                : "bg-slate-50 dark:bg-slate-800/70 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700 hover:border-[#518231]/60"
+                ? "bg-emerald-700 dark:bg-emerald-600 text-white border-emerald-700 dark:border-emerald-600 shadow-sm"
+                : "bg-slate-50 dark:bg-slate-800/70 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700 hover:border-emerald-600/60"
             }`}
           >
             <Receipt className="w-4 h-4" />
@@ -480,7 +484,7 @@ export function TipCalculatorView({ locale: propLocale }: TipCalculatorViewProps
                     <button
                       type="button"
                       onClick={handleAddDiner}
-                      className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-[#518231] hover:bg-[#436b27] text-white text-xs font-bold transition-colors"
+                      className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-emerald-700 hover:bg-emerald-800 dark:bg-emerald-600 dark:hover:bg-emerald-500 text-white text-xs font-bold transition-colors"
                     >
                       <Plus className="w-3.5 h-3.5" />
                       <span>{t("addDiner")}</span>
@@ -603,8 +607,8 @@ export function TipCalculatorView({ locale: propLocale }: TipCalculatorViewProps
                     onClick={() => setTipStr(String(pct))}
                     className={`py-2 text-xs font-bold rounded-xl border transition-all ${
                       Math.abs(tipPercentageNum - pct) < 1e-6
-                        ? "bg-[#518231] border-[#518231] text-white shadow-xs"
-                        : "bg-slate-50 dark:bg-slate-950 border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:border-[#518231]/60"
+                        ? "bg-emerald-700 dark:bg-emerald-600 border-emerald-700 dark:border-emerald-600 text-white shadow-xs"
+                        : "bg-slate-50 dark:bg-slate-950 border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:border-emerald-600/60"
                     }`}
                   >
                     {pct}%
@@ -943,11 +947,11 @@ export function TipCalculatorView({ locale: propLocale }: TipCalculatorViewProps
                     onClick={() => setTipStr(String(tier.percent))}
                     className={`p-2.5 rounded-xl border text-center transition-all ${
                       isActive
-                        ? "bg-[#518231]/10 dark:bg-[#518231]/20 border-[#518231] text-slate-900 dark:text-white"
-                        : "bg-slate-50 dark:bg-slate-950 border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:border-[#518231]/60"
+                        ? "bg-emerald-600/10 dark:bg-emerald-500/20 border-emerald-600 dark:border-emerald-500 text-slate-900 dark:text-white"
+                        : "bg-slate-50 dark:bg-slate-950 border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:border-emerald-600/60"
                     }`}
                   >
-                    <div className="text-xs font-black text-[#518231] dark:text-[#78ba4b]">{tier.percent}%</div>
+                    <div className="text-xs font-black text-emerald-700 dark:text-emerald-400">{tier.percent}%</div>
                     <div className="text-[11px] font-bold text-slate-900 dark:text-white tabular-nums mt-0.5">
                       {formatMoney(tier.tipAmount, currentCurrencySymbol)}
                     </div>
@@ -976,37 +980,59 @@ export function TipCalculatorView({ locale: propLocale }: TipCalculatorViewProps
 
         {/* RIGHT COLUMN: Sticky Pro Receipt & Breakdown Card */}
         <div className="lg:col-span-5 lg:sticky lg:top-24 space-y-5">
-          <div className="bg-slate-900 dark:bg-slate-950 border border-slate-800 text-white rounded-3xl p-6 shadow-xl space-y-5">
+          <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white rounded-3xl p-6 shadow-xl space-y-5">
             {/* Hero KPI */}
-            <div className="border-b border-slate-800 pb-4">
-              <span className="text-[11px] font-bold text-slate-400 uppercase tracking-widest block">
+            <div className="border-b border-slate-200 dark:border-slate-800 pb-4">
+              <span className="text-[11px] font-bold text-slate-500 dark:text-slate-400 uppercase tracking-widest block">
                 {mode === "itemized" ? t("grandTotal") : t("totalPerPerson")}
               </span>
-              <div className="text-4xl sm:text-5xl font-black text-white mt-1 tabular-nums tracking-tight flex items-baseline flex-wrap gap-x-1.5">
+              <div className="text-4xl sm:text-5xl font-black text-slate-900 dark:text-white mt-1 tabular-nums tracking-tight flex items-baseline flex-wrap gap-x-1.5">
                 <span>
                   {formatMoney(mode === "itemized" ? calc.totalWithTip : calc.totalPerPerson, currentCurrencySymbol)}
                 </span>
                 {mode === "even" && (
-                  <span className="text-xs font-medium text-slate-400">{t("perPersonSuffix")}</span>
+                  <span className="text-xs font-medium text-slate-500 dark:text-slate-400">{t("perPersonSuffix")}</span>
                 )}
               </div>
+              {chartData.length > 0 && (
+                <svg
+                  viewBox="0 0 100 6"
+                  preserveAspectRatio="none"
+                  className="w-full h-2.5 mt-3 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden"
+                  role="img"
+                  aria-label={t("grandTotal")}
+                >
+                  {chartData.map((seg) =>
+                    seg.pct > 0 ? (
+                      <rect
+                        key={seg.name}
+                        x={seg.startPct}
+                        y={0}
+                        width={seg.pct}
+                        height={6}
+                        className={seg.fillClass}
+                      />
+                    ) : null
+                  )}
+                </svg>
+              )}
             </div>
 
             {/* Per-Person Split Sub-KPIs */}
-            <div className="grid grid-cols-2 gap-4 border-b border-slate-800 pb-5">
+            <div className="grid grid-cols-2 gap-4 border-b border-slate-200 dark:border-slate-800 pb-5">
               <div>
-                <span className="text-slate-400 block text-[10px] font-bold uppercase tracking-wider">
+                <span className="text-slate-500 dark:text-slate-400 block text-[10px] font-bold uppercase tracking-wider">
                   {t("tipPerPerson")}
                 </span>
-                <span className="text-amber-400 font-extrabold text-lg tabular-nums">
+                <span className="text-amber-600 dark:text-amber-400 font-extrabold text-lg tabular-nums">
                   {formatMoney(calc.tipPerPerson, currentCurrencySymbol)}
                 </span>
               </div>
               <div>
-                <span className="text-slate-400 block text-[10px] font-bold uppercase tracking-wider">
+                <span className="text-slate-500 dark:text-slate-400 block text-[10px] font-bold uppercase tracking-wider">
                   {t("billPerPerson")}
                 </span>
-                <span className="text-white font-extrabold text-lg tabular-nums">
+                <span className="text-slate-900 dark:text-white font-extrabold text-lg tabular-nums">
                   {formatMoney(calc.billPerPerson, currentCurrencySymbol)}
                 </span>
               </div>
@@ -1014,56 +1040,56 @@ export function TipCalculatorView({ locale: propLocale }: TipCalculatorViewProps
 
             {/* Itemized Receipt Math (Strictly Additive!) */}
             <div className="space-y-2.5 text-xs">
-              <div className="flex justify-between items-center text-slate-300">
+              <div className="flex justify-between items-center text-slate-600 dark:text-slate-300">
                 <span>{t("preTaxSubtotal")}</span>
-                <span className="text-white font-bold tabular-nums">
+                <span className="text-slate-900 dark:text-white font-bold tabular-nums">
                   {formatMoney(calc.netPreTaxSubtotal, currentCurrencySymbol)}
                 </span>
               </div>
 
               {calc.discountAmt > 0 && (
-                <div className="flex justify-between items-center text-slate-300">
+                <div className="flex justify-between items-center text-slate-600 dark:text-slate-300">
                   <span>{t("discountLine")}</span>
-                  <span className="text-emerald-400 font-bold tabular-nums">
+                  <span className="text-emerald-600 dark:text-emerald-400 font-bold tabular-nums">
                     -{formatMoney(calc.discountAmt, currentCurrencySymbol)}
                   </span>
                 </div>
               )}
 
               {calc.taxAmt > 0 && (
-                <div className="flex justify-between items-center text-slate-300">
+                <div className="flex justify-between items-center text-slate-600 dark:text-slate-300">
                   <span>
                     {t("salesTaxLine")} ({parseSafeNumber(taxStr)}%)
                   </span>
-                  <span className="text-white font-bold tabular-nums">
+                  <span className="text-slate-900 dark:text-white font-bold tabular-nums">
                     {formatMoney(calc.taxAmt, currentCurrencySymbol)}
                   </span>
                 </div>
               )}
 
               {calc.serviceChargeAmt > 0 && (
-                <div className="flex justify-between items-center text-slate-300">
+                <div className="flex justify-between items-center text-slate-600 dark:text-slate-300">
                   <span>{t("serviceChargeLine")}</span>
-                  <span className="text-white font-bold tabular-nums">
+                  <span className="text-slate-900 dark:text-white font-bold tabular-nums">
                     {formatMoney(calc.serviceChargeAmt, currentCurrencySymbol)}
                   </span>
                 </div>
               )}
 
-              <div className="flex justify-between items-center text-slate-300">
+              <div className="flex justify-between items-center text-slate-600 dark:text-slate-300">
                 <span>
                   {t("totalTipLine")}{" "}
-                  <span className="text-amber-400 font-semibold">
+                  <span className="text-amber-600 dark:text-amber-400 font-semibold">
                     ({t("effectiveTip")} {calc.effectiveTipPct.toFixed(1)}%)
                   </span>
                 </span>
-                <span className="text-amber-400 font-bold tabular-nums">
+                <span className="text-amber-600 dark:text-amber-400 font-bold tabular-nums">
                   {formatMoney(calc.tipAmt, currentCurrencySymbol)}
                 </span>
               </div>
 
               {Math.abs(calc.roundingAdjustment) > 0.004 && (
-                <div className="flex justify-between items-center text-slate-400 text-[11px]">
+                <div className="flex justify-between items-center text-slate-500 dark:text-slate-400 text-[11px]">
                   <span>{t("roundingDelta")}</span>
                   <span className="tabular-nums">
                     {calc.roundingAdjustment > 0 ? "+" : ""}
@@ -1072,20 +1098,20 @@ export function TipCalculatorView({ locale: propLocale }: TipCalculatorViewProps
                 </div>
               )}
 
-              <div className="flex justify-between items-center text-sm font-extrabold pt-3 border-t border-slate-800">
-                <span className="text-white">{t("grandTotal")}</span>
-                <span className="text-amber-400 text-lg tabular-nums">
+              <div className="flex justify-between items-center text-sm font-extrabold pt-3 border-t border-slate-200 dark:border-slate-800">
+                <span className="text-slate-900 dark:text-white">{t("grandTotal")}</span>
+                <span className="text-amber-600 dark:text-amber-400 text-lg tabular-nums">
                   {formatMoney(calc.totalWithTip, currentCurrencySymbol)}
                 </span>
               </div>
             </div>
 
             {/* Action Buttons: Copy Group Chat Split, Share Link, Print, CSV */}
-            <div className="space-y-2 pt-2 border-t border-slate-800">
+            <div className="space-y-2 pt-2 border-t border-slate-200 dark:border-slate-800">
               <button
                 type="button"
                 onClick={handleCopyGroupSplit}
-                className="w-full py-2.5 px-4 rounded-xl bg-[#518231] hover:bg-[#436b27] text-white text-xs sm:text-sm font-extrabold inline-flex items-center justify-center gap-2 transition-colors shadow-sm"
+                className="w-full py-2.5 px-4 rounded-xl bg-emerald-700 hover:bg-emerald-800 dark:bg-emerald-600 dark:hover:bg-emerald-500 text-white text-xs sm:text-sm font-extrabold inline-flex items-center justify-center gap-2 transition-colors shadow-sm"
               >
                 {copiedSplit ? <Check className="w-4 h-4" /> : <Copy className="w-4 h-4" />}
                 <span>{copiedSplit ? t("copiedSplit") : t("copySplitBtn")}</span>
@@ -1095,7 +1121,7 @@ export function TipCalculatorView({ locale: propLocale }: TipCalculatorViewProps
                 <button
                   type="button"
                   onClick={handleShareLink}
-                  className="flex flex-col items-center justify-center py-2 bg-slate-800 hover:bg-slate-700 rounded-xl transition-colors border border-slate-700 gap-1"
+                  className="flex flex-col items-center justify-center py-2 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 rounded-xl transition-colors border border-slate-200 dark:border-slate-700 gap-1"
                 >
                   <Share2 size={15} />
                   <span className="text-[10px] font-semibold">{t("shareLinkBtn")}</span>
@@ -1103,7 +1129,7 @@ export function TipCalculatorView({ locale: propLocale }: TipCalculatorViewProps
                 <button
                   type="button"
                   onClick={() => window.print()}
-                  className="flex flex-col items-center justify-center py-2 bg-slate-800 hover:bg-slate-700 rounded-xl transition-colors border border-slate-700 gap-1"
+                  className="flex flex-col items-center justify-center py-2 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 rounded-xl transition-colors border border-slate-200 dark:border-slate-700 gap-1"
                 >
                   <Printer size={15} />
                   <span className="text-[10px] font-semibold">{t("printBtn")}</span>
@@ -1120,7 +1146,7 @@ export function TipCalculatorView({ locale: propLocale }: TipCalculatorViewProps
             </div>
           </div>
 
-          {/* Pure SVG Composition Donut Chart (Zero Recharts) */}
+          {/* Pure SVG Composition Donut Chart (Native SVG) */}
           {isClient && chartData.length > 0 && (
             <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-5 shadow-sm">
               <h4 className="text-xs font-extrabold text-slate-600 dark:text-slate-300 uppercase tracking-wider mb-3">
@@ -1150,7 +1176,8 @@ export function TipCalculatorView({ locale: propLocale }: TipCalculatorViewProps
                         cy="75"
                         r={entry.radius}
                         fill="none"
-                        stroke={entry.color}
+                        stroke="currentColor"
+                        className={entry.strokeClass}
                         strokeWidth="22"
                         strokeDasharray={`${entry.dash} ${entry.circ}`}
                         strokeDashoffset={-entry.offset}
@@ -1179,7 +1206,7 @@ export function TipCalculatorView({ locale: propLocale }: TipCalculatorViewProps
                   {chartData.map((item) => (
                     <div key={item.name} className="flex items-center justify-between text-xs gap-2">
                       <span className="flex items-center gap-2 text-slate-600 dark:text-slate-300 font-semibold">
-                        <span className="w-2.5 h-2.5 rounded-full shrink-0" style={{ backgroundColor: item.color }} />
+                        <span className={`w-2.5 h-2.5 rounded-full shrink-0 ${item.dotClass}`} />
                         {item.name}
                       </span>
                       <span className="font-bold text-slate-900 dark:text-white tabular-nums">

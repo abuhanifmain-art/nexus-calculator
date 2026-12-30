@@ -1,78 +1,97 @@
 ---
-title: "Zinsrechner"
+slug: interest-calculator
+title: "Zinsrechner (2026): Einfache Zinsen, Zinseszins, Sparplan & 30/360"
 metaTitle: "Zinsrechner 2026 – Zinseszins, Sparplan & Steuer"
-description: "Berechnen Sie einfache Zinsen, Zinseszins und stetige Verzinsung mit Sparplan, deutscher 30/360-Zinsmethode, Effektivzins, Abgeltungsteuer, Inflation und CSV-Plan."
 metaDescription: "Zinsrechner 2026: Berechnen Sie einfache Zinsen, Zinseszins, Sparplanraten, 30/360-Zinstage, Steuerabzug, Inflation und vergleichen Sie alle 7 Zinsmodi."
-metaKeywords: "zinsrechner 2026, zinseszinsrechner, zinsen berechnen, endkapital berechnen, sparplan zinseszins, 30/360 zinsmethode, effektivzins berechnen, 72er regel"
+category: "Financial"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Worin besteht der genaue Unterschied zwischen einfachen Zinsen und Zinseszinsen?"
-    answer: "Bei einfachen Zinsen (linearer Verzinsung) fallen Zinsen ausschließlich auf das eingezahlte Kapital an. Beim Zinseszins werden erwirtschaftete Zinsen am Ende jeder Periode dem Guthaben zugeschlagen und in Folgeperioden selbst mitverzinst. Bei 20.000 € zu 4,50 % über 15 Jahre ergeben einfache Zinsen 33.500,00 €, während monatlicher Zinseszins 39.231,10 € erreicht (+5.731,10 € Zinseszinseffekt)."
-  - question: "Wie wirkt sich eine monatliche statt einer jährlichen Zinsgutschrift auf den Effektivzins aus?"
-    answer: "Je häufiger Zinsen gutgeschrieben werden, desto höher der effektive Jahreszins: Aus 5,00 % Nominalzins p. a. entstehen bei jährlicher Gutschrift genau 5,000 %, bei quartalsweiser Gutschrift 5,095 %, bei monatlicher Gutschrift 5,116 % und bei täglicher Gutschrift 5,127 % Effektivzins."
-  - question: "Was bedeutet die deutsche Zinsmethode 30/360 im Vergleich zu Act/365?"
-    answer: "Nach der deutschen kaufmännischen Zinsmethode (30/360) zählt jeder Monat pauschal 30 Zinstage und das Zinsjahr 360 Tage. Bei Act/365 wird mit exakten Kalendertagen und 365 Jahrestagen gerechnet. Auf 20.000 € zu 4,50 % über 90 Tage liefert 30/360 exakt 225,00 € Zinsen gegenüber 221,92 € bei Act/365."
-  - question: "Wie berechne ich einen Sparplan mit Startkapital und monatlichen Einzahlungen?"
-    answer: "Tragen Sie einfach Ihr Startkapital und zusätzlich Ihre monatliche Sparrate (sowie optional eine jährliche Sonderzahlung) ein und wählen Sie zwischen nachschüssiger (Monatsende) oder vorschüssiger (Monatsanfang) Zahlung. Bei 20.000 € Start plus 250 €/Monat zu 4,50 % über 15 Jahre (65.000 € Einzahlungen) wächst das Endkapital exakt auf 103.334,77 €."
-  - question: "Wie berechnet man mit der 72er-Regel die Verdopplungszeit eines Kapitals?"
-    answer: "Teilen Sie 72 durch den jährlichen Zinssatz in Prozent: Bei 4,50 % p. a. ergibt 72 / 4,5 = 16,00 Jahre (exakt bei jährlicher Gutschrift: 15,75 Jahre; bei monatlicher Gutschrift: 15,43 Jahre). Für stetige Verzinsung gilt die 69,3er-Regel (15,40 Jahre)."
-  - question: "Wie beeinflussen Abgeltungsteuer (26,375 %) und KESt das Endkapital?"
-    answer: "Wird die deutsche Abgeltungsteuer inkl. Soli (26,375 % oberhalb des 1.000-€-Sparer-Pauschbetrags) oder die österreichische KESt (25 % bzw. 27,5 %) jährlich abgezogen, sinkt die Basis für den Zinseszins. Im 15-Jahres-Sparplan (20.000 € + 250 €/Monat zu 4,50 %) reduziert ein 26,375-%-Steuersatz das Endkapital von 103.334,77 € brutto auf 91.209,27 € netto."
-  - question: "Was sagt der Realzins nach der Fisher-Gleichung über meine Kaufkraft aus?"
-    answer: "Der Realzins bereinigt Ihren Nettozins exakt um die Inflation: r_real = ((1 + r_netto) / (1 + Inflation)) - 1. Bei 4,594 % Brutto-Effektivzins und 2,20 % Inflation entspricht ein Endkapital von 103.334,77 € nach 15 Jahren einer realen heutigen Kaufkraft von 74.556,07 €."
-  - question: "Wann lohnt sich der Wechsel zum spezialisierten Tagesgeld- oder Festgeldrechner?"
-    answer: "Der universelle Zinsrechner vergleicht alle 7 Zinsmodelle inklusive stetiger Verzinsung und 30/360-Zinstagen. Wenn Sie konkret den deutschen Sparer-Pauschbetrag (1.000 €/2.000 €), Aktionszins-Ablauf und Einlagensicherung prüfen möchten, nutzen Sie ergänzend unseren spezialisierten Tagesgeldrechner."
+  - question: "Was unterscheidet einfache Zinsen, Zinseszins und stetige Verzinsung?"
+    answer: "Einfache Zinsen fallen ausschließlich auf das Startkapital an; beim Zinseszins werden gutgeschriebene Zinsen ab jeder Folgeperiode (jährlich bis täglich) mitverzinst; die stetige Verzinsung entspricht dem mathematischen Grenzwert P × e^(rt). Bei 10.000 USD zu 5,00 % über 10 Jahre ergeben einfache Zinsen 5.000,00 USD (15.000,00 gesamt), monatlicher Zinseszins 6.470,10 USD (16.470,10) und stetige Verzinsung 6.487,21 USD (16.487,21)."
+  - question: "Wie groß ist der Unterschied zwischen jährlicher, monatlicher und täglicher Zinsgutschrift?"
+    answer: "Der größte Sprung entsteht vom einfachen Zins zum jährlichen Zinseszins (+1.288,95 USD auf 10.000 USD bei 5 % in 10 Jahren). Monatliche statt jährliche Gutschrift bringt weitere 181,15 USD (16.470,10 vs. 16.288,95 USD), während tägliche Gutschrift (16.486,65 USD) nur noch 16,55 USD zusätzlich erzeugt."
+  - question: "Wie stark schmälern Abgeltungsteuer (26,375 %) und Inflation einen 10-Jahres-Sparplan?"
+    answer: "Bei 25.000 EUR Startkapital plus 200 EUR monatlicher Sparrate (49.000 EUR Einzahlungen) zu 4,00 % jährlich über 10 Jahre erreicht das Bruttoendkapital 66.345,29 EUR. Durch 26,375 % Abgeltungsteuer (4.381,37 EUR Steuern) sinkt das Netto auf 61.230,47 EUR (2,95 % Netto-Effektivzins) und bei 2,0 % Inflation die reale Kaufkraft auf 50.230,31 EUR (+3.475,19 EUR Realgewinn)."
+  - question: "Wie funktioniert die deutsche kaufmännische Zinsmethode 30/360 im Vergleich zu Act/365?"
+    answer: "Bei der deutschen 30/360-Methode zählt jeder Monat genau 30 Zinstage und das Zinsjahr 360 Tage (180 Tage = exakt 0,5 Jahre). Auf 50.000 EUR zu 4,50 % einfachen Zinsen für 180 Tage ergeben sich nach 30/360 exakt 1.125,00 EUR Zinsen (Endbetrag 51.125,00 EUR)."
+  - question: "Wie rechnet man einen Nominalzins in den Effektivzins (EAR / APY) um?"
+    answer: "Über EAR = (1 + r/n)^n - 1 (bzw. e^r - 1 bei stetiger Verzinsung). Ein Nominalzins von 5,00 % entspricht effektiv 5,000 % bei jährlicher, 5,0625 % bei halbjährlicher, 5,0945 % bei quartalsweiser, 5,1162 % bei monatlicher, 5,1267 % bei täglicher und 5,1271 % bei stetiger Verzinsung."
+  - question: "Wie genau sind 72er-Regel und 69,3-Regel im Vergleich zur exakten Verdopplungszeit?"
+    answer: "Bei 5,00 % monatlich verzinst (5,1162 % effektiv) verdoppelt sich das Kapital logarithmisch exakt in 13,89 Jahren. Die 69,3-Regel (13,86 Jahre) trifft bei häufiger Verzinsung nahezu punktgenau, während die 72er-Regel (14,40 Jahre) eine bequeme Faustformel liefert."
+  - question: "Macht vorschüssiges gegenüber nachschüssigem Sparen einen Unterschied?"
+    answer: "Ja – wer Sparraten jeweils am Periodenanfang (vorschüssig) einzahlt, gewinnt für jede einzelne Rate eine vollständige zusätzliche Zinsperiode gegenüber der Zahlung am Monats- oder Jahresende."
+  - question: "Wann nutze ich diesen Universal-Zinsrechner statt eines speziellen Tagesgeld- oder Kreditrechners?"
+    answer: "Dieser Zinsrechner vergleicht alle 7 Verzinsungsmodi parallel, unterstützt die 30/360-Zinstagemethode sowie Steuer- und Inflationsabzug in einem Blick. Für Aktionszinsen, Sparer-Pauschbetrag oder Tilgungspläne wechseln Sie direkt zu unseren spezialisierten Tagesgeld-, Festgeld- oder Kreditrechnern."
 ---
 
-Ob Tagesgeld, Festgeld, Anleihen, langfristiger ETF- und Banksparplan oder die genaue Kalkulation von Darlehenszinsen: Die **Zins- und Zinseszinsrechnung** bildet das mathematische Rückgrat jeder Finanzentscheidung. Während über wenige Monate einfache und unterjährige Verzinsung kaum auseinanderliegen, sorgt der **Zinseszinseffekt** über 10 bis 30 Jahre für exponentielles Wachstum.
+Ob kurzfristige Geldanlage über 180 Tage nach deutscher **30/360-Zinsmethode**, langfristiger **Monatssparplan mit Abgeltungsteuer** oder der direkte Vergleich zwischen einfachem Zins, monatlichem Zinseszins und stetiger Verzinsung: Erst die vollständige Betrachtung aus **Effektivzins (EAR)**, **jährlichem Steuerabzug** und **realer Kaufkraft nach Inflation** zeigt Ihren echten Vermögenszuwachs.
 
-Dieser **Zinsrechner 2026** berechnet alle **sieben Zinsmodelle** (`Einfache Zinsen`, `Jährlich`, `Halbjährlich`, `Quartalsweise`, `Monatlich`, `Täglich` und `Stetig`) gleichzeitig, unterstützt **Jahre, Monate und Tage (`30/360` deutsch & `Act/365`)**, kombiniert **Startkapital mit monatlichen und jährlichen Sparraten**, berücksichtigt **Steuerabzug und Inflation (Fisher)** und bietet eine komplette **CSV-Exportfunktion**.
+Unser **Zinsrechner 2026** berechnet alle **7 Verzinsungsmodi parallel** (Einfach, Jährlich, Halbjährlich, Quartalsweise, Monatlich, Täglich und Stetig), unterstützt Zeiträume in **Jahren, Monaten oder Tagen** (Act/365 und 30/360), berücksichtigt vorschüssige oder nachschüssige Sparraten, Abgeltungsteuer und Inflation, zeigt die exakte **Verdopplungszeit** und exportiert vollständige CSV-Zinspläne.
 
-## Formeln für einfache Zinsen, Zinseszins, 30/360-Tage & Sparplan
+## Allgemeine Zinseszins- und Sparplanformel
 
-Mit Anfangskapital $K_0$, Nominalzins $r$ (dezimal), Laufzeit $n$ in Jahren und $m \in \{1, 2, 4, 12, 365\}$ Zinsgutschriften pro Jahr:
+Für das Startkapital `P`, den nominalen Jahreszins `r`, `n` Zinsperioden pro Jahr, die Laufzeit `t` in Jahren und eine regelmäßige Rate `PMT` am Periodenende lautet das Brutto-Endkapital `A`:
 
-```text
-Einfache Zinsen (Jahre):     K_n   = K₀ · (1 + r · n)
-Deutsche Zinsmethode 30/360: Z     = (K₀ · p · Tage) / (100 · 360)
-Zinseszins (unterjährig):    K_n   = K₀ · (1 + r / m)^(m · n)      r_eff = (1 + r / m)^m - 1
-Stetige Verzinsung:          K_n   = K₀ · e^(r · n)                r_eff = e^r - 1
-Sparplan (monatl. Rate R):   K_ges = K₀ · (1 + i_m)^N  +  R · [ ((1 + i_m)^N - 1) / i_m ]
-```
+$$A = P\left(1 + \frac{r}{n}\right)^{nt} + PMT \cdot \frac{\left(1 + \frac{r}{n}\right)^{nt} - 1}{r/n}$$
 
-Für spezialisierte Bankprodukte kombinieren Sie dieses Werkzeug direkt mit unserem [Tagesgeldrechner](/de/rechner/tagesgeld-zinsrechner), [Festgeldrechner](/de/rechner/festgeldrechner) und [Zinseszinsrechner](/de/rechner/zinseszinsrechner).
+Bei einfachen Zinsen wächst das Kapital linear (`P × (1 + r × t)`), bei stetiger Verzinsung gilt `P × e^(rt)`. Für vertiefte Spezialberechnungen nutzen Sie ergänzend den [Zinseszinsrechner](/de/rechner/zinseszinsrechner), den [Einfachen Zinsrechner](/de/rechner/einfacher-zinsrechner), den [Zinssatzrechner](/de/rechner/zinssatzrechner) und den [Effektivzins-Rechner](/de/rechner/effektivzins-rechner).
 
-## Exakt verifiziertes Praxisbeispiel: 20.000 € über 15 Jahre zu 4,50 % p. a.
+## Geprüfter 7-Modi-Zinsvergleich (10.000 USD zu 5,00 %, 10 Jahre)
 
-Ein Anleger legt **20.000,00 €** Startkapital für **15 Jahre** (`180` Monate) zu **4,50 % Nominalzins p. a.** (`r = 0,045`) bei `2,20 %` Inflation an:
+Die Matrix dokumentiert die exakten Werte unserer Engine (0 % Steuer, 2,5 % jährliche Inflation):
 
-1. **Szenario A – Einfache Zinsen (linear):** `20.000 € × (1 + 0,045 × 15) =` **`33.500,00 €`** (`13.500,00 €` Zinsen).
-2. **Szenario B – Jährlicher Zinseszins (`m = 1`):** `20.000 € × (1,045)^15 =` **`38.705,65 €`** (`+5.205,65 €` Zinseszinsvorteil).
-3. **Szenario C – Monatlicher Zinseszins (`m = 12`, `i_m = 0,00375`):** `20.000 € × (1,00375)^180 =` **`39.231,10 €`** (`Effektivzins 4,594 %`, weitere `+525,45 €` Vorteil).
-4. **Szenario D – Monatlicher Zinseszins plus 250 €/Monat Sparrate (`65.000,00 €` Gesamteinzahlung):**
-   - Sparplananteil nach 180 Monaten: `250 € × [((1,00375)^180 - 1) / 0,00375] =` **`64.103,67 €`**.
-   - **Brutto-Endkapital gesamt:** `39.231,10 € + 64.103,67 € =` **`103.334,77 €`** (**`38.334,77 €`** Bruttozinsen; reale heutige Kaufkraft bei `2,20 %` Inflation: **`74.556,07 €`**).
-   - **Nach `26,375 %` Abgeltungsteuer (jährlicher Abzug ohne Freibetrag):** **`91.209,27 €`** netto (**`26.209,27 €`** Nettozins nach `9.389,06 €` Steuern).
+| Zinsmodus | Perioden / Jahr | Effektivzins (EAR) | Bruttozinsen | Brutto-Endkapital | Zinseszins-Bonus | Reales Endkapital (2,5 %) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Einfache Zinsen** | Keine | 5,0000 % | 5.000,00 USD | 15.000,00 USD | 0,00 USD | 11.717,98 USD |
+| **Jährlich (1×)** | 1 | 5,0000 % | 6.288,95 USD | 16.288,95 USD | +1.288,95 USD | 12.724,90 USD |
+| **Halbjährlich (2×)** | 2 | 5,0625 % | 6.386,16 USD | 16.386,16 USD | +1.386,16 USD | 12.800,85 USD |
+| **Quartalsweise (4×)** | 4 | 5,0945 % | 6.436,19 USD | 16.436,19 USD | +1.436,19 USD | 12.839,93 USD |
+| **Monatlich (12×)** | 12 | 5,1162 % | 6.470,10 USD | 16.470,10 USD | +1.470,10 USD | 12.866,41 USD |
+| **Täglich (365×)** | 365 | 5,1267 % | 6.486,65 USD | 16.486,65 USD | +1.486,65 USD | 12.879,34 USD |
+| **Stetig (`e^(rt)`)** | Unendlich | 5,1271 % | 6.487,21 USD | 16.487,21 USD | +1.487,21 USD | 12.879,78 USD |
 
-*(Kurzfrist-Check Zinstage: Auf **20.000 €** zu **4,50 %** über **90 Tage** einfache Zinsen zahlt die deutsche `30/360`-Methode exakt **`225,00 €`**, während `Act/365` **`221,92 €`** ergibt.)*
+Bei 5,00 % monatlicher Verzinsung entfallen **39,3 %** des Endkapitals auf Zinsen (+1.470,10 USD Zinseszinsvorteil, exakte Verdopplung in **13,89 Jahren** – vergleiche [72er-Regel-Rechner](/de/rechner/72er-regel-rechner)). Gleichzeitig zehrt eine Inflation von 2,5 % genau **3.603,68 USD** Kaufkraft auf.
 
-## Referenzmatrix: 10.000,00 € Einmalanlage bei 5,00 % Nominalzins p. a.
+## Sparplan, Abgeltungsteuer & Kaufkraft nach Inflation
 
-| Verzinsungsmodell | Effektivzins (`r_eff`) | Nach 5 Jahren | Nach 10 Jahren | Nach 20 Jahren | Nach 30 Jahren |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Einfache Zinsen (linear)** | 5,000 % | 12.500,00 € | 15.000,00 € | 20.000,00 € | 25.000,00 € |
-| **Jährlicher Zinseszins (`m = 1`)** | 5,000 % | 12.762,82 € | 16.288,95 € | 26.532,98 € | 43.219,42 € |
-| **Quartalszinseszins (`m = 4`)** | 5,095 % | 12.820,37 € | 16.436,19 € | 27.014,85 € | 44.402,13 € |
-| **Monatszinseszins (`m = 12`)** | 5,116 % | 12.833,59 € | 16.470,09 € | 27.126,40 € | 44.677,44 € |
-| **Tageszinseszins (`m = 365`)** | 5,127 % | 12.840,03 € | 16.486,65 € | 27.180,96 € | 44.812,29 € |
+- **Deutscher 10-Jahres-Sparplan (`25.000 EUR` + `200 EUR/Monat`, `4,00 %` jährlich, `26,375 %` Abgeltungsteuer, `2,0 %` Inflation):** Aus **49.000 EUR** Einzahlungen werden **66.345,29 EUR** brutto; nach **4.381,37 EUR** Steuern bleiben **61.230,47 EUR** netto (**2,95 %** Netto-EAR) und **50.230,31 EUR** reale Kaufkraft (**0,93 %** Realrendite, **+3.475,19 EUR** realer Vermögensgewinn).
+- **US-15-Jahres-Sparplan (`10.000 USD` + `250 USD/Monat`, `6,00 %` monatlich, `24 %` Steuer, `2,5 %` Inflation):** **55.000 USD** Einzahlungen wachsen auf **97.245,61 USD** brutto, **84.458,02 USD** nach **9.302,53 USD** Steuern und **58.315,35 USD** real.
+- **Kurzfrist-Anlage nach 30/360 (`50.000 EUR`, `4,50 %` einfach, `180 Tage`):** Exakt **1.125,00 EUR** Zinsertrag (**51.125,00 EUR** Endbetrag).
 
-## Wichtige Praxisfaktoren im DACH-Raum
+## Zinsberechnung für Sparen, Geldanlage & Finanzierung
 
-- **Steuerbremse realistisch kalkulieren:** In Deutschland greifen oberhalb des Sparer-Pauschbetrags (`1.000 €` / `2.000 €`) **26,375 %** Abgeltungsteuer inkl. Soli; in Österreich **25 %** KESt auf Bankzinsen (**27,5 %** auf Wertpapiere). Tragen Sie Ihren effektiven Steuersatz direkt im Rechner ein.
-- **Kaufkraft mit der Fisher-Gleichung prüfen:** Vergleichen Sie das reale Endkapital zusätzlich im [Inflationsrechner](/de/rechner/inflationsrechner) und planen Sie Ihre Sparquote mit dem [Budgetrechner](/de/rechner/budgetrechner).
-- **Vorschüssig vs. nachschüssig testen:** Ein Dauerauftrag am Monatsanfang (`Vorschüssig`) verschafft jeder Sparrate einen vollen zusätzlichen Zinsmonat — vergleichen Sie beide Schalter direkt im Eingabefeld.
+Übertragen Sie diese Zinsmechanik direkt auf konkrete Anlage- und Kreditprodukte im [Spar-Rechner](/de/rechner/spar-rechner), [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner), [Festgeldrechner](/de/rechner/festgeldrechner) und [Anleihenrechner](/de/rechner/anleihenrechner). Für Depot- und Kapitalwertanalysen stehen der [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner), [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner), [Barwertrechner](/de/rechner/barwertrechner), [CAGR-Rechner](/de/rechner/cagr-rechner), [ROI-Rechner](/de/rechner/roi-rechner) und [IRR-Rechner](/de/rechner/irr-rechner) bereit. Prüfen Sie zudem Kaufkraft, Steuern, Vorsorge und Kredite im [Inflationsrechner](/de/rechner/inflationsrechner), [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner), [Rentenrechner](/de/rechner/rentenrechner), [Annuitätenrechner](/de/rechner/annuitaetenrechner), [Kreditrechner](/de/rechner/kreditrechner), [Tilgungsrechner](/de/rechner/tilgungsrechner) und [Finanzrechner](/de/rechner/finanzrechner).
 
-## Verwandte Zins-, Spar- & Kreditrechner
+## Häufig Gestellte Fragen
 
-- **Zinsen & Sparen:** [Tagesgeldrechner](/de/rechner/tagesgeld-zinsrechner) · [Zinseszinsrechner](/de/rechner/zinseszinsrechner) · [Einfacher Zinsrechner](/de/rechner/einfacher-zinsrechner) · [Zinssatzrechner](/de/rechner/zinssatzrechner) · [Sparrechner](/de/rechner/spar-rechner) · [Festgeldrechner](/de/rechner/festgeldrechner) · [Anleihenrechner](/de/rechner/anleihenrechner)
-- **Geldanlage & Zeitwert:** [Investmentrechner](/de/rechner/investmentanlage-rechner) · [Dividenden-Reinvestitionsrechner](/de/rechner/dividenden-reinvestitionsrechner) · [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner) · [Barwertrechner](/de/rechner/barwertrechner) · [Inflationsrechner](/de/rechner/inflationsrechner) · [Rentenrechner](/de/rechner/rentenrechner)
-- **Kredite, Effektivzins & Budget:** [Effektivzins-Rechner](/de/rechner/effektivzins-rechner) · [Kreditrechner](/de/rechner/kreditrechner) · [Tilgungsrechner](/de/rechner/tilgungsrechner) · [Autokreditrechner](/de/rechner/autokreditrechner) · [Hypothekenrechner](/de/rechner/hypothekenrechner) · [Kreditkarten-Mindestzahlungsrechner](/de/rechner/kreditkarten-mindestzahlungsrechner) · [Budgetrechner](/de/rechner/budgetrechner)
+### Was unterscheidet einfache Zinsen, Zinseszins und stetige Verzinsung?
+
+Einfache Zinsen fallen ausschließlich auf das Startkapital an; beim Zinseszins werden gutgeschriebene Zinsen ab jeder Folgeperiode (jährlich bis täglich) mitverzinst; die stetige Verzinsung entspricht dem mathematischen Grenzwert P × e^(rt). Bei 10.000 USD zu 5,00 % über 10 Jahre ergeben einfache Zinsen 5.000,00 USD (15.000,00 gesamt), monatlicher Zinseszins 6.470,10 USD (16.470,10) und stetige Verzinsung 6.487,21 USD (16.487,21).
+
+### Wie groß ist der Unterschied zwischen jährlicher, monatlicher und täglicher Zinsgutschrift?
+
+Der größte Sprung entsteht vom einfachen Zins zum jährlichen Zinseszins (+1.288,95 USD auf 10.000 USD bei 5 % in 10 Jahren). Monatliche statt jährliche Gutschrift bringt weitere 181,15 USD (16.470,10 vs. 16.288,95 USD), während tägliche Gutschrift (16.486,65 USD) nur noch 16,55 USD zusätzlich erzeugt.
+
+### Wie stark schmälern Abgeltungsteuer (26,375 %) und Inflation einen 10-Jahres-Sparplan?
+
+Bei 25.000 EUR Startkapital plus 200 EUR monatlicher Sparrate (49.000 EUR Einzahlungen) zu 4,00 % jährlich über 10 Jahre erreicht das Bruttoendkapital 66.345,29 EUR. Durch 26,375 % Abgeltungsteuer (4.381,37 EUR Steuern) sinkt das Netto auf 61.230,47 EUR (2,95 % Netto-Effektivzins) und bei 2,0 % Inflation die reale Kaufkraft auf 50.230,31 EUR (+3.475,19 EUR Realgewinn).
+
+### Wie funktioniert die deutsche kaufmännische Zinsmethode 30/360 im Vergleich zu Act/365?
+
+Bei der deutschen 30/360-Methode zählt jeder Monat genau 30 Zinstage und das Zinsjahr 360 Tage (180 Tage = exakt 0,5 Jahre). Auf 50.000 EUR zu 4,50 % einfachen Zinsen für 180 Tage ergeben sich nach 30/360 exakt 1.125,00 EUR Zinsen (Endbetrag 51.125,00 EUR).
+
+### Wie rechnet man einen Nominalzins in den Effektivzins (EAR / APY) um?
+
+Über EAR = (1 + r/n)^n - 1 (bzw. e^r - 1 bei stetiger Verzinsung). Ein Nominalzins von 5,00 % entspricht effektiv 5,000 % bei jährlicher, 5,0625 % bei halbjährlicher, 5,0945 % bei quartalsweiser, 5,1162 % bei monatlicher, 5,1267 % bei täglicher und 5,1271 % bei stetiger Verzinsung.
+
+### Wie genau sind 72er-Regel und 69,3-Regel im Vergleich zur exakten Verdopplungszeit?
+
+Bei 5,00 % monatlich verzinst (5,1162 % effektiv) verdoppelt sich das Kapital logarithmisch exakt in 13,89 Jahren. Die 69,3-Regel (13,86 Jahre) trifft bei häufiger Verzinsung nahezu punktgenau, während die 72er-Regel (14,40 Jahre) eine bequeme Faustformel liefert.
+
+### Macht vorschüssiges gegenüber nachschüssigem Sparen einen Unterschied?
+
+Ja – wer Sparraten jeweils am Periodenanfang (vorschüssig) einzahlt, gewinnt für jede einzelne Rate eine vollständige zusätzliche Zinsperiode gegenüber der Zahlung am Monats- oder Jahresende.
+
+### Wann nutze ich diesen Universal-Zinsrechner statt eines speziellen Tagesgeld- oder Kreditrechners?
+
+Dieser Zinsrechner vergleicht alle 7 Verzinsungsmodi parallel, unterstützt die 30/360-Zinstagemethode sowie Steuer- und Inflationsabzug in einem Blick. Für Aktionszinsen, Sparer-Pauschbetrag oder Tilgungspläne wechseln Sie direkt zu unseren spezialisierten Tagesgeld-, Festgeld- oder Kreditrechnern.

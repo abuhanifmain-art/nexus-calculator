@@ -667,7 +667,7 @@ export const programmaticPresets: CalculatorDef[] = [
       title: "High-Yield Savings (HYSA) Calculator 2026 — APY",
       description: "2026 High-Yield Savings (HYSA) Calculator: convert APY vs. APR, compare 4.5% HYSA vs. 0.39% banks, deduct federal/state taxes & inflation, and export CSV.",
       keywords: "high yield savings calculator, hysa calculator, apy compound interest calculator, emergency fund calculator, after tax savings yield 2026",
-      lastUpdated: "2026-12-20",
+      lastUpdated: "2026-12-25",
     },
     translations: {
       es: {
@@ -677,6 +677,7 @@ export const programmaticPresets: CalculatorDef[] = [
           title: "Calculadora Cuenta de Ahorros Alto Rendimiento 2026",
           description: "Simula tu cuenta remunerada HYSA 2026: convierte TIN a TAE, descuenta el 19 % de IRPF e inflación, compara bancos y analiza topes de saldo.",
           keywords: "calculadora cuenta de ahorros alto rendimiento, cuenta remunerada tae 2026, calcular intereses ahorro, simulador hysa irpf",
+          lastUpdated: "2026-12-25",
         },
       },
       fr: {
@@ -686,6 +687,7 @@ export const programmaticPresets: CalculatorDef[] = [
           title: "Calculatrice Compte Épargne Haut Rendement (2026)",
           description: "Simulez votre compte d'épargne haut rendement 2026 : taux effectif vs nominal, fiscalité PFU 30 % vs Livret A, taux boosté, inflation et export CSV.",
           keywords: "calculatrice compte epargne haut rendement, simulation livret booste 2026, calcul interets pfu livret a, epargne de precaution",
+          lastUpdated: "2026-12-25",
         },
       },
       de: {
@@ -695,6 +697,7 @@ export const programmaticPresets: CalculatorDef[] = [
           title: "Tagesgeldrechner 2026 – Zinsen, Sparplan & Steuer",
           description: "Tagesgeldrechner 2026: Berechnen Sie Zinseszins, monatliche Gutschrift, Sparer-Pauschbetrag, Aktionszins-Effekt, Inflation und Einlagensicherung.",
           keywords: "tagesgeldrechner 2026, tagesgeld zinsrechner, sparer pauschbetrag tagesgeld, aktionszins rechner, tagesgeld sparplan",
+          lastUpdated: "2026-12-25",
         },
       },
     },
@@ -711,6 +714,8 @@ export const programmaticPresets: CalculatorDef[] = [
       { id: "apyRate", label: "Advertised APY (%)", type: "percent", defaultValue: 4.5, min: 0, max: 50, step: 0.05 },
       { id: "years", label: "Savings Horizon (Years)", type: "years", defaultValue: 5, min: 1, max: 50, step: 1 },
       { id: "taxRate", label: "Combined Marginal Tax Rate (%)", type: "percent", defaultValue: 29, min: 0, max: 70, step: 0.5 },
+      { id: "inflationRatePct", label: "Annual Inflation (%)", type: "percent", defaultValue: 2.5, min: 0, max: 25, step: 0.1 },
+      { id: "traditionalBankApyPct", label: "Traditional Bank APY (%)", type: "percent", defaultValue: 0.39, min: 0, max: 15, step: 0.05 },
     ],
     logicModule: "financial",
   },
@@ -921,7 +926,7 @@ export const programmaticPresets: CalculatorDef[] = [
       title: "Biweekly Paycheck Calculator: 2026 Net & 26-Pay",
       description: "Free 2026 biweekly paycheck calculator: estimate net take-home pay with IRS 2026 tax brackets, FICA, 401(k) caps, FLSA overtime, and 3-paycheck months.",
       keywords: "biweekly paycheck calculator, biweekly salary calculator, 26 pay periods calculator, 2026 net paycheck, three paycheck months, biweekly vs semimonthly",
-      lastUpdated: "2026-12-20",
+      lastUpdated: "2026-12-25",
     },
     translations: {
       es: {
@@ -931,6 +936,7 @@ export const programmaticPresets: CalculatorDef[] = [
           title: "Calculadora de Sueldo Quincenal: 26 Pagos (2026)",
           description: "Calcula tu cheque quincenal bruto y neto en 2026 (26 o 27 pagos al año vs. 24 quincenas), horas extra FLSA, impuestos, 401(k) y meses de 3 cheques.",
           keywords: "calculadora sueldo quincenal, pago cada dos semanas, 26 pagos al año, cheque quincenal neto 2026",
+          lastUpdated: "2026-12-25",
         },
       },
       fr: {
@@ -940,6 +946,7 @@ export const programmaticPresets: CalculatorDef[] = [
           title: "Calculateur Salaire Bihebdomadaire: 26 Paies (2026)",
           description: "Calculez votre paie bihebdomadaire brute et nette en 2026 (26 ou 27 paies/an vs 24 bimensuelles), heures supp. et calendrier des 2 mois à 3 paies.",
           keywords: "salaire bihebdomadaire, paie aux deux semaines, 26 paies par an, mois a 3 paies 2026",
+          lastUpdated: "2026-12-25",
         },
       },
       de: {
@@ -949,6 +956,7 @@ export const programmaticPresets: CalculatorDef[] = [
           title: "Zweiwöchentlicher Gehaltsrechner (2026): 26× Netto",
           description: "Berechnen Sie 2026 Ihr zweiwöchentliches Brutto & Netto (26 vs. 27 Auszahlungen), Überstunden, Steuern, 401(k)-Limit und die beiden 3-Gehalts-Monate.",
           keywords: "zweiwoechentlicher gehaltsrechner, auszahlung alle zwei wochen, 26 gehaltsperioden rechner 2026, 3 gehalts monate",
+          lastUpdated: "2026-12-25",
         },
       },
     },
@@ -961,10 +969,12 @@ export const programmaticPresets: CalculatorDef[] = [
     },
     fields: [
       { id: "amount", label: "Gross Pay Amount", type: "currency", defaultValue: 72000, min: 0 },
+      { id: "payPeriodsPerYear", label: "Pay Periods per Year", type: "number", defaultValue: 26, min: 26, max: 27, step: 1 },
       { id: "hoursPerWeek", label: "Hours per Week", type: "number", defaultValue: 40, min: 1, max: 100, step: 0.5 },
       { id: "preTax401kPct", label: "Pre-Tax 401(k) (%)", type: "percent", defaultValue: 6, min: 0, max: 100, step: 0.5 },
       { id: "stateTaxRatePct", label: "State / Local Tax (%)", type: "percent", defaultValue: 0, min: 0, max: 25, step: 0.25 },
-      { id: "preTaxHealthPerCheck", label: "Health / HSA per Check", type: "currency", defaultValue: 0, min: 0 }
+      { id: "preTaxHealthPerCheck", label: "Health / HSA per Check", type: "currency", defaultValue: 0, min: 0 },
+      { id: "postTaxPerCheck", label: "Post-Tax Deduction per Check", type: "currency", defaultValue: 0, min: 0 }
     ],
     logicModule: "financial",
   },

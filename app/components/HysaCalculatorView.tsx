@@ -953,6 +953,48 @@ export function HysaCalculatorView({ calcDef, locale }: HysaCalculatorViewProps)
             </div>
           </div>
 
+          {/* Adaptive Inline SVG Deposits vs. Net Interest Composition Bar */}
+          <div className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/80 space-y-2">
+            {(() => {
+              const totalEnd = Math.max(result.afterTaxEndingBalance, 0.01);
+              const depPct = Math.max(0, Math.min(100, (result.totalContributions / totalEnd) * 100));
+              const netIntPct = Math.max(0, Math.min(100 - depPct, (result.totalNetInterest / totalEnd) * 100));
+              return (
+                <>
+                  <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+                    <span className="font-bold text-slate-700 dark:text-slate-200">
+                      {t("breakdownCashTitle")}
+                    </span>
+                    <div className="flex flex-wrap gap-3 text-[11px] text-slate-600 dark:text-slate-300">
+                      <span>
+                        <strong className="text-blue-600 dark:text-blue-400">{depPct.toFixed(1)}%</strong>{" "}
+                        {t("rowTotalDeposits")}
+                      </span>
+                      <span>
+                        <strong className="text-emerald-600 dark:text-emerald-400">{netIntPct.toFixed(1)}%</strong>{" "}
+                        {t("legendNetBalance")}
+                      </span>
+                    </div>
+                  </div>
+                  <svg
+                    viewBox="0 0 100 7"
+                    preserveAspectRatio="none"
+                    className="w-full h-3 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden"
+                    role="img"
+                    aria-label={t("breakdownCashTitle")}
+                  >
+                    {depPct > 0 && (
+                      <rect x={0} y={0} width={depPct} height={7} className="fill-blue-600 dark:fill-blue-400" />
+                    )}
+                    {netIntPct > 0 && (
+                      <rect x={depPct} y={0} width={netIntPct} height={7} className="fill-emerald-500 dark:fill-emerald-400" />
+                    )}
+                  </svg>
+                </>
+              );
+            })()}
+          </div>
+
           {/* Tabs Navigation */}
           <div className="flex flex-wrap gap-1.5 border-b border-slate-200 dark:border-slate-800 pb-2">
             {(
@@ -980,7 +1022,7 @@ export function HysaCalculatorView({ calcDef, locale }: HysaCalculatorViewProps)
           {/* TAB 1: OVERVIEW, INLINE SVG CHART, TAX & SAFETY */}
           {activeTab === "overview" && (
             <div className="space-y-4">
-              {/* Zero-Recharts Inline SVG Stacked Trajectory Chart */}
+              {/* Native Inline SVG Stacked Trajectory Chart */}
               <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700/80">
                 <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
                   <h3 className="text-xs font-bold uppercase tracking-wider text-slate-700 dark:text-slate-200">
@@ -1015,12 +1057,12 @@ export function HysaCalculatorView({ calcDef, locale }: HysaCalculatorViewProps)
                   >
                     <defs>
                       <linearGradient id="hysaNetGrad" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%" stopColor="#10b981" stopOpacity="0.38" />
-                        <stop offset="100%" stopColor="#10b981" stopOpacity="0.06" />
+                        <stop offset="0%" stopColor="currentColor" className="text-emerald-500 dark:text-emerald-400" stopOpacity="0.38" />
+                        <stop offset="100%" stopColor="currentColor" className="text-emerald-500 dark:text-emerald-400" stopOpacity="0.06" />
                       </linearGradient>
                       <linearGradient id="hysaDepGrad" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%" stopColor="#3b82f6" stopOpacity="0.32" />
-                        <stop offset="100%" stopColor="#3b82f6" stopOpacity="0.08" />
+                        <stop offset="0%" stopColor="currentColor" className="text-blue-500 dark:text-blue-400" stopOpacity="0.32" />
+                        <stop offset="100%" stopColor="currentColor" className="text-blue-500 dark:text-blue-400" stopOpacity="0.08" />
                       </linearGradient>
                     </defs>
 
@@ -1052,27 +1094,31 @@ export function HysaCalculatorView({ calcDef, locale }: HysaCalculatorViewProps)
                     <path
                       d={svgChart.netLine}
                       fill="none"
-                      stroke="#10b981"
+                      stroke="currentColor"
+                      className="text-emerald-500 dark:text-emerald-400"
                       strokeWidth="2.5"
                       strokeLinecap="round"
                     />
                     <path
                       d={svgChart.depLine}
                       fill="none"
-                      stroke="#3b82f6"
+                      stroke="currentColor"
+                      className="text-blue-500 dark:text-blue-400"
                       strokeWidth="2"
                     />
                     <path
                       d={svgChart.tradLine}
                       fill="none"
-                      stroke="#f59e0b"
+                      stroke="currentColor"
+                      className="text-amber-500 dark:text-amber-400"
                       strokeWidth="2"
                       strokeDasharray="5 4"
                     />
                     <path
                       d={svgChart.realLine}
                       fill="none"
-                      stroke="#8b5cf6"
+                      stroke="currentColor"
+                      className="text-violet-500 dark:text-violet-400"
                       strokeWidth="1.8"
                       strokeDasharray="3 3"
                     />

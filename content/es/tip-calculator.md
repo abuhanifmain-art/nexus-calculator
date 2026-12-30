@@ -1,69 +1,91 @@
 ---
-title: "Calculadora de Propinas"
+slug: tip-calculator
+title: "Calculadora de Propinas (2026): Antes de Impuestos y Reparto Justo"
 metaTitle: "Calculadora de Propinas 2026 — Cuenta y Reparto"
-description: "Calcule propinas antes o después de impuestos, divida cuentas iguales o por consumo individual, aplique descuentos y redondee al instante."
 metaDescription: "Calcule propinas 2026 antes o después de impuestos (10%, 15%, 20%), divida cuentas iguales o por consumo individual y exporte el resumen al instante."
-metaKeywords: "calculadora de propinas 2026, dividir cuenta restaurante, propina antes de impuestos, dividir cuenta por persona, porcentaje propina"
+category: "Financial"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "¿La propina debe calcularse sobre el subtotal antes de impuestos o sobre el total con IVA?"
-    answer: "Según las normas internacionales de etiqueta, la propina debe calcularse sobre el subtotal antes de impuestos (base imponible) para no pagar gratificación sobre impuestos estatales. Nuestra calculadora permite alternar entre antes y después de impuestos, y descuenta automáticamente el IVA incluido cuando está activo."
-  - question: "¿Cómo divido una cuenta de forma justa cuando cada persona pidió platos distintos?"
-    answer: "Cambie a la pestaña de División por Consumo Individual, introduzca el importe de cada comensal y cualquier entrante o botella compartida. El motor reparte impuestos, descuentos y propina proporcionalmente y ajusta los céntimos con el método del resto mayor para cuadrar al céntimo."
-  - question: "¿Cómo se calcula la propina si utilizo un cupón de descuento o una promoción 2x1?"
-    answer: "La buena práctica en hostelería recomienda calcular el porcentaje de propina sobre el precio original de la carta antes de aplicar el cupón, mientras el impuesto se aplica sobre el neto descontado. Puede alternar entre propina previa o posterior al descuento en Ajustes Avanzados."
-  - question: "¿Debo dejar propina si el ticket ya incluye cargo por servicio (service charge)?"
-    answer: "No es necesario duplicar la gratificación si el restaurante ya añadió un 12,5 % en Reino Unido o un 18 %–20 % automático para grupos grandes. Al introducir el cargo por servicio, nuestra herramienta le avisa automáticamente si existe riesgo de doble propina."
-  - question: "¿Cómo funciona el redondeo inteligente del total o por persona?"
-    answer: "Al redondear el Total General o la Cuota por Persona (hacia arriba, abajo o al entero más cercano), la herramienta ajusta exclusivamente el importe de la propina, muestra el porcentaje efectivo real y mantiene la suma exacta de todos los conceptos."
-  - question: "¿Cuál es el porcentaje de propina habitual en España, México, EE. UU. y Europa?"
-    answer: "En España la propina es voluntaria (5 %–10 % o redondeo en mesa); en México y Latinoamérica el estándar habitual es 10 %–15 %; en EE. UU. y Canadá oscila entre 15 % y 20 % antes de impuestos; en Reino Unido 10 %–12,5 %; en Francia el 15 % viene incluido por ley; y en Japón no se deja propina."
-  - question: "¿Cómo calcular mentalmente un 10 %, 15 % o 20 % de propina en segundos?"
-    answer: "Desplace la coma un lugar a la izquierda para obtener el 10 % (de 60,00 € son 6,00 €). Para el 15 %, sume la mitad (6,00 + 3,00 = 9,00 €). Para el 20 %, duplique el 10 % (12,00 €)."
-  - question: "¿Puedo copiar el reparto del grupo para enviarlo por WhatsApp o Bizum?"
-    answer: "Sí. Pulse «Copiar Resumen del Reparto» en la tarjeta de resultados para obtener el desglose completo con subtotal, impuestos, propina, total y lo que debe cada amigo listo para pegar en WhatsApp, Bizum o Venmo."
+  - question: "¿La propina debe calcularse antes o después de impuestos?"
+    answer: "La etiqueta internacional (y la ley en regiones como Quebec) recomienda calcular la propina sobre el subtotal antes de impuestos. En una cena estadounidense de 120,00 USD con 8,875 % de impuesto (10,65 USD), un 20 % pre-impuestos equivale a 24,00 USD (total 154,65 USD), frente a 26,13 USD si aplicas el 20 % sobre el total con impuesto (+2,13 USD extra)."
+  - question: "¿Cómo dividir una cuenta desigual cuando cada comensal pide platos distintos?"
+    answer: "Suma los platos individuales de cada persona más una parte igual de los entrantes compartidos y prorratea impuestos y propina exactamente según ese peso. En una cuenta de 112,00 USD (Alex 42, Sam 28, Jordan 18 + 24 compartidos) con 8,5 % de impuesto y 20 % de propina (143,92 USD totales), Alex paga 64,25 USD, Sam 46,26 USD y Jordan 33,41 USD al céntimo exacto."
+  - question: "¿Cómo se aplica la propina cuando hay un cupón o descuento?"
+    answer: "La buena práctica calcula los impuestos sobre el neto descontado, pero mantiene la propina sobre el valor íntegro antes del cupón porque el servicio recibido fue completo. En 200,00 USD con un cupón de 20,00 USD, el impuesto recae sobre 180,00 USD mientras que el 15 % de propina se calcula sobre 200,00 USD (30,00 USD)."
+  - question: "¿Cuándo aparece la alerta de doble propina por cargo de servicio?"
+    answer: "Muchos restaurantes añaden un 18 %–20 % automático para grupos grandes (o 12,5 % en Reino Unido) y aun así el datáfono sugiere añadir otro 15 %–25 %. Nuestra calculadora avisa automáticamente si el cargo de servicio (>= 10 %) se suma a una propina adicional (>= 10 %), evitando pagar más de un 30 % por error."
+  - question: "¿Cómo funciona el desglose cuando el IVA ya está incluido en la carta europea?"
+    answer: "En una cuenta europea de 100,00 EUR con 19 % de IVA incluido, la base imponible neta es 100 / 1,19 = 84,03 EUR y el IVA suma 15,97 EUR. Un 10 % sobre la base neta son 8,40 EUR, que al redondear el total hacia arriba a 109,00 EUR ajusta limpiamente la propina a 9,00 EUR (10,71 % efectivo)."
+  - question: "¿Cómo redondea la calculadora sin descuadrar la suma del ticket?"
+    answer: "En lugar de redondear partidas por separado, el motor ajusta únicamente la propina con el diferencial exacto para que Subtotal Neto + Impuesto + Servicio + Propina sea siempre igual al Total General. Redondear 108,40 EUR a 109,00 EUR suma +0,60 EUR directamente a la propina."
+  - question: "¿Qué propina es habitual en España, EE. UU., Canadá, Reino Unido y Alemania en 2026?"
+    answer: "En EE. UU. y Canadá se estila un 15 %–20 % antes de impuestos; en Reino Unido un 10 %–12,5 % (comprobando si ya hay cargo por servicio); en España y Alemania entre un 5 % y un 10 % o redondear la cuenta; en Francia el servicio ya está incluido; y en Japón no se deja propina."
+  - question: "¿Cómo evita el reparto por consumo que falten o sobren céntimos?"
+    answer: "El algoritmo de restos mayores asigna los céntimos residuales a los comensales con mayor fracción decimal, garantizando que la suma de transferencias (Bizum, WhatsApp o efectivo) coincida al céntimo con el total de la factura."
 ---
 
-## Cálculo Rápido de Propinas y Tabla de Referencia (10 %, 15 %, 18 % y 20 %)
+Los terminales de pago modernos suelen sugerir porcentajes del 20 % al 30 % calculados **sobre el total con impuestos** e incluso sobre cuentas que ya incluyen un **cargo automático por servicio**. Tanto si cenas en grupo con pedidos desiguales como si viajas entre países con impuestos excluidos (EE. UU., Canadá) o con IVA incluido (España, Alemania, Francia), controlar el desglose exacto evita sobrecostes y discusiones al repartir el ticket.
 
-Para calcular cualquier porcentaje mentalmente en segundos, desplace la coma decimal una posición hacia la izquierda para hallar el **10 %** (`50,00 € → 5,00 €`), sume la mitad para obtener el **15 %** (`7,50 €`) o duplique para el **20 %** (`10,00 €`).
+Nuestra **Calculadora de Propinas 2026** incluye modo de **reparto equitativo** y **reparto por consumo individual** (con entrantes compartidos), propina antes o después de impuestos, **desglose inverso de IVA incluido**, gestión de cupones, **alerta automática de doble propina**, redondeo coherente, 10 divisas y copia rápida para enviar el resumen por WhatsApp o Bizum.
 
-| Subtotal Neto | Propina 10 % (Total) | Propina 15 % (Total) | Propina 18 % (Total) | Propina 20 % (Total) |
-| :--- | :--- | :--- | :--- | :--- |
-| **35,00 €** | 3,50 € (38,50 €) | 5,25 € (40,25 €) | 6,30 € (41,30 €) | 7,00 € (42,00 €) |
-| **50,00 €** | 5,00 € (55,00 €) | 7,50 € (57,50 €) | 9,00 € (59,00 €) | 10,00 € (60,00 €) |
-| **100,00 €** | 10,00 € (110,00 €) | 15,00 € (115,00 €) | 18,00 € (118,00 €) | 20,00 € (120,00 €) |
-| **150,00 €** | 15,00 € (165,00 €) | 22,50 € (172,50 €) | 27,00 € (177,00 €) | 30,00 € (180,00 €) |
+## Fórmula Aditiva de Propina y Cuenta Total
 
-## Fórmula de Propina Antes de Impuestos y División por Comensal
+Cada partida cumple estrictamente la igualdad contable para que el recibo siempre cuadre al céntimo:
 
-Para evitar el error habitual de los terminales de pago (TPV) que calculan la propina sobre el total con IVA o *Sales Tax*, el motor separa primero la base neta antes de aplicar el porcentaje elegido (`p`):
+$$T_{\text{total}} = B_{\text{net}} + \text{Tax} + S_{\text{charge}} + \left(B_{\text{tip}} \times \frac{p}{100}\right)$$
 
-$$T_{\text{Final}} = S_{\text{Neto}} \cdot (1 + t_{\text{Impuesto}}) + S_{\text{Base}} \cdot p_{\text{Propina}} + C_{\text{Servicio}} \qquad \Longrightarrow \qquad C_{\text{Persona}} = \frac{T_{\text{Final}}}{N}$$
+Donde `B_net` es el subtotal neto tras descuentos, `Tax` es el impuesto de ventas o IVA desglosado, `S_charge` es el cargo automático de servicio, `B_tip` es la base elegida para la propina (antes de impuestos por defecto) y `p` el porcentaje aplicado. Comprueba impuestos y descuentos aparte con nuestra [Calculadora de Impuesto de Ventas](/es/calculadoras/calculadora-impuesto-ventas), la [Calculadora de IVA](/es/calculadoras/calculadora-iva), la [Calculadora de Descuento](/es/calculadoras/calculadora-descuento) y la [Calculadora de Porcentajes](/es/calculadoras/calculadora-de-porcentajes).
 
-- **Base de propina justa (`S_Base`):** Si la carta ya incluye IVA, nuestro modo *Impuesto Incluido* extrae automáticamente la base (`Total / (1 + t)`). Con cupones, el impuesto se aplica sobre el neto descontado y la propina por defecto sobre el valor original de carta.
-- **División equitativa por consumo individual:** En la pestaña de reparto individual puede añadir platos compartidos; cada comensal paga su proporción exacta de IVA y propina cuadrada al céntimo.
+## Escenarios Verificados de Propinas y Reparto en 2026
 
-## Ejemplo Verificado Paso a Paso: Cena de 4 Amigos con Cupón e Impuesto
+La siguiente tabla muestra cálculos exactos del motor sobre cinco situaciones reales de restauración:
 
-Suponga una cena para **4 comensales** con consumo original de **`$160,00`**, un cupón de descuento de **`$20,00`** (subtotal neto facturado **`$140,00`**), impuesto local del **`8,5 %`** y propina del **`18 %`**:
+| Escenario de Cuenta 2026 | Subtotal Neto | Impuesto / Servicio | Propina (% Efect.) | Total General | Reparto por Persona |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Cena US (120 USD, 8,875 % Imp., 20 % Pre-Imp.)** | 120,00 USD | 10,65 / 0,00 USD | 24,00 USD (20,0 %) | 154,65 USD | 4 personas × **38,66 USD** (6,00 prop.) |
+| **Cena US (120 USD, 20 % Post-Imp. TPV)** | 120,00 USD | 10,65 / 0,00 USD | 26,13 USD (20,0 %) | 156,78 USD | 4 personas × **39,20 USD** (+2,13 extra) |
+| **Europa IVA Incl. (100 EUR, 19 %, 10 % Redondeo)** | 84,03 EUR | 15,97 / 0,00 EUR | 9,00 EUR (10,71 %) | 109,00 EUR | 2 personas × **54,50 EUR** (+0,60 red.) |
+| **Alerta Doble Propina (200 USD, -20 Cupón, 18 %+15 %)** | 180,00 USD | 18,00 / 32,40 USD | 30,00 USD (15,0 %) | 260,40 USD | 5 personas × **52,08 USD** (Alerta ON) |
+| **Reparto Desigual + 24 USD Comp. (8,5 %, 20 %)** | 112,00 USD | 9,52 / 0,00 USD | 22,40 USD (20,0 %) | 143,92 USD | Alex **64,25** / Sam **46,26** / Jordan **33,41** |
 
-1. **Impuesto sobre neto descontado:** `$140,00 × 0,085 = $11,90` (total antes de propina = `$151,90`).
-2. **Propina sobre valor original (etiqueta estándar):** `$160,00 × 0,18 = $28,80`. *(Sobre neto descontado sería `$25,20`.)*
-3. **Total de la mesa y reparto entre 4:** `$140,00 + $11,90 + $28,80 = $180,70` → **`$45,18` por persona** *(o `$177,10` / `$44,28` por persona si se calcula tras el cupón)*.
+En el reparto por consumo individual (Alex 42 USD, Sam 28 USD, Jordan 18 USD y 24 USD de entrantes compartidos a 8 USD por cabeza), cada comensal abona exactamente su fracción proporcional de impuesto y propina: Alex (44,6 %) **64,25 USD**, Sam (32,1 %) **46,26 USD** y Jordan (23,2 %) **33,41 USD**, sumando exactamente **143,92 USD** sin descuadres.
 
-## Guía Internacional de Propinas por País
+## Viajes, Presupuesto de Ocio e Ingresos en Hostelería
 
-| País o Región | Restaurante de Mesa | Bares y Cafés | Regla Local Clave |
-| :--- | :---: | :---: | :--- |
-| **España** | `5 % – 10 %` (opcional) | Redondeo | Voluntaria; premia un servicio excelente en mesa. |
-| **México y LATAM** | `10 % – 15 %` | `10 %` en mesa | Estándar social; revise si ya figura en la cuenta. |
-| **EE. UU. y Canadá** | `15 % – 20 %` (`22 %+` top) | `$1 – $2` / copa | Calcular sobre el subtotal antes de *Sales Tax* / TPS-TVQ. |
-| **Reino Unido** | `10 % – 12,5 %` | `0 %` en barra | Revise si ya se aplicó *Service Charge* del `12,5 %`. |
-| **Francia / Alemania** | `5 % – 10 %` | Redondeo | Francia incluye `15 %` *service compris*; en Alemania se redondea al pagar. |
-| **Japón / Australia** | `0 %` (AU `10 %` opc.) | `0 %` | El servicio está incluido en precios y salarios regulados. |
+Al viajar al extranjero convierte divisas antes de elegir propina con la [Calculadora de Divisas](/es/calculadoras/calculadora-de-divisas) y controla tus gastos mensuales de restauración junto a tus ahorros y tarjetas con la [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto), la [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros), la [Calculadora de Cuenta de Ahorros de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento), la [Calculadora de Pago Mínimo de Tarjeta de Crédito](/es/calculadoras/calculadora-de-pago-minimo-de-tarjeta-de-credito), la [Calculadora de Pago de Deudas](/es/calculadoras/calculadora-pago-deudas) y la [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion).
 
-## Calculadoras de Impuestos, Descuentos, Divisas y Finanzas Relacionadas
+Si trabajas en hostelería o restauración y deseas anualizar tus propinas junto al sueldo base, utiliza nuestra [Calculadora de Salario](/es/calculadoras/calculadora-de-salario), la [Calculadora de Salario por Hora a Anual](/es/calculadoras/calculadora-de-salario-por-hora-a-anual), la [Calculadora de Salario Anual a por Hora](/es/calculadoras/calculadora-de-salario-anual-a-por-hora), la [Calculadora de Salario Quincenal](/es/calculadoras/calculadora-de-salario-quincenal), la [Calculadora de Salario Neto](/es/calculadoras/calculadora-de-salario-neto), la [Calculadora de Horas Extras](/es/calculadoras/calculadora-de-horas-extras), la [Calculadora de Comisiones](/es/calculadoras/calculadora-de-comisiones) y la [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos). Para análisis de márgenes de menú y costes financieros de negocio, apoya tus cuentas en la [Calculadora de Margen](/es/calculadoras/calculadora-de-margen), la [Calculadora de Interés Simple](/es/calculadoras/calculadora-de-interes-simple) y la [Calculadora Financiera](/es/calculadoras/calculadora-financiera).
 
-- **Impuestos, Descuentos y Porcentajes:** [Impuesto sobre Ventas](/es/calculadoras/calculadora-impuesto-ventas), [Calculadora de IVA](/es/calculadoras/calculadora-iva), [Calculadora de Descuento](/es/calculadoras/calculadora-descuento), [Calculadora de Porcentajes](/es/calculadoras/calculadora-de-porcentajes), [Aumento Porcentual](/es/calculadoras/calculadora-de-aumento-porcentual), [Disminución Porcentual](/es/calculadoras/calculadora-de-disminucion-porcentual) y [Conversor de Divisas](/es/calculadoras/calculadora-de-divisas).
-- **Salarios, Nómina e Impuestos Personales:** [Calculadora de Salario](/es/calculadoras/calculadora-de-salario), [Salario por Hora a Anual](/es/calculadoras/calculadora-de-salario-por-hora-a-anual), [Salario Quincenal](/es/calculadoras/calculadora-de-salario-quincenal), [Salario Neto](/es/calculadoras/calculadora-de-salario-neto), [Horas Extras](/es/calculadoras/calculadora-de-horas-extras), [Comisiones](/es/calculadoras/calculadora-de-comisiones), [Impuesto sobre la Renta](/es/calculadoras/calculadora-de-impuestos) y [Calculadora de Margen](/es/calculadoras/calculadora-de-margen).
-- **Presupuesto, Tarjetas y Ahorro Diario:** [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto), [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros), [Cuenta de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento), [Pago de Tarjetas](/es/calculadoras/pago-tarjetas-de-credito), [Pago Mínimo de Tarjeta](/es/calculadoras/calculadora-de-pago-minimo-de-tarjeta-de-credito), [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion) y [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos).
+## Preguntas Frecuentes
+
+### ¿La propina debe calcularse antes o después de impuestos?
+
+La etiqueta internacional (y la ley en regiones como Quebec) recomienda calcular la propina sobre el subtotal antes de impuestos. En una cena estadounidense de 120,00 USD con 8,875 % de impuesto (10,65 USD), un 20 % pre-impuestos equivale a 24,00 USD (total 154,65 USD), frente a 26,13 USD si aplicas el 20 % sobre el total con impuesto (+2,13 USD extra).
+
+### ¿Cómo dividir una cuenta desigual cuando cada comensal pide platos distintos?
+
+Suma los platos individuales de cada persona más una parte igual de los entrantes compartidos y prorratea impuestos y propina exactamente según ese peso. En una cuenta de 112,00 USD (Alex 42, Sam 28, Jordan 18 + 24 compartidos) con 8,5 % de impuesto y 20 % de propina (143,92 USD totales), Alex paga 64,25 USD, Sam 46,26 USD y Jordan 33,41 USD al céntimo exacto.
+
+### ¿Cómo se aplica la propina cuando hay un cupón o descuento?
+
+La buena práctica calcula los impuestos sobre el neto descontado, pero mantiene la propina sobre el valor íntegro antes del cupón porque el servicio recibido fue completo. En 200,00 USD con un cupón de 20,00 USD, el impuesto recae sobre 180,00 USD mientras que el 15 % de propina se calcula sobre 200,00 USD (30,00 USD).
+
+### ¿Cuándo aparece la alerta de doble propina por cargo de servicio?
+
+Muchos restaurantes añaden un 18 %–20 % automático para grupos grandes (o 12,5 % en Reino Unido) y aun así el datáfono sugiere añadir otro 15 %–25 %. Nuestra calculadora avisa automáticamente si el cargo de servicio (>= 10 %) se suma a una propina adicional (>= 10 %), evitando pagar más de un 30 % por error.
+
+### ¿Cómo funciona el desglose cuando el IVA ya está incluido en la carta europea?
+
+En una cuenta europea de 100,00 EUR con 19 % de IVA incluido, la base imponible neta es 100 / 1,19 = 84,03 EUR y el IVA suma 15,97 EUR. Un 10 % sobre la base neta son 8,40 EUR, que al redondear el total hacia arriba a 109,00 EUR ajusta limpiamente la propina a 9,00 EUR (10,71 % efectivo).
+
+### ¿Cómo redondea la calculadora sin descuadrar la suma del ticket?
+
+En lugar de redondear partidas por separado, el motor ajusta únicamente la propina con el diferencial exacto para que Subtotal Neto + Impuesto + Servicio + Propina sea siempre igual al Total General. Redondear 108,40 EUR a 109,00 EUR suma +0,60 EUR directamente a la propina.
+
+### ¿Qué propina es habitual en España, EE. UU., Canadá, Reino Unido y Alemania en 2026?
+
+En EE. UU. y Canadá se estila un 15 %–20 % antes de impuestos; en Reino Unido un 10 %–12,5 % (comprobando si ya hay cargo por servicio); en España y Alemania entre un 5 % y un 10 % o redondear la cuenta; en Francia el servicio ya está incluido; y en Japón no se deja propina.
+
+### ¿Cómo evita el reparto por consumo que falten o sobren céntimos?
+
+El algoritmo de restos mayores asigna los céntimos residuales a los comensales con mayor fracción decimal, garantizando que la suma de transferencias (Bizum, WhatsApp o efectivo) coincida al céntimo con el total de la factura.

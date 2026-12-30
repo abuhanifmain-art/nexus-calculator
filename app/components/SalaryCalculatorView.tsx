@@ -585,37 +585,33 @@ export function SalaryCalculatorView({ calcDef }: SalaryCalculatorViewProps) {
                       </div>
                     </div>
 
-                    {/* Visual Gross vs. Tax/Ded vs. Net Bar */}
+                    {/* Visual Gross vs. Tax/Ded vs. Net SVG Bar */}
                     <div className="mt-4 pt-3 border-t border-indigo-200/60 dark:border-indigo-800/50 space-y-1.5">
-                      <div className="h-3.5 w-full rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden flex">
-                        <div
-                          className="h-full bg-emerald-500 transition-all"
-                          style={{ width: `${Math.max(0, salaryRes.effectiveTakeHomePct)}%` }}
-                          title={t("netLabel")}
-                        />
-                        <div
-                          className="h-full bg-rose-500 transition-all"
-                          style={{
-                            width: `${
-                              salaryRes.gross.annually > 0
-                                ? (salaryRes.annualTaxAndSocial / salaryRes.gross.annually) * 100
-                                : 0
-                            }%`,
-                          }}
-                          title={t("taxSocialLabel")}
-                        />
-                        <div
-                          className="h-full bg-amber-500 transition-all"
-                          style={{
-                            width: `${
-                              salaryRes.gross.annually > 0
-                                ? (salaryRes.annualPreTaxDeductions / salaryRes.gross.annually) * 100
-                                : 0
-                            }%`,
-                          }}
-                          title={t("preTaxShortLabel")}
-                        />
-                      </div>
+                      {(() => {
+                        const grossAnn = Math.max(salaryRes.gross.annually, 0.01);
+                        const netPct = Math.max(0, Math.min(100, salaryRes.effectiveTakeHomePct));
+                        const taxPct = Math.max(0, Math.min(100 - netPct, (salaryRes.annualTaxAndSocial / grossAnn) * 100));
+                        const prePct = Math.max(0, Math.min(100 - netPct - taxPct, (salaryRes.annualPreTaxDeductions / grossAnn) * 100));
+                        return (
+                          <svg
+                            viewBox="0 0 100 7"
+                            preserveAspectRatio="none"
+                            className="h-3.5 w-full rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden"
+                            role="img"
+                            aria-label={`${t("netLabel")} / ${t("taxSocialLabel")}`}
+                          >
+                            {netPct > 0 && (
+                              <rect x={0} y={0} width={netPct} height={7} className="fill-emerald-500 dark:fill-emerald-400" />
+                            )}
+                            {taxPct > 0 && (
+                              <rect x={netPct} y={0} width={taxPct} height={7} className="fill-rose-500 dark:fill-rose-400" />
+                            )}
+                            {prePct > 0 && (
+                              <rect x={netPct + taxPct} y={0} width={prePct} height={7} className="fill-amber-500 dark:fill-amber-400" />
+                            )}
+                          </svg>
+                        );
+                      })()}
                       <div className="flex flex-wrap gap-3 text-[11px] text-slate-600 dark:text-slate-400">
                         <span className="flex items-center gap-1">
                           <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 inline-block" />
@@ -715,7 +711,7 @@ export function SalaryCalculatorView({ calcDef }: SalaryCalculatorViewProps) {
                               className={`transition-colors ${
                                 row.key === period
                                   ? "bg-indigo-50/70 dark:bg-indigo-950/40 font-semibold"
-                                  : "hover:bg-slate-50 dark:hover:bg-slate-900/50"
+                                  : "hover:bg-slate-50 dark:hover:bg-slate-800/60"
                               }`}
                             >
                               <td className="px-4 py-2.5 text-slate-900 dark:text-slate-100 whitespace-nowrap">
@@ -747,6 +743,66 @@ export function SalaryCalculatorView({ calcDef }: SalaryCalculatorViewProps) {
                         {t("workweekMatrixHint")}
                       </span>
                     </div>
+                    <div className="px-4 pt-3 pb-2 border-b border-slate-100 dark:border-slate-800/80">
+                      {(() => {
+                        const rows = salaryRes.workweekComparison;
+                        const maxRate = Math.max(...rows.map((r) => r.hourlyGross), 1);
+                        const rowH = 22;
+                        const svgH = rows.length * rowH + 8;
+                        return (
+                          <svg
+                            viewBox={`0 0 520 ${svgH}`}
+                            className="w-full h-auto"
+                            role="img"
+                            aria-label={t("workweekMatrixTitle")}
+                          >
+                            {rows.map((w, idx) => {
+                              const y = idx * rowH + 4;
+                              const barW = Math.max(8, (w.hourlyGross / maxRate) * 280);
+                              return (
+                                <g key={w.regionKey}>
+                                  <text
+                                    x={145}
+                                    y={y + 12}
+                                    textAnchor="end"
+                                    className="fill-slate-600 dark:fill-slate-300 text-[10px] font-semibold"
+                                  >
+                                    {regionLabel(w.regionKey)}
+                                  </text>
+                                  <rect
+                                    x={155}
+                                    y={y + 2}
+                                    width={280}
+                                    height={13}
+                                    rx={4}
+                                    className="fill-slate-100 dark:fill-slate-800"
+                                  />
+                                  <rect
+                                    x={155}
+                                    y={y + 2}
+                                    width={barW}
+                                    height={13}
+                                    rx={4}
+                                    className={
+                                      w.isCurrent
+                                        ? "fill-indigo-600 dark:fill-indigo-400"
+                                        : "fill-emerald-500/80 dark:fill-emerald-400/80"
+                                    }
+                                  />
+                                  <text
+                                    x={445}
+                                    y={y + 12}
+                                    className="fill-slate-700 dark:fill-slate-200 text-[10px] font-bold"
+                                  >
+                                    {formatMoney(w.hourlyGross, sym)}/h
+                                  </text>
+                                </g>
+                              );
+                            })}
+                          </svg>
+                        );
+                      })()}
+                    </div>
                     <div className="overflow-x-auto">
                       <table className="w-full text-xs text-left">
                         <thead className="bg-slate-50 dark:bg-slate-900/80 text-slate-500 dark:text-slate-400 uppercase border-b border-slate-200 dark:border-slate-800">
@@ -767,7 +823,7 @@ export function SalaryCalculatorView({ calcDef }: SalaryCalculatorViewProps) {
                               className={`cursor-pointer transition-colors ${
                                 w.isCurrent
                                   ? "bg-indigo-50/70 dark:bg-indigo-950/40 font-semibold"
-                                  : "hover:bg-slate-50 dark:hover:bg-slate-900/50"
+                                  : "hover:bg-slate-50 dark:hover:bg-slate-800/60"
                               }`}
                             >
                               <td className="px-4 py-2 text-slate-900 dark:text-slate-100 whitespace-nowrap">

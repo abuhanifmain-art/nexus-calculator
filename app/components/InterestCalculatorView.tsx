@@ -713,20 +713,41 @@ export function InterestCalculatorView({ calcDef, locale }: InterestCalculatorVi
                 </span>
               </div>
             </div>
-            <div className="w-full h-3 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden flex">
-              <div
-                style={{ width: `${result.principalShareOfBalancePct}%` }}
-                className="bg-blue-600 h-full transition-all"
-              />
-              <div
-                style={{ width: `${result.contributionsShareOfBalancePct}%` }}
-                className="bg-indigo-500 h-full transition-all"
-              />
-              <div
-                style={{ width: `${result.interestShareOfBalancePct}%` }}
-                className="bg-emerald-500 h-full transition-all"
-              />
-            </div>
+            <svg
+              viewBox="0 0 100 7"
+              preserveAspectRatio="none"
+              className="w-full h-3 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden"
+              role="img"
+              aria-label={t("compInterest")}
+            >
+              {result.principalShareOfBalancePct > 0 && (
+                <rect
+                  x={0}
+                  y={0}
+                  width={result.principalShareOfBalancePct}
+                  height={7}
+                  className="fill-blue-600 dark:fill-blue-400"
+                />
+              )}
+              {result.contributionsShareOfBalancePct > 0 && (
+                <rect
+                  x={result.principalShareOfBalancePct}
+                  y={0}
+                  width={result.contributionsShareOfBalancePct}
+                  height={7}
+                  className="fill-indigo-500 dark:fill-indigo-400"
+                />
+              )}
+              {result.interestShareOfBalancePct > 0 && (
+                <rect
+                  x={result.principalShareOfBalancePct + result.contributionsShareOfBalancePct}
+                  y={0}
+                  width={result.interestShareOfBalancePct}
+                  height={7}
+                  className="fill-emerald-500 dark:fill-emerald-400"
+                />
+              )}
+            </svg>
           </div>
 
           {/* Tabs */}
@@ -790,12 +811,12 @@ export function InterestCalculatorView({ calcDef, locale }: InterestCalculatorVi
                   >
                     <defs>
                       <linearGradient id="intNetGrad" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%" stopColor="#10b981" stopOpacity="0.36" />
-                        <stop offset="100%" stopColor="#10b981" stopOpacity="0.06" />
+                        <stop offset="0%" stopColor="currentColor" className="text-emerald-500 dark:text-emerald-400" stopOpacity="0.36" />
+                        <stop offset="100%" stopColor="currentColor" className="text-emerald-500 dark:text-emerald-400" stopOpacity="0.06" />
                       </linearGradient>
                       <linearGradient id="intDepGrad" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%" stopColor="#3b82f6" stopOpacity="0.30" />
-                        <stop offset="100%" stopColor="#3b82f6" stopOpacity="0.08" />
+                        <stop offset="0%" stopColor="currentColor" className="text-blue-500 dark:text-blue-400" stopOpacity="0.30" />
+                        <stop offset="100%" stopColor="currentColor" className="text-blue-500 dark:text-blue-400" stopOpacity="0.08" />
                       </linearGradient>
                     </defs>
 
@@ -824,10 +845,37 @@ export function InterestCalculatorView({ calcDef, locale }: InterestCalculatorVi
 
                     <path d={svgChart.netArea} fill="url(#intNetGrad)" />
                     <path d={svgChart.depArea} fill="url(#intDepGrad)" />
-                    <path d={svgChart.netLine} fill="none" stroke="#10b981" strokeWidth="2.5" strokeLinecap="round" />
-                    <path d={svgChart.depLine} fill="none" stroke="#3b82f6" strokeWidth="2" />
-                    <path d={svgChart.simpleLine} fill="none" stroke="#f59e0b" strokeWidth="2" strokeDasharray="5 4" />
-                    <path d={svgChart.realLine} fill="none" stroke="#8b5cf6" strokeWidth="1.8" strokeDasharray="3 3" />
+                    <path
+                      d={svgChart.netLine}
+                      fill="none"
+                      stroke="currentColor"
+                      className="text-emerald-500 dark:text-emerald-400"
+                      strokeWidth="2.5"
+                      strokeLinecap="round"
+                    />
+                    <path
+                      d={svgChart.depLine}
+                      fill="none"
+                      stroke="currentColor"
+                      className="text-blue-500 dark:text-blue-400"
+                      strokeWidth="2"
+                    />
+                    <path
+                      d={svgChart.simpleLine}
+                      fill="none"
+                      stroke="currentColor"
+                      className="text-amber-500 dark:text-amber-400"
+                      strokeWidth="2"
+                      strokeDasharray="5 4"
+                    />
+                    <path
+                      d={svgChart.realLine}
+                      fill="none"
+                      stroke="currentColor"
+                      className="text-violet-500 dark:text-violet-400"
+                      strokeWidth="1.8"
+                      strokeDasharray="3 3"
+                    />
 
                     {svgChart.xTicks.map((tick, idx) => (
                       <text

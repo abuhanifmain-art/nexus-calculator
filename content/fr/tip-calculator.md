@@ -1,63 +1,91 @@
 ---
-title: "Calculateur de Pourboire"
+slug: tip-calculator
+title: "Calculateur de Pourboire (2026) : Hors Taxes, Partage & Arrondi Exact"
 metaTitle: "Calculateur de Pourboire 2026 — Taxes & Partage"
-description: "Calculez le pourboire hors taxes ou TTC, partagez l'addition à parts égales ou par consommation individuelle, avec arrondi exact."
 metaDescription: "Calculez un pourboire 2026 avant ou après taxes (10%, 15%, 18%, 20%), partagez l'addition par convive selon sa commande et copiez le récapitulatif."
-metaKeywords: "calculateur de pourboire 2026, partager addition restaurant, pourboire hors taxes, partage équitable addition"
+category: "Financial"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Le pourboire doit-il être calculé avant ou après taxes au Québec et au Canada ?"
-    answer: "Le pourboire doit toujours être calculé sur le sous-total avant les taxes de vente (TPS et TVQ au Québec, TVH en Ontario). Au Québec, la loi impose désormais aux terminaux de paiement de calculer les suggestions de pourcentage exclusivement sur le montant hors taxes."
-  - question: "Comment partager une addition équitablement si chacun a commandé différemment ?"
-    answer: "Activez l'onglet Partage par Convive, saisissez le montant individuel de chaque invité ainsi que les entrées ou bouteilles partagées. Le calculateur répartit taxes, remises et pourboire au prorata et équilibre les centimes au centime exact."
-  - question: "Que signifie la mention « Service compris 15 % » sur une addition en France ?"
-    answer: "En France, Belgique et Suisse, les prix affichés incluent légalement la TVA et la rémunération du personnel de salle. Le pourboire (souvent 5 % à 10 % ou un arrondi à l'euro supérieur) est une gratification entièrement facultative."
-  - question: "Dois-je calculer le pourboire avant ou après un coupon de réduction ?"
-    answer: "Selon les usages en restauration, le pourboire porte sur la valeur initiale hors taxes avant remise, car le travail en salle reste identique, tandis que les taxes s'appliquent sur le net après réduction. Notre outil vous laisse choisir entre les deux options."
-  - question: "Comment éviter de payer un double pourboire en cas de frais de service inclus ?"
-    answer: "Au Royaume-Uni (12,5 % service charge) ou aux États-Unis (18 % auto-gratuity dès 6 personnes), un pourboire est parfois déjà inclus sur la note. Saisissez-le dans Paramètres Avancés : une alerte automatique vous prévient immédiatement."
-  - question: "Comment fonctionne l'arrondi intelligent du total ou par personne ?"
-    answer: "Lorsque vous arrondissez le total général ou la part par personne, l'outil ajuste uniquement le pourboire et affiche le taux effectif réel tout en garantissant que la somme des lignes égale exactement le montant final."
-  - question: "Comment calculer 15 % ou 20 % de pourboire de tête en deux secondes ?"
-    answer: "Décalez la virgule d'un rang vers la gauche pour obtenir 10 % (10 % de 64 € = 6,40 €). Ajoutez la moitié pour 15 % (9,60 €) ou doublez pour 20 % (12,80 €). Au Québec, additionner les lignes TPS + TVQ (14,975 %) donne presque exactement 15 %."
-  - question: "Puis-je copier le récapitulatif du partage pour WhatsApp, SMS ou Paylib ?"
-    answer: "Oui. Cliquez sur « Copier le Résumé du Partage » pour générer un message clair indiquant le sous-total, les taxes, le pourboire, le total et la part due par chaque ami."
+  - question: "Faut-il calculer le pourboire avant taxes (HT) ou après taxes (TTC) ?"
+    answer: "L'usage — et la loi au Québec — impose de calculer le pourboire sur le sous-total hors taxes (avant TPS/TVQ ou taxe de vente). Sur un repas américain de 120,00 USD avec 8,875 % de taxe (10,65 USD), 20 % avant taxes donnent 24,00 USD (total 154,65 USD), contre 26,13 USD après taxes (+2,13 USD payés en trop)."
+  - question: "Comment partager équitablement une addition quand les commandes sont inégales ?"
+    answer: "Additionnez les plats propres à chaque convive et sa part égale des entrées partagées, puis répartissez taxes et pourboire au prorata exact. Sur 112,00 USD (Alex 42, Sam 28, Jordan 18 + 24 partagés) avec 8,5 % de taxe et 20 % de pourboire (143,92 USD total), Alex doit 64,25 USD, Sam 46,26 USD et Jordan 33,41 USD au centime près."
+  - question: "Comment calculer un pourboire lorsqu'un bon de réduction s'applique ?"
+    answer: "L'étiquette calcule la taxe sur le sous-total remisé, mais maintient le pourboire sur le montant initial avant remise afin de rémunérer le service complet. Sur 200,00 USD avec 20,00 USD de réduction, la taxe porte sur 180,00 USD tandis que 15 % de pourboire restent calculés sur 200,00 USD (30,00 USD)."
+  - question: "Quand l'alerte de double pourboire (frais de service inclus) se déclenche-t-elle ?"
+    answer: "De nombreux restaurants facturent automatiquement 18 %–20 % pour les groupes (ou 12,5 % au Royaume-Uni) tout en proposant encore un pourboire sur le terminal. L'outil déclenche une alerte dès que des frais de service >= 10 % se cumulent avec un pourboire >= 10 %."
+  - question: "Comment extraire la TVA sur une addition européenne TTC avant de calculer le pourboire ?"
+    answer: "Sur une note TTC de 100,00 EUR incluant 19 % de TVA, le montant hors taxes vaut 100 / 1,19 = 84,03 EUR (TVA 15,97 EUR). Un pourboire de 10 % HT ressort à 8,40 EUR, porté proprement à 9,00 EUR (10,71 % effectif) lorsqu'on arrondit l'addition à 109,00 EUR."
+  - question: "Comment l'arrondi fonctionne-t-il sans casser la somme du ticket ?"
+    answer: "L'arrondi ajuste exclusivement la ligne pourboire de l'écart exact afin que Sous-total net + Taxes + Service + Pourboire reste toujours strictement égal au Total général."
+  - question: "Quels sont les usages de pourboire en France, au Québec, aux États-Unis et en Europe en 2026 ?"
+    answer: "Au Québec et aux États-Unis, 15 %–20 % avant taxes est la norme au restaurant. En France, le service compris (15 %) est inclus dans les prix affichés et 5 %–10 % récompensent un excellent accueil ; en Allemagne et en Espagne, on laisse 5 %–10 % ou l'arrondi ; au Japon, le pourboire ne se pratique pas."
+  - question: "Comment la méthode des plus forts restes évite-t-elle les écarts de centimes ?"
+    answer: "Lors d'un partage proportionnel, les fractions de centimes sont réattribuées aux convives présentant le plus grand reste décimal, assurant une somme rigoureusement égale au total final."
 ---
 
-## Calcul Rapide du Pourboire (10 %, 15 %, 18 % et 20 %)
+Les terminaux de paiement modernes gonflent fréquemment la note en proposant des pourboires de 20 % à 30 % calculés **sur le montant TTC**, ou en oubliant de signaler des **frais de service déjà inclus**. Que vous partagiez un repas au Québec (où la loi impose le calcul hors taxes), aux États-Unis ou en Europe, disposer d'un partage rigoureux au centime près évite les mauvaises surprises.
 
-Pour estimer un pourboire de tête instantanément, décalez la virgule d'un rang vers la gauche pour obtenir **10 %** (`50,00 € → 5,00 €`), ajoutez la moitié pour **15 %** (`7,50 €`) ou doublez pour **20 %** (`10,00 €`).
+Notre **Calculateur de Pourboire 2026** combine partage égal et **partage détaillé par convive** (avec plats partagés), calcul avant ou après taxes, **extraction automatique de la TVA incluse**, gestion des bons de réduction, **détecteur de double pourboire**, arrondi cohérent, 10 devises et texte prêt à copier pour WhatsApp ou Lydia/Interac.
 
-| Sous-Total HT | 10 % (Total) | 15 % (Total) | 18 % (Total) | 20 % (Total) |
-| :--- | :--- | :--- | :--- | :--- |
-| **40,00 €** | 4,00 € (44,00 €) | 6,00 € (46,00 €) | 7,20 € (47,20 €) | 8,00 € (48,00 €) |
-| **75,00 €** | 7,50 € (82,50 €) | 11,25 € (86,25 €) | 13,50 € (88,50 €) | 15,00 € (90,00 €) |
-| **100,00 €** | 10,00 € (110,00 €) | 15,00 € (115,00 €) | 18,00 € (118,00 €) | 20,00 € (120,00 €) |
-| **160,00 €** | 16,00 € (176,00 €) | 24,00 € (184,00 €) | 28,80 € (188,80 €) | 32,00 € (192,00 €) |
+## Formule Strictement Additive de l'Addition
 
-## La Règle d'Or : Calculer le Pourboire sur le Montant Hors Taxes
+Chaque calcul respecte l'identité comptable exacte au centime :
 
-Lorsque les taxes de vente approchent `15 %` (comme au Québec avec `5 %` TPS + `9,975 %` TVQ = `14,975 %`), appliquer un pourboire de `18 %` sur le montant TTC revient en réalité à laisser **`20,7 %`** sur le repas. Notre moteur isole toujours le sous-total hors taxes (`S_HT`) avant de calculer le pourboire et la part individuelle :
+$$T_{\text{total}} = B_{\text{net}} + \text{Tax} + S_{\text{charge}} + \left(B_{\text{tip}} \times \frac{p}{100}\right)$$
 
-$$\text{Addition Totale} = (S_{\text{HT}} - R) \cdot (1 + t) + S_{\text{HT}} \cdot p + C_{\text{Service}} \qquad \Longrightarrow \qquad \text{Part} = \frac{\text{Addition Totale}}{N}$$
+Ici `B_net` représente le sous-total net après remise, `Tax` les taxes ou la TVA extraite, `S_charge` d'éventuels frais de service automatiques, `B_tip` la base de pourboire choisie (hors taxes par défaut) et `p` le taux appliqué. Vérifiez séparément taxes, TVA et remises avec notre [Calculatrice Taxe de Vente](/fr/calculatrices/calculatrice-taxe-de-vente), le [Calculateur TVA](/fr/calculatrices/calculateur-tva), le [Calculateur Pourcentage Réduction](/fr/calculatrices/calculateur-pourcentage-reduction) et la [Calculatrice de Pourcentage](/fr/calculatrices/calculatrice-de-pourcentage).
 
-## Exemples Vérifiés : Souper à Montréal (TPS + TVQ) & Brasserie à Paris
+## Repères Vérifiés de Pourboire et Partage 2026
 
-- **Montréal (4 convives, `160,00 CA$` HT, `14,975 %` taxes, `15 %` avant taxes) :** Les taxes s'élèvent à `23,96 CA$` (TTC `183,96 CA$`). Un pourboire de `15 %` avant taxes vaut exactement **`24,00 CA$`** (contre `27,59 CA$` après taxes, soit `3,59 CA$` payés en trop sur l'impôt). Total = **`207,96 CA$`**, soit **`51,99 CA$` par personne**.
-- **Brasserie en France (3 collègues, `112,50 €` TTC service compris) :** En arrondissant le total à **`120,00 €`**, le pourboire volontaire s'élève à **`7,50 €`** (`6,67 %`) et chacun règle exactement **`40,00 €`**.
+Le tableau ci-dessous regroupe cinq calculs exacts produits par notre moteur :
 
-## Guide International des Usages du Pourboire
+| Scénario d'Addition 2026 | Sous-Total Net | Taxes / Service | Pourboire (% Eff.) | Total Général | Partage par Convive |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Dîner US (120 USD, 8,875 %, 20 % HT)** | 120,00 USD | 10,65 / 0,00 USD | 24,00 USD (20,0 %) | 154,65 USD | 4 pers. × **38,66 USD** (6,00 pourb.) |
+| **Dîner US (120 USD, 20 % TTC TPE)** | 120,00 USD | 10,65 / 0,00 USD | 26,13 USD (20,0 %) | 156,78 USD | 4 pers. × **39,20 USD** (+2,13 en trop) |
+| **Europe TTC (100 EUR, TVA 19 %, 10 % Arr.)** | 84,03 EUR | 15,97 / 0,00 EUR | 9,00 EUR (10,71 %) | 109,00 EUR | 2 pers. × **54,50 EUR** (+0,60 arr.) |
+| **Alerte Double Pourboire (200 USD, -20, 18 %+15 %)** | 180,00 USD | 18,00 / 32,40 USD | 30,00 USD (15,0 %) | 260,40 USD | 5 pers. × **52,08 USD** (Alerte ON) |
+| **Détaillé 3 Convives + 24 USD Partagés (20 %)** | 112,00 USD | 9,52 / 0,00 USD | 22,40 USD (20,0 %) | 143,92 USD | Alex **64,25** / Sam **46,26** / Jordan **33,41** |
 
-| Pays / Zone | Régime du Service | Restaurant Assis | Conseil Pratique |
-| :--- | :--- | :---: | :--- |
-| **France, Belgique, Suisse** | Service compris (`15 %` TTC) | `5 % – 10 %` (facultatif) | Arrondir ou laisser quelques euros pour un excellent service. |
-| **Canada (Québec, Ontario)** | Non compris | `15 % – 20 %` | Toujours calculer **avant** TPS/TVQ ou TVH. |
-| **États-Unis** | Non compris | `18 % – 22 %` | Vérifier l'*Auto-Gratuity* (`18 %`) dès 6 convives. |
-| **Royaume-Uni** | Variable | `10 % – 12,5 %` | Ne pas doubler si *Service Charge 12,5 %* figure sur l'addition. |
-| **Espagne / Allemagne** | Inclus dans le salaire | `5 % – 10 %` | En Allemagne, annoncer directement le montant arrondi au serveur. |
-| **Japon / Australie** | Service intégré | `0 %` | Pas de pourboire au Japon ; purement optionnel en Australie. |
+En mode détaillé (Alex 42 USD, Sam 28 USD, Jordan 18 USD + 24 USD d'entrées partagées à 8 USD chacun, taxe 8,5 %, pourboire 20 % HT), chaque convive règle sa quote-part exacte : Alex (44,6 %) **64,25 USD**, Sam (32,1 %) **46,26 USD** et Jordan (23,2 %) **33,41 USD**, soit **143,92 USD** tout rond.
 
-## Calculatrices Taxes, Remises, Devises et Budget Associées
+## Voyages, Budget Sorties et Revenus de la Restauration
 
-- **Taxes, Remises & Pourcentages :** [Taxe de Vente](/fr/calculatrices/calculatrice-taxe-de-vente), [Calculateur de TVA](/fr/calculatrices/calculateur-tva), [Pourcentage de Réduction](/fr/calculatrices/calculateur-pourcentage-reduction), [Calculatrice de Pourcentage](/fr/calculatrices/calculatrice-de-pourcentage), [Augmentation en Pourcentage](/fr/calculatrices/calculatrice-d-augmentation-en-pourcentage), [Diminution en Pourcentage](/fr/calculatrices/calculatrice-de-diminution-en-pourcentage) et [Convertisseur de Devises](/fr/calculatrices/convertisseur-de-devises).
-- **Salaires, Revenus & Impôts :** [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire), [Taux Horaire en Annuel](/fr/calculatrices/calculatrice-de-salaire-horaire-en-annuel), [Salaire Bi-Hebdomadaire](/fr/calculatrices/calculatrice-de-salaire-bihebdomadaire), [Salaire Brut en Net](/fr/calculatrices/calculateur-salaire-brut-net), [Heures Supplémentaires](/fr/calculatrices/calculateur-heures-supplementaires), [Commission](/fr/calculatrices/calculateur-de-commission), [Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu) et [Calculatrice de Marge](/fr/calculatrices/calculatrice-de-marge).
-- **Budget, Cartes & Épargne :** [Calculateur Budget](/fr/calculatrices/calculateur-budget), [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne), [Épargne Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement), [Remboursement Cartes de Crédit](/fr/calculatrices/remboursement-cartes-de-credit), [Paiement Minimum Carte](/fr/calculatrices/calculatrice-de-paiement-minimum-carte-de-credit), [Inflation](/fr/calculatrices/calculatrice-inflation) et [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret).
+En voyage à l'étranger, contrôlez les taux de change via le [Convertisseur de Devises](/fr/calculatrices/convertisseur-de-devises) et maîtrisez votre poste sorties grâce au [Calculateur de Budget](/fr/calculatrices/calculateur-budget), à la [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne), à la [Calculatrice de Compte d'Épargne à Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement), à la [Calculatrice de Paiement Minimum Carte de Crédit](/fr/calculatrices/calculatrice-de-paiement-minimum-carte-de-credit), au [Calculateur de Remboursement de Dette](/fr/calculatrices/calculateur-remboursement-dette) et à la [Calculatrice Inflation](/fr/calculatrices/calculatrice-inflation).
+
+Les professionnels de la restauration peuvent convertir leurs pourboires en revenu annuel et salaire net sur la [Calculatrice de Salaire](/fr/calculatrices/calculatrice-de-salaire), la [Calculatrice de Salaire Horaire en Annuel](/fr/calculatrices/calculatrice-de-salaire-horaire-en-annuel), la [Calculatrice de Salaire Annuel en Horaire](/fr/calculatrices/calculatrice-de-salaire-annuel-en-horaire), la [Calculatrice de Salaire Bihebdomadaire](/fr/calculatrices/calculatrice-de-salaire-bihebdomadaire), le [Calculateur Salaire Brut/Net](/fr/calculatrices/calculateur-salaire-brut-net), le [Calculateur Heures Supplémentaires](/fr/calculatrices/calculateur-heures-supplementaires), le [Calculateur de Commission](/fr/calculatrices/calculateur-de-commission) et la [Calculatrice Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu). Les restaurateurs complètent leurs analyses tarifaires avec la [Calculatrice de Marge](/fr/calculatrices/calculatrice-de-marge), le [Calculateur d'Intérêt Simple](/fr/calculatrices/calculateur-d-interet-simple) et la [Calculatrice Financière](/fr/calculatrices/calculatrice-financiere).
+
+## Foire Aux Questions
+
+### Faut-il calculer le pourboire avant taxes (HT) ou après taxes (TTC) ?
+
+L'usage — et la loi au Québec — impose de calculer le pourboire sur le sous-total hors taxes (avant TPS/TVQ ou taxe de vente). Sur un repas américain de 120,00 USD avec 8,875 % de taxe (10,65 USD), 20 % avant taxes donnent 24,00 USD (total 154,65 USD), contre 26,13 USD après taxes (+2,13 USD payés en trop).
+
+### Comment partager équitablement une addition quand les commandes sont inégales ?
+
+Additionnez les plats propres à chaque convive et sa part égale des entrées partagées, puis répartissez taxes et pourboire au prorata exact. Sur 112,00 USD (Alex 42, Sam 28, Jordan 18 + 24 partagés) avec 8,5 % de taxe et 20 % de pourboire (143,92 USD total), Alex doit 64,25 USD, Sam 46,26 USD et Jordan 33,41 USD au centime près.
+
+### Comment calculer un pourboire lorsqu'un bon de réduction s'applique ?
+
+L'étiquette calcule la taxe sur le sous-total remisé, mais maintient le pourboire sur le montant initial avant remise afin de rémunérer le service complet. Sur 200,00 USD avec 20,00 USD de réduction, la taxe porte sur 180,00 USD tandis que 15 % de pourboire restent calculés sur 200,00 USD (30,00 USD).
+
+### Quand l'alerte de double pourboire (frais de service inclus) se déclenche-t-elle ?
+
+De nombreux restaurants facturent automatiquement 18 %–20 % pour les groupes (ou 12,5 % au Royaume-Uni) tout en proposant encore un pourboire sur le terminal. L'outil déclenche une alerte dès que des frais de service >= 10 % se cumulent avec un pourboire >= 10 %.
+
+### Comment extraire la TVA sur une addition européenne TTC avant de calculer le pourboire ?
+
+Sur une note TTC de 100,00 EUR incluant 19 % de TVA, le montant hors taxes vaut 100 / 1,19 = 84,03 EUR (TVA 15,97 EUR). Un pourboire de 10 % HT ressort à 8,40 EUR, porté proprement à 9,00 EUR (10,71 % effectif) lorsqu'on arrondit l'addition à 109,00 EUR.
+
+### Comment l'arrondi fonctionne-t-il sans casser la somme du ticket ?
+
+L'arrondi ajuste exclusivement la ligne pourboire de l'écart exact afin que Sous-total net + Taxes + Service + Pourboire reste toujours strictement égal au Total général.
+
+### Quels sont les usages de pourboire en France, au Québec, aux États-Unis et en Europe en 2026 ?
+
+Au Québec et aux États-Unis, 15 %–20 % avant taxes est la norme au restaurant. En France, le service compris (15 %) est inclus dans les prix affichés et 5 %–10 % récompensent un excellent accueil ; en Allemagne et en Espagne, on laisse 5 %–10 % ou l'arrondi ; au Japon, le pourboire ne se pratique pas.
+
+### Comment la méthode des plus forts restes évite-t-elle les écarts de centimes ?
+
+Lors d'un partage proportionnel, les fractions de centimes sont réattribuées aux convives présentant le plus grand reste décimal, assurant une somme rigoureusement égale au total final.

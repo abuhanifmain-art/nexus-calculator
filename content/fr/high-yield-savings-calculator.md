@@ -1,84 +1,91 @@
 ---
-title: "Calculatrice de Compte d'Épargne à Haut Rendement"
+slug: high-yield-savings-calculator
+title: "Calculatrice Compte Épargne Haut Rendement (2026) : APY, PFU & Livret A"
 metaTitle: "Calculatrice Compte Épargne Haut Rendement (2026)"
-description: "Simulez les intérêts composés nets après PFU (30 %) ou exonérés (Livret A / LDDS), évaluez les taux boostés temporaires, l'inflation et la garantie FGDR."
 metaDescription: "Simulez votre compte d'épargne haut rendement 2026 : taux effectif vs nominal, fiscalité PFU 30 % vs Livret A, taux boosté, inflation et export CSV."
-metaKeywords: "calculatrice compte épargne haut rendement, simulation livret bancaire boosté 2026, calcul intérêts livret A LEP PFU, règle des quinzaines, épargne de précaution"
+category: "Financial"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Comment fonctionne la règle des quinzaines sur les livrets d'épargne en France ?"
-    answer: "En France, les livrets réglementés (Livret A, LDDS, LEP) et la majorité des livrets bancaires calculent les intérêts par quinzaine, le 1er et le 16 de chaque mois (24 quinzaines par an). Un versement effectué entre le 1er et le 15 ne porte intérêt qu'à compter du 16 ; un retrait réalisé le 28 annule les intérêts de toute la seconde quinzaine depuis le 16."
-  - question: "Comment comparer un livret bancaire fiscalisé avec le Livret A ?"
-    answer: "Les intérêts du Livret A, du LDDS et du LEP sont 100 % exonérés d'impôt et de prélèvements sociaux. À l'inverse, un livret bancaire non réglementé ou compte espèces rémunéré subit le Prélèvement Forfaitaire Unique (PFU / Flat Tax) de 30 % (12,8 % d'IR + 17,2 % de prélèvements sociaux). Il faut multiplier le taux brut par 0,70 : un livret à 3,60 % brut ne rapporte que 2,52 % net."
-  - question: "Un livret à taux boosté de 5 % pendant 3 mois bat-il un compte fixe à 3,60 % ?"
-    answer: "Rarement au-delà de quelques mois. Sur 25 000 € plus 300 €/mois pendant 24 mois avec PFU 30 %, un super-livret offrant 5,00 % brut pendant 3 mois puis 2,00 % brut pendant 21 mois ne génère que 943,57 € d'intérêts nets (capitalisation mensuelle), contre 1 467,49 € nets pour un compte fixe à 3,60 % brut — soit 523,92 € de manque à gagner."
-  - question: "Quelle différence entre taux nominal brut (APR) et taux effectif annuel (APY) ?"
-    answer: "Le taux nominal brut est le taux affiché avant prise en compte de la fréquence de versement des intérêts. Lorsque les intérêts sont versés chaque mois et capitalisés, le taux effectif annuel (APY) est légèrement supérieur : 3,60 % nominal mensuel correspond à 3,66 % effectif annuel brut (et 2,549 % effectif annuel net après PFU 30 %)."
-  - question: "Quelle est la spécificité de la prime de fidélité sur les comptes d'épargne en Belgique ?"
-    answer: "Les comptes d'épargne réglementés belges associent un taux de base (calculé au jour le jour et versé au 1er janvier) et une prime de fidélité, acquise uniquement sur les sommes restées déposées sans interruption pendant 12 mois consécutifs, puis versée le trimestre suivant."
-  - question: "Quel est le plafond de garantie des dépôts bancaires (FGDR, FDIC, esisuisse) ?"
-    answer: "En France et dans l'Union européenne, le FGDR protège les dépôts jusqu'à 100 000 € par déposant et par établissement bancaire (200 000 € pour un compte joint). Aux États-Unis, la FDIC couvre 250 000 USD par titulaire et banque, et esisuisse garantit 100 000 CHF en Suisse."
-  - question: "Pourquoi certains comptes espèces rémunérés calculent-ils les intérêts au jour le jour ?"
-    answer: "Les courtiers européens, néobanques et comptes d'épargne à intérêt élevé (CEIE) au Canada calculent les intérêts chaque jour (Act/365) avec versement mensuel. Cette méthode supprime toute perte de quinzaine lors des virements et accélère la capitalisation mensuelle."
-  - question: "Comment savoir si mon compte d'épargne bat réellement l'inflation ?"
-    answer: "Il faut comparer votre taux net après impôt à l'inflation via l'équation de Fisher : taux réel = ((1 + taux net) / (1 + inflation)) - 1. Avec 3,60 % brut (2,52 % net après PFU) et 2,00 % d'inflation, votre rendement réel n'est que de +0,51 %/an. Notre calculateur affiche en direct votre solde réel corrigé de l'inflation."
+  - question: "Combien rapporte un livret fiscalisé à 3,00 % après flat tax (PFU 30 %) sur 5 ans ?"
+    answer: "Avec 20 000 EUR initiaux et 250 EUR/mois sur 5 ans (35 000 EUR versés) à 3,00 % annuel, les intérêts bruts atteignent 4 330,72 EUR. Le PFU de 30 % prélève 1 278,52 EUR, laissant 2 983,21 EUR d'intérêts nets (solde 37 983,21 EUR, taux net 2,10 %) — soit +2 501,17 EUR de gain net face à un livret bancaire à 0,50 %."
+  - question: "Pourquoi un Livret A exonéré bat-il un livret bancaire boosté fiscalisé au PFU ?"
+    answer: "Un livret fiscalisé subit 30 % de PFU (12,8 % d'IR + 17,2 % de prélèvements sociaux), divisant le taux facial par 1,43 : il faut 4,29 % brut sur un super-livret pour égaler un Livret A à 3,00 % net d'impôt. Sur 35 000 EUR versés en 5 ans, l'exonération économise 1 278,52 EUR d'impôts."
+  - question: "Quelle différence entre taux effectif (APY) et taux nominal (APR) ?"
+    answer: "Le taux nominal (APR) ignore la capitalisation infra-annuelle, tandis que le taux effectif annuel (APY) intègre le réinvestissement quotidien ou mensuel des intérêts. Un 4,25 % APY capitalisé quotidiennement correspond à 4,1624 % APR, et un 3,00 % nominal mensuel donne 3,0416 % APY."
+  - question: "Comment les taux boostés temporaires et plafonds de dépôt réduisent-ils le rendement réel ?"
+    answer: "Les offres à 5,00 % pendant 6 mois qui retombent à 3,50 % avec un plafond de 30 000 USD (2,00 % au-delà) n'offrent qu'un APY lissé de 3,47 % sur 3 ans (45 533,14 USD nets), soit 37,16 USD de moins qu'un compte simple à 3,50 % sans plafond."
+  - question: "Un compte d'épargne haut rendement protège-t-il réellement contre l'inflation après impôt ?"
+    answer: "Très marginalement après fiscalité. En France à 3,00 % soumis au PFU (2,10 % net) face à 2,0 % d'inflation, le taux réel net n'est que de +0,10 % (+133,02 EUR de gain réel sur 5 ans). Aux États-Unis à 4,25 % APY (29 % d'impôts, 2,5 % d'inflation), le gain réel atteint +0,50 %."
+  - question: "Quel est l'écart entre un HYSA américain à 4,25 % et une banque classique à 0,39 % ?"
+    answer: "Pour 25 000 USD plus 500 USD/mois sur 5 ans (55 000 USD versés, 29 % d'impôts), le HYSA rapporte 6 309,84 USD nets (solde 61 309,84 USD) contre seulement 552,91 USD en banque traditionnelle — un avantage net de +5 756,94 USD."
+  - question: "Quels plafonds de garantie bancaire protègent mon épargne en Europe et aux États-Unis ?"
+    answer: "Le Fonds de Garantie des Dépôts (FGDR) européen couvre 100 000 EUR par déposant et par banque (200 000 EUR en compte joint), tandis que la FDIC américaine couvre 250 000 USD par déposant et par établissement (500 000 USD en compte joint)."
+  - question: "Combien de mois d'épargne de précaution conserver sur un livret liquide ?"
+    answer: "Les conseillers recommandent 3 à 6 mois de dépenses courantes (6 à 12 mois pour un indépendant). Avec 20 000 EUR au départ et 250 EUR/mois face à 4 000 EUR de charges mensuelles, votre matelas passe de 5,0 à 9,5 mois en 5 ans (seuil des 6 mois atteint au mois 14)."
 ---
 
-Construire et rémunérer efficacement son **épargne de précaution** — l'équivalent de 3 à 6 mois de dépenses courantes disponibles immédiatement sans risque de perte en capital — est la base de toute gestion patrimoniale rigoureuse. Entre les livrets réglementés exonérés, les **comptes d'épargne à haut rendement**, les « super-livrets » à taux boosté temporaire et les comptes espèces rémunérés au jour le jour, le taux facial brut ne suffit jamais : la fiscalité (PFU 30 %), la durée réelle du boost et l'inflation déterminent votre gain net véritable.
+Laisser son épargne de précaution dormir sur un compte courant ou un livret classique à 0,50 % fait perdre plusieurs milliers d'euros d'intérêts composés. Pour choisir entre un **super-livret à taux boosté**, un **Livret A exonéré**, un **HYSA nord-américain** ou un **Tagesgeld**, il faut mesurer avec précision l'effet de la **flat tax (PFU 30 %)**, de l'**inflation**, des **plafonds de rémunération** et des **seuils de garantie FGDR / FDIC**.
 
-Cette calculatrice 2026 convertit exactement **taux effectif (APY) et taux nominal (APR)**, compare la **Flat Tax de 30 %** face à une enveloppe exonérée (Livret A / LDDS / CELI), isole le coût d'un **taux boosté temporaire ou d'un plafond de rémunération**, vérifie la **garantie FGDR de 100 000 €** et exporte votre échéancier complet en CSV.
+Notre **Calculatrice Compte d'Épargne Haut Rendement (2026)** assure la conversion exacte **APY vs APR**, la capitalisation quotidienne à annuelle, les régimes fiscaux **PFU 30 %, Livret exonéré, US 1099-INT, DE Sparer-Pauschbetrag et ES IRPF 19 %**, les chutes de taux boosté, le suivi du matelas de précaution et l'export CSV complet.
 
-## Capitalisation, fiscalité nette (PFU 30 %) et équations clés
+## Formule de Conversion Taux Nominal (APR) vers Taux Effectif (APY)
 
-Deux paramètres techniques gouvernent votre rendement net effectif : le **mode de capitalisation** (mensuelle au jour le jour vs annuelle par quinzaines) et le **prélèvement fiscal** ($\tau = 30\text{ \%}$ de PFU en France hors livrets réglementés).
+Le taux effectif annuel **APY** reflète la capitalisation périodique (`m = 365` quotidien, `12` mensuel, `1` annuel) appliquée au taux nominal **APR** :
 
-```text
-Taux net annuel :      t_net = t_brut × (1 - τ)
-Taux effectif (APY) :  APY   = (1 + t_brut / m)^m - 1
-Valeur future (VF) :   VF    = C_0 × (1 + r_m)^n  +  V × [ ((1 + r_m)^n - 1) / r_m ]
-```
+$$\text{APY} = \left(1 + \frac{\text{APR}}{m}\right)^m - 1$$
 
-Pour comparer une capitalisation mensuelle, trimestrielle ou annuelle sur des horizons plus longs, complétez votre analyse avec notre [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes), notre [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne) et notre [Calculatrice de Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet).
+Ainsi, un 3,00 % nominal capitalisé mensuellement offre **3,0416 % APY**, et un 4,25 % APY quotidien américain découle d'un **4,1624 % APR**. Comparez d'autres supports d'épargne avec la [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne), le [Calculateur de Compte de Dépôt](/fr/calculatrices/calculateur-de-compte-de-depot), la [Calculatrice d'Intérêts](/fr/calculatrices/calculatrice-interets), la [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes) et le [Calculateur d'Intérêt Simple](/fr/calculatrices/calculateur-d-interet-simple).
 
-## Cas pratique vérifié : 25 000 € + 300 €/mois sur 24 mois (PFU 30 %)
+## Repères Vérifiés des Comptes d'Épargne Haut Rendement 2026
 
-Supposons que vos livrets défiscalisés (Livret A et LDDS) soient au plafond et que vous placiez **25 000 €** complétés par **300 €/mois** pendant **2 ans (`24` mois)**, soit **32 200,00 €** de versements cumulés, avec une inflation annuelle de **2,00 %**.
+Le tableau ci-dessous compile les résultats exacts de notre moteur sur cinq profils fiscaux et géographiques :
 
-### Scénario A : Compte rémunéré fixe à 3,60 % nominal brut (capitalisation et PFU mensuels)
+| Profil Épargne 2026 (5 Ans sauf mention) | Versements | APY Brut / Net | Intérêts Bruts / Impôt | Solde Net Final | Solde Réel (APY Réel) | Gain Net vs Banque Class. |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **FR Livret PFU 30 % (20k + 250/m, 3 %)** | 35 000 EUR | 3,00 % / 2,10 % | 4 330,72 / 1 278,52 EUR | 37 983,21 EUR | 34 402,56 EUR (+0,10 %) | **+2 501,17 EUR** vs 0,50 % |
+| **US HYSA 4,25 % (25k + 500/m, 29 %)** | 55 000 USD | 4,25 % / 3,02 % | 9 075,79 / 2 577,26 USD | 61 309,84 USD | 54 188,97 USD (+0,50 %) | **+5 756,94 USD** vs 0,39 % |
+| **US Promo 5 %->3,5 % Plafond 30k (3a)** | 43 000 USD | 3,47 % / 2,46 % | 3 588,01 / 1 034,66 USD | 45 533,14 USD | 42 282,05 USD (-0,04 %) | **+2 252,11 USD** (-37 vs fixe) |
+| **DE Tagesgeld 3 % + Abatt. (20k+300)** | 38 000 EUR | 3,04 % / 3,00 % | 4 626,35 / 68,23 EUR | 42 557,65 EUR | 38 545,78 EUR (+0,98 %) | **+3 976,62 EUR** vs 0,40 % |
+| **ES Cuenta IRPF 19 % (20k + 250/m)** | 35 000 EUR | 3,04 % / 2,46 % | 4 394,01 / 824,08 EUR | 38 513,19 EUR | 34 542,60 EUR (+0,26 %) | **+3 235,08 EUR** vs 0,25 % |
 
-1. **Taux mensuel net après PFU 30 % :** `r_m = (0,036 / 12) × 0,70 = 0,0021` (`0,21 %/mois`, soit `2,52 %` nominal net / an).
-2. **Capital net acquis par le dépôt initial de 25 000 € :** `25 000 × (1,0021)^24 = 26 290,90 €`.
-3. **Capital net acquis par les 24 versements de 300 € :** `300 × [((1,0021)^24 - 1) / 0,0021] = 7 376,59 €`.
-4. **Solde net final après 24 mois :** **`33 667,49 €`** — soit **`1 467,49 €` d'intérêts nets** (`2 096,41 €` d'intérêts bruts générés sur le solde fiscalisé moins **`628,92 €`** de PFU).
-5. **Pouvoir d'achat réel (inflation 2,00 %) :** **`32 360,14 €`** en euros d'aujourd'hui (le taux net surpasse légèrement l'inflation).
+En France, un livret fiscalisé à 3,00 % (20 000 EUR + 250 EUR/mois) verse en moyenne **49,72 EUR nets par mois** après 1 278,52 EUR de PFU — dépassant néanmoins de **+2 501,17 EUR nets** un compte bancaire à 0,50 %.
 
-### Scénario B : Super-livret boosté à 5,00 % brut pendant 3 mois, puis 2,00 % brut pendant 21 mois
+## Taux Boostés, Obligations et Allocation Patrimoniale
 
-1. **Taux effectif pondéré Année 1 :** seulement **`2,79 %` brut** (`2,75 %` nominal moyen sur 12 mois), puis **`2,00 %` brut** en Année 2.
-2. **Solde net final après 24 mois (PFU 30 %, capitalisation mensuelle) :** **`33 143,57 €`** — soit **`943,57 €` d'intérêts nets** (et `936,51 €` en capitalisation annuelle par quinzaines).
-3. **Verdict chiffré :** Le livret « boosté à 5 % » vous fait perdre **`523,92 €` nets** par rapport au compte stable à 3,60 % brut. Testez vos propres offres dans l'onglet **Taux Boosté & Comparatif**.
+Arbitrez vos excédents de liquidités entre livrets, obligations souveraines et comptes d'investissement grâce au [Calculateur d'Obligations](/fr/calculatrices/calculateur-d-obligations), à la [Calculatrice de Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet), au [Calculateur TAEG](/fr/calculatrices/calculateur-taeg) et à la [Calculatrice Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu).
 
-## Comparatif 2026 des supports d'épargne sans risque (France, Belgique, Canada)
+Une fois votre épargne de précaution calibrée dans le [Calculateur de Budget](/fr/calculatrices/calculateur-budget), mesurez l'impact de l'inflation et la performance long terme avec la [Calculatrice Inflation](/fr/calculatrices/calculatrice-inflation), la [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement), le [Calculateur de Valeur Future](/fr/calculatrices/calculateur-valeur-future), le [Calculateur de Valeur Actuelle](/fr/calculatrices/calculateur-valeur-actuelle), le [Calculateur Règle des 72](/fr/calculatrices/calculateur-regle-des-72), le [Calculateur de Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net), la [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite), la [Calculatrice FIRE Retraite Anticipée](/fr/calculatrices/calculatrice-fire-retraite-anticipee), la [Calculatrice Roth IRA](/fr/calculatrices/calculatrice-roth-ira), la [Calculatrice de Croissance 401(k)](/fr/calculatrices/calculatrice-de-croissance-401k), la [Calculatrice de Réinvestissement des Dividendes](/fr/calculatrices/calculatrice-de-reinvestissement-des-dividendes) et la [Calculatrice Financière](/fr/calculatrices/calculatrice-financiere).
 
-Comparez ces enveloppes avec notre [Calculateur de Compte à Terme / CD](/fr/calculatrices/calculateur-de-compte-de-depot) et notre [Calculateur d'Obligations](/fr/calculatrices/calculateur-d-obligations) :
+## Foire Aux Questions
 
-| Support d'Épargne | Plafond | Capitalisation | Fiscalité | Taux Net Eff. (pour 3 % brut) |
-| :--- | :--- | :--- | :--- | :--- |
-| **Livret A / LDDS (France)** | 22 950 € / 12 000 € | Quinzaine / Annuelle | 0 % (Exonéré) | **3,00 % net** |
-| **LEP (France)** | 10 000 € *(sous RFR)* | Quinzaine / Annuelle | 0 % (Exonéré) | **3,00 % net** |
-| **Super-Livret (France)** | 100 000 € à Illimité | Quinzaine / Annuelle | 30 % (PFU) | **2,10 % net** |
-| **Compte Espèces Rémunéré** | Variable | Jour le jour / Mensuelle | 30 % (PFU) | **2,12 % net** |
-| **Compte Réglementé (Belgique)** | Plafond fiscal | Jour + Fidélité 12 mois | 0 % sous plafond | **3,00 % net** |
-| **CEIE en CELI (Canada)** | Droits CELI | Jour le jour / Mensuelle | 0 % (CELI) | **3,04 % net** |
+### Combien rapporte un livret fiscalisé à 3,00 % après flat tax (PFU 30 %) sur 5 ans ?
 
-## Quatre réflexes pour optimiser votre trésorerie sans risque
+Avec 20 000 EUR initiaux et 250 EUR/mois sur 5 ans (35 000 EUR versés) à 3,00 % annuel, les intérêts bruts atteignent 4 330,72 EUR. Le PFU de 30 % prélève 1 278,52 EUR, laissant 2 983,21 EUR d'intérêts nets (solde 37 983,21 EUR, taux net 2,10 %) — soit +2 501,17 EUR de gain net face à un livret bancaire à 0,50 %.
 
-- **Saturez d'abord vos enveloppes défiscalisées (LEP, Livret A, LDDS ou CELI) :** Chaque point de rendement exonéré équivaut à `1,43 %` brut sur un livret soumis au PFU 30 %.
-- **Synchronisez vos virements avec les quinzaines :** Versements entre le **12 et le 14** ou entre le **27 et le 29** du mois ; retraits le **1er** ou le **16** pour ne perdre aucune quinzaine.
-- **Évitez l'excès de liquidités sur le long terme :** Une fois votre matelas de 3 à 6 mois et votre projet immobilier (voir [Calculateur d'Apport Initial](/fr/calculatrices/calculateur-apport-initial)) financés, orientez l'excédent vers des placements dynamiques via notre [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement) ou [Calculatrice de Réinvestissement des Dividendes](/fr/calculatrices/calculatrice-de-reinvestissement-des-dividendes).
-- **Respectez le plafond FGDR de 100 000 € :** Répartissez votre trésorerie entre plusieurs banques européennes ou utilisez un fonds monétaire indexé sur l'€STR au-delà du plafond.
+### Pourquoi un Livret A exonéré bat-il un livret bancaire boosté fiscalisé au PFU ?
 
-## Calculatrices financières complémentaires
+Un livret fiscalisé subit 30 % de PFU (12,8 % d'IR + 17,2 % de prélèvements sociaux), divisant le taux facial par 1,43 : il faut 4,29 % brut sur un super-livret pour égaler un Livret A à 3,00 % net d'impôt. Sur 35 000 EUR versés en 5 ans, l'exonération économise 1 278,52 EUR d'impôts.
 
-- **Épargne et Taux Fixe :** [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne) · [Calculateur de Compte à Terme (CD)](/fr/calculatrices/calculateur-de-compte-de-depot) · [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes) · [Calculatrice d'Intérêts](/fr/calculatrices/calculatrice-interets) · [Calculateur d'Intérêt Simple](/fr/calculatrices/calculateur-d-interet-simple) · [Calculatrice de Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet) · [Calculateur d'Obligations](/fr/calculatrices/calculateur-d-obligations)
-- **Fiscalité, Inflation et Budget :** [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation) · [Calculatrice d'Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu) · [Calculateur de Budget](/fr/calculatrices/calculateur-budget) · [Convertisseur de Devises](/fr/calculatrices/convertisseur-de-devises)
-- **Projets et Patrimoine Long Terme :** [Calculateur d'Apport Initial](/fr/calculatrices/calculateur-apport-initial) · [Calculateur de Coût des Études](/fr/calculatrices/calculateur-cout-etudes) · [Calculateur de Valeur Future](/fr/calculatrices/calculateur-valeur-future) · [Calculateur de Valeur Actuelle](/fr/calculatrices/calculateur-valeur-actuelle) · [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement) · [Calculatrice de Réinvestissement des Dividendes](/fr/calculatrices/calculatrice-de-reinvestissement-des-dividendes) · [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite) · [Calculateur 401(k)](/fr/calculatrices/calculateur-401k) · [Calculatrice Roth IRA](/fr/calculatrices/calculatrice-roth-ira)
+### Quelle différence entre taux effectif (APY) et taux nominal (APR) ?
+
+Le taux nominal (APR) ignore la capitalisation infra-annuelle, tandis que le taux effectif annuel (APY) intègre le réinvestissement quotidien ou mensuel des intérêts. Un 4,25 % APY capitalisé quotidiennement correspond à 4,1624 % APR, et un 3,00 % nominal mensuel donne 3,0416 % APY.
+
+### Comment les taux boostés temporaires et plafonds de dépôt réduisent-ils le rendement réel ?
+
+Les offres à 5,00 % pendant 6 mois qui retombent à 3,50 % avec un plafond de 30 000 USD (2,00 % au-delà) n'offrent qu'un APY lissé de 3,47 % sur 3 ans (45 533,14 USD nets), soit 37,16 USD de moins qu'un compte simple à 3,50 % sans plafond.
+
+### Un compte d'épargne haut rendement protège-t-il réellement contre l'inflation après impôt ?
+
+Très marginalement après fiscalité. En France à 3,00 % soumis au PFU (2,10 % net) face à 2,0 % d'inflation, le taux réel net n'est que de +0,10 % (+133,02 EUR de gain réel sur 5 ans). Aux États-Unis à 4,25 % APY (29 % d'impôts, 2,5 % d'inflation), le gain réel atteint +0,50 %.
+
+### Quel est l'écart entre un HYSA américain à 4,25 % et une banque classique à 0,39 % ?
+
+Pour 25 000 USD plus 500 USD/mois sur 5 ans (55 000 USD versés, 29 % d'impôts), le HYSA rapporte 6 309,84 USD nets (solde 61 309,84 USD) contre seulement 552,91 USD en banque traditionnelle — un avantage net de +5 756,94 USD.
+
+### Quels plafonds de garantie bancaire protègent mon épargne en Europe et aux États-Unis ?
+
+Le Fonds de Garantie des Dépôts (FGDR) européen couvre 100 000 EUR par déposant et par banque (200 000 EUR en compte joint), tandis que la FDIC américaine couvre 250 000 USD par déposant et par établissement (500 000 USD en compte joint).
+
+### Combien de mois d'épargne de précaution conserver sur un livret liquide ?
+
+Les conseillers recommandent 3 à 6 mois de dépenses courantes (6 à 12 mois pour un indépendant). Avec 20 000 EUR au départ et 250 EUR/mois face à 4 000 EUR de charges mensuelles, votre matelas passe de 5,0 à 9,5 mois en 5 ans (seuil des 6 mois atteint au mois 14).

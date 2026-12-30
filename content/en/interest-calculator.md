@@ -1,87 +1,99 @@
 ---
-title: "Interest Calculator"
+slug: interest-calculator
+title: "Interest Calculator (2026): Simple, Compound, Continuous, Tax & Inflation"
 metaTitle: "Interest Calculator 2026 — Compound & Simple Growth"
-description: "Calculate simple, compound, and continuous interest with recurring deposits, Act/365 or 30/360 days, EAR/APY conversion, tax drag, inflation, and CSV schedules."
 metaDescription: "2026 Interest Calculator: compute simple, compound (daily/monthly/annual), and continuous interest with recurring deposits, tax, inflation, 7-mode matrix & CSV."
-metaKeywords: "interest calculator, compound interest calculator, simple interest calculator, continuous compounding, effective annual rate apy, rule of 72, 2026 interest schedule"
+category: "Financial"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "What is the exact difference between simple interest and compound interest?"
-    answer: "Simple interest accrues strictly on your deposited principal (I = P × r × t), producing linear growth. Compound interest adds earned interest back into your balance on each compounding date so future periods earn interest on prior interest. On $50,000 at 7% over 20 years, simple interest ends at $120,000.00 whereas monthly compounding reaches $201,936.94—an $81,936.94 compounding bonus."
-  - question: "What is the difference between APR (nominal rate) and APY / EAR (effective annual rate)?"
-    answer: "APR is the stated nominal annual rate before intra-year compounding. APY (or EAR) measures the true annualized return after compounding frequency is applied: EAR = (1 + r / n)^n - 1. A 5.00% nominal APR compounded monthly produces a 5.1162% APY, and compounded daily produces a 5.1267% APY."
-  - question: "How much does compounding frequency actually matter between annual, monthly, daily, and continuous?"
-    answer: "The biggest jump happens moving from simple to annual, and from annual to monthly. On $50,000 at 7% over 20 years, annual compounding reaches $193,484.22 and monthly reaches $201,936.94 (+$8,452.72). Moving further from daily ($202,732.78) to mathematical continuous compounding ($202,760.00) adds only $27.22 over two full decades."
-  - question: "Why do credit cards compound interest daily while many savings accounts credit monthly?"
-    answer: "Lenders use daily compounding on revolving debt to maximize effective yield: a 24% APR credit card applies a 0.0658% daily periodic rate (24% / 365), generating a 27.11% effective annual cost when a balance revolves. Conversely, savings banks typically accrue daily and post credits monthly, quoting the higher APY headline."
-  - question: "How do recurring monthly or annual contributions change interest calculations?"
-    answer: "Each deposit begins earning interest from the period it enters the account. Starting with $10,000 and adding $100 per month at 5% compounded monthly over 10 years ($22,000 total deposited) grows to $31,998.32 ($9,998.32 earned interest), beating simple interest ($29,975.00) by $2,023.32. Depositing at the beginning of each period adds one extra compounding cycle to every contribution."
-  - question: "What is the difference between Act/365 and 30/360 day-count conventions?"
-    answer: "Act/365 divides exact calendar days by 365 (standard for U.S. consumer savings and Treasury bills), while 30/360 treats every month as 30 days and the year as 360 days (common in commercial banking, corporate bonds, and European money markets). On $20,000 at 4.5% for 90 days, 30/360 produces $225.00 vs. $221.92 under Act/365."
-  - question: "How do taxes and inflation affect my real rate of return?"
-    answer: "Annual interest taxes reduce the balance that compounds each year, while inflation shrinks future purchasing power. Using the Fisher equation — Real Rate = ((1 + After-Tax EAR) / (1 + Inflation)) - 1 — a 5.1162% EAR with 0% tax and 2.5% inflation delivers a +2.55% real annual return, turning a $31,998.32 nominal balance into $24,997.04 in today's purchasing power."
-  - question: "How accurate is the Rule of 72 compared with exact doubling time?"
-    answer: "Dividing 72 by the annual percentage rate gives a fast mental estimate for compound doubling time (at 5%, 72 / 5 = 14.40 years). Exact logarithmic doubling time under monthly compounding is ln(2) / ln(1.051162) = 13.89 years, and under continuous compounding follows the Rule of 69.3 (69.31 / 5 = 13.86 years)."
+  - question: "What is the difference between simple interest, compound interest, and continuous compounding?"
+    answer: "Simple interest accrues strictly on your original principal, whereas compound interest earns interest on previously credited interest each period (annually, quarterly, monthly, or daily), and continuous compounding represents the mathematical limit P × e^(rt). On 10,000 USD at 5.00% over 10 years, simple interest yields 5,000.00 USD (15,000.00 total), monthly compounding yields 6,470.10 USD (16,470.10), and continuous compounding yields 6,487.21 USD (16,487.21)."
+  - question: "How much extra return does daily compounding generate over monthly or annual compounding?"
+    answer: "The biggest leap happens moving from simple to annual compounding (+1,288.95 USD on 10,000 USD at 5% for 10 years). Moving from annual (16,288.95 USD) to monthly (16,470.10 USD) adds 181.15 USD, while stepping from monthly to daily (16,486.65 USD) adds just 16.55 USD over an entire decade."
+  - question: "How do annual taxes and inflation erode compound interest growth?"
+    answer: "Taxing interest annually reduces the capital left to compound in future years, while inflation erodes real purchasing power. On 10,000 USD plus 250 USD/month at 6.00% monthly over 15 years (55,000 USD contributed), gross balance hits 97,245.61 USD, a 24% annual tax cuts after-tax balance to 84,458.02 USD (9,302.53 USD tax paid), and 2.5% inflation trims real purchasing power to 58,315.35 USD."
+  - question: "How do you convert a nominal interest rate (APR) into Effective Annual Rate (EAR / APY)?"
+    answer: "Use EAR = (1 + r/n)^n - 1 for periodic compounding or e^r - 1 for continuous compounding. A 5.00% nominal rate equals 5.000% EAR annually, 5.0625% semi-annually, 5.0945% quarterly, 5.1162% monthly, 5.1267% daily, and 5.1271% continuously."
+  - question: "How does the German 30/360 commercial day-count basis differ from Act/365?"
+    answer: "Act/365 divides exact calendar days by 365 (180/365 = 0.4932 years), whereas the European/German 30/360 banking convention treats every month as 30 days and every year as 360 days (180/360 = exactly 0.5000 years). On 50,000 EUR at 4.50% simple interest for 180 days under 30/360, interest is an exact 1,125.00 EUR."
+  - question: "How accurate are the Rule of 72 and Rule of 69.3 compared to exact logarithmic doubling time?"
+    answer: "At 5.00% compounded monthly (5.1162% EAR), exact logarithmic doubling takes 13.89 years. The Rule of 69.3 (69.3 / 5 = 13.86 years) tracks continuous and monthly compounding within 0.03 years, while the classic Rule of 72 (72 / 5 = 14.40 years) offers a handy mental estimate closer to annual compounding."
+  - question: "Does depositing at the beginning versus the end of each month change final interest?"
+    answer: "Yes. Contributing at the beginning of each period (annuity due) gives every recurring deposit one extra compounding period compared with end-of-month deposits (ordinary annuity), adding noticeably to long-term balances."
+  - question: "When should I use this universal Interest Calculator versus a dedicated Savings or Loan tool?"
+    answer: "Use this universal Interest Calculator to compare all 7 compounding regimes side-by-side (from simple to continuous), verify Act/365 vs. 30/360 day-count math, and quantify tax + inflation drag in one view. Switch to specialized savings, CD, bond, or loan calculators when modeling lender-specific fees, teaser cliffs, or amortization schedules."
 ---
 
-Interest is the price of time in finance—the return you earn on capital deposited into a savings account, bond, or investment portfolio, and the cost you pay when borrowing via a loan or credit card. Understanding how **compounding frequency, recurring deposits, tax drag, and inflation** interact lets you compare financial products apples-to-apples instead of relying on headline marketing rates.
+Every financial decision—whether growing cash in a high-yield deposit, verifying short-term commercial paper under 30/360 day-count rules, or comparing taxable savings against inflation—hinges on how interest compounds. Yet headline nominal rates hide two decisive forces: **compounding frequency** and the combined drag of **annual taxes and inflation**.
 
-This 2026 **Interest Calculator** evaluates all **seven mathematical interest regimes** (`Simple`, `Annually`, `Semi-Annually`, `Quarterly`, `Monthly`, `Daily`, and `Continuously`) simultaneously, supports **Years, Months, or Days (`Act/365` and `30/360`)**, accepts optional **monthly and annual deposits**, models **annual taxes and Fisher real inflation**, and exports full schedules to CSV.
+Our **2026 Interest Calculator** evaluates all **7 interest regimes simultaneously** (Simple, Annual, Semi-Annual, Quarterly, Monthly, Daily, and Continuous), supports flexible horizons in **Years, Months, or Days** (Act/365 vs. 30/360), layers recurring monthly or annual contributions (beginning or end of period), computes exact **EAR / APY**, **after-tax balance**, **Fisher real purchasing power**, and **logarithmic doubling time**, and exports full monthly or yearly CSV schedules.
 
-## Exact Formulas: Simple, Discrete Compound, Continuous & Real Return
+## Universal Compound Interest & Recurring Deposit Formula
 
-Given initial principal $P$, nominal annual interest rate $r$ (decimal), horizon $t$ in years, and compounding periods per year $n \in \{1, 2, 4, 12, 365\}$:
+For initial principal `P`, nominal annual interest rate `r`, compounding frequency `n` periods per year, horizon `t` years, and periodic contribution `PMT` made at the end of each compounding period, the ending gross balance `A` equals:
 
-```text
-Simple Interest:        A = P × (1 + r × t)                   I = P × r × t
-Discrete Compounding:   A = P × (1 + r / n)^(n × t)           EAR = (1 + r / n)^n - 1
-Continuous Compounding: A = P × e^(r × t)                     EAR = e^r - 1
-Real Rate (Fisher):     r_real = ((1 + EAR_after_tax) / (1 + inflation)) - 1
-```
+$$A = P\left(1 + \frac{r}{n}\right)^{nt} + PMT \cdot \frac{\left(1 + \frac{r}{n}\right)^{nt} - 1}{r/n}$$
 
-When adding recurring monthly deposits $PMT$ at the end of each period with equivalent monthly rate $i_m = (1 + \text{EAR})^{1/12} - 1$ over $M$ months:
+Under simple interest, total growth is linear (`P × (1 + r × t)`), while continuous compounding converges to `P × e^(rt)`. Explore focused single-regime tools alongside this universal engine via our [Compound Interest Calculator](/en/calculators/compound-interest-calculator), [Simple Interest Calculator](/en/calculators/simple-interest-calculator), [Interest Rate Calculator](/en/calculators/interest-rate-calculator), and [APR Calculator](/en/calculators/apr-calculator).
 
-```text
-FV = P × (1 + i_m)^M  +  PMT × [ ((1 + i_m)^M - 1) / i_m ]
-```
+## Verified 2026 7-Mode Compounding Comparison (10,000 USD @ 5.00%, 10 Years)
 
-For dedicated single-purpose comparisons, see our [Compound Interest Calculator](/en/calculators/compound-interest-calculator), [Simple Interest Calculator](/en/calculators/simple-interest-calculator), and [High-Yield Savings Account (HYSA) Calculator](/en/calculators/high-yield-savings-calculator).
+The matrix below displays exact engine outputs for a 10,000 USD deposit earning 5.00% nominal interest over 10 years with 0% tax and 2.5% annual inflation:
 
-## Step-by-Step Walkthrough: $10,000 + $100/Month at 5.00% Over 10 Years
+| Compounding Mode | Periods / Yr | Effective Annual Rate (EAR) | Total Gross Interest | Gross Ending Balance | Bonus vs. Simple | Real Ending Balance (2.5% CPI) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Simple Interest** | None | 5.0000% | 5,000.00 USD | 15,000.00 USD | 0.00 USD | 11,717.98 USD |
+| **Annual (1×)** | 1 | 5.0000% | 6,288.95 USD | 16,288.95 USD | +1,288.95 USD | 12,724.90 USD |
+| **Semi-Annual (2×)** | 2 | 5.0625% | 6,386.16 USD | 16,386.16 USD | +1,386.16 USD | 12,800.85 USD |
+| **Quarterly (4×)** | 4 | 5.0945% | 6,436.19 USD | 16,436.19 USD | +1,436.19 USD | 12,839.93 USD |
+| **Monthly (12×)** | 12 | 5.1162% | 6,470.10 USD | 16,470.10 USD | +1,470.10 USD | 12,866.41 USD |
+| **Daily (365×)** | 365 | 5.1267% | 6,486.65 USD | 16,486.65 USD | +1,486.65 USD | 12,879.34 USD |
+| **Continuous (`e^(rt)`)** | Infinite | 5.1271% | 6,487.21 USD | 16,487.21 USD | +1,487.21 USD | 12,879.78 USD |
 
-Consider the default scenario loaded in the calculator: **$10,000 starting principal**, **$100/month** added at period-end (`120` months = **$22,000.00** total contributed), **5.00% nominal APR** compounded **monthly (`n = 12`)**, `0%` tax, and **2.50% annual inflation**:
+At 5.00% compounded monthly, interest represents **39.3%** of the final 16,470.10 USD balance (`1.647×` growth multiple). However, 2.5% annual inflation erodes **3,603.68 USD** in nominal purchasing power, reducing real ending value to **12,866.41 USD** (a 2.55% real rate). Meanwhile, exact doubling takes **13.89 years**, tracked closely by the Rule of 69.3 (**13.86 years**) and approximated by the Rule of 72 (**14.40 years**)—which you can explore further in our [Rule of 72 Calculator](/en/calculators/rule-of-72-calculator).
 
-1. **Effective Annual Rate (EAR / APY):** `(1 + 0.05 / 12)^12 - 1 = 5.1162%`.
-2. **Compound Ending Balance:** **`$31,998.32`** (**`$9,998.32`** total interest — a `1.45×` capital multiple).
-3. **Simple Interest Comparison:** Under linear simple interest on the exact same deposits, ending balance reaches **`$29,975.00`** — compounding adds **`+$2,023.32`** extra return at zero additional risk.
-4. **Inflation-Adjusted Real Value (`2.50%` CPI):** **`$24,997.04`** in Year-0 dollars, representing a real Fisher rate of **`+2.55%/yr`** and **`+$4,374.76`** in true purchasing-power gain above inflation-adjusted deposits.
-5. **Doubling Time:** At `5.00%` monthly compounding, capital doubles in **`13.89` years** exact (vs. `14.40` years by the Rule of 72).
+## Recurring Deposits, Annual Tax Drag & Real Purchasing Power
 
-*(Quick 5-year lump-sum check: **$10,000** at **5.00%** with zero extra deposits reaches `$12,500.00` under simple interest vs. **`$12,762.82`** compounded annually—an extra `$262.82`.)*
+When recurring savings meet annual taxation and inflation, gross balances overstate usable future wealth substantially:
 
-## Live 7-Mode Compounding Comparison ($50,000 at 7.00% for 20 Years)
+- **US 15-Year Monthly Plan (`10,000 USD` + `250 USD/mo`, `6.00%` Monthly, `24%` Tax, `2.5%` CPI):** Total deposits equal **55,000 USD**. Gross balance reaches **97,245.61 USD** (42,245.61 USD gross interest—a **+13,108.11 USD** compounding bonus over simple interest). Annual taxes take **9,302.53 USD**, lowering after-tax balance to **84,458.02 USD** (**4.69%** after-tax EAR). Adjusting for 2.5% inflation reveals **58,315.35 USD** in real Year-0 dollars (**2.13%** Fisher real rate; **26,142.67 USD** inflation erosion).
+- **German 10-Year Sparplan (`25,000 EUR` + `200 EUR/mo`, `4.00%` Annual, `26.375%` Abgeltungsteuer, `2.0%` CPI):** Total deposits **49,000 EUR** grow to **66,345.29 EUR** gross, **61,230.47 EUR** after 4,381.37 EUR in taxes (**2.95%** net EAR), and **50,230.31 EUR** in real purchasing power (**0.93%** real net rate).
+- **Short-Term 30/360 Commercial Basis (`50,000 EUR`, `4.50%` Simple, `180 Days`):** Under 30/360 banking days (`180 / 360 = 0.5 yr`), interest equals an exact **1,125.00 EUR** (ending **51,125.00 EUR**).
 
-The table below shows exact outputs from the calculator's **7-Mode Matrix** for a `$50,000` lump sum at `7.00%` nominal rate over `20` years (`0%` tax):
+## Connecting Interest Math to Savings, Investing & Loans
 
-| Compounding Regime | Periods / Yr (`n`) | Effective Rate (EAR) | Total Interest | Ending Balance | Extra vs. Simple |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Simple Interest** | — | 7.0000% | $70,000.00 | $120,000.00 | $0.00 |
-| **Annually** | 1 | 7.0000% | $143,484.22 | $193,484.22 | +$73,484.22 |
-| **Semi-Annually** | 2 | 7.1225% | $147,962.99 | $197,962.99 | +$77,962.99 |
-| **Quarterly** | 4 | 7.1859% | $150,319.60 | $200,319.60 | +$80,319.60 |
-| **Monthly** | 12 | 7.2290% | $151,936.94 | $201,936.94 | +$81,936.94 |
-| **Daily** | 365 | 7.2501% | $152,732.78 | $202,732.78 | +$82,732.78 |
-| **Continuously** | $\infty$ | 7.2508% | $152,760.00 | $202,760.00 | +$82,760.00 |
+Translate interest rates into real-world accounts and long-term portfolios across our companion tools: compare cash yields in the [Savings Calculator](/en/calculators/savings-calculator), [High-Yield Savings Calculator](/en/calculators/high-yield-savings-calculator), [CD Calculator](/en/calculators/cd-calculator), and [Bond Calculator](/en/calculators/bond-calculator); benchmark multi-year investing via the [Investment Calculator](/en/calculators/investment-calculator), [Future Value Calculator](/en/calculators/future-value-calculator), [Present Value Calculator](/en/calculators/present-value-calculator), [CAGR Calculator](/en/calculators/cagr-calculator), [ROI Calculator](/en/calculators/roi-calculator), and [IRR Calculator](/en/calculators/irr-calculator); verify tax, inflation, and retirement planning using the [Inflation Calculator](/en/calculators/inflation-calculator), [Income Tax Calculator](/en/calculators/income-tax-calculator), [Retirement Calculator](/en/calculators/retirement-calculator), and [Annuity Calculator](/en/calculators/annuity-calculator); and model borrowing costs with the [Loan Calculator](/en/calculators/loan-calculator), [Amortization Calculator](/en/calculators/amortization-calculator), and [Finance Calculator](/en/calculators/finance-calculator).
 
-Notice mathematical convergence: jumping from simple to annual captures **`+$73,484.22`** (`88.8%` of the maximum possible compounding advantage), annual to monthly adds **`+$8,452.72`**, while daily (`$202,732.78`) to continuous (`$202,760.00`) differs by just **`$27.22`** over 20 years.
+## Frequently Asked Questions
 
-## APR vs. APY, Borrowing Traps & Practical Rules
+### What is the difference between simple interest, compound interest, and continuous compounding?
 
-- **Compare loans by APR/EAR and savings by APY:** Lenders advertise **APR** (the lower number) on mortgages, auto loans, and credit cards; a `24%` APR card compounded daily (`0.0658%/day`) actually costs **`27.11%` EAR** when carried month-to-month. Analyze debt payoff schedules with our [APR Calculator](/en/calculators/apr-calculator) and [Credit Card Minimum Payment Calculator](/en/calculators/credit-card-minimum-payment-calculator).
-- **Check real purchasing power after taxes:** Interest earned in taxable accounts faces marginal federal and state income tax each year, reducing the base that compounds. Enter your effective tax rate and expected CPI in the **Tax & Inflation** card—or explore long-term inflation impact in our [Inflation Calculator](/en/calculators/inflation-calculator).
-- **Match day-count conventions on short terms:** Switch Time Period to **Days** to compare **Act/365** against commercial **30/360** when pricing short-term T-Bills, bridge loans, or invoice financing.
+Simple interest accrues strictly on your original principal, whereas compound interest earns interest on previously credited interest each period (annually, quarterly, monthly, or daily), and continuous compounding represents the mathematical limit P × e^(rt). On 10,000 USD at 5.00% over 10 years, simple interest yields 5,000.00 USD (15,000.00 total), monthly compounding yields 6,470.10 USD (16,470.10), and continuous compounding yields 6,487.21 USD (16,487.21).
 
-## Related Interest, Savings & Loan Calculators
+### How much extra return does daily compounding generate over monthly or annual compounding?
 
-- **Interest & Savings Core:** [High-Yield Savings Calculator](/en/calculators/high-yield-savings-calculator) · [Compound Interest Calculator](/en/calculators/compound-interest-calculator) · [Simple Interest Calculator](/en/calculators/simple-interest-calculator) · [Interest Rate Calculator](/en/calculators/interest-rate-calculator) · [Savings Calculator](/en/calculators/savings-calculator) · [CD Calculator](/en/calculators/cd-calculator) · [Bond Calculator](/en/calculators/bond-calculator)
-- **Investing & Time Value of Money:** [Investment Calculator](/en/calculators/investment-calculator) · [Dividend Reinvestment Calculator](/en/calculators/dividend-reinvestment-calculator) · [Future Value Calculator](/en/calculators/future-value-calculator) · [Present Value Calculator](/en/calculators/present-value-calculator) · [Inflation Calculator](/en/calculators/inflation-calculator) · [Retirement Calculator](/en/calculators/retirement-calculator)
-- **Loans, APR & Budgeting:** [APR Calculator](/en/calculators/apr-calculator) · [Loan Calculator](/en/calculators/loan-calculator) · [Amortization Calculator](/en/calculators/amortization-calculator) · [Auto Loan Calculator](/en/calculators/auto-loan-calculator) · [Mortgage Calculator](/en/calculators/mortgage-calculator) · [Credit Card Minimum Payment Calculator](/en/calculators/credit-card-minimum-payment-calculator) · [Budget Calculator](/en/calculators/budget-calculator)
+The biggest leap happens moving from simple to annual compounding (+1,288.95 USD on 10,000 USD at 5% for 10 years). Moving from annual (16,288.95 USD) to monthly (16,470.10 USD) adds 181.15 USD, while stepping from monthly to daily (16,486.65 USD) adds just 16.55 USD over an entire decade.
+
+### How do annual taxes and inflation erode compound interest growth?
+
+Taxing interest annually reduces the capital left to compound in future years, while inflation erodes real purchasing power. On 10,000 USD plus 250 USD/month at 6.00% monthly over 15 years (55,000 USD contributed), gross balance hits 97,245.61 USD, a 24% annual tax cuts after-tax balance to 84,458.02 USD (9,302.53 USD tax paid), and 2.5% inflation trims real purchasing power to 58,315.35 USD.
+
+### How do you convert a nominal interest rate (APR) into Effective Annual Rate (EAR / APY)?
+
+Use EAR = (1 + r/n)^n - 1 for periodic compounding or e^r - 1 for continuous compounding. A 5.00% nominal rate equals 5.000% EAR annually, 5.0625% semi-annually, 5.0945% quarterly, 5.1162% monthly, 5.1267% daily, and 5.1271% continuously.
+
+### How does the German 30/360 commercial day-count basis differ from Act/365?
+
+Act/365 divides exact calendar days by 365 (180/365 = 0.4932 years), whereas the European/German 30/360 banking convention treats every month as 30 days and every year as 360 days (180/360 = exactly 0.5000 years). On 50,000 EUR at 4.50% simple interest for 180 days under 30/360, interest is an exact 1,125.00 EUR.
+
+### How accurate are the Rule of 72 and Rule of 69.3 compared to exact logarithmic doubling time?
+
+At 5.00% compounded monthly (5.1162% EAR), exact logarithmic doubling takes 13.89 years. The Rule of 69.3 (69.3 / 5 = 13.86 years) tracks continuous and monthly compounding within 0.03 years, while the classic Rule of 72 (72 / 5 = 14.40 years) offers a handy mental estimate closer to annual compounding.
+
+### Does depositing at the beginning versus the end of each month change final interest?
+
+Yes. Contributing at the beginning of each period (annuity due) gives every recurring deposit one extra compounding period compared with end-of-month deposits (ordinary annuity), adding noticeably to long-term balances.
+
+### When should I use this universal Interest Calculator versus a dedicated Savings or Loan tool?
+
+Use this universal Interest Calculator to compare all 7 compounding regimes side-by-side (from simple to continuous), verify Act/365 vs. 30/360 day-count math, and quantify tax + inflation drag in one view. Switch to specialized savings, CD, bond, or loan calculators when modeling lender-specific fees, teaser cliffs, or amortization schedules.

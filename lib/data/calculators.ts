@@ -1020,9 +1020,9 @@ const baseCalculators: CalculatorDef[] = [
     description: "Convert wages across hourly, daily, weekly, biweekly, semi-monthly, 12/13/14-month, and annual pay with estimated net take-home, commute job-offer comparison, and freelance equivalency.",
     meta: {
       title: "Salary Calculator 2026 — Hourly, Monthly & Annual",
-      description: "2026 Salary Calculator: convert hourly, daily, weekly, biweekly, 12/13/14-month & annual pay with net take-home estimates, job offer commute value, freelance rate & CSV.",
+      description: "2026 Salary Calculator: convert hourly, daily, weekly, biweekly, 12/13/14-month & annual pay with net estimates, commute offer compare, freelance rate & CSV.",
       keywords: "salary calculator 2026, hourly to annual salary, monthly salary converter, gross to net pay, 13th 14th salary, job offer commute comparison",
-      lastUpdated: "2026-12-24"
+      lastUpdated: "2026-12-25"
     },
     translations: {
       es: {
@@ -1032,6 +1032,7 @@ const baseCalculators: CalculatorDef[] = [
           title: "Calculadora de Salario 2026 — Anual, 12 y 14 Pagas",
           description: "Calculadora de salario 2026: convierte tarifa por hora, quincenal, 12 o 14 pagas y anual con neto estimado, comparador de ofertas, tarifa autónomo y CSV.",
           keywords: "calculadora de salario 2026, conversor sueldo anual a mensual, 12 y 14 pagas, sueldo por hora, tarifa autonomo freelance, sueldo neto estimado",
+          lastUpdated: "2026-12-25",
         },
       },
       fr: {
@@ -1041,15 +1042,17 @@ const baseCalculators: CalculatorDef[] = [
           title: "Calculatrice de Salaire 2026 — Horaire & Annuel",
           description: "Calculatrice de salaire 2026 : conversion taux horaire, 151,67h (35h), 12 ou 13 mois, paie aux 2 semaines, estimation du net, comparateur d'offres et TJM CSV.",
           keywords: "calculatrice de salaire 2026, convertisseur taux horaire annuel, salaire 151.67 heures, salaire 13 mois, tjm independant, paie aux deux semaines",
+          lastUpdated: "2026-12-25",
         },
       },
       de: {
         title: "Gehaltsrechner",
         description: "Rechnen Sie Stunden-, Tages-, Wochen-, 12/13/14-Monats- und Jahresgehalt (35–42 Std.) um – inklusive Netto-Schätzung, Jobangebots-Pendelvergleich & Freiberufler-Stundensatz.",
         meta: {
-          title: "Gehaltsrechner 2026 – Stunden-, Monats- & Jahreslohn",
-          description: "Gehaltsrechner 2026: Stundenlohn, Monatsgehalt (12×/13×/14×), Jahresbrutto & Netto-Schätzung für 35–42 Std. (DE/AT/CH), Pendel-Jobvergleich, Freiberufler-Satz & CSV.",
+          title: "Gehaltsrechner 2026: Stunden-, Monats- & Jahreslohn",
+          description: "Gehaltsrechner 2026: Stundenlohn, Monatsgehalt (12×/13×/14×), Jahresbrutto & Netto-Schätzung (35–42 Std.), Pendel-Jobvergleich, Freiberufler-Satz & CSV.",
           keywords: "gehaltsrechner 2026, stundenlohn jahresgehalt umrechner, 13 monatsgehalt, 14 gehalt oesterreich, brutto netto schaetzung, freiberufler stundensatz",
+          lastUpdated: "2026-12-25",
         },
       },
     },
@@ -1066,6 +1069,8 @@ const baseCalculators: CalculatorDef[] = [
       { id: "daysPerWeek", label: "Days per Week", type: "number", defaultValue: 5, min: 1, max: 7 },
       { id: "unpaidWeeks", label: "Unpaid Weeks per Year", type: "number", defaultValue: 0, min: 0, max: 51 },
       { id: "effectiveTaxSocialPct", label: "Effective Tax & Social (%)", type: "percent", defaultValue: 25, min: 0, max: 75 },
+      { id: "annualPreTaxDeductions", label: "Annual Pre-Tax Deductions", type: "currency", defaultValue: 0, min: 0 },
+      { id: "paidWeeksPerYear", label: "Paid Weeks per Year", type: "number", defaultValue: 52, min: 1, max: 52 },
     ],
     logicModule: "financial"
   },
@@ -2345,7 +2350,7 @@ To engineer a flawless cross-border data transfer:
       title: "Interest Calculator 2026 — Compound & Simple Growth",
       description: "2026 Interest Calculator: compute simple, compound (daily/monthly/annual), and continuous interest with recurring deposits, tax, inflation, 7-mode matrix & CSV.",
       keywords: "interest calculator, compound interest calculator, simple interest calculator, continuous compounding, effective annual rate apy, 2026 interest schedule",
-      lastUpdated: "2026-12-20"
+      lastUpdated: "2026-12-25"
     },
     translations: {
       es: {
@@ -2355,6 +2360,7 @@ To engineer a flawless cross-border data transfer:
           title: "Calculadora de Interés 2026 — Simple y Compuesto",
           description: "Calculadora de interés 2026: simula interés simple, compuesto y continuo con aportes periódicos, TAE efectiva, impuestos, inflación y matriz de 7 modos.",
           keywords: "calculadora de interes 2026, interes compuesto, interes simple, capitalizacion continua, calcular tae tea",
+          lastUpdated: "2026-12-25",
         },
       },
       fr: {
@@ -2364,6 +2370,7 @@ To engineer a flawless cross-border data transfer:
           title: "Calculatrice d'Intérêts 2026 — Simple et Composé",
           description: "Calculatrice d'intérêts 2026 : comparez 7 modes de capitalisation, ajoutez des versements mensuels, appliquez fiscalité et inflation et exportez en CSV.",
           keywords: "calculatrice interets 2026, interet compose, interet simple, capitalisation continue, taux effectif annuel",
+          lastUpdated: "2026-12-25",
         },
       },
       de: {
@@ -2373,6 +2380,7 @@ To engineer a flawless cross-border data transfer:
           title: "Zinsrechner 2026 – Zinseszins, Sparplan & Steuer",
           description: "Zinsrechner 2026: Berechnen Sie einfache Zinsen, Zinseszins, Sparplanraten, 30/360-Zinstage, Steuerabzug, Inflation und vergleichen Sie alle 7 Zinsmodi.",
           keywords: "zinsrechner 2026, zinseszinsrechner, zinsen berechnen, sparplan rechner, 30/360 zinsmethode, effektivzins",
+          lastUpdated: "2026-12-25",
         },
       },
     },
@@ -2386,9 +2394,11 @@ To engineer a flawless cross-border data transfer:
     fields: [
       { id: "principal", label: "Principal Amount", type: "currency", defaultValue: 10000, min: 0 },
       { id: "monthlyContribution", label: "Monthly Contribution", type: "currency", defaultValue: 100, min: 0 },
+      { id: "annualContribution", label: "Annual Contribution", type: "currency", defaultValue: 0, min: 0 },
       { id: "interestRate", label: "Annual Interest Rate (%)", type: "percent", defaultValue: 5, min: 0, max: 100, step: 0.1 },
       { id: "years", label: "Time Period (Years)", type: "years", defaultValue: 10, min: 1, max: 100, step: 1 },
       { id: "taxRate", label: "Tax Rate on Interest (%)", type: "percent", defaultValue: 0, min: 0, max: 60, step: 0.5 },
+      { id: "inflationRatePct", label: "Annual Inflation (%)", type: "percent", defaultValue: 2.5, min: 0, max: 30, step: 0.1 },
     ],
     logicModule: "financial"
   },
@@ -4964,7 +4974,7 @@ Body Mass Index (BMI) is the standardized clinical screening ratio of body weigh
       title: "Tip Calculator 2026 — Pre-Tax Tip & Bill Split",
       description: "Free 2026 Tip Calculator & Fair Bill Splitter: calculate pre-tax or post-tax tips (15%, 18%, 20%), split uneven group checks by item, add discounts & round up.",
       keywords: "tip calculator 2026, bill splitter, uneven bill splitter, pre tax tip calculator, restaurant tip calculator, split check by item, gratuity calculator",
-      lastUpdated: "2026-12-24"
+      lastUpdated: "2026-12-25"
     },
     translations: {
       es: {
@@ -4974,7 +4984,7 @@ Body Mass Index (BMI) is the standardized clinical screening ratio of body weigh
           title: "Calculadora de Propinas 2026 — Cuenta y Reparto",
           description: "Calcule propinas 2026 antes o después de impuestos (10%, 15%, 20%), divida cuentas iguales o por consumo individual y exporte el resumen al instante.",
           keywords: "calculadora de propinas 2026, dividir cuenta restaurante, propina antes de impuestos, dividir cuenta por persona, porcentaje propina",
-          lastUpdated: "2026-12-24"
+          lastUpdated: "2026-12-25"
         }
       },
       fr: {
@@ -4984,7 +4994,7 @@ Body Mass Index (BMI) is the standardized clinical screening ratio of body weigh
           title: "Calculateur de Pourboire 2026 — Taxes & Partage",
           description: "Calculez un pourboire 2026 avant ou après taxes (10%, 15%, 18%, 20%), partagez l'addition par convive selon sa commande et copiez le récapitulatif.",
           keywords: "calculateur de pourboire 2026, partager addition restaurant, pourboire hors taxes, partage équitable addition",
-          lastUpdated: "2026-12-24"
+          lastUpdated: "2026-12-25"
         }
       },
       de: {
@@ -4994,15 +5004,18 @@ Body Mass Index (BMI) is the standardized clinical screening ratio of body weigh
           title: "Trinkgeldrechner 2026 – Netto & Fair Aufteilen",
           description: "Kostenloser Trinkgeldrechner 2026 & Rechnungsteiler: 10%, 15%, 20% Trinkgeld, faire Aufteilung nach Einzelbestellung, Rabatte & Länderregeln.",
           keywords: "trinkgeldrechner 2026, trinkgeld berechnen, rechnung fair teilen, restaurant trinkgeld, gruppenrechnung aufteilen",
-          lastUpdated: "2026-12-24"
+          lastUpdated: "2026-12-25"
         }
       }
     },
     fields: [
-      { id: "bill_amount", label: "Bill Amount", type: "currency", defaultValue: 100, min: 0, unit: "$" },
-      { id: "tip_percent", label: "Tip Percentage", type: "percent", defaultValue: 18, min: 0, max: 100, step: 0.5, unit: "%" },
-      { id: "split_count", label: "Split Between (People)", type: "number", defaultValue: 2, min: 1, max: 100, unit: "people" },
-      { id: "tax_rate", label: "Sales Tax (%)", type: "percent", defaultValue: 0, min: 0, max: 50, step: 0.1, unit: "%" }
+      { id: "bill_amount", label: "Bill Amount", type: "currency", defaultValue: 100, min: 0 },
+      { id: "tip_percent", label: "Tip Percentage (%)", type: "percent", defaultValue: 18, min: 0, max: 100, step: 0.5 },
+      { id: "split_count", label: "Split Between (People)", type: "number", defaultValue: 2, min: 1, max: 100 },
+      { id: "tax_rate", label: "Sales Tax (%)", type: "percent", defaultValue: 0, min: 0, max: 50, step: 0.1 },
+      { id: "discount_value", label: "Coupon / Discount", type: "currency", defaultValue: 0, min: 0 },
+      { id: "service_charge_value", label: "Auto Service Charge (%)", type: "percent", defaultValue: 0, min: 0, max: 50, step: 0.5 },
+      { id: "shared_amount", label: "Shared Appetizers / Drinks", type: "currency", defaultValue: 0, min: 0 }
     ],
     logicModule: "financial"
   },

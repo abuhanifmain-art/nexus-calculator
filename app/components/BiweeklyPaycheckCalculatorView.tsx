@@ -238,17 +238,18 @@ export function BiweeklyPaycheckCalculatorView({ calcDef }: BiweeklyPaycheckCalc
     const preTax = result.preTax401kPerCheck + result.preTaxHealthPerCheck;
     const other = result.stateTaxPerCheck + result.postTaxPerCheck;
     const raw = [
-      { key: 'net', label: t('allocNet'), val: result.netBiweekly, color: '#10b981' },
-      { key: 'fed', label: t('allocFederal'), val: result.federalOrIncomeTaxPerCheck, color: '#6366f1' },
-      { key: 'fica', label: t('allocFica'), val: fica, color: '#f59e0b' },
-      { key: 'pre', label: t('allocPreTax'), val: preTax, color: '#0ea5e9' },
-      { key: 'oth', label: t('allocOther'), val: other, color: '#f43f5e' },
+      { key: 'net', label: t('allocNet'), val: result.netBiweekly, fillClass: 'fill-emerald-500 dark:fill-emerald-400', dotClass: 'bg-emerald-500' },
+      { key: 'fed', label: t('allocFederal'), val: result.federalOrIncomeTaxPerCheck, fillClass: 'fill-indigo-500 dark:fill-indigo-400', dotClass: 'bg-indigo-500' },
+      { key: 'fica', label: t('allocFica'), val: fica, fillClass: 'fill-amber-500 dark:fill-amber-400', dotClass: 'bg-amber-500' },
+      { key: 'pre', label: t('allocPreTax'), val: preTax, fillClass: 'fill-sky-500 dark:fill-sky-400', dotClass: 'bg-sky-500' },
+      { key: 'oth', label: t('allocOther'), val: other, fillClass: 'fill-rose-500 dark:fill-rose-400', dotClass: 'bg-rose-500' },
     ];
-    let accPct = 0;
-    return raw.map((seg) => {
-      const pct = Math.max(0, Math.min(100 - accPct, (seg.val / gross) * 100));
-      const start = accPct;
-      accPct += pct;
+    return raw.map((seg, idx) => {
+      const start = Math.min(
+        100,
+        raw.slice(0, idx).reduce((acc, prev) => acc + Math.max(0, (prev.val / gross) * 100), 0)
+      );
+      const pct = Math.max(0, Math.min(100 - start, (seg.val / gross) * 100));
       return { ...seg, pct, start };
     });
   }, [result, t]);
@@ -597,7 +598,7 @@ export function BiweeklyPaycheckCalculatorView({ calcDef }: BiweeklyPaycheckCalc
                   onClick={() => updateField('taxMode', tm)}
                   className={`px-3 py-2 rounded-xl text-xs font-bold border transition-colors ${
                     input.taxMode === tm
-                      ? 'bg-slate-900 dark:bg-emerald-600 text-white border-slate-900 dark:border-emerald-600'
+                      ? 'bg-emerald-600 dark:bg-emerald-500 text-white border-emerald-600 dark:border-emerald-500'
                       : 'bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700'
                   }`}
                 >
@@ -885,7 +886,7 @@ export function BiweeklyPaycheckCalculatorView({ calcDef }: BiweeklyPaycheckCalc
                     y={0}
                     width={seg.pct}
                     height={7}
-                    fill={seg.color}
+                    className={seg.fillClass}
                   />
                 ) : null
               )}
@@ -896,8 +897,7 @@ export function BiweeklyPaycheckCalculatorView({ calcDef }: BiweeklyPaycheckCalc
                 .map((seg) => (
                   <div key={seg.key} className="flex items-center gap-1.5">
                     <span
-                      className="w-2.5 h-2.5 rounded-full shrink-0"
-                      style={{ backgroundColor: seg.color }}
+                      className={`w-2.5 h-2.5 rounded-full shrink-0 ${seg.dotClass}`}
                     />
                     <span>{seg.label}:</span>
                     <span className="font-bold tabular-nums">{fmtMoney(seg.val)}</span>
@@ -972,7 +972,11 @@ export function BiweeklyPaycheckCalculatorView({ calcDef }: BiweeklyPaycheckCalc
                         width={barW}
                         height={barH}
                         rx={4}
-                        fill={m.isThreePaycheckMonth ? '#10b981' : '#6366f1'}
+                        className={
+                          m.isThreePaycheckMonth
+                            ? 'fill-emerald-500 dark:fill-emerald-400'
+                            : 'fill-indigo-500 dark:fill-indigo-400'
+                        }
                       />
                       {m.isThreePaycheckMonth && (
                         <text
@@ -1006,7 +1010,8 @@ export function BiweeklyPaycheckCalculatorView({ calcDef }: BiweeklyPaycheckCalc
                         y1={avgY}
                         x2={590}
                         y2={avgY}
-                        stroke="#f59e0b"
+                        stroke="currentColor"
+                        className="text-amber-500 dark:text-amber-400"
                         strokeWidth={1.75}
                         strokeDasharray="5 3"
                       />

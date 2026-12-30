@@ -1,76 +1,97 @@
 ---
-title: "Calculatrice d'Intérêts"
+slug: interest-calculator
+title: "Calculatrice d'Intérêts (2026) : Simple, Composé, Continu & Fiscalité"
 metaTitle: "Calculatrice d'Intérêts 2026 — Simple et Composé"
-description: "Calculez vos intérêts simples, composés (annuels à quotidiens) et continus avec versements réguliers, base 30/360 ou Act/365, fiscalité, inflation et export CSV."
 metaDescription: "Calculatrice d'intérêts 2026 : comparez 7 modes de capitalisation, ajoutez des versements mensuels, appliquez fiscalité et inflation et exportez en CSV."
-metaKeywords: "calculatrice d'intérêts 2026, intérêt composé, intérêt simple, capitalisation continue, taux effectif annuel, règle de 72, base 30/360, rendement réel"
+category: "Financial"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Quelle est la différence entre un taux nominal et un taux effectif annuel (TAE) ?"
-    answer: "Le taux nominal correspond au taux affiché avant prise en compte de la fréquence de capitalisation. Dès que les intérêts sont capitalisés plusieurs fois par an, ils génèrent à leur tour des intérêts durant l'année : à 5,00 % nominal, le taux effectif annuel atteint 5,1162 % en capitalisation mensuelle et 5,1267 % en capitalisation quotidienne."
-  - question: "Pourquoi passer d'une capitalisation mensuelle à quotidienne ou continue change-t-il peu le solde ?"
-    answer: "L'effet de la fréquence converge mathématiquement vers la constante d'Euler e. Pour 10 000 € à 5,00 % sur 10 ans, la capitalisation mensuelle atteint 16 470,09 €, la quotidienne 16 486,65 € et la continue plafonne à 16 487,21 € (seulement +0,56 € au-delà du quotidien). L'essentiel du gain provient du passage de l'intérêt simple à annuel, puis mensuel."
-  - question: "Puis-je ajouter des versements mensuels ou annuels dans cette calculatrice d'intérêts ?"
-    answer: "Oui. Le bloc Versements Périodiques Optionnels intègre des apports mensuels et/ou annuels (en début ou fin de période), tout en calculant simultanément le solde composé, la référence en intérêt simple, l'impact fiscal et le pouvoir d'achat réel."
-  - question: "Comment fonctionne la règle de 72 et la règle de 69,3 pour le doublement du capital ?"
-    answer: "Divisez 72 par le taux annuel en pourcentage pour estimer le délai de doublement en capitalisation annuelle : à 4,50 %, 72 / 4,5 = 16,00 ans (valeur exacte : 15,75 ans). En capitalisation continue, le délai exact suit la règle de 69,3 (69,31 / 4,5 = 15,40 ans)."
-  - question: "Dans quels cas utilise-t-on la capitalisation continue ?"
-    answer: "Les banques de détail appliquent des fréquences discrètes (annuelle, semestrielle, mensuelle), tandis que la capitalisation continue (A = C × e^(r×t)) sert de norme en finance quantitative, valorisation d'options (Black-Scholes) et calcul des taux zéro-coupon obligataires."
-  - question: "Quelle est la différence entre les bases de calcul Act/365 et 30/360 en jours ?"
-    answer: "La base Act/365 divise le nombre exact de jours calendaires par 365 (standard épargne et bons du Trésor), alors que la base bancaire 30/360 retient 30 jours par mois et 360 jours par an (escompte commercial, certains crédits européens). Sélectionnez l'unité Jours dans la calculatrice pour basculer librement entre les deux."
-  - question: "Comment les livrets d'épargne francophones calculent-ils les intérêts ?"
-    answer: "En France, le Livret A et le LDDS calculent les intérêts par quinzaine (1er et 16 du mois) et les capitalisent une fois par an au 31 décembre. En Belgique, les comptes réglementés associent taux de base et prime de fidélité après 12 mois. Au Canada, les prêts hypothécaires à taux fixe capitalisent semestriellement par la loi."
-  - question: "Comment évaluer le rendement réel après PFU (30 %) et inflation ?"
-    answer: "Appliquez le prélèvement fiscal sur les intérêts (ex. 30 % de PFU en France hors livrets réglementés) puis corrigez de l'inflation via la relation de Fisher : r_réel = ((1 + r_net) / (1 + inflation)) - 1. La calculatrice affiche directement votre taux réel et votre solde en euros constants."
+  - question: "Quelle est la différence entre intérêt simple, intérêt composé et capitalisation continue ?"
+    answer: "L'intérêt simple ne porte que sur le capital initial, l'intérêt composé réintègre les intérêts acquis à chaque période (annuelle, trimestrielle, mensuelle ou quotidienne) et la capitalisation continue correspond à la limite mathématique P × e^(rt). Pour 10 000 USD à 5,00 % sur 10 ans, le simple rapporte 5 000,00 USD (15 000,00 total), le composé mensuel 6 470,10 USD (16 470,10) et le continu 6 487,21 USD (16 487,21)."
+  - question: "Combien gagne-t-on réellement entre capitalisation annuelle, mensuelle et quotidienne ?"
+    answer: "Le gain décisif provient du passage de l'intérêt simple à la capitalisation annuelle (+1 288,95 USD sur 10 000 USD à 5 % sur 10 ans). Passer d'annuel (16 288,95 USD) à mensuel (16 470,10 USD) ajoute 181,15 USD, tandis que le quotidien (16 486,65 USD) n'apporte que 16,55 USD supplémentaires sur dix ans."
+  - question: "Comment la fiscalité annuelle et l'inflation pèsent-elles sur la capitalisation ?"
+    answer: "L'imposition annuelle des intérêts réduit le capital qui continue de fructifier, et l'inflation réduit le pouvoir d'achat réel. Sur 10 000 USD plus 250 USD/mois à 6,00 % mensuel sur 15 ans (55 000 USD versés), le solde brut atteint 97 245,61 USD, une taxe de 24 % le ramène à 84 458,02 USD (9 302,53 USD d'impôt) et 2,5 % d'inflation abaisse le pouvoir d'achat réel à 58 315,35 USD."
+  - question: "Comment convertir un taux nominal en taux effectif annuel (EAR / TAEG) ?"
+    answer: "Appliquez EAR = (1 + r/n)^n - 1 (ou e^r - 1 en continu). Un taux nominal de 5,00 % correspond à 5,000 % annuel, 5,0625 % semestriel, 5,0945 % trimestriel, 5,1162 % mensuel, 5,1267 % quotidien et 5,1271 % continu."
+  - question: "Quelle est la différence entre base exacte Act/365 et convention commerciale 30/360 ?"
+    answer: "Act/365 rapporte les jours exacts à 365, alors que la convention bancaire européenne 30/360 compte 30 jours par mois et 360 jours par an (180/360 = exactement 0,5 an). Sur 50 000 EUR à 4,50 % simple pendant 180 jours en 30/360, les intérêts atteignent exactement 1 125,00 EUR."
+  - question: "Quelle est la précision de la Règle des 72 face au temps de doublement logarithmique ?"
+    answer: "À 5,00 % capitalisé mensuellement (5,1162 % EAR), le doublement exact demande 13,89 ans. La Règle des 69,3 (13,86 ans) est quasi exacte en capitalisation fréquente, tandis que la Règle des 72 (14,40 ans) donne une estimation rapide utile."
+  - question: "Vaut-il mieux verser son épargne en début ou en fin de période ?"
+    answer: "Verser en début de mois ou d'année accorde une période entière de capitalisation supplémentaire à chaque dépôt, augmentant le capital final sur longue durée."
+  - question: "Quand utiliser cette Calculatrice d'Intérêts universelle plutôt qu'un simulateur dédié ?"
+    answer: "Utilisez cet outil universel pour comparer simultanément les 7 régimes de capitalisation, vérifier les conventions de jours Act/365 ou 30/360 et mesurer le frein fiscal et inflationniste ; préférez les calculateurs dédiés pour les livrets réglementés, comptes à terme ou emprunts amortissables."
 ---
 
-Qu'il s'agisse de projeter un compte à terme, une assurance-vie en fonds euros, un certificat de placement garanti (CPG) canadien, un plan d'épargne mensuel ou le coût d'un emprunt sans amortissement intermédiaire, le régime de calcul des intérêts gouverne directement la somme finale.
+Comparer un placement à intérêts simples sur 180 jours, un plan d'épargne mensuel capitalisé sur 15 ans ou la limite théorique de la capitalisation continue exige une vision unifiée des taux effectifs. En 2026, ne regarder que le taux nominal brut masque deux facteurs essentiels : la **fréquence de capitalisation** et l'érosion cumulée de la **fiscalité annuelle et de l'inflation**.
 
-Notre **calculatrice d'intérêts 2026** évalue instantanément **sept modes de calcul** (`Simple`, `Annuelle`, `Semestrielle`, `Trimestrielle`, `Mensuelle`, `Quotidienne` et `Continue`), prend en charge les durées en **années, mois ou jours (`Act/365` et `30/360`)**, intègre les **versements mensuels ou annuels**, mesure l'impact de la **fiscalité et de l'inflation (Fisher)** et exporte votre échéancier en CSV.
+Notre **Calculatrice d'Intérêts 2026** évalue simultanément les **7 modes de calcul** (Simple, Annuel, Semestriel, Trimestriel, Mensuel, Quotidien et Continu), gère les durées en **Années, Mois ou Jours** (Act/365 ou 30/360), intègre vos versements récurrents, calcule le **taux effectif annuel (EAR)**, le **rendement réel après impôt (Fisher)** et le **temps exact de doublement**, avec export CSV complet.
 
-## Formules clés et taux effectif annuel
+## Formule Universelle des Intérêts Composés avec Versements
 
-Soient $C$ le capital initial, $r$ le taux nominal annuel (décimal), $t$ la durée en années et $n \in \{1, 2, 4, 12, 365\}$ le nombre de capitalisations par an :
+Pour un capital initial `P`, un taux nominal annuel `r`, `n` périodes de capitalisation par an, une durée `t` en années et un versement périodique `PMT` en fin de période, le solde brut final `A` s'écrit :
 
-```text
-Intérêt simple :          A = C × (1 + r × t)               I = C × r × t
-Intérêt composé discret : A = C × (1 + r / n)^(n × t)       TAE = (1 + r / n)^n - 1
-Capitalisation continue : A = C × e^(r × t)                 TAE = e^r - 1
-Rendement réel (Fisher) : r_réel = ((1 + TAE_net) / (1 + π)) - 1
-```
+$$A = P\left(1 + \frac{r}{n}\right)^{nt} + PMT \cdot \frac{\left(1 + \frac{r}{n}\right)^{nt} - 1}{r/n}$$
 
-Complétez vos simulations avec notre [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes), notre [Calculateur d'Intérêt Simple](/fr/calculatrices/calculateur-d-interet-simple) et notre [Calculatrice de Compte d'Épargne à Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement).
+En intérêt simple la croissance est linéaire (`P × (1 + r × t)`) et en capitalisation continue elle tend vers `P × e^(rt)`. Approfondissez chaque mécanique avec notre [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes), le [Calculateur d'Intérêt Simple](/fr/calculatrices/calculateur-d-interet-simple), la [Calculatrice de Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet) et le [Calculateur TAEG](/fr/calculatrices/calculateur-taeg).
 
-## Exemple vérifié : comparer quatre régimes sur 20 000 € pendant 8 ans (4,50 %)
+## Matrice Vérifiée des 7 Modes (10 000 USD à 5,00 % sur 10 Ans)
 
-Un épargnant place **20 000 €** pendant **8 ans** (`96` mois) au taux nominal fixe de **4,50 %** ($r = 0,045$) sans versements complémentaires :
+Voici les résultats exacts calculés par notre moteur (0 % impôt, 2,5 % d'inflation annuelle) :
 
-1. **Intérêt simple :** `I = 20 000 × 0,045 × 8 = 7 200,00 €` → **`27 200,00 €`**.
-2. **Capitalisation annuelle (`n = 1`) :** `20 000 × (1,045)^8 =` **`28 442,01 €`** (`8 442,01 €` d'intérêts, soit **`+1 242,01 €`** vs simple).
-3. **Capitalisation mensuelle (`n = 12`, `0,375 %/mois`) :** `20 000 × (1,00375)^96 =` **`28 647,29 €`** (`8 647,29 €` d'intérêts, **`+205,28 €`** au-dessus de l'annuelle).
-4. **Capitalisation continue :** `20 000 × e^(0,36) =` **`28 666,59 €`** (seulement **`+19,30 €`** de plus que la mensuelle sur 8 ans).
+| Mode de Capitalisation | Périodes / An | Taux Effectif (EAR) | Intérêts Bruts | Solde Final Brut | Gain vs Simple | Solde Réel (2,5 % IPC) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Intérêt Simple** | Aucune | 5,0000 % | 5 000,00 USD | 15 000,00 USD | 0,00 USD | 11 717,98 USD |
+| **Annuelle (1×)** | 1 | 5,0000 % | 6 288,95 USD | 16 288,95 USD | +1 288,95 USD | 12 724,90 USD |
+| **Semestrielle (2×)** | 2 | 5,0625 % | 6 386,16 USD | 16 386,16 USD | +1 386,16 USD | 12 800,85 USD |
+| **Trimestrielle (4×)** | 4 | 5,0945 % | 6 436,19 USD | 16 436,19 USD | +1 436,19 USD | 12 839,93 USD |
+| **Mensuelle (12×)** | 12 | 5,1162 % | 6 470,10 USD | 16 470,10 USD | +1 470,10 USD | 12 866,41 USD |
+| **Quotidienne (365×)** | 365 | 5,1267 % | 6 486,65 USD | 16 486,65 USD | +1 486,65 USD | 12 879,34 USD |
+| **Continue (`e^(rt)`)** | Infini | 5,1271 % | 6 487,21 USD | 16 487,21 USD | +1 487,21 USD | 12 879,78 USD |
 
-## Tableau comparatif des 7 fréquences (10 000 € à 5,00 % sur 10 ans)
+À 5,00 % mensuel, les intérêts représentent **39,3 %** du solde final avec **+1 470,10 USD** de bonus composé sur le simple et un doublement exact en **13,89 ans** (voir le [Calculateur Règle des 72](/fr/calculatrices/calculateur-regle-des-72)), mais 2,5 % d'inflation retranchent **3 603,68 USD** de pouvoir d'achat réel.
 
-| Régime de calcul | Périodes / an (`n`) | Taux effectif annuel | Solde final | Intérêts totaux | Surplus / simple |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Intérêt simple** | — | 5,0000 % | 15 000,00 € | 5 000,00 € | 0,00 € |
-| **Annuelle** | 1 | 5,0000 % | 16 288,95 € | 6 288,95 € | +1 288,95 € |
-| **Semestrielle** | 2 | 5,0625 % | 16 386,16 € | 6 386,16 € | +1 386,16 € |
-| **Trimestrielle** | 4 | 5,0945 % | 16 436,19 € | 6 436,19 € | +1 436,19 € |
-| **Mensuelle** | 12 | 5,1162 % | 16 470,09 € | 6 470,09 € | +1 470,09 € |
-| **Quotidienne** | 365 | 5,1267 % | 16 486,65 € | 6 486,65 € | +1 486,65 € |
-| **Continue** | $\infty$ | 5,1271 % | 16 487,21 € | 6 487,21 € | +1 487,21 € |
+## Versements Réguliers, Fiscalité et Pouvoir d'Achat Réel
 
-La capitalisation annuelle capte déjà **86,7 %** du gain maximal face à l'intérêt simple (`1 288,95 €` sur `1 487,21 €`), tandis que l'écart quotidien vs continu n'est que de **0,56 €** sur une décennie.
+- **Plan 15 Ans US (`10 000 USD` + `250 USD/m`, `6,00 %` mensuel, `24 %` impôt, `2,5 %` IPC) :** 55 000 USD versés atteignent **97 245,61 USD** brut (+13 108,11 USD vs simple), **84 458,02 USD** nets après 9 302,53 USD d'impôts (**4,69 %** EAR net) et **58 315,35 USD** en pouvoir d'achat réel (**2,13 %** réel).
+- **Plan Européen (`25 000 EUR` + `200 EUR/m`, `4,00 %` annuel, `10 ans`, `26,375 %` impôt, `2,0 %` IPC) :** 49 000 EUR versés donnent **66 345,29 EUR** brut, **61 230,47 EUR** nets (4 381,37 EUR d'impôts, **2,95 %** EAR net) et **50 230,31 EUR** réels (**+3 475,19 EUR** de gain réel).
+- **Placement Court 30/360 (`50 000 EUR`, `4,50 %` simple, `180 jours`) :** Exactement **1 125,00 EUR** d'intérêts (**51 125,00 EUR** à l'échéance).
 
-## Précautions fiscales et pratiques dans l'espace francophone
+## Épargne, Investissement et Emprunts Associés
 
-- **Intégrez la fiscalité locale dans le calculateur :** Saisissez **30 %** pour le PFU français (hors Livret A, LDDS, LEP) ou le précompte mobilier belge au-delà de la tranche exonérée, ou `0 %` pour un CELI canadien, puis comparez avec la [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation).
-- **Vérifiez les conventions nationales :** Au Canada, les hypothèques à taux fixe utilisent la capitalisation **semestrielle** (`n = 2`) ; en Europe, comparez toujours le coût global d'un emprunt via notre [Calculateur TAEG](/fr/calculatrices/calculateur-taeg).
-- **Ajoutez vos versements mensuels :** Renseignez une épargne mensuelle régulière (en début ou fin de mois) pour visualiser l'effet boule de neige dans le graphique et l'onglet **Échéancier & CSV**.
+Prolongez vos calculs d'intérêts sur des supports spécifiques avec la [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne), la [Calculatrice de Compte d'Épargne à Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement), le [Calculateur de Compte de Dépôt](/fr/calculatrices/calculateur-de-compte-de-depot) et le [Calculateur d'Obligations](/fr/calculatrices/calculateur-d-obligations). Analysez vos placements financiers sur la [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement), le [Calculateur de Valeur Future](/fr/calculatrices/calculateur-valeur-future), le [Calculateur de Valeur Actuelle](/fr/calculatrices/calculateur-valeur-actuelle), le [Calculateur de CAGR](/fr/calculatrices/calculateur-de-cagr), le [Calculateur de ROI](/fr/calculatrices/calculateur-de-roi) et la [Calculatrice TRI](/fr/calculatrices/calculatrice-tri). Intégrez inflation, fiscalité, retraite et crédit via la [Calculatrice Inflation](/fr/calculatrices/calculatrice-inflation), la [Calculatrice Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu), la [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite), le [Calculateur de Rente](/fr/calculatrices/calculateur-rente), la [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret), la [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement) et la [Calculatrice Financière](/fr/calculatrices/calculatrice-financiere).
 
-## Calculatrices financières complémentaires
+## Foire Aux Questions
 
-- **Intérêts et Épargne :** [Compte d'Épargne Haut Rendement (HYSA)](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement) · [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes) · [Calculateur d'Intérêt Simple](/fr/calculatrices/calculateur-d-interet-simple) · [Calculatrice de Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet) · [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne) · [Calculateur de Compte à Terme (CD)](/fr/calculatrices/calculateur-de-compte-de-depot) · [Calculateur d'Obligations](/fr/calculatrices/calculateur-d-obligations)
-- **Investissement et Valeur Temps :** [Calculatrice d'Investissement](/fr/calculatrices/calculatrice-investissement) · [Réinvestissement des Dividendes (DRIP)](/fr/calculatrices/calculatrice-de-reinvestissement-des-dividendes) · [Calculateur de Valeur Future](/fr/calculatrices/calculateur-valeur-future) · [Calculateur de Valeur Actuelle](/fr/calculatrices/calculateur-valeur-actuelle) · [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation) · [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite)
-- **Crédits, TAEG et Budget :** [Calculateur TAEG](/fr/calculatrices/calculateur-taeg) · [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret) · [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement) · [Calculatrice Prêt Auto](/fr/calculatrices/calculatrice-pret-auto) · [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire) · [Paiement Minimum Carte de Crédit](/fr/calculatrices/calculatrice-de-paiement-minimum-carte-de-credit) · [Calculateur de Budget](/fr/calculatrices/calculateur-budget)
+### Quelle est la différence entre intérêt simple, intérêt composé et capitalisation continue ?
+
+L'intérêt simple ne porte que sur le capital initial, l'intérêt composé réintègre les intérêts acquis à chaque période (annuelle, trimestrielle, mensuelle ou quotidienne) et la capitalisation continue correspond à la limite mathématique P × e^(rt). Pour 10 000 USD à 5,00 % sur 10 ans, le simple rapporte 5 000,00 USD (15 000,00 total), le composé mensuel 6 470,10 USD (16 470,10) et le continu 6 487,21 USD (16 487,21).
+
+### Combien gagne-t-on réellement entre capitalisation annuelle, mensuelle et quotidienne ?
+
+Le gain décisif provient du passage de l'intérêt simple à la capitalisation annuelle (+1 288,95 USD sur 10 000 USD à 5 % sur 10 ans). Passer d'annuel (16 288,95 USD) à mensuel (16 470,10 USD) ajoute 181,15 USD, tandis que le quotidien (16 486,65 USD) n'apporte que 16,55 USD supplémentaires sur dix ans.
+
+### Comment la fiscalité annuelle et l'inflation pèsent-elles sur la capitalisation ?
+
+L'imposition annuelle des intérêts réduit le capital qui continue de fructifier, et l'inflation réduit le pouvoir d'achat réel. Sur 10 000 USD plus 250 USD/mois à 6,00 % mensuel sur 15 ans (55 000 USD versés), le solde brut atteint 97 245,61 USD, une taxe de 24 % le ramène à 84 458,02 USD (9 302,53 USD d'impôt) et 2,5 % d'inflation abaisse le pouvoir d'achat réel à 58 315,35 USD.
+
+### Comment convertir un taux nominal en taux effectif annuel (EAR / TAEG) ?
+
+Appliquez EAR = (1 + r/n)^n - 1 (ou e^r - 1 en continu). Un taux nominal de 5,00 % correspond à 5,000 % annuel, 5,0625 % semestriel, 5,0945 % trimestriel, 5,1162 % mensuel, 5,1267 % quotidien et 5,1271 % continu.
+
+### Quelle est la différence entre base exacte Act/365 et convention commerciale 30/360 ?
+
+Act/365 rapporte les jours exacts à 365, alors que la convention bancaire européenne 30/360 compte 30 jours par mois et 360 jours par an (180/360 = exactement 0,5 an). Sur 50 000 EUR à 4,50 % simple pendant 180 jours en 30/360, les intérêts atteignent exactement 1 125,00 EUR.
+
+### Quelle est la précision de la Règle des 72 face au temps de doublement logarithmique ?
+
+À 5,00 % capitalisé mensuellement (5,1162 % EAR), le doublement exact demande 13,89 ans. La Règle des 69,3 (13,86 ans) est quasi exacte en capitalisation fréquente, tandis que la Règle des 72 (14,40 ans) donne une estimation rapide utile.
+
+### Vaut-il mieux verser son épargne en début ou en fin de période ?
+
+Verser en début de mois ou d'année accorde une période entière de capitalisation supplémentaire à chaque dépôt, augmentant le capital final sur longue durée.
+
+### Quand utiliser cette Calculatrice d'Intérêts universelle plutôt qu'un simulateur dédié ?
+
+Utilisez cet outil universel pour comparer simultanément les 7 régimes de capitalisation, vérifier les conventions de jours Act/365 ou 30/360 et mesurer le frein fiscal et inflationniste ; préférez les calculateurs dédiés pour les livrets réglementés, comptes à terme ou emprunts amortissables.

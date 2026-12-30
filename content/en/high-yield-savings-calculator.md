@@ -1,100 +1,96 @@
 ---
-title: "High-Yield Savings Account (HYSA) Calculator"
+slug: high-yield-savings-calculator
+title: "High-Yield Savings Account (HYSA) Calculator (2026): APY, Tax & Promo Cliff"
 metaTitle: "High-Yield Savings (HYSA) Calculator 2026 — APY"
-description: "Calculate daily and monthly compound interest, after-tax yield, inflation-adjusted purchasing power, and promo-rate cliffs on your high-yield savings account."
 metaDescription: "2026 High-Yield Savings (HYSA) Calculator: convert APY vs. APR, compare 4.5% HYSA vs. 0.39% banks, deduct federal/state taxes & inflation, and export CSV."
-metaKeywords: "high yield savings calculator, hysa calculator, apy compound interest calculator, emergency fund savings calculator, fdic savings rates 2026, after tax savings yield, t-bill equivalent yield"
+category: "Financial"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "What is the difference between interest rate (APR) and APY on a high-yield savings account?"
-    answer: "The nominal interest rate (APR) is the base yearly rate before compounding, whereas APY (Annual Percentage Yield) reflects the total return you earn in one year after daily or monthly compounding is factored in. A 4.50% advertised APY with daily compounding corresponds to a 4.402% nominal APR, while a 4.50% nominal rate compounded daily produces a 4.602% APY. Our calculator's APY/APR toggle converts between both automatically so you never double-compound."
-  - question: "How much difference does daily compounding versus monthly compounding actually make on an HYSA?"
-    answer: "Much less than bank marketing suggests. On a $15,000 starting emergency fund with $300 added monthly at a 4.50% nominal rate over 5 years, daily compounding produces $38,932.43 compared with $38,920.60 for monthly compounding—a five-year gap of just $11.83. Headline APY, taxes, and avoiding teaser-rate cliffs matter far more than daily versus monthly accrual schedules."
-  - question: "Are high-yield savings account rates locked in, or can my bank cut my APY at any time?"
-    answer: "HYSA rates are variable and can adjust without advance notice whenever the Federal Reserve changes its federal funds target range. Unlike a fixed-rate Certificate of Deposit (CD), a high-yield savings account trades guaranteed rate lock-in for full penalty-free liquidity whenever you need cash."
-  - question: "How is HYSA interest taxed on Form 1099-INT, and does state income tax apply?"
-    answer: "Bank savings interest is taxed as ordinary income at both the federal and state levels in the calendar year it is credited. Banks issue Form 1099-INT whenever annual interest reaches $10 or more, though smaller amounts are still reportable. At a 24% federal and 5% state marginal rate (29% combined), a 4.50% HYSA nets 3.20% after tax."
-  - question: "When do U.S. Treasury Bills or Treasury ETFs (SGOV) beat an HYSA after taxes?"
-    answer: "U.S. Treasury interest is 100% exempt from state and local income taxes. For a saver in the 24% federal and 5% state brackets, a 4.50% HYSA has a state-tax-exempt Treasury Equivalent Yield of 4.20%—meaning any T-Bill or Treasury money market fund yielding above 4.20% puts more after-tax cash in your pocket."
-  - question: "How does FDIC or NCUA $250,000 deposit insurance work for joint accounts or larger balances?"
-    answer: "FDIC insurance (banks) and NCUA insurance (federal credit unions) protect up to $250,000 per depositor, per insured institution, per ownership category. A married couple holding a joint HYSA receives $500,000 in combined protection ($250,000 per co-owner). Savers holding larger cash reserves can stay fully insured by splitting balances across separate FDIC-chartered banks."
-  - question: "How do promotional teaser APYs and balance caps affect real HYSA earnings?"
-    answer: "A teaser offer paying 5.00% APY for 3 months before dropping to a 2.00% base rate yields a Year-1 blended APY of roughly 2.75%—often losing to a steady 4.25% account over 12 months. Similarly, an account advertising 5.00% APY capped at the first $5,000 (with 0.50% above the cap) yields just 2.00% blended on a $15,000 emergency fund."
-  - question: "How many months of expenses should I keep in a high-yield savings account?"
-    answer: "Most financial planners recommend holding 3 to 6 months of essential household expenses in an FDIC-insured HYSA (or 6 to 9 months for self-employed or single-income households), plus cash earmarked for goals within the next 1 to 3 years such as a home down payment, taxes, or a vehicle purchase."
+  - question: "How much more does a 4.25% HYSA earn than a 0.39% traditional savings account over 5 years?"
+    answer: "Starting with 25,000 USD and adding 500 USD/month over 5 years (55,000 USD contributed) in the 29% combined federal + state tax bracket, a 4.25% APY HYSA generates 9,075.79 USD gross interest (6,309.84 USD after taxes, ending at 61,309.84 USD). A traditional 0.39% bank earns just 552.91 USD net—giving the HYSA a +5,756.94 USD after-tax advantage."
+  - question: "What is the difference between advertised APY and nominal APR on a high-yield savings account?"
+    answer: "APR is the nominal annual rate before intra-year compounding, whereas APY (Annual Percentage Yield) reflects the effective annual return including daily or monthly compounding. For daily compounding (365/yr), a 4.25% advertised APY corresponds to a 4.1624% nominal APR."
+  - question: "How do federal and state taxes affect HYSA yield versus US Treasury Bills?"
+    answer: "HYSA interest is taxed as ordinary income at both federal and state levels (Form 1099-INT), whereas US Treasury Bill interest is exempt from state and local income taxes. In a 24% federal + 5% state bracket (29% combined), a 4.25% HYSA delivers 3.02% after tax—meaning a state-exempt T-Bill needs only 3.97% yield to match it."
+  - question: "Why can a 5.00% promotional teaser HYSA earn less than a steady 3.50% uncapped account?"
+    answer: "Teaser accounts often expire after 3–6 months and cap the top yield at 25,000–30,000 USD, paying just 2.00% on excess balances. On 25,000 USD plus 500 USD/month over 3 years, a 5.00% 6-month promo dropping to 3.50% with a 30,000 USD cap produces a 3.47% blended APY (45,533.14 USD after tax)—37.16 USD less than a clean uncapped 3.50% HYSA."
+  - question: "Does a high-yield savings account actually beat inflation after taxes in 2026?"
+    answer: "Only narrowly once taxes are deducted. At 4.25% APY and 29% combined tax, after-tax APY is 3.02%; against 2.5% inflation, your Fisher real after-tax yield is +0.50% (+996.02 USD real purchasing-power gain over 5 years on 55,000 USD contributed). At 3.47% blended APY, real after-tax return turns slightly negative (-0.04%)."
+  - question: "How does Germany's 1,000 EUR Sparer-Pauschbetrag protect Tagesgeld interest?"
+    answer: "In Germany, single savers receive a 1,000 EUR annual tax-free allowance (2,000 EUR for married couples) before 26.375% Abgeltungsteuer applies. On 20,000 EUR plus 300 EUR/month at 3.00% APR over 5 years (4,626.35 EUR gross interest), the allowance cuts total 5-year tax to just 68.23 EUR, preserving a 3.00% net APY."
+  - question: "How much of my high-yield savings balance is protected by FDIC or EU deposit insurance?"
+    answer: "US FDIC and NCUA insurance covers 250,000 USD per depositor, per insured bank, per ownership category (500,000 USD for joint accounts). European Deposit Guarantee Schemes (FGD / EdB) protect 100,000 EUR per depositor per bank (200,000 EUR joint). Split balances across separate charters if your cash exceeds these ceilings."
+  - question: "How many months of emergency expenses should I keep in an HYSA?"
+    answer: "Most financial planners target 3 to 6 months of essential living expenses (or 6 to 12 months for variable-income households). Starting with 25,000 USD against 5,000 USD/month expenses (5.0 months) and adding 500 USD/month at 4.25% APY reaches a 6-month buffer by Month 9 and 12.3 months by Year 5."
 ---
 
-Leaving an emergency fund or house down payment sitting at a traditional brick-and-mortar bank quietly costs households thousands of dollars. According to **2026 FDIC national rate data**, standard U.S. savings accounts average just **0.39% APY**, while major national branch banks often pay 0.01% to 0.05%. Over the same period, competitive FDIC-insured online **High-Yield Savings Accounts (HYSAs)** routinely pay **4.20% to 5.00% APY**—more than ten times the national average—with identical federal deposit insurance and zero stock-market risk.
+Parking an emergency fund or house down payment in a legacy 0.39% savings account silently costs thousands of dollars in lost interest. Yet comparing online **High-Yield Savings Accounts (HYSAs)**, European **Tagesgeld**, and French **Livrets** requires looking past headline APYs to evaluate **federal and state tax drag**, **state-exempt Treasury Bill equivalents**, **teaser-rate cliffs and balance caps**, **real inflation-adjusted purchasing power**, and **FDIC / EU deposit insurance limits**.
 
-Unlike generic compound-interest tools, this 2026 HYSA calculator natively separates **advertised APY from nominal APR**, models **federal and state 1099-INT taxes**, calculates your **state-exempt Treasury Equivalent Yield**, adjusts ending balances for **inflation**, benchmarks against a **traditional 0.39% bank**, and simulates **promotional teaser cliffs and balance caps**.
+Our **2026 High-Yield Savings (HYSA) Calculator** handles bidirectional **APY vs. APR conversion**, daily through annual compounding, 5 recurring deposit frequencies, **US 1099-INT, German Sparer-Pauschbetrag, French PFU/Livret A, and Spanish IRPF** tax engines, teaser cliffs and balance caps, emergency-fund runway tracking, and full CSV export.
 
-## Exact APY vs. Nominal APR Conversion and Monthly Cash-Flow Math
+## APY vs. Nominal APR Conversion Formula
 
-Under the federal Truth in Savings Act (Regulation DD), U.S. banks headline **APY** rather than raw nominal APR so savers can compare accounts accurately regardless of daily or monthly compounding. Most online HYSAs accrue interest **daily** (`n = 365`) on your end-of-day ledger balance and post credits once per **month**.
+Banks advertise **Annual Percentage Yield (APY)** because intra-year compounding makes APY slightly higher than the underlying nominal **Annual Percentage Rate (APR)**:
 
-Switching between **APY Mode** and **APR Mode** in the calculator applies the exact bidirectional conversion:
+$$\text{APY} = \left(1 + \frac{\text{APR}}{m}\right)^m - 1$$
 
-```text
-APR → APY:   APY = (1 + r / n)^n - 1
-APY → APR:   r   = n × [ (1 + APY)^(1 / n) - 1 ]
-Monthly Eq:  i_m = (1 + APY)^(1 / 12) - 1
-Ending FV:   FV  = P × (1 + i_m)^M  +  PMT × [ ((1 + i_m)^M - 1) / i_m ]
-```
+Where `m` is the number of compounding periods per year (`365` for daily HYSA compounding, `12` for monthly European crediting, `1` for annual). Conversely, given an advertised `APY`, nominal `APR = m × [(1 + APY)^(1/m) - 1]`. Compare broader cash and fixed-income vehicles using our [Savings Calculator](/en/calculators/savings-calculator), [CD Calculator](/en/calculators/cd-calculator), [Interest Calculator](/en/calculators/interest-calculator), [Compound Interest Calculator](/en/calculators/compound-interest-calculator), and [Simple Interest Calculator](/en/calculators/simple-interest-calculator).
 
-Because **APY Mode** derives `i_m` directly from your advertised APY (`4.50% APY → 4.402% daily APR`), you never accidentally double-compound an already-compounded bank quote. For deeper formula drills on lump-sum vs. periodic compounding, compare with our [Compound Interest Calculator](/en/calculators/compound-interest-calculator), [Savings Calculator](/en/calculators/savings-calculator), and [Interest Rate Calculator](/en/calculators/interest-rate-calculator).
+## Verified 2026 Global HYSA & Tagesgeld Benchmarks
 
-## Five-Year Emergency Fund Walkthrough ($15,000 Start + $300/Month)
+The table below reports exact engine outputs across five verified 2026 savings strategies:
 
-Suppose you keep **$15,000** as a core household cushion (`3.75 months` of `$4,000/month` expenses) and automate **$300 per month** at period-end over **5 years** (`60` months). Total cash deposited equals **$33,000** (`$15,000 + $300 × 60`).
+| 2026 Savings Profile (5-Yr Unless Noted) | Contributions | Gross / Net APY | Gross Interest / Tax Paid | After-Tax Ending | Real Ending (Real APY) | Extra Net vs. Legacy Bank |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **US HYSA 4.25% (25k + 500/m, 29% Tax)** | 55,000 USD | 4.25% / 3.02% | 9,075.79 / 2,577.26 USD | 61,309.84 USD | 54,188.97 USD (+0.50%) | **+5,756.94 USD** vs 0.39% |
+| **US Promo 5%->3.5% Cap 30k (3-Yr, 29%)** | 43,000 USD | 3.47% / 2.46% | 3,588.01 / 1,034.66 USD | 45,533.14 USD | 42,282.05 USD (-0.04%) | **+2,252.11 USD** (-37 vs clean) |
+| **DE Tagesgeld 3.00% APR (20k + 300/m)** | 38,000 EUR | 3.04% / 3.00% | 4,626.35 / 68.23 EUR | 42,557.65 EUR | 38,545.78 EUR (+0.98%) | **+3,976.62 EUR** vs 0.40% |
+| **FR Livret 3.00% PFU 30% (20k + 250/m)** | 35,000 EUR | 3.00% / 2.10% | 4,330.72 / 1,278.52 EUR | 37,983.21 EUR | 34,402.56 EUR (+0.10%) | **+2,501.17 EUR** vs 0.50% |
+| **ES Cuenta 3.00% TIN IRPF 19% (20k+250)** | 35,000 EUR | 3.04% / 2.46% | 4,394.01 / 824.08 EUR | 38,513.19 EUR | 34,542.60 EUR (+0.26%) | **+3,235.08 EUR** vs 0.25% |
 
-**Scenario 1 — Online HYSA at 4.50% Advertised APY (Daily Accrual, 24% Federal + 5% State Tax, 2.5% Inflation):**
+On our flagship US 4.25% HYSA benchmark (`25,000 USD` starting balance, `500 USD/month`), cash earns **2.85 USD/day** on Day 1 (**86.86 USD** in Month 1) and scales to **212.96 USD/month** by Month 60, averaging **105.16 USD/month** in net interest across the 5-year horizon. Meanwhile, your 5,000 USD/month emergency-fund runway expands from **5.0 months** to **12.3 months** (crossing the 6-month milestone in **Month 9**).
 
-1. **Exact Nominal APR Equivalent:** `365 × [(1.045)^(1/365) - 1] = 4.402% APR`.
-2. **Pre-Tax Ending Balance (`0%` Tax):** **`$38,790.26`** (**`$5,790.26`** gross interest earned).
-3. **After-Tax Ending Balance (`29%` Annual 1099-INT Settlement):** **`$37,020.63`** (**`$4,020.63`** net interest after **`$1,642.23`** cumulative federal and state tax). Your effective after-tax yield is **`3.20% APY`**.
-4. **Inflation-Adjusted Real Balance (`2.5%` CPI):** **`$32,720.84`** in Year-0 purchasing power—delivering a real after-tax APY of **`+0.68%`** and a positive real purchasing-power gain of **`+$805.07`** against inflation-adjusted contributions.
-5. **Emergency Fund Runway:** Grows from **3.8 months** today to **9.3 months** of expenses by Year 5, crossing the **6-month target ($24,000)** in **Month 24**.
+## Teaser Cliffs, Balance Caps & T-Bill Tax Arbitrage
 
-*(Note: If a bank quotes `4.50%` as a **nominal APR** instead of APY, switching the toggle to **APR Mode** yields `$38,920.60` pre-tax with monthly compounding and `$38,932.43` with daily compounding—just `$11.83` apart.)*
+Two subtle traps frequently erode real HYSA performance:
 
-**Scenario 2 — Traditional Big-Bank Savings at 0.39% FDIC Average APY:**
+- **Promo-Rate Cliffs & Caps:** A bank marketing "5.00% APY" for 6 months that drops to 3.50% afterward and caps balances above 30,000 USD at 2.00% delivers only **3.47% blended APY** over 3 years—netting **45,533.14 USD**, or **37.16 USD less** than a straightforward uncapped 3.50% account!
+- **T-Bill Tax-Equivalent Yield:** In high-tax states (5%–13.3%), state income tax takes a quiet bite out of HYSA interest. At 24% federal + 5% state tax, a **3.97% US Treasury Bill** matches a **4.25% HYSA** after tax because Treasuries skip state tax altogether. Compare fixed-income alternatives with our [Bond Calculator](/en/calculators/bond-calculator), [Interest Rate Calculator](/en/calculators/interest-rate-calculator), [APR Calculator](/en/calculators/apr-calculator), and [Income Tax Calculator](/en/calculators/income-tax-calculator).
 
-Using the exact same `$33,000` in deposits and `29%` tax bracket, the traditional bank ends at just **`$33,468.14` pre-tax** (`$468.14` gross interest). Moving that emergency fund to a `4.50%` HYSA captures **`+$5,322.11` extra pre-tax interest** (**`+$3,688.88` extra after tax**) with zero change to your budget.
+## Balancing Liquid Cash Against Long-Term Investing
 
-## 2026 Cash Vehicle Comparison: HYSA vs. CDs, Money Markets & T-Bills
+Keep 3–6 months of core expenses (verified in our [Budget Calculator](/en/calculators/budget-calculator)) inside an FDIC-insured HYSA, then deploy surplus cash beyond your near-term horizon into higher-compounding assets so inflation does not cap wealth creation. Model the full spectrum of cash-flow, inflation, and investment growth using our [Inflation Calculator](/en/calculators/inflation-calculator), [Investment Calculator](/en/calculators/investment-calculator), [Future Value Calculator](/en/calculators/future-value-calculator), [Present Value Calculator](/en/calculators/present-value-calculator), [Rule of 72 Calculator](/en/calculators/rule-of-72-calculator), [Net Worth Calculator](/en/calculators/net-worth-calculator), [Retirement Calculator](/en/calculators/retirement-calculator), [Early Retirement FIRE Calculator](/en/calculators/early-retirement-fire-calculator), [Roth IRA Calculator](/en/calculators/roth-ira-calculator), [401(k) Growth Calculator](/en/calculators/401k-growth-calculator), [Dividend Reinvestment Calculator](/en/calculators/dividend-reinvestment-calculator), and [Finance Calculator](/en/calculators/finance-calculator).
 
-High-yield savings accounts are ideal for liquid reserves, while fixed CDs and U.S. Treasuries serve distinct tax and rate-lock roles. Compare options alongside our [CD Calculator](/en/calculators/cd-calculator) and [Bond Calculator](/en/calculators/bond-calculator):
+## Frequently Asked Questions
 
-| Cash Account Type | Typical 2026 Yield | State Income Tax | Principal Safety | Liquidity & Access |
-| :--- | :--- | :--- | :--- | :--- |
-| **Traditional Bank Savings** | 0.01% – 0.39% APY | Fully Taxable | FDIC up to $250k | Instant branch & ATM |
-| **Online HYSA** | 4.20% – 5.00% APY | Fully Taxable | FDIC / NCUA up to $250k | 1–3 business days (ACH) |
-| **Fixed-Term CD (12–36 Mo)** | 4.00% – 4.75% APY | Fully Taxable | FDIC / NCUA up to $250k | Early withdrawal penalty |
-| **Treasury Money Market / SGOV** | 4.20% – 4.60% SEC Yield | Mostly State-Exempt | U.S. Treasury Backed | Next-day settlement (T+1) |
-| **3- to 6-Month U.S. T-Bills** | 4.25% – 4.55% Yield | 100% State & Local Exempt | Full Faith & Credit of U.S. | Maturity or secondary sale |
+### How much more does a 4.25% HYSA earn than a 0.39% traditional savings account over 5 years?
 
-## After-Tax Yield, Treasury Equivalence & Five Mistakes to Avoid
+Starting with 25,000 USD and adding 500 USD/month over 5 years (55,000 USD contributed) in the 29% combined federal + state tax bracket, a 4.25% APY HYSA generates 9,075.79 USD gross interest (6,309.84 USD after taxes, ending at 61,309.84 USD). A traditional 0.39% bank earns just 552.91 USD net—giving the HYSA a +5,756.94 USD after-tax advantage.
 
-Because bank interest is taxed as ordinary income, your true after-tax and state-exempt equivalent yields follow two concise formulas:
+### What is the difference between advertised APY and nominal APR on a high-yield savings account?
 
-```text
-After-Tax HYSA APY        = APY × (1 - Federal Rate - State Rate)
-Treasury Equivalent Yield = After-Tax HYSA APY / (1 - Federal Rate)
-```
+APR is the nominal annual rate before intra-year compounding, whereas APY (Annual Percentage Yield) reflects the effective annual return including daily or monthly compounding. For daily compounding (365/yr), a 4.25% advertised APY corresponds to a 4.1624% nominal APR.
 
-For a household in the **24% federal** and **5% state** brackets (`29%` combined), a **4.50% HYSA** nets **`3.20%` after tax** (`4.50% × 0.71`). Dividing `3.195%` by `0.76` produces a **Treasury Equivalent Yield of `4.20%`**: any 3-month T-Bill or Treasury ETF paying `4.40%` nets **`3.34%` after tax**, beating the `4.50%` HYSA cleanly for savers in California, New York, New Jersey, or Oregon.
+### How do federal and state taxes affect HYSA yield versus US Treasury Bills?
 
-Avoid five common HYSA traps before opening an account:
+HYSA interest is taxed as ordinary income at both federal and state levels (Form 1099-INT), whereas US Treasury Bill interest is exempt from state and local income taxes. In a 24% federal + 5% state bracket (29% combined), a 4.25% HYSA delivers 3.02% after tax—meaning a state-exempt T-Bill needs only 3.97% yield to match it.
 
-1. **Ignoring Variable-Rate Risk:** Banks cut HYSA APYs quickly after Fed rate reductions. If you want a locked return for 12–36 months on non-emergency cash, pair your HYSA with a CD ladder using our [CD Calculator](/en/calculators/cd-calculator).
-2. **Falling for Teaser Cliffs & Balance Caps:** Use the **Promo Cliff & Compare** tab to test offers like "5.00% APY for 3 months, then 1.50%" or "5.00% up to $5,000"—steady no-hoop HYSAs almost always win over 12+ months.
-3. **Over-Holding Cash Beyond 6 Months:** Once your emergency fund and near-term goals (like a house deposit via our [Down Payment Calculator](/en/calculators/down-payment-calculator)) are funded, excess capital typically compounds faster in diversified equities modeled in our [Investment Calculator](/en/calculators/investment-calculator) or [Dividend Reinvestment Calculator](/en/calculators/dividend-reinvestment-calculator).
-4. **Forgetting ACH Settlement Lag:** External ACH transfers typically take 1–3 business days. Keep one month of recurring bills in your checking account to prevent overdrafts.
-5. **Breaching FDIC Limits:** Keep individual balances (principal plus interest) below **$250,000** per FDIC-chartered bank—or **$500,000** for joint ownership—and watch the calculator's automatic Deposit Insurance status badge.
+### Why can a 5.00% promotional teaser HYSA earn less than a steady 3.50% uncapped account?
 
-## Related Financial & Savings Calculators
+Teaser accounts often expire after 3–6 months and cap the top yield at 25,000–30,000 USD, paying just 2.00% on excess balances. On 25,000 USD plus 500 USD/month over 3 years, a 5.00% 6-month promo dropping to 3.50% with a 30,000 USD cap produces a 3.47% blended APY (45,533.14 USD after tax)—37.16 USD less than a clean uncapped 3.50% HYSA.
 
-Plan every stage of your cash reserve, tax optimization, and long-term wealth strategy with these verified tools:
+### Does a high-yield savings account actually beat inflation after taxes in 2026?
 
-- **Cash & Fixed-Income Tools:** [Savings Calculator](/en/calculators/savings-calculator) · [CD Calculator](/en/calculators/cd-calculator) · [Compound Interest Calculator](/en/calculators/compound-interest-calculator) · [Interest Calculator](/en/calculators/interest-calculator) · [Simple Interest Calculator](/en/calculators/simple-interest-calculator) · [Interest Rate Calculator](/en/calculators/interest-rate-calculator) · [Bond Calculator](/en/calculators/bond-calculator)
-- **Taxes, Purchasing Power & Budgeting:** [Inflation Calculator](/en/calculators/inflation-calculator) · [Income Tax Calculator](/en/calculators/income-tax-calculator) · [Budget Calculator](/en/calculators/budget-calculator) · [Currency Calculator](/en/calculators/currency-calculator)
-- **Goals & Long-Term Investing:** [Down Payment Calculator](/en/calculators/down-payment-calculator) · [College Cost Calculator](/en/calculators/college-cost-calculator) · [Future Value Calculator](/en/calculators/future-value-calculator) · [Present Value Calculator](/en/calculators/present-value-calculator) · [Investment Calculator](/en/calculators/investment-calculator) · [Dividend Reinvestment Calculator](/en/calculators/dividend-reinvestment-calculator) · [Retirement Calculator](/en/calculators/retirement-calculator) · [401(k) Calculator](/en/calculators/401k-calculator) · [Roth IRA Calculator](/en/calculators/roth-ira-calculator)
+Only narrowly once taxes are deducted. At 4.25% APY and 29% combined tax, after-tax APY is 3.02%; against 2.5% inflation, your Fisher real after-tax yield is +0.50% (+996.02 USD real purchasing-power gain over 5 years on 55,000 USD contributed). At 3.47% blended APY, real after-tax return turns slightly negative (-0.04%).
+
+### How does Germany's 1,000 EUR Sparer-Pauschbetrag protect Tagesgeld interest?
+
+In Germany, single savers receive a 1,000 EUR annual tax-free allowance (2,000 EUR for married couples) before 26.375% Abgeltungsteuer applies. On 20,000 EUR plus 300 EUR/month at 3.00% APR over 5 years (4,626.35 EUR gross interest), the allowance cuts total 5-year tax to just 68.23 EUR, preserving a 3.00% net APY.
+
+### How much of my high-yield savings balance is protected by FDIC or EU deposit insurance?
+
+US FDIC and NCUA insurance covers 250,000 USD per depositor, per insured bank, per ownership category (500,000 USD for joint accounts). European Deposit Guarantee Schemes (FGD / EdB) protect 100,000 EUR per depositor per bank (200,000 EUR joint). Split balances across separate charters if your cash exceeds these ceilings.
+
+### How many months of emergency expenses should I keep in an HYSA?
+
+Most financial planners target 3 to 6 months of essential living expenses (or 6 to 12 months for variable-income households). Starting with 25,000 USD against 5,000 USD/month expenses (5.0 months) and adding 500 USD/month at 4.25% APY reaches a 6-month buffer by Month 9 and 12.3 months by Year 5.

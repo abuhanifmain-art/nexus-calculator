@@ -1,74 +1,101 @@
 ---
-title: "Calculatrice de Salaire"
+slug: salary-calculator
+title: "Calculatrice de Salaire (2026) : Horaire, 35h/151,67h, 13e Mois & TJM"
 metaTitle: "Calculatrice de Salaire 2026 — Horaire & Annuel"
-description: "Convertissez votre rémunération (horaire, journalier, hebdo, 2 semaines, 12/13/14 mois, annuel) aux 35h/38h/40h/42h avec estimation du net, comparateur d'offres et TJM indépendant."
 metaDescription: "Calculatrice de salaire 2026 : conversion taux horaire, 151,67h (35h), 12 ou 13 mois, paie aux 2 semaines, estimation du net, comparateur d'offres et TJM CSV."
-metaKeywords: "calculatrice de salaire 2026, convertisseur taux horaire annuel, salaire 151.67 heures, salaire 13 mois, tjm independant, paie aux deux semaines"
+category: "Financial"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Pourquoi un salaire mensuel aux 35 heures en France repose-t-il sur 151,67 heures ?"
-    answer: "Une année civile comporte 52 semaines réparties sur 12 mois, soit 4,3333 semaines par mois en moyenne (et non 4 semaines). La mensualisation légale française multiplie 35 h × 52 ÷ 12 = 151,67 heures mensuelles."
-  - question: "Quelle est la différence entre paie aux deux semaines (26) et paie bimensuelle (24) au Canada ?"
-    answer: "Une paie aux deux semaines (Québec / Canada) tombe tous les 14 jours (26 versements/an, dont deux mois à 3 paies). Une paie bimensuelle tombe deux fois par mois à dates fixes (24 versements/an), chacun étant supérieur de 8,33 % pour un même annuel."
-  - question: "Comment convertir un salaire versé sur 13 mois (France / Suisse) ou 14 mois ?"
-    answer: "Saisissez soit votre enveloppe annuelle brute complète, soit votre mensualité en sélectionnant « Mensuel (13 mois FR/CH) » ou « Mensuel (14 mois) » : le tableau affiche simultanément les équivalents en 12, 13 et 14 mensualités."
-  - question: "Comment passer du salaire brut au salaire net estimé dans la calculatrice ?"
-    answer: "Utilisez le curseur de cotisations et impôts (environ 22 % à 25 % de cotisations salariales dans le privé en France avant prélèvement à la source) pour afficher immédiatement le brut, les retenues et le net estimé sur toutes les périodes."
-  - question: "À quoi servent les semaines non rémunérées pour un indépendant ou contractuel ?"
-    answer: "Un salarié bénéficiant de congés payés laisse ce champ à 0 (52 semaines payées). Un contractuel prenant 4 semaines sans facturation ramène son année rémunérée à 48 semaines, ce qui baisse son annuel de 7,69 % à taux horaire constant."
-  - question: "Comment calculer son TJM (Taux Journalier Moyen) équivalent salarié ?"
-    answer: "Dans l'onglet « Salarié vs. Indépendant (TJM) », indiquez le brut annuel salarié visé, les semaines non facturées, les charges sociales, la mutuelle et le taux d'occupation facturable pour obtenir le TJM et le taux horaire minimums requis."
-  - question: "Pourquoi multiplier un salaire hebdomadaire par 4 fausse-t-il le revenu mensuel ?"
-    answer: "Parce qu'un mois moyen compte 4,3333 semaines. Multiplier par 4 omet quatre semaines entières par an, soit une sous-estimation de 7,69 % (291,67 €/mois oubliés sur 45 500 €/an)."
-  - question: "Comment comparer une offre en télétravail à une offre mieux payée en présentiel ?"
-    answer: "L'onglet « Comparateur Offres & Trajet » intègre le temps de trajet aller-retour quotidien et les frais annuels de transport pour révéler le taux horaire réel effectif de chaque offre."
+  - question: "Combien représente un salaire annuel de 45 000 EUR aux 35 heures (151,67h) en 2026 ?"
+    answer: "Sur la base légale française de 35 heures par semaine (151,67 heures par mois, soit 1 820 heures par an), 45 000 EUR brut par an équivalent à 24,73 EUR/heure, 173,08 EUR/jour, 3 750,00 EUR brut/mois sur 12 mois ou 3 461,54 EUR sur 13 mois. Avec 23 % de cotisations salariales, le net avant impôt s'élève à 34 650 EUR/an (2 887,50 EUR/mois sur 12 mois ou 2 665,38 EUR sur 13 mois)."
+  - question: "Pourquoi le calcul mensuel aux 35 heures utilise-t-il 151,67 heures ?"
+    answer: "La mensualisation légale répartit 35 heures sur 52 semaines divisées par 12 mois : (35 × 52) / 12 = 151,6667 heures par mois. Cela garantit une paie mensuelle lissée quelle que soit la longueur du mois."
+  - question: "Comment un poste en télétravail à 80 000 USD peut-il battre une offre sur site à 90 000 USD ?"
+    answer: "Les trajets consomment à la fois du temps non rémunéré et du budget transport. L'offre à distance à 80 000 USD (3 semaines de congés, 1 960 heures) rapporte 40,82 USD/heure effectifs. L'offre sur site à 90 000 USD avec 2 heures de trajet quotidien (500 h/an) et 3 600 USD de frais retombe à 86 400 USD sur 2 500 heures engagées, soit 34,56 USD/heure (6,26 USD/heure de moins)."
+  - question: "Quel TJM (taux journalier moyen) indépendant équivaut à un salaire de 80 000 USD ?"
+    answer: "Un salarié à 80 000 USD touche 38,46 USD/heure nominal, mais un indépendant finance ses charges patronales (6 120 USD), sa prévoyance, ses frais de structure et ses jours non facturables. Pour couvrir 99 720 USD de chiffre d'affaires sur 195,5 jours facturables (1 564 heures), le TJM d'équilibre atteint 510,08 USD/jour (63,76 USD/heure, soit +65,8 %)."
+  - question: "Quelle différence entre une rémunération sur 12 mois, 13 mois ou 14 mois ?"
+    answer: "Le brut annuel reste inchangé : diviser par 13 ou 14 mois abaisse la mensualité ordinaire en échange d'une ou deux primes annuelles. Sur 60 000 EUR brut, la mensualité passe de 5 000,00 EUR (12 mois) à 4 615,38 EUR (13 mois) ou 4 285,71 EUR (14 mois)."
+  - question: "Comment les semaines sans solde modifient-elles le taux horaire implicite ?"
+    answer: "Deux semaines sans solde ramènent le volume annuel de 2 080 à 2 000 heures (base 40 h). Pour 75 000 USD annuels, le taux horaire implicite passe de 36,06 USD à 37,50 USD/heure, et un salarié horaire perd 3 000 USD par rapport à 52 semaines payées."
+  - question: "Quelle est la différence entre paie aux 2 semaines (26 paies) et bimensuelle (24 paies) ?"
+    answer: "Au Canada et aux États-Unis, la paie bihebdomadaire verse 26 chèques par an (2 884,62 USD brut pour 75 000 USD) avec deux mois à 3 paies, tandis que la paie bimensuelle verse 24 chèques fixes par an (3 125,00 USD brut), soit 8,3 % de plus par versement régulier."
+  - question: "Comment les déductions avant impôt améliorent-elles le salaire net ?"
+    answer: "Les cotisations retraite ou santé déduites avant impôt réduisent l'assiette imposable. Sur 75 000 USD à 24 % de taux effectif, 6 000 USD pré-impôt ramènent l'impôt de 18 000 USD à 16 560 USD (1 440 USD d'économie fiscale directe)."
 ---
 
-Comparer deux offres d'emploi en France, en Belgique, en Suisse ou au Canada — ou chiffrer un passage vers le statut d'indépendant — impose de ramener chaque rémunération sur une base homogène. Notre **Calculatrice de Salaire 2026** réunit trois modules en temps réel : **(1) Convertisseur Brut & Net sur 9 Fréquences** (horaire, journalier, hebdo, aux 2 semaines 26×, bimensuel 24×, mensuel 12×, 13× et 14×, annuel + export CSV), **(2) Comparateur d'Offres avec Temps de Trajet**, et **(3) Calculateur de TJM Indépendant Équivalent Salarié**. Complétez votre analyse avec notre [Calculatrice Salaire Horaire en Annuel](/fr/calculatrices/calculatrice-de-salaire-horaire-en-annuel), la [Calculatrice Salaire Annuel en Horaire](/fr/calculatrices/calculatrice-de-salaire-annuel-en-horaire) et la [Calculatrice Salaire Bihebdomadaire](/fr/calculatrices/calculatrice-de-salaire-bihebdomadaire).
+Convertir avec exactitude un salaire entre **taux horaire, journalier, hebdomadaire, bihebdomadaire (26 paies), mensuel 12/13/14 mois et annuel** est indispensable pour comparer deux contrats, négocier une augmentation ou fixer son **TJM (taux journalier moyen)** de consultant indépendant. Les écarts de durée légale du travail (35 h en France, 38 h en Belgique, 38,5 h en Allemagne, 40 h en Amérique du Nord, 42 h en Suisse) et le temps de trajet modifient profondément votre véritable rémunération horaire.
 
----
+Notre **Calculatrice de Salaire 2026** réunit trois modules : un **convertisseur 9 fréquences brut et net** avec matrice internationale des durées hebdomadaires, un **comparateur de deux offres d'emploi intégrant trajets et congés**, et un **simulateur d'équivalence salarié / indépendant (TJM)** avec export CSV.
 
-## 1. Formules Exactes de Conversion Salariale (151,67 h & 13 Mois)
+## Formule de Conversion Salaire Annuel vers Taux Horaire
 
-Avec `S_eff = 52 − Semaines Sans Solde`, toute saisie est d'abord convertie en **Salaire Brut Annuel ($R_{\text{ann}}$)** :
+Le taux horaire brut `W_hourly` issu d'un salaire annuel `S_annual` intègre votre durée hebdomadaire `H_week` et d'éventuelles semaines sans solde `U` :
 
-$$R_{\text{ann}} = T_h \times H_{\text{sem}} \times S_{\text{eff}}, \qquad R_{12} = \frac{R_{\text{ann}}}{12}, \qquad R_{13} = \frac{R_{\text{ann}}}{13}, \qquad R_{2\text{sem}} = \frac{R_{\text{ann}}}{26}$$
+$$W_{\text{hourly}} = \frac{S_{\text{annual}}}{(52 - U) \times H_{\text{week}}}$$
 
-- **Mensualisation française (35 h) :** `35 × 52 ÷ 12 = 151,67 h/mois`.
-- **Simulation fiscale dédiée :** Pour affiner cotisations sociales et impôt sur le revenu, utilisez le [Calculateur Salaire Brut Net](/fr/calculatrices/calculateur-salaire-brut-net), la [Calculatrice Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu) et le [Calculateur Heures Supplémentaires](/fr/calculatrices/calculateur-heures-supplementaires).
+Aux **35 heures françaises** sans semaine non payée (`U = 0`), la base est de `1 820` heures par an (`151,67` heures mensuelles) ; aux **40 heures**, elle atteint `2 080` heures (`173,33` heures mensuelles). Pour des conversions dédiées, explorez notre [Calculatrice de Salaire Horaire en Annuel](/fr/calculatrices/calculatrice-de-salaire-horaire-en-annuel), notre [Calculatrice de Salaire Annuel en Horaire](/fr/calculatrices/calculatrice-de-salaire-annuel-en-horaire) et notre [Calculatrice de Salaire Bihebdomadaire](/fr/calculatrices/calculatrice-de-salaire-bihebdomadaire).
 
----
+## Repères Salariaux Vérifiés en 2026 (FR, US, DE et ES)
 
-## 2. Exemple Chiffré Vérifié : 45 500 € Bruts/An aux 35 Heures
+Le tableau suivant rassemble les résultats exacts de notre moteur selon quatre standards de durée hebdomadaire et de prélèvements :
 
-1. **Base de travail :** `35 h` sur `5 jours` (`7,00 h/jour`), `151,67 h/mois`, `1 820 h/an` (52 semaines payées).
-2. **Équivalences brutes exactes :**
-   - **Mensuel (12 mois) :** **3 791,67 €/mois** · **Mensuel (13 mois) :** **3 500,00 €/mois**
-   - **Hebdomadaire :** **875,00 €** · **Aux 2 semaines (26) :** **1 750,00 €** · **Bimensuel (24) :** **1 895,83 €**
-   - **Journalier :** **175,00 €/jour** · **Horaire :** **25,00 €/heure**
-3. **Effet de 4 semaines sans solde (`48 semaines`) :** À 25,00 €/h aux 35 h, le revenu annuel passe de `45 500 €` à **42 000,00 €** (`-3 500 €` soit `-7,69 %`).
+| Repère 2026 (Brut Annuel) | Durée (Heures/An) | Horaire Brut / Net | 2 Semaines (26×) B / N | Mensuel 12× B / N | Mensuel 13× B / N | Net Annuel (% Net) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **France 45 000 EUR (35h, 23 %)** | 35,0 h (1 820 h) | 24,73 / 19,04 EUR | 1 730,77 / 1 332,69 EUR | 3 750,00 / 2 887,50 EUR | 3 461,54 / 2 665,38 EUR | 34 650 EUR (77,0 %) |
+| **Allemagne 60 000 EUR (38,5h, 39 %)** | 38,5 h (2 002 h) | 29,97 / 18,28 EUR | 2 307,69 / 1 407,69 EUR | 5 000,00 / 3 050,00 EUR | 4 615,38 / 2 815,38 EUR | 36 600 EUR (61,0 %) |
+| **Espagne 42 000 EUR (40h, 23,5 %)** | 40,0 h (2 080 h) | 20,19 / 15,45 EUR | 1 615,38 / 1 235,77 EUR | 3 500,00 / 2 677,50 EUR | 3 230,77 / 2 471,54 EUR | 32 130 EUR (76,5 %) |
+| **US 75 000 USD (24 %, 6k Pré-Imp.)** | 40,0 h (2 080 h) | 36,06 / 25,21 USD | 2 884,62 / 2 016,92 USD | 6 250,00 / 4 370,00 USD | 5 769,23 / 4 033,85 USD | 52 440 USD (69,9 %) |
+| **US 75 000 USD (+2 Sem. Sans Solde)** | 40,0 h (2 000 h) | 37,50 / 26,22 USD | 2 884,62 / 2 016,92 USD | 6 250,00 / 4 370,00 USD | 5 769,23 / 4 033,85 USD | 52 440 USD (69,9 %) |
 
----
+Affinez vos estimations de fiscalité, heures supplémentaires, commissions ou pourboires sur notre [Calculateur Salaire Brut/Net](/fr/calculatrices/calculateur-salaire-brut-net), la [Calculatrice Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu), le [Calculateur Impôt Mariage](/fr/calculatrices/calculateur-impot-mariage), le [Calculateur Heures Supplémentaires](/fr/calculatrices/calculateur-heures-supplementaires), le [Calculateur de Commission](/fr/calculatrices/calculateur-de-commission) et le [Calculateur de Pourboire](/fr/calculatrices/calculateur-de-pourboire).
 
-## 3. Comparatif des Standards de Temps de Travail Francophones (45 500 €/an)
+## Comparateur d'Offres : Télétravail vs Trajet Quotidien
 
-| Régime de Référence | Heures / Sem. | Heures / Mois | Semaines Payées | Taux Horaire | Taux Journalier (5 j) | Salaire Mensuel (12×) |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **France (durée légale)** | 35,0 h | 151,67 h | 52 | **25,00 €** | 175,00 € | 3 791,67 € |
-| **Belgique (temps plein)** | 38,0 h | 164,67 h | 52 | **23,03 €** | 175,00 € | 3 791,67 € |
-| **Allemagne / Autriche** | 38,5 h | 166,83 h | 52 | **22,73 €** | 175,00 € | 3 791,67 € |
-| **Canada / Québec** | 40,0 h | 173,33 h | 52 | **21,88 €** | 175,00 € | 3 791,67 € |
-| **Suisse (moyenne)** | 42,0 h | 182,00 h | 52 | **20,83 €** | 175,00 € | 3 791,67 € |
+Un salaire facial supérieur de 10 000 USD peut réduire votre taux horaire réel lorsque les déplacements s'allongent :
 
----
+- **Offre A (Télétravail — 80 000 USD, 3 semaines de congés, 0 trajet) :** 49 semaines travaillées = **1 960 heures engagées** -> **40,82 USD/heure** effectifs.
+- **Offre B (Sur site — 90 000 USD, 2 semaines de congés, 120 min/jour de trajet, 3 600 USD/an de transport) :** 2 000 heures de travail + **500 heures de trajet** = **2 500 heures engagées** et **86 400 USD** nets de frais de transport -> **34,56 USD/heure** effectifs (valeur implicite du temps de trajet : **22 500 USD/an**).
+- **Verdict :** **L'Offre A l'emporte de +6,26 USD/heure** (+18,1 % de rendement horaire réel).
 
-## 4. Transformer son Salaire en Budget et Capacité d'Emprunt
+## Équivalence Salarié vs TJM Indépendant / Freelance
 
-Reportez votre net mensuel dans notre [Calculateur de Budget](/fr/calculatrices/calculateur-budget), le [Calculateur de Loyer](/fr/calculatrices/calculateur-de-loyer) et le [Calculateur Ratio d'Endettement](/fr/calculatrices/calculateur-ratio-endettement) pour vérifier le plafond HCSF de 35 %.
+Pour dégager l'équivalent d'un poste salarié à **80 000 USD** (**38,46 USD/heure** nominal), un indépendant doit facturer **99 720 USD** de chiffre d'affaires afin de financer les charges patronales (**6 120 USD**), la mutuelle et les frais généraux. Répartis sur **195,5 jours facturables** (46 semaines, **1 564 heures**), le tarif d'équilibre ressort à **510,08 USD/jour (TJM)** ou **63,76 USD/heure**, soit une majoration indispensable de **+65,8 %**.
 
----
+## Transformer son Salaire Net en Patrimoine Durable
 
-## Calculateurs de Salaire, Impôts et Finances Associés
+Traduisez votre revenu net mensuel en budget maîtrisé et objectifs d'épargne grâce au [Calculateur de Budget](/fr/calculatrices/calculateur-budget), au [Calculateur d'Abordabilité Maison](/fr/calculatrices/calculateur-abordabilite-maison), au [Calculateur Ratio d'Endettement](/fr/calculatrices/calculateur-ratio-endettement), à la [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne) et à la [Calculatrice de Compte d'Épargne à Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement). Projetez ensuite votre capitalisation retraite et votre pouvoir d'achat avec la [Calculatrice de Croissance 401(k)](/fr/calculatrices/calculatrice-de-croissance-401k), la [Calculatrice Roth IRA](/fr/calculatrices/calculatrice-roth-ira), la [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite), la [Calculatrice FIRE Retraite Anticipée](/fr/calculatrices/calculatrice-fire-retraite-anticipee), la [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes), la [Calculatrice Inflation](/fr/calculatrices/calculatrice-inflation), le [Calculateur de Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net) et la [Calculatrice Financière](/fr/calculatrices/calculatrice-financiere).
 
-- **Salaire, Paie et Temps :** [Horaire en Annuel](/fr/calculatrices/calculatrice-de-salaire-horaire-en-annuel) · [Annuel en Horaire](/fr/calculatrices/calculatrice-de-salaire-annuel-en-horaire) · [Salaire Bihebdomadaire](/fr/calculatrices/calculatrice-de-salaire-bihebdomadaire) · [Salaire Brut Net](/fr/calculatrices/calculateur-salaire-brut-net) · [Heures Supplémentaires](/fr/calculatrices/calculateur-heures-supplementaires) · [Calculateur de Commission](/fr/calculatrices/calculateur-de-commission) · [Calculateur d'Heures](/fr/calculatrices/calculateur-d-heures)
-- **Impôts, Cotisations et Retraite :** [Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu) · [Impôt Mariage](/fr/calculatrices/calculateur-impot-mariage) · [Sécurité Sociale](/fr/calculatrices/calculateur-de-securite-sociale) · [Calculateur 401(k)](/fr/calculatrices/calculateur-401k) · [Calculatrice de Retraite](/fr/calculatrices/calculatrice-de-retraite) · [Calculatrice Roth IRA](/fr/calculatrices/calculatrice-roth-ira)
-- **Budget, Logement et Crédit :** [Calculateur de Budget](/fr/calculatrices/calculateur-budget) · [Calculateur de Loyer](/fr/calculatrices/calculateur-de-loyer) · [Ratio d'Endettement](/fr/calculatrices/calculateur-ratio-endettement) · [Épargne Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement) · [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne) · [Calculatrice d'Inflation](/fr/calculatrices/calculatrice-inflation) · [Prêt Personnel](/fr/calculatrices/calculateur-pret-personnel) · [Calculatrice de Paiement](/fr/calculatrices/calculatrice-de-paiement) · [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire)
+## Foire Aux Questions
+
+### Combien représente un salaire annuel de 45 000 EUR aux 35 heures (151,67h) en 2026 ?
+
+Sur la base légale française de 35 heures par semaine (151,67 heures par mois, soit 1 820 heures par an), 45 000 EUR brut par an équivalent à 24,73 EUR/heure, 173,08 EUR/jour, 3 750,00 EUR brut/mois sur 12 mois ou 3 461,54 EUR sur 13 mois. Avec 23 % de cotisations salariales, le net avant impôt s'élève à 34 650 EUR/an (2 887,50 EUR/mois sur 12 mois ou 2 665,38 EUR sur 13 mois).
+
+### Pourquoi le calcul mensuel aux 35 heures utilise-t-il 151,67 heures ?
+
+La mensualisation légale répartit 35 heures sur 52 semaines divisées par 12 mois : (35 × 52) / 12 = 151,6667 heures par mois. Cela garantit une paie mensuelle lissée quelle que soit la longueur du mois.
+
+### Comment un poste en télétravail à 80 000 USD peut-il battre une offre sur site à 90 000 USD ?
+
+Les trajets consomment à la fois du temps non rémunéré et du budget transport. L'offre à distance à 80 000 USD (3 semaines de congés, 1 960 heures) rapporte 40,82 USD/heure effectifs. L'offre sur site à 90 000 USD avec 2 heures de trajet quotidien (500 h/an) et 3 600 USD de frais retombe à 86 400 USD sur 2 500 heures engagées, soit 34,56 USD/heure (6,26 USD/heure de moins).
+
+### Quel TJM (taux journalier moyen) indépendant équivaut à un salaire de 80 000 USD ?
+
+Un salarié à 80 000 USD touche 38,46 USD/heure nominal, mais un indépendant finance ses charges patronales (6 120 USD), sa prévoyance, ses frais de structure et ses jours non facturables. Pour couvrir 99 720 USD de chiffre d'affaires sur 195,5 jours facturables (1 564 heures), le TJM d'équilibre atteint 510,08 USD/jour (63,76 USD/heure, soit +65,8 %).
+
+### Quelle différence entre une rémunération sur 12 mois, 13 mois ou 14 mois ?
+
+Le brut annuel reste inchangé : diviser par 13 ou 14 mois abaisse la mensualité ordinaire en échange d'une ou deux primes annuelles. Sur 60 000 EUR brut, la mensualité passe de 5 000,00 EUR (12 mois) à 4 615,38 EUR (13 mois) ou 4 285,71 EUR (14 mois).
+
+### Comment les semaines sans solde modifient-elles le taux horaire implicite ?
+
+Deux semaines sans solde ramènent le volume annuel de 2 080 à 2 000 heures (base 40 h). Pour 75 000 USD annuels, le taux horaire implicite passe de 36,06 USD à 37,50 USD/heure, et un salarié horaire perd 3 000 USD par rapport à 52 semaines payées.
+
+### Quelle est la différence entre paie aux 2 semaines (26 paies) et bimensuelle (24 paies) ?
+
+Au Canada et aux États-Unis, la paie bihebdomadaire verse 26 chèques par an (2 884,62 USD brut pour 75 000 USD) avec deux mois à 3 paies, tandis que la paie bimensuelle verse 24 chèques fixes par an (3 125,00 USD brut), soit 8,3 % de plus par versement régulier.
+
+### Comment les déductions avant impôt améliorent-elles le salaire net ?
+
+Les cotisations retraite ou santé déduites avant impôt réduisent l'assiette imposable. Sur 75 000 USD à 24 % de taux effectif, 6 000 USD pré-impôt ramènent l'impôt de 18 000 USD à 16 560 USD (1 440 USD d'économie fiscale directe).

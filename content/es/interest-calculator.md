@@ -1,79 +1,99 @@
 ---
-title: "Calculadora de Interés"
+slug: interest-calculator
+title: "Calculadora de Interés (2026): Simple, Compuesto, Continuo, TAE e Inflación"
 metaTitle: "Calculadora de Interés 2026 — Simple y Compuesto"
-description: "Calcula interés simple, compuesto y continuo con aportes mensuales o anuales, días Act/365 o 30/360, TAE efectiva, impuestos, inflación y exportación CSV."
 metaDescription: "Calculadora de interés 2026: simula interés simple, compuesto y continuo con aportes periódicos, TAE efectiva, impuestos, inflación y matriz de 7 modos."
-metaKeywords: "calculadora de interés 2026, interés compuesto, interés simple, capitalización continua, calcular TAE TEA, tasa nominal TIN, regla del 72, base 30/360"
+category: "Financial"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "¿Cuál es la diferencia fundamental entre el interés simple y el interés compuesto?"
-    answer: "El interés simple se calcula únicamente sobre el capital depositado durante todo el plazo, generando crecimiento lineal. El interés compuesto incorpora periódicamente los intereses devengados al capital principal para producir nuevos intereses de forma exponencial. En 15.000 € al 6 % durante 8 años, el interés simple logra 22.200,00 € frente a 24.212,14 € con capitalización mensual (+2.012,14 € adicionales)."
-  - question: "¿En qué se diferencian el TIN (tasa nominal) y la TAE o TEA (tasa efectiva)?"
-    answer: "El Tipo de Interés Nominal (TIN) es el porcentaje anual pactado antes de incorporar el efecto de las capitalizaciones intermedias. La Tasa Anual Equivalente (TAE o TEA) mide el rendimiento real al cabo de un año completo tras aplicar la frecuencia de liquidación: un 6,00 % TIN mensual equivale a una TAE efectiva del 6,1678 %."
-  - question: "¿Cuánto influye cambiar de capitalización anual a mensual, diaria o continua?"
-    answer: "El mayor salto se produce al pasar de simple a anual y de anual a mensual. En 15.000 € al 6 % durante 8 años, pasar de anual (23.907,72 €) a mensual (24.212,14 €) suma 304,42 €, mientras que pasar de diaria (24.240,16 €) a continua (24.241,12 €) añade apenas 0,96 € por convergencia matemática."
-  - question: "¿Qué es la capitalización continua y cuándo se emplea?"
-    answer: "La capitalización continua representa el techo matemático del interés compuesto cuando la frecuencia tiende a infinito (A = P × e^(r×t)). Se utiliza en finanzas cuantitativas, valoración de derivados, curva de tipos cupón cero y cálculo actuarial."
-  - question: "¿Cómo funcionan las bases de conteo de días Act/365 y 30/360?"
-    answer: "La convención Act/365 divide los días reales de calendario entre 365 (habitual en cuentas de ahorro y Letras del Tesoro), mientras que la base comercial 30/360 considera cada mes de 30 días y el año de 360 días (frecuente en descuentos comerciales y banca europea). Selecciona 'Días' en la calculadora para alternar entre ambas al instante."
-  - question: "¿Puedo incluir aportes mensuales o anuales e impuestos en la calculadora?"
-    answer: "Sí. El bloque de Aportes Periódicos Opcionales permite añadir ingresos mensuales y/o anuales al inicio o final de cada periodo, mientras que el bloque de Impuestos e Inflación descuenta la retención anual sobre intereses y muestra el saldo real ajustado por inflación junto con la tabla exportable a CSV."
-  - question: "¿Cómo afecta la inflación al rendimiento real de mis intereses?"
-    answer: "La inflación reduce el poder adquisitivo futuro. Aplicando la ecuación de Fisher — r_real = ((1 + TAE_neta) / (1 + inflación)) - 1 — una TAE del 6,1678 % con 2,50 % de inflación equivale a una rentabilidad real anual del 3,58 %."
-  - question: "¿Qué precisión tiene la Regla del 72 frente al tiempo exacto de duplicación?"
-    answer: "Dividir 72 entre el porcentaje anual estima los años necesarios para doblar un capital compuesto (al 6 %, 72 / 6 = 12,00 años frente al valor logarítmico exacto de 11,90 años en capitalización anual o 11,58 años en mensual). Nuestra calculadora muestra en directo el tiempo exacto, la Regla del 72 y la Regla del 69,3."
+  - question: "¿En qué se diferencian el interés simple, el compuesto y la capitalización continua?"
+    answer: "El interés simple se calcula únicamente sobre el capital inicial, el interés compuesto reinvierte los intereses en cada periodo (anual, trimestral, mensual o diario) y la capitalización continua representa el límite matemático P × e^(rt). En 10.000 USD al 5,00 % durante 10 años, el interés simple rinde 5.000,00 USD (15.000,00 total), el compuesto mensual 6.470,10 USD (16.470,10) y el continuo 6.487,21 USD (16.487,21)."
+  - question: "¿Cuánta diferencia real existe entre capitalizar anual, mensual o diariamente?"
+    answer: "El gran salto está al pasar de interés simple a compuesto anual (+1.288,95 USD en 10.000 USD al 5 % en 10 años). Pasar de anual (16.288,95 USD) a mensual (16.470,10 USD) suma 181,15 USD, y de mensual a diario (16.486,65 USD) añade solo 16,55 USD en toda una década."
+  - question: "¿Cómo reducen los impuestos y la inflación el rendimiento compuesto real?"
+    answer: "Pagar impuestos cada año merma el capital que sigue capitalizando y la inflación recorta el poder adquisitivo. En 10.000 USD más 250 USD/mes al 6,00 % mensual durante 15 años (55.000 USD aportados), el saldo bruto llega a 97.245,61 USD, un 24 % de impuestos lo baja a 84.458,02 USD (9.302,53 USD en impuestos) y un 2,5 % de inflación deja el poder adquisitivo real en 58.315,35 USD."
+  - question: "¿Cómo se convierte un tipo nominal (TIN) en TAE efectiva anual?"
+    answer: "Mediante TAE = (1 + r/n)^n - 1 (o e^r - 1 en modo continuo). Un 5,00 % nominal equivale a 5,000 % anual, 5,0625 % semestral, 5,0945 % trimestral, 5,1162 % mensual, 5,1267 % diario y 5,1271 % continuo."
+  - question: "¿Qué diferencia hay entre la base Act/365 y la convención bancaria 30/360?"
+    answer: "Act/365 divide los días reales entre 365, mientras que la base comercial 30/360 considera todos los meses de 30 días y el año de 360 días (180/360 = exactamente 0,5 años). En 50.000 EUR al 4,50 % simple durante 180 días bajo 30/360, los intereses suman exactamente 1.125,00 EUR."
+  - question: "¿Qué precisión ofrecen la Regla del 72 y la Regla del 69,3 frente al tiempo exacto de duplicación?"
+    answer: "Al 5,00 % mensual (5,1162 % TAE), la duplicación logarítmica exacta requiere 13,89 años. La Regla del 69,3 (13,86 años) se aproxima casi al milímetro en capitalización frecuente, mientras que la Regla del 72 (14,40 años) sirve como atajo mental."
+  - question: "¿Conviene aportar al inicio o al final de cada mes en un plan de ahorro?"
+    answer: "Aportar al principio del periodo (renta prepagable) concede a cada depósito un periodo adicional completo de intereses compuestos frente al aporte a final de mes."
+  - question: "¿Cuándo usar esta Calculadora de Interés universal frente a herramientas específicas?"
+    answer: "Esta calculadora es ideal para contrastar los 7 regímenes de capitalización a la vez, verificar convenciones de días Act/365 o 30/360 y medir el impacto conjunto de impuestos e inflación; usa calculadoras de ahorro, CD, bonos o préstamos cuando haya comisiones bancarias o cuadros de amortización."
 ---
 
-El interés representa el precio del dinero en el tiempo: constituye la remuneración del ahorrador o inversor y el coste financiero asumido al solicitar un préstamo o financiar compras a crédito. Medir con precisión el efecto de la **frecuencia de capitalización, los aportes periódicos, la retención fiscal y la inflación** resulta esencial para comparar depósitos, bonos, cuentas remuneradas y créditos sin caer en tasas comerciales engañosas.
+Ya sea para proyectar un plan de ahorro con aportaciones mensuales, comprobar un depósito a 180 días bajo base comercial 30/360 o evaluar cuánto poder adquisitivo sobrevive tras impuestos e inflación, entender la matemática exacta del interés marca la diferencia entre una estimación optimista y una proyección financiera sólida.
 
-Nuestra **Calculadora de Interés 2026** calcula simultáneamente los **siete regímenes matemáticos** (`Simple`, `Anual`, `Semestral`, `Trimestral`, `Mensual`, `Diaria` y `Continua`), admite plazos en **años, meses o días (`Act/365` y `30/360`)**, integra **aportaciones mensuales o anuales**, aplica **impuestos e inflación real (Fisher)** y genera tablas anuales o mensuales descargables en CSV.
+Nuestra **Calculadora de Interés 2026** compara en tiempo real los **7 modos de capitalización** (Simple, Anual, Semestral, Trimestral, Mensual, Diario y Continuo), permite operar en **Años, Meses o Días** (Act/365 y 30/360), añade aportaciones mensuales o anuales, calcula **TAE efectiva**, **saldo neto tras impuestos**, **poder adquisitivo real (Fisher)** y **tiempo exacto de duplicación**, con exportación en CSV.
 
-## Fórmulas fundamentales: interés simple, compuesto, continuo y tasa real
+## Fórmula Universal de Interés Compuesto con Aportes Periódicos
 
-Con capital inicial $P$, tasa nominal anual $r$ (decimal), plazo $t$ en años y $n \in \{1, 2, 4, 12, 365\}$ capitalizaciones anuales:
+Con capital inicial `P`, tipo nominal anual `r`, `n` periodos de capitalización por año, horizonte `t` en años y aporte periódico `PMT` al final de cada periodo, el saldo final bruto `A` es:
 
-```text
-Interés Simple:          A = P × (1 + r × t)                  I = P × r × t
-Compuesto Discreto:      A = P × (1 + r / n)^(n × t)          TAE = (1 + r / n)^n - 1
-Capitalización Continua: A = P × e^(r × t)                    TAE = e^r - 1
-Rentabilidad Real:       r_real = ((1 + TAE_neta) / (1 + π)) - 1
-```
+$$A = P\left(1 + \frac{r}{n}\right)^{nt} + PMT \cdot \frac{\left(1 + \frac{r}{n}\right)^{nt} - 1}{r/n}$$
 
-Puedes profundizar en casos especializados con nuestra [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto), [Calculadora de Interés Simple](/es/calculadoras/calculadora-de-interes-simple) y [Calculadora de Cuenta de Ahorros de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento).
+En interés simple el crecimiento es lineal (`P × (1 + r × t)`) y en capitalización continua converge a `P × e^(rt)`. Para análisis dedicados por régimen o despeje de tasas, utiliza también nuestra [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto), la [Calculadora de Interés Simple](/es/calculadoras/calculadora-de-interes-simple), la [Calculadora de Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes) y la [Calculadora TAE](/es/calculadoras/calculadora-tae).
 
-## Ejemplo práctico paso a paso: 15.000 € al 6,00 % durante 8 años
+## Matriz Comparativa de los 7 Modos (10.000 USD al 5,00 %, 10 Años)
 
-Supongamos una inversión de **15.000 €** a un tipo nominal del **6,00 %** ($r = 0,06$) durante **8 años** ($t = 8$) con `2,50 %` de inflación anual:
+A continuación comparamos los resultados exactos del motor (0 % impuestos, 2,5 % inflación anual):
 
-1. **Régimen de interés simple:** `I = 15.000 × 0,06 × 8 = 7.200,00 €` → **Saldo final `22.200,00 €`**.
-2. **Interés compuesto mensual (`n = 12`, `96` meses):**
-   - Tasa periódica mensual: `0,06 / 12 = 0,005` (`0,50 %`).
-   - Saldo final: `15.000 × (1,005)^96 =` **`24.212,14 €`** (`9.212,14 €` de intereses — **`+2.012,14 €`** extra frente al interés simple sin aportar un euro adicional).
-3. **TAE efectiva y rendimiento real (Fisher):**
-   - `TAE = (1,005)^12 - 1 =` **`6,1678 %`**.
-   - Con inflación del `2,50 %`: `r_real = (1,061678 / 1,025) - 1 =` **`+3,58 %`** anual real.
+| Modo de Capitalización | Periodos / Año | TAE Efectiva (EAR) | Interés Bruto | Saldo Final Bruto | Extra vs. Simple | Saldo Real (2,5 % IPC) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Interés Simple** | Ninguno | 5,0000 % | 5.000,00 USD | 15.000,00 USD | 0,00 USD | 11.717,98 USD |
+| **Anual (1×)** | 1 | 5,0000 % | 6.288,95 USD | 16.288,95 USD | +1.288,95 USD | 12.724,90 USD |
+| **Semestral (2×)** | 2 | 5,0625 % | 6.386,16 USD | 16.386,16 USD | +1.386,16 USD | 12.800,85 USD |
+| **Trimestral (4×)** | 4 | 5,0945 % | 6.436,19 USD | 16.436,19 USD | +1.436,19 USD | 12.839,93 USD |
+| **Mensual (12×)** | 12 | 5,1162 % | 6.470,10 USD | 16.470,10 USD | +1.470,10 USD | 12.866,41 USD |
+| **Diaria (365×)** | 365 | 5,1267 % | 6.486,65 USD | 16.486,65 USD | +1.486,65 USD | 12.879,34 USD |
+| **Continua (`e^(rt)`)** | Infinito | 5,1271 % | 6.487,21 USD | 16.487,21 USD | +1.487,21 USD | 12.879,78 USD |
 
-## Matriz comparativa de los 7 modos (15.000 €, 6,00 %, 8 años)
+Al 5,00 % mensual, el interés compuesto aporta **39,3 %** del saldo final y **+1.470,10 USD** adicionales sobre el interés simple, con un tiempo exacto de duplicación de **13,89 años** (contrastable en nuestra [Calculadora Regla del 72](/es/calculadoras/calculadora-regla-del-72)). Sin embargo, un 2,5 % de inflación erosiona **3.603,68 USD**, situando el saldo real en **12.866,41 USD**.
 
-| Frecuencia | Períodos (`n`) | TAE Efectiva | Interés Total | Saldo Final | Extra vs. Simple |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Simple** | — | 6,0000 % | 7.200,00 € | 22.200,00 € | 0,00 € |
-| **Anual** | 1 | 6,0000 % | 8.907,72 € | 23.907,72 € | +1.707,72 € |
-| **Semestral** | 2 | 6,0900 % | 9.070,60 € | 24.070,60 € | +1.870,60 € |
-| **Trimestral** | 4 | 6,1364 % | 9.154,86 € | 24.154,86 € | +1.954,86 € |
-| **Mensual** | 12 | 6,1678 % | 9.212,14 € | 24.212,14 € | +2.012,14 € |
-| **Diaria** | 365 | 6,1831 % | 9.240,16 € | 24.240,16 € | +2.040,16 € |
-| **Continua** | $\infty$ | 6,1837 % | 9.241,12 € | 24.241,12 € | +2.041,12 € |
+## Aportaciones Recurrentes, Impuestos e Inflación Real
 
-Pasar de capitalización anual a mensual añade **304,42 €**, mientras que saltar de diaria a continua agrega apenas **0,96 €**. El plazo y el tipo de interés pesan mucho más que diferencias técnicas entre liquidación diaria y continua.
+Combinar depósitos mensuales con retención anual demuestra el verdadero rendimiento neto:
 
-## Regla del 72, deudas rotativas y errores frecuentes
+- **Plan 15 Años US (`10.000 USD` + `250 USD/mes`, `6,00 %` mensual, `24 %` imp., `2,5 %` IPC):** Aportes totales **55.000 USD** -> saldo bruto **97.245,61 USD** (bono compuesto de **+13.108,11 USD** frente al simple), tras **9.302,53 USD** en impuestos el neto queda en **84.458,02 USD** (**4,69 %** TAE neta) y el valor real en **58.315,35 USD** (**2,13 %** real).
+- **Plan Europeo (`25.000 EUR` + `200 EUR/mes`, `4,00 %` anual, `10 años`, `26,375 %` imp., `2,0 %` IPC):** Aportes **49.000 EUR** -> bruto **66.345,29 EUR**, neto tras 4.381,37 EUR de impuestos **61.230,47 EUR** (**2,95 %** TAE neta) y real **50.230,31 EUR** (**+3.475,19 EUR** de ganancia real).
+- **Depósito Corto 30/360 (`50.000 EUR`, `4,50 %` simple, `180 días`):** Exactamente **1.125,00 EUR** de interés (saldo final **51.125,00 EUR**).
 
-- **Evalúa ofertas por su TAE / CAT y no solo por el TIN:** Los bancos anuncian la TAE en depósitos pero destacan el TIN en créditos; comprueba el coste real en nuestra [Calculadora TAE](/es/calculadoras/calculadora-tae).
-- **Cuidado con la capitalización diaria en tarjetas de crédito:** Un `24 %` nominal diario equivale a un **`27,11 %` TAE efectivo** si financias el saldo mes a mes (ver [Calculadora de Pago Mínimo de Tarjeta](/es/calculadoras/calculadora-de-pago-minimo-de-tarjeta-de-credito)).
-- **Incluye impuestos e inflación:** En España los intereses tributan entre el `19 %` y el `28 %` en la base del ahorro. Introduce tu retención y la inflación estimada (o revisa la [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion)) para ver tu poder adquisitivo real.
+## Ahorro, Inversión y Préstamos Relacionados
 
-## Calculadoras financieras relacionadas
+Aplica estos cálculos a productos concretos con la [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros), la [Calculadora de Cuenta de Ahorros de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento), la [Calculadora de CD](/es/calculadoras/calculadora-de-cd) y la [Calculadora de Bonos](/es/calculadoras/calculadora-de-bonos). Evalúa carteras e inversión a largo plazo mediante la [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones), la [Calculadora de Valor Futuro](/es/calculadoras/calculadora-valor-futuro), la [Calculadora de Valor Presente](/es/calculadoras/calculadora-valor-presente), la [Calculadora de CAGR](/es/calculadoras/calculadora-de-cagr), la [Calculadora de ROI](/es/calculadoras/calculadora-de-roi) y la [Calculadora de TIR](/es/calculadoras/calculadora-tir). Mide fiscalidad, inflación, jubilación y créditos en la [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion), la [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos), la [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion), la [Calculadora de Anualidad](/es/calculadoras/calculadora-anualidad), la [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos), la [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion) y la [Calculadora Financiera](/es/calculadoras/calculadora-financiera).
 
-- **Intereses y Ahorro:** [Calculadora de Cuenta de Alto Rendimiento (HYSA)](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento) · [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto) · [Calculadora de Interés Simple](/es/calculadoras/calculadora-de-interes-simple) · [Calculadora de Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes) · [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros) · [Calculadora de CD](/es/calculadoras/calculadora-de-cd) · [Calculadora de Bonos](/es/calculadoras/calculadora-de-bonos)
-- **Inversión y Valor del Dinero:** [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones) · [Calculadora de Reinversión de Dividendos](/es/calculadoras/calculadora-de-reinversion-de-dividendos) · [Calculadora de Valor Futuro](/es/calculadoras/calculadora-valor-futuro) · [Calculadora de Valor Presente](/es/calculadoras/calculadora-valor-presente) · [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion) · [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion)
-- **Préstamos, TAE y Presupuesto:** [Calculadora TAE](/es/calculadoras/calculadora-tae) · [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos) · [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion) · [Calculadora de Préstamo de Auto](/es/calculadoras/calculadora-prestamo-auto) · [Calculadora de Hipotecas](/es/calculadoras/calculadora-de-hipotecas) · [Calculadora de Pago Mínimo de Tarjeta](/es/calculadoras/calculadora-de-pago-minimo-de-tarjeta-de-credito) · [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto)
+## Preguntas Frecuentes
+
+### ¿En qué se diferencian el interés simple, el compuesto y la capitalización continua?
+
+El interés simple se calcula únicamente sobre el capital inicial, el interés compuesto reinvierte los intereses en cada periodo (anual, trimestral, mensual o diario) y la capitalización continua representa el límite matemático P × e^(rt). En 10.000 USD al 5,00 % durante 10 años, el interés simple rinde 5.000,00 USD (15.000,00 total), el compuesto mensual 6.470,10 USD (16.470,10) y el continuo 6.487,21 USD (16.487,21).
+
+### ¿Cuánta diferencia real existe entre capitalizar anual, mensual o diariamente?
+
+El gran salto está al pasar de interés simple a compuesto anual (+1.288,95 USD en 10.000 USD al 5 % en 10 años). Pasar de anual (16.288,95 USD) a mensual (16.470,10 USD) suma 181,15 USD, y de mensual a diario (16.486,65 USD) añade solo 16,55 USD en toda una década.
+
+### ¿Cómo reducen los impuestos y la inflación el rendimiento compuesto real?
+
+Pagar impuestos cada año merma el capital que sigue capitalizando y la inflación recorta el poder adquisitivo. En 10.000 USD más 250 USD/mes al 6,00 % mensual durante 15 años (55.000 USD aportados), el saldo bruto llega a 97.245,61 USD, un 24 % de impuestos lo baja a 84.458,02 USD (9.302,53 USD en impuestos) y un 2,5 % de inflación deja el poder adquisitivo real en 58.315,35 USD.
+
+### ¿Cómo se convierte un tipo nominal (TIN) en TAE efectiva anual?
+
+Mediante TAE = (1 + r/n)^n - 1 (o e^r - 1 en modo continuo). Un 5,00 % nominal equivale a 5,000 % anual, 5,0625 % semestral, 5,0945 % trimestral, 5,1162 % mensual, 5,1267 % diario y 5,1271 % continuo.
+
+### ¿Qué diferencia hay entre la base Act/365 y la convención bancaria 30/360?
+
+Act/365 divide los días reales entre 365, mientras que la base comercial 30/360 considera todos los meses de 30 días y el año de 360 días (180/360 = exactamente 0,5 años). En 50.000 EUR al 4,50 % simple durante 180 días bajo 30/360, los intereses suman exactamente 1.125,00 EUR.
+
+### ¿Qué precisión ofrecen la Regla del 72 y la Regla del 69,3 frente al tiempo exacto de duplicación?
+
+Al 5,00 % mensual (5,1162 % TAE), la duplicación logarítmica exacta requiere 13,89 años. La Regla del 69,3 (13,86 años) se aproxima casi al milímetro en capitalización frecuente, mientras que la Regla del 72 (14,40 años) sirve como atajo mental.
+
+### ¿Conviene aportar al inicio o al final de cada mes en un plan de ahorro?
+
+Aportar al principio del periodo (renta prepagable) concede a cada depósito un periodo adicional completo de intereses compuestos frente al aporte a final de mes.
+
+### ¿Cuándo usar esta Calculadora de Interés universal frente a herramientas específicas?
+
+Esta calculadora es ideal para contrastar los 7 regímenes de capitalización a la vez, verificar convenciones de días Act/365 o 30/360 y medir el impacto conjunto de impuestos e inflación; usa calculadoras de ahorro, CD, bonos o préstamos cuando haya comisiones bancarias o cuadros de amortización.
