@@ -651,8 +651,24 @@ export function BondCalculatorView({ calcDef }: BondCalculatorViewProps) {
               role="img"
               aria-label={t('pvBarTitle')}
             >
-              {pvBar.cPct > 0 && <rect x={0} y={0} width={pvBar.cPct} height={7} fill="#0ea5e9" />}
-              {pvBar.pPct > 0 && <rect x={pvBar.cPct} y={0} width={pvBar.pPct} height={7} fill="#4f46e5" />}
+              {pvBar.cPct > 0 && (
+                <rect
+                  x={0}
+                  y={0}
+                  width={pvBar.cPct}
+                  height={7}
+                  className="fill-sky-500 dark:fill-sky-400"
+                />
+              )}
+              {pvBar.pPct > 0 && (
+                <rect
+                  x={pvBar.cPct}
+                  y={0}
+                  width={pvBar.pPct}
+                  height={7}
+                  className="fill-indigo-600 dark:fill-indigo-400"
+                />
+              )}
             </svg>
             <div className="mt-2.5 flex flex-wrap gap-x-5 gap-y-1 text-[11px] font-medium text-slate-700 dark:text-slate-300">
               <span className="flex items-center gap-1.5">
@@ -722,7 +738,8 @@ export function BondCalculatorView({ calcDef }: BondCalculatorViewProps) {
                   y1={curveSvg.parY}
                   x2={576}
                   y2={curveSvg.parY}
-                  stroke="#94a3b8"
+                  stroke="currentColor"
+                  className="text-slate-400 dark:text-slate-500"
                   strokeDasharray="4 3"
                 />
                 <text
@@ -738,7 +755,8 @@ export function BondCalculatorView({ calcDef }: BondCalculatorViewProps) {
                 <path
                   d={curveSvg.linePath}
                   fill="none"
-                  stroke="#2563eb"
+                  stroke="currentColor"
+                  className="text-blue-600 dark:text-blue-400"
                   strokeWidth={2.75}
                   strokeLinecap="round"
                   strokeLinejoin="round"
@@ -749,8 +767,7 @@ export function BondCalculatorView({ calcDef }: BondCalculatorViewProps) {
                   cx={curveSvg.curX}
                   cy={curveSvg.curY}
                   r={5.5}
-                  fill="#10b981"
-                  stroke="#ffffff"
+                  className="fill-emerald-500 dark:fill-emerald-400 stroke-white dark:stroke-slate-900"
                   strokeWidth={2}
                 />
 

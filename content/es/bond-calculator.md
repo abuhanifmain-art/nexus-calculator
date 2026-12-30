@@ -1,99 +1,119 @@
 ---
-title: "Calculadora de Bonos"
-metaTitle: "Calculadora de Bonos: Precio, TIR (YTM) y YTC (2026)"
-description: "Valore instrumentos de renta fija calculando el precio limpio y sucio, TIR (YTM), Duración Modificada, convexidad, cupón corrido, bonos callable (YTC) y rentabilidad neta."
+slug: bond-calculator
+title: "Calculadora de Bonos (2026): Precio Limpio, TIR (YTM), Duración y YTC"
+metaTitle: "Calculadora de Bonos 2026: Precio, TIR y Duración"
 metaDescription: "Calcula en 2026 el precio limpio/sucio de un bono, TIR (YTM), Duración Modificada, convexidad, cupón corrido, bonos callable (YTC) y rentabilidad neta."
-metaKeywords: "calculadora de bonos, precio teorico de un bono, rendimiento al vencimiento ytm, tir de un bono, rendimiento corriente current yield, renta fija cupones bajo la par"
+category: "Financial"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "¿Por qué baja el precio de mercado de un bono cuando suben los tipos de interés oficiales?"
-    answer: "Porque los cupones de un bono a tipo fijo ya emitido permanecen inalterados. Si el banco central sube los tipos y las nuevas emisiones ofrecen un cupón del 5 %, nadie pagará el 100 % del valor nominal por un bono antiguo que solo paga un 3 %. Para que ese bono antiguo resulte competitivo y ofrezca al nuevo comprador una rentabilidad total equivalente al 5 % de mercado, su precio de cotización en el mercado secundario debe caer por debajo de su valor nominal (bajo la par)."
-  - question: "¿Qué diferencia hay entre el Rendimiento Actual (Current Yield) y el Rendimiento al Vencimiento (YTM)?"
-    answer: "El Rendimiento Actual (Current Yield) divide únicamente el cupón anual entre el precio de compra actual, ignorando qué ocurrirá cuando el bono venza. En cambio, el Rendimiento al Vencimiento (YTM o TIR del bono) es la rentabilidad total anualizada que obtendrá si mantiene el título hasta su amortización final, ya que suma tanto el cobro de todos los cupones como la ganancia o pérdida de capital entre su precio de compra y el valor nominal reembolsado."
-  - question: "¿Qué significa comprar un bono bajo la par, a la par o sobre la par?"
-    answer: "Un bono cotiza a la par cuando su precio de mercado coincide exactamente con su valor nominal (por ejemplo, 1.000 € o 100 %). Cotiza bajo la par (con descuento) cuando su precio es inferior al nominal porque su cupón es menor que el interés actual del mercado. Cotiza sobre la par (con prima) cuando su precio supera el valor nominal porque paga un cupón superior a las tasas vigentes en el mercado."
-  - question: "¿Qué diferencia existe entre el precio limpio (clean price) y el precio sucio (dirty price) al comprar un bono?"
-    answer: "Las pantallas de cotización financiera muestran habitualmente el precio limpio (excluido el cupón en curso). Sin embargo, si compra un bono entre dos fechas de pago de cupón, deberá abonar al vendedor el llamado precio sucio o precio total de liquidación, que es igual al precio limpio más el cupón corrido (la fracción proporcional de intereses devengados desde el último pago de cupón hasta el día de la compra)."
-  - question: "¿La TIR al vencimiento (YTM) garantiza exactamente esa rentabilidad anual pase lo que pase?"
-    answer: "Solo bajo tres condiciones estrictas: que mantenga el bono en cartera hasta la fecha de vencimiento final, que el emisor no incurra en impago o reestructuración (riesgo de crédito) y que usted pueda reinvertir todos los cupones intermedios cobrados exactamente a esa misma tasa YTM. Si los tipos de interés bajan durante la vida del bono, sus cupones se reinvertirán a tasas menores, reduciendo ligeramente la rentabilidad realizada."
-  - question: "¿Qué miden exactamente la Duración Modificada, la Convexidad y el DV01?"
-    answer: "La Duración Modificada estima qué porcentaje varía el precio del bono ante un movimiento de +1 % (+100 puntos básicos) en los tipos de interés. La Convexidad positiva corrige esa aproximación lineal y hace que las ganancias cuando bajan los tipos superen a las pérdidas cuando suben de forma simétrica. El DV01 indica la variación monetaria exacta del bono por cada punto básico (0,01 %) de cambio en la TIR."
-  - question: "¿Por qué debo calcular la Yield to Call (YTC) y la Yield to Worst (YTW) en bonos rescatables?"
-    answer: "Si un bono corporativo cotiza sobre la par (por ejemplo, al 106,8 %) e incluye una opción de rescate anticipado (callable), el emisor suele recomprarlo en la primera fecha call cuando bajan los tipos, acortando el plazo para amortizar la prima pagada. La Yield to Worst (mínimo entre YTM y YTC) muestra la menor rentabilidad posible en ausencia de impago."
-  - question: "¿Cómo comparar una YTM semestral estadounidense frente a un bono anual europeo?"
-    answer: "Los bonos de EE. UU. cotizan una YTM nominal semestral (2 × tasa semestral). Para equipararla a un bono del Estado español o europeo con cupón anual, conviértala a tasa anual efectiva (EAY = (1 + YTM / 2)^2 − 1): un 6,00 % semestral equivale exactamente a un 6,09 % anual efectivo."
+  - question: "¿Cuál es la diferencia entre precio limpio y precio sucio de un bono?"
+    answer: "El precio limpio (clean price) es la cotización ex-cupón que muestran los mercados secundarios. El precio sucio (dirty price) suma el cupón corrido acumulado desde el último pago de intereses y representa el desembolso efectivo al liquidar la compra. En un bono semestral de 1.000 USD al 5 % a 925,61 USD limpio con 60 días transcurridos, el cupón corrido es 8,22 USD y el precio sucio asciende a 933,83 USD."
+  - question: "¿Por qué baja el precio de un bono cuando suben los tipos de interés?"
+    answer: "Al tener un cupón fijo, cuando el mercado exige una TIR superior en emisiones nuevas, los bonos antiguos deben abaratarse hasta que sus flujos descontados igualen la nueva rentabilidad exigida. En un bono corporativo a 10 años al 5 % (Duración Modificada 7,67 y convexidad 71,79), una subida de +100 pb reduce su precio limpio un 7,32 %, mientras que una caída de -100 pb lo impulsa un +8,04 %."
+  - question: "¿En qué se diferencian la TIR (YTM), el rendimiento corriente y la tasa efectiva anual?"
+    answer: "El rendimiento corriente divide el cupón anual entre el precio limpio (50 / 951,27 = 5,26 % en un bono a 4 años al 5 % con TIR del 6,40 %), pero ignora la ganancia de capital al vencimiento. La TIR nominal (6,40 %) incorpora cupones más convergencia a la par, y la rentabilidad efectiva anual (EAY) capitaliza la frecuencia semestral hasta el 6,50 %."
+  - question: "¿Cuándo conviene fijarse en el Yield to Call (YTC) y el Yield to Worst (YTW)?"
+    answer: "Siempre que un bono rescatable (callable) cotice sobre la par (con prima), el emisor puede amortizarlo anticipadamente para refinanciarse más barato. En un bono municipal a 10 años al 5 % comprado a 1.068 USD con opción call al año 5 al 100 %, la TIR es del 4,16 %, pero el YTC cae al 3,51 %, que pasa a ser el Yield to Worst (YTW) real."
+  - question: "¿Qué miden la Duración de Macaulay, la Duración Modificada y el DV01?"
+    answer: "La Duración de Macaulay mide el plazo medio ponderado por valor actual de los flujos del bono (3,66 años en un bono semestral a 4 años al 5 % y 6,40 % TIR, o exactamente 10,00 años en un cupón cero a 10 años). La Duración Modificada (3,55) aproxima la caída porcentual por cada +1 % de tipos, y el DV01 (0,34 EUR por cada 1.000 EUR nominales) cuantifica el impacto por cada punto básico."
+  - question: "¿Por qué aporta valor la convexidad positiva en una cartera de renta fija?"
+    answer: "La convexidad positiva hace que el precio de un bono suba más cuando bajan los tipos de lo que cae cuando suben en igual magnitud. En un bono cupón cero a 10 años (convexidad 100,18), un recorte de -100 pb genera una plusvalía del +10,29 %, frente a una pérdida menor del -9,28 % ante un repunte de +100 pb."
+  - question: "¿Cómo tributan los cupones y la ganancia al vencimiento en España en 2026?"
+    answer: "En España, tanto los cupones periódicos como la diferencia entre precio de reembolso y adquisición tributan como rendimientos del capital mobiliario en la base del ahorro (tramo inicial del 19 % hasta 6.000 EUR). En un bono semestral a 4 años al 5 % con TIR bruta del 6,40 %, la retención del 19 % sitúa la TIR neta después de impuestos en el 5,20 %."
+  - question: "¿Qué ventajas y riesgos presenta un bono cupón cero frente a uno con cupón?"
+    answer: "Un bono cupón cero se compra con fuerte descuento (625,35 USD por cada 1.000 USD nominales a 10 años al 4,75 % TIR) y elimina el riesgo de reinversión de cupones intermedios. Sin embargo, al concentrar todo el cobro en el vencimiento final, su Duración Modificada (9,77) es muy superior y sufre mayor volatilidad si repuntan los tipos."
 ---
 
-A pesar de su denominación tradicional, la **renta fija** no ofrece un precio estático ni una rentabilidad única a menos que se comprenda su mecánica de actualización de flujos. Cuando un inversor adquiere un bono del Tesoro, una obligación del Estado o un bono corporativo en el mercado secundario, el rendimiento real depende de cuatro magnitudes: el **Valor Nominal ($VN$)** de reembolso, la **tasa de cupón anual ($c$)**, el **plazo hasta el vencimiento ($n$)** y el **precio de cotización vigente ($P_0$)**.
+Valorar correctamente un bono soberano, corporativo o municipal exige superar el dato superficial del cupón facial y analizar la relación exacta entre **precio limpio**, **precio sucio** (con cupón corrido), **TIR al vencimiento (YTM)**, **rentabilidad efectiva anual (EAY)**, **Duración Modificada**, **convexidad**, **Yield to Worst (YTW)** en bonos rescatables y **rentabilidad neta tras impuestos**.
 
-Esta calculadora resuelve de forma bidireccional la ecuación de valoración de bonos: permite hallar el precio teórico que debería pagar por una emisión dada su rentabilidad objetivo, o despejar la **Tasa Interna de Retorno o Rendimiento al Vencimiento (YTM)** a partir del precio al que cotiza hoy en el mercado.
+En 2026, con curvas de tipos normalizadas en Estados Unidos y la Eurozona, nuestra Calculadora de Bonos resuelve ambos sentidos con precisión institucional: calcula el precio justo a partir de una TIR objetivo o despeja la TIR exacta mediante cálculo numérico a partir de la cotización real de tu bróker, con soporte para cupones anuales, semestrales, trimestrales y mensuales.
 
-## Ecuaciones de Valoración de Renta Fija: Precio Teórico, Current Yield y TIR (YTM)
+## Fórmula de Valoración de Bonos
 
-Matemáticamente, un bono ordinario (*plain vanilla bond*) combina una **anualidad ordinaria** (la corriente de cupones periódicos) y un **pago único futuro** (la devolución del principal nominal al vencimiento).
+El precio limpio teórico de un bono de renta fija equivale a la suma del valor actual de todos sus cupones futuros más el valor actual del principal reembolsado al vencimiento:
 
-### 1. Precio Teórico del Bono ($P_0$)
-Si un bono con Valor Nominal $VN$ paga una tasa de cupón anual $c$ distribuida en $m$ pagos al año ($m = 1$ anual, $m = 2$ semestral, $m = 4$ trimestral), cada cupón periódico es $C = \frac{VN \times c}{m}$ durante $N = n \times m$ periodos. Descontando los flujos a una rentabilidad exigida al vencimiento $\text{YTM}$ (con tasa periódica $y = \frac{\text{YTM}}{m}$):
+$$P = \sum_{t=1}^{N} \frac{C}{(1 + y/m)^t} + \frac{F}{(1 + y/m)^N}$$
 
-$$P_0 = \sum_{t=1}^{N} \frac{C}{(1 + y)^t} + \frac{VN}{(1 + y)^N} = C \times \left[\frac{1 - (1 + y)^{-N}}{y}\right] + \frac{VN}{(1 + y)^N}$$
+En esta expresión, `P` representa el precio limpio, `C = F × (cupón / m)` es el cupón por periodo, `F` es el valor nominal a la par, `y` es la TIR nominal anual, `m` es la frecuencia de pago anual (`1` habitual en bonos soberanos europeos y `2` en bonos estadounidenses y muchos corporativos) y `N = años × m` es el número total de periodos.
 
-### 2. Rendimiento Corriente o Actual (*Current Yield - CY*)
-Mide únicamente la rentabilidad por cupón anual respecto al precio de mercado pagado, sin incluir la ganancia o pérdida de capital a vencimiento:
+Este descuento de flujos conecta directamente la renta fija con el análisis financiero clásico que puedes ampliar con nuestra [Calculadora de Valor Presente](/es/calculadoras/calculadora-valor-presente), [Calculadora de Valor Futuro](/es/calculadoras/calculadora-valor-futuro) y [Calculadora de TIR](/es/calculadoras/calculadora-tir), ya que la YTM es exactamente la tasa interna de retorno de mantener el título hasta su amortización reinvirtiendo los cupones a la misma tasa.
 
-$$CY = \frac{\text{Cupón Anual Total}}{P_0} = \frac{VN \times c}{P_0}$$
+## Escenarios Verificados de Renta Fija en 2026
 
-### 3. Rendimiento al Vencimiento (*Yield to Maturity - YTM*)
-Es la verdadera TIR del bono: la tasa de descuento que iguala el precio de mercado ($P_0$) con el valor presente de todos sus cobros futuros. Nuestro simulador despeja la YTM exacta mediante iteración numérica de Newton-Raphson, mientras que la aproximación analítica clásica para verificación rápida es:
+A continuación comparamos cuatro perfiles calculados directamente con nuestro motor financiero sobre un nominal de 1.000 unidades monetarias, contrastando bonos europeos, corporativos estadounidenses, municipales rescatables y cupón cero:
 
-$$\text{YTM}_{\text{aprox}} \approx \frac{(VN \times c) + \left(\frac{VN - P_0}{n}\right)}{\frac{VN + P_0}{2}}$$
+| Perfil del Bono (Nominal 1.000) | Cupón / Plazo | Precio Limpio | TIR Nominal (EAY) | Dur. Mod. / Convexidad | Impacto +100 / -100 pb | TIR Neta / TEY |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Bono Semestral ES (EUR, 19 %)** | 5,00 % / 4 años | 951,27 EUR | 6,40 % (6,50 %) | 3,55 / 15,03 | -3,48 % / +3,63 % | 5,20 % / 7,90 % |
+| **Corporativo US 10A (USD, 24 %)** | 5,00 % / 10 años | 925,61 USD | 6,00 % (6,09 %) | 7,67 / 71,79 | -7,32 % / +8,04 % | 4,59 % / 7,89 % |
+| **Callable Muni US 10A (Call 5A)** | 5,00 % / 10 años | 1.068,00 USD | 4,16 % (YTC 3,51 %) | 7,90 / 75,17 | -7,54 % / +8,29 % | 2,62 % / 6,12 % |
+| **Cupón Cero Strip 10A (USD)** | 0,00 % / 10 años | 625,35 USD | 4,75 % (4,81 %) | 9,77 / 100,18 | -9,28 % / +10,29 % | 3,79 % / 6,25 % |
 
-## Caso Práctico de Valoración: Bono Corporativo con Cupón Semestral
+En el ejemplo europeo de 4 años al 5 % semestral con TIR del 6,40 %, el precio limpio de **951,27 EUR** se descompone en **174,02 EUR** correspondientes al valor actual de los 8 cupones de 25 EUR y **777,25 EUR** del principal descontado. Quien mantiene el bono hasta vencimiento percibe 200,00 EUR en intereses más **48,73 EUR** de plusvalía por convergencia a la par, sumando **248,73 EUR** de retorno bruto.
 
-Analicemos la compra en el mercado secundario de una obligación corporativa con estas condiciones:
-* **Valor Nominal ($VN$):** $1.000\text{ €}$ (o $\$1.000\text{ USD}$).
-* **Tasa de cupón nominal ($c$):** $5{,}00\%$ anual, pagadero **semestralmente** ($m = 2$).
-* **Vencimiento remanente ($n$):** $4\text{ años}$ ($N = 4 \times 2 = 8\text{ semestres}$).
-* **Rentabilidad exigida por el mercado ($\text{YTM}$):** $6{,}40\%$ anual para deuda de igual calificación crediticia.
+## Precio Limpio, Precio Sucio y Cupón Corrido
 
-### Paso 1: Parametrización semestral
-Cada seis meses el título abona un cupón de $C = \frac{1.000 \times 0{,}05}{2} = 25{,}00\text{ €}$ ($50{,}00\text{ €/año}$), y la tasa de descuento semestral es $y = \frac{0{,}064}{2} = 0{,}032$ ($3{,}20\%$ por semestre).
+Los mercados de renta fija cotizan en **precio limpio** (ex-cupón) para evitar saltos artificiales el día del pago del cupón. Sin embargo, al comprar un bono entre dos fechas de cobro, el comprador abona al vendedor la fracción de interés ya devengada:
 
-### Paso 2: Descuento de los 8 cupones y del principal
-Con el factor de descuento del octavo semestre $(1 + 0{,}032)^{-8} \approx 0{,}777238$:
-1. **Valor Presente de los 8 cupones:**
-   $$VP_{\text{cupones}} = 25{,}00 \times \left[\frac{1 - 0{,}777238}{0{,}032}\right] = 25{,}00 \times 6{,}961321 = 174{,}03\text{ €}$$
-2. **Valor Presente del reembolso nominal ($1.000\text{ €}$):**
-   $$VP_{\text{principal}} = 1.000 \times 0{,}777238 = 777{,}24\text{ €}$$
-3. **Precio teórico de mercado ($P_0$):**
-   $$P_0 = 174{,}03\text{ €} + 777{,}24\text{ €} = 951{,}27\text{ €} \quad (95{,}127\% \text{ del nominal})$$
+- **Cálculo del cupón corrido:** `Cupón corrido = Cupón periódico × (Días transcurridos / Días del periodo)`.
+- **Ejemplo real (60 días transcurridos):** En el bono corporativo de 1.000 USD al 5 % semestral (cupón de 25 USD en 182,5 días) que cotiza a 925,61 USD limpios, el cupón corrido suma **8,22 USD**, elevando el **precio sucio** de liquidación a **933,83 USD**.
+- **Nota con gran descuento (45 días):** Un bono a 5 años al 5 % que cotiza a 800,00 USD limpios (TIR 10,21 %, EAY 10,47 %) incorpora **6,16 USD** de cupón corrido, fijando la liquidación en **806,16 USD**. El comprador recupera ese importe íntegro al cobrar el siguiente cupón completo.
 
-### Paso 3: Interpretación del descuento y del Current Yield
-El bono cotiza **bajo la par** ($951{,}27\text{ €} < 1.000\text{ €}$) porque su cupón ($5{,}00\%$) es menor que el rendimiento exigido hoy por el mercado ($6{,}40\%$). Su **Rendimiento Corriente ($CY$)** es:
+Si deseas contrastar el devengo lineal de intereses frente a la capitalización compuesta, utiliza nuestra [Calculadora de Interés Simple](/es/calculadoras/calculadora-de-interes-simple) y la [Calculadora de Interés Compuesto](/es/calculadoras/calculadora-interes-compuesto).
 
-$$CY = \frac{50{,}00\text{ €}}{951{,}27\text{ €}} = 5{,}256\%$$
+## Duración Modificada, Convexidad y Riesgo DV01
 
-Además del $5{,}26\%$ vía cupones, al vencer en 4 años el inversor recibirá $1.000\text{ €}$ por un bono que pagó a $951{,}27\text{ €}$, sumando una plusvalía a vencimiento de $+48{,}73\text{ €}$ que eleva su rentabilidad anualizada total (YTM) exactamente al **$6{,}40\%$**.
+La sensibilidad ante cambios en la política monetaria del BCE o la Reserva Federal se controla mediante tres métricas complementarias:
 
-## Régimen de Cotización: Bajo la Par, a la Par y Sobre la Par
+- **Duración de Macaulay:** Es el horizonte medio ponderado en años en el que recuperas tu inversión. En el bono europeo a 4 años es **3,66 años**; en el corporativo a 10 años, **7,90 años**; y en el cupón cero a 10 años coincide exactamente con el vencimiento (**10,00 años**).
+- **Duración Modificada y DV01:** La Duración Modificada (`Macaulay / (1 + y/m)`) estima la variación porcentual del precio ante un cambio de 100 puntos básicos. El **DV01** traduce ese riesgo a dinero contante por cada 0,01 %: **0,34 EUR** en el bono de 4 años frente a **0,71 USD** en el corporativo de 10 años.
+- **Ventaja de la convexidad positiva:** La curva precio-rentabilidad es convexa, no recta. Por eso, en el cupón cero a 10 años (convexidad 100,18), una bajada de tipos de -100 pb genera **+10,29 %** de beneficio, superando en 101 puntos básicos la caída de **-9,28 %** que produciría una subida simétrica de +100 pb.
 
-Esta tabla resume las relaciones matemáticas entre el precio de cotización y las métricas de rendimiento en renta fija:
+## Bonos Rescatables (YTC/YTW) y Fiscalidad Neta
 
-| Estado de Cotización del Bono | Relación Precio vs. Nominal | Jerarquía Matemática de Tasas | Composición del Retorno del Inversor | Convergencia a Vencimiento (Pull to Par) |
-| :--- | :--- | :--- | :--- | :--- |
-| **Bono Bajo la Par (Descuento)** | $P_0 < VN$ ($< 100\%$) | $\text{Cupón } c < CY < \text{YTM}$ | Cupones + Ganancia de capital a vencimiento | El precio sube gradualmente hacia $VN$ |
-| **Bono a la Par** | $P_0 = VN$ ($= 100\%$) | $\text{Cupón } c = CY = \text{YTM}$ | 100 % procedente del flujo de cupones | El precio se mantiene en torno a $VN$ |
-| **Bono Sobre la Par (Prima)** | $P_0 > VN$ ($> 100\%$) | $\text{Cupón } c > CY > \text{YTM}$ | Cupones altos − Pérdida de capital a vencimiento | El precio baja gradualmente hacia $VN$ |
-| **Bono Cupón Cero (Letra / Strip)** | $P_0 \ll VN$ (descuento puro) | $c = 0\% = CY < \text{YTM}$ | 100 % procedente de la diferencia $(VN - P_0)$ | Ascenso compuesto hasta alcanzar $VN$ |
+Dos errores frecuentes merman la rentabilidad real del ahorrador en renta fija:
 
-## Riesgos Operativos en Renta Fija: Duración, Cupón Corrido y Cláusulas Call
+- **Trampa del bono rescatable con prima:** Un bono municipal o corporativo que cotiza a **1.068 USD** con cupón del 5 % ofrece una TIR aparente del 4,16 %. No obstante, si el emisor tiene derecho a amortizarlo al 100 % en el año 5, el **Yield to Call (YTC)** cae al **3,51 %**. Utilizar siempre el **Yield to Worst (YTW)** evita pagar sobreprecios por rendimientos que desaparecerán al ejercerse la cláusula call.
+- **Impacto fiscal y alternativas de ahorro:** En España, una retención del 19 % en la base del ahorro reduce la TIR del 6,40 % al **5,20 % neto**; para inversores estadounidenses en el tramo del 32 %, un bono municipal exento al 4,16 % equivale a un **6,12 % TEY** gravable. Contrasta la rentabilidad neta de tus bonos frente a depósitos y liquidez con la [Calculadora de CD](/es/calculadoras/calculadora-de-cd), la [Calculadora de Cuenta de Ahorros de Alto Rendimiento](/es/calculadoras/calculadora-de-cuenta-de-ahorros-de-alto-rendimiento), la [Calculadora de Ahorros](/es/calculadoras/calculadora-de-ahorros) y la [Calculadora de Impuestos](/es/calculadoras/calculadora-de-impuestos).
 
-* **Sensibilidad a tipos y Duración Modificada:** Cuanto más largo sea el vencimiento ($n$) y más bajo el cupón ($c$), mayor será la **Duración Modificada**. Un bono a 20 años con cupón del 2 % tiene una duración modificada cercana a $15$, por lo que una subida de $1\%$ en los tipos de interés provocará una caída aproximada del $15\%$ en su precio de mercado.
-* **Bonos rescatables (*Callable Bonds*):** Muchas emisiones corporativas permiten al emisor amortizar anticipadamente el bono a un precio prefijado. Si los tipos caen, la empresa rescatará el título para refinanciarse más barato, limitando su plusvalía; verifique siempre el *Yield to Call (YTC)*.
-* **Fiscalidad entre cupones y ganancia de capital:** Los cupones periódicos tributan en el año de cobro como rendimiento del capital mobiliario, mientras que la plusvalía de un bono comprado bajo la par se difiere fiscalmente hasta su venta o amortización.
+## Integración de Bonos en una Cartera 2026
 
-## Calculadoras de Renta Fija e Inversión Relacionadas
+Una escalera de bonos (bond ladder) combinando vencimientos a 2, 4, 6 y 10 años equilibra liquidez periódica y protección frente a movimientos abruptos de tipos:
 
-- [Calculadora de Valor Presente](/es/calculadoras/calculadora-valor-presente) — Descuenta flujos futuros y pagos únicos para hallar su valor actual neto.
-- [Calculadora de Valor Futuro](/es/calculadoras/calculadora-valor-futuro) — Proyecta el capital acumulado al reinvertir cupones e intereses compuestos.
-- [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones) — Combina carteras de renta fija y renta variable con aportes periódicos.
-- [Calculadora de TIR (IRR)](/es/calculadoras/calculadora-tir) — Calcula la tasa interna de retorno exacta sobre flujos de caja irregulares.
-- [Calculadora de Reinversión de Dividendos](/es/calculadoras/calculadora-de-reinversion-de-dividendos) — Compara la bola de nieve de dividendos crecientes frente a cupones fijos.
+- **Crecimiento y poder adquisitivo:** Evalúa el rendimiento compuesto y el efecto de la inflación sobre tus cupones mediante la [Calculadora de Inversiones](/es/calculadoras/calculadora-de-inversiones), la [Calculadora de CAGR](/es/calculadoras/calculadora-de-cagr), la [Calculadora de ROI](/es/calculadoras/calculadora-de-roi), la [Calculadora Regla del 72](/es/calculadoras/calculadora-regla-del-72) y la [Calculadora de Inflación](/es/calculadoras/calculadora-de-inflacion).
+- **Tipos implícitos y financiación:** Comprueba tasas equivalentes y escenarios financieros globales en nuestra [Calculadora de Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes) y la [Calculadora Financiera](/es/calculadoras/calculadora-financiera).
+- **Planificación de jubilación y rentas:** Combina bonos individuales con fondos de acumulación o rentas periódicas en la [Calculadora de Jubilación](/es/calculadoras/calculadora-de-jubilacion), la [Calculadora de Anualidad](/es/calculadoras/calculadora-anualidad), la [Calculadora de Pagos de Anualidades](/es/calculadoras/calculadora-de-pagos-de-anualidades), la [Calculadora de Reinversión de Dividendos](/es/calculadoras/calculadora-de-reinversion-de-dividendos), la [Calculadora de Crecimiento 401(k)](/es/calculadoras/calculadora-de-crecimiento-401k) y la [Calculadora Roth IRA](/es/calculadoras/calculadora-roth-ira).
+
+## Preguntas Frecuentes
+
+### ¿Cuál es la diferencia entre precio limpio y precio sucio de un bono?
+
+El precio limpio (clean price) es la cotización ex-cupón que muestran los mercados secundarios. El precio sucio (dirty price) suma el cupón corrido acumulado desde el último pago de intereses y representa el desembolso efectivo al liquidar la compra. En un bono semestral de 1.000 USD al 5 % a 925,61 USD limpio con 60 días transcurridos, el cupón corrido es 8,22 USD y el precio sucio asciende a 933,83 USD.
+
+### ¿Por qué baja el precio de un bono cuando suben los tipos de interés?
+
+Al tener un cupón fijo, cuando el mercado exige una TIR superior en emisiones nuevas, los bonos antiguos deben abaratarse hasta que sus flujos descontados igualen la nueva rentabilidad exigida. En un bono corporativo a 10 años al 5 % (Duración Modificada 7,67 y convexidad 71,79), una subida de +100 pb reduce su precio limpio un 7,32 %, mientras que una caída de -100 pb lo impulsa un +8,04 %.
+
+### ¿En qué se diferencian la TIR (YTM), el rendimiento corriente y la tasa efectiva anual?
+
+El rendimiento corriente divide el cupón anual entre el precio limpio (50 / 951,27 = 5,26 % en un bono a 4 años al 5 % con TIR del 6,40 %), pero ignora la ganancia de capital al vencimiento. La TIR nominal (6,40 %) incorpora cupones más convergencia a la par, y la rentabilidad efectiva anual (EAY) capitaliza la frecuencia semestral hasta el 6,50 %.
+
+### ¿Cuándo conviene fijarse en el Yield to Call (YTC) y el Yield to Worst (YTW)?
+
+Siempre que un bono rescatable (callable) cotice sobre la par (con prima), el emisor puede amortizarlo anticipadamente para refinanciarse más barato. En un bono municipal a 10 años al 5 % comprado a 1.068 USD con opción call al año 5 al 100 %, la TIR es del 4,16 %, pero el YTC cae al 3,51 %, que pasa a ser el Yield to Worst (YTW) real.
+
+### ¿Qué miden la Duración de Macaulay, la Duración Modificada y el DV01?
+
+La Duración de Macaulay mide el plazo medio ponderado por valor actual de los flujos del bono (3,66 años en un bono semestral a 4 años al 5 % y 6,40 % TIR, o exactamente 10,00 años en un cupón cero a 10 años). La Duración Modificada (3,55) aproxima la caída porcentual por cada +1 % de tipos, y el DV01 (0,34 EUR por cada 1.000 EUR nominales) cuantifica el impacto por cada punto básico.
+
+### ¿Por qué aporta valor la convexidad positiva en una cartera de renta fija?
+
+La convexidad positiva hace que el precio de un bono suba más cuando bajan los tipos de lo que cae cuando suben en igual magnitud. En un bono cupón cero a 10 años (convexidad 100,18), un recorte de -100 pb genera una plusvalía del +10,29 %, frente a una pérdida menor del -9,28 % ante un repunte de +100 pb.
+
+### ¿Cómo tributan los cupones y la ganancia al vencimiento en España en 2026?
+
+En España, tanto los cupones periódicos como la diferencia entre precio de reembolso y adquisición tributan como rendimientos del capital mobiliario en la base del ahorro (tramo inicial del 19 % hasta 6.000 EUR). En un bono semestral a 4 años al 5 % con TIR bruta del 6,40 %, la retención del 19 % sitúa la TIR neta después de impuestos en el 5,20 %.
+
+### ¿Qué ventajas y riesgos presenta un bono cupón cero frente a uno con cupón?
+
+Un bono cupón cero se compra con fuerte descuento (625,35 USD por cada 1.000 USD nominales a 10 años al 4,75 % TIR) y elimina el riesgo de reinversión de cupones intermedios. Sin embargo, al concentrar todo el cobro en el vencimiento final, su Duración Modificada (9,77) es muy superior y sufre mayor volatilidad si repuntan los tipos.

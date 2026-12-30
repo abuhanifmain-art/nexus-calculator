@@ -1,90 +1,102 @@
 ---
-title: "Calculadora de Préstamos para Motos"
-metaTitle: "Calculadora de Préstamos para Motos: TAE y VFG (2026)"
-description: "Calcula la cuota mensual, TAE real, cuota balón (VFG), impacto de comisiones y cuadro de amortización para financiar motocicletas nuevas o usadas."
+slug: motorcycle-loan-calculator
+title: "Calculadora de Préstamos para Motos (2026): Cuota, TAE, Balón VFG y TCO"
+metaTitle: "Préstamo de Moto 2026: Cuota, TAE y Balón VFG"
 metaDescription: "Simula en 2026 la cuota mensual y TAE de tu moto nueva o usada. Compara plazos, cuota balón (VFG), gastos financiados, valor residual y coste real."
-metaKeywords: "calculadora préstamo moto, financiar motocicleta, calcular cuota moto, simulador financiación moto, préstamo moto TIN TAE, cuadro amortización moto"
+category: "Financial"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "¿Por qué los préstamos para motos suelen tener un interés más alto que los de coches?"
-    answer: "Las entidades financieras clasifican las motocicletas —especialmente las de media y alta cilindrada— como vehículos recreativos o de mayor siniestralidad. Su depreciación inicial y el riesgo de pérdida total hacen que la banca aplique un diferencial de entre 1 y 3 puntos porcentuales sobre los préstamos de automóvil estándar."
-  - question: "¿Qué conviene más: financiar en el concesionario con cuota final (Select/Multiopción) o pedir un préstamo bancario?"
-    answer: "La financiación con cuota balón o Valor Futuro Garantizado (VFG) reduce la cuota mensual durante los primeros 3 años, pero devenga intereses sobre el capital aplazado durante todo el contrato. Si planeas conservar la moto más de 4 años, un préstamo lineal bancario sin reserva de dominio ni seguros vinculados suele resultar entre un 15 % y un 25 % más económico en intereses totales."
-  - question: "¿Puedo incluir el equipamiento (casco, chaqueta, maletas) y el seguro dentro del préstamo de la moto?"
-    answer: "Los concesionarios permiten sumar accesorios originales y equipamiento al capital financiado, pero hacerlo encarece artículos de rápido desgaste al tipo TAE del crédito durante 4 o 5 años. Lo más eficiente es abonar el casco, las protecciones y la primera anualidad del seguro al contado dentro de tu presupuesto inicial."
-  - question: "¿Qué es la reserva de dominio en la financiación de una motocicleta y cómo me afecta?"
-    answer: "Es una cláusula inscrita en el Registro de Bienes Muebles mediante la cual la financiera conserva la titularidad dispositiva del vehículo hasta que pagas la última cuota. Mientras esté activa, no podrás transferir ni vender la moto a un particular sin liquidar antes el capital pendiente y solicitar la carta de cancelación."
-  - question: "¿Qué comisión máxima me pueden cobrar por amortizar anticipadamente el préstamo de mi moto?"
-    answer: "Bajo la normativa europea y española de créditos al consumo, la comisión por reembolso o amortización anticipada no puede superar el 1 % del capital reembolsado si falta más de un año para el vencimiento del contrato, o el 0,5 % si resta menos de doce meses. En Latinoamérica conviene revisar si el contrato penaliza prepagos o exige aviso previo."
-  - question: "¿Cuándo compensa un descuento al contado con préstamo bancario frente al 0 % del concesionario?"
-    answer: "Compara el porcentaje de descuento por pago al contado con el punto de equilibrio financiero de tu plazo y TIN. En una moto de 14.500 € con 3.000 € de entrada a 48 meses y un 6,49 % TIN bancario, cualquier descuento al contado superior al 9,6 % resulta más barato que financiar al 0 % sobre el precio de tarifa."
-  - question: "¿Qué entrada mínima conviene aportar para evitar patrimonio negativo los dos primeros años?"
-    answer: "Una motocicleta nueva pierde entre un 16 % y un 22 % de su valor comercial el primer año. Aportar al menos un 20 % de entrada y no superar los 48 meses evita que la deuda pendiente al mes 24 supere el valor de tasación en caso de venta anticipada o siniestro total."
-  - question: "¿Cómo afecta la cilindrada y tipo de moto al coste mensual real (TCO)?"
-    answer: "La cuota del préstamo es solo una parte del presupuesto: una deportiva de 600–1000 cc suele triplicar la prima de seguro a todo riesgo y duplicar el gasto en neumáticos frente a un scooter 125 cc o una cruiser. Incluye siempre seguro y mantenimiento mensual en la calculadora antes de firmar."
+  - question: "¿Cuál es la cuota mensual típica para financiar una moto trail de 11.500 EUR en 2026?"
+    answer: "Con 2.500 EUR de entrada, una comisión de apertura financiada del 2 % (180 EUR) y TIN del 7,50 % a 48 meses (9.180 EUR financiados), la cuota asciende a 221,96 EUR/mes con una TAE real del 8,53 %, 1.474,19 EUR en intereses y un coste mensual total motero (TCO con seguro y mantenimiento) de 336,96 EUR."
+  - question: "¿Cómo afecta la comisión de apertura financiada a la TAE real de un préstamo de moto?"
+    answer: "Sumar un 2 % de apertura al capital prestado eleva el principal y genera intereses sobre la propia comisión. En nuestro ejemplo trail de 11.500 EUR al 7,50 % TIN a 48 meses, los 180 EUR de comisión disparan la TAE efectiva al 8,53 % y elevan el coste financiero total a 1.654,19 EUR."
+  - question: "¿Cómo funciona la financiación multiopción con Valor Futuro Garantizado (VFG / cuota balón)?"
+    answer: "El contrato VFG aplaza una cuota final elevada (por ejemplo, 4.025 EUR a 36 meses en la moto de 11.500 EUR), bajando la cuota mensual a 185,51 EUR. Sin embargo, pagas intereses cada mes sobre esos 4.025 EUR aplazados: los intereses totales suben a 1.523,32 EUR frente a 1.062,08 EUR en un préstamo lineal de 36 meses."
+  - question: "¿Cuánto encarece financiar gastos de matriculación, transporte y equipamiento en el crédito?"
+    answer: "Incluir 1.400 USD de gastos de concesionario más 1.100 USD de casco y chaqueta en una moto de 12.000 USD a 60 meses al 8,99 % dispara el LTV al 104,2 %, sube la cuota de 207,54 USD a 259,42 USD, añade 613,03 USD de intereses extra y te mantiene en patrimonio negativo hasta el mes 22."
+  - question: "¿Cuándo conviene un préstamo personal sin reserva de dominio frente a la financiera de la marca?"
+    answer: "En motos deportivas (supersport) donde el banco exige seguro a todo riesgo (220 USD/mes frente a 55 USD a terceros), un préstamo personal al 12,75 % puede ahorrar hasta 5.176 USD en 36 meses frente a la financiera al 8,25 % si asumes el riesgo de daños propios."
+  - question: "¿Qué conviene más: financiación al 0 % o descuento por pago al contado más préstamo bancario?"
+    answer: "Depende del punto de equilibrio del descuento. En la moto trail de 11.500 EUR (48 meses al 7,50 % TIN), un descuento del 8 % (920 EUR) deja un coste de 11.877,55 EUR frente a 11.500 EUR al 0 %, ganando el 0 % salvo que el descuento supere el 10,83 %. En Alemania (14.500 EUR a 36 meses), un 10 % de descuento sí vence al 0 % por 412,84 EUR."
+  - question: "¿Qué motos conservan mejor su valor de reventa a los 24 meses?"
+    answer: "Las cruiser (74 %) y trail/adventure (73 %) retienen mejor su precio a los 2 años, seguidas de las naked (70 %) y scooter (69 %), mientras que las supersport sufren la mayor depreciación (65 %). En la trail de 11.500 EUR, el saldo al mes 24 (4.932,54 EUR) queda muy por debajo de su valor estimado (8.395 EUR)."
+  - question: "¿Cómo incluye la calculadora el coste real mensual motero (TCO)?"
+    answer: "Además de la cuota financiera, el panel suma tu prima mensual de seguro (todo riesgo o terceros) y el presupuesto de neumáticos, revisiones y kit de arrastre. En una supersport de 12.500 USD, la cuota (314,52 USD) representa solo el 50,0 % del TCO real de 629,52 USD/mes."
 ---
 
-Financiar la compra de una motocicleta exige analizar variables que van más allá de la cuota mensual anunciada en el concesionario. A diferencia de un turismo familiar, el crédito para las dos ruedas distingue entre un scooter urbano de 125 cc de uso diario y una moto deportiva o *trail* de más de 900 cc, aplicando primas de riesgo, comisiones de apertura, seguros vinculados y estructuras de valor residual que pueden duplicar el coste financiero si no se examina el cuadro de amortización completo.
+Financiar una motocicleta nueva o de segunda mano presenta trampas muy distintas a un coche: **comisiones de apertura financiadas que ocultan la TAE real**, **contratos multiopción con cuota balón (VFG)** que cobran intereses sobre el capital aplazado, **gastos de concesionario y equipamiento metidos en el crédito** y el fuerte impacto del **seguro a todo riesgo** sobre el presupuesto mensual real del motorista.
 
-Esta herramienta calcula con exactitud el pago mensual, el desembolso total de intereses y la evolución del capital pendiente para contrastar préstamos lineales frente a ofertas promocionales de marca.
+Nuestra **Calculadora de Préstamos para Motos (2026)** calcula la cuota mensual, la **TAE real**, el sobrecoste exacto de gastos y equipamiento financiados, la **curva de valor residual frente a deuda a 24 meses** según categoría (trail, naked, cruiser, supersport, scooter), la comparativa **Banco vs. Financiera de Marca vs. Préstamo Personal**, el punto de equilibrio **0 % vs. Descuento al Contado** y el **TCO mensual motero** con exportación CSV.
 
-## Cómo se calcula la cuota mensual al financiar una motocicleta
+## Fórmula de Cuota de Préstamo para Motos (Lineal y Balón VFG)
 
-La mayoría de los créditos para motocicletas en España y Latinoamérica utilizan el **sistema de amortización francés** de cuotas constantes. Cada pago mensual combina una parte destinada a cubrir los intereses generados por el saldo vivo de la deuda y otra destinada a amortizar el capital principal.
+Con un capital financiado `P` (incluyendo eventuales comisiones, impuestos y equipamiento financiado), tipo mensual `r = TIN / 12`, plazo de `n` meses y cuota balón o VFG `B` (`B = 0` en financiación lineal), la cuota mensual `M` es:
 
-La fórmula matemática que determina la mensualidad es:
+$$M = (P - B) \cdot \frac{r(1+r)^n}{(1+r)^n - 1} + B \cdot r$$
 
-$$C = P \cdot \frac{r(1 + r)^n}{(1 + r)^n - 1}$$
+Sin cuota balón (`B = 0`), equivale al préstamo de cuota constante de nuestra [Calculadora de Préstamo Auto](/es/calculadoras/calculadora-prestamo-auto), la [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos), la [Calculadora de Pagos](/es/calculadoras/calculadora-de-pagos) y la [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion). Con VFG (`B > 0`), el término `B × r` encarece los intereses totales porque devengas intereses cada mes sobre toda la cuota final diferida.
 
-Donde cada variable representa:
+## Escenarios Verificados de Financiación de Motos 2026
 
-* **$C$**: Cuota mensual constante a pagar.
-* **$P$**: Capital principal financiado. Se obtiene restando la entrada inicial y la tasación de tu moto usada al precio al contado, y sumando las comisiones o seguros que decidas financiar dentro del préstamo.
-* **$r$**: Tipo de interés periódico mensual, resultado de dividir el **TIN (Tipo de Interés Nominal)** anual en tanto por uno entre 12 meses ($r = \text{TIN} / 12$).
-* **$n$**: Número total de cuotas mensuales del contrato (habitualmente 24, 36, 48 o 60 meses).
+A continuación recogemos los resultados exactos del motor sobre seis perfiles reales en España, Europa y Estados Unidos:
 
-Para evaluar el coste real no basta con mirar el TIN. Debes fijarte siempre en la **TAE (Tasa Anual Equivalente)** o el **CAT (Costo Anual Total)** en países como México. Las financieras de marca suelen publicitar un TIN atractivo (por ejemplo, 5,95 %), pero al incorporar una comisión de apertura del 2 % al 3 %, gastos de inscripción de reserva de dominio y un seguro de vida obligatorio, la TAE real supera con facilidad el 9,5 % o el 11 %.
-
-## Ejemplo práctico: Financiación de una moto Trail de 11.500 € con entrada
-
-Supongamos que deseas comprar una motocicleta *trail* cuyo precio matriculada al contado es de **11.500 €** (o `USD 11,500`). Aportas una entrada inicial de **2.500 €**, por lo que necesitas cubrir **9.000 €**. La financiera del concesionario aplica una comisión de apertura del 2 % (**180 €**) que se suma al préstamo, dejando un capital financiado total ($P$) de **9.180 €** a un plazo de **48 meses** ($n = 48$) con un **TIN anual del 7,50 %**.
-
-1. **Interés mensual ($r$)**: Dividimos el TIN anual entre 12 meses: $0,075 / 12 = 0,00625$ (0,625 % mensual).
-2. **Factor de capitalización**: Calculamos $(1 + 0,00625)^{48} = (1,00625)^{48} = 1,348599$.
-3. **Cálculo de la cuota**:
-   $$C = 9.180 \cdot \frac{0,00625 \times 1,348599}{1,348599 - 1} = 9.180 \cdot \frac{0,0084287}{0,348599} = 9.180 \times 0,0241789 = 221,96\text{ €}$$
-4. **Desglose del primer mes**: En la primera cuota de **221,96 €**, los intereses suman $9.180 \times 0,00625 = 57,38\text{ €}$, mientras que **164,58 €** reducen deuda real.
-5. **Coste total de la operación**: En 48 cuotas abonarás $221,96 \times 48 = 10.654,08\text{ €}$. Sumando la entrada de 2.500 €, la motocicleta habrá costado **13.154,08 €**, lo que representa **1.654,08 €** entre intereses devengados (1.474,08 €) y comisión de apertura financiada (180 €).
-
-## Comparativa de modalidades de crédito según plazo y estructura
-
-La siguiente tabla compara las opciones habituales del mercado para una moto nueva de 10.000 € con un 20 % de entrada (8.000 € de principal base):
-
-| Modalidad de Financiación | Plazo Típico | TIN Orientativo | Cuota Mensual Aprox. | Cuota Final (Balón / VFG) | Coste Total de Intereses y Comisiones | Perfil Recomendado |
+| Perfil de Moto 2026 | Capital Financiado (LTV) | TIN / TAE Real | Plazo / Balón VFG | Cuota / TCO Mensual | Intereses Totales | Patrimonio Mes 24 (Máx. Negativo) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Préstamo lineal de concesionario** | 48 meses | 7,50 % | 193 € | 0 € | ~1.480 € | Quienes buscan tramitación rápida y conservar la moto a largo plazo |
-| **Multiopción / Select (Cuota Balón)** | 36 meses | 6,90 % | 132 € | 4.500 € (45 % PVP) | ~1.490 € (sin refinanciar VFG) | Motoristas que cambian de modelo cada 3 años (< 10.000 km/año) |
-| **Préstamo personal bancario** | 48 meses | 6,25 % | 189 € | 0 € | ~1.060 € | Compradores con nómina que desean propiedad plena sin reserva de dominio |
-| **Crédito para moto usada (> 5 años)** | 36 meses | 10,50 % | 260 € | 0 € | ~1.360 € | Compra de ocasión en tienda profesional con garantía mecánica |
+| **ES Trail 11,5k (+2 % Apert.)** | 9.180 EUR (79,8 %) | 7,50 % / 8,53 % | 48m / 0 | 221,96 / 336,96 EUR | 1.474,19 EUR | +3.462,46 EUR (0 EUR) |
+| **FR Trail 13,8k (+700 Equip.)** | 10.000 EUR (72,5 %) | 5,40 % / 5,40 % | 48m / 0 | 232,11 / 357,11 EUR | 1.141,25 EUR | +4.804,87 EUR (0 EUR) |
+| **DE Naked 14,5k (Balón 36m)** | 11.500 EUR (79,3 %) | 6,49 % / 6,49 % | 36m / 4.500 EUR | 238,85 / 348,85 EUR | 1.598,55 EUR | +3.164,12 EUR (0 EUR) |
+| **US Cruiser 12k (36m Limpia)** | 10.000 USD (83,3 %) | 8,25 % / 8,25 % | 36m / 0 | 314,52 / 424,52 USD | 1.322,66 USD | +5.269,17 USD (0 USD) |
+| **US Naked 12k (+2,5k Gastos)** | 12.500 USD (104,2 %) | 8,99 % / 8,99 % | 60m / 0 | 259,42 / 409,42 USD | 3.065,13 USD | +240,91 USD (-706,68 USD) |
+| **US Supersport 12,5k (T. Riesgo)** | 10.000 USD (80,0 %) | 8,25 % / 8,25 % | 36m / 0 | 314,52 / 629,52 USD | 1.322,66 USD | +4.514,17 USD (0 USD) |
 
-## La trampa de la financiación con cuota balón (Multiopción) y la reserva de dominio
+Observa el caso español de **11.500 EUR** (2.500 EUR de entrada): una comisión de apertura financiada del 2 % (180 EUR) hace saltar la **TAE real del 7,50 % al 8,53 %**, sumando **1.654,19 EUR** de carga financiera total. Y si el concesionario propone cambiar de 36 meses lineales (intereses 1.062,08 EUR) a 36 meses con **VFG de 4.025 EUR**, la cuota baja a **185,51 EUR/mes**, pero los intereses crecen hasta **1.523,32 EUR** (+461,24 EUR).
 
-Los programas de financiación flexible con valor futuro garantizado (conocidos como *Select*, *Multiopción* o *Easy Ride*) permiten estrenar motos con cuotas bajas, pero esconden tres aspectos clave:
+## Efecto del Seguro, Financiera de Marca vs. Préstamo Personal
 
-* **Intereses continuos sobre la cuota final**: Si financias 8.000 € y dejas una cuota balón final de 4.500 € para el mes 36, durante los tres años pagas intereses todos los meses sobre esos 4.500 € aplazados. Si al vencer el plazo decides quedarte la moto y **refinanciar la cuota final** por otros 24 o 36 meses, pagarás intereses dos veces por el mismo bloque de capital.
-* **Límites de kilometraje y estado**: El Valor Futuro Garantizado exige devolver la moto sin daños estéticos, con revisiones en taller oficial y sin superar el kilometraje anual contratado (10.000 a 15.000 km/año).
-* **Cancelación de la reserva de dominio**: Las financieras de marca inscriben una reserva de dominio en el Registro de Bienes Muebles. Al terminar de pagar el préstamo, debes solicitar la carta de cancelación y levantar la carga en el Registro (entre 20 € y 50 €) para que la moto sea transferible en Tráfico (DGT).
+Al comprar una moto deportiva o de gran cilindrada, el seguro obligatorio con reserva de dominio puede pesar más que el propio interés:
 
-## Recomendaciones financieras antes de firmar en el concesionario
+- **Comparativa en Trail ES (9.180 EUR, 48 meses):** Banco/Cooperativa al 6,00 % + 60 EUR seguro todo riesgo suma **275,59 EUR/mes** (**13.228,44 EUR** en 48 meses), frente a **281,96 EUR/mes** en la financiera de marca (7,50 %). Con un préstamo personal sin reserva al 12,00 % y seguro a terceros de 25 EUR, el flujo mensual cae a **266,74 EUR/mes** (**12.803,74 EUR**), aunque asumiendo el riesgo propio de daños o robo.
+- **Comparativa en Supersport (10.000 USD, 36 meses):** El seguro a todo riesgo de 220 USD/mes eleva el TCO a **629,52 USD/mes**, haciendo que la cuota del préstamo sea apenas el **50,0 %** del gasto real. Evalúa alternativas sin reserva de dominio en la [Calculadora de Préstamos Personales](/es/calculadoras/calculadora-prestamos-personales).
 
-1. **Aplica la regla 20/4/10**: Aporta al menos un **20 % de entrada**, no financies a más de **4 años** (48 meses) y verifica que la cuota mensual más el seguro prorrateado no supere el **10 % de tu salario neto mensual**.
-2. **No financies el equipamiento**: Cascos, chaquetas con airbag y neumáticos se desgastan en 3 a 5 años. Incorporar 1.200 € de equipamiento al préstamo a un 9 % TAE encarece innecesariamente elementos consumibles.
-3. **Exige la oferta sin seguros vinculados**: Pide el cuadro de amortización con y sin seguro de protección de pagos para comprobar cuánto sube la TAE real.
-4. **Cubre el riesgo de siniestro total o robo**: Si tu entrada es menor al 20 %, durante los primeros 18 meses la deuda pendiente puede superar el valor venal de indemnización. Contrata un seguro con reposición a valor de nuevo durante los dos primeros años.
+## Campaña 0 % vs. Descuento al Contado y Costes Ocultos
 
-## Calculadoras de Vehículos y Préstamos Relacionadas
+Antes de elegir entre financiación promocional al 0 % o un descuento por pago al contado financiado con tu banco, revisa el punto de equilibrio exacto:
 
-- [Calculadora de Préstamo de Auto](/es/calculadoras/calculadora-prestamo-auto) — Compara cuotas, TIN/TAE y costes totales de financiación para automóviles.
-- [Calculadora de Préstamo de Barco](/es/calculadoras/calculadora-prestamo-barco) — Simula créditos náuticos a largo plazo, costes de amarre y amortización.
-- [Calculadora de Préstamo para Autocaravanas](/es/calculadoras/calculadora-de-prestamos-para-casas-rodantes) — Calcula cuotas de 5 a 20 años, deuda al 5.º año y gastos de autocaravana.
-- [Calculadora de Amortización](/es/calculadoras/calculadora-de-amortizacion) — Consulta cuadros de amortización francesa y ahorro por pagos anticipados.
-- [Calculadora de Préstamos](/es/calculadoras/calculadora-de-prestamos) — Contrasta un préstamo personal bancario sin reserva de dominio frente al concesionario.
+- **Trail ES 11.500 EUR (48m al 7,50 %):** Un 8 % de descuento (920 EUR) cuesta **11.877,55 EUR** frente a **11.500 EUR** al 0 %; el descuento solo gana si supera el **10,83 %**.
+- **Naked DE 14.500 EUR (Balón 36m al 6,49 %):** Un 10 % de descuento al contado (**1.450 EUR**) ahorra **412,84 EUR** frente al 0 % (equilibrio en **7,42 %**). Verifica cualquier oferta comercial con la [Calculadora Reembolso vs. Bajo Interés](/es/calculadoras/calculadora-reembolso-vs-bajo-interes).
+
+Complementa tu simulación comprobando impuestos y entrada inicial en la [Calculadora de IVA](/es/calculadoras/calculadora-iva), la [Calculadora de Impuesto de Ventas](/es/calculadoras/calculadora-impuesto-ventas) y la [Calculadora de Pago Inicial](/es/calculadoras/calculadora-pago-inicial), la depreciación real en la [Calculadora de Depreciación](/es/calculadoras/calculadora-depreciacion) y las tasas efectivas en la [Calculadora TAE](/es/calculadoras/calculadora-tae), la [Calculadora de Tasa de Interés](/es/calculadoras/calculadora-tasa-de-interes), la [Calculadora de Interés Simple](/es/calculadoras/calculadora-de-interes-simple) y la [Calculadora Financiera](/es/calculadoras/calculadora-financiera). Compara además otros vehículos en la [Calculadora de Préstamos de Autos Nuevos](/es/calculadoras/calculadora-de-prestamos-de-autos-nuevos), la [Calculadora de Préstamos de Autos Usados](/es/calculadoras/calculadora-de-prestamos-de-autos-usados), la [Calculadora de Préstamo Barco](/es/calculadoras/calculadora-prestamo-barco) y la [Calculadora de Préstamos para Casas Rodantes](/es/calculadoras/calculadora-de-prestamos-para-casas-rodantes), y vigila tu presupuesto familiar con la [Calculadora de Presupuesto](/es/calculadoras/calculadora-presupuesto), la [Calculadora Ratio Deuda-Ingreso](/es/calculadoras/calculadora-ratio-deuda-ingreso), la [Calculadora de Consolidación de Deuda](/es/calculadoras/calculadora-de-consolidacion-de-deuda) y la [Calculadora de Pago de Deudas](/es/calculadoras/calculadora-pago-deudas).
+
+## Preguntas Frecuentes
+
+### ¿Cuál es la cuota mensual típica para financiar una moto trail de 11.500 EUR en 2026?
+
+Con 2.500 EUR de entrada, una comisión de apertura financiada del 2 % (180 EUR) y TIN del 7,50 % a 48 meses (9.180 EUR financiados), la cuota asciende a 221,96 EUR/mes con una TAE real del 8,53 %, 1.474,19 EUR en intereses y un coste mensual total motero (TCO con seguro y mantenimiento) de 336,96 EUR.
+
+### ¿Cómo afecta la comisión de apertura financiada a la TAE real de un préstamo de moto?
+
+Sumar un 2 % de apertura al capital prestado eleva el principal y genera intereses sobre la propia comisión. En nuestro ejemplo trail de 11.500 EUR al 7,50 % TIN a 48 meses, los 180 EUR de comisión disparan la TAE efectiva al 8,53 % y elevan el coste financiero total a 1.654,19 EUR.
+
+### ¿Cómo funciona la financiación multiopción con Valor Futuro Garantizado (VFG / cuota balón)?
+
+El contrato VFG aplaza una cuota final elevada (por ejemplo, 4.025 EUR a 36 meses en la moto de 11.500 EUR), bajando la cuota mensual a 185,51 EUR. Sin embargo, pagas intereses cada mes sobre esos 4.025 EUR aplazados: los intereses totales suben a 1.523,32 EUR frente a 1.062,08 EUR en un préstamo lineal de 36 meses.
+
+### ¿Cuánto encarece financiar gastos de matriculación, transporte y equipamiento en el crédito?
+
+Incluir 1.400 USD de gastos de concesionario más 1.100 USD de casco y chaqueta en una moto de 12.000 USD a 60 meses al 8,99 % dispara el LTV al 104,2 %, sube la cuota de 207,54 USD a 259,42 USD, añade 613,03 USD de intereses extra y te mantiene en patrimonio negativo hasta el mes 22.
+
+### ¿Cuándo conviene un préstamo personal sin reserva de dominio frente a la financiera de la marca?
+
+En motos deportivas (supersport) donde el banco exige seguro a todo riesgo (220 USD/mes frente a 55 USD a terceros), un préstamo personal al 12,75 % puede ahorrar hasta 5.176 USD en 36 meses frente a la financiera al 8,25 % si asumes el riesgo de daños propios.
+
+### ¿Qué conviene más: financiación al 0 % o descuento por pago al contado más préstamo bancario?
+
+Depende del punto de equilibrio del descuento. En la moto trail de 11.500 EUR (48 meses al 7,50 % TIN), un descuento del 8 % (920 EUR) deja un coste de 11.877,55 EUR frente a 11.500 EUR al 0 %, ganando el 0 % salvo que el descuento supere el 10,83 %. En Alemania (14.500 EUR a 36 meses), un 10 % de descuento sí vence al 0 % por 412,84 EUR.
+
+### ¿Qué motos conservan mejor su valor de reventa a los 24 meses?
+
+Las cruiser (74 %) y trail/adventure (73 %) retienen mejor su precio a los 2 años, seguidas de las naked (70 %) y scooter (69 %), mientras que las supersport sufren la mayor depreciación (65 %). En la trail de 11.500 EUR, el saldo al mes 24 (4.932,54 EUR) queda muy por debajo de su valor estimado (8.395 EUR).
+
+### ¿Cómo incluye la calculadora el coste real mensual motero (TCO)?
+
+Además de la cuota financiera, el panel suma tu prima mensual de seguro (todo riesgo o terceros) y el presupuesto de neumáticos, revisiones y kit de arrastre. En una supersport de 12.500 USD, la cuota (314,52 USD) representa solo el 50,0 % del TCO real de 629,52 USD/mes.

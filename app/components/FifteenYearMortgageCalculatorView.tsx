@@ -346,28 +346,58 @@ export const FifteenYearMortgageCalculatorView: React.FC<Props> = () => {
     const escrow =
       paymentResult.monthlyPropertyTax + paymentResult.monthlyHomeInsurance + paymentResult.monthlyHoa;
     const raw = [
-      { key: "principal", label: t("slicePrincipal"), value: paymentResult.month1BasePrincipal, color: "#10b981" },
-      { key: "interest", label: t("sliceInterest"), value: paymentResult.month1Interest, color: "#f59e0b" },
-      { key: "escrow", label: t("sliceEscrow"), value: escrow, color: "#3b82f6" },
-      { key: "pmi", label: t("slicePmi"), value: paymentResult.initialMonthlyPmi, color: "#ef4444" },
-      { key: "extra", label: t("sliceExtra"), value: paymentResult.effectiveExtraMonthly, color: "#8b5cf6" },
+      {
+        key: "principal",
+        label: t("slicePrincipal"),
+        value: paymentResult.month1BasePrincipal,
+        strokeClass: "text-emerald-500 dark:text-emerald-400",
+        dotClass: "bg-emerald-500",
+      },
+      {
+        key: "interest",
+        label: t("sliceInterest"),
+        value: paymentResult.month1Interest,
+        strokeClass: "text-amber-500 dark:text-amber-400",
+        dotClass: "bg-amber-500",
+      },
+      {
+        key: "escrow",
+        label: t("sliceEscrow"),
+        value: escrow,
+        strokeClass: "text-blue-500 dark:text-blue-400",
+        dotClass: "bg-blue-500",
+      },
+      {
+        key: "pmi",
+        label: t("slicePmi"),
+        value: paymentResult.initialMonthlyPmi,
+        strokeClass: "text-rose-500 dark:text-rose-400",
+        dotClass: "bg-rose-500",
+      },
+      {
+        key: "extra",
+        label: t("sliceExtra"),
+        value: paymentResult.effectiveExtraMonthly,
+        strokeClass: "text-violet-500 dark:text-violet-400",
+        dotClass: "bg-violet-500",
+      },
     ].filter((s) => s.value > 0.01);
 
     const total = raw.reduce((acc, s) => acc + s.value, 0) || 1;
     const radius = 56;
     const circumference = 2 * Math.PI * radius;
-    let offset = 0;
 
     return {
       total,
       radius,
       circumference,
-      items: raw.map((s) => {
+      items: raw.map((s, idx) => {
         const fraction = s.value / total;
         const dash = fraction * circumference;
-        const item = { ...s, pct: fraction * 100, dash, offset };
-        offset += dash;
-        return item;
+        const offset = raw
+          .slice(0, idx)
+          .reduce((acc, prev) => acc + (prev.value / total) * circumference, 0);
+        return { ...s, pct: fraction * 100, dash, offset };
       }),
     };
   }, [paymentResult, t]);
@@ -973,7 +1003,15 @@ export const FifteenYearMortgageCalculatorView: React.FC<Props> = () => {
                 <h3 className="text-sm font-bold text-slate-800 mb-4">{t("pitiBreakdownTitle")}</h3>
                 <div className="flex flex-col sm:flex-row items-center gap-6">
                   <svg viewBox="0 0 150 150" className="w-40 h-40 shrink-0" role="img" aria-label={t("pitiBreakdownTitle")}>
-                    <circle cx="75" cy="75" r={donutSlices.radius} fill="none" stroke="#f1f5f9" strokeWidth="22" />
+                    <circle
+                      cx="75"
+                      cy="75"
+                      r={donutSlices.radius}
+                      fill="none"
+                      stroke="currentColor"
+                      className="text-slate-100 dark:text-slate-700"
+                      strokeWidth="22"
+                    />
                     {donutSlices.items.map((slice) => (
                       <circle
                         key={slice.key}
@@ -981,17 +1019,18 @@ export const FifteenYearMortgageCalculatorView: React.FC<Props> = () => {
                         cy="75"
                         r={donutSlices.radius}
                         fill="none"
-                        stroke={slice.color}
+                        stroke="currentColor"
+                        className={slice.strokeClass}
                         strokeWidth="22"
                         strokeDasharray={`${slice.dash} ${donutSlices.circumference}`}
                         strokeDashoffset={-slice.offset}
                         transform="rotate(-90 75 75)"
                       />
                     ))}
-                    <text x="75" y="72" textAnchor="middle" className="fill-slate-900 text-[13px] font-bold">
+                    <text x="75" y="72" textAnchor="middle" className="fill-slate-900 dark:fill-white text-[13px] font-bold">
                       {fmtWhole(paymentResult.totalMonthlyOutflow)}
                     </text>
-                    <text x="75" y="88" textAnchor="middle" className="fill-slate-500 text-[9px] font-medium">
+                    <text x="75" y="88" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[9px] font-medium">
                       / {t("monthsShort")}
                     </text>
                   </svg>
@@ -1000,7 +1039,7 @@ export const FifteenYearMortgageCalculatorView: React.FC<Props> = () => {
                     {donutSlices.items.map((s) => (
                       <div key={s.key} className="flex items-center justify-between text-sm">
                         <span className="flex items-center gap-2 text-slate-700">
-                          <span className="w-3 h-3 rounded-full shrink-0" style={{ backgroundColor: s.color }} />
+                          <span className={`w-3 h-3 rounded-full shrink-0 ${s.dotClass}`} />
                           <span>{s.label}</span>
                         </span>
                         <span className="font-semibold text-slate-900">
@@ -1096,10 +1135,11 @@ export const FifteenYearMortgageCalculatorView: React.FC<Props> = () => {
                         y1={tk.y}
                         x2={raceSvg.width - raceSvg.padR}
                         y2={tk.y}
-                        stroke="#e2e8f0"
+                        stroke="currentColor"
+                        className="text-slate-200 dark:text-slate-700"
                         strokeDasharray="3 3"
                       />
-                      <text x={raceSvg.padL - 8} y={tk.y + 4} textAnchor="end" className="fill-slate-500 text-[10px]">
+                      <text x={raceSvg.padL - 8} y={tk.y + 4} textAnchor="end" className="fill-slate-500 dark:fill-slate-400 text-[10px]">
                         {tk.label}
                       </text>
                     </g>
@@ -1110,21 +1150,34 @@ export const FifteenYearMortgageCalculatorView: React.FC<Props> = () => {
                       x={tk.x}
                       y={raceSvg.height - 8}
                       textAnchor="middle"
-                      className="fill-slate-500 text-[10px]"
+                      className="fill-slate-500 dark:fill-slate-400 text-[10px]"
                     >
                       {tk.yr}
                     </text>
                   ))}
-                  <polygon points={raceSvg.area15} fill="#10b981" fillOpacity="0.12" />
-                  <polyline fill="none" stroke="#94a3b8" strokeWidth="2.5" points={raceSvg.poly30} />
+                  <polygon points={raceSvg.area15} className="fill-emerald-500 dark:fill-emerald-400" fillOpacity="0.12" />
                   <polyline
                     fill="none"
-                    stroke="#8b5cf6"
+                    stroke="currentColor"
+                    className="text-slate-400 dark:text-slate-500"
+                    strokeWidth="2.5"
+                    points={raceSvg.poly30}
+                  />
+                  <polyline
+                    fill="none"
+                    stroke="currentColor"
+                    className="text-violet-500 dark:text-violet-400"
                     strokeWidth="2.2"
                     strokeDasharray="5 4"
                     points={raceSvg.polyHybrid}
                   />
-                  <polyline fill="none" stroke="#059669" strokeWidth="3" points={raceSvg.poly15} />
+                  <polyline
+                    fill="none"
+                    stroke="currentColor"
+                    className="text-emerald-600 dark:text-emerald-400"
+                    strokeWidth="3"
+                    points={raceSvg.poly15}
+                  />
                 </svg>
               </div>
 

@@ -3899,34 +3899,37 @@ Body Mass Index (BMI) is the standardized clinical screening ratio of body weigh
       title: "Bond Calculator: Price, YTM, Duration & YTC (2026)",
       description: "Free 2026 bond calculator: compute fair Clean/Dirty price, YTM & EAY, Macaulay/Modified Duration, convexity, Callable YTC/YTW, and Muni TEY.",
       keywords: "bond calculator, bond price calculator, yield to maturity, ytm calculator, modified duration convexity, callable ytc ytw, muni tax equivalent yield 2026",
-      lastUpdated: "2026-12-20"
+      lastUpdated: "2026-12-25"
     },
     translations: {
       es: {
         title: "Calculadora de Bonos",
         description: "Calcula el precio limpio y sucio, TIR al vencimiento (YTM), Duración Modificada, convexidad, cupón corrido, Yield to Call (YTC) y rentabilidad neta.",
         meta: {
-          title: "Calculadora de Bonos: Precio, TIR (YTM) y YTC (2026)",
+          title: "Calculadora de Bonos 2026: Precio, TIR y Duración",
           description: "Calcula en 2026 el precio limpio/sucio de un bono, TIR (YTM), Duración Modificada, convexidad, cupón corrido, bonos callable (YTC) y rentabilidad neta.",
           keywords: "calculadora de bonos 2026, precio bono tir ytm, duracion modificada convexidad, cupon corrido ytc",
+          lastUpdated: "2026-12-25",
         },
       },
       fr: {
         title: "Calculateur d'Obligations",
         description: "Calculez le cours pied de coupon, prix dirty (coupon couru), TRA/effectif, duration modifiée, convexité, rendement au rappel (YTC) et rendement net.",
         meta: {
-          title: "Calculateur d'Obligations: Prix, TRA & Duration 2026",
+          title: "Calculateur d'Obligations 2026 : Prix, TRA & YTC",
           description: "Calculez en 2026 le cours pied de coupon, TRA/effectif, duration modifiée, convexité, coupon couru, rendement au rappel (YTC) et rendement net.",
           keywords: "calculateur obligations 2026, prix obligation tra, duration modifiee convexite, coupon couru ytc",
+          lastUpdated: "2026-12-25",
         },
       },
       de: {
         title: "Anleihenrechner",
         description: "Berechnen Sie fairen Clean- und Dirty-Kurs (Stückzinsen), YTM & Effektivzins, Modified Duration, Konvexität, Yield to Call (YTC) und Nettorendite.",
         meta: {
-          title: "Anleihenrechner: Kurs, YTM, Duration & Zinsen (2026)",
+          title: "Anleihenrechner 2026: Kurs, YTM, Duration & YTC",
           description: "Anleihenrechner 2026: Berechnen Sie fairen Clean/Dirty-Kurs, YTM, Modified Duration, Konvexität, Stückzinsen, Yield to Call (YTC) & Nettorendite.",
           keywords: "anleihenrechner 2026, anleihekurs ytm berechnen, modified duration konvexitaet, stueckzinsen ytc",
+          lastUpdated: "2026-12-25",
         },
       },
     },
@@ -3934,33 +3937,12 @@ Body Mass Index (BMI) is the standardized clinical screening ratio of body weigh
       { id: "faceValue", label: "Face / Par Value", type: "currency", defaultValue: 1000, min: 1 },
       { id: "couponRatePct", label: "Annual Coupon Rate (%)", type: "percent", defaultValue: 5, min: 0, max: 50, step: 0.125 },
       { id: "yearsToMaturity", label: "Years to Maturity", type: "years", defaultValue: 10, min: 0.5, max: 100, step: 0.5 },
+      { id: "frequency", label: "Coupons per Year", type: "number", defaultValue: 2, min: 1, max: 12, step: 1 },
       { id: "ytmInputPct", label: "Target Market YTM (%)", type: "percent", defaultValue: 6, min: -25, max: 150, step: 0.05 },
+      { id: "daysSinceLastCoupon", label: "Days Since Last Coupon", type: "number", defaultValue: 0, min: 0, max: 365, step: 1 },
       { id: "taxRatePct", label: "Investor Tax Rate (%)", type: "percent", defaultValue: 24, min: 0, max: 60, step: 0.5 }
     ],
-    logicModule: "financial",
-    seoContent: `
-## How to Use the Bond Calculator
-
-A bond is a fixed-income instrument that represents a loan made by an investor to a borrower (typically corporate or governmental). This calculator helps you determine the key metrics used to evaluate a bond's profitability and current market value.
-
-### Understanding Bond Terminology
-
-1. **Face Value (Par Value):** The amount the bond will be worth at its maturity. It's the base amount used to calculate the coupon payments.
-2. **Coupon Rate:** The annual interest rate paid by the bond issuer on the bond's face value.
-3. **Yield to Maturity (YTM):** The anticipated total return on a bond if the bond is held until it matures. YTM is considered a long-term bond yield expressed as an annual rate.
-4. **Current Price:** The amount a bond is currently trading for on the market.
-5. **Years to Maturity:** The remaining duration until the bond issuer repays the original face value to the bondholder.
-
-### Key Bond Calculations
-
-Our bond calculator allows you to compute the following critical insights:
-
-- **Bond Price:** Assuming you know the required yield to maturity, calculating the present value of all future coupon payments plus the face value at maturity.
-- **Yield to Maturity (YTM):** If you know the bond's current market price, calculating the internal rate of return (IRR) the bond will generate if held to maturity.
-- **Current Yield:** A simpler calculation taking the annual coupon payment divided by the current bond price, giving you a snapshot of the bond's short-term return.
-
-Because bond prices and yields move in opposite directions, understanding the relationship between the two is key for any investor navigating the fixed-income market. Use this calculator as a reliable guide for pricing corporate, municipal, and government bonds globally.
-    `
+    logicModule: "financial"
   },
   {
     slug: "p-value-calculator",
@@ -4413,7 +4395,7 @@ Because bond prices and yields move in opposite directions, understanding the re
       title: "Mortgage Amortization Calculator 2026 — Schedule",
       description: "2026 Mortgage Amortization Calculator: generate yearly & monthly schedules, test extra monthly/lump-sum/bi-weekly payoff, PMI drop-off, 15–30 yr terms & CSV.",
       keywords: "mortgage amortization calculator 2026, mortgage amortization schedule, extra principal payment calculator, biweekly mortgage payoff, tipping point, piti pmi",
-      lastUpdated: "2026-12-20"
+      lastUpdated: "2026-12-25"
     },
     translations: {
       es: {
@@ -4423,6 +4405,7 @@ Because bond prices and yields move in opposite directions, understanding the re
           title: "Amortización de Hipoteca 2026 — Cuadro Mensual",
           description: "Calculadora de amortización de hipoteca 2026: genera tabla mensual y anual, simula pagos extra, calcula el punto de inflexión, compara 15–30 años y exporta CSV.",
           keywords: "calculadora amortizacion hipoteca 2026, cuadro de amortizacion mensual, amortizacion anticipada hipoteca, sistema frances, punto de inflexion",
+          lastUpdated: "2026-12-25",
         },
       },
       fr: {
@@ -4432,6 +4415,7 @@ Because bond prices and yields move in opposite directions, understanding the re
           title: "Amortissement Hypothécaire 2026 — Tableau Prêt",
           description: "Calculateur d'amortissement hypothécaire 2026 : tableau annuel et mensuel, remboursement anticipé, point de bascule, capitalisation canadienne et export CSV.",
           keywords: "calculateur amortissement hypothecaire 2026, tableau amortissement pret immobilier, remboursement anticipe, point de bascule, taux canadien",
+          lastUpdated: "2026-12-25",
         },
       },
       de: {
@@ -4441,6 +4425,7 @@ Because bond prices and yields move in opposite directions, understanding the re
           title: "Hypothekentilgungs-Rechner 2026 – Tilgungsplan",
           description: "Hypothekentilgungs-Rechner 2026: Tilgungsplan monatlich/jährlich, anfängliche Tilgung %, Sondertilgung, Restschuld nach 10/15 Jahren Zinsbindung & CSV.",
           keywords: "hypothekentilgungs rechner 2026, tilgungsplan baufinanzierung, restschuld nach zinsbindung, anfaengliche tilgung, sondertilgung rechner",
+          lastUpdated: "2026-12-25",
         },
       },
     },
@@ -4453,34 +4438,14 @@ Because bond prices and yields move in opposite directions, understanding the re
     },
     fields: [
       { id: "loanAmount", label: "Mortgage Principal", type: "currency", defaultValue: 400000, min: 0 },
+      { id: "homeValue", label: "Home Value (for LTV & PMI)", type: "currency", defaultValue: 500000, min: 0 },
       { id: "interestRate", label: "Annual Interest Rate (%)", type: "percent", defaultValue: 7.0, min: 0, max: 30, step: 0.05 },
       { id: "loanTerm", label: "Loan Term (Years)", type: "years", defaultValue: 30, min: 1, max: 50, step: 1 },
       { id: "extraMonthly", label: "Extra Monthly Principal", type: "currency", defaultValue: 0, min: 0 },
-      { id: "homeValue", label: "Home Value (for LTV & PMI)", type: "currency", defaultValue: 500000, min: 0 },
+      { id: "extraAnnual", label: "Annual Extra Payment", type: "currency", defaultValue: 0, min: 0 },
+      { id: "checkpointYears", label: "Checkpoint Year (Zinsbindung)", type: "years", defaultValue: 10, min: 1, max: 30, step: 1 },
     ],
-    logicModule: "financial",
-    seoContent: `
-## Understanding Mortgage Amortization
-
-Amortization is the process of paying off a loan with regular, predictable payments over a set period. A **Mortgage Amortization Calculator** helps you understand precisely how each payment is split between the initial amount you borrowed (the principal) and the cost of borrowing that money (the interest).
-
-### How a Mortgage Payment is Calculated
-
-Your standard monthly mortgage payment is calculated using your loan amount, the interest rate, and the loan term (how long you have to pay it off). In the beginning years of a standard mortgage, a large portion of your monthly payment goes toward the interest. Over time, as your principal balance decreases, the interest charges also decrease, and a larger portion of your payment goes toward reducing the principal.
-
-### The Value of an Amortization Schedule
-
-An amortization schedule is a complete table of periodic loan payments. It provides a roadmap of your loan from the very first payment to the last. Here’s why it’s invaluable:
-
-1.  **Transparency:** It shows you exactly how much interest you will pay over the life of the loan. Often, this number can be nearly as much as the home itself!
-2.  **Tracking Principal:** You can see how long it takes to build substantial equity in your home. This is particularly useful if you plan to move after a few years.
-3.  **Planning for the Future:** Knowing your balance at any given point in the future can help when considering refinancing or taking out a home equity loan.
-
-### Make the Calculator Work for You
-
-*   **Test Interest Rates:** A small difference in your interest rate can save or cost you tens of thousands of dollars over the life of your mortgage.
-*   **Evaluate Loan Terms:** Compare a 15-year mortgage against a 30-year mortgage. A 15-year term will have higher monthly payments, but you'll pay dramatically less interest overall and own your home free and clear in half the time.
-    `
+    logicModule: "financial"
   },
   {
     slug: "house-affordability-calculator",

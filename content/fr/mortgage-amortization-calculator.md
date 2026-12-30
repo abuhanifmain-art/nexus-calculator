@@ -1,68 +1,111 @@
 ---
-title: "Calculateur d'Amortissement Hypothécaire"
+slug: mortgage-amortization-calculator
+title: "Calculateur d'Amortissement Hypothécaire (2026) : Tableau & Remboursement Anticipé"
 metaTitle: "Amortissement Hypothécaire 2026 — Tableau Prêt"
-description: "Simulez votre mensualité fixe, tableau d'amortissement annuel et mensuel, remboursement anticipé, point de bascule, taux semestriel canadien et export CSV."
 metaDescription: "Calculateur d'amortissement hypothécaire 2026 : tableau annuel et mensuel, remboursement anticipé, point de bascule, capitalisation canadienne et export CSV."
-metaKeywords: "calculateur amortissement hypothécaire 2026, tableau d'amortissement prêt immobilier, remboursement anticipé, point de bascule, taux semestriel canadien, TAEG"
+category: "Financial"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Quelle est la différence entre le taux nominal du tableau d'amortissement et le TAEG ?"
-    answer: "Le taux nominal (taux débiteur) calcule uniquement les intérêts mensuels sur le capital restant dû et construit votre tableau d'amortissement hors assurance. Le TAEG agrège en plus assurance emprunteur, frais de dossier, garantie (hypothèque/caution) et courtage pour comparer objectivement les offres bancaires."
-  - question: "Qu'est-ce que le point de bascule d'un prêt immobilier ?"
-    answer: "Le point de bascule est le mois exact où la part de capital amorti dépasse durablement celle des intérêts dans votre mensualité fixe. Sur un prêt de 250 000 € à 4,20 % sur 25 ans, il intervient au 103e mois (8 ans et 7 mois) : 674,59 € de capital contre 672,76 € d'intérêts."
-  - question: "Combien économise un remboursement anticipé de 15 000 € au bout de 5 ans ?"
-    answer: "Injecter 15 000 € en remboursement anticipé partiel au 60e mois sur un emprunt de 250 000 € à 4,20 % (25 ans) tout en conservant la même mensualité raccourcit la durée de 24 mois (2 ans) et supprime 18 276,77 € d'intérêts futurs."
-  - question: "Comment la capitalisation semestrielle canadienne modifie-t-elle la mensualité ?"
-    answer: "Au Canada, la loi impose une capitalisation semestrielle sur les prêts hypothécaires à taux fixe : r_CA = (1 + i / 2)^(1/6) - 1. Sur 250 000 CAD à 4,20 % sur 25 ans, la mensualité baisse à 1 342,30 CAD (vs 1 347,36 € en France), économisant 1 518,05 CAD d'intérêts."
-  - question: "Comment fonctionne le tableau d'amortissement pour un prêt à taux zéro (PTZ 0 %) ?"
-    answer: "Lorsque le taux saisi est de 0 %, la mensualité vaut exactement le capital divisé par le nombre de mois et 100 % de chaque versement amortit le capital. Notre moteur génère intégralement l'échéancier annuel et mensuel sans erreur à 0 %."
-  - question: "Vaut-il mieux réduire la durée ou la mensualité lors d'un remboursement anticipé ?"
-    answer: "Réduire la durée génère une économie d'intérêts et d'assurance emprunteur nettement supérieure, car la mensualité maintenue accélère chaque amortissement suivant. Réduire la mensualité ne se justifie que pour alléger un taux d'endettement tendu."
-  - question: "Quel est le plafond légal des indemnités de remboursement anticipé (IRA) ?"
-    answer: "En France, les IRA sont plafonnées par le Code de la consommation au plus petit de 6 mois d'intérêts sur le capital remboursé ou 3 % du capital restant dû. En Belgique, l'indemnité de remploi est plafonnée à 3 mois d'intérêts."
-  - question: "Puis-je télécharger mon tableau d'amortissement complet mois par mois ?"
-    answer: "Oui. Ouvrez l'onglet Tableau & CSV, sélectionnez la vue Annuel ou Mensuel et cliquez sur Exporter CSV pour récupérer toutes les échéances (capital, intérêts, solde restant dû et LTV) dans Excel."
+  - question: "Que contient un tableau d'amortissement hypothécaire à mensualité constante ?"
+    answer: "Un tableau d'amortissement décompose chaque échéance entre intérêts versés à la banque, capital remboursé et capital restant dû (CRD) du mois 1 jusqu'au solde nul. Sur un prêt de 400 000 USD à 7,00 % sur 30 ans (mensualité 2 661,21 USD), le premier mois consacre 2 333,33 USD (87,7 %) aux intérêts et seulement 327,88 USD (12,3 %) au capital."
+  - question: "Quand atteint-on le point de bascule d'un crédit immobilier ?"
+    answer: "Le point de bascule correspond au premier mois où la part de capital remboursé dépasse enfin la part d'intérêts. Sur 400 000 USD à 7,00 % sur 30 ans, ce basculement n'intervient qu'au mois 242 (après plus de 20 ans), contre le mois 62 sur une durée de 15 ans."
+  - question: "Combien économise le paiement aux deux semaines accéléré (bi-weekly) ?"
+    answer: "Verser une demi-mensualité toutes les deux semaines génère 26 demi-paiements par an, soit 13 mensualités complètes au lieu de 12 (221,77 USD/mois supplémentaires sur 400 000 USD à 7,00 % sur 30 ans). L'échéance finale passe de 360 à 285 mois (6 ans et 3 mois gagnés) avec 136 565,95 USD d'intérêts économisés."
+  - question: "Quel est l'effet d'un remboursement anticipé mensuel et annuel ?"
+    answer: "Chaque euro ou dollar remboursé par anticipation supprime définitivement tous les intérêts futurs qu'il aurait produits. Ajouter 300 USD/mois plus 2 000 USD/an sur 400 000 USD à 7,00 % sur 30 ans ramène la durée à 237 mois (10 ans et 3 mois économisés), abaisse le CRD à 10 ans de 343 249,53 USD à 263 390,48 USD et économise 218 437,98 USD d'intérêts."
+  - question: "En quoi la capitalisation semestrielle canadienne diffère-t-elle du calcul mensuel européen ?"
+    answer: "En France et aux États-Unis, le taux mensuel vaut taux nominal / 12. Au Canada, la loi impose une capitalisation semestrielle sur les prêts à taux fixe : r = (1 + i/2)^(1/6) - 1. Pour 400 000 CAD à 5,50 % sur 25 ans, le taux mensuel effectif est de 0,4532 %, la mensualité de 2 441,57 CAD et le solde au renouvellement de 5 ans de 356 750,00 CAD."
+  - question: "Comment fonctionne l'amortissement initial allemand (Tilgungssatz) ?"
+    answer: "En Allemagne, l'annuité combine taux fixe (Sollzins) et taux d'amortissement initial (Tilgung). Sur 350 000 EUR à 3,60 % avec 2,0 % de Tilgung (1 633,33 EUR/mois), le solde à 10 ans reste à 265 891,66 EUR (344 mois au total) ; passer à 3,0 % de Tilgung plus 5 000 EUR/an de remboursement anticipé réduit ce solde à 164 744,95 EUR."
+  - question: "Quand l'assurance hypothécaire américaine PMI s'arrête-t-elle automatiquement ?"
+    answer: "Aux États-Unis, l'emprunteur conventionnel peut demander la suppression du PMI dès que le ratio prêt/valeur (LTV) passe sous 80 % de la valeur initiale, et la banque doit l'annuler automatiquement à 78 % LTV. Des versements anticipés rapprochent nettement cette échéance."
+  - question: "Vaut-il mieux faire un remboursement anticipé ou un rachat de crédit immobilier ?"
+    answer: "Un remboursement anticipé partiel offre une grande souplesse sans frais de dossier élevés (hormis éventuelles IRA plafonnées en France), tandis qu'un rachat de crédit est pertinent lorsque les taux reculent d'au moins 0,70 à 1,00 point et que la durée restante permet d'amortir les frais de garantie et de dossier."
 ---
 
-Lors de la signature d'un prêt immobilier, la mensualité seule masque l'essentiel : la vitesse réelle à laquelle votre capital diminue. Pendant le premier tiers du crédit, les intérêts absorbent une large part de chaque échéance tandis que le capital restant dû baisse lentement.
+Maîtriser le **tableau d'amortissement** de son prêt immobilier permet de comprendre exactement combien d'intérêts absorbent vos premières années de remboursement et combien de capital vous bâtissez réellement. Dans un crédit à mensualités constantes, la charge d'intérêts est fortement concentrée en début de contrat, retardant la constitution de votre patrimoine net.
 
-Notre **Calculateur d'Amortissement Hypothécaire 2026** génère instantanément votre **tableau d'amortissement annuel et mensuel**, simule vos **remboursements anticipés (mensuels, annuels, ponctuels ou bihebdomadaires)**, calcule le **point de bascule** et le **solde à 7 ou 10 ans**, prend en charge la **capitalisation semestrielle canadienne** et le **taux 0 % (PTZ)**, compare **15 à 30 ans** et exporte le tableau complet en CSV.
+Notre **Calculateur d'Amortissement Hypothécaire 2026** génère l'échéancier mensuel et annuel complet, repère le **point de bascule** exact, modélise les paiements accélérés (supplément mensuel, versement annuel, capital ponctuel et rythme aux deux semaines), intègre la **capitalisation semestrielle canadienne**, le régime allemand **Tilgungssatz**, l'arrêt automatique du PMI à 78 % LTV et l'export CSV instantané.
 
-## Formules d'amortissement constant et conventions France / Canada
+## Formule de la Mensualité Constante d'Amortissement
 
-Pour un capital emprunté $C_0$, $n = 12t$ mensualités et un taux mensuel $r$ (`i / 12` en France/Belgique/Suisse, ou `(1 + i / 2)^(1/6) - 1` au Canada) :
+Pour un emprunt de capital `P`, à un taux périodique mensuel `r` sur `n` mensualités, la mensualité hors assurance (`M`) obéit à l'équation classique d'annuité constante :
 
-```text
-Mensualité Hors Assurance : M   = C_0 × [ r(1 + r)^n ] / [ (1 + r)^n - 1 ]
-Intérêts du Mois k :        I_k = C_(k-1) × r
-Capital Amorti Mois k :     A_k = (M - I_k) + Anticipé_k
-Point de Bascule (A > I) :  k*  = ceil( n + 1 - ln(2) / ln(1 + r) )
-```
+$$M = P \cdot \frac{r(1+r)^n}{(1+r)^n - 1}$$
 
-Pour une vision complète incluant frais de notaire, assurance et rachat de crédit, combinez ce tableau avec notre [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire), notre [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement) et notre [Calculateur de Rachat de Crédit Immobilier](/fr/calculatrices/calculateur-de-rachat-de-credit-immobilier).
+En France, dans la zone euro et aux États-Unis, `r = taux nominal / 12`. Au Canada, les prêts hypothécaires à taux fixe appliquent la capitalisation semestrielle légale `r = (1 + i/2)^(1/6) - 1`. À chaque échéance `k`, la banque prélève `Intérêts_k = CRD_(k-1) × r` et affecte le solde `Capital_k = M - Intérêts_k` au désendettement.
 
-## Exemple vérifié : 250 000 € à 4,20 % sur 25 ans (`300` mois)
+Pour prolonger vos analyses d'emprunt immobilier ou de crédit classique, consultez également notre [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire), notre [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement), notre [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret) et notre [Calculatrice de Paiement](/fr/calculatrices/calculatrice-de-paiement).
 
-1. **Mensualité hors assurance (`r = 0,0035`) :** **`1 347,36 €/mois`** (`154 206,74 €` d'intérêts totaux, coût global `404 206,74 €`).
-2. **Ventilation initiale et jalons :**
-   - **Mois 1 :** `875,00 €` d'intérêts (`64,9 %`) pour `472,36 €` de capital → Solde `249 527,64 €`.
-   - **Point de bascule :** **Mois `103`** (`8` ans et `7` mois : `674,59 €` de capital vs `672,76 €` d'intérêts).
-   - **Fin d'année 10 (mois `120`) :** Après `40 %` de la durée, le solde restant dû reste à **`179 707,26 €`** (`71,9 %` du prêt).
-3. **Capitalisation semestrielle canadienne (`r_CA = 0,34698 %`) :** La mensualité descend à **`1 342,30 CAD`**, économisant **`1 518,05 CAD`** d'intérêts.
+## Repères d'Amortissement Vérifiés en 2026
 
-## Comparatif des durées pour 250 000 € à 4,20 %
+Le tableau ci-dessous présente les calculs exacts de notre moteur sur un emprunt de 400 000 USD à 7,00 % nominal (bien de 500 000 USD, LTV initial 80 %) sur 15 à 30 ans ainsi que deux scénarios de remboursement accéléré :
 
-| Durée | Mensualité (Hors Ass.) | Intérêts Mois 1 | Point de Bascule | Solde à 7 Ans | Intérêts Totaux | Coût Total |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **15 ans** | 1 874,38 € | 875,00 € | Mois 1 | 152 605 € | 87 388 € | 337 388 € |
-| **20 ans** | 1 541,43 € | 875,00 € | Mois 43 | 185 053 € | 119 942 € | 369 942 € |
-| **25 ans** | 1 347,36 € | 875,00 € | Mois 103 | 203 966 € | 154 207 € | 404 207 € |
-| **30 ans** | 1 222,54 € | 875,00 € | Mois 163 | 216 130 € | 190 115 € | 440 115 € |
+| Scénario (400 000 USD à 7,00 %) | Mensualité (+ Extra) | Mois 1 : Capital / Intérêts | Mois de Bascule (`k*`) | CRD à 10 Ans | Durée Totale | Intérêts Totaux (Gain) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Référence 30 Ans** | 2 661,21 USD | 327,88 / 2 333,33 USD | Mois 242 | 343 249,53 USD | 30 ans 0 m | 558 035,59 USD (0 USD) |
+| **Paiement Bi-Weekly** | 2 661,21 (+221,77 éq.) | 327,88 + extra / 2 333,33 | Mois 167 | 304 864,95 USD | 23 ans 9 m | 421 469,64 USD (136 565,95 USD) |
+| **+300 USD/m & +2 000 USD/an** | 2 961,21 (+2 000/an) | 627,88 / 2 333,33 USD | Mois 12 | 263 390,48 USD | 19 ans 9 m | 339 597,61 USD (218 437,98 USD) |
+| **Durée Fixe 25 Ans** | 2 827,12 USD | 493,78 / 2 333,33 USD | Mois 182 | 314 533,59 USD | 25 ans 0 m | 448 135,04 USD (109 900,56 USD) |
+| **Durée Fixe 20 Ans** | 3 101,20 USD | 767,86 / 2 333,33 USD | Mois 122 | 267 094,68 USD | 20 ans 0 m | 344 286,98 USD (213 748,61 USD) |
+| **Durée Fixe 15 Ans** | 3 595,31 USD | 1 261,98 / 2 333,33 USD | Mois 62 | 181 570,48 USD | 15 ans 0 m | 247 156,36 USD (310 879,24 USD) |
 
-Injecter **15 000 €** en versement ponctuel au **60e mois** sur le prêt de 25 ans réduit la durée de **24 mois** et efface **`18 276,77 €`** d'intérêts futurs.
+Le constat à **10 ans** sur le scénario de référence à 30 ans est saisissant : après avoir déboursé 319 345 USD en une décennie, l'emprunteur a payé **262 594,73 USD** d'intérêts pour seulement **56 750,47 USD** de capital amorti (CRD encore à **343 249,53 USD**). En ajoutant 300 USD par mois et 2 000 USD par an, le capital amorti à 10 ans grimpe à **136 609,52 USD** et le prêt s'éteint plus de dix ans plus tôt.
 
-## Calculatrices immobilières et financières complémentaires
+## Point de Bascule et Stratégies de Désendettement
 
-- **Crédit Immobilier & Amortissement :** [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire) · [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement) · [Remboursement Hypothécaire](/fr/calculatrices/calculateur-remboursement-hypothecaire) · [Rachat de Crédit Immobilier](/fr/calculatrices/calculateur-de-rachat-de-credit-immobilier) · [Hypothèque 15 Ans](/fr/calculatrices/calculatrice-hypothecaire-15-ans) · [Hypothèque 30 Ans](/fr/calculatrices/calculatrice-hypothecaire-30-ans)
-- **Prêts Spécifiques & Régionaux :** [Calculateur Prêt FHA](/fr/calculatrices/calculateur-pret-fha) · [Prêt Hypothécaire VA](/fr/calculatrices/calculateur-de-pret-hypothecaire-va) · [Hypothèque Canadienne](/fr/calculatrices/calculatrice-hypothecaire-canadienne) · [Calculateur HELOC](/fr/calculatrices/calculateur-heloc)
-- **Achat et Location :** [Abordabilité Maison](/fr/calculatrices/calculateur-abordabilite-maison) · [Calculateur d'Apport Initial](/fr/calculatrices/calculateur-apport-initial) · [Louer vs Acheter](/fr/calculatrices/calculateur-louer-vs-acheter) · [Calculateur de Loyer](/fr/calculatrices/calculateur-de-loyer)
-- **Taux, Endettement & Épargne :** [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret) · [Calculateur TAEG](/fr/calculatrices/calculateur-taeg) · [Calculatrice d'Intérêts](/fr/calculatrices/calculatrice-interets) · [Ratio d'Endettement](/fr/calculatrices/calculateur-ratio-endettement) · [Calculateur de Budget](/fr/calculatrices/calculateur-budget) · [Compte Épargne Haut Rendement](/fr/calculatrices/calculatrice-de-compte-d-epargne-a-haut-rendement)
+Le **point de bascule** désigne le moment où votre amortissement de capital dépasse enfin la charge d'intérêts dans la mensualité. Trois leviers majeurs permettent de l'avancer fortement :
+
+- **Raccourcir la maturité contractuelle :** Passer de 30 ans à 15 ans économise **310 879,24 USD** d'intérêts à taux égal (davantage encore avec la décote de taux sur 15 ans) et ramène la bascule au mois 62. Testez le comparatif complet avec notre [Calculatrice Hypothécaire 15 Ans](/fr/calculatrices/calculatrice-hypothecaire-15-ans).
+- **Versements anticipés précoces :** Un remboursement anticipé effectué dans les cinq premières années neutralise bien plus d'intérêts composés qu'un versement tardif.
+- **Apport personnel et régimes aidés :** Un apport supérieur ou égal à 20 % abaisse immédiatement la base d'intérêts et supprime le PMI américain. Dimensionnez votre mise de fonds avec notre [Calculateur d'Apport Initial](/fr/calculatrices/calculateur-apport-initial) et comparez les dispositifs américains sur le [Calculateur Prêt FHA](/fr/calculatrices/calculateur-pret-fha) et la [Calculatrice de Prêt VA](/fr/calculatrices/calculatrice-de-pret-va).
+
+## Conventions Canadienne (Semestrielle) et Allemande (Tilgung)
+
+Notre simulateur intègre nativement les spécificités transfrontalières des marchés francophones et européens :
+
+- **Hypothèque Canadienne (renouvellement à 5 ans) :** Sur 400 000 CAD à 5,50 % amortis sur 25 ans, la capitalisation semestrielle produit un taux mensuel effectif de **0,4532 %** et une mensualité de **2 441,57 CAD** (point de bascule mois 148, intérêts totaux **332 469,78 CAD**). Au terme des 5 ans, le solde atteint **356 750,00 CAD** ; un choc de taux à 6,50 % porte alors la mensualité à **2 641,74 CAD**. Retrouvez les règles SCHL détaillées sur la [Calculatrice Hypothécaire Canadienne](/fr/calculatrices/calculatrice-hypothecaire-canadienne).
+- **Crédit Immobilier Allemand (Tilgungssatz) :** Pour 350 000 EUR à 3,60 % avec **2,0 % de Tilgung initial**, la mensualité est de **1 633,33 EUR** (durée 344 mois, solde à 10 ans **265 891,66 EUR**, intérêts totaux **211 411,50 EUR** ; un refinancement à 5,0 % ferait monter l'échéance à 1 828,20 EUR). Avec **3,0 % de Tilgung** et **5 000 EUR/an** de versement libre (1 925,00 EUR/mois), le CRD à 10 ans tombe à **164 744,95 EUR** et les intérêts reculent à **116 923,68 EUR**.
+
+## Rachat de Crédit, Taux d'Endettement et Bilan Patrimonial
+
+Un plan d'amortissement optimisé s'évalue toujours à l'échelle du budget global du foyer :
+
+- **Renégociation et crédit adossé :** Vérifiez le seuil de rentabilité d'un refinancement avec notre [Calculateur de Rachat de Crédit Immobilier](/fr/calculatrices/calculateur-de-rachat-de-credit-immobilier) ou la mobilisation d'équité immobilière via le [Calculateur HELOC](/fr/calculatrices/calculateur-heloc).
+- **Capacité d'emprunt et arbitrage location :** Contrôlez le plafond d'endettement (règle HCSF 35 % en France ou 28/36 % en Amérique du Nord) grâce au [Calculateur d'Abordabilité Maison](/fr/calculatrices/calculateur-abordabilite-maison), au [Calculateur Ratio d'Endettement](/fr/calculatrices/calculateur-ratio-endettement) et au [Calculateur Louer vs Acheter](/fr/calculatrices/calculateur-louer-vs-acheter).
+- **Coût effectif et trajectoire patrimoniale :** Mesurez le TAEG frais inclus et la dynamique d'intérêts sur notre [Calculateur TAEG](/fr/calculatrices/calculateur-taeg), la [Calculatrice de Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet), le [Calculateur d'Intérêt Simple](/fr/calculatrices/calculateur-d-interet-simple) et la [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes). Suivez l'enrichissement net et l'équilibre mensuel via le [Calculateur de Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net), le [Calculateur de Budget](/fr/calculatrices/calculateur-budget), la [Calculatrice Inflation](/fr/calculatrices/calculatrice-inflation) et la [Calculatrice Financière](/fr/calculatrices/calculatrice-financiere).
+
+## Foire Aux Questions
+
+### Que contient un tableau d'amortissement hypothécaire à mensualité constante ?
+
+Un tableau d'amortissement décompose chaque échéance entre intérêts versés à la banque, capital remboursé et capital restant dû (CRD) du mois 1 jusqu'au solde nul. Sur un prêt de 400 000 USD à 7,00 % sur 30 ans (mensualité 2 661,21 USD), le premier mois consacre 2 333,33 USD (87,7 %) aux intérêts et seulement 327,88 USD (12,3 %) au capital.
+
+### Quand atteint-on le point de bascule d'un crédit immobilier ?
+
+Le point de bascule correspond au premier mois où la part de capital remboursé dépasse enfin la part d'intérêts. Sur 400 000 USD à 7,00 % sur 30 ans, ce basculement n'intervient qu'au mois 242 (après plus de 20 ans), contre le mois 62 sur une durée de 15 ans.
+
+### Combien économise le paiement aux deux semaines accéléré (bi-weekly) ?
+
+Verser une demi-mensualité toutes les deux semaines génère 26 demi-paiements par an, soit 13 mensualités complètes au lieu de 12 (221,77 USD/mois supplémentaires sur 400 000 USD à 7,00 % sur 30 ans). L'échéance finale passe de 360 à 285 mois (6 ans et 3 mois gagnés) avec 136 565,95 USD d'intérêts économisés.
+
+### Quel est l'effet d'un remboursement anticipé mensuel et annuel ?
+
+Chaque euro ou dollar remboursé par anticipation supprime définitivement tous les intérêts futurs qu'il aurait produits. Ajouter 300 USD/mois plus 2 000 USD/an sur 400 000 USD à 7,00 % sur 30 ans ramène la durée à 237 mois (10 ans et 3 mois économisés), abaisse le CRD à 10 ans de 343 249,53 USD à 263 390,48 USD et économise 218 437,98 USD d'intérêts.
+
+### En quoi la capitalisation semestrielle canadienne diffère-t-elle du calcul mensuel européen ?
+
+En France et aux États-Unis, le taux mensuel vaut taux nominal / 12. Au Canada, la loi impose une capitalisation semestrielle sur les prêts à taux fixe : r = (1 + i/2)^(1/6) - 1. Pour 400 000 CAD à 5,50 % sur 25 ans, le taux mensuel effectif est de 0,4532 %, la mensualité de 2 441,57 CAD et le solde au renouvellement de 5 ans de 356 750,00 CAD.
+
+### Comment fonctionne l'amortissement initial allemand (Tilgungssatz) ?
+
+En Allemagne, l'annuité combine taux fixe (Sollzins) et taux d'amortissement initial (Tilgung). Sur 350 000 EUR à 3,60 % avec 2,0 % de Tilgung (1 633,33 EUR/mois), le solde à 10 ans reste à 265 891,66 EUR (344 mois au total) ; passer à 3,0 % de Tilgung plus 5 000 EUR/an de remboursement anticipé réduit ce solde à 164 744,95 EUR.
+
+### Quand l'assurance hypothécaire américaine PMI s'arrête-t-elle automatiquement ?
+
+Aux États-Unis, l'emprunteur conventionnel peut demander la suppression du PMI dès que le ratio prêt/valeur (LTV) passe sous 80 % de la valeur initiale, et la banque doit l'annuler automatiquement à 78 % LTV. Des versements anticipés rapprochent nettement cette échéance.
+
+### Vaut-il mieux faire un remboursement anticipé ou un rachat de crédit immobilier ?
+
+Un remboursement anticipé partiel offre une grande souplesse sans frais de dossier élevés (hormis éventuelles IRA plafonnées en France), tandis qu'un rachat de crédit est pertinent lorsque les taux reculent d'au moins 0,70 à 1,00 point et que la durée restante permet d'amortir les frais de garantie et de dossier.

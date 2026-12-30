@@ -830,10 +830,32 @@ export function MortgageAmortizationCalculatorView({
                 </span>
               </div>
             </div>
-            <div className="w-full h-2.5 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden flex">
-              <div style={{ width: `${month1IntPct}%` }} className="bg-rose-500 h-full" />
-              <div style={{ width: `${month1PrinPct}%` }} className="bg-emerald-500 h-full" />
-            </div>
+            <svg
+              viewBox="0 0 100 7"
+              preserveAspectRatio="none"
+              className="w-full h-3 rounded-full overflow-hidden bg-slate-200 dark:bg-slate-700"
+              role="img"
+              aria-label={t("month1SplitTitle")}
+            >
+              {month1IntPct > 0 && (
+                <rect
+                  x={0}
+                  y={0}
+                  width={month1IntPct}
+                  height={7}
+                  className="fill-rose-500 dark:fill-rose-400"
+                />
+              )}
+              {month1PrinPct > 0 && (
+                <rect
+                  x={month1IntPct}
+                  y={0}
+                  width={month1PrinPct}
+                  height={7}
+                  className="fill-emerald-500 dark:fill-emerald-400"
+                />
+              )}
+            </svg>
           </div>
 
           {/* Tabs */}
@@ -899,8 +921,8 @@ export function MortgageAmortizationCalculatorView({
                   >
                     <defs>
                       <linearGradient id="mortBalGrad" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%" stopColor="#6366f1" stopOpacity="0.28" />
-                        <stop offset="100%" stopColor="#6366f1" stopOpacity="0.02" />
+                        <stop offset="0%" stopColor="currentColor" className="text-indigo-500 dark:text-indigo-400" stopOpacity="0.28" />
+                        <stop offset="100%" stopColor="currentColor" className="text-indigo-500 dark:text-indigo-400" stopOpacity="0.02" />
                       </linearGradient>
                     </defs>
 
@@ -932,14 +954,33 @@ export function MortgageAmortizationCalculatorView({
                       <path
                         d={svgChart.baseLine}
                         fill="none"
-                        stroke="#94a3b8"
+                        stroke="currentColor"
+                        className="text-slate-400 dark:text-slate-500"
                         strokeWidth="1.8"
                         strokeDasharray="5 4"
                       />
                     )}
-                    <path d={svgChart.balLine} fill="none" stroke="#6366f1" strokeWidth="2.4" />
-                    <path d={svgChart.prinLine} fill="none" stroke="#10b981" strokeWidth="2" />
-                    <path d={svgChart.intLine} fill="none" stroke="#f43f5e" strokeWidth="2" />
+                    <path
+                      d={svgChart.balLine}
+                      fill="none"
+                      stroke="currentColor"
+                      className="text-indigo-500 dark:text-indigo-400"
+                      strokeWidth="2.4"
+                    />
+                    <path
+                      d={svgChart.prinLine}
+                      fill="none"
+                      stroke="currentColor"
+                      className="text-emerald-500 dark:text-emerald-400"
+                      strokeWidth="2"
+                    />
+                    <path
+                      d={svgChart.intLine}
+                      fill="none"
+                      stroke="currentColor"
+                      className="text-rose-500 dark:text-rose-400"
+                      strokeWidth="2"
+                    />
 
                     {svgChart.xTicks.map((tick, idx) => (
                       <text

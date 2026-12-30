@@ -212,17 +212,42 @@ export function MotorcycleLoanCalculatorView({ calcDef }: MotorcycleLoanCalculat
     const total = Math.max(result.totalBikeCost, 0.01);
     const cleanPrincipal = Math.max(0, result.financedPrincipal - result.feeAndGearPrincipalAdded);
     const raw = [
-      { key: 'down', label: t('allocDown'), val: result.upfrontCashRequired, color: '#0ea5e9' },
-      { key: 'bike', label: t('allocBikePrincipal'), val: cleanPrincipal, color: '#6366f1' },
-      { key: 'fees', label: t('allocFeesGear'), val: result.feeAndGearPrincipalAdded, color: '#f59e0b' },
-      { key: 'int', label: t('allocInterest'), val: result.totalInterest, color: '#f43f5e' },
+      {
+        key: 'down',
+        label: t('allocDown'),
+        val: result.upfrontCashRequired,
+        fillClass: 'fill-sky-500 dark:fill-sky-400',
+        dotClass: 'bg-sky-500',
+      },
+      {
+        key: 'bike',
+        label: t('allocBikePrincipal'),
+        val: cleanPrincipal,
+        fillClass: 'fill-indigo-500 dark:fill-indigo-400',
+        dotClass: 'bg-indigo-500',
+      },
+      {
+        key: 'fees',
+        label: t('allocFeesGear'),
+        val: result.feeAndGearPrincipalAdded,
+        fillClass: 'fill-amber-500 dark:fill-amber-400',
+        dotClass: 'bg-amber-500',
+      },
+      {
+        key: 'int',
+        label: t('allocInterest'),
+        val: result.totalInterest,
+        fillClass: 'fill-rose-500 dark:fill-rose-400',
+        dotClass: 'bg-rose-500',
+      },
     ];
-    let acc = 0;
-    return raw.map((seg) => {
-      const pct = Math.max(0, Math.min(100 - acc, (seg.val / total) * 100));
-      const start = acc;
-      acc += pct;
-      return { ...seg, pct, start };
+    return raw.map((seg, idx) => {
+      const start = raw
+        .slice(0, idx)
+        .reduce((acc, prev) => acc + Math.max(0, (prev.val / total) * 100), 0);
+      const clampedStart = Math.min(100, start);
+      const pct = Math.max(0, Math.min(100 - clampedStart, (seg.val / total) * 100));
+      return { ...seg, pct, start: clampedStart };
     });
   }, [result, t]);
 
@@ -794,7 +819,7 @@ export function MotorcycleLoanCalculatorView({ calcDef }: MotorcycleLoanCalculat
                     y={0}
                     width={seg.pct}
                     height={7}
-                    fill={seg.color}
+                    className={seg.fillClass}
                   />
                 ) : null
               )}
@@ -805,8 +830,7 @@ export function MotorcycleLoanCalculatorView({ calcDef }: MotorcycleLoanCalculat
                 .map((seg) => (
                   <div key={seg.key} className="flex items-center gap-1.5">
                     <span
-                      className="w-2.5 h-2.5 rounded-full shrink-0"
-                      style={{ backgroundColor: seg.color }}
+                      className={`w-2.5 h-2.5 rounded-full shrink-0 ${seg.dotClass}`}
                     />
                     <span>{seg.label}:</span>
                     <span className="font-bold tabular-nums">{fmtMoney(seg.val, 0)}</span>
@@ -881,7 +905,8 @@ export function MotorcycleLoanCalculatorView({ calcDef }: MotorcycleLoanCalculat
                       y1={24}
                       x2={equityCurve.m24X}
                       y2={156}
-                      stroke="#94a3b8"
+                      stroke="currentColor"
+                      className="text-slate-400 dark:text-slate-500"
                       strokeDasharray="3 3"
                     />
                     <text
@@ -897,14 +922,16 @@ export function MotorcycleLoanCalculatorView({ calcDef }: MotorcycleLoanCalculat
                 <path
                   d={equityCurve.valPath}
                   fill="none"
-                  stroke="#10b981"
+                  stroke="currentColor"
+                  className="text-emerald-500 dark:text-emerald-400"
                   strokeWidth={2.5}
                   strokeLinecap="round"
                 />
                 <path
                   d={equityCurve.balPath}
                   fill="none"
-                  stroke="#f97316"
+                  stroke="currentColor"
+                  className="text-orange-500 dark:text-orange-400"
                   strokeWidth={2.5}
                   strokeLinecap="round"
                 />
@@ -1105,7 +1132,7 @@ export function MotorcycleLoanCalculatorView({ calcDef }: MotorcycleLoanCalculat
                       onClick={() => setSchedView(k)}
                       className={`px-3 py-1 rounded-lg text-xs font-bold border ${
                         schedView === k
-                          ? 'bg-slate-900 dark:bg-orange-600 text-white border-slate-900 dark:border-orange-600'
+                          ? 'bg-orange-600 dark:bg-orange-500 text-white border-orange-600 dark:border-orange-500'
                           : 'bg-slate-50 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700'
                       }`}
                     >

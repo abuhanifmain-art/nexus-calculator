@@ -812,13 +812,22 @@ export const UsedCarLoanCalculatorView: React.FC<Props> = () => {
                     {t("costBreakdownTitle")}
                   </h3>
                   <svg viewBox="0 0 120 120" className="w-36 h-36" role="img" aria-label={t("costBreakdownTitle")}>
-                    <circle cx="60" cy="60" r={rDonut} fill="none" stroke="#e2e8f0" strokeWidth="14" />
                     <circle
                       cx="60"
                       cy="60"
                       r={rDonut}
                       fill="none"
-                      stroke="#4f46e5"
+                      stroke="currentColor"
+                      className="text-slate-200 dark:text-slate-700"
+                      strokeWidth="14"
+                    />
+                    <circle
+                      cx="60"
+                      cy="60"
+                      r={rDonut}
+                      fill="none"
+                      stroke="currentColor"
+                      className="text-indigo-600 dark:text-indigo-400"
                       strokeWidth="14"
                       strokeDasharray={`${pLen} ${circ - pLen}`}
                       transform="rotate(-90 60 60)"
@@ -828,7 +837,8 @@ export const UsedCarLoanCalculatorView: React.FC<Props> = () => {
                       cy="60"
                       r={rDonut}
                       fill="none"
-                      stroke="#e11d48"
+                      stroke="currentColor"
+                      className="text-rose-600 dark:text-rose-400"
                       strokeWidth="14"
                       strokeDasharray={`${iLen} ${circ - iLen}`}
                       strokeDashoffset={-pLen}
@@ -840,17 +850,18 @@ export const UsedCarLoanCalculatorView: React.FC<Props> = () => {
                         cy="60"
                         r={rDonut}
                         fill="none"
-                        stroke="#f59e0b"
+                        stroke="currentColor"
+                        className="text-amber-500 dark:text-amber-400"
                         strokeWidth="14"
                         strokeDasharray={`${tLen} ${circ - tLen}`}
                         strokeDashoffset={-(pLen + iLen)}
                         transform="rotate(-90 60 60)"
                       />
                     )}
-                    <text x="60" y="57" textAnchor="middle" className="fill-slate-900 text-[11px] font-bold">
+                    <text x="60" y="57" textAnchor="middle" className="fill-slate-900 dark:fill-white text-[11px] font-bold">
                       {fmtPct((loanResult.totalInterest / donutTotal) * 100, 1)}
                     </text>
-                    <text x="60" y="70" textAnchor="middle" className="fill-slate-500 text-[8px]">
+                    <text x="60" y="70" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[8px]">
                       {t("interestCol")}
                     </text>
                   </svg>
@@ -903,16 +914,31 @@ export const UsedCarLoanCalculatorView: React.FC<Props> = () => {
                         x2={svgW - padR}
                         y1={padT + plotH * f}
                         y2={padT + plotH * f}
-                        stroke="#e2e8f0"
+                        stroke="currentColor"
+                        className="text-slate-200 dark:text-slate-700"
                         strokeDasharray="3 3"
                       />
                     ))}
-                    <path d={valPath} fill="none" stroke="#059669" strokeWidth="2.5" strokeLinecap="round" />
-                    <path d={balPath} fill="none" stroke="#4f46e5" strokeWidth="2.5" strokeLinecap="round" />
-                    <text x={padL} y={svgH - 6} className="fill-slate-400 text-[10px]">
+                    <path
+                      d={valPath}
+                      fill="none"
+                      stroke="currentColor"
+                      className="text-emerald-600 dark:text-emerald-400"
+                      strokeWidth="2.5"
+                      strokeLinecap="round"
+                    />
+                    <path
+                      d={balPath}
+                      fill="none"
+                      stroke="currentColor"
+                      className="text-indigo-600 dark:text-indigo-400"
+                      strokeWidth="2.5"
+                      strokeLinecap="round"
+                    />
+                    <text x={padL} y={svgH - 6} className="fill-slate-400 dark:fill-slate-500 text-[10px]">
                       {t("yearCol")} 0
                     </text>
-                    <text x={svgW - padR} y={svgH - 6} textAnchor="end" className="fill-slate-400 text-[10px]">
+                    <text x={svgW - padR} y={svgH - 6} textAnchor="end" className="fill-slate-400 dark:fill-slate-500 text-[10px]">
                       {t("yearCol")} {Math.max(1, curve.length - 1)}
                     </text>
                   </svg>
@@ -1354,7 +1380,7 @@ export const UsedCarLoanCalculatorView: React.FC<Props> = () => {
               <button
                 type="button"
                 onClick={handleDownloadCsv}
-                className="px-3.5 py-1.5 text-xs font-semibold rounded-lg bg-slate-900 hover:bg-slate-800 text-white"
+                className="px-3.5 py-1.5 text-xs font-semibold rounded-lg bg-indigo-600 hover:bg-indigo-700 dark:bg-indigo-500 dark:hover:bg-indigo-400 text-white"
               >
                 {t("downloadCsv")}
               </button>

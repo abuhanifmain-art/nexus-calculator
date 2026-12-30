@@ -1,67 +1,104 @@
 ---
-title: "Calculatrice d'Hypothèque sur 15 Ans"
+slug: 15-year-mortgage-calculator
+title: "Calculatrice d'Hypothèque sur 15 Ans (2026) : Mensualité, Gain vs 30 Ans & DTI"
 metaTitle: "Prêt Immobilier 15 Ans 2026 — Mensualité & Gain"
-description: "Calculez vos mensualités sur 15 ans, l'économie d'intérêts face à 30 ans, la prime de flexibilité, le rachat de crédit et votre taux d'endettement."
 metaDescription: "Simulez votre crédit immobilier 15 ans 2026 : mensualité, comparatif 15 vs 30 ans, remboursement anticipé, rachat et taux d'endettement."
-metaKeywords: "pret immobilier 15 ans, calculatrice hypothecaire 15 ans, simulation pret 15 ans, comparatif 15 ans vs 30 ans, amortissement 15 ans"
+category: "Financial"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Pourquoi le taux d'un prêt immobilier sur 15 ans est-il inférieur à celui sur 25 ou 30 ans ?"
-    answer: "Une durée de 15 ans (180 mois) divise par deux l'exposition de la banque à l'inflation et au risque de taux long. Les établissements répercutent cette sécurité accrue par une décote de taux nominal généralement comprise entre 0,40 % et 0,75 % par rapport aux durées longues."
-  - question: "Quelle mensualité prévoir pour un emprunt de 320 000 € sur 15 ans en 2026 ?"
-    answer: "Dans un contexte européen à 3,45 % hors assurance, un prêt de 320 000 € sur 15 ans coûte 2 279,77 €/mois (soit 90 359,50 € d'intérêts totaux). Sur un marché à taux plus élevé de 5,75 %, la mensualité atteint 2 657,31 € pour 158 316,21 € d'intérêts."
-  - question: "À quelle vitesse amortit-on le capital sur un crédit immobilier de 15 ans ?"
-    answer: "À 3,45 % sur 15 ans, 59,6 % de la toute première mensualité (1 359,77 € sur 2 279,77 €) rembourse déjà du capital pur, et vous avez remboursé 88 906,94 € dès la 5e année. À 5,75 %, la part de capital démarre à 42,3 % (contre 14,3 % sur 30 ans à 6,50 %) et franchit la barre des 50 % au 109e mois."
-  - question: "Vaut-il mieux emprunter sur 15 ans ou sur 30 ans avec des remboursements anticipés ?"
-    answer: "Emprunter sur 30 ans et verser un surplus volontaire pour solder en 15 ans préserve une mensualité obligatoire réduite en cas de coup dur, mais coûte une prime de flexibilité : pour 320 000 € à 4,05 % contre 3,45 %, cette sécurité coûte 95,25 €/mois supplémentaires, soit 17 145,42 € d'intérêts en plus sur 15 ans."
-  - question: "Quel revenu faut-il pour respecter les règles d'endettement (33 %–36 %) sur 15 ans ?"
-    answer: "En Europe, la norme HCSF plafonne l'endettement global à 35 % des revenus nets avant impôt. Pour une mensualité de 2 279,77 € (320 000 € à 3,45 %), un foyer sans autre crédit doit justifier d'au moins 6 515 € mensuels (environ 78 200 €/an). En Amérique du Nord (36 % DTI sur 3 157,31 $ PITI + 500 $ dettes), il faut environ 121 910 $/an."
-  - question: "Comment l'option de paiement bi-hebdomadaire accélère-t-elle un prêt sur 15 ans ?"
-    answer: "Ajouter l'équivalent d'une 13e mensualité par an (+1/12 de l'échéance chaque mois) raccourcit nettement la durée : sur 320 000 $ à 5,75 % (+221,44 $/mois), le crédit est soldé en 160 mois (20 mois plus tôt) avec une économie supplémentaire de 20 235,12 $ d'intérêts."
-  - question: "Quand un rachat ou refinancement de crédit vers 15 ans devient-il rentable ?"
-    answer: "Racheter un capital restant dû de 280 000 € (24 ans restants à 6,75 %) vers un prêt fixe de 15 ans à 5,75 % avec 4 500 € de frais augmente la mensualité de 359,35 €, supprime 9 années de crédit, atteint le seuil de rentabilité des intérêts dès le 18e mois et génère 143 123,42 € d'économie nette."
-  - question: "Comment fonctionne la suppression automatique de l'assurance PMI au-delà de 80 % de quotité ?"
-    answer: "Pour les prêts nord-américains financés avec moins de 20 % d'apport, notre calculateur applique automatiquement la PMI et la supprime dès que le capital restant dû atteint 80 % de la valeur initiale : sur 400 000 $ avec 10 % d'apport (360 000 $ à 5,85 %, PMI 0,65 %), la PMI de 195 $/mois s'arrête dès le 30e mois."
+  - question: "Combien d'intérêts économise un prêt immobilier sur 15 ans par rapport à 30 ans en 2026 ?"
+    answer: "Pour 320 000 EUR empruntés (bien de 400 000 EUR avec 20 % d'apport), un prêt fixe 15 ans à 3,45 % coûte 90 359,50 EUR d'intérêts contre 233 308,31 EUR sur 30 ans à 4,05 %, soit 142 948,81 EUR d'économie (-61,3 %). En USD (5,75 % vs 6,50 % sur 320 000 USD), l'économie atteint 249 826,15 USD."
+  - question: "Qu'est-ce que la stratégie hybride (30 ans remboursés en 15 ans) et la prime de flexibilité ?"
+    answer: "Elle consiste à emprunter sur 30 ans (mensualité contractuelle de 1 536,97 EUR à 4,05 %) tout en versant volontairement 838,06 EUR/mois en plus pour solder le crédit en 15 ans (2 375,03 EUR/mois). Par rapport au 15 ans à 3,45 % (2 279,78 EUR/mois), cette soupape de sécurité coûte 95,25 EUR/mois, soit 17 145,42 EUR d'intérêts supplémentaires."
+  - question: "À quelle vitesse un crédit sur 15 ans supprime-t-il l'assurance hypothécaire PMI ?"
+    answer: "Avec 10 % d'apport aux États-Unis (360 000 USD à 5,85 %), 41,7 % de la première mensualité amortit du capital : le prêt passe sous 80 % LTV et supprime le PMI (195 USD/mois) dès le mois 30. Le coût total du PMI tombe à 5 850 USD contre 18 720 USD sur 30 ans (12 870 USD économisés)."
+  - question: "Quelle part du capital est remboursée à 5 ans et à 10 ans sur un emprunt de 15 ans ?"
+    answer: "Sur 320 000 EUR à 3,45 % sur 15 ans, vous amortissez 88 906,94 EUR en 5 ans et 194 526,42 EUR en 10 ans (solde restant de 125 473,58 EUR), franchissant les 50 % remboursés au mois 102. Sur 30 ans à 4,05 %, seuls 67 466,07 EUR sont amortis au bout de 10 ans."
+  - question: "Quel impact a la durée de 15 ans sur ma capacité d'emprunt maximale ?"
+    answer: "La mensualité étant plus élevée de 31 % à 48 %, le respect du plafond d'endettement (35 % HCSF en France ou 36 % DTI en Amérique du Nord) réduit le capital empruntable. Sur 120 000 USD de revenus annuels et 500 USD/mois d'autres dettes, la capacité d'emprunt recule de 411 348 USD (30 ans) à 313 098 USD (15 ans), soit -23,9 %."
+  - question: "Quand un rachat de crédit vers une durée de 15 ans est-il rentable ?"
+    answer: "Racheter un solde de 300 000 USD à 6,75 % (25 ans restants, 2 072,73 USD/mois) sur 15 ans à 5,75 % (2 491,23 USD/mois) avec 4 500 USD de frais retranche 10 années, atteint le point mort d'intérêts au mois 17 et dégage 168 898,93 USD d'économie nette."
+  - question: "Pourquoi les banques proposent-elles un taux plus bas sur 15 ans que sur 25 ou 30 ans ?"
+    answer: "Une durée plus courte divise par deux le risque d'inflation et de taux pour le prêteur tout en accélérant la reconstitution de fonds propres immobiliers dès le premier mois, ce qui justifie un écart favorable de 0,40 à 0,75 point."
+  - question: "Comment fonctionne un prêt allemand Volltilger sur 15 ans avec le droit § 489 BGB ?"
+    answer: "Un Volltilger 15 ans de 320 000 EUR à 3,65 % applique un amortissement initial (Tilgung) de 5,02 % (2 311,27 EUR/mois) pour éteindre totalement la dette en 180 mois, tout en conservant le droit légal de sortie sans pénalité après 10 ans lorsque le solde n'est plus que de 126 582,44 EUR."
 ---
 
-## Pourquoi le Prêt Immobilier sur 15 Ans Réduit les Intérêts de Plus de 61 %
+Le **prêt immobilier sur 15 ans** constitue le levier le plus efficace pour minimiser le coût total du crédit et accélérer la constitution de votre patrimoine immobilier. En combinant un taux d'intérêt inférieur de **0,40 à 0,75 point** aux durées longues et un amortissement massif dès la première échéance, un emprunt sur 15 ans réduit la facture d'intérêts d'environ **60 %** et libère votre budget deux fois plus vite.
 
-Opter pour un **crédit immobilier à taux fixe sur 15 ans (180 mensualités)** active deux leviers financiers cumulatifs. D'une part, diviser par deux la durée par rapport à un prêt sur 30 ans limite drastiquement l'effet composé des intérêts sur la première décennie. D'autre part, les banques récompensent un amortissement rapide par un **taux nominal inférieur de 40 à 75 points de base** par rapport aux durées longues.
+Notre **Calculatrice d'Hypothèque sur 15 Ans (2026)** réunit trois modules spécialisés : simulation **mensualité complète, suppression automatique du PMI et paiements anticipés** ; **comparateur 3 voies** (15 ans fixe vs 30 ans fixe vs stratégie hybride 30->15) ; et **calculateur de rachat de crédit et d'endettement (28/36/43 % DTI)** avec export CSV.
 
-Le résultat est spectaculaire : une réduction de **plus de 61 % du coût total des intérêts** et un enrichissement patrimonial net presque trois à quatre fois plus rapide durant les cinq premières années. En contrepartie, la mensualité contractuelle est nettement plus élevée. Utilisez notre studio interactif à 3 modes ci-dessus pour modéliser vos **mensualités charges comprises**, comparer **15 ans vs 30 ans vs stratégie hybride** et évaluer un **rachat de crédit ou votre taux d'endettement**.
+## Formule d'Amortissement d'un Crédit Immobilier 15 Ans
 
-## Équation Actuarielle de l'Échéance Constante sur 15 Ans
+Pour un capital emprunté `P`, un taux mensuel `r = taux nominal / 12` et exactement `n = 180` mensualités, la mensualité constante hors assurance (`M_15`) vaut :
 
-Pour un capital net emprunté `C` (prix du bien moins l'apport personnel) et un taux mensuel proportionnel `r = T_annuel / 12`, la mensualité constante hors charges (`M`) sur exactement `180` mois s'écrit :
+$$M_{15} = P \cdot \frac{r(1+r)^{180}}{(1+r)^{180} - 1}$$
 
-$$M = C \times \frac{r(1 + r)^{180}}{(1 + r)^{180} - 1}$$
+Sur 320 000 EUR à 3,45 % en zone euro, **59,6 %** de votre toute première mensualité (1 359,78 EUR sur 2 279,78 EUR) rembourse du capital, contre seulement **29,7 %** (456,97 EUR) sur un prêt de 30 ans à 4,05 %. Explorez d'autres maturités et échéanciers détaillés sur notre [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire), notre [Calculateur d'Amortissement Hypothécaire](/fr/calculatrices/calculateur-amortissement-hypothecaire) et notre [Calculatrice d'Amortissement](/fr/calculatrices/calculatrice-amortissement).
 
-- **Part de capital dès le 1er mois :** À `3,45 %`, le premier mois consacre **59,6 %** de la mensualité (`1 359,77 €`) à la réduction de la dette et seulement `920,00 €` aux intérêts.
-- **Décaissement global :** La calculatrice ajoute un douzième de la taxe foncière, un douzième de l'assurance habitation, les charges de copropriété, l'assurance PMI éventuelle (supprimée dès `80 %` de quotité) et tout remboursement anticipé volontaire.
+## Repères Comparatifs Vérifiés 2026 : 15 Ans vs 30 Ans vs Hybride
 
-## Comparatif Chiffré : Prêt 15 Ans vs 30 Ans vs 30 Ans Soldé en 15 Ans
+Le tableau ci-dessous présente les sorties exactes de notre moteur sur un bien de 400 000 dans quatre marchés de référence :
 
-Voici les chiffres exacts calculés par notre moteur pour un **emprunt européen de 320 000 €** (bien de **400 000 €** avec `20 %` d'apport, `150 €/mois` de taxe foncière, `50 €/mois` d'assurance habitation et `120 €/mois` de copropriété) :
+| Repère 2026 (Bien 400k) | Option | Taux / Mensualité P&I (PITI) | Capital Mois 1 (% P&I) | Solde à 10 Ans | PMI Total | Intérêts Totaux (Gain vs 30a) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Zone Euro Fixe (320k EUR)** | **15 Ans Fixe** | 3,45 % / 2 279,78 (2 599,78) | 1 359,78 EUR (59,6 %) | 125 473,58 EUR | 0 EUR | 90 359,50 EUR (-142 948,81 EUR) |
+| **Zone Euro Fixe (320k EUR)** | **30 Ans Fixe** | 4,05 % / 1 536,97 (1 856,97) | 456,97 EUR (29,7 %) | 252 533,93 EUR | 0 EUR | 233 308,31 EUR (Référence) |
+| **Zone Euro Fixe (320k EUR)** | **Hybride 30->15** | 4,05 % / 2 375,03 (2 695,03) | 1 295,03 EUR (54,5 %) | 128 803,90 EUR | 0 EUR | 107 504,92 EUR (-125 803,39 EUR) |
+| **US Standard (320k USD)** | **15 Ans Fixe** | 5,75 % / 2 657,31 (3 157,31) | 1 123,98 USD (42,3 %) | 138 280,91 USD | 0 USD | 158 316,21 USD (-249 826,15 USD) |
+| **US Standard (320k USD)** | **30 Ans Fixe** | 6,50 % / 2 022,62 (2 522,62) | 289,28 USD (14,3 %) | 271 283,60 USD | 0 USD | 408 142,36 USD (Référence) |
+| **US Apport 10 % (360k USD)** | **15 Ans + PMI** | 5,85 % / 3 008,79 (3 853,79) | 1 253,79 USD (41,7 %) | 156 194,13 USD | 5 850 USD (M30) | 181 581,82 USD (-286 120,01 USD) |
+| **DACH Volltilger (320k EUR)** | **15 Ans Fixe** | 3,65 % / 2 311,27 (2 461,27) | 1 337,94 EUR (57,9 %) | 126 582,44 EUR | 0 EUR | 96 028,32 EUR (-137 279,99 EUR) |
 
-| Indicateur Financier (Prêt 320 000 €) | Fixe 15 Ans (3,45 %) | Fixe 30 Ans (4,05 %) | 30 Ans (4,05 %) Soldé en 15 Ans |
-| :--- | :--- | :--- | :--- |
-| **Mensualité Obligatoire (C+I)** | **2 279,77 €** | 1 536,97 € | 1 536,97 € (+838,06 € libre) |
-| **Mensualité Totale Charges Comprises** | **2 599,77 €** | **1 856,97 €** | **2 695,03 €** |
-| **Capital Amorti Mois 1** | **1 359,77 € (59,6 %)** | 456,97 € (29,7 %) | 1 295,03 € (54,5 %) |
-| **Capital Amorti Après 5 Ans (60 mois)** | **88 906,94 € (27,8 %)** | 30 334,88 € (9,5 %) | 85 967,82 € (26,9 %) |
-| **Capital Amorti Après 10 Ans (120 mois)** | **194 526,42 € (60,8 %)** | 67 466,07 € (21,1 %) | 191 196,10 € (59,7 %) |
-| **Coût Total des Intérêts** | **90 359,50 €** | 233 308,31 € | 107 504,92 € |
-| **Économie Nette vs Prêt 30 Ans** | **+142 948,81 € (61,3 %)** | Référence | **+125 803,39 € (53,9 %)** |
+Dans le scénario américain avec 10 % d'apport, le 15 ans efface le PMI dès le **mois 30** (5 850 USD au total contre 18 720 USD sur 30 ans), ajoutant **12 870 USD** d'économie d'assurance aux **286 120,01 USD** d'intérêts économisés.
 
-*(Dans le scénario nord-américain de **`$320 000`** à **5,75 % sur 15 ans** face à **6,50 % sur 30 ans**, la mensualité C+I passe de `$2 022,62` à **`$2 657,31`**, le capital amorti atteint exactement **`$77 918,27`** à 5 ans et **`$181 719,09`** à 10 ans, et l'économie totale s'élève à **`$249 826,15`** — soit `61,2 %` — pour une prime de flexibilité hybride de **`$130,23/mois`** ou **`$23 441,63`**).*
+## La Prime de Flexibilité de la Stratégie Hybride
 
-### Points de Contrôle Avant de Signer
+Faut-il signer un crédit contractuel de 15 ans ou emprunter sur 30 ans tout en ajoutant des versements anticipés volontaires ?
 
-1. **Mesurez le Coût de la Flexibilité :** Dans l'exemple européen, le crédit sur 15 ans économise **142 948,81 €** contre **742,81 €/mois** d'effort supplémentaire. Choisir un prêt sur 30 ans et l'amortir volontairement en 15 ans coûte exactement **95,25 €/mois** (`17 145,42 €` sur 15 ans) en échange d'une échéance plancher plus basse.
-2. **Protégez Votre Épargne de Précaution :** Gardez systématiquement **6 mois de dépenses courantes** sur un livret liquide et vérifiez que votre taux d'endettement global reste sous la barre des **33 % à 35 %** (norme HCSF).
-3. **Rentabilité d'un Rachat de Crédit :** Si vous avez déjà amorti 6 à 10 ans d'un prêt initial à taux plus élevé, l'onglet **Rachat & Endettement** calcule votre mois exact de rentabilité sur intérêts (par exemple **Mois #18** pour `280 000 €` rachetés de `6,75 %` sur 24 ans vers `5,75 %` sur 15 ans avec `4 500 €` de frais, soit **143 123 €** d'économie nette).
+- **En Zone Euro (3,45 % vs 4,05 % sur 320 000 EUR) :** Solder le 30 ans en 15 ans exige **838,06 EUR/mois** de versement libre (2 375,03 EUR/mois au total), soit une prime de flexibilité de **95,25 EUR/mois** (**17 145,42 EUR** cumulés) par rapport au vrai 15 ans.
+- **Aux États-Unis (5,75 % vs 6,50 % sur 320 000 USD) :** L'écart de 75 points de base porte la prime de flexibilité à **130,23 USD/mois** (**23 441,63 USD** sur 15 ans).
+- **Règle de décision :** Avec des revenus stables et une épargne de précaution solide (dimensionnée dans notre [Calculatrice d'Épargne](/fr/calculatrices/calculatrice-epargne) et notre [Calculateur de Budget](/fr/calculatrices/calculateur-budget)), le crédit fixe 15 ans capture intégralement ce gain de taux.
 
-## Calculatrices Immobilières et Financières Associées
+## Rachat de Crédit sur 15 Ans et Plafond d'Endettement
 
-- **Prêts Immobiliers & Durées :** [Calculatrice Hypothécaire](/fr/calculatrices/calculatrice-hypothecaire), [Hypothèque 30 Ans](/fr/calculatrices/calculatrice-hypothecaire-30-ans), [Amortissement Hypothécaire](/fr/calculatrices/calculateur-amortissement-hypothecaire), [Remboursement Anticipé](/fr/calculatrices/calculateur-remboursement-hypothecaire), [Rachat de Crédit Immobilier](/fr/calculatrices/calculateur-de-rachat-de-credit-immobilier), [Apport Initial](/fr/calculatrices/calculateur-apport-initial), [Prêt Hypothécaire VA](/fr/calculatrices/calculateur-de-pret-hypothecaire-va) et [Hypothèque Canadienne](/fr/calculatrices/calculatrice-hypothecaire-canadienne).
-- **Patrimoine & Projets Immobiliers :** [Calculateur HELOC](/fr/calculatrices/calculateur-heloc), [Louer ou Acheter](/fr/calculatrices/calculateur-louer-vs-acheter), [Calculateur de Loyer](/fr/calculatrices/calculateur-de-loyer), [Calculatrice Immobilier](/fr/calculatrices/calculatrice-immobilier) et [Taux de Capitalisation](/fr/calculatrices/calculateur-de-taux-de-capitalisation).
-- **Crédits, Taux, Budget & Placement :** [Amortissement](/fr/calculatrices/calculatrice-amortissement), [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret), [Calculatrice de Paiement](/fr/calculatrices/calculatrice-de-paiement), [Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet), [Calculateur TAEG](/fr/calculatrices/calculateur-taeg), [Budget](/fr/calculatrices/calculateur-budget), [Impôt sur le Revenu](/fr/calculatrices/calculatrice-impot-revenu), [Inflation](/fr/calculatrices/calculatrice-inflation) et [Investissement](/fr/calculatrices/calculatrice-investissement).
+Le troisième onglet quantifie le point mort d'un rachat de crédit et l'impact réel sur votre capacité d'emprunt :
+
+- **Rachat de crédit :** Refinancer un solde de **300 000 USD** à **6,75 %** (25 ans restants, 2 072,73 USD/mois) vers un **15 ans à 5,75 %** (2 491,23 USD/mois) avec 4 500 USD de frais retranche **10 ans**, amortit les frais par gain d'intérêts dès le **mois 17** et génère **168 898,93 USD** d'économie nette. Poursuivez l'étude avec notre [Calculateur de Rachat de Crédit Immobilier](/fr/calculatrices/calculateur-de-rachat-de-credit-immobilier).
+- **Effet capacité d'emprunt (36 % DTI) :** Avec 120 000 USD de revenus bruts annuels et 500 USD/mois d'autres dettes, un crédit de 320 000 USD sur 15 ans porte le DTI global à **36,6 %** contre **30,2 %** sur 30 ans, réduisant la capacité maximale de **411 348 USD** à **313 098 USD** (-23,9 %).
+
+Évaluez votre budget d'acquisition, votre apport et les dispositifs spécifiques avec le [Calculateur d'Abordabilité Maison](/fr/calculatrices/calculateur-abordabilite-maison), le [Calculateur Ratio d'Endettement](/fr/calculatrices/calculateur-ratio-endettement), le [Calculateur d'Apport Initial](/fr/calculatrices/calculateur-apport-initial), le [Calculateur Louer vs Acheter](/fr/calculatrices/calculateur-louer-vs-acheter), le [Calculateur Prêt FHA](/fr/calculatrices/calculateur-pret-fha), la [Calculatrice de Prêt VA](/fr/calculatrices/calculatrice-de-pret-va), la [Calculatrice Hypothécaire Canadienne](/fr/calculatrices/calculatrice-hypothecaire-canadienne) et le [Calculateur HELOC](/fr/calculatrices/calculateur-heloc). Complétez vos vérifications financières grâce à la [Calculatrice de Prêt](/fr/calculatrices/calculatrice-de-pret), la [Calculatrice de Paiement](/fr/calculatrices/calculatrice-de-paiement), le [Calculateur TAEG](/fr/calculatrices/calculateur-taeg), la [Calculatrice de Taux d'Intérêt](/fr/calculatrices/calculatrice-taux-interet), la [Calculatrice d'Intérêts Composés](/fr/calculatrices/calculatrice-interets-composes), le [Calculateur d'Intérêt Simple](/fr/calculatrices/calculateur-d-interet-simple), le [Calculateur de Patrimoine Net](/fr/calculatrices/calculateur-de-patrimoine-net) et la [Calculatrice Financière](/fr/calculatrices/calculatrice-financiere).
+
+## Foire Aux Questions
+
+### Combien d'intérêts économise un prêt immobilier sur 15 ans par rapport à 30 ans en 2026 ?
+
+Pour 320 000 EUR empruntés (bien de 400 000 EUR avec 20 % d'apport), un prêt fixe 15 ans à 3,45 % coûte 90 359,50 EUR d'intérêts contre 233 308,31 EUR sur 30 ans à 4,05 %, soit 142 948,81 EUR d'économie (-61,3 %). En USD (5,75 % vs 6,50 % sur 320 000 USD), l'économie atteint 249 826,15 USD.
+
+### Qu'est-ce que la stratégie hybride (30 ans remboursés en 15 ans) et la prime de flexibilité ?
+
+Elle consiste à emprunter sur 30 ans (mensualité contractuelle de 1 536,97 EUR à 4,05 %) tout en versant volontairement 838,06 EUR/mois en plus pour solder le crédit en 15 ans (2 375,03 EUR/mois). Par rapport au 15 ans à 3,45 % (2 279,78 EUR/mois), cette soupape de sécurité coûte 95,25 EUR/mois, soit 17 145,42 EUR d'intérêts supplémentaires.
+
+### À quelle vitesse un crédit sur 15 ans supprime-t-il l'assurance hypothécaire PMI ?
+
+Avec 10 % d'apport aux États-Unis (360 000 USD à 5,85 %), 41,7 % de la première mensualité amortit du capital : le prêt passe sous 80 % LTV et supprime le PMI (195 USD/mois) dès le mois 30. Le coût total du PMI tombe à 5 850 USD contre 18 720 USD sur 30 ans (12 870 USD économisés).
+
+### Quelle part du capital est remboursée à 5 ans et à 10 ans sur un emprunt de 15 ans ?
+
+Sur 320 000 EUR à 3,45 % sur 15 ans, vous amortissez 88 906,94 EUR en 5 ans et 194 526,42 EUR en 10 ans (solde restant de 125 473,58 EUR), franchissant les 50 % remboursés au mois 102. Sur 30 ans à 4,05 %, seuls 67 466,07 EUR sont amortis au bout de 10 ans.
+
+### Quel impact a la durée de 15 ans sur ma capacité d'emprunt maximale ?
+
+La mensualité étant plus élevée de 31 % à 48 %, le respect du plafond d'endettement (35 % HCSF en France ou 36 % DTI en Amérique du Nord) réduit le capital empruntable. Sur 120 000 USD de revenus annuels et 500 USD/mois d'autres dettes, la capacité d'emprunt recule de 411 348 USD (30 ans) à 313 098 USD (15 ans), soit -23,9 %.
+
+### Quand un rachat de crédit vers une durée de 15 ans est-il rentable ?
+
+Racheter un solde de 300 000 USD à 6,75 % (25 ans restants, 2 072,73 USD/mois) sur 15 ans à 5,75 % (2 491,23 USD/mois) avec 4 500 USD de frais retranche 10 années, atteint le point mort d'intérêts au mois 17 et dégage 168 898,93 USD d'économie nette.
+
+### Pourquoi les banques proposent-elles un taux plus bas sur 15 ans que sur 25 ou 30 ans ?
+
+Une durée plus courte divise par deux le risque d'inflation et de taux pour le prêteur tout en accélérant la reconstitution de fonds propres immobiliers dès le premier mois, ce qui justifie un écart favorable de 0,40 à 0,75 point.
+
+### Comment fonctionne un prêt allemand Volltilger sur 15 ans avec le droit § 489 BGB ?
+
+Un Volltilger 15 ans de 320 000 EUR à 3,65 % applique un amortissement initial (Tilgung) de 5,02 % (2 311,27 EUR/mois) pour éteindre totalement la dette en 180 mois, tout en conservant le droit légal de sortie sans pénalité après 10 ans lorsque le solde n'est plus que de 126 582,44 EUR.

@@ -1,85 +1,119 @@
 ---
-title: "Anleihenrechner"
-metaTitle: "Anleihenrechner: Kurs, YTM, Duration & Zinsen (2026)"
-description: "Ermitteln Sie fairen Clean- und Dirty-Kurs (Stückzinsen), YTM & Effektivzins, Modified Duration, Konvexität, Yield to Call (YTC) und Nettorendite."
+slug: bond-calculator
+title: "Anleihenrechner (2026): Clean/Dirty-Kurs, YTM, Duration & YTC"
+metaTitle: "Anleihenrechner 2026: Kurs, YTM, Duration & YTC"
 metaDescription: "Anleihenrechner 2026: Berechnen Sie fairen Clean/Dirty-Kurs, YTM, Modified Duration, Konvexität, Stückzinsen, Yield to Call (YTC) & Nettorendite."
-metaKeywords: "anleihenrechner, anleihekurs berechnen, rendite bis zur fälligkeit, ytm rechner, laufende rendite anleihe, bundesanleihe rendite, kupon und kurs, stückzinsen"
+category: "Financial"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Warum fallen Anleihekurse, wenn die Marktzinsen steigen?"
-    answer: "Eine bestehende Anleihe zahlt einen fest vereinbarten Kupon. Bieten neu ausgegebene Anleihen gleicher Bonität plötzlich höhere Zinsen, wirkt der niedrigere Altkupon unattraktiv. Damit Anleger das ältere Wertpapier überhaupt kaufen, muss dessen Börsenkurs so weit unter den Nennwert fallen, bis der spätere Rückzahlungsgewinn den Zinsnachteil exakt ausgleicht."
-  - question: "Worin liegt der Unterschied zwischen laufender Rendite und Rendite bis zur Fälligkeit (YTM)?"
-    answer: "Die laufende Rendite (Current Yield) teilt lediglich den jährlichen Zinskupon durch den aktuellen Kaufkurs und blendet den Rückzahlungsgewinn oder -verlust bei Fälligkeit komplett aus. Die Rendite bis zur Fälligkeit (Yield to Maturity) berücksichtigt zusätzlich die Restlaufzeit, den Abzinsungseffekt und die Differenz zwischen Kaufkurs und Nennwert."
-  - question: "Was sind Stückzinsen, und warum weicht der Kaufbetrag vom Börsenkurs ab?"
-    answer: "Anleihen werden an Börsen im DACH-Raum fast immer als reiner Kurswert ohne aufgelaufene Zinsen (Clean Price) notiert. Kaufen Sie eine Anleihe zwischen zwei Zinsterminen, erstatten Sie dem Verkäufer die seit dem letzten Kupontermin anteilig angefallenen Stückzinsen (Dirty Price). Am nächsten Zinstermin erhalten Sie dafür den vollen Jahreskupon gutgeschrieben."
-  - question: "Zahlen europäische und US-amerikanische Anleihen ihre Kupons unterschiedlich oft aus?"
-    answer: "Ja. Deutsche Bundesanleihen, österreichische Staatsanleihen, Schweizer Obligationen und die meisten Euro-Unternehmensanleihen schütten ihre Zinsen standardmäßig einmal jährlich aus. US-Staatsanleihen (Treasuries) und US-Dollar-Unternehmensanleihen zahlen dagegen fast durchgängig halbjährlich, weshalb die Kuponfrequenz im Rechner korrekt gewählt werden muss."
-  - question: "Welche Besonderheit gilt bei kündbaren Anleihen (Callable Bonds)?"
-    answer: "Bei kündbaren Anleihen besitzt der Emittent das Recht, das Papier vor dem regulären Fälligkeitstermin zu einem festgelegten Kurs zurückzukaufen – meist genau dann, wenn die Marktzinsen gefallen sind. Prüfen Sie bei solchen Titeln neben der regulären YTM unbedingt die Rendite bis zum frühesten Kündigungstermin (Yield to Call), um keine böse Überraschung zu erleben."
-  - question: "Was sagen Modified Duration, Konvexität und DV01 über das Zinsrisiko aus?"
-    answer: "Die Modified Duration gibt näherungsweise den prozentualen Kursverlust bei einem Zinsanstieg um +1,00 % (+100 Basispunkte) an. Dank positiver Konvexität fällt der Kursgewinn bei einem Zinsrückgang um 1 % größer aus als der Verlust bei einem gleich starken Zinsanstieg. Der DV01 beziffert die exakte Euro- oder Dollar-Kursänderung je 1 Basispunkt (0,01 %) Renditebewegung."
-  - question: "Warum liefern niedrig verzinste Anleihen unter pari in der Schweiz oft eine höhere Nettorendite?"
-    answer: "In der Schweiz unterliegen laufende Zinskupons der regulären Einkommensteuer, während Kapitalgewinne bei Fälligkeit von regulär verzinsten Obligationen (außerhalb überwiegend einmalverzinslicher Papiere) für Privatanleger grundsätzlich steuerfrei bleiben. Aktivieren Sie dazu im Rechner die Option zur steuerfreien Kapitalgewinn-Rückzahlung."
-  - question: "Wie vergleiche ich eine halbjährliche US-Treasury-YTM fair mit einer jährlichen Bundesanleihe?"
-    answer: "US-Anleihen geben die nominale halbjährliche Rendite (Bond-Equivalent Yield) an. Um sie exakt mit einer jährlich ausschüttenden Euro-Bundesanleihe zu vergleichen, rechnet der Rechner automatisch die effektive Jahresrendite aus: (1 + YTM / 2)^2 − 1. Aus 6,000 % halbjährlich werden so exakt 6,090 % effektiv p. a."
+  - question: "Was unterscheidet Clean Price und Dirty Price bei einer Anleihe?"
+    answer: "Der Clean Price ist der an der Börse notierte reine Kurs ohne aufgelaufene Zinsen. Der Dirty Price addiert die seit dem letzten Kupontermin angefallenen Stückzinsen und entspricht dem tatsächlichen Kaufbetrag bei Abrechnung. Bei einer halbjährlichen 5-%-Anleihe (1.000 USD Nennwert) mit Clean Price 925,61 USD und 60 abgelaufenen Tagen betragen die Stückzinsen 8,22 USD und der Dirty Price 933,83 USD."
+  - question: "Warum sinken Anleihekurse, wenn das Marktzinsniveau steigt?"
+    answer: "Da eine laufende Anleihe einen festen Kupon zahlt, muss ihr Börsenkurs bei steigenden Marktzinsen fallen, bis die abgezinsten künftigen Zahlungen wieder die höhere Marktrendite (YTM) erreichen. Bei einer 5-jährigen Euro-Anleihe mit 3,5 % Kupon und 4,5 % YTM (Modified Duration 4,46, Konvexität 25,03) drückt ein Zinsanstieg von +100 Bp den Kurs um 4,34 %, während ein Rückgang um -100 Bp ihn um 4,59 % hebt."
+  - question: "Wie unterscheiden sich Kupon, laufende Verzinsung und Yield to Maturity (YTM)?"
+    answer: "Der Kupon bezieht sich auf den Nennwert (3,50 %), während die laufende Verzinsung den Jahreskupon durch den Clean Price teilt (35 / 956,10 = 3,66 %) und Kursgewinne bis zur Rückzahlung ignoriert. Erst die Effektivrendite bis Endfälligkeit (YTM von 4,50 %) berücksichtigt neben den Kupons auch den Rückzahlungsgewinn von 43,90 EUR auf 1.000 EUR Nennwert."
+  - question: "Wann müssen Anleger auf Yield to Call (YTC) und Yield to Worst (YTW) achten?"
+    answer: "Sobald eine kündbare Anleihe (Callable Bond) über Pari notiert, hat der Emittent einen starken Anreiz zur vorzeitigen Kündigung und günstigeren Refinanzierung. Bei einer 10-jährigen 5-%-Anleihe zum Kurs von 1.068 USD mit Kündigungsrecht nach 5 Jahren zu 100 % sinkt die Rendite von 4,16 % YTM auf 3,51 % YTC – dieser niedrigere Wert ist der maßgebliche Yield to Worst (YTW)."
+  - question: "Was bedeuten Macaulay Duration, Modified Duration und DV01?"
+    answer: "Die Macaulay Duration gibt die barwertgewichtete durchschnittliche Kapitalbindungsdauer in Jahren an (4,66 Jahre bei der 5-jährigen 3,5-%-Euro-Anleihe oder exakt 10,00 Jahre bei einer 10-jährigen Nullkuponanleihe). Die Modified Duration (4,46) schätzt die prozentuale Kursbewegung je +1 % Zinsänderung, und der DV01 (0,43 EUR je 1.000 EUR Nennwert) beziffert die Kursänderung je Basispunkt."
+  - question: "Warum ist positive Konvexität bei Anleihen von Vorteil?"
+    answer: "Positive Konvexität sorgt für eine asymmetrische Kursreaktion zugunsten des Anlegers: Bei sinkenden Zinsen steigt der Anleihekurs stärker, als er bei einem gleich großen Zinsanstieg fällt. Bei einem 10-jährigen Zero-Bond (Konvexität 100,18) bringt ein Zinsrückgang von -100 Bp ein Plus von 10,29 %, während ein Anstieg um +100 Bp das Minus auf 9,28 % begrenzt."
+  - question: "Wie wirkt sich die deutsche Abgeltungsteuer (26,375 %) auf die Anleiherendite aus?"
+    answer: "In Deutschland unterliegen sowohl laufende Kuponzahlungen als auch Kursgewinne bis zur Endfälligkeit oberhalb des Sparer-Pauschbetrags der Abgeltungsteuer inklusive Solidaritätszuschlag (26,375 % ohne Kirchensteuer). Bei einer 5-jährigen Euro-Anleihe mit 4,50 % Brutto-YTM reduziert diese Steuerbelastung die Nachsteuerrendite auf 3,33 %."
+  - question: "Wodurch unterscheidet sich ein Zero-Bond von einer klassischen Kuponanleihe?"
+    answer: "Eine Nullkuponanleihe (Zero-Bond) schüttet während der Laufzeit keine Zinsen aus, sondern wird mit starkem Abschlag emittiert (625,35 USD je 1.000 USD Nennwert bei 10 Jahren und 4,75 % YTM) und am Laufzeitende zu 100 % getilgt. Dadurch entfällt das Wiederanlagerisiko, doch die Modified Duration von 9,77 verursacht deutlich stärkere Kursschwankungen bei Zinsänderungen."
 ---
 
-Wer eine **Anleihe** (*Obligation* oder *Bond*) an der Börse erwirbt, sollte sich nie allein vom aufgedruckten **Kupon** leiten lassen. Im Sekundärhandel notieren Staats- und Unternehmensanleihen selten exakt bei 100 % ihres Nennwerts. Verändert sich das allgemeine Zinsniveau nach der Emission, passt sich der Börsenkurs laufend an – und genau das Zusammenspiel aus Kaufpreis, Kuponzahlungen und garantierter Rückzahlung zum Nennwert bestimmt Ihre reale Gesamtrendite. Mit dem **Anleihenrechner** bestimmen Sie in beide Richtungen sowohl den **fairen Barwert (Kurs)** bei vorgegebener Zielrendite als auch die exakte **Endfälligkeitsrendite (Yield to Maturity, YTM)** aus einem beobachteten Marktpreis.
+Eine fundierte Bewertung von Staatsanleihen, Pfandbriefen, Unternehmensanleihen oder Kommunalpapieren reicht weit über den bloßen Nominalkupon hinaus. Im Zinsumfeld des Jahres 2026 müssen Privatanleger wie Treasury-Verantwortliche exakt zwischen **Clean Price**, **Dirty Price** (inklusive Stückzinsen), **Yield to Maturity (YTM)**, **Effektivzins (EAY)**, **Modified Duration**, **Konvexität**, **Yield to Worst (YTW)** bei kündbaren Emissionen sowie der **Nettorendite nach Abgeltungsteuer** unterscheiden.
 
-## Die drei Renditekennzahlen jeder Anleihe sauber trennen
+Unser Anleihenrechner arbeitet bidirektional in Echtzeit: Geben Sie eine Ziel-Marktrendite ein, um den fairen Barwertkurs zu ermitteln, oder tragen Sie den aktuellen Börsenkurs ein, um die exakte Effektivrendite numerisch zu lösen – wahlweise für jährliche, halbjährliche, vierteljährliche oder monatliche Kuponzahlungen.
 
-In Kursblättern und Broker-Depots stehen regelmäßig drei Prozentwerte nebeneinander, die völlig unterschiedliche Sachverhalte abbilden:
+## Barwertformel der Anleihebewertung
 
-- **Kuponzins (Nominalzins):** Der vertraglich fixierte Jahreszins bezogen auf den Nennwert (z. B. 3,50 % auf 1.000 € = 35 € pro Jahr). Er bleibt bei festverzinslichen Papieren unveränderlich.
-- **Laufende Rendite (*Current Yield*):** Das Verhältnis aus jährlichem Kupon und aktuellem Kaufpreis (`Jahreskupon / Kurs`). Sie misst den laufenden Zinsertrag, blendet jedoch Kursgewinne oder -verluste bis zur Endfälligkeit vollständig aus.
-- **Rendite bis zur Fälligkeit (*Yield to Maturity / YTM*):** Die vollständige Effektivrendite p. a. unter der Annahme, dass alle Kupons pünktlich fließen, zum selben Zinssatz wiederangelegt werden und das Papier bis zur Rückzahlung im Depot bleibt.
+Der faire Clean Price einer festverzinslichen Standardanleihe entspricht der Summe aller auf heute abgezinsten künftigen Kuponzahlungen zuzüglich des abgezinsten Rückzahlungsbetrags am Laufzeitende:
 
-Daraus ergibt sich eine verlässliche Kontrollregel: Notiert eine Anleihe **unter pari** (unter 100 %), gilt stets `Kupon < laufende Rendite < YTM`. Notiert sie **über pari** (über 100 %), kehrt sich die Reihenfolge exakt um (`Kupon > laufende Rendite > YTM`).
+$$P = \sum_{t=1}^{N} \frac{C}{(1 + y/m)^t} + \frac{F}{(1 + y/m)^N}$$
 
-## Barwertformel für den Anleihekurs und Ermittlung der YTM
+Dabei steht `P` für den Clean Price, `C = F × (Kupon / m)` für die periodische Zinszahlung, `F` für den Nennwert (Pari), `y` für die nominale Jahresrendite bis Endfälligkeit (YTM), `m` für die Kuponfrequenz pro Jahr (`1` bei deutschen Bundesanleihen und Eurobonds, `2` bei US-Treasuries und vielen US-Unternehmensanleihen) sowie `N = Restlaufzeit × m` für die Gesamtzahl der Zinsperioden.
 
-Der theoretisch faire Preis einer Anleihe (ohne Stückzinsen) entspricht dem Barwert aller zukünftigen Kupons zuzüglich der abgezinsten Nennwertrückzahlung:
+Mathematisch handelt es sich um eine klassische Diskontierungsrechnung, die unmittelbar an unseren [Barwertrechner](/de/rechner/barwertrechner), den [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner) und den [IRR-Rechner](/de/rechner/irr-rechner) anknüpft, da die YTM exakt dem internen Zinsfuß bei Halten bis Endfälligkeit und Wiederanlage der Kupons zur gleichen Rendite entspricht.
 
-```text
-Fairer Anleihekurs:  P = C × [1 − (1 + r)^(−n)] / r + N / (1 + r)^n
-Laufende Rendite:    Current Yield = (N × k) / P × 100 %
-```
+## Geprüfte 2026-Anleihe-Benchmarks im Vergleich
 
-Dabei stehen **N** für den Nennwert (meist **1.000 €**), **k** für den jährlichen Kuponzins, **m** für die jährliche Zahlungsfrequenz (`1` = jährlich bei Euro- und DACH-Anleihen, `2` = halbjährlich bei US-Anleihen, `4` = vierteljährlich), **C** für den periodischen Kupon (`N × k / m`), **r** für die Marktrendite je Periode (`YTM / m`) und **n** für die verbleibenden Zahlungstermine (`Restlaufzeit × m`). Soll umgekehrt aus einem Börsenkurs `P` die **YTM** berechnet werden, existiert ab drei Perioden keine geschlossene algebraische Lösung – der Rechner ermittelt sie daher iterativ über das Bisektionsverfahren.
+Die folgende Übersicht zeigt exakt berechnete Ergebnisse unserer Bewertungs-Engine für vier typische Marktprofile auf Basis eines Nennwerts von 1.000 Währungseinheiten:
 
-## Durchgerechnetes Praxisbeispiel: Euro-Anleihe unter pari
+| Anleiheprofil (Nennwert 1.000) | Kupon / Laufzeit | Clean Price | YTM Nominal (EAY) | Mod. Dur. / Konvexität | Zinsstoß +100 / -100 Bp | Netto-YTM / TEY |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **5J Euro-Anleihe (DE, 26,375 %)** | 3,50 % / 5 Jahre | 956,10 EUR | 4,50 % (4,50 %) | 4,46 / 25,03 | -4,34 % / +4,59 % | 3,33 % / 6,11 % |
+| **10J US-Corporate (USD, 24 %)** | 5,00 % / 10 Jahre | 925,61 USD | 6,00 % (6,09 %) | 7,67 / 71,79 | -7,32 % / +8,04 % | 4,59 % / 7,89 % |
+| **10J Callable Muni (Call 5J, 32 %)** | 5,00 % / 10 Jahre | 1.068,00 USD | 4,16 % (YTC 3,51 %) | 7,90 / 75,17 | -7,54 % / +8,29 % | 2,62 % / 6,12 % |
+| **10J Zero-Bond Strip (USD, 24 %)** | 0,00 % / 10 Jahre | 625,35 USD | 4,75 % (4,81 %) | 9,77 / 100,18 | -9,28 % / +10,29 % | 3,79 % / 6,25 % |
 
-Betrachten wir eine Euro-Unternehmensanleihe mit **1.000 € Nennwert**, **3,50 % jährlichem Kupon** (`C = 35 €`, `m = 1`) und **5 Jahren Restlaufzeit** (`n = 5`). Vergleichbare Neuemissionen rentieren derzeit bei **4,50 % p. a.** (`r = 0,045`).
+Bei der 5-jährigen Euro-Anleihe mit 3,50 % Jahreskupon und 4,50 % Marktrendite setzt sich der faire Clean Price von **956,10 EUR** aus **153,65 EUR** Barwert der fünf Kuponzahlungen (je 35 EUR) und **802,45 EUR** Barwert der Kapitalrückzahlung zusammen. Bis zur Endfälligkeit kassieren Anleger 175,00 EUR Zinsen plus **43,90 EUR** Kursgewinn bis Pari – insgesamt **218,90 EUR** Bruttoertrag vor Steuern.
 
-1. **Zahlungsströme einzeln abzinsen:** Die vier ersten Jahreskupons ergeben abgezinst **33,49 €** (Jahr 1), **32,05 €** (Jahr 2), **30,67 €** (Jahr 3) und **29,35 €** (Jahr 4). Die Schlusszahlung von **1.035 €** in Jahr 5 besitzt heute den Barwert `1.035 € / 1,045^5 = 830,54 €`.
-2. **Fairen Anleihekurs summieren:** Alle fünf Barwerte addieren sich exakt auf **956,10 €** (Börsennotiz **95,61 %**).
-3. **Laufende Rendite prüfen:** `35 € / 956,10 € = 3,66 %`. Die fehlenden 0,84 Prozentpunkte bis zur **4,50 % YTM** stammen aus dem garantierten Rückzahlungsgewinn von **43,90 €** über fünf Jahre.
+## Clean Price, Dirty Price und Stückzinsen
 
-**Vergleich zu US-Bonds:** Bei einer US-Anleihe über **1.000 $** mit **5,00 % Kupon**, **10 Jahren Laufzeit** und **halbjährlicher Auszahlung** (`m = 2`, `C = 25 $`, `n = 20`) liefert eine Marktrendite von **6,00 %** (`r = 3,00 %` pro Halbjahr) einen fairen Kurs von **925,61 $** und eine laufende Rendite von **5,40 %**.
+Anleihemärkte stellen Kurse stets als **Clean Price** (ohne Stückzinsen), damit Kurscharts echte Zinsbewegungen abbilden und nicht am Kupontermin künstlich absacken. Wer eine Anleihe zwischen zwei Zinsterminen kauft, erstattet dem Verkäufer jedoch die bis zum Valutatag aufgelaufenen Stückzinsen:
 
-## Zinsänderungsrisiko in Zahlen: Wie Laufzeit und Konvexität wirken
+- **Stückzinsformel:** `Stückzinsen = Periodenkupon × (Verstrichene Tage / Tage der Zinsperiode)`.
+- **Rechenbeispiel (60 Tage abgelaufen):** Bei der 10-jährigen 5-%-US-Anleihe (25 USD Halbjahreskupon auf 182,5 Tage) und einem Clean Price von 925,61 USD fallen nach 60 Tagen **8,22 USD** Stückzinsen an. Der abzurechnende **Dirty Price** beträgt somit **933,83 USD**.
+- **Tiefkurs-Anleihe (45 Tage abgelaufen):** Eine 5-jährige 5-%-Anleihe zum Clean Price von 800,00 USD (YTM 10,21 %, EAY 10,47 %) enthält **6,16 USD** Stückzinsen und kostet **806,16 USD** dirty. Bei der nächsten regulären Kuponzahlung erhält der Käufer den vollen Kupon gutgeschrieben und gleicht die verauslagten Stückzinsen vollständig aus.
 
-Je länger die Restlaufzeit ausfällt, desto stärker reagiert der Kurs auf Zinsbewegungen (*Duration-Effekt*). Die Tabelle vergleicht zwei Anleihen mit identischem **3,50-%-Jahreskupon** (1.000 € Nennwert) über **3 Jahre** und **10 Jahre Restlaufzeit**:
+Den Unterschied zwischen linearer Stückzinsberechnung und mehrjährigem Zinseszinseffekt prüfen Sie komfortabel mit unserem [Einfachen Zinsrechner](/de/rechner/einfacher-zinsrechner) und dem [Zinseszinsrechner](/de/rechner/zinseszinsrechner).
 
-| Marktrendite (YTM) | Kurs (3 J.) | Abweichung (3 J.) | Kurs (10 J.) | Abweichung (10 J.) | Laufende Rendite (10 J.) |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **2,00 %** | 1.043,26 € | +4,33 % | 1.134,74 € | +13,47 % | 3,08 % |
-| **2,50 %** | 1.028,56 € | +2,86 % | 1.087,52 € | +8,75 % | 3,22 % |
-| **3,50 % (pari)** | 1.000,00 € | 0,00 % | 1.000,00 € | 0,00 % | 3,50 % |
-| **4,50 %** | 972,51 € | −2,75 % | 920,87 € | −7,91 % | 3,80 % |
-| **5,00 %** | 959,15 € | −4,08 % | 884,17 € | −11,58 % | 3,96 % |
+## Duration, Konvexität und DV01-Risikosteuerung
 
-Steigt der Marktzins um 1,50 Prozentpunkte von 3,50 % auf 5,00 %, verliert der Kurzläufer lediglich **4,08 %**, während die Zehnjahres-Anleihe um **11,58 %** nachgibt. Gleichzeitig tritt die positive **Konvexität** deutlich hervor: Ein gleich großer Zinsrückgang um 1,50 Prozentpunkte auf 2,00 % beschert beim Langläufer einen Kursgewinn von **+13,47 %** – fast zwei Prozentpunkte mehr Gewinn als der symmetrische Zinsanstieg an Verlust auslöst.
+Um Kursrisiken im Depot bei Leitzinsänderungen von EZB oder Fed präzise zu steuern, kombiniert die professionelle Rentenanalyse drei Kennzahlen:
 
-## Stückzinsen, Steuern und Ausfallrisiko im DACH-Depot
+- **Macaulay Duration:** Gewichtete durchschnittliche Bindungsdauer in Jahren – **4,66 Jahre** bei der 5-jährigen 3,5-%-Euro-Anleihe, **7,90 Jahre** bei der 10-jährigen 5-%-US-Anleihe und exakt **10,00 Jahre** beim 10-jährigen Zero-Bond.
+- **Modified Duration und DV01:** Die Modified Duration (`Macaulay / (1 + y/m)`) beziffert die lineare Kurselastizität je Prozentpunkt Zinsänderung. Der **DV01** übersetzt dieses Risiko in Währungseinheiten je Basispunkt (+0,01 %): **0,43 EUR** je 1.000 EUR Nennwert bei der 5-jährigen Euro-Anleihe (43 EUR bei 100.000 EUR Nominale) gegenüber **0,71 USD** beim 10-jährigen Corporate Bond.
+- **Schutzwirkung positiver Konvexität:** Da die Preis-Rendite-Kurve gekrümmt verläuft, fallen Kursverluste bei Zinsanstiegen milder aus als Kursgewinne bei Zinssenkungen. Beim 10-jährigen Zero-Bond (Konvexität 100,18) stehen **+10,29 %** Kursgewinn bei -100 Bp lediglich **-9,28 %** Verlust bei +100 Bp gegenüber.
 
-- **Clean Price vs. Dirty Price einplanen:** Beim Kauf berechnet Ihr Broker zusätzlich zum Börsenkurs die seit dem letzten Zinstermin aufgelaufenen **Stückzinsen**. Sie erhalten diese zwar mit dem nächsten vollen Kupon zurück, müssen den höheren Gesamtbetrag am Kauftag jedoch auf dem Verrechnungskonto bereithalten.
-- **Steuerliche Unterschiede zwischen DE, AT und CH:** In Deutschland unterliegen Kupons wie auch Kursgewinne bis zur Fälligkeit oberhalb des Sparer-Pauschbetrags (1.000 € / 2.000 €) der **Abgeltungsteuer von 26,375 %** (inkl. Soli, ggf. zzgl. Kirchensteuer); in Österreich fallen einheitlich **27,5 % KESt** an. Für Privatanleger in der **Schweiz** entsteht dagegen ein markanter Vorteil: Zinskupons werden voll als Einkommen besteuert, während Kursgewinne bei regulär verzinsten Obligationen (außerhalb überwiegend einmalverzinslicher Papiere) steuerfrei bleiben – niedrig verzinste Anleihen unter pari liefern dort nach Steuern oft die höhere Nettorendite.
-- **Bonität und Stückelung prüfen:** Eine auffällig hohe YTM ist kein Geschenk, sondern spiegelt erhöhtes Ausfallrisiko im Hochzinssegment (unterhalb von BBB−) wider. Achten Sie bei Privatanleger-Stückelungen (1.000 € statt 100.000 € Mindeststückelung) zudem auf enge Geld-Brief-Spannen an liquiden Handelsplätzen wie Frankfurt, Stuttgart oder SIX.
+## Kündbare Anleihen (YTC/YTW) und Abgeltungsteuer
 
-## Verwandte Zins-, Barwert- & Investmentrechner
+Zwei Fallstricke kosten Rentenanleger im Alltag regelmäßig wertvolle Renditepunkte:
 
-- [Barwertrechner](/de/rechner/barwertrechner) — Zinsen Sie künftige Zahlungsströme und Rückzahlungen exakt auf heute ab.
-- [Zukunftswert-Rechner](/de/rechner/zukunftswert-rechner) — Berechnen Sie den Endwert wiederangelegter Kupons und Kapitalanlagen.
-- [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner) — Vergleichen Sie gemischte Aktien- und Anleiheportfolios inkl. Inflation.
-- [IRR-Rechner](/de/rechner/irr-rechner) — Ermitteln Sie den exakten internen Zinsfuß bei unregelmäßigen Zahlungsströmen.
-- [Dividenden-Reinvestitionsrechner](/de/rechner/dividenden-reinvestitionsrechner) — Vergleichen Sie den Dividenden-Schneeballeffekt mit festen Zinskupons.
+- **Kündigungsrisiko (Callable Bonds):** Notiert eine 5-%-Anleihe deutlich über Pari bei **1.068 USD** und darf der Emittent nach 5 Jahren zu 100 % kündigen, bricht die tatsächliche Rendite bei vorzeitiger Tilgung von 4,16 % YTM auf **3,51 % YTC** ein. Institutionelle Investoren bewerten kündbare Papiere daher zwingend anhand des **Yield to Worst (YTW)**.
+- **Steuerlast und Alternativen im Zinsvergleich:** In Deutschland mindert die Abgeltungsteuer zuzüglich Solidaritätszuschlag (26,375 %) die Bruttorendite der 5-jährigen Euro-Anleihe von 4,50 % auf **3,33 % netto**; in der Schweiz können Privatanleger dagegen steuerfreie Kursgewinne bei Diskontanleihen gezielt prüfen. Vergleichen Sie Ihre Nettorendite mit Bankeinlagen und Steuereffekten über unseren [Festgeldrechner](/de/rechner/festgeldrechner), den [Tagesgeld-Zinsrechner](/de/rechner/tagesgeld-zinsrechner), den [Spar-Rechner](/de/rechner/spar-rechner) und den [Einkommensteuer-Rechner](/de/rechner/einkommensteuer-rechner).
+
+## Anleihen strategisch im Depot 2026 einsetzen
+
+Eine gestaffelte Anleiheleiter (z. B. Fälligkeiten über 2, 4, 6, 8 und 10 Jahre) glättet sowohl Kursrisiken als auch das Wiederanlagerisiko auslaufender Tranchen:
+
+- **Realrendite und Vermögensaufbau:** Prüfen Sie Kaufkraftverlust, jährliche Wachstumsraten und Verdopplungszeiträume mit dem [Investmentanlage-Rechner](/de/rechner/investmentanlage-rechner), dem [CAGR-Rechner](/de/rechner/cagr-rechner), dem [ROI-Rechner](/de/rechner/roi-rechner), dem [72er-Regel-Rechner](/de/rechner/72er-regel-rechner) und dem [Inflationsrechner](/de/rechner/inflationsrechner).
+- **Zinsvergleiche und Finanzmathematik:** Ermitteln Sie implizite Effektivsätze und Cashflow-Szenarien über unseren [Zinssatzrechner](/de/rechner/zinssatzrechner) und den [Finanzrechner](/de/rechner/finanzrechner).
+- **Altersvorsorge und Entnahmepläne:** Verbinden Sie festverzinsliche Bausteine mit langfristigen Auszahlungs- und Vorsorgestrategien im [Rentenrechner](/de/rechner/rentenrechner), [Annuitätenrechner](/de/rechner/annuitaetenrechner), [Rentenauszahlungsrechner](/de/rechner/rentenauszahlungsrechner), [Dividenden-Reinvestitionsrechner](/de/rechner/dividenden-reinvestitionsrechner), [401(k)-Wachstumsrechner](/de/rechner/401k-wachstumsrechner) und [Roth-IRA-Rechner](/de/rechner/roth-ira-rechner).
+
+## Häufig Gestellte Fragen
+
+### Was unterscheidet Clean Price und Dirty Price bei einer Anleihe?
+
+Der Clean Price ist der an der Börse notierte reine Kurs ohne aufgelaufene Zinsen. Der Dirty Price addiert die seit dem letzten Kupontermin angefallenen Stückzinsen und entspricht dem tatsächlichen Kaufbetrag bei Abrechnung. Bei einer halbjährlichen 5-%-Anleihe (1.000 USD Nennwert) mit Clean Price 925,61 USD und 60 abgelaufenen Tagen betragen die Stückzinsen 8,22 USD und der Dirty Price 933,83 USD.
+
+### Warum sinken Anleihekurse, wenn das Marktzinsniveau steigt?
+
+Da eine laufende Anleihe einen festen Kupon zahlt, muss ihr Börsenkurs bei steigenden Marktzinsen fallen, bis die abgezinsten künftigen Zahlungen wieder die höhere Marktrendite (YTM) erreichen. Bei einer 5-jährigen Euro-Anleihe mit 3,5 % Kupon und 4,5 % YTM (Modified Duration 4,46, Konvexität 25,03) drückt ein Zinsanstieg von +100 Bp den Kurs um 4,34 %, während ein Rückgang um -100 Bp ihn um 4,59 % hebt.
+
+### Wie unterscheiden sich Kupon, laufende Verzinsung und Yield to Maturity (YTM)?
+
+Der Kupon bezieht sich auf den Nennwert (3,50 %), während die laufende Verzinsung den Jahreskupon durch den Clean Price teilt (35 / 956,10 = 3,66 %) und Kursgewinne bis zur Rückzahlung ignoriert. Erst die Effektivrendite bis Endfälligkeit (YTM von 4,50 %) berücksichtigt neben den Kupons auch den Rückzahlungsgewinn von 43,90 EUR auf 1.000 EUR Nennwert.
+
+### Wann müssen Anleger auf Yield to Call (YTC) und Yield to Worst (YTW) achten?
+
+Sobald eine kündbare Anleihe (Callable Bond) über Pari notiert, hat der Emittent einen starken Anreiz zur vorzeitigen Kündigung und günstigeren Refinanzierung. Bei einer 10-jährigen 5-%-Anleihe zum Kurs von 1.068 USD mit Kündigungsrecht nach 5 Jahren zu 100 % sinkt die Rendite von 4,16 % YTM auf 3,51 % YTC – dieser niedrigere Wert ist der maßgebliche Yield to Worst (YTW).
+
+### Was bedeuten Macaulay Duration, Modified Duration und DV01?
+
+Die Macaulay Duration gibt die barwertgewichtete durchschnittliche Kapitalbindungsdauer in Jahren an (4,66 Jahre bei der 5-jährigen 3,5-%-Euro-Anleihe oder exakt 10,00 Jahre bei einer 10-jährigen Nullkuponanleihe). Die Modified Duration (4,46) schätzt die prozentuale Kursbewegung je +1 % Zinsänderung, und der DV01 (0,43 EUR je 1.000 EUR Nennwert) beziffert die Kursänderung je Basispunkt.
+
+### Warum ist positive Konvexität bei Anleihen von Vorteil?
+
+Positive Konvexität sorgt für eine asymmetrische Kursreaktion zugunsten des Anlegers: Bei sinkenden Zinsen steigt der Anleihekurs stärker, als er bei einem gleich großen Zinsanstieg fällt. Bei einem 10-jährigen Zero-Bond (Konvexität 100,18) bringt ein Zinsrückgang von -100 Bp ein Plus von 10,29 %, während ein Anstieg um +100 Bp das Minus auf 9,28 % begrenzt.
+
+### Wie wirkt sich die deutsche Abgeltungsteuer (26,375 %) auf die Anleiherendite aus?
+
+In Deutschland unterliegen sowohl laufende Kuponzahlungen als auch Kursgewinne bis zur Endfälligkeit oberhalb des Sparer-Pauschbetrags der Abgeltungsteuer inklusive Solidaritätszuschlag (26,375 % ohne Kirchensteuer). Bei einer 5-jährigen Euro-Anleihe mit 4,50 % Brutto-YTM reduziert diese Steuerbelastung die Nachsteuerrendite auf 3,33 %.
+
+### Wodurch unterscheidet sich ein Zero-Bond von einer klassischen Kuponanleihe?
+
+Eine Nullkuponanleihe (Zero-Bond) schüttet während der Laufzeit keine Zinsen aus, sondern wird mit starkem Abschlag emittiert (625,35 USD je 1.000 USD Nennwert bei 10 Jahren und 4,75 % YTM) und am Laufzeitende zu 100 % getilgt. Dadurch entfällt das Wiederanlagerisiko, doch die Modified Duration von 9,77 verursacht deutlich stärkere Kursschwankungen bei Zinsänderungen.

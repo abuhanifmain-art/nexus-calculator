@@ -12,7 +12,6 @@ export const programmaticPresets: CalculatorDef[] = [
   // ─── 1. AUTO & VEHICLE FINANCING ─────────────────────────────────────
   {
     slug: "used-car-loan-calculator",
-    parentSlug: "auto-loan-calculator",
     slugs: {
       en: "used-car-loan-calculator",
       es: "calculadora-de-prestamos-de-autos-usados",
@@ -26,16 +25,17 @@ export const programmaticPresets: CalculatorDef[] = [
       title: "Used Car Loan Calculator 2026 — APR, LTV & Payoff",
       description: "2026 Used Car Loan Calculator: estimate payments, sales tax, negative equity, balloon Schlussrate, book-value LTV (120% cap), 20/4/10 rule, CPO compare & CSV.",
       keywords: "used car loan calculator 2026, pre owned auto loan calculator, used car payment calculator, used car apr by credit score, used car ltv calculator, cpo financing",
-      lastUpdated: "2026-12-24",
+      lastUpdated: "2026-12-25",
     },
     translations: {
       es: {
         title: "Calculadora de Préstamos de Autos Usados",
         description: "Calcula cuotas de autos usados y seminuevos, impuestos, entrega (trade-in), cuota final globo, LTV bancario (120 %), regla 20/4/10 y comparativa de ofertas.",
         meta: {
-          title: "Préstamo Auto Usado 2026 — Cuota, TAE y Regla 20/4",
+          title: "Préstamo Auto Usado 2026 — Cuota, TAE y LTV",
           description: "Calculadora de Préstamo Auto Usado 2026: cuota mensual, TAE efectiva, impuestos y trade-in, ratio LTV, regla 20/4/10, comparativa 36–72 meses y exportación CSV.",
           keywords: "calculadora prestamo auto usado 2026, financiar coche segunda mano, cuota auto seminuevo, regla 20 4 10 coche, ltv auto usado",
+          lastUpdated: "2026-12-25",
         },
       },
       fr: {
@@ -45,6 +45,7 @@ export const programmaticPresets: CalculatorDef[] = [
           title: "Prêt Auto Occasion 2026 — Mensualité, TAEG & Cote",
           description: "Calculatrice de Prêt Auto d'Occasion 2026 : mensualité, TAEG effectif, apport et reprise, cote vs solde à 24 mois, règle 20/4/10, comparateur 2 offres et CSV.",
           keywords: "calculatrice pret auto occasion 2026, simulation credit voiture occasion, mensualite auto occasion, taeg credit auto, regle 20 4 10",
+          lastUpdated: "2026-12-25",
         },
       },
       de: {
@@ -54,6 +55,7 @@ export const programmaticPresets: CalculatorDef[] = [
           title: "Gebrauchtwagen-Kredit 2026 – Rate, Zins & Ballon",
           description: "Gebrauchtwagen-Kreditrechner 2026: Monatsrate, Effektivzins (PAngV), Ballonfinanzierung (Schlussrate), LTV & Restwert-Check, 36–72 Monate Vergleich & CSV.",
           keywords: "gebrauchtwagen kreditrechner 2026, autofinanzierung gebrauchtwagen, ballonfinanzierung vs ratenkredit, kfz kredit effektivzins, monatsrate gebrauchtwagen",
+          lastUpdated: "2026-12-25",
         },
       },
     },
@@ -67,9 +69,11 @@ export const programmaticPresets: CalculatorDef[] = [
     fields: [
       { id: "vehiclePrice", label: "Used Vehicle Price", type: "currency", defaultValue: 18500, min: 500 },
       { id: "downPayment", label: "Down Payment", type: "currency", defaultValue: 2500, min: 0 },
-      { id: "loanTerm", label: "Loan Term (Months)", type: "number", defaultValue: 48, min: 12, max: 84 },
-      { id: "interestRate", label: "Interest Rate (APR %)", type: "percent", defaultValue: 7.49, min: 0, max: 50, step: 0.1 },
+      { id: "tradeInValue", label: "Trade-In Value", type: "currency", defaultValue: 0, min: 0 },
       { id: "salesTaxRate", label: "Sales Tax Rate (%)", type: "percent", defaultValue: 7, min: 0, max: 35, step: 0.25 },
+      { id: "interestRate", label: "Interest Rate (APR %)", type: "percent", defaultValue: 7.49, min: 0, max: 50, step: 0.1 },
+      { id: "loanTerm", label: "Loan Term (Months)", type: "number", defaultValue: 48, min: 12, max: 84 },
+      { id: "balloonAmount", label: "Balloon Final Payment", type: "currency", defaultValue: 0, min: 0 },
     ],
     logicModule: "financial",
   },
@@ -145,37 +149,40 @@ export const programmaticPresets: CalculatorDef[] = [
     category: "Financial",
     description: "Estimate monthly motorcycle payments, dealer fee/gear padding, balloon residuals, depreciation equity curve, 0% cash-rebate break-even, and true rider TCO.",
     meta: {
-      title: "Motorcycle Loan Calculator: Bike Rates & TCO (2026)",
+      title: "Motorcycle Loan Calculator 2026: Rates & Rider TCO",
       description: "Free 2026 motorcycle loan calculator: estimate monthly payments, dealer freight/gear padding, balloon loans, equity curve, insurance TCO & 0% rebate.",
       keywords: "motorcycle loan calculator, bike financing calculator, powersports loan rates 2026, motorcycle balloon loan, cruiser financing, rider tco",
-      lastUpdated: "2026-12-20",
+      lastUpdated: "2026-12-25",
     },
     translations: {
       es: {
         title: "Calculadora de Préstamos para Motos",
         description: "Calcula cuotas mensuales, TAE real, cuota balón (VFG), gastos financiados, valor residual y coste mensual total para motos nuevas o de ocasión.",
         meta: {
-          title: "Calculadora de Préstamos para Motos: TAE y VFG (2026)",
+          title: "Préstamo de Moto 2026: Cuota, TAE y Balón VFG",
           description: "Simula en 2026 la cuota mensual y TAE de tu moto nueva o usada. Compara plazos, cuota balón (VFG), gastos financiados, valor residual y coste real.",
           keywords: "calculadora prestamo moto, financiamiento de motocicletas, cuota balon moto vfg, credito para motos 2026",
+          lastUpdated: "2026-12-25",
         },
       },
       fr: {
         title: "Calculatrice de Prêt Moto",
         description: "Estimez vos mensualités, TAEG, CRD à 24 mois, crédit ballon, décote argus et budget mensuel motard pour l'achat d'une moto neuve ou d'occasion.",
         meta: {
-          title: "Calculatrice de Prêt Moto: Mensualité & TAEG (2026)",
+          title: "Prêt Moto 2026 : Mensualité, TAEG & Crédit Ballon",
           description: "Simulez votre crédit moto 2026 : mensualité, TAEG, CRD à 24 mois, crédit ballon, décote argus, remise comptant vs 0 % et budget motard tout compris.",
           keywords: "calculatrice pret moto, credit moto 2026, simulation pret moto taeg, mensualite credit deux roues",
+          lastUpdated: "2026-12-25",
         },
       },
       de: {
         title: "Motorrad-Kreditrechner",
         description: "Berechnen Sie Monatsrate, Effektivzins, Ballon-Schlussrate, 0 %-Barzahlerrabatt und Restschuld nach 24 Monaten für neue und gebrauchte Motorräder.",
         meta: {
-          title: "Motorrad-Kreditrechner: Rate & Ballon-Vergleich 2026",
+          title: "Motorrad-Kreditrechner 2026: Rate, Zins & Ballon",
           description: "Motorrad-Kreditrechner 2026: Berechnen Sie Monatsrate, Effektivzins, Ballon-Schlussrate, 0 %-Barzahlerrabatt, Restschuld (24 Mon.) & laufende Kosten.",
           keywords: "motorrad kreditrechner 2026, motorrad finanzierung rechner, ballonfinanzierung motorrad, motorrad monatsrate",
+          lastUpdated: "2026-12-25",
         },
       },
     },
@@ -189,6 +196,8 @@ export const programmaticPresets: CalculatorDef[] = [
     fields: [
       { id: "bikePrice", label: "Motorcycle Price", type: "currency", defaultValue: 12000, min: 0 },
       { id: "downPayment", label: "Cash Down Payment", type: "currency", defaultValue: 2000, min: 0 },
+      { id: "tradeInValue", label: "Trade-In Value", type: "currency", defaultValue: 0, min: 0 },
+      { id: "freightAndDocFees", label: "Freight & Dealer Doc Fees", type: "currency", defaultValue: 0, min: 0 },
       { id: "aprPct", label: "Interest Rate (APR %)", type: "percent", defaultValue: 8.25, min: 0, max: 45, step: 0.05 },
       { id: "termMonths", label: "Loan Term (Months)", type: "number", defaultValue: 36, min: 6, max: 96, step: 6 },
       { id: "balloonAmount", label: "Balloon / Residual Final Payment", type: "currency", defaultValue: 0, min: 0 }
@@ -265,7 +274,6 @@ export const programmaticPresets: CalculatorDef[] = [
   // ─── 2. MORTGAGES & REAL ESTATE ──────────────────────────────────────
   {
     slug: "15-year-mortgage-calculator",
-    parentSlug: "mortgage-calculator",
     slugs: {
       en: "15-year-mortgage-calculator",
       es: "calculadora-de-hipoteca-a-15-anos",
@@ -279,7 +287,7 @@ export const programmaticPresets: CalculatorDef[] = [
       title: "15-Year Mortgage Calculator 2026 — vs 30-Yr Save",
       description: "Free 2026 15-year mortgage calculator: compare 15-yr vs 30-yr vs DIY hybrid savings, PMI auto-drop, extra payments, refinance breakeven & DTI.",
       keywords: "15 year mortgage calculator, 15 yr fixed mortgage, 15 vs 30 year mortgage, 15 year mortgage payment, mortgage interest savings, 15 year amortization",
-      lastUpdated: "2026-12-24",
+      lastUpdated: "2026-12-25",
     },
     translations: {
       es: {
@@ -289,6 +297,7 @@ export const programmaticPresets: CalculatorDef[] = [
           title: "Hipoteca a 15 Años 2026 — Cuota y Ahorro vs 30",
           description: "Simula tu hipoteca fija a 15 años en 2026: cuota PITI, ahorro frente a 30 años, amortización extra, refinanciación y límite DTI 28/36/43%.",
           keywords: "calculadora hipoteca 15 anos, hipoteca 15 anos, hipoteca 15 vs 30 anos, cuota hipoteca fija 15 anos, amortizacion 15 anos",
+          lastUpdated: "2026-12-25",
         },
       },
       fr: {
@@ -298,6 +307,7 @@ export const programmaticPresets: CalculatorDef[] = [
           title: "Prêt Immobilier 15 Ans 2026 — Mensualité & Gain",
           description: "Simulez votre crédit immobilier 15 ans 2026 : mensualité, comparatif 15 vs 30 ans, remboursement anticipé, rachat et taux d'endettement.",
           keywords: "pret immobilier 15 ans, calculatrice hypothecaire 15 ans, simulation pret 15 ans, comparatif 15 ans vs 30 ans, amortissement 15 ans",
+          lastUpdated: "2026-12-25",
         },
       },
       de: {
@@ -307,6 +317,7 @@ export const programmaticPresets: CalculatorDef[] = [
           title: "15-Jahre-Hypothek 2026 – Volltilger & Zinsvorteil",
           description: "15-Jahre-Hypothekenrechner 2026: Volltilger-Rate, Anfangstilgung, § 489 BGB Restschuld nach 10 Jahren, Sondertilgung & 15-vs.-30-Jahre-Vergleich.",
           keywords: "15 jahre hypothekenrechner, volltilgerdarlehen 15 jahre, baufinanzierung 15 jahre, tilgungsrechner 15 jahre, zinsersparnis 15 vs 30 jahre",
+          lastUpdated: "2026-12-25",
         },
       },
     },
@@ -325,6 +336,8 @@ export const programmaticPresets: CalculatorDef[] = [
       { id: "interestRate", label: "15-Year Interest Rate (%)", type: "percent", defaultValue: 5.75, min: 0, max: 25, step: 0.05 },
       { id: "propertyTax", label: "Annual Property Tax", type: "currency", defaultValue: 4800, min: 0, step: 100 },
       { id: "homeInsurance", label: "Annual Home Insurance", type: "currency", defaultValue: 1200, min: 0, step: 100 },
+      { id: "hoaFees", label: "Monthly HOA / Condo Fee", type: "currency", defaultValue: 0, min: 0, step: 25 },
+      { id: "extraMonthlyPrincipal", label: "Extra Monthly Principal", type: "currency", defaultValue: 0, min: 0, step: 50 },
     ],
     logicModule: "financial",
   },

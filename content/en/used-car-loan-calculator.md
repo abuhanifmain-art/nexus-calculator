@@ -1,95 +1,108 @@
 ---
-title: "Used Car Loan Calculator"
+slug: used-car-loan-calculator
+title: "Used Car Loan Calculator (2026): APR, Book-Value LTV, Balloon & 20/4/10 Rule"
 metaTitle: "Used Car Loan Calculator 2026 — APR, LTV & Payoff"
-description: "2026 Used Car Loan Calculator: estimate payments, sales tax, negative equity, balloon Schlussrate, book-value LTV (120% cap), 20/4/10 rule, CPO compare & CSV."
 metaDescription: "2026 Used Car Loan Calculator: estimate payments, sales tax, negative equity, balloon Schlussrate, book-value LTV (120% cap), 20/4/10 rule, CPO compare & CSV."
+category: "Financial"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Why are used car loan APRs higher than new car rates even with strong credit?"
-    answer: "Lenders price used car loans higher because pre-owned collateral carries greater valuation and mechanical risk and lacks manufacturer-subsidized promotional financing. In 2026 Experian benchmarks, even Super Prime borrowers (781–850) average 6.29% APR on used cars versus 4.41% on new vehicles (+1.88 percentage points)."
-  - question: "What is the 20/4/10 rule for financing a used car?"
-    answer: "Put at least 20% down (cash plus net trade-in equity), cap the loan term at 4 years (48 months), and keep total monthly transportation costs (loan payment plus insurance and fuel) at or below 10% of gross monthly income—preventing negative equity and repair-overlap stress."
-  - question: "What Loan-to-Value (LTV), age, and mileage limits do used auto lenders enforce?"
-    answer: "Most prime banks and credit unions cap LTV at 110% to 120% of J.D. Power (NADA) or KBB clean retail book value, restrict vehicle age to under 10–12 years at final loan payoff, and enforce mileage ceilings around 100,000 to 125,000 miles at origination."
-  - question: "Is a Certified Pre-Owned (CPO) promo APR always cheaper than a credit union used loan?"
-    answer: "Not automatically. Because dealers often price CPO models $1,500 to $2,500 higher than identical non-certified vehicles, a 4.99% CPO promo APR on a $20,500 car still costs $1,386 more out-of-pocket over 48 months than a 7.49% credit union loan on the same car priced at $18,500."
-  - question: "How do state sales tax credits work when trading in a car?"
-    answer: "In most U.S. states, sales tax applies only to the net difference between the used vehicle price and your trade-in allowance (not the full sticker). A few states (such as California and Hawaii) tax the full purchase price—toggle the trade-in tax credit box in Mode 1 to match your state."
-  - question: "What happens if I roll negative equity from my trade-in into a used car loan?"
-    answer: "If you owe more on your trade-in than its dealer appraisal, the shortfall adds directly to your new financed principal—pushing LTV above 120%, increasing monthly payments, and keeping you underwater longer unless you add cash down."
-  - question: "Can I finance a used car bought from a private seller?"
-    answer: "Yes. Credit unions, regional banks, and specialty online lenders offer private-party auto loans, usually 0.50% to 1.50% above franchise dealer rates. The lender verifies the VIN, lien-free title, and book value before funding directly to the seller."
-  - question: "Does a used car loan qualify for the 2026 federal auto loan interest deduction?"
-    answer: "No. The 2025–2028 federal personal auto loan interest tax deduction applies exclusively to brand-new, U.S.-assembled passenger vehicles. Interest on used cars, CPO vehicles, and leases remains non-deductible on personal federal returns."
+  - question: "Why are used car loan APRs higher than new car rates in 2026?"
+    answer: "Used vehicles carry higher mechanical wear, faster lender liquidation discounts, and no manufacturer subvented APR subsidies. In 2026 credit-tier benchmarks, Prime borrowers (661–780) average 8.81% APR on used loans versus 6.15% on new cars, while Super Prime (781–850) averages 6.29% used versus 4.41% new."
+  - question: "How does a trade-in sales tax credit lower my out-the-door used car loan?"
+    answer: "In most US states, sales tax applies only to the net difference between vehicle price and trade-in value. On a 25,000 USD used car with a 4,000 USD trade-in at 7.5% sales tax, taxing the 21,000 USD difference cuts sales tax from 1,875 USD to 1,575 USD—saving 300 USD immediately before interest compounds."
+  - question: "What is the maximum book-value Loan-to-Value (LTV) banks allow on used cars?"
+    answer: "Most prime banks and credit unions cap used auto financing at 115% to 120% of clean retail book value (such as Kelley Blue Book or J.D. Power). Rolling sales tax, dealer doc fees, extended warranties, or negative equity above 120% LTV triggers automatic underwriting declines or punitive subprime rate markups."
+  - question: "How does the 20/4/10 rule apply when financing a used car?"
+    answer: "The 20/4/10 affordability benchmark recommends putting at least 20% down (cash plus trade equity), limiting the loan term to 4 years (48 months), and keeping total monthly auto expenses (payment, insurance, fuel) at or below 10% of gross monthly income. On a 25,000 USD used car with 7,000 USD down+trade over 48 months, the 501.48 USD payment plus 240 USD insurance/fuel equals 11.41% on a 6,500 USD monthly salary—flagging the 10% cap."
+  - question: "Is a Certified Pre-Owned (CPO) 5.99% promo better than a cheaper car with an 8.81% credit union loan?"
+    answer: "Not automatically—you must compare total out-of-pocket cost, not headline APR. A 27,000 USD CPO car at 5.99% over 60 months (3,000 USD down, 7.5% tax, 650 USD fees) totals 33,934.71 USD out-of-pocket, whereas an equivalent 25,000 USD non-CPO vehicle at 8.81% totals 33,410.41 USD—saving 524.30 USD despite the higher APR."
+  - question: "How much extra interest does stretching a used car loan from 48 to 72 months cost?"
+    answer: "On 20,225 USD financed at 8.81% APR, stretching from 48 months (501.48 USD/mo) to 72 months (362.66 USD/mo) increases total interest from 3,845.91 USD to 5,886.68 USD (+2,040.77 USD) and leaves 14,626.47 USD unpaid at Month 24. Worse, a Near-Prime 13.93% 72-month loan on 26,025 USD charges 12,515.83 USD in interest."
+  - question: "How does a balloon used car loan (Schlussrate / Ballonfinanzierung) work?"
+    answer: "A balloon auto loan amortizes only the difference between financed principal and the contract residual lump sum while charging monthly interest on the entire balloon throughout the term. On a 24,000 EUR used car (20,350 EUR financed at 6.49% over 48 months with a 9,000 EUR final balloon), monthly payments drop to 317.79 EUR, but total interest reaches 3,903.79 EUR and 9,000 EUR comes due at Month 48."
+  - question: "What vehicle age and mileage limits restrict used car financing?"
+    answer: "Prime lenders generally require the vehicle to be under 10 years old and below 100,000 to 125,000 miles at origination, and under 12 years old at final payoff. A 3-year-old car with 36,000 miles on a 48-month note finishes at age 7—well inside prime underwriting thresholds."
 ---
 
-Buying a two- to four-year-old pre-owned vehicle lets the original owner absorb the steepest `20% to 35%` initial depreciation hit—but used-car financing follows stricter underwriting rules than new-car loans. Lenders enforce wider APR spreads, tighter **Loan-to-Value (LTV)** book-value caps (`<= 120%`), strict age and mileage limits, and steeper rate surcharges on `60-` and `72-month` terms.
+Financing a pre-owned vehicle involves completely different underwriting math than buying new. In 2026, used car APRs typically run **1.8% to 5.5% higher** than manufacturer-subsidized new-car rates, lenders enforce strict **book-value Loan-to-Value (LTV <= 120%)** and **vehicle age/mileage ceilings**, and stretching loans to 72 months frequently traps buyers underwater on an aging asset.
 
-This 2026 **Used Car Loan Calculator** puts three pre-owned underwriting tools in one studio: **Mode 1** computes exact monthly or biweekly payments, out-the-door sales tax, trade-in credit or negative-equity roll-in, optional balloon final payments, extra principal savings, a `36/48/60/72-month` matrix, and RFC-4180 CSV export; **Mode 2** checks **Book-Value LTV**, lender age/mileage eligibility, the **20/4/10 Rule**, and **underwater equity risk**; and **Mode 3** compares **CPO promo APR markups vs. credit union pre-approvals** (or balloon vs. standard loans) side-by-side.
+Our **Used Car Loan Calculator (2026)** combines three institutional-grade tools in one workflow: out-the-door financing with trade-in tax credit, negative equity roll-in, and DACH balloon residuals (*Schlussrate*); a live **Book-Value LTV, 20/4/10 Rule & Underwater Equity Tracker**; and a head-to-head **CPO vs. Credit Union Deal Comparator** with CSV schedule export.
 
-## Used Car Payment, Balloon & LTV Underwriting Formulas
+## Used Car Loan Payment Formula (Standard & Balloon)
 
-Standard simple-interest amortization, optional final balloon (*Schlussrate*) installments, and lender book-value LTV follow three core equations:
+For a financed principal `P`, monthly periodic rate `r = APR / 12`, term `n` months, and optional balloon lump sum `B` (`B = 0` for a standard amortizing auto loan), your fixed monthly payment `M` equals:
 
-$$M = \frac{(P - B) \cdot r(1 + r)^n}{(1 + r)^n - 1} + B \cdot r \qquad\Big|\qquad \text{LTV} = \frac{P}{\text{Book Retail Value}} \times 100 \qquad\Big|\qquad \text{EAR} = \left(1 + \frac{\text{APR}}{12}\right)^{12} - 1$$
+$$M = (P - B) \cdot \frac{r(1+r)^n}{(1+r)^n - 1} + B \cdot r$$
 
-- **Financed Principal (`P`):** `(Vehicle Price + Sales Tax + Title/Doc Fees) − Down Payment − (Trade-In Value − Trade-In Payoff)`. Verify local rate tiers with our [Sales Tax Calculator](/en/calculators/sales-tax-calculator) and total vehicle depreciation with our [Depreciation Calculator](/en/calculators/depreciation-calculator).
-- **Standard vs. Balloon (`B = 0` vs. `B > 0`):** For standard U.S. simple-interest used car loans, `B = 0` so the balance hits zero on payment `n`. When `B > 0` (European/DACH balloon loans), `B` remains untouched until the final payment while accruing `B × r` monthly interest.
-- **LTV & Underwater Equity:** Keeping initial LTV below `100%` (and strictly under the `120%` prime lender cap) protects you from owing more than the car's depreciated market value if the vehicle is totaled or sold early.
+When `B = 0`, this reduces to the classic installment equation used across our [Auto Loan Calculator](/en/calculators/auto-loan-calculator), [Loan Calculator](/en/calculators/loan-calculator), [Payment Calculator](/en/calculators/payment-calculator), and [Amortization Calculator](/en/calculators/amortization-calculator). When `B > 0`, notice the second term `B × r`: you pay ongoing interest every single month on the deferred balloon principal until Month `n`, making balloon structures costlier in total interest than an equal-term standard loan.
 
-## Step-by-Step Worked Examples (2026 Engine-Verified Scenarios)
+## Verified 2026 Used Car Credit Tiers & Term Benchmarks
 
-### Mode 1: Financing an `$18,500` Used Sedan at `7.49%` APR (`48` vs. `72` Months)
+Because used cars lack captive-finance promotional subsidies, your credit tier and term length dominate total borrowing cost. Our engine's 2026 market benchmarks show the spread between used and new APRs: **Super Prime (781–850)** 6.29% vs. 4.41%, **Prime (661–780)** 8.81% vs. 6.15%, **Near Prime (601–660)** 13.93% vs. 9.71%, **Subprime (501–600)** 19.10% vs. 13.52%, and **Deep Subprime (300–500)** 21.62% vs. 16.11%.
 
-Suppose you negotiate an `$18,500` out-the-door price on a three-year-old Honda Accord (`38,000` miles, `$18,000` book retail value) and put `$2,500` cash down, financing **`$16,000.00`** through a credit union at **`7.49%` APR** (`7.75%` EAR):
+Below are exact outputs for our verified 2026 used-car scenarios:
 
-1. **48-Month Term (`7.49%` APR):** Monthly payment = **`$386.79/month`** (Month 1 splits into `$99.87` interest and `$286.92` principal). Across 48 months, total lender payments equal `$18,565.81` (**`$2,565.81`** total interest; **`$21,065.81`** total vehicle cost).
-2. **72-Month Stretch (`8.25%` APR surcharge):** Monthly payment falls `$104.30` to **`$282.49/month`**, yet total interest jumps to **`$4,339.21`** — an extra **`$1,773.39`** paid in finance charges while paying on a nine-year-old vehicle.
+| Used Car Financing Profile | Financed Principal | APR / Effective Yield | Term / Balloon | Monthly Payment | Total Interest | Month-24 Balance / Total Cost |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **US Prime 25k (36m Short)** | 20,225 USD | 8.81% (9.17% eff.) | 36m / 0 | 641.36 USD | 2,864.05 USD | 7,341.32 USD / 30,089.05 USD |
+| **US Prime 25k (48m Target)** | 20,225 USD | 8.81% (9.17% eff.) | 48m / 0 | 501.48 USD | 3,845.91 USD | 10,997.88 USD / 31,070.91 USD |
+| **US Prime 25k (60m Mid)** | 20,225 USD | 8.81% (9.17% eff.) | 60m / 0 | 417.98 USD | 4,853.51 USD | 13,180.61 USD / 32,078.51 USD |
+| **US Prime 25k (72m Stretch)** | 20,225 USD | 8.81% (9.17% eff.) | 72m / 0 | 362.66 USD | 5,886.68 USD | 14,626.47 USD / 33,111.68 USD |
+| **US Near-Prime 25k (72m Trap)** | 26,025 USD | 13.93% (14.85% eff.) | 72m / 0 | 535.29 USD | 12,515.83 USD | 40,040.83 USD total cost |
+| **EU/DE Balloon 24k (48m)** | 20,350 EUR | 6.49% (6.69% PAngV) | 48m / 9,000 EUR | 317.79 EUR | 3,903.79 EUR | 28,253.79 EUR total cost |
 
-### Mode 2: LTV, Lender Eligibility & Month-24 Equity Check
+In the US Prime 48-month benchmark (`25,000 USD` price, `4,000 USD` trade-in with 7.5% tax credit = `1,575 USD` sales tax, `650 USD` doc fees, `3,000 USD` cash down), financing `20,225 USD` keeps LTV at a healthy **82.55%** against a 24,500 USD book value and generates **0 underwater months**, with **+7,974.92 USD** in positive equity at Month 24 (estimated value 18,972.80 USD vs. 10,997.88 USD loan balance). By contrast, putting only 1,500 USD down at Near-Prime 13.93% over 72 months pushes total cost to **40,040.83 USD**—over **12,515 USD** in pure interest on a 25,000 USD vehicle.
 
-Running the `48-month` loan in Mode 2 (`$18,000` KBB retail value, `12%` annual used-car depreciation, `$5,800` gross monthly income, `$190` insurance/fuel):
+## Book-Value LTV, Negative Equity & the 20/4/10 Rule
 
-- **Initial LTV:** `$16,000 ÷ $18,000 = 88.9%` — well below the `120%` bank ceiling.
-- **Age at Payoff:** `3 + 4 = 7.0 years` — cleanly inside the `<= 12-year` bank cap.
-- **Underwater Months:** **`0` months** underwater! At Month 24, your remaining balance drops to `$8,596.23` while estimated value holds at `$13,939.20` — giving you **`+$5,342.97`** in positive equity.
-- **20/4/10 Check:** Term (`48m <= 48m`) and Income Share (`9.9% <= 10%`) pass; increasing down payment from `$2,500` (`13.5%`) to `$3,700` (`20%`) satisfies all three benchmarks.
+Smart used-car financing starts before stepping onto a dealer lot by verifying three underwriting guardrails:
 
-### Mode 3: Non-CPO + Credit Union (`7.49%`) vs. CPO Promo (`4.99%` + `$2,000` Markup)
+- **120% Book-Value LTV Ceiling:** Banks lend against wholesale or clean retail book value, not dealer asking price. Rolling prior negative equity, GAP add-ons, or high sales tax can breach 120% LTV—requiring extra cash down. Estimate state tax and European VAT upfront with our [Sales Tax Calculator](/en/calculators/sales-tax-calculator), [VAT Calculator](/en/calculators/vat-calculator), and [Down Payment Calculator](/en/calculators/down-payment-calculator).
+- **20/4/10 Rule Discipline:** Putting 20%+ down and capping term at 48 months prevents depreciation from outpacing amortization. On our 25,000 USD Prime case (28% combined down+trade, 48 months), the buyer passes the 20% and 4-year rules cleanly, but 501.48 USD loan + 240 USD insurance/fuel = **741.48 USD/month** (**11.41%** of a 6,500 USD gross monthly income), signaling they should either negotiate price or increase cash down to stay under 10%. Balance auto payments against full household cash flow with our [Budget Calculator](/en/calculators/budget-calculator) and [Debt-to-Income Ratio Calculator](/en/calculators/debt-to-income-ratio-calculator).
+- **Depreciation vs. Amortization:** Track annual resale decline against loan payoff using our [Depreciation Calculator](/en/calculators/depreciation-calculator), or check whether switching to an unsecured option or consolidating high-rate auto debt makes sense via our [Personal Loan Calculator](/en/calculators/personal-loan-calculator) and [Debt Consolidation Calculator](/en/calculators/debt-consolidation-calculator).
 
-Dealers frequently advertise `4.99%` CPO promotional rates while charging `$2,000` more on sticker price. Compare both deals with `7%` sales tax, `$450` doc fees, `$2,500` down over `48` months:
+## CPO Financing vs. Credit Union Pre-Approval
 
-| Ownership Cost Metric | Deal A: Non-CPO (`$18,500` @ `7.49%`) | Deal B: CPO Promo (`$20,500` @ `4.99%`) | Difference (`B − A`) |
-| :--- | :---: | :---: | :---: |
-| Out-the-Door Price (`7%` tax + `$450`) | `$20,245.00` | `$22,385.00` | `+$2,140.00` |
-| Monthly Payment (`48` mos) | **`$428.97`** | `$457.85` | `+$28.88/mo` |
-| Total Interest Paid | `$2,845.65` | `$2,091.68` | `−$753.97` |
-| **Total Out-of-Pocket Cost** | **`$23,090.65`** | **`$24,476.68`** | **`+$1,386.03`** |
+Dealerships frequently pitch **Certified Pre-Owned (CPO)** promo rates (such as 5.99% APR) on vehicles marked up 1,500–2,500 USD above equivalent non-CPO inventory. Our Mode 3 Deal Comparator exposes the exact breakeven math:
 
-Even though Deal B saves `$753.97` in interest, the `$2,000` CPO markup (plus `$140` extra sales tax) leaves **Deal A (Non-CPO + Credit Union) cheaper by `$1,386.03`** overall!
+- **Deal A (27,000 USD CPO @ 5.99% APR, 60m, 3,000 USD down, 7.5% tax, 650 USD fees):** Out-the-door **29,675 USD**, financed **26,675 USD**, monthly payment **515.58 USD**, total interest **4,259.71 USD**, total out-of-pocket **33,934.71 USD**.
+- **Deal B (25,000 USD Non-CPO @ 8.81% Credit Union APR, 60m, identical down/tax/fees):** Out-the-door **27,525 USD**, financed **24,525 USD**, monthly payment **506.84 USD**, total interest **5,885.41 USD**, total out-of-pocket **33,410.41 USD**.
+- **Verdict:** Even though Deal B's APR is 2.82 percentage points higher, the lower purchase price and lower sales tax make **Deal B cheaper by 524.30 USD** overall (and 8.74 USD/month lower!). Always compare total out-of-pocket cost—not rate alone—and cross-check dealer incentives with our [Cash Back vs. Low Interest Calculator](/en/calculators/cash-back-vs-low-interest-calculator).
 
-## 2026 Used vs. New Car APR Spread by Credit Tier (`$16,000` / `48` Months)
+## Comparing Other Vehicle & Rate Scenarios
 
-| Credit Tier (FICO Range) | Avg. Used APR (2026) | Avg. New APR (2026) | Rate Spread | Monthly Payment (`$16k`) | Total Used Interest |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Super Prime (781–850)** | `6.29%` | `4.41%` | `+1.88%` | `$377.89` | `$2,138.79` |
-| **Prime (661–780)** | `8.81%` | `6.15%` | `+2.66%` | `$396.72` | `$3,042.50` |
-| **Near Prime (601–660)** | `13.93%` | `9.71%` | `+4.22%` | `$436.66` | `$4,959.78` |
-| **Subprime (501–600)** | `19.10%` | `13.52%` | `+5.58%` | `$479.25` | `$7,003.84` |
-| **Deep Subprime (300–500)** | `21.62%` | `16.11%` | `+5.51%` | `$500.80` | `$8,038.51` |
+If you are weighing a late-model used car against buying brand new, leasing, or financing recreational vehicles, benchmark every option side-by-side with our [New Car Loan Calculator](/en/calculators/new-car-loan-calculator), [Lease Calculator](/en/calculators/lease-calculator), [Motorcycle Loan Calculator](/en/calculators/motorcycle-loan-calculator), [Boat Loan Calculator](/en/calculators/boat-loan-calculator), and [RV Loan Calculator](/en/calculators/rv-loan-calculator). To verify fee-adjusted effective yields and simple vs. periodic interest math, pair your quote with our [APR Calculator](/en/calculators/apr-calculator), [Interest Rate Calculator](/en/calculators/interest-rate-calculator), [Simple Interest Calculator](/en/calculators/simple-interest-calculator), and [Finance Calculator](/en/calculators/finance-calculator).
 
-A Deep Subprime borrower pays **`$5,899.72`** more interest than a Super Prime buyer on the exact same `$16,000` used car. Reducing credit card utilization before applying (plan payoff speed with our [Credit Cards Payoff Calculator](/en/calculators/credit-cards-payoff)) can drop your rate by several full points.
+## Frequently Asked Questions
 
-## Four Used-Car Financing Traps to Avoid
+### Why are used car loan APRs higher than new car rates in 2026?
 
-1. **Dealer Rate Reserve Markup:** Walk in with a written **credit union pre-approval** so the F&I desk must beat your ceiling rather than padding a wholesale buy rate by `1% to 2.5%`.
-2. **Rolling F&I Add-Ons Into Principal:** Financing marked-up extended service contracts, paint protection, or dealer GAP adds thousands to LTV and compounds at `7% to 19%` APR.
-3. **Skipping a Pre-Purchase Inspection (PPI):** Always pay an independent mechanic `$150 to $200` before signing to avoid financing hidden transmission or engine defects.
-4. **Ignoring Total DTI Before Buying:** Verify your new car payment keeps overall household debt healthy using our [Debt-to-Income Ratio Calculator](/en/calculators/debt-to-income-ratio-calculator) and [Budget Calculator](/en/calculators/budget-calculator).
+Used vehicles carry higher mechanical wear, faster lender liquidation discounts, and no manufacturer subvented APR subsidies. In 2026 credit-tier benchmarks, Prime borrowers (661–780) average 8.81% APR on used loans versus 6.15% on new cars, while Super Prime (781–850) averages 6.29% used versus 4.41% new.
 
-## Related Vehicle, Auto & Loan Calculators
+### How does a trade-in sales tax credit lower my out-the-door used car loan?
 
-Compare every vehicle and borrowing option across our verified calculator suite:
+In most US states, sales tax applies only to the net difference between vehicle price and trade-in value. On a 25,000 USD used car with a 4,000 USD trade-in at 7.5% sales tax, taxing the 21,000 USD difference cuts sales tax from 1,875 USD to 1,575 USD—saving 300 USD immediately before interest compounds.
 
-- **Auto & Vehicle Financing:** [Auto Loan Calculator](/en/calculators/auto-loan-calculator), [New Car Loan Calculator](/en/calculators/new-car-loan-calculator), [Lease Calculator](/en/calculators/lease-calculator), [Cash Back vs. Low Interest Calculator](/en/calculators/cash-back-vs-low-interest-calculator), [Motorcycle Loan Calculator](/en/calculators/motorcycle-loan-calculator), [RV Loan Calculator](/en/calculators/rv-loan-calculator), and [Boat Loan Calculator](/en/calculators/boat-loan-calculator).
-- **Lending, APR & Amortization:** [Loan Calculator](/en/calculators/loan-calculator), [Personal Loan Calculator](/en/calculators/personal-loan-calculator), [Amortization Calculator](/en/calculators/amortization-calculator), [APR Calculator](/en/calculators/apr-calculator), [Payment Calculator](/en/calculators/payment-calculator), [Interest Rate Calculator](/en/calculators/interest-rate-calculator), [Interest Calculator](/en/calculators/interest-calculator), and [Debt Consolidation Calculator](/en/calculators/debt-consolidation-calculator).
-- **Taxes, Depreciation & Household Budget:** [Depreciation Calculator](/en/calculators/depreciation-calculator), [Sales Tax Calculator](/en/calculators/sales-tax-calculator), [Debt-to-Income Ratio Calculator](/en/calculators/debt-to-income-ratio-calculator), [Budget Calculator](/en/calculators/budget-calculator), [Savings Calculator](/en/calculators/savings-calculator), [Finance Calculator](/en/calculators/finance-calculator), and [Credit Cards Payoff Calculator](/en/calculators/credit-cards-payoff).
+### What is the maximum book-value Loan-to-Value (LTV) banks allow on used cars?
+
+Most prime banks and credit unions cap used auto financing at 115% to 120% of clean retail book value (such as Kelley Blue Book or J.D. Power). Rolling sales tax, dealer doc fees, extended warranties, or negative equity above 120% LTV triggers automatic underwriting declines or punitive subprime rate markups.
+
+### How does the 20/4/10 rule apply when financing a used car?
+
+The 20/4/10 affordability benchmark recommends putting at least 20% down (cash plus trade equity), limiting the loan term to 4 years (48 months), and keeping total monthly auto expenses (payment, insurance, fuel) at or below 10% of gross monthly income. On a 25,000 USD used car with 7,000 USD down+trade over 48 months, the 501.48 USD payment plus 240 USD insurance/fuel equals 11.41% on a 6,500 USD monthly salary—flagging the 10% cap.
+
+### Is a Certified Pre-Owned (CPO) 5.99% promo better than a cheaper car with an 8.81% credit union loan?
+
+Not automatically—you must compare total out-of-pocket cost, not headline APR. A 27,000 USD CPO car at 5.99% over 60 months (3,000 USD down, 7.5% tax, 650 USD fees) totals 33,934.71 USD out-of-pocket, whereas an equivalent 25,000 USD non-CPO vehicle at 8.81% totals 33,410.41 USD—saving 524.30 USD despite the higher APR.
+
+### How much extra interest does stretching a used car loan from 48 to 72 months cost?
+
+On 20,225 USD financed at 8.81% APR, stretching from 48 months (501.48 USD/mo) to 72 months (362.66 USD/mo) increases total interest from 3,845.91 USD to 5,886.68 USD (+2,040.77 USD) and leaves 14,626.47 USD unpaid at Month 24. Worse, a Near-Prime 13.93% 72-month loan on 26,025 USD charges 12,515.83 USD in interest.
+
+### How does a balloon used car loan (Schlussrate / Ballonfinanzierung) work?
+
+A balloon auto loan amortizes only the difference between financed principal and the contract residual lump sum while charging monthly interest on the entire balloon throughout the term. On a 24,000 EUR used car (20,350 EUR financed at 6.49% over 48 months with a 9,000 EUR final balloon), monthly payments drop to 317.79 EUR, but total interest reaches 3,903.79 EUR and 9,000 EUR comes due at Month 48.
+
+### What vehicle age and mileage limits restrict used car financing?
+
+Prime lenders generally require the vehicle to be under 10 years old and below 100,000 to 125,000 miles at origination, and under 12 years old at final payoff. A 3-year-old car with 36,000 miles on a 48-month note finishes at age 7—well inside prime underwriting thresholds.

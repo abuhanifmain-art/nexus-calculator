@@ -1,73 +1,113 @@
 ---
-title: "Mortgage Amortization Calculator"
+slug: mortgage-amortization-calculator
+title: "Mortgage Amortization Calculator (2026): Schedule, Extra Payoff & Tilgung"
 metaTitle: "Mortgage Amortization Calculator 2026 — Schedule"
-description: "Calculate monthly mortgage P&I, model extra monthly, lump-sum, and bi-weekly payments, track tipping point and Year-10 balance, and export yearly or monthly CSV schedules."
 metaDescription: "2026 Mortgage Amortization Calculator: generate yearly & monthly schedules, test extra monthly/lump-sum/bi-weekly payoff, PMI drop-off, 15–30 yr terms & CSV."
-metaKeywords: "mortgage amortization calculator 2026, mortgage amortization schedule, extra principal payment calculator, biweekly mortgage payoff, mortgage tipping point, piti pmi"
+category: "Financial"
+lastUpdated: "2026-12-25"
 faqs:
-  - question: "Why does most of my early mortgage payment go toward interest instead of principal?"
-    answer: "Each month's interest is charged strictly on your remaining loan balance. On a $400,000 30-year mortgage at 7.0%, Month 1 charges $2,333.33 in interest (87.7% of the $2,661.21 payment) and retires only $327.88 in principal. Your principal share doesn't overtake interest until the tipping point at Month 242 (Year 20, Month 2)."
-  - question: "How much does adding $300 extra per month actually save on a $400,000 mortgage at 7%?"
-    answer: "Sending $300/month directly to principal on a $400,000, 30-year mortgage at 7.0% shaves exactly 7 years and 9 months (93 payments) off the schedule and eliminates $168,391.20 in total interest—cutting lifetime interest from $558,035.59 down to $389,644.39."
-  - question: "How much do bi-weekly mortgage payments save over a 30-year loan?"
-    answer: "Paying half your monthly P&I every two weeks delivers 26 half-payments per year—equal to 13 full monthly payments instead of 12 (an extra 1/12th payment monthly). On $400,000 at 7.0% ($221.77/mo equivalent), toggling Bi-Weekly trims 6 years and 3 months off your loan and saves $136,565.95 in interest."
-  - question: "What is the impact of a one-time $10,000 lump sum in Year 2 versus later?"
-    answer: "Early lump sums eliminate decades of compounding interest. Applying a $10,000 lump sum at Month 24 on a $400,000, 7.0% 30-year mortgage cuts exactly 2 full years off your payoff date and saves $55,823.74 in total interest—more than 5.5× the cash contributed."
-  - question: "How does a 15-year mortgage compare mathematically against a 30-year mortgage?"
-    answer: "On $400,000, a 15-year mortgage at 6.5% requires $3,484.43/month versus $2,661.21/month on a 30-year at 7.0% (+$823.22/month), but slashes total interest from $558,035.59 to $227,197.30—saving $330,838.29 and building 100% home equity 15 years sooner."
-  - question: "Does a mortgage amortization schedule include property taxes, insurance, HOA, and PMI?"
-    answer: "Pure loan amortization covers Principal and Interest (P&I), while your actual lender escrow bill includes PITI (Principal, Interest, Taxes, Insurance) plus HOA and PMI if your down payment was under 20%. Expand our optional PITI Escrow & PMI panel to track total monthly outflow and exact automatic PMI drop-off at 78% LTV."
-  - question: "How does Canadian mortgage amortization differ from U.S. monthly compounding?"
-    answer: "U.S. and Eurozone mortgages use monthly compounding (r = APR / 12), whereas Canadian fixed-rate mortgages legally use semi-annual compounding: r_CA = (1 + APR / 2)^(1/6) - 1. Switch Compounding Basis to Semi-Annual (Canada) in the calculator to compute exact Canadian payments."
-  - question: "Should I pay extra toward my mortgage principal or invest surplus cash?"
-    answer: "Extra principal payments lock in a guaranteed, risk-free return equal to your mortgage APR. If your mortgage rate is 6.5%–7.5%, prepaying is highly compelling after building a 3-to-6-month emergency fund and capturing employer 401(k) matches. If you hold a legacy 3% mortgage, high-yield savings or diversified investments often beat prepayment."
+  - question: "What is a mortgage amortization schedule and why is interest front-loaded?"
+    answer: "A mortgage amortization schedule breaks every payment into interest and principal reduction from Month 1 until the loan balance reaches zero. Because interest is charged monthly on the remaining principal, early payments are heavily interest-weighted: on a 400,000 USD 30-year mortgage at 7.00% APR (2,661.21 USD/month P&I), Month 1 sends 2,333.33 USD (87.7%) to interest and only 327.88 USD (12.3%) to principal."
+  - question: "When does a 30-year mortgage reach the amortization tipping point?"
+    answer: "The amortization tipping point is the exact month when your scheduled principal reduction finally exceeds your interest charge. On a 400,000 USD loan at 7.00% APR over 30 years, the tipping point does not arrive until Month 242 (over 20 years into the loan), whereas shortening to a 15-year term pulls it forward to Month 62."
+  - question: "How much does bi-weekly mortgage payoff save on a 400,000 USD loan?"
+    answer: "Paying half your monthly P&I every two weeks produces 26 half-payments (13 full payments per year), equal to an extra 221.77 USD/month on a 400,000 USD 7.00% 30-year mortgage. That single habit trims payoff from 360 to 285 months (saving 6 years and 3 months) and eliminates 136,565.95 USD in lifetime interest."
+  - question: "How do extra monthly and annual lump-sum principal payments accelerate payoff?"
+    answer: "Every extra dollar applied directly to principal permanently erases all future interest that dollar would have generated. Adding 300 USD/month plus 2,000 USD/year to a 400,000 USD 7.00% 30-year mortgage cuts the loan from 360 to 237 months (10 years and 3 months saved), slices Year-10 remaining balance from 343,249.53 USD to 263,390.48 USD, and saves 218,437.98 USD in interest."
+  - question: "When does Private Mortgage Insurance (PMI) automatically drop off an amortization schedule?"
+    answer: "Under the US Homeowners Protection Act (HPA), conventional borrowers can request PMI cancellation once scheduled or accelerated payments reach 80% Loan-to-Value (LTV) based on original home value, and lenders must automatically terminate PMI at 78% LTV. Making early extra principal payments accelerates the month your balance crosses that 78%–80% threshold."
+  - question: "How does Canadian semi-annual mortgage compounding differ from US monthly compounding?"
+    answer: "US and European fixed mortgages divide the nominal rate by 12, whereas Canadian fixed-rate mortgages legally compound semi-annually, yielding a slightly lower effective monthly rate: (1 + i/2)^(1/6) - 1. On a 400,000 CAD 25-year loan at 5.50%, the effective monthly rate is 0.4532% (vs. 0.4583% monthly), setting monthly P&I at 2,441.57 CAD with 356,750.00 CAD remaining at the 5-year renewal."
+  - question: "How does German initial repayment (Anfänglicher Tilgungssatz) work compared to fixed-term mortgages?"
+    answer: "Instead of picking a fixed 30-year payoff horizon, German Baufinanzierung sets a constant annual annuity equal to Sollzins plus initial Tilgung %. On a 350,000 EUR mortgage at 3.60% interest and 2.0% initial Tilgung (1,633.33 EUR/month), payoff takes 344 months and leaves 265,891.66 EUR Restschuld at Year 10; lifting Tilgung to 3.0% plus 5,000 EUR/year Sondertilgung slashes Year-10 Restschuld to 164,744.95 EUR."
+  - question: "Should I make extra principal payments or refinance into a shorter mortgage term?"
+    answer: "Extra principal payments give you flexibility without closing costs, while refinancing into a 15-year or 20-year note often unlocks a lower contractual interest rate. Compare closing-cost breakeven against extra-payment savings—if a shorter term reduces your APR by 0.50% to 0.75% and you plan to keep the home beyond breakeven, refinancing usually wins."
 ---
 
-A mortgage is typically the largest debt a household will ever carry, yet most borrowers look only at the monthly payment quote and never inspect the underlying **amortization schedule**. Because fixed-rate mortgages front-load interest onto the highest initial principal balance, early equity builds slowly unless you intentionally accelerate principal reduction.
+Understanding how your mortgage balance actually declines over time is the single highest-leverage insight in personal finance. Most borrowers see only the headline monthly payment, overlooking that nearly nine out of ten dollars in Year 1 of a 30-year 7% loan go strictly to bank interest rather than home equity.
 
-This 2026 **Mortgage Amortization Calculator** builds complete **yearly and monthly schedules** (including `0%` rate loans), models **extra monthly, annual, lump-sum, and bi-weekly payments**, calculates your exact **tipping point ($k^*$)** and **Year-10 remaining balance**, supports **PITI escrow with automatic 78% LTV PMI drop-off**, switches between **US/EU Monthly, Canadian Semi-Annual, and German `Tilgung %`** standards, and exports clean CSV tables.
+Our 2026 **Mortgage Amortization Calculator** models the complete month-by-month and year-by-year payoff mechanics across **US/EU monthly compounding**, **Canadian semi-annual compounding**, and **German Tilgungssatz** (initial repayment rate) conventions. You can test extra monthly principal, annual lump-sum prepayments (*Sondertilgung*), one-time windfalls, bi-weekly schedules, automatic PMI drop-off at 78% LTV, Year-5/10 renewal rate-shock stress tests, and export full CSV schedules.
 
-## Exact Amortization & Tipping-Point Equations
+## Fixed-Rate Mortgage Amortization Formula
 
-For loan principal $P$, monthly periodic rate $r$ (`APR / 12` in US/EU, or `(1 + APR / 2)^(1/6) - 1` in Canada), and $n = 12 \times \text{Years}$ monthly payments:
+Under standard level-payment amortization (French annuity system), your constant monthly Principal & Interest (`M`) is derived from loan principal `P`, periodic monthly interest rate `r`, and total monthly periods `n`:
 
-```text
-Fixed Monthly P&I:      M   = P × [ r(1 + r)^n ] / [ (1 + r)^n - 1 ]
-Month k Interest:       I_k = B_(k-1) × r
-Month k Principal:      P_k = (M - I_k) + Extra_k
-Tipping Point (P > I):  k*  = ceil( n + 1 - ln(2) / ln(1 + r) )
-```
+$$M = P \cdot \frac{r(1+r)^n}{(1+r)^n - 1}$$
 
-To estimate overall home purchase budgets or compare loan types alongside amortization, pair this tool with our [Mortgage Calculator](/en/calculators/mortgage-calculator), [Amortization Calculator](/en/calculators/amortization-calculator), and [House Affordability Calculator](/en/calculators/house-affordability-calculator).
+For US and Eurozone loans, `r = APR / 12`. For Canadian fixed-rate mortgages, statutory semi-annual compounding sets `r = (1 + APR / 2)^(1/6) - 1`. Every month `k`, the lender charges `Interest_k = Balance_(k-1) × r`, and only the remainder `Principal_k = M - Interest_k` reduces your debt. Because `Balance` shrinks slowly at first, interest dominates the early years and equity accelerates exponentially late in the schedule.
 
-## Verified Walkthrough: $400,000 Mortgage at 7.00% for 30 Years
+To explore how periodic compounding and installment math generalize across all debt instruments, pair this schedule with our [Mortgage Calculator](/en/calculators/mortgage-calculator), [Amortization Calculator](/en/calculators/amortization-calculator), [Loan Calculator](/en/calculators/loan-calculator), and [Payment Calculator](/en/calculators/payment-calculator).
 
-Using the calculator's default U.S. preset (**$400,000 principal**, **$500,000 home value / 80% LTV**, **7.00% APR**, **30 years / 360 payments**):
+## Verified 2026 Amortization Benchmarks (400,000 USD at 7.00% APR)
 
-1. **Baseline Monthly P&I:** **`$2,661.21/month`**.
-   - **Month 1:** **`$2,333.33`** interest (`87.7%`) vs. **`$327.88`** principal (`12.3%`).
-   - **Month 12:** **`$2,311.67`** interest vs. **`$349.54`** principal.
-   - **Full Year 1:** Of `$31,934.52` paid in P&I, **`$27,871.28`** goes to interest and only **`$4,063.24`** reduces principal.
-2. **Tipping Point & Year-10 Checkpoint:**
-   - Principal finally exceeds interest at **Month `242`** (Year 20, Month 2).
-   - At **Year 10**, your remaining balance still stands at **`$343,249.53`**—meaning **85.8%** of the original debt remains if you refinance or sell after a decade.
-   - Over all 360 months, lifetime interest totals **`$558,035.59`** (`$958,035.59` total P&I).
+Below are exact engine outputs for a 400,000 USD mortgage (500,000 USD home value, 80% starting LTV, 7.00% nominal APR) across 15-, 20-, 25-, and 30-year terms plus two popular acceleration strategies:
 
-## Payoff Acceleration & 15-Year vs. 30-Year Comparison (`$400,000` Loan)
+| Strategy (400,000 USD @ 7.00%) | Monthly P&I (+ Extra) | Month-1 Principal / Interest | Tipping Month (`k*`) | Year-10 Balance | Payoff Time | Lifetime Interest (Saved) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **30-Yr Baseline** | 2,661.21 USD | 327.88 / 2,333.33 USD | Month 242 | 343,249.53 USD | 30 yrs 0 mos | 558,035.59 USD (0 USD) |
+| **30-Yr Bi-Weekly Payoff** | 2,661.21 (+221.77 eq.) | 327.88 + extra / 2,333.33 | Month 167 | 304,864.95 USD | 23 yrs 9 mos | 421,469.64 USD (136,565.95 USD) |
+| **30-Yr +300/mo & +2,000/yr** | 2,961.21 (+2,000/yr) | 627.88 / 2,333.33 USD | Month 12 | 263,390.48 USD | 19 yrs 9 mos | 339,597.61 USD (218,437.98 USD) |
+| **25-Yr Fixed Term** | 2,827.12 USD | 493.78 / 2,333.33 USD | Month 182 | 314,533.59 USD | 25 yrs 0 mos | 448,135.04 USD (109,900.56 USD) |
+| **20-Yr Fixed Term** | 3,101.20 USD | 767.86 / 2,333.33 USD | Month 122 | 267,094.68 USD | 20 yrs 0 mos | 344,286.98 USD (213,748.61 USD) |
+| **15-Yr Fixed Term** | 3,595.31 USD | 1,261.98 / 2,333.33 USD | Month 62 | 181,570.48 USD | 15 yrs 0 mos | 247,156.36 USD (310,879.24 USD) |
 
-| Mortgage Strategy | Monthly P&I Outflow | Payoff Time | Time Saved | Total Interest | Interest Saved |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **30-Yr Baseline (`7.00%`)** | $2,661.21 | 30y 0m | — | $558,035.59 | $0 |
-| **30-Yr + `$10,000` Lump Sum (Mo 24)** | $2,661.21 | 28y 0m | **2y 0m** | $502,211.85 | **$55,823.74** |
-| **30-Yr Bi-Weekly (`+$221.77/mo` eq.)** | $2,882.98 | 23y 9m | **6y 3m** | $421,469.64 | **$136,565.95** |
-| **30-Yr + `$300/mo` Extra Principal** | $2,961.21 | 22y 3m | **7y 9m** | $389,644.39 | **$168,391.20** |
-| **15-Yr Fixed (`6.50%`)** | $3,484.43 | 15y 0m | **15y 0m** | $227,197.30 | **$330,838.29** |
+Look closely at the **Year-10 checkpoint** on the 30-year baseline: after writing **319,345 USD** in P&I checks over an entire decade, the borrower has paid **262,594.73 USD** in interest and reduced principal by just **56,750.47 USD**, leaving **343,249.53 USD** still owed. By contrast, adding 300 USD/month plus a 2,000 USD annual tax-refund prepayment lifts 10-year principal reduction to **136,609.52 USD** and eliminates more than **10 years** of payments.
 
-Notice the power of early principal attack: adding just **`$300/month`** keeps your contractual obligation flexible while saving **`$168,391.20`** and eliminating **7 years and 9 months** of payments. Test additional prepayment and refinance trade-offs in our [Mortgage Payoff Calculator](/en/calculators/mortgage-payoff-calculator) and [Mortgage Refinance Calculator](/en/calculators/mortgage-refinance-calculator). For UK properties in GBP (£), see our [UK Mortgage Calculator](/en/tools/mortgage-calculator-uk) with Stamp Duty (SDLT/LBTT/LTT), LTV tiers, and 10% ERC checks.
+## The Amortization Tipping Point & Equity Acceleration
 
-## Related Mortgage, Loan & Homeownership Calculators
+Every homeowner should monitor their **amortization tipping point**—the month when principal repayment finally overtakes interest inside the scheduled payment. At 7.00% APR on a 30-year loan, you do not cross that crossover line until **Month 242** (two-thirds of the way through the mortgage).
 
-- **Core Mortgage & Refinance:** [Mortgage Calculator](/en/calculators/mortgage-calculator) · [Amortization Calculator](/en/calculators/amortization-calculator) · [Mortgage Payoff Calculator](/en/calculators/mortgage-payoff-calculator) · [Mortgage Refinance Calculator](/en/calculators/mortgage-refinance-calculator) · [15-Year Mortgage Calculator](/en/calculators/15-year-mortgage-calculator) · [30-Year Mortgage Calculator](/en/calculators/30-year-mortgage-calculator)
-- **Specialized & Regional Mortgages:** [FHA Loan Calculator](/en/calculators/fha-loan-calculator) · [VA Mortgage Calculator](/en/calculators/va-mortgage-calculator) · [Canadian Mortgage Calculator](/en/calculators/canadian-mortgage-calculator) · [HELOC Calculator](/en/calculators/heloc-calculator)
-- **Home Buying & Renting:** [House Affordability Calculator](/en/calculators/house-affordability-calculator) · [Down Payment Calculator](/en/calculators/down-payment-calculator) · [Rent vs. Buy Calculator](/en/calculators/rent-vs-buy-calculator) · [Rent Calculator](/en/calculators/rent-calculator)
-- **Rates, Debt & Cash Reserves:** [Loan Calculator](/en/calculators/loan-calculator) · [APR Calculator](/en/calculators/apr-calculator) · [Interest Calculator](/en/calculators/interest-calculator) · [Debt-to-Income Ratio Calculator](/en/calculators/debt-to-income-ratio-calculator) · [Budget Calculator](/en/calculators/budget-calculator) · [High-Yield Savings Calculator](/en/calculators/high-yield-savings-calculator)
+Three levers pull that inflection point forward dramatically:
+
+- **Choosing a Shorter Term:** Moving from 30 years to 15 years raises monthly P&I by 934.10 USD (at identical 7% rates, and even less when factoring the typical 0.50%–0.75% 15-year rate discount) while cutting lifetime interest by **310,879.24 USD** and shifting the tipping point to Month 62. Run a full 3-way comparison including DIY hybrid flexibility with our [15-Year Mortgage Calculator](/en/calculators/15-year-mortgage-calculator).
+- **Bi-Weekly Half-Payments:** Switching to 26 bi-weekly half-payments adds one extra full monthly payment per year without feeling like a major budget squeeze, cutting **75 months** and **136,565.95 USD** in interest.
+- **Targeting Early Principal & PMI Elimination:** Because interest compounds over remaining months, 1,000 USD of extra principal in Year 2 eliminates far more total interest than 1,000 USD paid in Year 22—and on low-down-payment loans, accelerating to 78%–80% LTV cancels monthly PMI years early. Check upfront equity sizing with our [Down Payment Calculator](/en/calculators/down-payment-calculator) and loan-type comparisons via our [FHA Loan Calculator](/en/calculators/fha-loan-calculator) and [VA Loan Calculator](/en/calculators/va-loan-calculator).
+
+## Cross-Border Conventions: Canada Semi-Annual & German Tilgung
+
+Not every mortgage market amortizes like a US 30-year fixed note. Our calculator includes native modes for international standards:
+
+- **Canadian Semi-Annual Compounding (5-Year Renewal Risk):** On a 400,000 CAD 25-year mortgage at 5.50% nominal rate, semi-annual compounding produces an effective monthly rate of **0.4532%** and monthly P&I of **2,441.57 CAD** (Month-1 principal 628.89 CAD, tipping point Month 148, total interest 332,469.78 CAD). At the Year-5 renewal checkpoint, **356,750.00 CAD** remains; if renewal rates jump to 6.50%, monthly P&I rises to **2,641.74 CAD**. Explore full CMHC insurance and Canadian closing rules in our [Canadian Mortgage Calculator](/en/calculators/canadian-mortgage-calculator).
+- **German Annuitätendarlehen (Tilgungssatz & Zinsbindung):** On a 350,000 EUR home loan at 3.60% Sollzins, choosing **2.0% initial Tilgung** sets monthly P&I at **1,633.33 EUR** (344-month payoff, Year-10 Restschuld **265,891.66 EUR**, total interest **211,411.50 EUR**), exposing the borrower to a jump to **1,828.20 EUR/month** if Anschlusszins hits 5.0%. Raising initial Tilgung to **3.0%** plus **5,000 EUR/year Sondertilgung** (1,925.00 EUR/month) trims payoff to **201 months**, cuts Year-10 Restschuld to **164,744.95 EUR**, and slashes total interest to **116,923.68 EUR**.
+
+## Refinancing, Affordability & Full Household Planning
+
+Before committing extra cash to mortgage prepayment, evaluate opportunity cost, liquidity buffers, and debt ratios across your broader balance sheet:
+
+- **Refinance & Home Equity Strategy:** When rates drop 0.75%–1.00% below your note rate, test closing-cost breakeven in our [Mortgage Refinance Calculator](/en/calculators/mortgage-refinance-calculator) or compare tapping built-up equity via the [HELOC Calculator](/en/calculators/heloc-calculator).
+- **Qualifying Ratios & Buying vs. Renting:** Verify front-end and back-end qualification thresholds with the [House Affordability Calculator](/en/calculators/house-affordability-calculator), [Debt-to-Income Ratio Calculator](/en/calculators/debt-to-income-ratio-calculator), and [Rent vs. Buy Calculator](/en/calculators/rent-vs-buy-calculator).
+- **True Borrowing Cost & Wealth Tracking:** Compare nominal rates against fee-adjusted effective costs with our [APR Calculator](/en/calculators/apr-calculator), [Interest Rate Calculator](/en/calculators/interest-rate-calculator), [Simple Interest Calculator](/en/calculators/simple-interest-calculator), and [Compound Interest Calculator](/en/calculators/compound-interest-calculator). Track how mortgage payoff grows total wealth alongside inflation and cash flow using the [Net Worth Calculator](/en/calculators/net-worth-calculator), [Budget Calculator](/en/calculators/budget-calculator), [Inflation Calculator](/en/calculators/inflation-calculator), and [Finance Calculator](/en/calculators/finance-calculator).
+
+## Frequently Asked Questions
+
+### What is a mortgage amortization schedule and why is interest front-loaded?
+
+A mortgage amortization schedule breaks every payment into interest and principal reduction from Month 1 until the loan balance reaches zero. Because interest is charged monthly on the remaining principal, early payments are heavily interest-weighted: on a 400,000 USD 30-year mortgage at 7.00% APR (2,661.21 USD/month P&I), Month 1 sends 2,333.33 USD (87.7%) to interest and only 327.88 USD (12.3%) to principal.
+
+### When does a 30-year mortgage reach the amortization tipping point?
+
+The amortization tipping point is the exact month when your scheduled principal reduction finally exceeds your interest charge. On a 400,000 USD loan at 7.00% APR over 30 years, the tipping point does not arrive until Month 242 (over 20 years into the loan), whereas shortening to a 15-year term pulls it forward to Month 62.
+
+### How much does bi-weekly mortgage payoff save on a 400,000 USD loan?
+
+Paying half your monthly P&I every two weeks produces 26 half-payments (13 full payments per year), equal to an extra 221.77 USD/month on a 400,000 USD 7.00% 30-year mortgage. That single habit trims payoff from 360 to 285 months (saving 6 years and 3 months) and eliminates 136,565.95 USD in lifetime interest.
+
+### How do extra monthly and annual lump-sum principal payments accelerate payoff?
+
+Every extra dollar applied directly to principal permanently erases all future interest that dollar would have generated. Adding 300 USD/month plus 2,000 USD/year to a 400,000 USD 7.00% 30-year mortgage cuts the loan from 360 to 237 months (10 years and 3 months saved), slices Year-10 remaining balance from 343,249.53 USD to 263,390.48 USD, and saves 218,437.98 USD in interest.
+
+### When does Private Mortgage Insurance (PMI) automatically drop off an amortization schedule?
+
+Under the US Homeowners Protection Act (HPA), conventional borrowers can request PMI cancellation once scheduled or accelerated payments reach 80% Loan-to-Value (LTV) based on original home value, and lenders must automatically terminate PMI at 78% LTV. Making early extra principal payments accelerates the month your balance crosses that 78%–80% threshold.
+
+### How does Canadian semi-annual mortgage compounding differ from US monthly compounding?
+
+US and European fixed mortgages divide the nominal rate by 12, whereas Canadian fixed-rate mortgages legally compound semi-annually, yielding a slightly lower effective monthly rate: (1 + i/2)^(1/6) - 1. On a 400,000 CAD 25-year loan at 5.50%, the effective monthly rate is 0.4532% (vs. 0.4583% monthly), setting monthly P&I at 2,441.57 CAD with 356,750.00 CAD remaining at the 5-year renewal.
+
+### How does German initial repayment (Anfänglicher Tilgungssatz) work compared to fixed-term mortgages?
+
+Instead of picking a fixed 30-year payoff horizon, German Baufinanzierung sets a constant annual annuity equal to Sollzins plus initial Tilgung %. On a 350,000 EUR mortgage at 3.60% interest and 2.0% initial Tilgung (1,633.33 EUR/month), payoff takes 344 months and leaves 265,891.66 EUR Restschuld at Year 10; lifting Tilgung to 3.0% plus 5,000 EUR/year Sondertilgung slashes Year-10 Restschuld to 164,744.95 EUR.
+
+### Should I make extra principal payments or refinance into a shorter mortgage term?
+
+Extra principal payments give you flexibility without closing costs, while refinancing into a 15-year or 20-year note often unlocks a lower contractual interest rate. Compare closing-cost breakeven against extra-payment savings—if a shorter term reduces your APR by 0.50% to 0.75% and you plan to keep the home beyond breakeven, refinancing usually wins.
